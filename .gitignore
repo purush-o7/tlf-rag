@@ -1,0 +1,18 @@
+# secrets
+.env
+**/.env
+# python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+# caches and build outputs (rebuilt by scripts)
+cache/
+testbed/cache/
+data/cache/
+data/index/
+*.log
+# copyrighted sources never enter this repo
+raw/user-supplied/
+backups/
+.DS_Store
