@@ -29,7 +29,10 @@ async def search_books(
     floor = min_score if min_score is not None else float(await _cfg("book_min_score"))
     candidate_k = int(await _cfg("book_hybrid_candidate_k"))
     rrf_k = int(await _cfg("book_rrf_k"))
+    rerank_model = await _cfg("book_rerank_model")
+    rerank_candidate_k = int(await _cfg("book_rerank_candidate_k"))
     retriever = get_retriever(
         strategy, provider=provider, model=model, tenant_id=tenant_id,
-        candidate_k=candidate_k, rrf_k=rrf_k)
+        candidate_k=candidate_k, rrf_k=rrf_k,
+        rerank_model=rerank_model, rerank_candidate_k=rerank_candidate_k)
     return await retriever.search(query, k=kk, min_score=floor)

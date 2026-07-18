@@ -24,6 +24,22 @@ adds the contextual *BM25* half and fuses the two. Deployed (migration `c4d5e6f7
 **5c:** eval A/B `dense`/`hybrid`/`reranked` on the first real book, then flip the default. See
 `09-phase-5-hybrid-rerank.md`.
 
+### 2026-07-18 — Phase 5b SHIPPED ✅ (cross-encoder rerank: Voyage rerank-2.5)
+
+Code-only (no migration). Deployed; 196 passed.
+
+- **Two-stage retrieval:** `RerankedRetriever` pulls a wider candidate set from a **hybrid** stage-1
+  (fanned out to ≥ the rerank pool), then `VoyageReranker` re-scores each (query, unit) pair via
+  Voyage `rerank-2.5` and returns top-k. `Hit.score` becomes the reranker's relevance score.
+- **Strict BYOK, no new secret:** the reranker resolves `voyage_api_key` per tenant through
+  `ConfigService` — the *same* key as embeddings.
+- **Graceful:** no key or an API error keeps the stage-1 order (best-effort), never fails the query.
+- **Config-selected, default still `dense`:** `book_retrieval_strategy="reranked"` + knobs
+  `book_rerank_model="rerank-2.5"`, `book_rerank_candidate_k=20`. Flip waits on the 5c eval.
+
+**Next — Phase 5c:** strategy-override in the eval harness → A/B `dense`/`hybrid`/`reranked` on the
+first real book → flip the default via config on a measured win.
+
 ---
 
 ### 2026-07-17 — D1 Chunking → **Hybrid (structural + LLM refine)** ✅ LOCKED
