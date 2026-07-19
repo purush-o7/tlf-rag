@@ -1,0 +1,150 @@
+{
+  "book": "mackay-1841-extraordinary-popular-delusions",
+  "chapter": "45_relics",
+  "passage": 50,
+  "units": [
+    {
+      "title": "The Staged Séance: Manufacturing 'Proof' Through Unfalsifiable Rules",
+      "concept": "Confirmation Bias",
+      "category": "behavioral-bias",
+      "tags": [
+        "neutral",
+        "confirmation-bias",
+        "unfalsifiable-claims",
+        "leading-questions",
+        "crowd-psychology",
+        "hoax",
+        "illusory-validation"
+      ],
+      "synopsis": "A ritual is set up with rules so vague (one knock = yes, two = no) that almost any noise can be read as a meaningful, confirming answer, and a parade of leading questions produces answers that appear to validate a pre-existing story.",
+      "signals": [
+        "A phenomenon is given a simple binary signaling code (knock once = yes, twice = no) that can absorb any random noise as 'confirmation'",
+        "Physical checks (examining the bed) are performed to build an appearance of rigor before the real test",
+        "Questions are phrased so the 'answer' merely restates facts already known to the room (number of clergymen, color of a watch) rather than revealing new, falsifiable information",
+        "A string of consistent 'yes' answers builds momentum and crowd confidence even though the questions were never truly adversarial"
+      ],
+      "psychology": "People mistake a self-consistent narrative, built from ambiguous signals and leading questions, for independent verification — once the framework for interpreting 'yes/no' signals is accepted, every subsequent noise is filtered to fit the expected story rather than tested against it.",
+      "keywords": {
+        "chart": [
+          "false confirmation pattern",
+          "self-fulfilling signal",
+          "leading indicator restating known info",
+          "ambiguous binary signal"
+        ],
+        "news_sentiment": [
+          "unverified rumor spreads as fact",
+          "crowd interprets ambiguous event as confirmation",
+          "narrative-consistent reporting"
+        ]
+      },
+      "content": "On the following night he returned, bringing with him three clergymen, and about twenty other persons, including two negroes, when, upon a consultation with Parsons, they resolved to sit up the whole night, and await the ghost's arrival. It was then explained by Parsons, that although the ghost would never render itself visible to any body but his daughter, it had no objection to answer the questions that might be put to it, by any person present, and that it expressed an affirmation by one knock, a negative by two, and its displeasure by a kind of scratching. The child was then put into bed along with her sister, and the clergymen examined the bed and bed-clothes to satisfy themselves that no trick was played, by knocking upon any substance concealed among the clothes. As on the previous night, the bed was observed to shake violently.\n\n[Illustration: ROOM IN THE HAUNTED HOUSE IN COCK LANE.[44]]\n\n[44] The woman whose ghost was said to manifest itself in Cock Lane was buried in the crypt or cloister of St. John, Clerkenwell. The vault is composed of two aisles, that on the south being much narrower than the other,--it was here she was deposited.\n\nAbout seven years since, I was sketching a picturesque trefoil-headed door leading into this part of the vault; and the place being at that time in great confusion with coffins, remains of bodies, some of which were dried like mummies, &c., I could find no better seat than one of the coffins. The sexton's boy, who held my light, informed me this was the coffin of _Scratching Fanny_, which recalled the Cock Lane story to my mind. I got off the lid of the coffin, and saw the face of a handsome woman, with an aquiline nose; this feature remaining perfect, an uncommon case, for the cartilage mostly gives way. The remains had become adipocere, and were perfectly preserved. She was said to have been poisoned by deleterious punch, but this was legally disproved; and, if I remember rightly, she was otherwise declared to have died of small-pox; of this disease there was not the least sign; but as some mineral poisons tend to render bodies adipocere, here was some evidence in support of the former allegation. I made particular inquiries at the time of Mr. Bird, churchwarden, a respectable and judicious man; and he gave me good assurance that this coffin had always been looked upon as the one containing the Cock Lane woman. Since that time the vault has been set in order, and the above-mentioned coffin, with others, put away.\n\nThe niche near the window in the drawing of the Ghost Room is the place where the bed-head was, and where the scratching, knocks, &c. were heard. This is the tradition of the house. Mrs. King, who holds the premises, informs me that her family has had the house about eighty years.--J. W. ARCHER.\n\nAfter some hours, during which they all waited with exemplary patience, the mysterious knocking was heard in the wall, and the child declared that she saw the ghost of poor Fanny. The following questions were then gravely put by the clergyman, through the medium of one Mary Frazer, the servant of Parsons, and to whom it was said the deceased lady had been much attached. The answers were in the usual fashion, by a knock or knocks:\n\n\"Do you make this disturbance on account of the ill-usage you received from Mr. Kent?\"--\"Yes.\"\n\n\"Were you brought to an untimely end by poison?\"--\"Yes.\"\n\n\"How was the poison administered, in beer or purl?\"--\"In purl.\"\n\n\"How long was that before your death?\"--\"About three hours.\"\n\n\"Can your former servant, Carrots, give any information about the poison?\"--\"Yes.\"\n\n\"Are you Kent's wife's sister?\"--\"Yes.\"\n\n\"Were you married to Kent after your sister's death?\"--\"No.\"\n\n\"Was any body else, besides Kent, concerned in your murder?\"--\"No.\"\n\n\"Can you, if you like, appear visibly to any one?\"--\"Yes.\"\n\n\"Will you do so?\"--\"Yes.\"\n\n\"Can you go out of this house?\"--\"Yes.\"\n\n\"Is it your intention to follow this child about every where?\"--\"Yes.\"\n\n\"Are you pleased in being asked these questions?\"--\"Yes.\"\n\n\"Does it ease your troubled soul?\"--\"Yes.\"\n\n[Here there was heard a mysterious noise, which some wiseacre present compared to the fluttering of wings.]\n\n\"How long before your death did you tell your servant, Carrots, that you were poisoned? An hour?\"--\"Yes.\"\n\n[Carrots, who was present, was appealed to; but she stated positively that such was not the fact, as the deceased was quite speechless an hour before her death. This shook the faith of some of the spectators, but the examination was allowed to continue.]\n\n\"How long did Carrots live with you?\"--\"Three or four days.\"\n\n[Carrots was again appealed to, and said that this was true.]\n\n\"If Mr. Kent is arrested for this murder, will he confess?\"--\"Yes.\"\n\n\"Would your soul be at rest if he were hanged for it?\"--\"Yes.\"\n\n\"Will he be hanged for it?\"--\"Yes.\"\n\n\"How long a time first?\"--\"Three years.\"\n\n\"How many clergymen are there in this room?\"--\"Three.\"\n\n\"How many negroes?\"--\"Two.\"\n\n\"Is this watch (held up by one of the clergymen) white?\"--\"No.\"\n\n\"Is it yellow?\"--\"No.\"\n\n\"Is it blue?\"--\"No.\"\n\n\"Is it black?\"--\"Yes.\"\n\n[The watch was in a black shagreen case.]\n\n\"At what time this morning will you take your departure?\"\n\nThe answer to this question was four knocks, very distinctly heard by every person present; and accordingly, at four o'clock precisely the ghost took its departure to the Wheatsheaf public-house close by, where it frightened mine host and his lady almost out of their wits, by knocking in the ceiling right above their bed.",
+      "signalsNote": null
+    },
+    {
+      "title": "The Crowd Pays to Believe: Monetizing a Sensation",
+      "concept": "Herd Behavior",
+      "category": "psychology",
+      "tags": [
+        "neutral",
+        "herd-behavior",
+        "hype-cycle",
+        "monetization",
+        "fomo",
+        "crowd-mania",
+        "rumor-spread"
+      ],
+      "synopsis": "Once word of the phenomenon spreads, crowds flock to witness it out of curiosity and fear of missing out, and the organizer starts charging admission — turning collective fascination directly into personal profit.",
+      "signals": [
+        "A story spreads rapidly through word of mouth, drawing ever-larger crowds to the same 'event'",
+        "Access becomes restricted or gated (e.g., an entry fee), signaling that demand from public excitement now exceeds supply",
+        "The person controlling the spectacle benefits financially the longer public fascination and uncertainty persist",
+        "Amusement and confusion coexist in the crowd — most don't know what to believe but keep engaging anyway"
+      ],
+      "psychology": "Curiosity, fear of missing out, and social proof draw large crowds toward an unverified sensation; the resulting demand creates an incentive for whoever controls the narrative to prolong and monetize it rather than resolve the uncertainty.",
+      "keywords": {
+        "chart": [
+          "volume spike on rumor",
+          "retail crowding into hype trade",
+          "parabolic attention-driven move"
+        ],
+        "news_sentiment": [
+          "viral rumor drives crowds",
+          "paid access to exclusive information",
+          "hype monetized by promoter",
+          "public fascination with unverified story"
+        ]
+      },
+      "content": "The rumour of these occurrences very soon spread over London, and every day Cock Lane was rendered impassable by the crowds of people who assembled around the house of the parish clerk, in expectation of either seeing the ghost or of hearing the mysterious knocks. It was at last found necessary, so clamorous were they for admission within the haunted precincts, to admit those only who would pay a certain fee, an arrangement which was very convenient to the needy and money-loving Mr. Parsons. Indeed, things had taken a turn greatly to his satisfaction; he not only had his revenge, but he made a profit out of it. The ghost, in consequence, played its antics every night, to the great amusement of many hundreds of people and the great perplexity of a still greater number."
+    },
+    {
+      "title": "Under Strict Controls, the Signal Disappears",
+      "concept": "Falsification Under Controlled Testing",
+      "category": "behavioral-bias",
+      "tags": [
+        "neutral",
+        "controlled-test",
+        "signal-disappears",
+        "rigor",
+        "due-diligence",
+        "verification-collapse"
+      ],
+      "synopsis": "When the loose, unfalsifiable conditions of the earlier sessions are replaced with a tight, controlled test — hands held, direct demands for a sign — the phenomenon fails to produce anything at all.",
+      "signals": [
+        "A previously 'reliable' signal is retested under stricter, more controlled conditions (removing the ambiguity that let earlier observations be interpreted favorably)",
+        "The subject or source is physically constrained or isolated to rule out hidden manipulation",
+        "Direct, specific demands replace vague leading questions",
+        "The expected confirmation simply does not occur once the loopholes are closed"
+      ],
+      "psychology": "A pattern that seemed robust under loose, suggestible conditions often vanishes the moment rigorous controls remove the room for ambiguous interpretation — the earlier 'confirmations' depended on the slack in the test, not on the underlying claim being true.",
+      "keywords": {
+        "chart": [
+          "signal fails out-of-sample",
+          "pattern breaks down under tighter parameters",
+          "backtest overfit revealed by stricter rules"
+        ],
+        "news_sentiment": [
+          "claim fails independent verification",
+          "story collapses under direct scrutiny",
+          "controlled test yields no confirmation"
+        ]
+      },
+      "content": "Unhappily, however, for the parish clerk, the ghost was induced to make some promises which were the means of utterly destroying its reputation. It promised, in answer to the questions of the Rev. Mr. Aldritch of Clerkenwell, that it would not only follow the little Miss Parsons wherever she went, but would also attend him, or any other gentleman, into the vault under St. John's Church, where the body of the murdered woman was deposited, and would there give notice of its presence by a distinct knock upon the coffin. As a preliminary, the girl was conveyed to the house of Mr. Aldritch near the church, where a large party of ladies and gentlemen, eminent for their acquirements, their rank, or their wealth, had assembled. About ten o'clock on the night of the first of February, the girl having been brought from Cock Lane in a coach, was put to bed by several ladies in the house of Mr. Aldritch; a strict examination having been previously made that nothing was hidden in the bed-clothes. While the gentlemen in an adjoining chamber were deliberating whether they should proceed in a body to the vault, they were summoned into the bedroom by the ladies, who affirmed, in great alarm, that the ghost was come, and that they heard the knocks and scratches. The gentlemen entered accordingly, with a determination to suffer no deception. The little girl, on being asked whether she saw the ghost, replied, \"No; but she felt it on her back like a mouse.\" She was then required to put her hands out of bed, and they being held by some of the ladies, the spirit was summoned in the usual manner to answer, if it were in the room. The question was several times put with great solemnity; but the customary knock was not heard in reply in the walls, neither was there any scratching. The ghost was then asked to render itself visible, but it did not choose to grant the request. It was next solicited to give some token of its presence by a sound of any sort, or by touching the hand or cheek of any lady or gentleman in the room; but even with this request the ghost would not comply."
+    },
+    {
+      "title": "Moving the Goalposts: Rationalizing Failure Instead of Abandoning the Belief",
+      "concept": "Motivated Reasoning",
+      "category": "behavioral-bias",
+      "tags": [
+        "neutral",
+        "motivated-reasoning",
+        "goalpost-shifting",
+        "belief-perseverance",
+        "denial",
+        "disconfirmation"
+      ],
+      "synopsis": "When the promised proof fails to appear at the vault, most reasonable observers conclude it is a fraud, but others refuse to update, instead inventing new excuses (the spirit is 'offended') and shifting the test to a new target rather than accepting the disconfirming result.",
+      "signals": [
+        "A clear, agreed-upon test fails to produce the promised outcome",
+        "A subset of participants immediately concludes the claim was false, based on the direct evidence",
+        "Another subset invents an ad hoc excuse for the failure (offended spirit) that preserves the original belief without evidence",
+        "The 'test' is redefined and shifted to a new condition or target instead of being accepted as falsified",
+        "The person at the center of the claim, when finally re-examined, still refuses to retract despite the mounting failures"
+      ],
+      "psychology": "Faced with disconfirming evidence, believers often protect the belief itself by generating new, unfalsifiable explanations or shifting the goalposts, rather than treating the failed test as the answer it was meant to be — belief perseverance overriding direct observation.",
+      "keywords": {
+        "chart": [
+          "thesis fails to confirm at target level",
+          "trader shifts stop/target after invalidation",
+          "moving goalposts after failed breakout"
+        ],
+        "news_sentiment": [
+          "bulls explain away bad news",
+          "narrative shifts after failed catalyst",
+          "excuse invented for failed prediction",
+          "denial despite repeated disconfirmation"
+        ]
+      },
+      "content": "There was now a considerable pause, and one of the clergymen went down stairs to interrogate the father of the girl, who was waiting the result of the experiment. He positively denied that there was any deception, and even went so far as to say that he himself, upon one occasion, had seen and conversed with the awful ghost. This having been communicated to the company, it was unanimously resolved to give the ghost another trial; and the clergyman called out in a loud voice to the supposed spirit, that the gentleman to whom it had promised to appear in the vault was about to repair to that place, where he claimed the fulfilment of its promise. At one hour after midnight they all proceeded to the church, and the gentleman in question, with another, entered the vault alone, and took up their position alongside of the coffin of poor Fanny. The ghost was then summoned to appear, but it appeared not; it was summoned to knock, but it knocked not; it was summoned to scratch, but it scratched not; and the two retired from the vault, with a firm belief that the whole business was a deception practised by Parsons and his daughter. There were others, however, who did not wish to jump so hastily to a conclusion, and who suggested that they were perhaps trifling with this awful and supernatural being, which, being offended with them for their presumption, would not condescend to answer them. Again, after serious consultation, it was agreed on all hands that if the ghost answered any body at all, it would answer Mr. Kent, the supposed murderer; and he was accordingly requested to go down into the vault. He went with several others, and summoned the ghost to answer whether he had indeed poisoned her. There being no answer, the question was put by Mr. Aldritch, who conjured it, if it were indeed a spirit, to end their doubts, make a sign of its presence, and point out the guilty person. There being still no answer for the space of half an hour, during which time all these boobies waited with the most praiseworthy perseverance, they returned to the house of Mr. Aldritch, and ordered the girl to get up and dress herself. She was strictly examined, but persisted in her statement that she used no deception, and that the ghost had really appeared to her."
+    }
+  ]
+}

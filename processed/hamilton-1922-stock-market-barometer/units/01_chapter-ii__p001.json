@@ -1,0 +1,104 @@
+{
+  "book": "hamilton-1922-stock-market-barometer",
+  "chapter": "01_chapter-ii",
+  "passage": 1,
+  "units": [
+    {
+      "title": "Borrowed Credibility Fraud",
+      "concept": "Borrowed Credibility Fraud (Halo Effect)",
+      "category": "behavioral-bias",
+      "tags": [
+        "fraud",
+        "credibility",
+        "halo-effect",
+        "promoter",
+        "risk",
+        "penny-stock",
+        "affinity-fraud"
+      ],
+      "synopsis": "Fraudulent stock promoters deliberately operate from reputable financial addresses and seek coverage in respected newspapers, borrowing the district's credibility to lend false legitimacy to worthless stock — and the fact that they need to do this proves the district's underlying integrity.",
+      "signals": [
+        "Unsolicited stock circulars mailed from a prestigious financial-district address",
+        "Aggressive lobbying to get an obscure or dubious stock quoted in reputable financial media",
+        "Targeting of inexperienced investors and would-be speculators ('the investor in embryo')"
+      ],
+      "psychology": "Swindlers exploit the public's trust in reputable institutions, borrowing that trust to disguise worthless stock as legitimate — as the passage puts it, 'Hypocrisy is the tribute which vice pays to virtue.'",
+      "keywords": {
+        "chart": [
+          "penny stock promotion",
+          "pump and dump pattern",
+          "thinly traded OTC stock spike"
+        ],
+        "news_sentiment": [
+          "stock promoter fraud",
+          "pump and dump scheme",
+          "boiler room stock alert",
+          "SEC fraud warning"
+        ]
+      },
+      "content": "Why does the swindling oil-stock promoter circularize his victims from some reputable address in the financial district, and use all sorts of inducements to get his stock quoted in the financial columns of reputable metropolitan newspapers? Would he do that if the public he addresses, the investor and the speculator, — the investor in embryo, — really believed that Wall Street was the sink of iniquity which the country politician depicts? If that were truly the case the shady promoter would seek other quarters. But he uses the financial district because he knows that its credit and integrity are the best in the world. Hypocrisy is the tribute which vice pays to virtue. He would have no use for a Wall Street as rotten as himself. Indeed, if the financial district were one tithe as corrupt as the demagogues who abuse it there would be no problem for them to propound. The money center of the United States would fall to pieces of its own rottenness. All this is true, and yet if the exact contrary were the case the theory of the stock-market movement would still be valid."
+    },
+    {
+      "title": "Informed Insiders See Further Than the Crowd",
+      "concept": "Informed Insiders / Superior Insight (Smart Money)",
+      "category": "psychology",
+      "tags": [
+        "smart-money",
+        "insider-knowledge",
+        "information-asymmetry",
+        "neutral",
+        "intuition",
+        "informed-trading"
+      ],
+      "synopsis": "No single person can know every fact moving the market at a given moment, but some participants possess far greater knowledge and intuitive insight than others, allowing exceptional individuals to reach sound conclusions almost instantly.",
+      "signals": [],
+      "psychology": "A small number of exceptionally intelligent, well-informed individuals (the author cites Cecil Rhodes and J. Pierpont Morgan) process information and reach sound conclusions far faster than ordinary observers — an edge rooted in insight and judgment, not merely access to more facts. Even other capable men, like Hill and Harriman, could 'eliminate the irrelevant' but only the rarest could reason to a conclusion before the premises were even stated.",
+      "keywords": {
+        "chart": [
+          "smart money accumulation",
+          "institutional buying ahead of news",
+          "unusual volume before announcement"
+        ],
+        "news_sentiment": [
+          "insider knowledge",
+          "informed trading",
+          "market-moving individuals",
+          "corporate insider activity"
+        ]
+      },
+      "content": "It will not be charged that the writer is like the dyer's hand, subdued to what he works in, if his illustrations have been chosen mainly from the financial district. There is a Wall Street engaged upon tasks so serious, so exacting, that it has neither time nor inclination to be crooked. If it is true, as we have seen, that nobody can know all the facts which at any one time influence the stock-market movement, it is true, as any of us can record from personal experience, that some have far more knowledge than others. The men who really know lift you out of this scuffle of petty criticism and recrimination. When they are rich men their wealth is incidental, the most obvious means to larger ends, but not an end in itself. When I was following my profession in South Africa, a quarter of a century ago, I was thrown in contact with Cecil John Rhodes. He had definite ideas and large conceptions, far above the mere making of money. Money was necessary to the carrying out of his ideas, to the extension of white civilization from the Cape to Cairo, with a railroad as the outward and visible sign of something of even spiritual significance. In the respect of intuitive intelligence I have met only one man like him — the late J. Pierpont Morgan. It was impossible to follow the rapidity of their mental processes. There was something phenomenal about it, like the performances of mathematically gifted children who can give you the square root of a number in thousands with a few moments of mental calculation. Other well-known men — speaking perhaps from the point of view of a reporter — seemed to have mental processes much like our own. Most of the great captains of industry I have met, like James J. Hill and Edward H. Harriman, had a quality essential to a first-rate thinker. They could eliminate the irrelevant. They could grasp the fundamental fact in a page of verbiage. But Rhodes and Morgan could do more. They could reason to an often startling but sound conclusion before you could state the premises."
+    },
+    {
+      "title": "Market Cycles Rooted in Unchanging Human Nature",
+      "concept": "Cyclicality Grounded in Constant Human Nature",
+      "category": "psychology",
+      "tags": [
+        "cycles",
+        "human-nature",
+        "long-term",
+        "neutral",
+        "crowd-behavior",
+        "history-repeats"
+      ],
+      "synopsis": "The author argues that market and human 'cycles' are as old as organized society because human nature itself never changes, even as surface-level laws and institutions do — implying that recurring market behavior reflects constant underlying psychology rather than new phenomena.",
+      "signals": [
+        "Recurring patterns of crowd behavior across different historical periods despite changing external conditions",
+        "Superficial institutional or legal changes that do not alter the underlying, constant human drivers of behavior"
+      ],
+      "psychology": "Because human nature is constant across generations, the cyclical patterns it produces recur in essentially the same form; genuine reform and progress originate in the human heart, not in legislation.",
+      "keywords": {
+        "chart": [
+          "long-term market cycles",
+          "recurring boom bust pattern",
+          "secular cycle"
+        ],
+        "news_sentiment": [
+          "history repeats in markets",
+          "market psychology cycles",
+          "human nature investing"
+        ]
+      },
+      "content": "The problems of humanity do not change, because human nature is what it has been as far back as human record tells. \"Cycles\" are as old as organized humanity. The changes we see are superficial, especially where sincere and intelligent men so legislate that they may the better live together in peace and good will. The human heart is essential to all progress. Reform starts there, and not in the halls of legislation."
+    }
+  ]
+}

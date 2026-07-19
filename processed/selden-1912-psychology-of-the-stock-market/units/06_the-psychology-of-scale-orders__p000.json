@@ -1,0 +1,158 @@
+{
+  "book": "selden-1912-psychology-of-the-stock-market",
+  "chapter": "06_the-psychology-of-scale-orders",
+  "passage": 0,
+  "units": [
+    {
+      "title": "Impulsive vs. Phlegmatic Trader Types",
+      "concept": "Impulsive vs Phlegmatic Trader Psychology",
+      "category": "psychology",
+      "tags": [
+        "psychology",
+        "trader-behavior",
+        "scale-orders",
+        "impulsive",
+        "phlegmatic",
+        "neutral",
+        "large-capital"
+      ],
+      "synopsis": "Selden divides market participants into two psychological types: the 'impulsive' trader who buys or sells immediately on conviction regardless of price level, and the 'phlegmatic' trader (often large capitalists/bankers) who distrusts precise timing and instead places layered scale orders to buy into declines or sell into advances.",
+      "signals": [
+        "trader buys or sells immediately on a formed conviction, willing to buy 'at the top so far' if further advance is expected",
+        "trader instead places a series of orders at fixed intervals below (or above) the market rather than one order at one price",
+        "large capitalists and banking interests disclaim ability to predict small price movements yet still profit from them via scale orders"
+      ],
+      "psychology": "Impulsive traders act decisively on their read of conditions; phlegmatic traders distrust their own short-term timing ability and use scaled, layered orders to systematically take advantage of contrary fluctuations without needing to call the exact top or bottom.",
+      "keywords": {
+        "chart": [
+          "scale orders",
+          "layered limit orders",
+          "order laddering",
+          "order book depth"
+        ],
+        "news_sentiment": [
+          "institutional buying behavior",
+          "large investor conviction",
+          "banking community sentiment"
+        ]
+      },
+      "content": "The observer of market conditions soon comes to know that there are\ntwo general classes of minds whose operations are reflected in prices.\nThese classes might be named the “impulsive” and the “phlegmatic.”\n\nThe “impulsive” operator says, for example, “Conditions, both\nfundamental and technical, warrant higher prices. Stocks are a\npurchase.” Having formed this conclusion, he proceeds to buy. He does\nnot try or expect to buy at the bottom. On the contrary he is perfectly\nwilling to buy at the top so far, provided he sees prospects of a\nfurther advance. When he concludes that conditions have turned bearish,\nor that the advance in prices has overdiscounted previous conditions,\nhe sells out.\n\nThe “phlegmatic” type of investor, on the other hand, can hardly ever\nbe persuaded to buy on an advance. He reasons, “Prices frequently\nmove several points against conditions, or at least against what the\nconditions seem to me to be. The sensible thing for me to do is to take\nadvantage of these contrary movements.”\n\nHence when he believes stocks should be bought he places an order to\nbuy on a scale. His thought is:\n\n“It seems to me stocks should advance from these prices, but I am not\na soothsayer, and prices have often declined three points when I felt\njust as bullish as I do now. So I will place orders to buy every half\npoint down for three points. These speculators are a crazy lot and\nthere is no knowing what passing breeze might strike them that would\ncause a temporary decline of a few points.”\n\nAmong large capitalists, and especially in the banking community, the\n“phlegmatic” type naturally predominates. Such men have neither the\ntime nor the disposition to watch the ticker closely and they nearly\nalways disclaim any ability to predict the smaller movements of prices.\nThey are entirely ready, nevertheless, to take advantage of these small\nfluctuations when they occur, and having plenty of capital, they can\neasily accomplish this by buying or selling on a scale."
+    },
+    {
+      "title": "How Scale Orders Create Market Reactions",
+      "concept": "Scale Orders and Reactions",
+      "category": "price-action",
+      "tags": [
+        "price-action",
+        "reaction",
+        "pullback",
+        "scale-orders",
+        "bullish",
+        "support",
+        "floating-supply"
+      ],
+      "synopsis": "Impulsive and phlegmatic order flow work against each other: impulsive selling pushes prices down until standing scale buy orders absorb the excess floating supply, producing a temporary 'reaction' (pullback) after which the primary uptrend resumes to new highs.",
+      "signals": [
+        "a temporary unfavorable development lets floor traders build a following on the bear side",
+        "price declines toward a band of standing scale buy orders placed by patient capital",
+        "the decline halts once the surplus floating supply is absorbed by those orders",
+        "the subsequent advance meets less resistance than the reaction did, carrying prices to a new high",
+        "as the advance continues, floating supply from profit-taking scale sales builds up again until another reaction becomes necessary"
+      ],
+      "psychology": "Reflects the tug-of-war between short-term impulsive traders forcing price moves and patient, well-capitalized phlegmatic buyers quietly absorbing supply on declines, which produces the recurring sawtooth pattern of reactions within a sustained trend.",
+      "keywords": {
+        "chart": [
+          "pullback",
+          "reaction rally",
+          "support zone",
+          "floating supply absorption",
+          "higher high"
+        ],
+        "news_sentiment": [
+          "temporary bearish development",
+          "short-term negative catalyst",
+          "profit-taking headlines"
+        ]
+      },
+      "content": "As a matter of fact, the market is usually full of scale orders, and\nthe knowledge of this and of the way in which such orders are handled\nis decidedly helpful in judging the tone and technical position of the\nmarket from day to day.\n\nThe two types of operators above described are always working against\neach other. The buying or selling of the “impulsive” trader tends to\nforce prices up or down, while the scale orders of the “phlegmatic”\nclass tend to oppose any movement.\n\nFor example, let us suppose that banking interests believe conditions\nto be fundamentally sound and that the general trend of the market\nwill be upward for some time to come. Orders are therefore placed by\nvarious persons to buy stocks every point down, or every half, quarter,\nor even eighth point down.\n\nOn the other hand, the active floor traders find that, owing to some\ntemporary unfavorable development, a following can be obtained on the\nbear side. They perceive the presence of scale orders, but they think\nstocks enough will come out on the decline to fill the scale orders and\nleave a balance over.\n\nTo put it another way, the floating supply of stocks has become, at\nthe moment, larger than can comfortably be tossed about from hand to\nhand by the in-and-out class of traders. The market must decline until\na part of this floating supply is absorbed by the scale orders which\nunderlie current prices.\n\nThese conditions produce what is commonly called a “reaction.” Once\nthis surplus floating supply of stocks is absorbed by standing orders,\nthe market is ready to start upward again. If the general trend is\nupward, far less resistance will be encountered on the advance than\nwas met on the reaction; hence prices rise to a new high level. Then\nprofit-taking sales will be met, on limited or scale orders at various\nprices, and as the market advances the floating supply will gradually\nincrease until it again becomes unwieldy and another reaction is\nnecessary."
+    },
+    {
+      "title": "Distribution and Accumulation Phases",
+      "concept": "Accumulation and Distribution",
+      "category": "price-action",
+      "tags": [
+        "distribution",
+        "accumulation",
+        "reversal",
+        "topping",
+        "bottoming",
+        "sideways",
+        "scale-orders"
+      ],
+      "synopsis": "Near market tops, standing scale buy orders are increasingly matched by profit-taking sales, producing a narrow, month-long trading range known as 'distribution'; once scale orders flip from buying to selling on a scale up, the bull market ends and a bear market follows. A similar narrow 'accumulation' range forms near market bottoms before the next advance.",
+      "signals": [
+        "price fluctuates within a comparatively narrow range for a month or more near a prior top or bottom",
+        "scale buying orders are partially or entirely withdrawn and replaced by scale selling orders on the way up",
+        "public selling begins to run greater than public buying, ending the narrow range",
+        "a comparable narrow range forms after a bear market runs its course, before any important advance appears (accumulation)",
+        "close study of continuous quotations/transactions can reveal when major scale orders are withdrawn or reversed"
+      ],
+      "psychology": "Marks the transition point where the dominant scale-order sentiment of large, patient capital flips from net buying to net selling (or vice versa after a decline), signaling exhaustion of the prevailing trend even while price itself stays range-bound.",
+      "keywords": {
+        "chart": [
+          "distribution range",
+          "accumulation range",
+          "topping pattern",
+          "basing pattern",
+          "sideways consolidation",
+          "narrow trading range"
+        ],
+        "news_sentiment": [
+          "market topping concerns",
+          "trend exhaustion",
+          "institutional distribution",
+          "smart money accumulation"
+        ]
+      },
+      "content": "Eventually a level is reached, or some change in conditions appears,\nwhich causes these scale buying orders to be partially or entirely\nwithdrawn, and selling orders to be substituted on a scale up. The bull\nmarket will not go much further after this change takes place. It has\nnow become easier to produce declines than advances. The situation is\nthe reverse of that described above, and a bear market follows.\n\nCommonly there is a considerable period around top prices when scale\nbuying orders are still found on declines, but profit-taking sales are\nalso met on advances, so that the market is kept fluctuating within\ncomparatively narrow limits for a month or more. In fact, it is likely\nto be kept on this level so long as public buying continues greater\nthan public selling. This is sometimes called “distribution.” A similar\nperiod of “accumulation” often occurs after a bear market has run its\ncourse, and before any important advance appears.\n\nA close watch of transactions, or a study of continuous quotations as\npublished in certain newspapers, often enables the experienced trader\nto discover when the most important of these scale orders are withdrawn\nor reversed."
+    },
+    {
+      "title": "Support and Pressure as Signs of Trend Maturity",
+      "concept": "Support and Pressure",
+      "category": "trend-framework",
+      "tags": [
+        "support",
+        "pressure",
+        "bull-market",
+        "bear-market",
+        "trend-end",
+        "scale-orders",
+        "volume"
+      ],
+      "synopsis": "Persistent scale buy orders create 'support' that makes bull markets decline cautiously on lighter volume while rallying on heavier volume; persistent scale sell orders create 'pressure' with the opposite volume pattern in bear markets. The withdrawal of support or the removal of pressure, along with shifting volume patterns, signals that a trend is nearing its end.",
+      "signals": [
+        "in a bull market, declines occur on falling activity while advances draw increased volume (support present)",
+        "toward a bull market's end, declines start occurring on larger transactions while advances become sluggish and meet resistance at higher levels (support withdrawn)",
+        "in a bear market, advances draw only a small following/low activity while declines occur on increasing activity (pressure present)",
+        "the end of a bear market is marked by prices rebounding quickly and sharply from declines as pressure is removed and support reappears"
+      ],
+      "psychology": "Bears grow timid about pressing declines when support is present because stock is scarce on the way down ('losing their stocks'), and bulls struggle to sustain advances against pressure; the author argues this support/pressure is commonly misattributed to manipulators when it is really the aggregate effect of many cautious, phlegmatic individuals' scale orders.",
+      "keywords": {
+        "chart": [
+          "support level",
+          "selling pressure",
+          "volume on decline",
+          "volume on advance",
+          "trend reversal signal",
+          "climax volume"
+        ],
+        "news_sentiment": [
+          "manipulation allegations",
+          "institutional support buying",
+          "distribution selling pressure"
+        ]
+      },
+      "content": "A bull market which is full of scale buying orders encounters\n“support,” so-called, on declines. Bears are timid about driving down\nprices, because they are continually “losing their stocks.” They say\nthat “very little stock comes out on declines”; hence there is a\ncertain appearance of caution in the way the market goes down, and\nthe activity of trade shows, in a broad way, a falling off at lower\nprices. On the advances, however, a following is obtained and activity\nincreases.\n\nToward the end of the bull market a change is noticeable. Prices go\ndown easily and on larger transactions, while advances are sluggish and\nopposition is met at higher levels where profit-taking orders have been\nplaced. The very day when scale buying orders in a stock are withdrawn\ncan oftentimes be distinguished.\n\nIn a bear market, “pressure” appears in place of “support.” The scale\norders are mostly to sell as the market rises. Only a small following\nof purchasers is obtainable on advances, hence the activity of\nbusiness, in a general way, falls off as prices go up. The end of the\nbear market is marked by the reappearance of “support” and the removal\nof “pressure,” so that prices rebound quickly and sharply from declines.\n\nThe common assumption is that this “support” or “pressure” is supplied\nby “manipulators.” But it is quite as likely to result from the scale\noperations of hundreds of different persons, whose mental make-up\nprevents them from buying or selling in the “impulsive” way."
+    }
+  ]
+}

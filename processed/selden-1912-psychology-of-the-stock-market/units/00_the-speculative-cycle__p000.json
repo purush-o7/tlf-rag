@@ -1,0 +1,185 @@
+{
+  "book": "selden-1912-psychology-of-the-stock-market",
+  "chapter": "00_the-speculative-cycle",
+  "passage": 0,
+  "units": [
+    {
+      "title": "Psychology vs. Fundamentals in Market Fluctuations",
+      "concept": null,
+      "category": "psychology",
+      "tags": [
+        "neutral",
+        "psychology",
+        "fundamentals",
+        "minor-fluctuations",
+        "broad-trend",
+        "public-mind"
+      ],
+      "synopsis": "Minor day-to-day price swings are chiefly driven by the shifting mental attitudes of market participants rather than fundamentals, while only the broad, multi-month movements are consistently tied to real financial/earnings conditions.",
+      "signals": [
+        "five-to-ten point swings in active speculative stocks with no accompanying change in dividend or earnings outlook",
+        "broad moves spanning months or years that do coincide with general financial conditions",
+        "intermediate fluctuations that may or may not track underlying fundamentals"
+      ],
+      "psychology": "Short-term price action reflects the varying mental attitudes of whoever is currently interested in the market, independent of whether fundamentals have actually changed.",
+      "keywords": {
+        "chart": [
+          "short-term volatility without news",
+          "broad trend vs. short-term noise",
+          "multi-month trend"
+        ],
+        "news_sentiment": [
+          "no fundamental catalyst",
+          "earnings outlook unchanged",
+          "general financial conditions"
+        ]
+      },
+      "content": "Most experienced professional traders in the stock market will\nreadily admit that the minor fluctuations, amounting to perhaps five\nor ten dollars a share in the active speculative issues, are chiefly\npsychological. They result from varying attitudes of the public mind,\nor, more strictly, from the mental attitudes of those persons who are\ninterested in the market at the time.\n\nSuch fluctuations may be, and often are, based on “fundamental”\nconditions—that is, on real changes in the dividend prospects of\nthe stocks affected or on variations in the earning power of the\ncorporations represented—and again they may not. The broad movements of\nthe market, covering periods of months or even years, are always the\nresult of general financial conditions; but the smaller intermediate\nfluctuations represent changes in the state of the public mind, which\nmay or may not coincide with alterations in basic factors."
+    },
+    {
+      "title": "The Short-Interest Paradox: A Trader Conversation",
+      "concept": "Short Interest Sentiment Paradox",
+      "category": "behavioral-bias",
+      "tags": [
+        "neutral",
+        "short-covering",
+        "crowd-psychology",
+        "contrarian",
+        "sentiment",
+        "self-referential-reasoning"
+      ],
+      "synopsis": "A dialogue between professional traders shows how each infers the market's positioning from his own mental state (long vs. short), leading to an endless, self-referential loop of reasoning about whether shorts have really covered.",
+      "signals": [
+        "traders each assume 'everybody is short' and cover, yet the market fails to rally afterward",
+        "repeated short covering that isn't followed by a sustained advance implies short interest has been replenished, not exhausted",
+        "a majority of in-and-out traders positioned long sets up selling into any weakness; a majority positioned short sets up buying into any strength"
+      ],
+      "psychology": "A trader's read of the market is colored by his own position (long or short); professionals endlessly flip-flop their inference of the crowd's positioning without ever reaching a stable conclusion. Speculative psychology matters both for how it shapes market character and for how it affects an individual trader's own chances of success.",
+      "keywords": {
+        "chart": [
+          "failed rally after short covering",
+          "stalled advance despite covering",
+          "range-bound after squeeze"
+        ],
+        "news_sentiment": [
+          "short interest report",
+          "trader sentiment chatter",
+          "contrarian positioning commentary"
+        ]
+      },
+      "content": "To bring out clearly the degree to which psychology enters into the\nstock market problem from day to day, it is only necessary to reproduce\na conversation between professional traders such as may be heard almost\nany day in New street or in the neighboring cafés.\n\n“Well, what do you know?” says one trader to the other.\n\n“Just covered my Steel,” is the reply. “Too much company. Everybody\nseems to be short.”\n\n“Everybody I’ve seen thinks just as you do. Each one has covered\nbecause he thinks everybody else is short—still the market doesn’t\nrally much. I don’t believe there’s much short interest left, and if\nthat’s the case we shall get another break.”\n\n“Yes, that’s what they all say—and they’ve all sold short again\nbecause they think everybody else has covered. I believe there’s just\nas much short interest now as there was before.”\n\nIt is evident that this series of inversions might be continued\nindefinitely. These alert mental acrobats are doing a succession of\nflip-flops, each one of which leads up logically to the next, without\never arriving at a final stopping-place.\n\nThe main point of their argument is that the state of mind of a man\nshort of the market is radically different from the state of mind of\none who is long. Their whole study, in such a conversation, is the\nmental attitude of those interested in the market. If a majority of the\nvolatile class of in-and-out traders are long, many of them will hasten\nto sell on any sign of weakness and a decline will result. If the\nmajority are short, they will buy on any development of strength and an\nadvance may be expected.\n\nThe psychological aspects of speculation may be considered from\ntwo points of view, equally important. One question is, What effect\ndo varying mental attitudes of the public have upon the course of\nprices? How is the character of the market influenced by psychological\nconditions?\n\nA second consideration is, How does the mental attitude of the\nindividual trader affect his chances of success? To what extent, and\nhow, can he overcome the obstacles placed in his pathway by his own\nhopes and fears, his timidities and his obstinacies?\n\nThese two points of view are so closely involved and intermingled\nthat it is almost impossible to consider either one alone. It will be\nnecessary to take up first the subject of speculative psychology as a\nwhole, and later to attempt to draw conclusions both as to its effects\nupon the market and its influence upon the fortunes of the individual\ntrader."
+    },
+    {
+      "title": "Speculative Cycle, Stage 1: Quiet Accumulation and Sleeping Shorts",
+      "concept": "Speculative Cycle - Accumulation Phase",
+      "category": "trend-framework",
+      "tags": [
+        "bullish",
+        "accumulation",
+        "sleeping-shorts",
+        "low-volume",
+        "early-stage",
+        "stealth-advance"
+      ],
+      "synopsis": "The speculative cycle opens with a dull, low-interest market in which prices creep up almost imperceptibly in two small waves; professional short-sellers cap each advance and the existing 'sleeping' short interest still refuses to cover, while the public remains entirely unmoved.",
+      "signals": [
+        "prices begin rising almost imperceptibly out of dullness with no obvious reason",
+        "small professional short-selling for a turn caps the first advance and pushes prices back to the prior dead level",
+        "a second, slightly higher advance draws in a few shrewd longs but the 'sleeping' short interest (put out at much higher prices) still refuses to cover",
+        "public speculative interest remains minimal throughout"
+      ],
+      "psychology": "Smart/professional money begins accumulating quietly while both the public and existing short-sellers remain complacent or skeptical, not yet recognizing a new bull move is underway.",
+      "keywords": {
+        "chart": [
+          "low-volume basing pattern",
+          "quiet accumulation range",
+          "stealth uptrend",
+          "shallow pullback capping rally"
+        ],
+        "news_sentiment": [
+          "no news catalyst",
+          "low retail interest",
+          "smart money accumulation chatter"
+        ]
+      },
+      "content": "As a convenient starting point it may be well to trace briefly the\nhistory of the typical speculative cycle, which runs its course\nover and over, year after year, with infinite slight variations but\nwith substantial similarity, on every stock exchange and in every\nspeculative market of the world—and presumably will continue to do so\nas long as prices are fixed by the competition of buyers and sellers,\nand as long as human beings seek a profit and fear a loss.[1]\n\nBeginning with a condition of dullness and inactivity, with small\nfluctuations and very slight public interest, prices begin to rise, at\nfirst almost imperceptibly. No special reason appears for the advance,\nand it is generally thought to be merely temporary, due to small\nprofessional operations. There is, of course, some short interest in\nthe market, mostly, at this time, of the character sometimes called\na “sleeping” short interest. An active speculative stock is never\nentirely free from shorts.\n\nAs there is so little public speculation at this period in the cycle,\nthere are but few who are willing to sell out on so small an advance,\nhence prices are not met by any large volume of profit-taking. The\nsmaller professionals take the short side for a turn, with the idea\nthat trifling fluctuations are the best that can be hoped for at the\nmoment and must be taken advantage of if any profits are to be secured.\nThis class of selling brings prices back almost to their former dead\nlevel.\n\nSoon another unostentatious upward movement begins, carrying prices a\ntrifle higher than the first. A few shrewd traders take the long side,\nbut the public is still unmoved and the sleeping short interest—most of\nit originally put out at much higher figures—still refuses to waken."
+    },
+    {
+      "title": "Speculative Cycle, Stage 2: Short-Covering Panic and the Public Buying Wave",
+      "concept": "Speculative Cycle - Markup and Short Squeeze",
+      "category": "trend-framework",
+      "tags": [
+        "bullish",
+        "breakout",
+        "short-squeeze",
+        "public-buying",
+        "fomo",
+        "greed",
+        "acceleration"
+      ],
+      "synopsis": "As the advance sharpens, shallow or absent reactions force even stubborn bears to cover in a panic, and the public, convinced the market is 'too strong to react much,' piles in and buys at any price, driving a further leg to new highs.",
+      "signals": [
+        "reactions become minimal; when a real reaction does come the market looks 'too weak to buy' yet resumes with a sudden leap that strands would-be buyers",
+        "stubborn bears become alarmed and cover in large volume as the market 'boils'",
+        "public concludes the market is 'too strong to react much' and decides to 'buy ’em anywhere'",
+        "resulting buying wave carries prices to new highs with purchasers congratulating themselves on quick, easy profits"
+      ],
+      "psychology": "Fear among remaining short-sellers turns into forced panic covering as their nerve gives out under continual pressure; the public simultaneously shifts from caution to FOMO-driven buying, a hallmark of the euphoric stage of an advance.",
+      "keywords": {
+        "chart": [
+          "shallow pullbacks in an uptrend",
+          "acceleration/breakout move",
+          "short squeeze",
+          "gap up",
+          "parabolic move",
+          "new highs on rising volume"
+        ],
+        "news_sentiment": [
+          "bullish momentum headlines",
+          "retail FOMO buying",
+          "short squeeze coverage",
+          "record highs reporting"
+        ]
+      },
+      "content": "Gradually prices harden further and finally advance somewhat sharply.\nA few of the more timid shorts cover, perhaps to save a part of their\nprofits or to prevent their trades from running into a loss. The fact\nthat a bull turn is coming now penetrates through another layer of\nintellectual density and another wave of traders take the long side.\nThe public notes the advance and begins to think some further upturn\nis possible, but that there will be plenty of opportunities to buy on\nsubstantial reactions.\n\nStrangely enough, these reactions, except of the most trifling\ncharacter, do not appear. Waiting buyers do not get a satisfactory\nchance to take hold. Prices begin to move up faster. There is a halt\nfrom time to time, but when a real reaction finally comes the market\nlooks “too weak to buy,” and when it starts up again it often does so\nwith a sudden leap that leaves would-be purchasers far in the rear.\n\nAt length the more stubborn bears become alarmed and begin to cover\nin large volume. The market “boils,” and to the short who is watching\nthe tape, seems likely to shoot through the ceiling at almost any\nmoment. However firm may be his bearish convictions, his nervous system\neventually gives out under this continual pounding, and he covers\neverything “at the market” with a sigh of relief that his losses are no\ngreater.\n\nAbout this time the outside public begins to reach the conclusion that\nthe market is “too strong to react much,” and that the only thing to\ndo is to “buy ’em anywhere.” From this source comes another wave of\nbuying, which soon carries prices to new high levels, and purchasers\ncongratulate themselves on their quick and easy profits."
+    },
+    {
+      "title": "Speculative Cycle, Stage 3: Distribution by Large Holders at the Top",
+      "concept": "Speculative Cycle - Distribution and Topping",
+      "category": "trend-framework",
+      "tags": [
+        "bearish",
+        "distribution",
+        "topping",
+        "investor-vs-speculator",
+        "divergence",
+        "choppy-price-action"
+      ],
+      "synopsis": "Near the top, individual stocks begin behaving erratically (some surging, some quietly slipping, some churning sideways) as real investors sell out at their target yields and the largest holders distribute into strong demand, all while the public remains complacently bullish; new stock issuance also expands to meet demand.",
+      "signals": [
+        "confused, divergent price action across stocks — one leaping, another slipping back unobtrusively, another churning in place",
+        "a sudden sharp downward lurch dismissed as a 'healthy reaction,' followed by recovery, with bears still regarded with contempt",
+        "the general average of prices rising only very slowly despite apparent strength, as the market absorbs large-holder selling",
+        "real investors selling as their target yield/price is reached, adding a 'permanent load' of supply that won't be repurchased soon",
+        "increased creation of new issues to supply ongoing demand"
+      ],
+      "psychology": "The market is fundamentally a contest between investors (who sell once their desired yield/price is reached) and speculators (who only care about further price movement); the largest, best-informed holders quietly distribute into strength while the public, flush with confidence, dismisses bears and keeps buying, unaware supply is being unloaded onto it.",
+      "keywords": {
+        "chart": [
+          "divergence between individual stocks and the broader index near highs",
+          "narrowing breadth",
+          "distribution top pattern",
+          "choppy price action after extended advance",
+          "rising new-issue/IPO supply"
+        ],
+        "news_sentiment": [
+          "new stock issuance / IPO wave",
+          "investor profit-taking commentary",
+          "market topping chatter",
+          "'healthy correction' narrative"
+        ]
+      },
+      "content": "For every buyer there must be a seller—or, more accurately, for every\none hundred shares bought one hundred shares must be sold, as the\nactual number of _persons_ buying at this stage is likely to be much\ngreater than the number of _persons_ selling. Early in the advance the\nsupply of stocks is small and comes from scattered sources, but as\nprices rise, more and more holders become satisfied with their profits\nand willing to sell. The bears, also, begin to fight the advance by\nselling short on every quick rise. A stubborn professional bear will\noften be forced to cover again and again, with a small loss each time,\nbefore he finally locates the top and secures a liberal profit on the\nensuing decline.\n\nThose selling at this stage are not, as a rule, the largest holders.\nThe largest holders are usually those whose judgment is sound enough,\nor whose connections are good enough, so that they have made a good\ndeal of money; and neither a sound judgment nor the best advisers are\nlikely to favor selling so early in the advance, when much larger\nprofits can be secured by simply holding on.\n\nThe height to which prices can now be carried depends on the underlying\nconditions. If money is easy and general business prosperous a\nprolonged bull movement may result, while strained banking resources\nor depressed trade will set a definite limit to the possible advance.\nIf conditions are bearish, the driving of the biggest shorts to cover\nwill practically end the rise; but in a genuine bull market the advance\nwill continue until checked by sales of stocks held for investment,\nwhich come upon the market only when prices are believed to be unduly\nhigh.\n\nIn a sense, the market is always a contest between investors and\nspeculators. The real investor, looking chiefly to interest return,\nbut by no means unwilling to make a profit by buying low and selling\nhigh, is ready, perhaps, to buy his favorite stock at a price which\nwill yield him six per cent. on his investment, or to sell at a price\nyielding only four per cent. The speculator cares nothing about\ninterest return. He wants to buy before prices go up and to sell short\nbefore they go down. He would as soon buy at the top of a big rise at\nany other time, provided prices are going still higher.\n\nAs the market advances, therefore, one investor after another sees\nhis limit reached and his stock sold. Thus the volume of stocks to\nbe carried or tossed from hand to hand by bullish speculators is\nconstantly rolling up like a snowball. On the ordinary intermediate\nfluctuations, covering five to twenty dollars a share, these sales by\ninvestors are small compared with the speculative business. In one\nhundred shares of a stock selling at 150, the investor has $15,000; but\nwith this sum the speculator can easily carry ten times that number of\nshares.\n\nThe reason why sales by investors are so effective is not because of\nthe actual amount of stock thrown on the market, but because this stock\nis a permanent load, which will not be got rid of again until prices\nhave suffered a severe decline. What the speculator sells he or some\nother trader may buy back tomorrow.\n\nThe time comes when everybody seems to be buying. Prices become\nconfused. One stock leaps upward in a way to strike terror to the heart\nof the last surviving short. Another appears almost equally strong, but\nslips back unobtrusively when nobody is looking, like the frog jumping\nout of the well in the arithmetic of our boyhood. Still another churns\nviolently in one place, like a side-wheeler stuck on a sand-bar.\n\nThen the market gives a sudden lurch downward, as though in danger\nof spilling out its unwieldy contents. This is hailed as a “healthy\nreaction,” though it is a mystery whom it can be healthy for, unless it\nis the shorts. Prices recover again, with everybody happy except a few\ndisgruntled bears, who are rightly regarded with contemptuous amusement.\n\nCuriously, however, there seems to be stock enough for all comers, and\nthe few cranks who have time to bother with such things notice that\nthe general average of prices is now rising very slowly, if at all. The\nlargest speculative holders of stocks, finding a market big enough to\nabsorb their sales, are letting go. And there are always stocks enough\nto go around. Our big capitalists are seldom entirely out of stocks.\nThey merely have more stocks when prices are low and fewer when prices\nare high. Moreover, long before there is any danger of the supply\nrunning out, plenty of new issues are created."
+    }
+  ]
+}

@@ -1,0 +1,122 @@
+{
+  "book": "hamilton-1922-stock-market-barometer",
+  "chapter": "14_chapter-xv",
+  "passage": 1,
+  "units": [
+    {
+      "title": "Speculation Is a Discipline, Not a Gamble",
+      "concept": "Trading as a Serious Business",
+      "category": "psychology",
+      "tags": [
+        "neutral",
+        "discipline",
+        "risk",
+        "behavioral",
+        "long-term",
+        "general-market"
+      ],
+      "synopsis": "Hamilton argues Wall Street speculation is not a game of chance but a demanding business requiring capital, courage, judgment, caution, and diligent study; those who refuse to prepare like a professional are effectively gambling against better-informed players.",
+      "signals": [],
+      "psychology": "Untrained speculators treat the market as a game of luck rather than a skill-based contest, so they lose to prepared, informed participants — much as an unprepared bridge player loses to experts.",
+      "keywords": {
+        "chart": [],
+        "news_sentiment": [
+          "speculation discipline",
+          "trading psychology",
+          "market as business not gambling"
+        ]
+      },
+      "content": "It is not true to say that the outside speculator always loses money in Wall Street if he continues speculating long enough, as the present writer (who does not trade on margin himself) can testify from numerous instances to the contrary. But the man who means to hold his own in an encounter requiring capital, courage, judgment, caution, and arduously acquired information from study must devote the same attention to that business that he would to any other business. So far as Wall Street is concerned, the simile of a game of chance is always a bad and misleading one. But it may be said that to those who will not or cannot comply with the conditions of the game when playing against expert exponents of it, trading in Wall Street is a sheer gamble, with a deadly percentage in favor of the dealer (who does not need to be dishonest) and against such a player. No one would play auction bridge against scientific players without learning how to bid and how to draw correct inferences in the play. He would refrain, if only out of mercy for his prospective partner. But the man who will not risk his own and his partner's money in that way will not hesitate to speculate in Wall Street. Is it surprising that he loses his money?"
+    },
+    {
+      "title": "Who Makes the Market? The Investing Public, Not Manipulators",
+      "concept": "Wisdom of the Aggregate Market (Anti-Manipulation Thesis)",
+      "category": "trend-framework",
+      "tags": [
+        "neutral",
+        "manipulation",
+        "public-sentiment",
+        "bull-market",
+        "distribution",
+        "long-term"
+      ],
+      "synopsis": "Hamilton contends that no manipulator, bank, or operator can create or sustain a bull or bear market against the combined judgment of the whole saving and investing public; manipulation can at most nudge an already-existing trend.",
+      "signals": [
+        "Attempts at manipulation for distribution that are abandoned once the general market trend turns unfavorable",
+        "Manipulators only succeeding in stimulating activity in individual stocks already rising 'on their merits' with public sentiment behind them"
+      ],
+      "psychology": "The market's direction is the crystallized verdict of the entire investing public's collective judgment about business conditions; individual operators, banks, or manipulators are too small relative to this aggregate to override it.",
+      "keywords": {
+        "chart": [
+          "broad market trend vs individual stock manipulation",
+          "aggregate volume trend"
+        ],
+        "news_sentiment": [
+          "stock manipulation",
+          "who moves the market",
+          "public investor sentiment",
+          "bull market origin",
+          "market manipulation limits"
+        ]
+      },
+      "content": "This seems an appropriate place to answer a question which may be said to go to the root of the matter. \"Who makes the market?\" The manipulators? The great banking houses of issue with new securities to float? The professional traders on the floor of the Stock Exchange? The large individual \"operators\" who talk to newspaper reporters of their profits and tell Congressional committees how they made them, but never say a word about their losses? Certainly not. The market is made by the saving, investing public of the whole United States, first, last and all the time. There is no possible financial combination which can manipulate a bull market, by propaganda or in any other way, when the combined intelligence of the investing public sees that it is time to curtail their commitments in view of a coming decline in prices, earnings and the volume of trade. The most an expert manipulator can do is to stimulate activity in a particular stock, or a small group in a market which is already rising on its merits, with the approval of public sentiment. We hear about the successful manipulation of the market, in United States Steel or Amalgamated Copper, by the late James R. Keene in 1901 and 1902; but we hear nothing of almost innumerable attempts to manipulate for distribution abandoned because the general trend of the market made the operation profitless and dangerous. The great private financing houses are normally sellers of securities because it is their business to manufacture them, in the promotion of new enterprises, and the direction of the great reservoir of public capital into such channels. Individual Wall Street capitalists buy for private investment, and I could tell, from the wills filed for probate, of the unbelievable minor errors of judgment of this kind made by men so well informed as the late J. Pierpont Morgan or the late E. H. Harriman, to name only two of many."
+    },
+    {
+      "title": "The Market as a Discounting Mechanism of Business Knowledge",
+      "concept": "Discounting Mechanism",
+      "category": "trend-framework",
+      "tags": [
+        "neutral",
+        "discounting",
+        "forward-looking",
+        "earnings",
+        "anticipation",
+        "general-market"
+      ],
+      "synopsis": "The stock market crystallizes everything the business community knows about its own prospects; businessmen buy securities ahead of realized profits because they know today's private knowledge will soon become public and get priced in.",
+      "signals": [
+        "Prices moving ahead of officially reported earnings or business improvement",
+        "Buying on margin in anticipation of profits not yet realized"
+      ],
+      "psychology": "Genuine 'sentiment' here is not sentimentality but a perceptive, forward-looking judgment (from Latin sentire, to perceive/feel/think) that drives businessmen to act on information before it becomes common knowledge and is discounted in price.",
+      "keywords": {
+        "chart": [
+          "price anticipating earnings",
+          "market discounting future news"
+        ],
+        "news_sentiment": [
+          "market discounts future",
+          "stock market anticipates business conditions",
+          "forward-looking price action",
+          "sentiment vs sentimentality"
+        ]
+      },
+      "content": "It has been said before that the stock market represents, in a crystallized form, the aggregate of all America knows about its own business, and, incidentally, about the business of its neighbors. When a man finds his jobbing trade or his factory showing a surplus he tends to invest that surplus in easily negotiable securities. If this improvement is general it is all reflected and anticipated in the market, for he can buy in July and carry on ample margin what he knows he can pay for outright when he divides profits at the end of the year. He does not wait till the end of the year, because he realizes that the knowledge he possesses in July will by that time have become common property, and will have been discounted in the price. He buys ahead just as he buys the raw materials for his factory ahead, at a time when the securities or the raw materials look cheap. It is important to note that this is, in the very best sense, sentiment, which comes from the Latin verb sentire — \"to perceive by the senses and the mind, to feel, to think.\" This is anything but sentimentalism, which is not encouraged in Wall Street."
+    },
+    {
+      "title": "Sentiment as a Collective, Not Individual, Force Behind Market Movements",
+      "concept": "Collective Sentiment",
+      "category": "psychology",
+      "tags": [
+        "neutral",
+        "sentiment",
+        "crowd-behavior",
+        "long-term",
+        "national-mood",
+        "general-market"
+      ],
+      "synopsis": "Hamilton distinguishes true sentiment — a noble, historically-rooted collective perception — from trivial sentimentality, and argues a great price movement arises from this larger collective force rather than from any single individual's choice or leadership.",
+      "signals": [],
+      "psychology": "A great price movement is not the product of one enlightened individual or leader, but of a broad collective sentiment akin to the historic forces that drove exploration and national sacrifice — the crowd's perception outweighs any single participant's wisdom.",
+      "keywords": {
+        "chart": [],
+        "news_sentiment": [
+          "collective market sentiment",
+          "crowd psychology in markets",
+          "national sentiment and price movements"
+        ]
+      },
+      "content": "Wall Street knows what sentiment is. It is a thing of high emprise, of adventure, of noble effort to a worthy end. It carried Boone across the Appalachians, and the Argonauts of 1849 through the passes of the Rocky Mountains. It is something we inherit from our forefathers of Shakespeare's time. It is what they brought with them when they put out upon the trackless sea, defying the galleons of Spain, and named a plantation on an unknown continent after their Virgin Queen. Virginia is still here but, as Austin Dobson sings, and Admiral Dewey might have asked, where are the galleons of Spain? This sentiment is a life-giving principle in national growth, not to be confused with sentimental statutes for \"an official state flower,\" with \"smile weeks\" and slop-over \"mothers' days.\" In the English-speaking race it is a perception which greatly survives for great occasions. It was sentiment which first gave a kingly funeral, and a memorial stone in Westminster Abbey, to the Unknown Soldier who had saved the race. It was sentiment which made all London still its voice and hold its breath, one year, to the minute, after the declaration of the armistice. I spent those exalted two minutes at the Mansion House Corner, in the City of London, in November, 1919. It was a moving sight, indeed, when it could bring tears to the eyes of the hardened newspaper reporter.\n\nA great price movement is not the ordained outcome of enlightened individual choice, or even of individual leadership. It is a thing far greater and more impressive, at least to one who has learned, from personal contact, in Wall Street and out,\n\n\"How very weak the very wise,\nHow very small the very great are.\""
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "book": "mackay-1841-extraordinary-popular-delusions",
+  "chapter": "45_relics",
+  "passage": 21,
+  "units": [
+    {
+      "title": "Exhaustion of the Crusading Mania",
+      "concept": null,
+      "category": "behavioral-bias",
+      "tags": [
+        "mania-exhaustion",
+        "crowd-psychology",
+        "fading-enthusiasm",
+        "capitulation",
+        "sunk-cost",
+        "historical-analogy"
+      ],
+      "synopsis": "Mackay describes how the collective religious fervor for Crusading gradually burned itself out despite repeated attempts by leaders to rekindle it, and reflects that the enormous cost of the mania was wildly disproportionate to its meager, ambiguous gains.",
+      "signals": [
+        "waning response despite repeated calls to action from authority figures",
+        "each attempt to revive the original enthusiasm is weaker than the last",
+        "long gaps between renewed attempts, each more feeble",
+        "cumulative cost/losses vastly exceed the tangible outcome achieved",
+        "a single dramatic loss (fall of the last stronghold) marks the effective end even if formal calls to continue persist"
+      ],
+      "psychology": "Collective zeal has a finite lifespan: once the 'spark' driving a mass movement is spent, further appeals to reignite it yield diminishing, weaker responses rather than a clean end — the crowd loses conviction gradually, not all at once.",
+      "keywords": {
+        "chart": [
+          "exhaustion move",
+          "waning momentum",
+          "failed rally attempts",
+          "diminishing volume on rallies"
+        ],
+        "news_sentiment": [
+          "mania fatigue",
+          "declining public enthusiasm",
+          "calls to action ignored",
+          "diminishing returns on hype cycle"
+        ]
+      },
+      "content": "This intelligence spread alarm and sorrow among the clergy of Europe, who\nendeavoured to rouse once more the energy and enthusiasm of the nations in\nthe cause of the Holy Land. But the popular mania had run its career; the\nspark of zeal had burned its appointed time, and was never again to be\nre-illumined. Here and there a solitary knight announced his determination\nto take up arms, and now and then a king gave cold encouragement to the\nscheme; but it dropped almost as soon as spoken of, to be renewed again,\nstill more feebly, at some longer interval.\n\nNow what was the grand result of all these struggles? Europe expended\nmillions of her treasures, and the blood of two millions of her children;\nand a handful of quarrelsome knights retained possession of Palestine for\nabout one hundred years! Even had Christendom retained it to this day, the\nadvantage, if confined to that, would have been too dearly purchased."
+    },
+    {
+      "title": "Origins of the Witch Mania: Epidemic Fear and Scapegoating",
+      "concept": null,
+      "category": "behavioral-bias",
+      "tags": [
+        "fear",
+        "scapegoating",
+        "mass-delusion",
+        "contagion",
+        "panic",
+        "superstition",
+        "crowd-psychology"
+      ],
+      "synopsis": "Mackay traces how a benign belief in spirits curdled, over two and a half centuries across multiple nations, into an epidemic terror in which any unexplained misfortune was blamed on a supposed witch, illustrating how fear-driven crowds seize on a single scapegoat rather than accept randomness.",
+      "signals": [
+        "unexplained misfortune (storms, disease, death) is attributed to a single identifiable cause rather than chance",
+        "a belief or accusation becomes 'upon everybody's tongue' simultaneously across a wide population/region",
+        "institutions (tribunals/courts) become consumed with prosecuting the scapegoated cause, crowding out other business",
+        "the delusion persists and recurs across many countries independently, suggesting a self-reinforcing epidemic rather than an isolated event",
+        "victims are disproportionately the vulnerable or marginal (the wretched, the insane, the isolated)"
+      ],
+      "psychology": "Epidemic terror leads people to attribute random misfortune to a malicious, identifiable agent rather than to chance, because assigning blame is psychologically more bearable than accepting uncontrollable uncertainty; once such a belief seizes a population it spreads and self-reinforces across regions and institutions like a contagion.",
+      "keywords": {
+        "chart": [
+          "panic selling",
+          "capitulation bottom",
+          "blame-driven selloff",
+          "irrational drawdown"
+        ],
+        "news_sentiment": [
+          "mass panic",
+          "scapegoating narrative",
+          "irrational fear driving sentiment",
+          "contagion of fear across markets",
+          "moral panic"
+        ]
+      },
+      "content": "The belief that disembodied spirits may be permitted to revisit this world\nhas its foundation upon that sublime hope of immortality which is at once\nthe chief solace and greatest triumph of our reason. Even if revelation\ndid not teach us, we feel that we have that within us which shall never\ndie; and all our experience of this life but makes us cling the more\nfondly to that one repaying hope. But in the early days of \"little\nknowledge\" this grand belief became the source of a whole train of\nsuperstitions, which, in their turn, became the fount from whence flowed a\ndeluge of blood and horror. Europe, for a period of two centuries and a\nhalf, brooded upon the idea, not only that parted spirits walked the earth\nto meddle in the affairs of men, but that men had power to summon evil\nspirits to their aid to work woe upon their fellows. An epidemic terror\nseized upon the nations; no man thought himself secure, either in his\nperson or possessions, from the machinations of the devil and his agents.\nEvery calamity that befell him he attributed to a witch. If a storm arose\nand blew down his barn, it was witchcraft; if his cattle died of a\nmurrain--if disease fastened upon his limbs, or death entered suddenly and\nsnatched a beloved face from his hearth--they were not visitations of\nProvidence, but the works of some neighbouring hag, whose wretchedness or\ninsanity caused the ignorant to raise their finger and point at her as a\nwitch. The word was upon every body's tongue. France, Italy, Germany,\nEngland, Scotland, and the far north successively ran mad upon this\nsubject, and for a long series of years furnished their tribunals with so\nmany trials for witchcraft, that other crimes were seldom or never spoken\nof. Thousands upon thousands of unhappy persons fell victims to this cruel\nand absurd delusion. In many cities of Germany, as will be shewn more\nfully in its due place hereafter, the average number of executions for\nthis pretended crime was six hundred annually, or two every day, if we\nleave out the Sundays, when it is to be supposed that even this madness\nrefrained from its work."
+    }
+  ]
+}

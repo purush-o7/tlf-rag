@@ -1,0 +1,202 @@
+{
+  "book": "wyckoff-1910-studies-in-tape-reading",
+  "chapter": "01_iooo",
+  "passage": 1,
+  "units": [
+    {
+      "title": "The Line of Least Resistance",
+      "concept": "Line of Least Resistance",
+      "category": "price-action",
+      "tags": [
+        "neutral",
+        "supply-demand",
+        "breakout",
+        "resistance",
+        "tape-reading",
+        "equities"
+      ],
+      "synopsis": "Wyckoff uses the analogy of a stream overcoming a dam to explain that stock prices follow the line of least resistance: a price level holds only as long as supply (or demand) absorbed there is sufficient, and once absorption is exhausted the price moves through in whichever direction offers less resistance.",
+      "signals": [
+        "Repeated large orders thrown into the market at a price level without breaking it (supply being absorbed)",
+        "Progressively larger blocks required to check an advance (10,000, then 20,000, then 30,000 shares)",
+        "Whether bids/offers at a level are just barely sufficient or insufficient to absorb selling/buying pressure",
+        "A volume climax at a specific price band (e.g. large shares sold checking a rise from one price to the next) signaling a temporary halt"
+      ],
+      "psychology": "The market is a continuous contest between supply and demand at each price point; whichever side has marginally greater force at that moment determines whether price breaks through or recedes, regardless of whether the pressure is organic or manipulative in origin.",
+      "keywords": {
+        "chart": [
+          "volume spike at resistance",
+          "absorption",
+          "supply overcoming demand",
+          "price stalling at level",
+          "large block trades",
+          "tape volume printout"
+        ],
+        "news_sentiment": [
+          "institutional accumulation",
+          "large block trades",
+          "resistance level held",
+          "breakout volume",
+          "order flow imbalance"
+        ]
+      },
+      "content": "Walk into the hilly country and you will probably find a small rivulet running quietly on its way. The stream is so tiny that you can place your hand in its course and the water will back up. In five minutes, however, it overcomes this resistance by going over or around your hand. You fetch a shovel, pile dirt in its path, pack it down hard and say, \"There, I've dammed you.\" But you haven't at all, for the next day you find your pile of dirt washed away. You bring cartloads of dirt and build a substantial dam, and the flow is finally held in check.\n\nIt is the same with an individual stock or the market. Prices follow the line of least resistance. If Reading is going up someone may throw 10,000 shares in its path without perceptible effect. Another lot of 20,000 shares follows; the stock halts, but finally overcomes the obstacle. The seller gives another order — this time 30,000 shares more are thrown on the market. If there are 30,100 shares wanted at that level, the stock will break through and go higher; if only 29,900 shares are needed to fill all bids, the price will recede because demand has been overcome by supply.\n\nIt looks as though something like this happened in Reading on the occasion referred to. Whether or not manipulative orders predominated does not change the aspect of the case. In the final shuffling the weight was on the down side.\n\n[FIGURE — \"Volume Study in Union Pacific, Showing 39,300 Shares Sold from 149⅞ to 150, Checking the Rise\": a tape printout table listing successive trade sizes (ranging from 100 to over 10,000 shares) and prices (mostly clustered between 146¾ and 150) across a trading day from before 11 A.M. through 2 P.M., illustrating heavy volume absorption checking an advance at the 149⅞–150 level.]"
+    },
+    {
+      "title": "Breaking Through Resistance and the Value of a Live Tape",
+      "concept": "Breakout Confirmation",
+      "category": "price-action",
+      "tags": [
+        "bullish",
+        "breakout",
+        "new-territory",
+        "volume",
+        "tape-reading",
+        "equities"
+      ],
+      "synopsis": "When a stock breaks through a resistance level it enters new territory and the Tape Reader should go with the move, especially if it pulls the broader market along; a live, fast-printing tape is essential because the relative activity of the market on advances versus reactions reveals its underlying technical condition.",
+      "signals": [
+        "A stock decisively breaks through a prior resistance/dam level into new price territory",
+        "Other leading stocks or the broader market move along with the breaking stock",
+        "Heavy, fast tape activity during a decline (suggests liquidation)",
+        "A subsequent rally on the tape that moves sluggishly with only small lots appearing (confirms weak hands were unloading)",
+        "In a bull market, ticker choked with volume on advances but volume/impressions shrinking sharply on reactions"
+      ],
+      "psychology": "No single group — public, floor traders, or manipulators — is exempt from how the tape treats their orders; once genuine resistance is overcome it is unlikely to reappear immediately behind it (\"dams are not usually built one behind the other\"), so a breakout signals a real shift in the balance of power that is worth following.",
+      "keywords": {
+        "chart": [
+          "breakout to new highs",
+          "resistance breached",
+          "sector-wide follow-through",
+          "volume climax on decline",
+          "sluggish low-volume rally",
+          "volume drying up on pullback"
+        ],
+        "news_sentiment": [
+          "breakout confirmation",
+          "sector rotation follow-through",
+          "liquidation selling",
+          "weak rally volume",
+          "bull market volume trend"
+        ]
+      },
+      "content": "The public and the floor traders do not stand aside while the manipulator is at work, nor is the reverse true. Everybody's stock looks alike on the tape. The ticker plays no favorites.\n\nWhen a stream breaks through a dam it goes into new territory. Likewise the breaking through of a stock is significant, for it means that the resistance has been overcome. The stronger the resistance the less likelihood of finding further obstacles in the immediate vicinity — dams are not usually built one behind the other. So when we find a stock emerging into a new field it is best to go with it, especially if, in breaking through it, it carries the rest of the market along.\n\nWhile much can be learned from the reports printed in the dailies mentioned above, the tape itself is the only real instruction book. A live tape is to be preferred, for the element of speed with which the ticker prints is no small factor. The comparative activity of the market on bulges and breaks is a guide to the technical condition of the market. For instance, during a decline, if the ticker is very active and the volume of sales large, voluntary or compulsory liquidation is indicated. This is emphasized if, on the subsequent rally, the tape moves sluggishly and only small lots appear. In an active bull market the ticker appears to be choked with the volume of sales poured through it on the advances, but on reactions the quantities and the number of impressions decrease until, like the ocean at ebb tide, the market is almost lifeless."
+    },
+    {
+      "title": "Price Jumps Between Sales as a Volume/Pressure Indicator",
+      "concept": "Tape Jumps (Thin Quote Gaps)",
+      "category": "volume",
+      "tags": [
+        "neutral",
+        "gap",
+        "jumps",
+        "support",
+        "resistance",
+        "tape-reading",
+        "equities"
+      ],
+      "synopsis": "Gaps between successive sale prices on the tape — where very little stock trades at intervening fractions before jumping to a higher (or lower) price — reveal urgency: buyers unwilling to wait and reaching higher show absence of selling pressure and eager demand, while the same pattern on the downside shows lack of support.",
+      "signals": [
+        "Thin or absent volume at an intervening price fraction (e.g. only 100 shares at one level, none at the next)",
+        "A price jump of a full fraction or more between consecutive prints",
+        "Buyers appearing to 'reach' for stock rather than wait patiently at a level",
+        "The identical pattern in reverse (thin volume, price jumping down) indicating lack of support"
+      ],
+      "psychology": "Impatient buyers who cannot secure stock at a lower offer are forced to bid it up rather than wait, revealing genuine urgency and scarcity of supply; the mirror pattern on the sell side reveals urgency to unload and scarcity of bids.",
+      "keywords": {
+        "chart": [
+          "price gap on low volume",
+          "thin order book level",
+          "tape print gap",
+          "sparse liquidity at price level",
+          "aggressive buying through offers"
+        ],
+        "news_sentiment": [
+          "order book imbalance",
+          "liquidity gap",
+          "aggressive buy-side demand",
+          "thin support level"
+        ]
+      },
+      "content": "Another indication of the power of a movement is found in the differences between sales of active stocks, for example :\n\n1000 . 180 . ⅛ • 500 • ⅜ • 1000 . ½\n\nThis shows that there was only 100 shares for sale at 180⅛, none at all at 180¼, and only 500 at 180⅜. The jump from ⅜ to ½ emphasizes both the absence of pressure and persistency on the part of the buyers. They are not content to wait patiently until they can secure the stock at 180¼ ; they reach for it, and, finding themselves clutching the air, are obliged to reach higher. The same thing on the opposite side shows lack of support.\n\nEach indication is to be judged not so much by rule as according to the conditions surrounding it. The tape furnishes a continuous series of motion pictures, with their respective explanations written between the printings. These are in a language which is foreign to all but Tape Readers, but anyone can learn a foreign language."
+    },
+    {
+      "title": "The Three Phases of a Manipulative Operation",
+      "concept": "Wyckoff Accumulation and Distribution Cycle",
+      "category": "trend-framework",
+      "tags": [
+        "accumulation",
+        "distribution",
+        "markup",
+        "markdown",
+        "manipulation",
+        "volume",
+        "equities"
+      ],
+      "synopsis": "A complete long-side manipulative campaign has three parts — accumulation, mark-up, and distribution (reversed for a short campaign) — and because a manipulator must move large blocks and thus 'show his hand' in volume, the Tape Reader can detect accumulation, wait for the mark-up phase to begin before buying, and ride the move until signs of distribution appear.",
+      "signals": [
+        "Large, distinctive blocks of stock appearing repeatedly on the tape in a characteristic pattern (accumulation footprint)",
+        "The transition point where marking-up of price begins after a detected accumulation phase",
+        "Signs of a halt or distribution appearing after a sustained mark-up move",
+        "Use of a figure chart to track a manipulative campaign over an extended period"
+      ],
+      "psychology": "The manipulator, working with large capital, prefers to let others carry the stock and pay the interest cost during accumulation before committing his own funds; the Tape Reader exploits this by waiting for confirmation (the start of mark-up) rather than trying to buy at the very bottom, avoiding tying up capital and interest costs during an uncertain, possibly lengthy accumulation period.",
+      "keywords": {
+        "chart": [
+          "accumulation base",
+          "markup phase breakout",
+          "distribution top",
+          "wyckoff accumulation schematic",
+          "figure point chart",
+          "large block prints"
+        ],
+        "news_sentiment": [
+          "institutional accumulation phase",
+          "smart money buying",
+          "distribution top forming",
+          "insider selling into strength"
+        ]
+      },
+      "content": "These volumes which we have been discussing are least liable to mislead when manipulation prevails, for the manipulator is obliged to deal in large blocks of stock, and must continually show his hand. A complete manipulative operation on the long side consists of three parts: Accumulation, marking up, and distribution. In the case of a short operation the distribution comes first, then the mark down and the accumulation. No one of these three sections is complete without the other two. (For full details see my series on Manipulations in Vols, i and 2 of The Ticker.)\n\nThe manipulator must work with a large block of stock or the deal will not be worth his time, the risk and expenses. The Tape Reader must, therefore, be on the lookout for extensive operations on either side of the market. Accumulation will show itself in the quantities and in the way they appear on the tape. Having detected the accumulation, the Tape Reader has only to watch its progress, holding himself in readiness to take on some of the issue the moment the marking-up period begins. He does not buy it at once, because it may take weeks or months for the manipulator to complete his line; also, there might be opportunities to buy cheaper. Holding off until the psychological moment forces someone else to carry the stock for him — to pay his interest, so to speak. Furthermore, his capital is left free in the meantime.\n\nWhen the marking up begins he gets in at the commencement of the move, and goes along with it till there are signs of a halt or distribution. Having passed through the first two periods, he is in a position to fully benefit by the third stage of the operation. In this sort of work a figure chart, which I described in Vol i of The Ticker, will help him, especially if the manipulative operation is continued over a considerable period — it will give him a bird's-eye view of the deal, enabling him to drop or resume the thread at any stage."
+    },
+    {
+      "title": "Judging Technical Strength via Relative Reaction and Floating Supply",
+      "concept": "Floating Supply / Relative Strength Analysis",
+      "category": "price-action",
+      "tags": [
+        "bearish",
+        "technical-strength",
+        "floating-supply",
+        "relative-strength",
+        "capitulation",
+        "leaders",
+        "equities"
+      ],
+      "synopsis": "When a leading stock (Reading) broke sharply lower on February 27th, other leaders (Union Pacific, Southern Pacific, Steel) declined only fractionally, proving they were technically strong because their floating supply was not held by weak, margin-thin traders; comparing each stock's break as a percentage of its prior advance (like a mining diamond-drill core) reveals which issues are vulnerable because they are held by public speculators who bought heavily into the boom.",
+      "signals": [
+        "A leading, highly active stock breaks sharply while other leaders barely react — evidence the latter are held by strong hands",
+        "Comparing the size of a break to the size of the prior advance, stock by stock, to gauge how 'loaded' the public is in each name",
+        "A high break-to-advance percentage indicating heavy public participation and vulnerability to further decline",
+        "A low break-to-advance percentage indicating the stock is carried by strong, patient holders"
+      ],
+      "psychology": "Traders who buy heavily into booms and bulges on thin margins, with little capital, nerve, or experience, are the most vulnerable holders; their stocks suffer the sharpest declines whenever the market is jarred, whereas issues held by stronger, better-capitalized hands show comparative resistance to the same shock.",
+      "keywords": {
+        "chart": [
+          "relative strength divergence",
+          "leader vs laggard reaction",
+          "break-to-advance ratio",
+          "sympathy decline muted",
+          "weak-hands unwind"
+        ],
+        "news_sentiment": [
+          "retail overexposure",
+          "margin-driven speculation",
+          "relative strength among sector leaders",
+          "public heavily long into rally",
+          "capitulation in weak names"
+        ]
+      },
+      "content": "On Saturday morning, February 27th, the market opened slightly higher than the previous night's close. Reading was the most active stock. After touching 123¾ it slid off to 122½, at which point it invited short sales. This indication was emphasized at 122, at 121½ and again at 121. The downward trend was strongly marked until it struck 119⅜; then followed a quick rally of 1¾ points.\n\nThis was a vicious three-point jab into a market which was only just recovering from the February break. What was its effect on the other principal stocks? Union Pacific declined only ⅞, Southern Pacific ⅜ and Steel ⅞. This proved that they were technically strong; that is, they were in hands which could view with equanimity a three-point break in a leading issue. Had this drive occurred when Reading was around 145 and Union 185 the effect upon the others would probably have been very different.\n\nIn order to determine the extent of an ore body, miners use a diamond drill. This produces a core, the character of which shows what is beneath the surface. If it had been possible to have drilled into the market at the top of the recent rise, we should have found that the bulk of the floating supply in Steel, Reading and some others was held by a class of traders who buy heavily in booms and on bulges. These people operate with a comparatively small supply of margins, nerve and experience. They are exceedingly vulnerable, hence the stocks in which they operate suffer the greatest declines when the market receives a jar. The figures are interesting.\n\nPoints — 1907-9 Advance / Feb'y '09 Break / Per cent. of break to advance\nU. P. . . . 84⅞ / 12⅛ / 14.7\nReading . 73⅛ / 26⅜ / 33.6\nSteel . . . 36¼ / 16½ / 44.6\n\nThe above shows that the public was heavily extended in Steel, somewhat less loaded with Reading, and was carrying very little Union Pacific. In other words, Union showed technical strength by its resistance to pressure, whereas Reading and Steel offered little or no opposition to the decline.\n\n[FIGURE — \"A Three-point Break in Reading which had little effect upon the other leaders, proving the market technically strong\": a tape printout table listing successive trade volumes (100 to 3,000 shares) and prices for Reading Co. declining from 123 down through 122⅛ across the session.]"
+    }
+  ]
+}

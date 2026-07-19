@@ -1,0 +1,175 @@
+{
+  "book": "mackay-1841-extraordinary-popular-delusions",
+  "chapter": "41_present-state-of-alchymy",
+  "passage": 9,
+  "units": [
+    {
+      "title": "Origin of the Magnetism Delusion from Alchemy",
+      "concept": "Belief Perseverance / Authority-Led Contagion",
+      "category": "behavioral-bias",
+      "tags": [
+        "neutral",
+        "herd-behavior",
+        "authority-bias",
+        "contagion",
+        "speculative-mania",
+        "longterm",
+        "general"
+      ],
+      "synopsis": "When alchemy lost credibility, Paracelsus rebranded the same cure-all hope around a new totem — the magnet — and the belief spread through reputation and imitation rather than evidence, eventually surviving for centuries as 'magnetism.'",
+      "signals": [
+        "A credentialed or charismatic figure repackages an old, discredited idea under a new name",
+        "Rapid imitation by peers once the founder's reputation legitimizes the idea ('he soon found imitators')",
+        "A belief persists and spreads across generations with no supporting proof, only lineage of famous adherents"
+      ],
+      "psychology": "Crowd faith attaches to authority and novelty rather than verified results; once a 'founder' legitimizes an idea, followers imitate without independent verification — the same herd mechanic that fuels chasing a guru's trade call or a repackaged old trading system sold as new.",
+      "keywords": {
+        "chart": [
+          "rebranded strategy performance",
+          "guru-led rally",
+          "hype cycle repeat",
+          "cult stock pattern"
+        ],
+        "news_sentiment": [
+          "new trading system hype",
+          "guru endorsement",
+          "reinvented old strategy",
+          "cult following stock"
+        ]
+      },
+      "content": "In the age when alchymy began to fall into some disrepute, and learning to\nlift up its voice against it, a new delusion, based upon this\npower of imagination, suddenly arose, and found apostles among all the\nalchymists. Numbers of them, forsaking their old pursuits, made themselves\nmagnetisers. It appeared first in the shape of mineral, and afterwards of\nanimal, magnetism, under which latter name it survives to this day, and\nnumbers its dupes by thousands.\n\nThe mineral magnetisers claim the first notice, as the worthy predecessors\nof the quacks of the present day. The honour claimed for Paracelsus, of\nbeing the first of the Rosicrucians, has been disputed; but his claim to\nbe considered the first of the magnetisers can scarcely be challenged. It\nhas been already mentioned of him, in the part of this work which treats\nof alchymy, that, like nearly all the distinguished adepts, he was a\nphysician; and pretended, not only to make gold and confer immortality,\nbut to cure all diseases. He was the first who, with the latter view,\nattributed occult and miraculous powers to the magnet. Animated apparently\nby a sincere conviction that the magnet was the philosopher's stone,\nwhich, if it could not transmute metals, could soothe all human suffering\nand arrest the progress of decay, he travelled for many years in Persia\nand Arabia, in search of the mountain of adamant, so famed in oriental\nfables. When he practised as a physician at Basle, he called one of his\nnostrums by the name of azoth--a stone or crystal, which, he said,\ncontained magnetic properties, and cured epilepsy, hysteria, and spasmodic\naffections. He soon found imitators. His fame spread far and near; and\nthus were sown the first seeds of that error which has since taken root\nand flourished so widely. In spite of the denial of modern practitioners,\nthis must be considered the origin of magnetism; for we find that,\nbeginning with Paracelsus, there was a regular succession of mineral\nmagnetisers until Mesmer appeared, and gave a new feature to the delusion."
+    },
+    {
+      "title": "Sympathetic Magic: The Disease-Transplant Recipe",
+      "concept": "Illusory Complexity as Credibility",
+      "category": "behavioral-bias",
+      "tags": [
+        "neutral",
+        "false-precision",
+        "complexity-bias",
+        "ritual",
+        "pseudo-science",
+        "longterm",
+        "general"
+      ],
+      "synopsis": "Paracelsus's elaborate, highly detailed ritual for 'transplanting' disease into seeds gave the method an appearance of scientific precision and legitimacy, even though the underlying mechanism was pure invention.",
+      "signals": [
+        "Overly detailed, procedural instructions offered with no demonstrated causal mechanism",
+        "Precise quantities, ingredients, or steps used to imply rigor",
+        "A process that mimics the structure of real technique (measured steps, specific materials) without its substance"
+      ],
+      "psychology": "Elaborate detail is mistaken for validity — the same bias that makes an over-engineered trading system with dozens of precise-sounding rules or parameters feel more trustworthy than a simple one, regardless of whether it actually has an edge.",
+      "keywords": {
+        "chart": [
+          "overfit trading system",
+          "black box indicator",
+          "complex rule set backtest"
+        ],
+        "news_sentiment": [
+          "proprietary algorithm claims",
+          "secret formula trading system",
+          "overengineered strategy marketing"
+        ]
+      },
+      "content": "Paracelsus boasted of being able to _transplant_ diseases from the human\nframe into the earth, by means of the magnet. He said there were six ways\nby which this might be effected. One of them will be quite sufficient as a\nspecimen. \"If a person suffer from disease, either local or general, let\nthe following remedy be tried. Take a magnet, impregnated with mummy,[65]\nand mixed with rich earth. In this earth sow some seeds that have\na congruity or homogeneity with the disease; then let this earth, well\nsifted and mixed with mummy, be laid in an earthen vessel; and let the\nseeds committed to it be watered daily with a lotion in which the diseased\nlimb or body has been washed. Thus will the disease be transplanted from\nthe human body to the seeds which are in the earth. Having done this,\ntransplant the seeds from the earthen vessel to the ground, and wait till\nthey begin to sprout into herbs; as they increase, the disease will\ndiminish; and when they have arrived at their full growth, it will\ndisappear altogether.\"\n\n[65] Mummies were of several kinds, and were all of great use in\nmagnetic medicines. Paracelsus enumerates six kinds of\nmummies; the first four only differing in the composition\nused by different people for preserving their dead, are the\nEgyptian, Arabian, Pisasphaltos, and Libyan. The fifth mummy\nof peculiar power was made from criminals that had been\nhanged; \"for from such there is a gentle siccation, that\nexpungeth the watery humour, without destroying the oil and\nspirituall, which is cherished by the heavenly luminaries,\nand strengthened continually by the affluence and impulses of\nthe celestial spirits; whence it may be properly called by\nthe name of constellated or celestial mummie.\" The sixth kind\nof mummy was made of corpuscles, or spiritual effluences,\nradiated from the living body; though we cannot get very\nclear ideas on this head, or respecting the manner in which\nthey were caught.--_Medicina Diatastica; or, Sympathetical\nMummie, abstracted from the Works of Paracelsus, and\ntranslated out of the Latin_, by Fernando Parkhurst, Gent.\nLondon, 1653, pp. 2, 7. Quoted by the _Foreign Quarterly\nReview_, vol. xii. p. 415."
+    },
+    {
+      "title": "A Skeptic in One Domain, a Believer in Another",
+      "concept": "Domain-Specific Skepticism Failure",
+      "category": "behavioral-bias",
+      "tags": [
+        "neutral",
+        "selective-skepticism",
+        "authority-bias",
+        "cognitive-blindspot",
+        "longterm",
+        "general"
+      ],
+      "synopsis": "Kircher, a scholar celebrated for exposing alchemical fraud, nonetheless adopted the magnet cure himself, showing that expertise or skepticism in one area does not automatically protect against bias in another.",
+      "signals": [
+        "An individual rigorously critical of one type of claim uncritically accepts an analogous claim in a different domain",
+        "A reputation for debunking one scheme is used as false reassurance that a person is immune to all schemes",
+        "Confident, mechanistic-sounding justification for an unproven remedy or method"
+      ],
+      "psychology": "People compartmentalize their critical thinking; a trader who is rigorously disciplined about one asset class, strategy, or type of claim can still fall for an unrelated unproven 'system' or tip if it isn't recognized as belonging to the same risk category.",
+      "keywords": {
+        "chart": [
+          "expert falls for unproven method",
+          "selective due diligence pattern"
+        ],
+        "news_sentiment": [
+          "analyst credibility despite past debunking",
+          "expert-endorsed unproven method"
+        ]
+      },
+      "content": "Kircher the Jesuit, whose quarrel with the alchymists was the means of\nexposing many of their impostures, was a firm believer in the efficacy of\nthe magnet. Having been applied to by a patient afflicted with hernia, he\ndirected the man to swallow a small magnet reduced to powder, while he\napplied at the same time to the external swelling, a poultice made of\nfilings of iron. He expected that by this means the magnet, when it got to\nthe corresponding place inside, would draw in the iron, and with it the\ntumour; which would thus, he said, be safely and expeditiously reduced."
+    },
+    {
+      "title": "The Weapon-Salve: Mistaking Coincidence for Cause",
+      "concept": "Illusory Correlation",
+      "category": "behavioral-bias",
+      "tags": [
+        "neutral",
+        "illusory-correlation",
+        "confirmation-bias",
+        "escalation",
+        "placebo-effect",
+        "longterm",
+        "general"
+      ],
+      "synopsis": "The magnet-cure belief escalated into the 'weapon-salve' — treating the weapon instead of the wound — yet the treatment appeared to work only because ordinary, effective wound care was still being applied alongside it, so credit went to the irrelevant ritual rather than the real cause.",
+      "signals": [
+        "A superstitious or unproven step is layered on top of a genuinely effective underlying practice",
+        "Success is attributed to the added, unproven element instead of the real, unremarked-upon cause",
+        "The unproven step could be removed entirely with no change in outcome, as the reviewer notes surgeons still follow the same method 'except anointing the weapon'"
+      ],
+      "psychology": "A classic illusory-correlation trap — the same bias that leads a trader to credit a lucky indicator, ritual, or irrelevant signal for a win that was actually driven by sound underlying risk management or ordinary market mechanics running beneath it.",
+      "keywords": {
+        "chart": [
+          "lucky indicator performance",
+          "placebo strategy result",
+          "false attribution win rate"
+        ],
+        "news_sentiment": [
+          "strategy success misattributed",
+          "lucky charm trading",
+          "false causation trading result"
+        ]
+      },
+      "content": "As this new doctrine of magnetism spread, it was found that wounds\ninflicted with any metallic substance could be cured by the magnet. In\nprocess of time, the delusion so increased, that it was deemed sufficient\nto magnetise a sword, to cure any hurt which that sword might have\ninflicted! This was the origin of the celebrated \"weapon-salve,\" which\nexcited so much attention about the middle of the seventeenth century. The\nfollowing was the recipe given by Paracelsus for the cure of any wounds\ninflicted by a sharp weapon, except such as had penetrated the heart, the\nbrain, or the arteries. \"Take of moss growing on the head of a thief who\nhas been hanged and left in the air; of real mummy; of human blood, still\nwarm--of each, one ounce; of human suet, two ounces; of linseed oil,\nturpentine, and Armenian bole--of each, two drachms. Mix all well in a\nmortar, and keep the salve in an oblong, narrow urn.\" With this salve the\nweapon, after being dipped in the blood from the wound, was to be\ncarefully anointed, and then laid by in a cool place. In the mean time,\nthe wound was to be duly washed with fair clean water, covered with a\nclean, soft, linen rag, and opened once a day to cleanse off purulent or\nother matter.\n\nOf the success of this treatment, says the writer of\nthe able article on Animal Magnetism, in the twelfth volume of the\n_Foreign Quarterly Review_, there cannot be the least doubt; \"for surgeons\nat this moment follow exactly the same method, _except_ anointing the\nweapon!\""
+    },
+    {
+      "title": "Defending a Discredited Belief Through Authority Chains",
+      "concept": "Appeal to Authority / Belief Perseverance",
+      "category": "behavioral-bias",
+      "tags": [
+        "neutral",
+        "appeal-to-authority",
+        "belief-perseverance",
+        "public-debate",
+        "social-proof",
+        "longterm",
+        "general"
+      ],
+      "synopsis": "When the weapon-salve was publicly attacked as fraudulent, its defender Fludd did not offer new evidence but instead traced its lineage through a chain of respected figures, and the belief survived the public feud largely intact.",
+      "signals": [
+        "A challenged practice is defended by citing who else believed or endorsed it, rather than by producing evidence",
+        "Public 'debate' escalates into personal or rhetorical attacks rather than data",
+        "The belief's popularity is unaffected by the rebuttal, continuing to circulate despite the challenge"
+      ],
+      "psychology": "Belief perseverance combined with appeal-to-authority lets a discredited practice survive public criticism — mirroring how a losing trading strategy or asset gets defended by pointing to 'everyone respected who follows it' rather than by its actual track record.",
+      "keywords": {
+        "chart": [
+          "strategy survives public criticism",
+          "followers defend losing system"
+        ],
+        "news_sentiment": [
+          "public debate over trading method",
+          "authority defends discredited strategy",
+          "pundit feud over method"
+        ]
+      },
+      "content": "The weapon-salve continued to be much spoken of on the Continent, and many\neager claimants appeared for the honour of the invention. Dr. Fludd, or A.\nFluctibus, the Rosicrucian, who has been already mentioned in a previous\npart of this volume, was very zealous in introducing it into England. He\ntried it with great success in several cases, and no wonder, for while he\nkept up the spirits of his patients by boasting of the great efficacy of\nthe salve, he never neglected those common, but much more important\nremedies, of washing, bandaging, &c. which the experience of all ages had\ndeclared sufficient for the purpose. Fludd moreover declared, that the\nmagnet was a remedy for all diseases, if properly applied; but that man\nhaving, like the earth, a north and a south pole, magnetism could only\ntake place when his body was in a boreal position! In the midst of his\npopularity, an attack was made upon him and his favourite remedy, the\nsalve; which, however, did little or nothing to diminish the belief in its\nefficacy. One \"Parson Foster\" wrote a pamphlet, entitled _Hyplocrisma\nSpongus; or, a Spunge to wipe away the Weapon-Salve_; in which he\ndeclared, that it was as bad as witchcraft to use or recommend such an\nunguent; that it was invented by the Devil, who, at the last day, would\nseize upon every person who had given it the slightest encouragement. \"In\nfact,\" said Parson Foster, \"the Devil himself gave it to Paracelsus;\nParacelsus to the emperor; the emperor to the courtier; the courtier to\nBaptista Porta; and Baptista Porta to Dr. Fludd, a doctor of physic, yet\nliving and practising in the famous city of London, who now stands tooth\nand nail for it.\" Dr. Fludd, thus assailed, took up the pen in defence of\nhis unguent, in a reply called _The Squeezing of Parson Foster's Spunge;\nwherein the Spunge-bearer's immodest carriage and behaviour towards his\nbrethren is detected; the bitter flames of his slanderous reports are, by\nthe sharp vinegar of truth, corrected and quite extinguished; and lastly,\nthe virtuous validity of his spunge in wiping away the-weapon-salve, is\ncrushed out and clean abolished_."
+    }
+  ]
+}

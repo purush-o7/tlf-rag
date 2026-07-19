@@ -1,0 +1,108 @@
+{
+  "book": "mackay-1841-extraordinary-popular-delusions",
+  "chapter": "08_geber",
+  "passage": 0,
+  "units": [
+    {
+      "title": "Geber's Uncertain Identity and Origins",
+      "concept": null,
+      "category": "general",
+      "tags": [
+        "general",
+        "uncertainty",
+        "rumor",
+        "misattribution",
+        "historical",
+        "neutral"
+      ],
+      "synopsis": "So little verified information existed about the alchemist Geber that scholars and translators freely guessed at his nationality, with at least one guess (calling him a German) arising from a simple mistranslation rather than evidence.",
+      "signals": [
+        "conflicting, unverified claims circulating about a figure's origin or identity",
+        "a translation or interpretive error being repeated and treated as established fact",
+        "near-total absence of primary source detail being papered over with speculation"
+      ],
+      "psychology": "In the absence of hard facts, observers fill the vacuum with confident-sounding guesses, and once repeated, an error (like the mistranslated nationality) can take on the authority of established fact.",
+      "keywords": {
+        "chart": [
+          "unverified breakout narrative",
+          "rumor-driven price move",
+          "unconfirmed catalyst"
+        ],
+        "news_sentiment": [
+          "unverified claims",
+          "rumor mill",
+          "conflicting reports",
+          "misattributed source"
+        ]
+      },
+      "content": "Of this philosopher, who devoted his life to the study of alchymy, but few particulars are known. He is thought to have lived in the year 730. His true name was Abou Moussah Djafar, to which was added Al Sofi, or \"The Wise,\" and he was born at Houran, in Mesopotamia.[28] Some have thought he was a Greek, others a Spaniard, and others a prince of Hindostan; but of all the mistakes which have been made respecting him, the most ludicrous was that made by the French translator of Sprenger's _History of Medicine_, who thought, from the sound of his name, that he was a German, and rendered it as the \"Donnateur,\" or Giver."
+    },
+    {
+      "title": "Dogmatic Conviction in the Philosopher's Stone",
+      "concept": "Unfalsifiable Belief / Confirmation Bias",
+      "category": "behavioral-bias",
+      "tags": [
+        "psychology",
+        "conviction",
+        "unfalsifiable",
+        "delusion",
+        "confirmation-bias",
+        "greed"
+      ],
+      "synopsis": "Geber held an unshakeable, evidence-proof belief that gold (and the philosopher's stone) held near-magical curative and transformative power, dismissing skeptics as blind and explaining away the total lack of proof by claiming the secret was deliberately withheld by past discoverers.",
+      "signals": [
+        "a belief system structured so that absence of proof is explained away (\"the secret exists but was never shared\") rather than counted as disproof",
+        "framing skeptics/doubters as small-minded or blind rather than engaging their objections",
+        "attributing near-magical or cure-all properties to a single asset or method (here, gold/the philosopher's stone)"
+      ],
+      "psychology": "Unfalsifiable conviction: when a believer's framework can absorb any absence of confirming evidence (by claiming the proof was hidden or withheld) and recasts doubters as ignorant, the belief becomes immune to disconfirmation — a pattern echoed in speculative manias where believers dismiss skeptics rather than revisit their thesis.",
+      "keywords": {
+        "chart": [
+          "parabolic speculative asset",
+          "cult stock conviction",
+          "story stock ignoring fundamentals"
+        ],
+        "news_sentiment": [
+          "true believer narrative",
+          "dismissing skeptics",
+          "unfalsifiable thesis",
+          "cure-all asset hype",
+          "secret knowledge claims"
+        ]
+      },
+      "content": "No details of his life are known; but it is asserted, that he wrote more than five hundred works upon the philosopher's stone and the water of life. He was a great enthusiast in his art, and compared the incredulous to little children shut up in a narrow room, without windows or aperture, who, because they saw nothing beyond, denied the existence of the great globe itself. He thought that a preparation of gold would cure all maladies, not only in man, but in the inferior animals and plants. He also imagined that all the metals laboured under disease, with the exception of gold, which was the only one in perfect health. He affirmed, that the secret of the philosopher's stone had been more than once discovered; but that the ancient and wise men who had hit upon it would never, by word or writing, communicate it to men, because of their unworthiness and incredulity.[29]"
+    },
+    {
+      "title": "Real Value Found Despite a False Pursuit",
+      "concept": null,
+      "category": "general",
+      "tags": [
+        "general",
+        "byproduct",
+        "serendipity",
+        "delusion",
+        "neutral",
+        "long-run"
+      ],
+      "synopsis": "Although Geber's central goal (the philosopher's stone) was illusory, his relentless pursuit of it produced genuine, lasting scientific discoveries as unintended byproducts.",
+      "signals": [
+        "a flawed or false central thesis still generating real, verifiable byproducts along the way",
+        "effort spent chasing an unattainable goal nonetheless advancing knowledge or capability in an unrelated area"
+      ],
+      "psychology": "Even a pursuit built on a delusion is not necessarily wasted effort — sustained activity aimed at a false goal can still turn up real, useful discoveries never sought in the first place.",
+      "keywords": {
+        "chart": [
+          "speculative bubble byproducts",
+          "innovation from failed mania",
+          "collateral value from hype cycle"
+        ],
+        "news_sentiment": [
+          "unintended discoveries",
+          "byproduct of speculation",
+          "silver lining of a bubble"
+        ]
+      },
+      "content": "But the life of Geber, though spent in the pursuit of this vain chimera, was not altogether useless. He stumbled upon discoveries which he did not seek; and science is indebted to him for the first mention of corrosive sublimate, the red oxide of mercury, nitric acid, and the nitrate of silver.[30]"
+    }
+  ]
+}

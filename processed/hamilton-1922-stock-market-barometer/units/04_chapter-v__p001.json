@@ -1,0 +1,78 @@
+{
+  "book": "hamilton-1922-stock-market-barometer",
+  "chapter": "04_chapter-v",
+  "passage": 1,
+  "units": [
+    {
+      "title": "The Barometer's Warning and the Farmer's Denial",
+      "concept": null,
+      "category": "behavioral-bias",
+      "tags": [
+        "bearish",
+        "denial",
+        "blame-shifting",
+        "capitulation",
+        "commodities",
+        "mania",
+        "wheat",
+        "cotton"
+      ],
+      "synopsis": "The market averages ('barometer') signaled a top and the need to sell while the farmer, caught up in mania-level pricing, kept holding; when prices collapsed he blamed Wall Street, the Federal Reserve, and everyone but himself instead of the signal he ignored.",
+      "signals": [
+        "commodity holders pooling/hoarding at extreme, euphoric price levels (e.g. wheat at $3, cotton at forty cents)",
+        "the broader market barometer turning down or signaling distribution ahead of the commodity price break",
+        "refusal to sell at the market price when the barometer indicates a top",
+        "post-decline scapegoating of institutions (Wall Street, Federal Reserve, Congress) rather than acknowledging the missed signal"
+      ],
+      "psychology": "Greed and denial at a price peak lead the crowd to ignore an objective warning signal; when losses materialize, ego-protection drives blame onto external parties rather than self-examination.",
+      "keywords": {
+        "chart": [
+          "market top",
+          "distribution before decline",
+          "commodity price peak",
+          "wheat price chart",
+          "cotton price chart"
+        ],
+        "news_sentiment": [
+          "farmer blames Wall Street",
+          "Federal Reserve blamed for price collapse",
+          "commodity hoarding mania",
+          "wheat cotton price crash 1920s"
+        ]
+      },
+      "content": "when the farmer was insanely pooling his wheat for\n$3 a bushel and his cotton for forty cents a pound,\nknew more than the farmer about cotton and wheat.\nAnd that barometer was telling him then to get out,\nto sell what he had at the market price and to save\nhimself while there was yet time. He blames Wall\nStreet and the Federal Reserve banking system and\neveryone but his own deluded and prejudiced self."
+    },
+    {
+      "title": "Futile Attempts to Legislate Away the Market Barometer",
+      "concept": null,
+      "category": "general",
+      "tags": [
+        "free-markets",
+        "legislation",
+        "regulation",
+        "grain-exchange",
+        "cotton-exchange",
+        "policy",
+        "germany-example"
+      ],
+      "synopsis": "Efforts to destroy price-discovery mechanisms (grain and cotton exchange barometers) through legislation are shown to be self-defeating, illustrated by Germany's destruction of its grain barometer twenty years prior, which farmers ultimately had to pay to rebuild.",
+      "signals": [
+        "political pressure or legislation aimed at grain/cotton exchanges (Chicago, Minneapolis, New Orleans, New York)",
+        "farmer or producer demands to abolish or restrict futures/price-discovery markets",
+        "historical precedent of destructive legislation against a price barometer followed by its costly reconstruction"
+      ],
+      "psychology": "Frustration with unwelcome price signals drives a desire to destroy the messenger (the market mechanism) rather than accept the information it conveys; this reflects a broader distrust of free markets versus a belief in their long-term necessity.",
+      "keywords": {
+        "chart": [],
+        "news_sentiment": [
+          "grain exchange legislation",
+          "cotton exchange regulation",
+          "Germany grain barometer history",
+          "free market vs regulation commodities",
+          "attacks on futures markets"
+        ]
+      },
+      "content": "He thinks he can change it all by getting his Congress-\nman to take an axe to break the barometer. He is\ntrying to break the barometers of the grain trade in\nChicago and Minneapolis, the barometers of the cotton\ntrade in New Orleans and New York. Twenty years\nago, at the demand of her farmers, Germany broke\nher grain barometer, with destructive legislation.\nWhat was the consequence? She had to construct a\nnew barometer on the old plan, and it was the farmers\nwho paid for it in advance out of their own pockets.\nThe Germans have learned to let free markets ^one,\na thing the British always knew, and built up the great-\nest empire, with the widest commerce the world ever\nsaw, on exactly that knowledge."
+    }
+  ]
+}

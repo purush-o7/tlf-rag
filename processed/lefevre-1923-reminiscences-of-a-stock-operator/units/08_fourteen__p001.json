@@ -1,0 +1,186 @@
+{
+  "book": "lefevre-1923-reminiscences-of-a-stock-operator",
+  "chapter": "08_fourteen",
+  "passage": 1,
+  "units": [
+    {
+      "title": "Crossing Par: The Round-Number Breakout Signal",
+      "concept": "Round Number Breakout (Crossing Par)",
+      "category": "continuation",
+      "tags": [
+        "bullish",
+        "breakout",
+        "round-number",
+        "momentum",
+        "continuation",
+        "stocks",
+        "par-level"
+      ],
+      "synopsis": "Livermore describes his old trading principle that a stock crossing a round number (100, 200, or 300) for the first time tends to continue rising 30–50 points, illustrated by his Bethlehem Steel and Anaconda trades.",
+      "signals": [
+        "Stock approaches a round number (100/200/300) for the first time",
+        "Price breaks through the round-number level on strong tape action",
+        "Historically, breakouts above 300 accelerate faster than those above 100 or 200"
+      ],
+      "psychology": "Round numbers act as psychological resistance; once broken, pent-up bullish conviction and short-covering accelerate the move, as if the crowd's collective threshold has been crossed.",
+      "keywords": {
+        "chart": [
+          "round number breakout",
+          "par crossing",
+          "psychological level breakout",
+          "100 level breakout",
+          "new high momentum"
+        ],
+        "news_sentiment": [
+          "stock breaks par",
+          "new high momentum stock",
+          "psychological resistance level"
+        ]
+      },
+      "content": "So day after day, broke and anxious to resume trading, I sat in front of a quotation-board in another broker's office where I couldn't buy or sell as much as one share of stock, studying the market, not missing a single transaction on the tape, watching for the psychological moment to ring the full-speed-ahead bell.\n\nBy reason of conditions known to the whole world the stock I was most bullish on in those critical days of early 1915 was Bethlehem Steel. I was morally certain it was going way up, but in order to make sure that I would win on my very first play, as I must, I decided to wait until it crossed par.\n\nI think I have told you it has been my experience that whenever a stock crosses 100 or 200 or 300 for the first time, it nearly always keeps going up for 30 to 50 points—and after 300 faster than after 100 or 200. One of my first big coups was in Anaconda, which I bought when it crossed 200 and sold a day later at 260. My practice of buying a stock just after it crossed par dated back to my early bucket-shop days. It is an old trading principle."
+    },
+    {
+      "title": "Patience Over Greed: Waiting for the Cinch Entry",
+      "concept": "Discipline and Patience in Trade Timing",
+      "category": "psychology",
+      "tags": [
+        "discipline",
+        "patience",
+        "greed",
+        "fomo",
+        "risk-management",
+        "entry-timing",
+        "tape-reading"
+      ],
+      "synopsis": "Despite being certain Bethlehem Steel would rise, Livermore forced himself to wait six weeks for a near-certain entry rather than trade impulsively, choosing common sense over greed and hope, and only acted once his tape-reading instinct confirmed the breakout was imminent.",
+      "signals": [
+        "Rising unrealized opportunity cost as price climbs without a position",
+        "Internal urge to chase price countered by a predetermined entry rule",
+        "Tape action confirming the anticipated move before committing capital",
+        "Sizing the first trade only once a stake is secured, enabling later pyramiding"
+      ],
+      "psychology": "The tension between loud, hope-driven impulses to chase a rising market and the disciplined voice of experience; success requires suppressing greed and fear of missing out until conditions genuinely favor the trader.",
+      "keywords": {
+        "chart": [
+          "breakout confirmation",
+          "tape reading",
+          "pyramiding position",
+          "entry timing discipline"
+        ],
+        "news_sentiment": [
+          "trader patience",
+          "fear of missing out stock market",
+          "disciplined entry strategy"
+        ]
+      },
+      "content": "You can imagine how keen I was to get back to trading on my old scale. I was so eager to begin that I could not think of anything else; but I held myself in leash. I saw Bethlehem Steel climb, every day, higher and higher, as I was sure it would, and yet there I was checking my impulse to run over to Williamson & Brown's office and buy five hundred shares. I knew I simply had to make my initial operation as nearly a cinch as was humanly possible.\n\nEvery point that stock went up meant five hundred dollars I had not made. The first ten points' advance meant that I would have been able to pyramid, and instead of five hundred shares I might now be carrying one thousand shares that would be earning for me one thousand dollars a point. But I sat tight and instead of listening to my loud-mouthed hopes or to my clamorous beliefs I heeded only the level voice of my experience and the counsel of common sense. Once I got a decent stake together I could afford to take chances. But without a stake, taking chances, even slight chances, was a luxury utterly beyond my reach. Six weeks of patience—but, in the end, a victory for common sense over greed and hope!\n\nI really began to waver and sweat blood when the stock got up to 90. Think of what I had not made by not buying, when I was so bullish. Well, when it got to 98 I said to myself, \"Bethlehem is going through 100, and when it does the roof is going to blow clean off!\" The tape said the same thing more than plainly. In fact, it used a megaphone. I tell you, I saw 100 on the tape when the ticker was only printing 98. And I knew that wasn't the voice of my hope or the sight of my desire, but the assertion of my tape-reading instinct. So I said to myself, \"I can't wait until it gets through 100. I have to get it now. It is as good as gone through par.\"\n\nI rushed to Williamson & Brown's office and put in an order to buy five hundred shares of Bethlehem Steel. The market was then 98. I got five hundred shares at 98 to 99. After that she shot right up, and closed that night, I think, at 114 or 115. I bought five hundred shares more.\n\nThe next day Bethlehem Steel was 145 and I had my stake. But I earned it. Those six weeks of waiting for the right moment were the most strenuous and wearing six weeks I ever put in. But it paid me, for I now had enough capital to trade in fair-sized lots. I never would have got anywhere just on five hundred shares of stock.\n\nThere is a great deal in starting right, whatever the enterprise may be, and I did very well after my Bethlehem deal—so well, indeed, that you would not have believed it was the selfsame man trading. As a matter of fact I wasn't the same man, for where I had been harassed and wrong I was now at ease and right. There were no creditors to annoy and no lack of funds to interfere with my thinking or with my listening to the truthful voice of experience, and so I was winning right along."
+    },
+    {
+      "title": "The Lusitania Break: Unforeseeable Market Shocks",
+      "concept": "Tail Risk / Unforeseeable Event Risk",
+      "category": "risk",
+      "tags": [
+        "risk",
+        "black-swan",
+        "news-shock",
+        "drawdown",
+        "uncertainty",
+        "bearish",
+        "event-risk"
+      ],
+      "synopsis": "Even a trader who is consistently right on the market can be blindsided by sudden, unforeseeable news events like the sinking of the Lusitania, which erased a large portion of otherwise strong gains.",
+      "signals": [
+        "Sudden exogenous news event unrelated to normal price/tape signals",
+        "Sharp adverse price break with no prior technical warning",
+        "Losses that offset a large share of accumulated gains despite an otherwise correct market read"
+      ],
+      "psychology": "A reminder of humility — no trader, however skilled, is immune to random shocks; overconfidence from a winning streak can be punished by events outside the market's own logic.",
+      "keywords": {
+        "chart": [
+          "gap down shock",
+          "news driven crash",
+          "black swan event"
+        ],
+        "news_sentiment": [
+          "unexpected market shock news",
+          "geopolitical event stock crash",
+          "black swan headline risk"
+        ]
+      },
+      "content": "All of a sudden, as I was on my way to a sure fortune, we had the Lusitania break. Every once in a while a man gets a crack like that in the solar plexus, probably that he may be reminded of the sad fact that no human being can be so uniformly right on the market as to be beyond the reach of unprofitable accidents. I have heard people say that no professional speculator need have been hit very hard by the news of the torpedoing of the Lusitania, and they go on to tell how they had it long before the Street did. I was not clever enough to escape by means of advance information, and all I can tell you is that on account of what I lost through the Lusitania break and one or two other reverses that I wasn't wise enough to foresee, I found myself at the end of 1915 with a balance at my brokers' of about one hundred and forty thousand dollars. That was all I actually made, though I was consistently right on the market throughout the greater part of the year."
+    },
+    {
+      "title": "Not Wedded to a Side: Trading Without Fixed Bias",
+      "concept": "Market Agnosticism / Avoiding Confirmation Bias",
+      "category": "behavioral-bias",
+      "tags": [
+        "neutral",
+        "bias",
+        "flexibility",
+        "bull-market",
+        "warning-signals",
+        "objectivity",
+        "bull-bear"
+      ],
+      "synopsis": "During an easy, broadly participatory 1916 bull market, Livermore stayed alert for the eventual top rather than growing loyal to the bullish side, insisting that a trader's only allegiance should be to being right, not to being permanently bullish or bearish.",
+      "signals": [
+        "Broad-based, low-manipulation bull market driven by strong fundamentals (e.g., capital inflows, inflation)",
+        "Trader actively watching multiple areas of the market for the first 'get-out' warning rather than one expected source",
+        "Refusal to keep a bullish or bearish stance purely because it has been profitable"
+      ],
+      "psychology": "Loyalty to a market side is a trap — traders naturally want to keep believing in the position that has made them money, but genuine edge requires dropping that attachment the moment the tape changes its message.",
+      "keywords": {
+        "chart": [
+          "broad bull market",
+          "market top warning signs",
+          "trend change confirmation"
+        ],
+        "news_sentiment": [
+          "bull market euphoria",
+          "inflation driven rally",
+          "market sentiment shift warning"
+        ]
+      },
+      "content": "I did much better during the following year. I was very lucky. I was rampantly bullish in a wild bull market. Things were certainly coming my way so that there wasn't anything to do but to make money. It made me remember a saying of the late H. H. Rogers, of the Standard Oil Company, to the effect that there were times when a man could no more help making money than he could help getting wet if he went out in a rainstorm without an umbrella. It was the most clearly defined bull market we ever had. It was plain to everybody that the Allied purchases of all kinds of supplies here made the United States the most prosperous nation in the world. We had all the things that no one else had for sale, and we were fast getting all the cash in the world. I mean that the wide world's gold was pouring into this country in torrents. Inflation was inevitable, and, of course, that meant rising prices for everything.\n\nAll this was so evident from the first that little or no manipulation for the rise was needed. That was the reason why the preliminary work was so much less than in other bull markets. And not only was the war-bride boom more naturally developed than all others but it proved unprecedentedly profitable for the general public. That is, the stock-market winnings during 1915 were more widely distributed than in any other boom in the history of Wall Street. That the public did not turn all their paper profits into good hard cash or that they did not long keep what profits they actually took was merely history repeating itself. Nowhere does history indulge in repetitions so often or so uniformly as in Wall Street. When you read contemporary accounts of booms or panics the one thing that strikes you most forcibly is how little either stock speculation or stock speculators to-day differ from yesterday. The game does not change and neither does human nature.\n\nI went along with the rise in 1916. I was as bullish as the next man, but of course I kept my eyes open. I knew, as everybody did, that there must be an end, and I was on the watch for warning signals. I wasn't particularly interested in guessing from which quarter the tip would come and so I didn't stare at just one spot. I was not, and I never have felt that I was, wedded indissolubly to one or the other side of the market. That a bull market has added to my bank account or a bear market has been particularly generous I do not consider sufficient reason for sticking to the bull or the bear side after I receive the get-out warning. A man does not swear eternal allegiance to either the bull or the bear side. His concern lies with being right."
+    },
+    {
+      "title": "Fading Leaders: Divergence as an Early Distribution Signal",
+      "concept": "Leadership Divergence / Distribution Top",
+      "category": "reversal",
+      "tags": [
+        "bearish",
+        "divergence",
+        "distribution",
+        "rotation",
+        "short-selling",
+        "topping",
+        "leaders",
+        "confirmation"
+      ],
+      "synopsis": "Livermore identifies a market top forming stock-by-stock rather than all at once: former bull-market leaders stop making new highs and fail to recover while other stocks keep rising, prompting him to short the fading leaders and stay long the new leaders, then build a broader short position once the whole market confirms weakness.",
+      "signals": [
+        "Former leading stocks react down several points and fail to bounce back for the first time in months",
+        "Rest of the market continues advancing under new leadership while old leaders stagnate",
+        "A stock moving against the prevailing trend signals something specifically wrong with it",
+        "Gradual building of a short line (e.g., 5,000 shares each) across multiple stalled leaders while staying long fresh leaders",
+        "Confirmation of the broader top when the entire market weakens and existing shorts show a profit cushion (e.g., four points each), followed by doubling the position"
+      ],
+      "psychology": "A market top is a rolling, stock-by-stock distribution process rather than one dramatic reversal; the disciplined trader waits for the tape to explicitly signal 'get out' on individual names before acting, and scales conviction only as confirmation accumulates, avoiding being 'more royalist than the king.'",
+      "keywords": {
+        "chart": [
+          "relative strength divergence",
+          "leaders lagging index",
+          "distribution top pattern",
+          "rotation into new leadership",
+          "failure to make new high"
+        ],
+        "news_sentiment": [
+          "market leaders stalling",
+          "rotation out of leading stocks",
+          "broad market topping signs"
+        ]
+      },
+      "content": "And there is another thing to remember, and that is that a market does not culminate in one grand blaze of glory. Neither does it end with a sudden reversal of form. A market can and does often cease to be a bull market long before prices generally begin to break. My long expected warning came to me when I noticed that, one after another, those stocks which had been the leaders of the market reacted several points from the top and—for the first time in many months—did not come back. Their race evidently was run, and that clearly necessitated a change in my trading tactics.\n\nIt was simple enough. In a bull market the trend of prices, of course, is decidedly and definitely upward. Therefore whenever a stock goes against the general trend you are justified in assuming that there is something wrong with that particular stock. It is enough for the experienced trader to perceive that something is wrong. He must not expect the tape to become a lecturer. His job is to listen for it to say \"Get out!\" and not wait for it to submit a legal brief for approval.\n\nAs I said before, I noticed that stocks which had been the leaders of the wonderful advance had ceased to advance. They dropped six or seven points and stayed there. At the same time the rest of the market kept on advancing under new standard bearers. Since nothing wrong had developed with the companies themselves, the reason had to be sought elsewhere. Those stocks had gone with the current for months. When they ceased to do so, though the bull tide was still running strong, it meant that for those particular stocks the bull market was over. For the rest of the list the tendency was still decidedly upward.\n\nThere was no need to be perplexed into inactivity, for there were really no cross currents. I did not turn bearish on the market then, because the tape didn't tell me to do so. The end of the bull market had not come, though it was within hailing distance. Pending its arrival there was still bull money to be made. Such being the case, I merely turned bearish on the stocks which had stopped advancing and as the rest of the market had rising power behind it I both bought and sold.\n\nThe leaders that had ceased to lead I sold. I put out a short line of five thousand shares in each of them; and then I went long of the new leaders. The stocks I was short of didn't do much, but my long stocks kept on rising. When finally these in turn ceased to advance I sold them out and went short—five thousand shares of each. By this time I was more bearish than bullish, because obviously the next big money was going to be made on the down side. While I felt certain that the bear market had really begun before the bull market had really ended, I knew the time for being a rampant bear was not yet. There was no sense in being more royalist than the king; especially in being so too soon. The tape merely said that patrolling parties from the main bear army had dashed by. Time to get ready.\n\nI kept on both buying and selling until after about a month's trading I had out a short line of sixty thousand shares—five thousand shares each in a dozen different stocks which earlier in the year had been the public's favorites because they had been the leaders of the great bull market. It was not a very heavy line; but don't forget that neither was the market definitely bearish.\n\nThen one day the entire market became quite weak and prices of all stocks began to fall. When I had a profit of at least four points in each and every one of the twelve stocks that I was short of, I knew that I was right. The tape told me it was now safe to be bearish, so I promptly doubled up.\n\nI had my position. I was short of stocks in a market that now was plainly a bear market. There wasn't any need for"
+    }
+  ]
+}

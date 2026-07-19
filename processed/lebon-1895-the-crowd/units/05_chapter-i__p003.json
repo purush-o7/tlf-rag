@@ -1,0 +1,116 @@
+{
+  "book": "lebon-1895-the-crowd",
+  "chapter": "05_chapter-i",
+  "passage": 3,
+  "units": [
+    {
+      "title": "Miseducation and the Psychological Trauma of Entering Real Life",
+      "concept": "Overtraining / Overpreparation Backlash",
+      "category": "psychology",
+      "tags": [
+        "individual-psychology",
+        "disillusionment",
+        "shock",
+        "overload",
+        "fragility",
+        "capitulation",
+        "long-term"
+      ],
+      "synopsis": "Taine's passage argues that excessive, exam-driven, book-based schooling divorced from real-world practice leaves young people unequipped for adult life, producing a sudden, severe psychological shock and lasting disillusionment on first contact with reality.",
+      "signals": [
+        "prolonged theoretical/credential-driven preparation with little practical exposure",
+        "sudden confrontation with real conditions after a long artificial buildup",
+        "reports of sharp disillusionment or 'painful falls' following the transition",
+        "mental/moral equilibrium destabilized and slow or failing to re-establish"
+      ],
+      "psychology": "A mind trained only on artificial, rule-based preparation (theory, exams, credentials) builds false confidence and inadequate resilience; when reality diverges sharply from the trained expectation, the resulting shock is disproportionate and can produce lasting impairment rather than adaptive learning.",
+      "keywords": {
+        "chart": [
+          "blow-off top after prolonged accumulation",
+          "sharp reversal following extended consolidation",
+          "capitulation candle after false confidence buildup"
+        ],
+        "news_sentiment": [
+          "overconfidence bias",
+          "reality shock",
+          "unprepared for volatility",
+          "disillusionment",
+          "credentialism failure"
+        ]
+      },
+      "content": "\"In the three stages of instruction, those of childhood,\nadolescence and youth, the theoretical and pedagogic preparation\nby books on the school benches has lengthened out and become\novercharged in view of the examination, the degree, the diploma,\nand the certificate, and solely in this view, and by the worst\nmethods, by the application of an unnatural and anti-social\nregime, by the excessive postponement of the practical\napprenticeship, by our boarding-school system, by artificial\ntraining and mechanical cramming, by overwork, without thought\nfor the time that is to follow, for the adult age and the\nfunctions of the man, without regard for the real world on which\nthe young man will shortly be thrown, for the society in which we\nmove and to which he must be adapted or be taught to resign\nhimself in advance, for the struggle in which humanity is\nengaged, and in which to defend himself and to keep his footing\nhe ought previously to have been equipped, armed, trained, and\nhardened. This indispensable equipment, this acquisition of more\nimportance than any other, this sturdy common sense and nerve and\nwill-power our schools do not procure the young Frenchman; on the\ncontrary, far from qualifying him for his approaching and\ndefinite state, they disqualify him. In consequence, his entry\ninto the world and his first steps in the field of action are\nmost often merely a succession of painful falls, whose effect is\nthat he long remains wounded and bruised, and sometimes disabled\nfor life. The test is severe and dangerous. In the course of it\nthe mental and moral equilibrium is affected, and runs the risk\nof not being re-established. Too sudden and complete disillusion\nhas supervened. The deceptions have been too great, the\ndisappointments too keen.\"[12]"
+    },
+    {
+      "title": "Two Failure Modes Produced by Rigid Systems: Passive Conformity vs. Destructive Reaction",
+      "concept": null,
+      "category": "behavioral-bias",
+      "tags": [
+        "polarization",
+        "conformity",
+        "reactive-behavior",
+        "comparative",
+        "structural-bias",
+        "extremes"
+      ],
+      "synopsis": "A rigid, credential-obsessed system (French lycees) is contrasted with a practical one (American schools), producing two opposite dysfunctional participant types: passive, narrow-minded conformists and destructive extremists — with no productive middle ground.",
+      "signals": [
+        "a rigid system produces participants clustering at two opposite extremes rather than a healthy middle",
+        "one extreme is passive, risk-averse, unimaginative conformity",
+        "the other extreme is reactive, destructive rebellion against the system",
+        "a contrasting flexible/practical system produces adaptable, well-functioning participants instead"
+      ],
+      "psychology": "When a system trains participants in rigid, unnatural rules disconnected from practice, it fails to build adaptive judgment; the result bifurcates into those who freeze into narrow conformity and those who explode into destructive reaction, rather than producing balanced, resilient actors.",
+      "keywords": {
+        "chart": [
+          "bimodal outcome distribution",
+          "range-bound low-volatility clustering vs. violent breakout extremes"
+        ],
+        "news_sentiment": [
+          "rigid system critique",
+          "polarized outcomes",
+          "conformity vs rebellion",
+          "structural dysfunction"
+        ]
+      },
+      "content": "A useful comparison may be made between Taine's pages and the\nobservations on American education recently made by M. Paul\nBourget in his excellent book, \"Outre-Mer.\" He, too, after\nhaving noted that our education merely produces narrow-minded\nbourgeois, lacking in initiative and will-power, or\nanarchists--\"those two equally harmful types of the civilised\nman, who degenerates into impotent platitude or insane\ndestructiveness\"--he too, I say, draws a comparison that cannot\nbe the object of too much reflection between our French lycees\n(public schools), those factories of degeneration, and the\nAmerican schools, which prepare a man admirably for life. The\ngulf existing between truly democratic nations and those who have\ndemocracy in their speeches, but in no wise in their thoughts, is\nclearly brought out in this comparison."
+    },
+    {
+      "title": "Education Shapes the Susceptibility of the Mass Mind to Agitators",
+      "concept": "Crowd Suggestibility via Mass Discontent",
+      "category": "psychology",
+      "tags": [
+        "crowd-psychology",
+        "mass-mind",
+        "suggestion",
+        "discontent",
+        "herd",
+        "long-timeframe",
+        "sentiment-shift"
+      ],
+      "synopsis": "Le Bon argues that the way a population is educated determines the future temper of the crowd: a poorly-adapted system converts the once-indifferent masses into a discontented body primed to be swayed by any agitator's suggestions.",
+      "signals": [
+        "widespread systemic conditions (e.g. education, institutional structure) quietly building latent discontent over time",
+        "a previously neutral/indifferent population base gradually shifting toward grievance",
+        "populace primed to accept suggestions from vocal agitators or rhetoricians once a trigger appears",
+        "should be diagnosed from underlying preparation/conditions, not just current visible sentiment"
+      ],
+      "psychology": "The mind of the masses is malleable and is 'prepared' well in advance by slow-acting structural conditions; once a population's underlying mood is quietly shifted from neutral to discontented, it becomes highly suggestible and will follow whichever vocal actor offers a compelling narrative — the eventual eruption is the product of long, prior conditioning, not the immediate trigger.",
+      "keywords": {
+        "chart": [
+          "long basing/accumulation phase preceding a sentiment-driven breakout",
+          "slow-building volume divergence before a crowd-driven move"
+        ],
+        "news_sentiment": [
+          "rising public discontent",
+          "susceptibility to rhetoric",
+          "latent grievance building",
+          "crowd suggestibility",
+          "shift from apathy to unrest",
+          "populism",
+          "mass sentiment turning point"
+        ]
+      },
+      "content": "Have we digressed in what precedes from the psychology of crowds?\nAssuredly not. If we desire to understand the ideas and beliefs\nthat are germinating to-day in the masses, and will spring up\nto-morrow, it is necessary to know how the ground has been\nprepared. The instruction given the youth of a country allows of\na knowledge of what that country will one day be. The education\naccorded the present generation justifies the most gloomy\nprevisions. It is in part by instruction and education that the\nmind of the masses is improved or deteriorated. It was necessary\nin consequence to show how this mind has been fashioned by the\nsystem in vogue, and how the mass of the indifferent and the\nneutral has become progressively an army of the discontented\nready to obey all the suggestions of utopians and rhetoricians.\nIt is in the schoolroom that socialists and anarchists are found\nnowadays, and that the way is being paved for the approaching\nperiod of decadence for the Latin peoples."
+    }
+  ]
+}

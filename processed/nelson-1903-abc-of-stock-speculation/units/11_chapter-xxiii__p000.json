@@ -1,0 +1,124 @@
+{
+  "book": "nelson-1903-abc-of-stock-speculation",
+  "chapter": "11_chapter-xxiii",
+  "passage": 0,
+  "units": [
+    {
+      "title": "Speculating vs. Non-Speculating Brokers",
+      "concept": "Broker Conflict of Interest",
+      "category": "risk",
+      "tags": [
+        "broker",
+        "conflict-of-interest",
+        "counterparty-risk",
+        "advisory",
+        "neutral",
+        "general"
+      ],
+      "synopsis": "A broker who personally speculates has a biased incentive to steer clients into trades that mirror or support his own positions, so a non-speculating broker's advice is more trustworthy.",
+      "signals": [
+        "Broker actively trades for his own account",
+        "Firm's partnership articles forbid members from speculating",
+        "Large operators preferentially route manipulative orders through non-speculating houses"
+      ],
+      "psychology": "A speculating broker is swayed by his own market position and unconsciously (or deliberately) advises customers in ways that reinforce his personal trades, just as a physician avoids treating himself objectively.",
+      "keywords": {
+        "chart": [],
+        "news_sentiment": [
+          "broker conflict of interest",
+          "stockbroker regulation",
+          "proprietary trading disclosure"
+        ]
+      },
+      "content": "There are two classes of brokers dealing with the pub-\nlic: (1) the speculating stock broker, and (3) the non-\nspeculating stock broker.\n\nPreferably, the broker who does not speculate is to be\nemployed. He occupies an unprejudiced position toward\nthe market, and his opinion is therefore more valuable than\nthat of the broker who is a speculator, and is swayed this\nway and that by every turn in the market. What is more\nnatural than that he should advise his customer to trade\nas he is trading in the conviction that his judgment is\nright and in the belief that the customer's trade will help\nhis own?\n\nA physician will not prescribe for himself or his family\ntreatment that he will successfully prescribe for others.\nSome brokers acknowledge, without hesitation, that while\nthey can successfully advise and conduct the market opera-\ntions of other persons they are dismal failures in conduct-\ning ventures for their own account. Many firms of bro-\nkers— and they are to be preferred in the selection of a\nbroker — on signing articles of copartnership stipulate that\nno firm member shall be permitted to speculate. Experi-\nence has taught them that in this way only are the risks of\nthe stock commission trade minimized. Large operators\n\n112 THE ABC OF STOCK SPECULATION.\n\nselect houses of this class for the execution of manipula-\ntive orders whenever it is possible to do so. By so doing\nthey increase the margin of safety from the points of view\nof non-interference and financial stability.\n\nThere are traders who believe that the chances of suc-\ncess are increased when they trade with a firm which is\nidentified with the operations of a leading manipulator.\nAt times doubtless this selection is to be commended, pro-\nvided the trader always remembers that his interests are\ndistinctly a secondary consideration and that in an emer-\ngency the operator in question will protect himself even at\nthe expense of the customers."
+    },
+    {
+      "title": "Broker-Induced Overtrading (Churning)",
+      "concept": "Churning for Commission",
+      "category": "behavioral-bias",
+      "tags": [
+        "churning",
+        "commission",
+        "overtrading",
+        "conflicting-advice",
+        "neutral",
+        "broker"
+      ],
+      "synopsis": "Some brokers give contradictory advice to different customers on the same stock simply to encourage more trading and generate commissions, regardless of whether it benefits the client.",
+      "signals": [
+        "Broker tailors advice to what the customer already wants to hear",
+        "Same stock recommended as a buy to one client and a short sale to another within minutes",
+        "Frequent trade recommendations that generate commission churn",
+        "Customers close out at losses on minor fluctuations while the broker profits on commissions"
+      ],
+      "psychology": "Brokers exploit clients' existing biases and desire for confirmation, telling each customer what they want to hear to keep them trading, since commission income depends on transaction volume rather than client profitability.",
+      "keywords": {
+        "chart": [],
+        "news_sentiment": [
+          "broker churning",
+          "commission-driven trading",
+          "unsuitable trade recommendations"
+        ]
+      },
+      "content": "A trader in stocks should, when possible, make a study\nof his broker. He will find that brokers vary as much in\nmental habit and conscience as they do in appearance.\nThere are brokers who will ascertain what their customers\nare desirous of doing in the market and advise them ac-\ncordingly. The writer on more than one occasion has\nheard brokers offer advice that was absolutely contradic-\ntory in the effort to influence trading. For example: A\nwas advised to buy a certain stock, having expressed belief\nin the view that it would advance, while B, ten minutes\nlater was advised to sell the same stock short, having in-\nformed his broker that he believed in a decline. The\nsingular result was that both customers lost money, each\ntrader closing out at a loss on the minor fluctuations. The\nbroker encouraged \"trading\" and profited by his commis-\nsions. There are brokers who will strain their consciences\nto the point of spraining to encourage trading, but they\nshould not be difficult to detect."
+    },
+    {
+      "title": "Vetting a Broker's Reputation",
+      "concept": null,
+      "category": "risk",
+      "tags": [
+        "due-diligence",
+        "broker-selection",
+        "neutral",
+        "reputation",
+        "general"
+      ],
+      "synopsis": "Before opening an account, a trader should investigate a broker's track record, experience, and the nature of his client base and trading recommendations.",
+      "signals": [
+        "Is the broker an old or new hand in the business",
+        "Has the broker been historically successful",
+        "Are his customers permanent (long-term) or transient (short-lived)",
+        "Does he advise frequent or occasional trades"
+      ],
+      "psychology": "",
+      "keywords": {
+        "chart": [],
+        "news_sentiment": [
+          "broker due diligence",
+          "stockbroker reputation",
+          "client retention rate broker"
+        ]
+      },
+      "content": "In opening an account the reputation of a broker should\ncarry weight. Is he an old or a new hand? Has he been\nsuccessful? Are his customers of the permanent or tran-\nsient class? Does he advise frequent or occasional ven-\ntures ?"
+    },
+    {
+      "title": "The Broker's Emotional Detachment and the Honest Broker's Incentive",
+      "concept": null,
+      "category": "psychology",
+      "tags": [
+        "detachment",
+        "impassive",
+        "empathy",
+        "losses",
+        "broker",
+        "neutral"
+      ],
+      "synopsis": "A broker must remain emotionally impassive toward clients' losses to function effectively, especially during panics, while a genuinely honest broker still benefits long-term from his clients' profitability through reputation and repeat business.",
+      "signals": [
+        "Broker maintains a cool, unsympathetic demeanor toward client losses",
+        "Broker personally absorbs client losses as goodwill (cited case of $100,000 in personal checks)",
+        "Broker's advisory approach adapts to each client's mental and financial capacity"
+      ],
+      "psychology": "Excessive sympathy for losing clients would be as dangerous to a broker as a nurse becoming too emotionally attached to a dying patient; detachment is a professional necessity in panics. Conversely, an honest broker recognizes that a successful, profitable client base is his best advertisement, aligning his long-term self-interest with genuinely helping clients.",
+      "keywords": {
+        "chart": [],
+        "news_sentiment": [
+          "broker client relations",
+          "trading panic broker conduct",
+          "broker reputation client success"
+        ]
+      },
+      "content": "The exigencies of his trade require that the broker\nshould preserve an impassive demeanor. He must not be\ndisturbed by his clients' losses. If he were thus swayed\nby sentiment he would be in as dangerous a position as\nthe too sympathetic nurse at the bedside of a precariously\nsick patient. The broker is navigating a craft that calls\nfor a cool head at all times, especially in times of panic.\nIf he were to sympathize with every client who loses, he\nwould soon be a nervous wreck, retire from business or\nfind an exhausted bank account. A successful broker of\ntwenty years' experience has on his books small accounts\naggregating $100,009, which he made good with his per-\nsonal check, \"I doubt,\" said he, in discussing the subject,\n\"that I would pay those losses had I to do it again. The\nmen were ungrateful in almost every instance. As a prac-\ntice to be followed in trade I have no hesitation in con-\ndemning it. It is bad for the broker and bad for his\nclient.\"\n\nThe honest and capable broker wants to have his client\nmake money. A successful following is the best advertise-\nment a broker can have. He will try to advise his clients\nso that they will make money. His advisory attitude to\nhis client will be determined by the mental and financial\ncapabilities of his client and the latter^s attitude to the\nmarket and particular stocks."
+    }
+  ]
+}

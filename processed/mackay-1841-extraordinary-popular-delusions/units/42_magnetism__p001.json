@@ -1,0 +1,193 @@
+{
+  "book": "mackay-1841-extraordinary-popular-delusions",
+  "chapter": "42_magnetism",
+  "passage": 1,
+  "units": [
+    {
+      "title": "Ritual Induction, Convulsions, and Public Sensation",
+      "concept": "Crowd Contagion / Induced Mania",
+      "category": "psychology",
+      "tags": [
+        "neutral",
+        "mania",
+        "contagion",
+        "hysteria",
+        "capitulation",
+        "fear",
+        "greed",
+        "ritual"
+      ],
+      "synopsis": "A staged, sensory-heavy ritual performed by a charismatic authority figure escalates individual susceptibility into synchronized, self-reinforcing convulsive 'crises,' while the wider public reacts with polarized, saturating fervor for or against the doctrine.",
+      "signals": [
+        "escalating emotional/physical symptoms spreading from one participant to nearby others",
+        "a dominant symbolic authority figure whose gestures alone calm or intensify the crowd",
+        "a recognizable 'crisis' peak followed by an induced return to calm",
+        "public discourse becoming saturated and polarized into fierce defenders vs. fierce detractors",
+        "high-status endorsement (e.g. the queen) amplifying legitimacy independent of evidence"
+      ],
+      "psychology": "Suggestibility and emotional contagion under a perceived authority let sensation and expectation, rather than any real underlying force, drive escalating collective behavior; once controversy ignites, social identity and tribal loyalty entrench belief regardless of proof.",
+      "keywords": {
+        "chart": [
+          "blow-off top",
+          "capitulation spike",
+          "panic reversal",
+          "parabolic move",
+          "volume climax"
+        ],
+        "news_sentiment": [
+          "mania",
+          "hysteria",
+          "herd behavior",
+          "viral hype",
+          "polarized sentiment",
+          "media saturation"
+        ]
+      },
+      "content": "Then came in the assistant magnetisers, generally strong, handsome young men, to pour into the patient from their finger-tips fresh streams of the wondrous fluid. They embraced the patient between the knees, rubbed them gently down the spine and the course of the nerves, using gentle pressure upon the breasts of the ladies, and staring them out of countenance to magnetise them by the eye! All this time the most rigorous silence was maintained, with the exception of a few wild notes on the harmonica or the piano-forte, or the melodious voice of a hidden opera-singer swelling softly at long intervals. Gradually the cheeks of the ladies began to glow, their imaginations to become inflamed; and off they went, one after the other, in convulsive fits. Some of them sobbed and tore their hair, others laughed till the tears ran from their eyes, while others shrieked and screamed and yelled till they became insensible altogether.\n\nThis was the crisis of the delirium. In the midst of it, the chief actor made his appearance, waving his wand, like Prospero, to work new wonders. Dressed in a long robe of lilac-coloured silk richly embroidered with gold flowers, bearing in his hand a white magnetic rod, and with a look of dignity which would have sat well on an eastern caliph, he marched with solemn strides into the room. He awed the still sensible by his eye, and the violence of their symptoms diminished. He stroked the insensible with his hands upon the eye-brows and down the spine; traced figures upon their breast and abdomen with his long white wand, and they were restored to consciousness. They became calm, acknowledged his power, and said they felt streams of cold or burning vapour passing through their frames, according as he waved his wand or his fingers before them.\n\n\"It is impossible,\" says M. Dupotet, \"to conceive the sensation which Mesmer's experiments created in Paris. No theological controversy, in the earlier ages of the Catholic Church, was ever conducted with greater bitterness.\" His adversaries denied the discovery; some calling him a quack, others a fool, and others again, like the Abbé Fiard, a man who had sold himself to the Devil! His friends were as extravagant in their praise, as his foes were in their censure. Paris was inundated with pamphlets upon the subject, as many defending as attacking the doctrine. At court, the queen expressed herself in favour of it, and nothing else was to be heard of in society.",
+      "outcome": null
+    },
+    {
+      "title": "Evasion of Controlled Testing and Rent-Seeking Negotiation",
+      "concept": "Evasion of Falsification",
+      "category": "behavioral-bias",
+      "tags": [
+        "neutral",
+        "evasion",
+        "credibility",
+        "rent-seeking",
+        "stalling",
+        "self-interest"
+      ],
+      "synopsis": "Mesmer proposed a controlled head-to-head test of his method but abandoned it once the terms were not fully his own, then pivoted to lobbying for wealth and titles rather than proof, retreating when scrutiny closed in.",
+      "signals": [
+        "a promoter proposes a test, then rejects it once conditions require independent verification",
+        "demands for reward or recognition proportional to claimed importance rather than actual evidence delivered",
+        "refusal of a deal once it requires disclosure to independent, potentially unfavorable judges",
+        "a convenient exit ('retirement,' 'health reasons') timed just before an unfavorable verdict is likely"
+      ],
+      "psychology": "Motivated reasoning and self-interest lead a promoter to prioritize capturing reward over subjecting a claim to a test that could falsify it, using appeals to prestige and urgency to substitute for evidence.",
+      "keywords": {
+        "chart": [
+          "divergence between hype and confirmed results",
+          "no follow-through after claim"
+        ],
+        "news_sentiment": [
+          "stalling tactics",
+          "unverified claims",
+          "conflict of interest",
+          "insider negotiation"
+        ]
+      },
+      "content": "By the advice of M. D'Eslon, Mesmer challenged an examination of his doctrine by the Faculty of Medicine. He proposed to select twenty-four patients, twelve of whom he would treat magnetically, leaving the other twelve to be treated by the faculty according to the old and approved methods. He also stipulated that, to prevent disputes, the government should nominate certain persons who were not physicians, to be present at the experiments; and that the object of the inquiry should be, not how these effects were produced, but whether they were really efficacious in the cure of any disease. The faculty objected to limit the inquiry in this manner, and the proposition fell to the ground.\n\nMesmer now wrote to Marie Antoinette, with the view of securing her influence in obtaining for him the protection of government. He wished to have a château and its lands given to him, with a handsome yearly income, that he might be enabled to continue his experiments at leisure, untroubled by the persecution of his enemies. He hinted the duty of governments to support men of science, and expressed his fear, that if he met no more encouragement, he should be compelled to carry his great discovery to some other land more willing to appreciate him. \"In the eyes of your majesty,\" said he, \"four or five hundred thousand francs, applied to a good purpose, are of no account. The welfare and happiness of your people are every thing. My discovery ought to be received and rewarded with a munificence worthy of the monarch to whom I shall attach myself.\" The government at last offered him a pension of twenty thousand francs, and the cross of the order of St. Michael, if he had made any discovery in medicine, and would communicate it to physicians nominated by the king. The latter part of the proposition was not agreeable to Mesmer. He feared the unfavourable report of the king's physicians; and, breaking off the negotiation, spoke of his disregard of money, and his wish to have his discovery at once recognised by the government. He then retired to Spa, in a fit of disgust, upon pretence of drinking the waters for the benefit of his health.",
+      "outcome": null
+    },
+    {
+      "title": "The Royal Commission's Firsthand Observation of Mass Convulsions",
+      "concept": "Documented Crowd Contagion",
+      "category": "psychology",
+      "tags": [
+        "neutral",
+        "contagion",
+        "convulsion",
+        "observation",
+        "variance",
+        "fear",
+        "greed"
+      ],
+      "synopsis": "An independent royal commission (including Benjamin Franklin, Lavoisier, and Bailly) observed and documented the wildly varied, self-propagating convulsions of patients gathered around Mesmer's apparatus, noting how a mere look or gesture from the magnetiser could trigger or halt symptoms.",
+      "signals": [
+        "one participant's convulsion triggering symptoms in several nearby others",
+        "a wide range of individual reactions to an identical stimulus, from no effect to prolonged violent convulsion",
+        "symptom intensity tracking incidental stimuli (tempo of music) rather than any consistent causal mechanism",
+        "instant behavioral response to the leader's voice, look, or gesture regardless of the patient's state"
+      ],
+      "psychology": "Independent, systematic observation reveals that the phenomenon is driven by suggestion, expectation, and social contagion rather than a uniform physical cause, since responses vary enormously and track the leader's cues rather than any measurable input.",
+      "keywords": {
+        "chart": [
+          "correlated moves across unrelated names",
+          "reaction to catalyst without fundamental link"
+        ],
+        "news_sentiment": [
+          "independent commission",
+          "controlled observation",
+          "variance in reaction",
+          "crowd contagion documented"
+        ]
+      },
+      "content": "After he had left Paris, the Faculty of Medicine called upon M. D'Eslon, for the third and last time, to renounce the doctrine of animal magnetism, or be expelled from their body. M. D'Eslon, so far from doing this, declared that he had discovered new secrets, and solicited further examination. A royal commission of the Faculty of Medicine was, in consequence, appointed on the 12th of March 1784, seconded by another commission of the Académie des Sciences, to investigate the phenomena and report upon them. The first commission was composed of the principal physicians of Paris; while, among the eminent men comprised in the latter, were Benjamin Franklin, Lavoisier, and Bailly the historian of astronomy. Mesmer was formally invited to appear before this body, but absented himself from day to day, upon one pretence or another. M. D'Eslon was more honest, because he thoroughly believed in the phenomena, which it is to be questioned if Mesmer ever did, and regularly attended the sittings and performed experiments.\n\nBailly has thus described the scenes of which he was a witness in the course of this investigation. \"The sick persons, arranged in great numbers and in several rows around the _baquet_, receive the magnetism, by all these means: by the iron rods which convey it to them from the _baquet_--by the cords wound round their bodies--by the connexion of the thumb, which conveys to them the magnetism of their neighbours--and by the sounds of a piano-forte, or of an agreeable voice, diffusing the magnetism in the air. The patients were also directly magnetised by means of the finger and wand of the magnetiser moved slowly before their faces, above or behind their heads, and on the diseased parts, always observing the direction of the holes. The magnetiser acts by fixing his eyes on them. But above all, they are magnetised by the application of his hands and the pressure of his fingers on the hypochondres and on the regions of the abdomen; an application often continued for a long time--sometimes for several hours.\n\n\"Meanwhile the patients in their different conditions present a very varied picture. Some are calm, tranquil, and experience no effect. Others cough, spit, feel slight pains, local or general heat, and have sweatings. Others again are agitated and tormented with convulsions. These convulsions are remarkable in regard to the number affected with them, to their duration and force. As soon as one begins to be convulsed, several others are affected. The commissioners have observed some of these convulsions last more than three hours. They are accompanied with expectorations of a muddy viscous water, brought away by violent efforts. Sometimes streaks of blood have been observed in this fluid. These convulsions are characterised by the precipitous, involuntary motion of all the limbs, and of the whole body; by the contraction of the throat--by the leaping motions of the hypochondria and the epigastrium--by the dimness and wandering of the eyes--by piercing shrieks, tears, sobbing, and immoderate laughter. They are preceded or followed by a state of langour or reverie, a kind of depression, and sometimes drowsiness. The smallest sudden noise occasions a shuddering; and it was remarked, that the change of measure in the airs played on the piano-forte had a great influence on the patients. A quicker motion, a livelier melody, agitated them more, and renewed the vivacity of their convulsions.\n\n\"Nothing is more astonishing than the spectacle of these convulsions. One who has not seen them can form no idea of them. The spectator is as much astonished at the profound repose of one portion of the patients as at the agitation of the rest--at the various accidents which are repeated, and at the sympathies which are exhibited. Some of the patients may be seen devoting their attention exclusively to one another, rushing towards each other with open arms, smiling, soothing, and manifesting every symptom of attachment and affection. All are under the power of the magnetiser; it matters not in what state of drowsiness they may be, the sound of his voice--a look, a motion of his hand--brings them out of it. Among the patients in convulsions there are always observed a great many women, and very few men.\"[72]\n\n[72] _Rapport des Commissaires_, rédigé par M. Bailly. Paris, 1784.",
+      "outcome": null
+    },
+    {
+      "title": "Oversubscribed Secret-Scheme Fundraising and Franchise Expansion",
+      "concept": "Speculative Subscription Mania",
+      "category": "behavioral-bias",
+      "tags": [
+        "bullish",
+        "mania",
+        "oversubscription",
+        "speculation",
+        "greed",
+        "bubble",
+        "capital-raise"
+      ],
+      "synopsis": "Wealthy believers financed Mesmer through a subscription of shares sold purely on the promise of a secret method, which was oversubscribed far beyond its target, funding his return to Paris and the franchising of 'Societies of Harmony' across France.",
+      "signals": [
+        "capital raised on the promise of a secret/proprietary method with no independent proof of efficacy",
+        "an offering that fills quickly and is oversubscribed well beyond its stated size",
+        "rapid franchising of the scheme into new venues/regions once initial funding succeeds",
+        "participants motivated by fervent belief and access rather than demonstrated results"
+      ],
+      "psychology": "Greed, fear of missing out, and identification with a movement drive capital into an unproven scheme purely on promise and secrecy, with oversubscription itself reinforcing belief in legitimacy.",
+      "keywords": {
+        "chart": [
+          "oversubscribed offering",
+          "bubble inflow",
+          "rapid expansion after funding round"
+        ],
+        "news_sentiment": [
+          "crowdfunding hype",
+          "oversubscribed raise",
+          "secret method sold to investors",
+          "franchise expansion"
+        ]
+      },
+      "content": "These experiments lasted for about five months. They had hardly commenced, before Mesmer, alarmed at the loss both of fame and profit, determined to return to Paris. Some patients of rank and fortune, enthusiastic believers in his doctrine, had followed him to Spa. One of them named Bergasse, proposed to open a subscription for him, of one hundred shares, at one hundred louis each, on condition that he would disclose his secret to the subscribers, who were to be permitted to make whatever use they pleased of it. Mesmer readily embraced the proposal; and such was the infatuation, that the subscription was not only filled in a few days, but exceeded by no less a sum than one hundred and forty thousand francs.\n\nWith this fortune he returned to Paris, and recommenced his experiments, while the royal commission continued theirs. His admiring pupils, who had paid him so handsomely for his instructions, spread his fame over the country, and established in all the principal towns of France, \"Societies of Harmony,\" for trying experiments and curing all diseases by means of magnetism. Some of these societies were a scandal to morality, being joined by profligate men of depraved appetites, who took a disgusting delight in witnessing young girls in convulsions. Many of the pretended magnetisers were asserted at the time to be notorious libertines, who took that opportunity of gratifying their passions.",
+      "outcome": null
+    },
+    {
+      "title": "Debunking Report and Persistence of the Delusion After Exposure",
+      "concept": "Placebo Effect Exposed by Controlled Investigation",
+      "category": "psychology",
+      "tags": [
+        "bearish",
+        "debunking",
+        "placebo",
+        "reversal",
+        "reputation-collapse",
+        "contagion-spread"
+      ],
+      "synopsis": "The royal commission's report concluded that imagination, not any magnetic force, produced the observed effects—since results vanished when treatment was hidden from the patient—which ruined Mesmer's reputation, yet the underlying mania survived his fall and spread through imitators across countries.",
+      "signals": [
+        "an effect disappears once the mechanism is applied without the participant's knowledge (removing expectation)",
+        "a rigorous, impartial report reverses prior public sentiment and collapses the promoter's credibility",
+        "the promoter exits with the capital raised despite the debunking",
+        "the underlying trend/fad outlives its original promoter, resurfacing via new, often more extravagant imitators elsewhere"
+      ],
+      "psychology": "Even after a controlled, credible investigation proves an effect was driven purely by belief/expectation rather than any real force, popular credulity does not extinguish the trend — it merely transfers to new promoters, showing that debunking a leader does not debunk the mania itself.",
+      "keywords": {
+        "chart": [
+          "reversal after credible negative report",
+          "fad resurfacing under new name/leader"
+        ],
+        "news_sentiment": [
+          "independent audit debunks claim",
+          "reputation collapse",
+          "founder discredited but trend persists",
+          "copycat schemes"
+        ]
+      },
+      "content": "At last the commissioners published their report, which was drawn up by the illustrious and unfortunate Bailly. For clearness of reasoning and strict impartiality it has never been surpassed. After detailing the various experiments made, and their results, they came to the conclusion that the only proof advanced in support of animal magnetism was the effects it produced on the human body--that those effects could be produced without passes or other magnetic manipulations--that all these manipulations and passes and ceremonies never produce any effect at all if employed without the patient's knowledge; and that therefore imagination did, and animal magnetism did not, account for the phenomena.\n\nThis report was the ruin of Mesmer's reputation in France. He quitted Paris shortly after, with the three hundred and forty thousand francs which had been subscribed by his admirers, and retired to his own country, where he died in 1815, at the advanced age of eighty-one. But the seeds he had sown fructified of themselves, nourished and brought to maturity by the kindly warmth of popular credulity. Imitators sprang up in France, Germany, and England, more extravagant than their master, and claiming powers for the new science which its founder had never dreamt of. Among others, Cagliostro made good use of the delusion in extending his claims to be considered a master of the occult sciences. But he made no discoveries worthy to be compared to those of the Marquis de Puysegur and the Chevalier Barbarin, honest men, who began by deceiving themselves before they deceived others.",
+      "outcome": null
+    }
+  ]
+}

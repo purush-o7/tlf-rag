@@ -1,0 +1,142 @@
+{
+  "book": "nelson-1903-abc-of-stock-speculation",
+  "chapter": "21_chapter-xxxiii",
+  "passage": 6,
+  "units": [
+    {
+      "title": "Trading on Value, Not Price",
+      "concept": "Value vs. Price",
+      "category": "general",
+      "tags": [
+        "value-investing",
+        "price-vs-value",
+        "fundamental-analysis",
+        "long-term",
+        "buy-and-hold",
+        "stocks",
+        "neutral"
+      ],
+      "synopsis": "The main trend of prices follows changes in underlying value; the public's core error is watching price instead of value, so a trader who has studied a stock's rising value should buy it on sympathy declines and hold until price reflects that value.",
+      "signals": [
+        "Stock's value is rising due to improving earnings/conditions",
+        "No developments present that would neutralize the earnings improvement",
+        "Price has declined only in sympathy with other stocks, not due to its own deteriorating value",
+        "Price is currently low relative to the believed value"
+      ],
+      "psychology": "The public mistakenly reacts to short-term price movements rather than underlying value; intelligent trading requires studying conditions and earnings to form a justified opinion, distinguishing it from mere gambling on price guesses.",
+      "keywords": {
+        "chart": [
+          "price vs earnings divergence",
+          "sympathy decline",
+          "value breakout",
+          "long-term uptrend"
+        ],
+        "news_sentiment": [
+          "earnings growth",
+          "improving fundamentals",
+          "sector conditions",
+          "value investing"
+        ]
+      },
+      "content": "this, however, is merely an incident in the main tendency of prices, which, as a whole, is in accord with the values which grow out of changes in earnings. Temporary movements in the market should always be considered with reference to their bearing on the main movement. The great mistake made by the public is paying attention to prices instead of to values. Whoever knows that the value of a particular stock is rising under conditions which promise stability, and the absence of developments calculated to neutralize the effect of increasing earnings, should buy that stock whenever it declines in sympathy with other stocks, and hold it until the price is considered high enough for the value as it is believed to exist. This implies study and knowledge of the stock chosen, but this marks the difference between intelligent trading and mere gambling."
+    },
+    {
+      "title": "Intelligent Trading Begins with Study of Conditions",
+      "concept": null,
+      "category": "general",
+      "tags": [
+        "fundamental-analysis",
+        "patience",
+        "study",
+        "neutral",
+        "stock-selection",
+        "long-term"
+      ],
+      "synopsis": "Guessing price direction is gambling and its costs erode profits; real trading starts by assessing whether general conditions and a specific stock's value are improving, then buying and waiting patiently if the price is cheap relative to that rising value.",
+      "signals": [
+        "General economic/market conditions are improving or worsening",
+        "The specific stock is sharing in the general improvement (its value is rising)",
+        "Stock price is low relative to its rising value",
+        "Value continues increasing even if price is temporarily flat"
+      ],
+      "psychology": "Impatience and the urge to guess short-term direction lead to costly overtrading; discipline requires holding through inactivity once the value thesis is sound, trusting that price will eventually follow value.",
+      "keywords": {
+        "chart": [
+          "sideways consolidation before markup",
+          "flat price rising value",
+          "accumulation base"
+        ],
+        "news_sentiment": [
+          "improving business conditions",
+          "sector outlook",
+          "earnings trend confirmation"
+        ]
+      },
+      "content": "Anybody can guess whether a stock will go up or down, but it is only guessing and the cost of guessing will eat up most of the net profits of trading on pure guesses. Intelligent trading begins with study of conditions, and a justified opinion that the general situation is either growing better or worse. If general conditions are improving, ascertain if the particular stock to be dealt in is having a fair share of that general improvement. Is its value rising? If so, determine whether the price of the stock is low or high with reference to that value. If it is low, buy the stock and wait. Do not be discouraged if it does not move. The more value goes on increasing, the greater the certainty that rise in the stock will come."
+    },
+    {
+      "title": "Letting Profits Run: Buying More as Value Confirms the Advance",
+      "concept": "Let Profits Run",
+      "category": "risk",
+      "tags": [
+        "profit-taking",
+        "pyramiding",
+        "bullish",
+        "position-sizing",
+        "patience",
+        "long-term"
+      ],
+      "synopsis": "Once a rise begins, avoid cashing out for a quick 2-3 point gain; if the stock is still cheap relative to its value even after the advance, add to the position rather than selling, and hold until price catches up to value.",
+      "signals": [
+        "Stock begins to rise after a period of accumulation at low value-to-price ratio",
+        "Advance occurs but stock remains cheap relative to underlying value",
+        "Assumption of an imminent reaction tempts premature selling"
+      ],
+      "psychology": "The instinct to lock in a small quick profit or to sell in anticipation of a reaction works against the trader; large operators profit by forecasting value changes and holding/adding through the full move rather than trading back and forth.",
+      "keywords": {
+        "chart": [
+          "breakout continuation",
+          "adding to winning position",
+          "trend continuation after initial advance"
+        ],
+        "news_sentiment": [
+          "value still undervalued after rally",
+          "earnings upgrade following initial move"
+        ]
+      },
+      "content": "When it does come, do not take two or three points profit and then wait for a reaction, but consider whether the stock is still cheap at the advance, and if so, buy more, rather than sell under the assumption that the expected rise is underway. Keep the stock until the price appears to be up to the value and get a substantial profit."
+    },
+    {
+      "title": "How Large Operators Move Prices — and the Small Trader's Edge",
+      "concept": null,
+      "category": "general",
+      "tags": [
+        "large-operators",
+        "small-trader",
+        "accumulation",
+        "bullish",
+        "market-structure",
+        "long-term"
+      ],
+      "synopsis": "Large operators profit not from frequent trading but from accurately forecasting value changes, then buying in size and pushing price up to value; a small trader, though unable to move price himself, can ride along by holding sound positions while large operators and investors do the lifting.",
+      "signals": [
+        "Large operators accumulating a stock in quantity ahead of an anticipated value increase",
+        "Small trader holds a position based on sound value premises rather than trading activity"
+      ],
+      "psychology": "Confidence to hold comes from trusting one's value-based premises rather than one's own ability to influence price; the small operator depends on the collective buying power of large operators and investors to realize the value in price.",
+      "keywords": {
+        "chart": [
+          "accumulation by large players",
+          "institutional buying",
+          "markup phase"
+        ],
+        "news_sentiment": [
+          "institutional accumulation",
+          "large investor buying",
+          "smart money positioning"
+        ]
+      },
+      "content": "This is the way the large operators make their money; not by trading back and forth, but by accurate forecasts of coming changes in value, and then buying stocks in quantity and putting the price up to value. The small operator cannot put prices up, but if his premises are sound, he can hold stock with assurance that large operators and investors will put the price up for him."
+    }
+  ]
+}

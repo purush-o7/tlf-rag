@@ -1,0 +1,114 @@
+{
+  "book": "lebon-1895-the-crowd",
+  "chapter": "02_chapter-ii",
+  "passage": 3,
+  "units": [
+    {
+      "title": "Crowds' Underlying Conservatism Despite Revolutionary Violence",
+      "concept": "Crowd Conservatism",
+      "category": "behavioral-bias",
+      "tags": [
+        "neutral",
+        "herd-behavior",
+        "mean-reversion",
+        "capitulation",
+        "authority-following",
+        "volatility-fading",
+        "crowd-psychology"
+      ],
+      "synopsis": "Crowds appear revolutionary and violent but this is transitory; governed by unconscious hereditary instincts, they are fundamentally conservative and quickly tire of disorder, instinctively submitting to strong authority once chaos peaks.",
+      "signals": [
+        "sharp, violent-looking outbursts (panics, manias, sell-offs) that prove short-lived rather than structural",
+        "crowd/market quickly reverting to submission or a prior trend/authority after a chaotic spike",
+        "superficial changes in narrative or labeling with no real change in underlying behavior or trend"
+      ],
+      "psychology": "Crowds are ruled by unconscious, hereditary instincts that make them deeply conservative; despite seemingly revolutionary, violent outbursts, they soon weary of disorder and instinctively turn to servitude/authority, as when the most rebellious Jacobins became the loudest acclaimers of Bonaparte's iron rule.",
+      "keywords": {
+        "chart": [
+          "V-shaped reversal",
+          "panic spike fade",
+          "blow-off top reversion",
+          "capitulation wick recovery"
+        ],
+        "news_sentiment": [
+          "market panic subsides",
+          "flight to safety reversal",
+          "crowd reverts to consensus",
+          "volatility crush after shock"
+        ]
+      },
+      "content": "However, to believe in the predominance among crowds of\nrevolutionary instincts would be to entirely misconstrue their\npsychology. It is merely their tendency to violence that\ndeceives us on this point. Their rebellious and destructive\noutbursts are always very transitory. Crowds are too much\ngoverned by unconscious considerations, and too much subject in\nconsequence to secular hereditary influences not to be extremely\nconservative. Abandoned to themselves, they soon weary of\ndisorder, and instinctively turn to servitude. It was the\nproudest and most untractable of the Jacobins who acclaimed\nBonaparte with greatest energy when he suppressed all liberty and\nmade his hand of iron severely felt.\n\nIt is difficult to understand history, and popular revolutions in\nparticular, if one does not take sufficiently into account the\nprofoundly conservative instincts of crowds. They may be\ndesirous, it is true, of changing the names of their\ninstitutions, and to obtain these changes they accomplish at\ntimes even violent revolutions, but the essence of these\ninstitutions is too much the expression of the hereditary needs\nof the race for them not invariably to abide by it. Their\nincessant mobility only exerts its influence on quite superficial\nmatters. In fact they possess conservative instincts as\nindestructible as those of all primitive beings. Their fetishlike respect for all traditions is absolute; their unconscious\nhorror of all novelty capable of changing the essential\nconditions of their existence is very deeply rooted. Had\ndemocracies possessed the power they wield to-day at the time of\nthe invention of mechanical looms or of the introduction of\nsteam-power and of railways, the realisation of these inventions\nwould have been impossible, or would have been achieved at the\ncost of revolutions and repeated massacres. It is fortunate for\nthe progress of civilisation that the power of crowds only began\nto exist when the great discoveries of science and industry had\nalready been effected."
+    },
+    {
+      "title": "Crowd Anonymity Unleashes Latent Destructive Instincts",
+      "concept": "Deindividuation (Crowd Anonymity Effect)",
+      "category": "psychology",
+      "tags": [
+        "bearish",
+        "panic",
+        "mob-behavior",
+        "anonymity",
+        "impunity",
+        "destructive-instinct",
+        "crowd-psychology"
+      ],
+      "synopsis": "Observers who judge crowds only by their criminal acts conclude their morality is low; the real cause is that crowd anonymity grants individuals impunity, releasing primitive destructive instincts they would normally suppress out of personal risk.",
+      "signals": [
+        "collective behavior far more extreme or destructive than any participant would show alone",
+        "extreme acts occurring where individual accountability is diffused or hidden within a group",
+        "analysts judging overall crowd/market 'character' solely from its most extreme, sensational acts"
+      ],
+      "psychology": "Savage, destructive instincts lie dormant in individuals but are dangerous to express alone; inside an anonymous, irresponsible crowd the individual is assured impunity and so gives free rein to them, the same underlying impulse that drives both mob ferocity and the sanctioned thrill of the hunt.",
+      "keywords": {
+        "chart": [
+          "panic selling spike",
+          "capitulation volume surge",
+          "mob-driven crash",
+          "flash crash"
+        ],
+        "news_sentiment": [
+          "mob mentality selloff",
+          "panic selling anonymous crowd",
+          "market mania blame diffusion",
+          "herd panic no accountability"
+        ]
+      },
+      "content": "5. THE MORALITY OF CROWDS.\n\nTaking the word \"morality\" to mean constant respect for certain\nsocial conventions, and the permanent repression of selfish\nimpulses, it is quite evident that crowds are too impulsive and\ntoo mobile to be moral. If, however, we include in the term\nmorality the transitory display of certain qualities such as\nabnegation, self-sacrifice, disinterestedness, devotion, and the\nneed of equity, we may say, on the contrary, that crowds may\nexhibit at times a very lofty morality.\n\nThe few psychologists who have studied crowds have only\nconsidered them from the point of view of their criminal acts,\nand noticing how frequent these acts are, they have come to the\nconclusion that the moral standard of crowds is very low.\n\nDoubtless this is often the case; but why? Simply because our\nsavage, destructive instincts are the inheritance left dormant in\nall of us from the primitive ages. In the life of the isolated\nindividual it would be dangerous for him to gratify these\ninstincts, while his absorption in an irresponsible crowd, in\nwhich in consequence he is assured of impunity, gives him entire\nliberty to follow them. Being unable, in the ordinary course of\nevents, to exercise these destructive instincts on our fellowmen, we confine ourselves to exercising them on animals. The\npassion, so widespread, for the chase and the acts of ferocity of\ncrowds proceed from one and the same source. A crowd which\nslowly slaughters a defenceless victim displays a very cowardly\nferocity; but for the philosopher this ferocity is very closely\nrelated to that of the huntsmen who gather in dozens for the\npleasure of taking part in the pursuit and killing of a luckless\nstag by their hounds."
+    },
+    {
+      "title": "Crowds' Capacity for Collective Self-Sacrifice and Restraint",
+      "concept": "Collective Self-Sacrifice (Moralisation of the Individual by the Crowd)",
+      "category": "psychology",
+      "tags": [
+        "bullish",
+        "altruism",
+        "self-sacrifice",
+        "restraint",
+        "collective-devotion",
+        "unconscious-motivation",
+        "crowd-psychology"
+      ],
+      "synopsis": "Beyond their capacity for crime, crowds can also display disinterestedness, devotion, and self-restraint (moralisation) exceeding what isolated individuals typically show, driven by unconscious collective ideals rather than calculated self-interest.",
+      "signals": [
+        "crowd/market acting against apparent self-interest for a shared ideal or narrative rather than profit calculus",
+        "collective restraint shown in situations where individual greed or opportunism would normally dominate",
+        "coordinated action triggered by a rallying idea or perceived 'order' rather than by a direct financial incentive"
+      ],
+      "psychology": "Crowds are guided far more by unconscious impulses than by calculated personal interest, which lets them achieve both greater crime and greater virtue than any individual; being submerged in the group, individuals can display strict restraint or heroic self-sacrifice for a shared ideal that personal interest alone would never produce.",
+      "keywords": {
+        "chart": [
+          "conviction holding through drawdown",
+          "coordinated buying without profit trigger",
+          "loyalty-driven price floor"
+        ],
+        "news_sentiment": [
+          "retail investors hold despite losses",
+          "collective conviction rally",
+          "crowd restraint despite crash opportunity",
+          "ideological buying not profit driven"
+        ]
+      },
+      "content": "A crowd may be guilty of murder, incendiarism, and every kind of\ncrime, but it is also capable of very lofty acts of devotion,\nsacrifice, and disinterestedness, of acts much loftier indeed\nthan those of which the isolated individual is capable. Appeals\nto sentiments of glory, honour, and patriotism are particularly\nlikely to influence the individual forming part of a crowd, and\noften to the extent of obtaining from him the sacrifice of his\nlife. History is rich in examples analogous to those furnished\nby the Crusaders and the volunteers of 1793. Collectivities\nalone are capable of great disinterestedness and great devotion.\nHow numerous are the crowds that have heroically faced death for\nbeliefs, ideas, and phrases that they scarcely understood! The\ncrowds that go on strike do so far more in obedience to an order\nthan to obtain an increase of the slender salary with which they\nmake shift. Personal interest is very rarely a powerful motive\nforce with crowds, while it is almost the exclusive motive of the\nconduct of the isolated individual. It is assuredly not\nself-interest that has guided crowds in so many wars,\nincomprehensible as a rule to their intelligence--wars in which\nthey have allowed themselves to be massacred as easily as the\nlarks hypnotised by the mirror of the hunter.\n\nEven in the case of absolute scoundrels it often happens that the\nmere fact of their being in a crowd endows them for the moment\nwith very strict principles of morality. Taine calls attention\nto the fact that the perpetrators of the September massacres\ndeposited on the table of the committees the pocket-books and\njewels they had found on their victims, and with which they could\neasily have been able to make away. The howling, swarming,\nragged crowd which invaded the Tuileries during the revolution of\n1848 did not lay hands on any of the objects that excited its\nastonishment, and one of which would have meant bread for many\ndays.\n\nThis moralisation of the individual by the crowd is not certainly\na constant rule, but it is a rule frequently observed. It is\neven observed in circumstances much less grave than those I have\njust cited. I have remarked that in the theatre a crowd exacts\nfrom the hero of the piece exaggerated virtues, and it is a\ncommonplace observation that an assembly, even though composed of\ninferior elements, shows itself as a rule very prudish. The\ndebauchee, the souteneur, the rough often break out into murmurs\nat a slightly risky scene or expression, though they be very\nharmless in comparison with their customary conversation.\n\nIf, then, crowds often abandon themselves to low instincts, they\nalso set the example at times of acts of lofty morality. If\ndisinterestedness, resignation, and absolute devotion to a real\nor chimerical ideal are moral virtues, it may be said that crowds\noften possess these virtues to a degree rarely attained by the\nwisest philosophers. Doubtless they practice them unconsciously,\nbut that is of small import. We should not complain too much\nthat crowds are more especially guided by unconscious\nconsiderations and are not given to reasoning. Had they, in\ncertain cases, reasoned and consulted their immediate interests,\nit is possible that no civilisation would have grown up on our\nplanet and humanity would have had no history."
+    }
+  ]
+}

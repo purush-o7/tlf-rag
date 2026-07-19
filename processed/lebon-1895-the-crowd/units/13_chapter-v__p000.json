@@ -1,0 +1,176 @@
+{
+  "book": "lebon-1895-the-crowd",
+  "chapter": "13_chapter-v",
+  "passage": 0,
+  "units": [
+    {
+      "title": "Parliamentary Crowds as Heterogeneous, Non-Anonymous Crowds",
+      "concept": null,
+      "category": "psychology",
+      "tags": [
+        "neutral",
+        "crowd-behavior",
+        "groupthink",
+        "leader-influence",
+        "institutional",
+        "general"
+      ],
+      "synopsis": "Even formal, identifiable assemblies (parliaments) display the same core crowd traits as anonymous mobs—simplicity, irritability, suggestibility, exaggerated sentiment, and domination by a few leaders—though the belief that large groups decide more wisely than individuals is psychologically false.",
+      "signals": [
+        "large group of named, identifiable participants still shows herd-like uniformity of mood",
+        "debates converge to extreme or simplified positions rather than nuanced ones",
+        "a small subset of vocal leaders visibly steers group sentiment",
+        "collective decisions treated as 'wiser' simply because more people were involved"
+      ],
+      "psychology": "The assumption that numbers alone confer wisdom is an illusion; group composition (race, culture, institution) can dampen or amplify crowd traits but never eliminates them.",
+      "keywords": {
+        "chart": [
+          "crowd consensus breakdown",
+          "committee-driven price moves",
+          "institutional herd positioning"
+        ],
+        "news_sentiment": [
+          "group consensus vs individual dissent",
+          "committee/board decision sentiment",
+          "collective decision-making bias"
+        ]
+      },
+      "content": "In parliamentary assemblies we have an example of heterogeneous crowds that are not anonymous. Although the mode of election of their members varies from epoch to epoch, and from nation to nation, they present very similar characteristics. In this case the influence of the race makes itself felt to weaken or exaggerate the characteristics common to crowds, but not to prevent their manifestation. The parliamentary assemblies of the most widely different countries, of Greece, Italy, Portugal, Spain, France, and America present great analogies in their debates and votes, and leave the respective governments face to face with identical difficulties.\n\nMoreover, the parliamentary system represents the ideal of all modern civilised peoples. The system is the expression of the idea, psychologically erroneous, but generally admitted, that a large gathering of men is much more capable than a small number of coming to a wise and independent decision on a given subject.\n\nThe general characteristics of crowds are to be met with in parliamentary assemblies: intellectual simplicity, irritability, suggestibility, the exaggeration of the sentiments and the preponderating influence of a few leaders. In consequence, however, of their special composition parliamentary crowds offer some distinctive features, which we shall point out shortly."
+    },
+    {
+      "title": "Oversimplification of Complex Problems (the Jacobin Pattern)",
+      "concept": "Oversimplification Bias (Dogmatic Reductionism)",
+      "category": "behavioral-bias",
+      "tags": [
+        "bearish",
+        "bullish",
+        "narrative-driven",
+        "dogmatism",
+        "extreme-positioning",
+        "groupthink"
+      ],
+      "synopsis": "Crowds instinctively reduce complicated problems to simple abstract principles applied universally, and members exaggerate and push those principles to extremes—exemplified by the Jacobins, who applied fixed dogmas regardless of unfolding events.",
+      "signals": [
+        "a complex, multi-causal situation is explained away by one simple slogan or rule",
+        "adherents push a thesis to its most extreme logical conclusion",
+        "commentary ignores unfolding contrary evidence in favor of the fixed narrative",
+        "narrative differs by faction/party but each pushes its own version dogmatically"
+      ],
+      "psychology": "Belonging to a group inflates members' confidence in their own simplified principles, driving them toward destructive, extreme applications rather than nuanced adaptation to events.",
+      "keywords": {
+        "chart": [
+          "extreme one-sided positioning",
+          "narrative-driven breakout",
+          "dogmatic trend-following into extremes"
+        ],
+        "news_sentiment": [
+          "oversimplified market narrative",
+          "single-cause explanation for complex move",
+          "extreme bullish/bearish consensus narrative"
+        ]
+      },
+      "content": "Simplicity in their opinions is one of their most important characteristics. In the case of all parties, and more especially so far as the Latin peoples are concerned, an invariable tendency is met with in crowds of this kind to solve the most complicated social problems by the simplest abstract principles and general laws applicable to all cases. Naturally the principles vary with the party; but owing to the mere fact that the individual members are a part of a crowd, they are always inclined to exaggerate the worth of their principles, and to push them to their extreme consequences. In consequence parliaments are more especially representative of extreme opinions.\n\nThe most perfect example of the ingenuous simplification of opinions peculiar to assemblies is offered by the Jacobins of the French Revolution. Dogmatic and logical to a man, and their brains full of vague generalities, they busied themselves with the application of fixed-principles without concerning themselves with events. It has been said of them, with reason, that they went through the Revolution without witnessing it. With the aid of the very simple dogmas that served them as guide, they imagined they could recast society from top to bottom, and cause a highly refined civilisation to return to a very anterior phase of the social evolution. The methods they resorted to to realise their dream wore the same stamp of absolute ingenuousness. They confined themselves, in reality, to destroying what stood in their way. All of them, moreover--Girondists, the Men of the Mountain, the Thermidorians, &c.--were alike animated by the same spirit."
+    },
+    {
+      "title": "Suggestibility Has Limits: Fixed Opinions on Vested Interests vs. Volatile Opinions Elsewhere",
+      "concept": "Anchoring on Vested-Interest Positions with Volatile Consensus Elsewhere",
+      "category": "behavioral-bias",
+      "tags": [
+        "neutral",
+        "fixed-opinion",
+        "indecision",
+        "vested-interest",
+        "sentiment-shift",
+        "whipsaw"
+      ],
+      "synopsis": "On matters touching direct self-interest, crowd members hold rigid, unshakeable opinions regardless of argument; on general questions they have no fixed view and swing rapidly under competing leader suggestions, producing an overall climate of indecision.",
+      "signals": [
+        "no argument, however skilled, moves opinion on positions tied to personal/constituent interest",
+        "on broad, non-vested-interest questions, sentiment flips within a very short time span",
+        "contradictory actions taken in close succession (e.g., a rule passed then effectively nullified by amendment)",
+        "overall group posture is dominated by indecision because general (non-fixed) questions are more numerous"
+      ],
+      "psychology": "A latent, ever-present suggestion from one's own vested-interest base outweighs and cancels out all other persuasion on those specific topics, while genuinely open questions leave members torn between rival leaders' suggestions, producing hesitation and reversal.",
+      "keywords": {
+        "chart": [
+          "stubborn support/resistance held by vested holders",
+          "rapid sentiment reversal on macro-driven names",
+          "whipsaw price action amid indecision"
+        ],
+        "news_sentiment": [
+          "entrenched retail positioning unmoved by news",
+          "fast sentiment flip-flop on general market questions",
+          "conflicting analyst calls causing indecisive price action"
+        ]
+      },
+      "content": "Parliamentary crowds are very open to suggestion; and, as in the case of all crowds, the suggestion comes from leaders possessing prestige; but the suggestibility of parliamentary assemblies has very clearly defined limits, which it is important to point out.\n\nOn all questions of local or regional interest every member of an assembly has fixed, unalterable opinions, which no amount of argument can shake. The talent of a Demosthenes would be powerless to change the vote of a Deputy on such questions as protection or the privilege of distilling alcohol, questions in which the interests of influential electors are involved. The suggestion emanating from these electors and undergone before the time to vote arrives, sufficiently outweighs suggestions from any other source to annul them and to maintain an absolute fixity of opinion.[27]\n\n[27] The following reflection of an English parliamentarian of long experience doubtless applies to these opinions, fixed beforehand, and rendered unalterable by electioneering necessities: \"During the fifty years that I have sat at Westminster, I have listened to thousands of speeches; but few of them have changed my opinion, not one of them has changed my vote.\"\n\nOn general questions--the overthrow of a Cabinet, the imposition of a tax, &c.--there is no longer any fixity of opinion, and the suggestions of leaders can exert an influence, though not in quite the same way as in an ordinary crowd. Every party has its leaders, who possess occasionally an equal influence. The result is that the Deputy finds himself placed between two contrary suggestions, and is inevitably made to hesitate. This explains how it is that he is often seen to vote in contrary fashion in an interval of a quarter of an hour or to add to a law an article which nullifies it; for instance, to withdraw from employers of labour the right of choosing and dismissing their workmen, and then to very nearly annul this measure by an amendment.\n\nIt is for the same reason that every Chamber that is returned has some very stable opinions, and other opinions that are very shifting. On the whole, the general questions being the more numerous, indecision is predominant in the Chamber--the indecision which results from the ever- present fear of the elector, the suggestion received from whom is always latent, and tends to counterbalance the influence of the leaders."
+    },
+    {
+      "title": "Leaders Rule Through Prestige, Not Argument, and Rarely Lead Opinion—They Follow It",
+      "concept": "Authority/Prestige Bias in Leader-Following",
+      "category": "behavioral-bias",
+      "tags": [
+        "neutral",
+        "leader-influence",
+        "prestige",
+        "herd-following",
+        "small-minority",
+        "guru-effect"
+      ],
+      "synopsis": "A crowd cannot function without a master; leaders dominate assemblies (and their votes) almost entirely through personal prestige rather than the strength of their arguments, and that prestige can vanish instantly, while the leader typically follows rather than shapes prevailing public opinion.",
+      "signals": [
+        "votes/decisions of the whole group actually reflect the opinion of a small leading minority",
+        "a leader's speeches earn no more applause or credibility than a rival despite objectively superior intellect or eloquence (cf. Victor Hugo vs. Felix Pyat, Edgar Quinet)",
+        "a leader's influence evaporates abruptly once prestige is lost (e.g., electoral defeat)",
+        "the leader's positions turn out, in hindsight, to have merely echoed pre-existing public sentiment rather than originated it"
+      ],
+      "psychology": "The crowd's submission to a leader is not gratitude or rational assessment of service rendered—it is unconditional deference to prestige itself; a leader endowed with prestige wields near-absolute power until that prestige is stripped away.",
+      "keywords": {
+        "chart": [
+          "guru-call-driven rally or selloff",
+          "concentrated influence from a handful of large players",
+          "sudden collapse of a leading voice's market impact"
+        ],
+        "news_sentiment": [
+          "influencer/analyst prestige collapse",
+          "market guru followed despite weak reasoning",
+          "leading voice merely echoing crowd sentiment rather than driving it"
+        ]
+      },
+      "content": "Still, it is the leaders who are definitely the masters in those numerous discussions, with regard to the subject-matter of which the members of an assembly are without strong preconceived opinions.\n\nThe necessity for these leaders is evident, since, under the name of heads of groups, they are met with in the assemblies of every country. They are the real rulers of an assembly. Men forming a crowd cannot do without a master, whence it results that the votes of an assembly only represent, as a rule, the opinions of a small minority.\n\nThe influence of the leaders is due in very small measure to the arguments they employ, but in a large degree to their prestige. The best proof of this is that, should they by any circumstance lose their prestige, their influence disappears.\n\nThe prestige of these political leaders is individual, and independent of name or celebrity: a fact of which M. Jules Simon gives us some very curious examples in his remarks on the prominent men of the Assembly of 1848, of which he was a member:--\n\n\"Two months before he was all-powerful, Louis Napoleon was entirely without the least importance.\n\n\"Victor Hugo mounted the tribune. He failed to achieve success. He was listened to as Felix Pyat was listened to, but he did not obtain as much applause. `I don't like his ideas,' Vaulabelle said to me, speaking of Felix Pyat,' but he is one of the greatest writers and the greatest orator of France.' Edgar Quinet, in spite of his exceptional and powerful intelligence, was held in no esteem whatever. He had been popular for awhile before the opening of the Assembly; in the Assembly he had no popularity.\n\n\"The splendour of genius makes itself less felt in political assemblies than anywhere else. They only give heed to eloquence appropriate to the time and place and to party services, not to services rendered the country. For homage to be rendered Lamartine in 1848 and Thiers in 1871, the stimulant was needed of urgent, inexorable interest. As soon as the danger was passed the parliamentary world forgot in the same instant its gratitude and its fright.\"\n\nI have quoted the preceding passage for the sake of the facts it contains, not of the explanations it offers, their psychology being somewhat poor. A crowd would at once lose its character of a crowd were it to credit its leaders with their services, whether of a party nature or rendered their country. The crowd that obeys a leader is under the influence of his prestige, and its submission is not dictated by any sentiment of interest or gratitude.\n\nIn consequence the leader endowed with sufficient prestige wields almost absolute power. The immense influence exerted during a long series of years, thanks to his prestige, by a celebrated Deputy,[28] beaten at the last general election in consequence of certain financial events, is well known. He had only to give the signal and Cabinets were overthrown. A writer has clearly indicated the scope of his action in the following lines:--\n\n[28] M. Clemenceau.--Note of the Translator.\n\n\"It is due, in the main, to M. X---- that we paid three times as dearly as we should have done for Tonkin, that we remained so long on a precarious footing in Madagascar, that we were defrauded of an empire in the region of the Lower Niger, and that we have lost the preponderating situation we used to occupy in Egypt. The theories of M. X---- have cost us more territories than the disasters of Napoleon I.\"\n\nWe must not harbour too bitter a grudge against the leader in question. It is plain that he has cost us very dear; but a great part of his influence was due to the fact that he followed public opinion, which, in colonial matters, was far from being at the time what it has since become. A leader is seldom in advance of public opinion; almost always all he does is to follow it and to espouse all its errors."
+    },
+    {
+      "title": "Persuasion by Confident Assertion, Not Evidence",
+      "concept": "Persuasion by Assertion (Rhetoric over Evidence)",
+      "category": "psychology",
+      "tags": [
+        "neutral",
+        "rhetoric",
+        "confirmation-bias",
+        "sentiment-driven",
+        "unverified-claims",
+        "narrative"
+      ],
+      "synopsis": "Effective leaders address crowds not through proof but through the fascinating power of words, phrases, and images—confident, unsupported assertions and striking generalities sway even serious, deliberative bodies like the English Parliament.",
+      "signals": [
+        "eloquence relies on energetic, unproven affirmations and vivid imagery rather than substantiated argument",
+        "arguments given are only 'summary'—thin support behind a strong assertion",
+        "debate reduces to an exchange of weak generalities and personal attacks",
+        "striking, general assertions gain wide acceptance even though unverified or unverifiable"
+      ],
+      "psychology": "A democratic crowd's imagination is captured far more by confidently phrased general claims than by rigorous, verifiable reasoning.",
+      "keywords": {
+        "chart": [
+          "price move driven by slogan/catchphrase rather than data",
+          "sentiment rally on unverified claims"
+        ],
+        "news_sentiment": [
+          "confident unsubstantiated market claims",
+          "headline-driven sentiment on unverified assertions",
+          "rhetoric-driven rally lacking supporting data"
+        ]
+      },
+      "content": "The means of persuasion of the leaders we are dealing with, apart from their prestige, consist in the factors we have already enumerated several times. To make a skilful use of these resources a leader must have arrived at a comprehension, at least in an unconscious manner, of the psychology of crowds, and must know how to address them. He should be aware, in particular, of the fascinating influence of words, phrases, and images. He should possess a special description of eloquence, composed of energetic affirmations--unburdened with proofs-- and impressive images, accompanied by very summary arguments. This is a kind of eloquence that is met with in all assemblies, the English Parliament included, the most serious though it is of all.\n\n\"Debates in the House of Commons,\" says the English philosopher Maine, \"may be constantly read in which the entire discussion is confined to an exchange of rather weak generalities and rather violent personalities. General formulas of this description exercise a prodigious influence on the imagination of a pure democracy. It will always be easy to make a crowd accept general assertions, presented in striking terms, although they have never been verified, and are perhaps not susceptible of verification.\""
+    }
+  ]
+}

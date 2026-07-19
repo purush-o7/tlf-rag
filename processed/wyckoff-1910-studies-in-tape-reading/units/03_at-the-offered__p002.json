@@ -1,0 +1,42 @@
+{
+  "book": "wyckoff-1910-studies-in-tape-reading",
+  "chapter": "03_at-the-offered",
+  "passage": 2,
+  "units": [
+    {
+      "title": "Close Stop Orders in Active Tape Reading",
+      "concept": "Mental Stop-Loss Orders",
+      "category": "risk",
+      "tags": [
+        "risk-management",
+        "stop-loss",
+        "scalping",
+        "intraday",
+        "discipline",
+        "neutral"
+      ],
+      "synopsis": "A record of fifteen short-term trades (seven long, eight short) over two volatile sessions shows thirteen profits and only one loss, attributed to protecting every position with a tight stop-loss, often kept mentally rather than placed on the floor so it could be adjusted or cancelled instantly.",
+      "signals": [
+        "Trading a narrow, active range (here roughly 3.5 points) with numerous back-and-forth opportunities",
+        "Every entry protected by a stop no more than 1/8 to 1/4 point from the entry price",
+        "Stops held 'in the head' rather than placed on the floor during fast, active trading so they can be moved or cancelled quickly",
+        "Stop executed 'at the market' once the price hits the trigger figure"
+      ],
+      "psychology": "Discipline and speed of reaction outweigh being right on direction; the trader accepts many small, tightly-capped losses as the cost of staying in the game, which is what lets a high win rate (13 of 15) translate into net profit even with frequent trading.",
+      "keywords": {
+        "chart": [
+          "tight range consolidation",
+          "intraday volatility",
+          "stop-loss placement",
+          "scalping range 166-170"
+        ],
+        "news_sentiment": [
+          "tape reading discipline",
+          "stop-loss management",
+          "active trading risk control"
+        ]
+      },
+      "content": "It will be observed that out of fifteen\ntransactions, figuring on the buying and\nselling prices alone, there were thirteen\nprofits and only one loss. One trans-\naction showed neither profit nor loss.\n\nSeven trades were on the long side\nand eight on the short. The stock fluc-\ntuated between i66^4 an(i 170^ (3^\npoints) during these two sessions (No-\nvember 22 and 23), and gave numerous\ntrading opportunities.\n\nAll transactions were protected by a\nclose stop, in some cases not more than\nl/$ or y^ from the original buying or sell-\ning price. These stop orders were not\nalways put on the floor for the reason\nthat in such active trading, stops could\nbe changed or cancelled more quickly\nwhen they were carried in the head and\nexecuted \"at the market\" when the price\nhit the required figure."
+    }
+  ]
+}

@@ -1,0 +1,118 @@
+{
+  "book": "lebon-1895-the-crowd",
+  "chapter": "13_chapter-v",
+  "passage": 3,
+  "units": [
+    {
+      "title": "Civilizational Growth Ceiling and the Onset of Decline",
+      "concept": null,
+      "category": "psychology",
+      "tags": [
+        "bearish",
+        "cyclical",
+        "exhaustion",
+        "macro",
+        "long-term",
+        "distribution"
+      ],
+      "synopsis": "Once a civilization (or by extension any long cycle) reaches peak complexity and strength it stops growing, and the cessation of growth inevitably triggers decline, first visible as a fading of the guiding 'ideal' that structures depend on.",
+      "signals": [
+        "growth plateaus after reaching a peak level of strength/complexity",
+        "weakening of the animating ideal precedes visible decline",
+        "religious, political, and social structures begin to be shaken as the ideal pales"
+      ],
+      "psychology": "Time is framed as a destructive force that inevitably follows creation; decline originates internally, in the erosion of shared belief, well before it becomes externally obvious.",
+      "keywords": {
+        "chart": [
+          "cycle top",
+          "growth exhaustion",
+          "momentum plateau",
+          "distribution phase"
+        ],
+        "news_sentiment": [
+          "peak growth narrative",
+          "waning consensus",
+          "structural weakening",
+          "institutional decline"
+        ]
+      },
+      "content": "After having exerted its creative action, time begins that work\nof destruction from which neither gods nor men escape. Having\nreached a certain level of strength and complexity a civilisation\nceases to grow, and having ceased to grow it is condemned to a\nspeedy decline. The hour of its old age has struck.\n\nThis inevitable hour is always marked by the weakening of the\nideal that was the mainstay of the race. In proportion as this\nideal pales all the religious, political, and social structures\ninspired by it begin to be shaken."
+    },
+    {
+      "title": "Fragmentation: Individual Egoism Replacing Collective Cohesion",
+      "concept": null,
+      "category": "behavioral-bias",
+      "tags": [
+        "bearish",
+        "fragmentation",
+        "individualism",
+        "divergence",
+        "dependency",
+        "control"
+      ],
+      "synopsis": "As the shared ideal fades, collective cohesion dissolves into self-interested individualism; even as personal capability may rise, the group's unity, character, and capacity for coordinated action weaken, forcing reliance on external authority to hold things together.",
+      "signals": [
+        "rise of individual egoism displacing collective/group interest",
+        "weakening of character and lessening of capacity for coordinated action",
+        "growing dependence on the state or central authority to direct behavior",
+        "cohesion maintained only artificially, via traditions and institutions rather than genuine shared purpose"
+      ],
+      "psychology": "Individuals lose a shared organizing purpose and default to self-interested, uncoordinated behavior; institutions and traditions provide only artificial, temporary cohesion that masks underlying fragmentation.",
+      "keywords": {
+        "chart": [
+          "narrowing breadth",
+          "weak participation",
+          "divergence",
+          "leadership rotation"
+        ],
+        "news_sentiment": [
+          "policy intervention",
+          "centralization",
+          "loss of consensus",
+          "fragmented sentiment",
+          "self-interest driven behavior"
+        ]
+      },
+      "content": "With the progressive perishing of its ideal the race loses more\nand more the qualities that lent it its cohesion, its unity, and\nits strength. The personality and intelligence of the individual\nmay increase, but at the same time this collective egoism of the\nrace is replaced by an excessive development of the egoism of the\nindividual, accompanied by a weakening of character and a\nlessening of the capacity for action. What constituted a people,\na unity, a whole, becomes in the end an agglomeration of\nindividualities lacking cohesion, and artificially held together\nfor a time by its traditions and institutions. It is at this\nstage that men, divided by their interests and aspirations, and\nincapable any longer of self-government, require directing in\ntheir pettiest acts, and that the State exerts an absorbing\ninfluence."
+    },
+    {
+      "title": "The Crumbling Edifice: Brilliant Facade Before Collapse",
+      "concept": null,
+      "category": "psychology",
+      "tags": [
+        "bearish",
+        "reversal",
+        "euphoria",
+        "facade",
+        "fragility",
+        "blow-off-top",
+        "cyclical"
+      ],
+      "synopsis": "When the ideal is entirely lost, the group reverts to an unstable crowd state; it can still look outwardly brilliant on inherited past strength, but is in reality a fragile structure destined to collapse at the first shock, completing the full cycle from barbarism to civilization to decline and death.",
+      "signals": [
+        "apparent outward brilliance or strength despite underlying instability",
+        "the 'populace becomes sovereign' as directing/elite influence is lost",
+        "structure survives only on the momentum of a long past, not current substance",
+        "vulnerability to sudden collapse at 'the first storm' (any triggering event)"
+      ],
+      "psychology": "The crowd state is inherently unstable, directionless, and at the mercy of chance; strength is illusory or inherited rather than structurally sound, so collapse can arrive suddenly once a triggering event occurs, closing the full rise-and-decline cycle.",
+      "keywords": {
+        "chart": [
+          "blow-off top",
+          "false strength",
+          "exhaustion top",
+          "legacy support break",
+          "sudden collapse"
+        ],
+        "news_sentiment": [
+          "euphoria",
+          "complacency",
+          "hidden fragility",
+          "trigger event",
+          "black swan catalyst"
+        ]
+      },
+      "content": "With the definite loss of its old ideal the genius of the race\nentirely disappears; it is a mere swarm of isolated individuals\nand returns to its original state--that of a crowd. Without\nconsistency and without a future, it has all the transitory\ncharacteristics of crowds. Its civilisation is now without\nstability, and at the mercy of every chance. The populace is\nsovereign, and the tide of barbarism mounts. The civilisation\nmay still seem brilliant because it possesses an outward front,\nthe work of a long past, but it is in reality an edifice\ncrumbling to ruin, which nothing supports, and destined to fall\nin at the first storm.\n\nTo pass in pursuit of an ideal from the barbarous to the\ncivilised state, and then, when this ideal has lost its virtue,\nto decline and die, such is the cycle of the life of a people."
+    }
+  ]
+}

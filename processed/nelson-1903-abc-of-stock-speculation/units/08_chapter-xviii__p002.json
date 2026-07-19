@@ -1,0 +1,176 @@
+{
+  "book": "nelson-1903-abc-of-stock-speculation",
+  "chapter": "08_chapter-xviii",
+  "passage": 2,
+  "units": [
+    {
+      "title": "The Genesis and Evaluation of Wall Street Rumors",
+      "concept": "Rumor Trading",
+      "category": "psychology",
+      "tags": [
+        "rumors",
+        "news-sentiment",
+        "unreliable-sources",
+        "dividend-announcement",
+        "fear",
+        "speculation",
+        "verification",
+        "stocks"
+      ],
+      "synopsis": "Explains how rumors proliferate ahead of anticipated corporate events like dividend meetings, and gives a practical rule for judging rumor reliability based on how specific and first-hand the source is.",
+      "signals": [
+        "Rumor volume spikes ahead of scheduled events (dividend meetings, control changes)",
+        "Vague attribution ('I hear,' 'they say,' 'it is said') signals a rumor to disbelieve",
+        "A named, first-hand, definite authority makes a rumor worth investigating",
+        "Rumors thicken during panics, often alleging a house is 'in trouble'",
+        "Genuine failures are typically unheralded and rarely preceded by rumors",
+        "About 90 percent of rumors prove untrue"
+      ],
+      "psychology": "Rumor-makers exploit anticipation of known upcoming events, and the crowd is prone to spread and trade on unverified information; disciplined speculators must apply skepticism calibrated to the specificity and credibility of a rumor's source.",
+      "keywords": {
+        "chart": [
+          "pre-event volatility",
+          "dividend meeting",
+          "rumor-driven price spike"
+        ],
+        "news_sentiment": [
+          "unconfirmed report",
+          "it is reported",
+          "dividend cut rumor",
+          "company in trouble rumor",
+          "rumor denial"
+        ]
+      },
+      "content": "The genesis of a Wall Street rumor is a curious thing\nin itself. It is the function of the news bureau and the\nnewspaper to print rumors whenever they appear to have\nfoundation in fact. A rumor should always be verified\nbefore it is spread l)roadcast;, but this sound rule of the\nnewspaper is as often ignored as it is followed. Humors\nare thickest regarding coming events which, according to\nthe old adage, cast their shadows l)efore.\n\nFor the purpose of illustration we will say that the\nAlphabet Mining Company is to have a dividend meeting\non the loth of the month. A change is to be made in the\ndividend as the company is doing a poor business. The\nrate of dividend had been 6 per cent, ^per annum. It is\nreasonable to say that between the 10th and the 15th fol-\nlowing will be some of the rumors:\n\n(1) The dividend will be passed.\n\n(3) The dividend will be reduced to 4 per cent.\n\n(3) A director says that the present dividend will\nbe maintained as the situation is not as bad as represented.\n\n(4) The dividend will be reduced to 5 per cent.\n\n(5) The directors will postpone their meeting.\n\nAnd so on others suggest themselves as even more com-\nmonplace. Or it may be a railroad meeting when it is\nintended to advance the rate of dividend and the com-\npany has been subjected to rumors of change of control,-\nPrior to such a meeting the rumor maker is a very busy\nman.\n\nAgain, in times of panic, the writer has found it diffi-\ncult to walk a few blocks in the Wall Street district with-\nout being stopped and \"confidentially\" informed that such\n\n98 THE ABC OF STOCK SPECULATION\".\n\nand-such a house is \"in trouble.\" It is then that great\nmischief and injury can be accomplished by the news-\npaper writer, who must use tact and discretion in \"killing\"\"\nsuch rumors as they arise, for they are rarely based on\nfacts. When failures occur, they are frequently unher-\nalded and rarely preceded by rumors.\n\nWhen private wires between New York, Boston and\nChicago become commonplace the two latter cities become\nresponsible for many Wall Street rumors. Chicago in par-\nticular seemed to keep a stereotyped line which read : \"It\n\nis reported that is dead.\" The blank space was\n\nfilled in with the name of the President of the United\nStates or that of any other person who would attract\nspeedy attention. Boston's fancy ran to the creation of\nbeautiful stories of mining, industrial and railroad deals.\nAt times they have been worthy of an Indiana novelist\nfor power of imagination and gift of expression.\n\nThe newspaper writer acquires the knack of almost\nknowing offhand the truth or falsity of a rumor. If it\noriginates with a man who prefaces his statement with\n\"I hear,\" \"They say,\" \"It is said,\" \"A man I don't know\nsays,\" or any other source of information equally unrelia-\nble, it is well to disbelieve the rumor. If a definite au-\nthority is named for the rumor, and it is not received at\nsecond or third hand, then you may have something worthy\nof investigation. A rumor is known by its father. A\nspeculator should study the relative values of rumors and\nlearn to take advantage of their market effects, always\nremembering that 90 per cent, of them are not true, but\nthat fi'ctioti as well as fact prevails in price making."
+    },
+    {
+      "title": "The Financial Writer's Role: Diagnosis, Not Prescription",
+      "concept": null,
+      "category": "psychology",
+      "tags": [
+        "media-literacy",
+        "reader-responsibility",
+        "financial-commentary",
+        "judgment",
+        "accountability"
+      ],
+      "synopsis": "Clarifies that a financial writer's job is to analyze conditions like a doctor diagnosing, not to prescribe trades or guarantee outcomes, and that the speculator alone bears responsibility for results.",
+      "signals": [
+        "Commentary reflects the writer's own theories and prejudices, good or bad",
+        "A writer who turns 'prophet of prices' and prescribes trades is not accountable for being wrong",
+        "The reader, not the commentator, pays for the consequences of a trade"
+      ],
+      "psychology": "Encourages the speculator to own their decisions rather than outsourcing judgment to commentators or treating financial writers as guaranteed authorities.",
+      "keywords": {
+        "chart": [],
+        "news_sentiment": [
+          "analyst opinion",
+          "market commentary disclaimer",
+          "financial columnist view"
+        ]
+      },
+      "content": "In conclusion, it can be said that the financial writer\ndocs not expect his reader to accept his views as final. It\nis not the function of the financial writer to win or lose\nmoney in speculation for the reader as so many small\nspeculators believe. It is rather his duty to discuss as\nthey arise those factors which govern the financial and\neconomic situation, giving to each its proper place, and\nconsidering each with common sense, even temper and\nmature judgment.\n\nThe speculator will do well to remember that the finan-\ncial writer has his own theories and prejudices; good, bad\nor indifferent judgment, and is only the doctor in so far\nas he endeavors to diagnose the case. He differs from the\ndoctor in that he does not prescribe for the patient. Should\nhe prescribe and become a prophet of prices, he is then\nlike the doctor and also the lawyer in that he is not re-\nsponsible for mistakes of judgment. The speculator pays\nthe bill."
+    },
+    {
+      "title": "Why Financial Press Is Structurally Bullish",
+      "concept": "Bullish Bias in Financial Media",
+      "category": "behavioral-bias",
+      "tags": [
+        "bullish-bias",
+        "bull-definition",
+        "bear-definition",
+        "media-incentives",
+        "wall-street",
+        "optimism",
+        "securities-distribution"
+      ],
+      "synopsis": "Defines a 'bull' as a seller wanting higher prices to sell into, and explains that because Wall Street's business is converting public cash into securities, large financial interests are structurally incentivized to keep financial commentary optimistic.",
+      "signals": [
+        "Financial articles are almost always bullish in character across both good and bad times",
+        "Large financial interests profit when the public is eager to exchange cash for securities",
+        "Wall Street tolerates inaccurate or misleading commentary as long as its effect is bullish"
+      ],
+      "psychology": "Institutional self-interest in distributing securities to the public creates a persistent optimism bias in published commentary, independent of underlying conditions.",
+      "keywords": {
+        "chart": [],
+        "news_sentiment": [
+          "always bullish commentary",
+          "sell-side optimism",
+          "securities distribution",
+          "bull vs bear definition"
+        ]
+      },
+      "content": "A writer in the Wall Street Journal discusses this ques-\ntion as follows:\n\nA correspondent asks : \"I notice that practically all the\nfinancial articles in the daily newspapers and most of the\ndiscussions of financial matters in other financial papers\nare always bullish in character. Why is this ? I have been\nreading financial articles for many years, and, with very\nfew exceptions, this has always been so. Can you explain\nit?\"\n\nIn order to understand what is involved in the answer\nto the above query, it is necessary to have a clear idea of\nwhat a \"bull\" is. A bull is a man who has something to\n\n100 THE ABC OF STOCK SPECULATION.\n\nsell and is desirous of selling it at a good price. Conse-\nquently he is anxious for prices to go up in order that he\nmay sell. A bear, on the contrary, is a man who wishes\nto buy at a low price.\n\nNow, the end and object of all Wall Street finance is\njust one thing, namely, the gathering up of public money\nin exchange for securities distributed to the public. A\nWall Street banker in active business is engaged in a pro-\ncess that may be called the manufacture and sale of securi-\nties. Much the largest part of his work consists in turn-\ning securities into cash, either for his own account or for\nthe account of other bankers, in return for a commission.\nThere are times when the financial community needs the\npublic's money less than at other times, but, taking it all\nin all, anything that tends to whet the public's appetite\nfor securities so that it is in a mood to exchange its cash\nfor securities is satisfactory to what are commonly called\nthe large financial interests.\n\nConsequently these large financial interests are always,\nor almost always, concerned in keeping the public in\nproper disposition toward the security market. They are\nalways anxious to prevent the public from becoming\nalarmed, and they are usually willing to assist in stimulat-\ning the public's speculative desires. This is probably one\nreason why the published articles in the daily papers are\nso generally optimistic in character alike through good and\nbad times. It has become a maxim in Wall Street that\nthe public, or, rather, Wall Street, will endure any amount\nof inaccuracy, and even misrepresentation, as long as its\neffect is bullish at least for the time being."
+    },
+    {
+      "title": "The Public as the Unrecognized 'Court of Last Resort'",
+      "concept": null,
+      "category": "behavioral-bias",
+      "tags": [
+        "public-psychology",
+        "victim-mentality",
+        "buying-power",
+        "manipulation",
+        "crowd-behavior",
+        "optimism-bias",
+        "blame"
+      ],
+      "synopsis": "Argues that the investing public holds ultimate power over markets, since manipulation is meaningless without public money actually buying in, yet the public sees itself as helpless and is typically blamed only after losses follow overly encouraging commentary.",
+      "signals": [
+        "Manipulators' price moves and fictitious transactions are 'unavailing' without public money buying the securities",
+        "The public rarely informs itself of actual facts, figures and values before buying",
+        "The public tends to be encouraged optimistically right up to the point losses occur",
+        "Post-loss commentary tends to scold the public rather than acknowledge prior encouragement"
+      ],
+      "psychology": "The public underestimates its own market power and defaults to feeling helpless before 'shrewd financiers,' a learned passivity that leaves it vulnerable to being led into losses by persistently optimistic commentary and then blamed afterward.",
+      "keywords": {
+        "chart": [],
+        "news_sentiment": [
+          "retail investor psychology",
+          "public buying power",
+          "encouraged up to the last minute",
+          "blame the public after losses"
+        ]
+      },
+      "content": "THE ABC OF STOCK SPECULATION. 101\n\nThe public does not realize, and probably never will\nrealize, that it is the court of last resort in all important\nfinancial operations. It is its custom to regard itself as\nhelpless, at the mercy of shrewd financiers and unscrupu-\nlous speculators. If it could only once get it into its head\nthat it holds the key to the situation in its own hands and\nthat without its money the large financial interests could\nof themselves do little or nothing, and if, in addition to\nthis, it would take a little pains to inform itself as to\nactual facts, figures and values, very much less money\nwould be lost in Wall Street and a great many enterprises\nwould never be undertaken. Stocks and bonds are never\nsold until they are sold to the public. Manipulators may\nmove prices up and down on the Exchange and may make\nfictitious transactions to an enormous extent, but unless\nthe public comes with its money and buys the securities,\nthe work is unavailing.\n\nOf course, it is not fair to suggest that the generally\nbullish character of financial comment at all times is the\nresult of prearranged plans in behalf of the large finan-\ncial interests as against the public. The hopeful and even\nthe optimistic side of things is necessarily the more popu-\nlar of the two sides. Moreover, as a rule, the conditions\nthat make for higher prices of seciirities are conditions\nfavorable to the business world and to the pul)lic. Conse-\nquently it is pleasanter to look at the cheerful side of\nthings than at the other side. Nevertheless, it is perhaps\ntrue to say that, on the whole, there is somewhat too much\nof this kind of thing and too little of its opposite. Only\ntoo often it has happened that the public has been pretty\n\nlO'/J THE ABC OF STOCK SPECULATION\".\n\ngenerally encouraged up to the last minute, and when trou-\nble has come and the public's money has been lost, the\nonly consolation that it gets is usually in the form of a\nmild scolding for not having foreseen the trouble l)efore\nit came."
+    },
+    {
+      "title": "Healthy Skepticism as Panic Protection",
+      "concept": "Avoiding Overtrading / Selling into Peak Bullishness",
+      "category": "risk",
+      "tags": [
+        "skepticism",
+        "panic",
+        "overtrading",
+        "risk-management",
+        "profit-taking",
+        "conservatism",
+        "bearish",
+        "sentiment-peak"
+      ],
+      "synopsis": "Advocates habitual skepticism and conservatism as the chief defense against panics, which wipe out overtraders of any size, and stresses taking profits precisely when bullish sentiment is loudest.",
+      "signals": [
+        "Panics sweep away every overtrader regardless of position size",
+        "Unrealized paper profits are worthless if wiped out before being taken",
+        "Discipline requires ignoring roughly two out of every three apparent opportunities",
+        "Selling and taking profits when the 'bull' chorus is loudest"
+      ],
+      "psychology": "Conservatism and skepticism counter the crowd's overconfidence near market tops; treating peak bullish enthusiasm as a warning sign rather than confirmation protects capital ahead of a panic.",
+      "keywords": {
+        "chart": [
+          "blow-off top",
+          "euphoria peak",
+          "panic selloff",
+          "overtrading"
+        ],
+        "news_sentiment": [
+          "excessive bullishness",
+          "market euphoria",
+          "panic warning signs",
+          "overtrading risk"
+        ]
+      },
+      "content": "A healthy skepticism is seldom out of place in Wall\nStreet, so far as speculation is concerned. Money is very\nseldom lost thereby. People who have had experience cov-\nering one or two panics know very well that the first lesson\nthat has to be learned by the successful speculator is the\navoidance of the disaster always caused by a panic. The\nvery essence of a panic is that it sweeps away every one\nwho is overtrading — whether it be to a large or to a small\nextent. Of what use is it to pile up imposing paper profits\nif they are all to be swept away when the tidal wave\nstrikes? The only way whereby people can avoid being\ncaught in a panic is by the exercise at all times of great\nconservatism and considerable skepticism. The successful\nspeculator must be content at times to ignore probably\ntwo out of every three apparent opportunities to make\nmoney, and must know how to sell and take his profits\nwhen the \"bull\" chorus is loudest. When he has learned\nthat much, he has learned a great deal.\n\nTHE ABC OF STOCK SPECULATION, 103"
+    }
+  ]
+}

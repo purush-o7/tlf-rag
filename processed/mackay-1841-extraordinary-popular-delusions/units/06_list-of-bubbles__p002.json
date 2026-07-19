@@ -1,0 +1,204 @@
+{
+  "book": "mackay-1841-extraordinary-popular-delusions",
+  "chapter": "06_list-of-bubbles",
+  "passage": 2,
+  "units": [
+    {
+      "title": "Moral Corruption and the Historical Significance of a Bursting Mania",
+      "concept": null,
+      "category": "psychology",
+      "tags": [
+        "neutral",
+        "mania",
+        "crowd-psychology",
+        "moral-decay",
+        "greed",
+        "post-bubble",
+        "delusion",
+        "historical"
+      ],
+      "synopsis": "Mackay argues that the aftermath of a speculative mania—the ruin, despair, and moral corruption it leaves behind—is a historically and psychologically rich subject, not a dry footnote, and that nations who gamble collectively inevitably face reckoning.",
+      "signals": [
+        "widespread ruin of previously wealthy families following a mania's collapse",
+        "sudden reversal of social fortunes (rich becoming beggars, powerful becoming outcasts)",
+        "public self-reproach and recrimination after losses are realized",
+        "a whole population abandoning reasoned judgment to chase a speculative vision"
+      ],
+      "psychology": "Collective abandonment of reason in pursuit of a 'golden vision,' followed inevitably by despair, self-reproach, and social punishment once the delusion collapses — 'nations, like individuals, cannot become desperate gamblers with impunity.'",
+      "keywords": {
+        "chart": [
+          "blow-off top",
+          "mania collapse",
+          "market crash aftermath",
+          "capitulation"
+        ],
+        "news_sentiment": [
+          "financial ruin",
+          "speculative mania",
+          "public despair",
+          "collective delusion",
+          "bubble aftermath"
+        ]
+      },
+      "content": "In the hey-day of its blood, during the progress of this dangerous\ndelusion, the manners of the nation became sensibly corrupted. The\nparliamentary inquiry, set on foot to discover the delinquents, disclosed\nscenes of infamy, disgraceful alike to the morals of the offenders and the\nintellects of the people among whom they had arisen. It is a deeply\ninteresting study to investigate all the evils that were the result.\nNations, like individuals, cannot become desperate gamblers with impunity.\nPunishment is sure to overtake them sooner or later. A celebrated\nwriter[21] is quite wrong when he says, \"that such an era as this is the\nmost unfavourable for a historian; that no reader of sentiment and\nimagination can be entertained or interested by a detail of transactions\nsuch as these, which admit of no warmth, no colouring, no embellishment; a\ndetail of which only serves to exhibit an inanimate picture of tasteless\nvice and mean degeneracy.\" On the contrary,--and Smollett might have\ndiscovered it, if he had been in the humour,--the subject is capable of\ninspiring as much interest as even a novellist can desire. Is there no\nwarmth in the despair of a plundered people?--no life and animation in the\npicture which might be drawn of the woes of hundreds of impoverished and\nruined families? of the wealthy of yesterday become the beggars of to-day?\nof the powerful and influential changed into exiles and outcasts, and the\nvoice of self-reproach and imprecation resounding from every corner of the\nland? Is it a dull or uninstructive picture to see a whole people shaking\nsuddenly off the trammels of reason, and running wild after a golden\nvision, refusing obstinately to believe that it is not real, till, like a\ndeluded hind running after an _ignis fatuus_, they are plunged into a\nquagmire? But in this false spirit has history too often been written. The\nintrigues of unworthy courtiers to gain the favour of still more unworthy\nkings, or the records of murderous battles and sieges, have been dilated\non, and told over and over again, with all the eloquence of style and all\nthe charms of fancy; while the circumstances which have most deeply\naffected the morals and welfare of the people have been passed over with\nbut slight notice, as dry and dull, and capable of neither warmth nor\ncolouring.\n\n[21] Smollett."
+    },
+    {
+      "title": "Nouveau Riche Excess and Insolence at the Height of the Bubble",
+      "concept": "Hubris of the Newly Rich in a Mania",
+      "category": "behavioral-bias",
+      "tags": [
+        "bullish",
+        "greed",
+        "hubris",
+        "wealth-effect",
+        "distribution",
+        "top",
+        "overconfidence",
+        "social-status"
+      ],
+      "synopsis": "At the peak of the bubble, ordinary industry was scorned in favor of speculative windfalls, ushering in reckless luxury and an arrogant new class of instant-rich gamblers whose overbearing behavior was later punished as harshly as their actual fraud.",
+      "signals": [
+        "widespread abandonment of steady, cautious income in favor of speculative windfalls",
+        "sudden appearance of conspicuous new luxury and loosened morals",
+        "arrogance and social overreach from newly wealthy speculators",
+        "public backlash later targeting the arrogance of the newly rich as much as their actual wrongdoing"
+      ],
+      "psychology": "Rapid, unearned wealth breeds impatience with 'slow but sure' returns and produces overbearing arrogance in the newly rich, who mistake gambling success for merit — a hubris that is remembered and repaid once fortunes reverse.",
+      "keywords": {
+        "chart": [
+          "parabolic move",
+          "euphoria phase",
+          "distribution top",
+          "blow-off"
+        ],
+        "news_sentiment": [
+          "nouveau riche",
+          "speculative excess",
+          "get-rich-quick",
+          "market euphoria",
+          "conspicuous wealth"
+        ]
+      },
+      "content": "[Illustration: CARICATURE.[22]]\n\n[22] Caricature, copied from _Bubblers' Medley_, published by\nCarrington Bowles.\n\nDuring the progress of this famous bubble, England presented a singular\nspectacle. The public mind was in a state of unwholesome fermentation. Men\nwere no longer satisfied with the slow but sure profits of cautious\nindustry. The hope of boundless wealth for the morrow made them heedless\nand extravagant for to-day. A luxury, till then unheard-of, was\nintroduced, bringing in its train a corresponding laxity of morals. The\nover-bearing insolence of ignorant men, who had arisen to sudden wealth by\nsuccessful gambling, made men of true gentility of mind and manners blush\nthat gold should have power to raise the unworthy in the scale of society.\nThe haughtiness of some of these \"cyphering cits,\" as they were termed by\nSir Richard Steele, was remembered against them in the day of their\nadversity. In the parliamentary inquiry, many of the directors suffered\nmore for their insolence than for their peculation. One of them, who, in\nthe full-blown pride of an ignorant rich man, had said that he would feed\nhis horse upon gold, was reduced almost to bread and water for himself;\nevery haughty look, every overbearing speech, was set down, and repaid\nthem a hundredfold in poverty and humiliation."
+    },
+    {
+      "title": "Scapegoating: The Public Blames the Directors, Not Its Own Greed",
+      "concept": "Scapegoating Bias After a Bubble Bursts",
+      "category": "behavioral-bias",
+      "tags": [
+        "bearish",
+        "capitulation",
+        "blame-shifting",
+        "denial",
+        "crowd-psychology",
+        "post-crash",
+        "fear",
+        "greed"
+      ],
+      "synopsis": "After the crash, the entire nation and its parliament unanimously blamed the South-Sea directors for the disaster while refusing to acknowledge the public's own credulity and avarice that fueled the mania in the first place.",
+      "signals": [
+        "unanimous public and political demand for punishment of a small group of 'guilty' insiders",
+        "total absence of self-blame or acknowledgment of one's own speculative greed",
+        "framing of participants as innocent victims of a 'gang of robbers' rather than willing gamblers",
+        "king shortening travel and rushing back amid national alarm; mass public meetings demanding vengeance"
+      ],
+      "psychology": "Once losses crystallize, crowds externalize blame entirely onto promoters or insiders, refusing to recognize their own credulity and lust for gain — a self-protective denial that lets the collective avoid confronting its own culpability.",
+      "keywords": {
+        "chart": [
+          "market crash",
+          "post-crash reversal",
+          "sharp selloff",
+          "panic low"
+        ],
+        "news_sentiment": [
+          "public outrage",
+          "scapegoat",
+          "fraud investigation",
+          "investor anger",
+          "call for punishment",
+          "financial scandal"
+        ]
+      },
+      "content": "The state of matters all over the country was so alarming, that George I.\nshortened his intended stay in Hanover, and returned in all haste to\nEngland. He arrived on the 11th of November, and parliament was summoned\nto meet on the 8th of December. In the mean time, public meetings were\nheld in every considerable town of the empire, at which petitions were\nadopted, praying the vengeance of the legislature upon the South-Sea\ndirectors, who, by their fraudulent practices, had brought the nation to\nthe brink of ruin. Nobody seemed to imagine that the nation itself was as\nculpable as the South-Sea company. Nobody blamed the credulity and avarice\nof the people,--the degrading lust of gain, which had swallowed up every\nnobler quality in the national character, or the infatuation which had\nmade the multitude run their heads with such frantic eagerness into the\nnet held out for them by scheming projectors. These things were never\nmentioned. The people were a simple, honest, hard-working people, ruined\nby a gang of robbers, who were to be hanged, drawn, and quartered without\nmercy."
+    },
+    {
+      "title": "Parliamentary Debate: Punish the Guilty or Restore Credit First",
+      "concept": "Restore Confidence Before Assigning Blame",
+      "category": "risk",
+      "tags": [
+        "bearish",
+        "crisis-management",
+        "public-credit",
+        "confidence",
+        "capitulation",
+        "fear",
+        "policy-response"
+      ],
+      "synopsis": "As parliament debated the collapse, hardline voices (Lord Molesworth) demanded brutal punishment of the directors, while Walpole argued that restoring public credit should come first, comparing it to putting out a fire before hunting the arsonist.",
+      "signals": [
+        "vengeful, punitive rhetoric dominating initial political response to a crash",
+        "a moderating voice arguing systemic stabilization takes priority over retribution",
+        "formal government resolution to both remedy distress and punish offenders",
+        "extreme punitive proposals (e.g., historical precedents for parricide) surfacing in public discourse during crisis"
+      ],
+      "psychology": "Crisis triggers two competing impulses in institutions: the urge for immediate punitive vengeance versus the pragmatic recognition that system-wide confidence ('public credit') must be stabilized before culpability is sorted out.",
+      "keywords": {
+        "chart": [
+          "credit crisis",
+          "systemic risk",
+          "confidence collapse",
+          "liquidity crunch"
+        ],
+        "news_sentiment": [
+          "public credit crisis",
+          "parliamentary inquiry",
+          "calls for punishment",
+          "restore confidence",
+          "financial contagion"
+        ]
+      },
+      "content": "This was the almost unanimous feeling of the country. The two Houses of\nParliament were not more reasonable. Before the guilt of the South-Sea\ndirectors was known, punishment was the only cry. The king, in his speech\nfrom the throne, expressed his hope that they would remember that all\ntheir prudence, temper, and resolution were necessary to find out and\napply the proper remedy for their misfortunes. In the debate on the answer\nto the address, several speakers indulged in the most violent invectives\nagainst the directors of the South-Sea project. The Lord Molesworth was\nparticularly vehement. \"It had been said by some, that there was no law to\npunish the directors of the South-Sea company, who were justly looked upon\nas the authors of the present misfortunes of the state. In his opinion,\nthey ought upon this occasion to follow the example of the ancient Romans,\nwho, having no law against parricide, because their legislators supposed\nno son could be so unnaturally wicked as to embrue his hands in his\nfather's blood, made a law to punish this heinous crime as soon as it was\ncommitted. They adjudged the guilty wretch to be sown in a sack, and\nthrown alive into the Tiber. He looked upon the contrivers and executors\nof the villanous South-Sea scheme as the parricides of their country, and\nshould be satisfied to see them tied in like manner in sacks, and thrown\ninto the Thames.\" Other members spoke with as much want of temper and\ndiscretion. Mr. Walpole was more moderate. He recommended that their first\ncare should be to restore public credit. \"If the city of London were on\nfire, all wise men would aid in extinguishing the flames, and preventing\nthe spread of the conflagration, before they inquired after the incendiaries.\nPublic credit had received a dangerous wound, and lay bleeding, and they\nought to apply a speedy remedy to it. It was time enough to punish the\nassassin afterwards.\" On the 9th of December an address, in answer to his\nmajesty's speech, was agreed upon, after an amendment, which was carried\nwithout a division, that words should be added expressive of the\ndetermination of the house not only to seek a remedy for the national\ndistresses, but to punish the authors of them."
+    },
+    {
+      "title": "The Bailout Mechanism and the Formal Inquiry",
+      "concept": "Debt Restructuring Bailout After a Bubble Collapse",
+      "category": "general",
+      "tags": [
+        "bearish",
+        "bailout",
+        "debt-restructuring",
+        "government-intervention",
+        "inquiry",
+        "institutional",
+        "distribution"
+      ],
+      "synopsis": "Parliament moved to restrain the South-Sea directors from fleeing or hiding assets, blamed 'stock-jobbers' for the calamity, and adopted Walpole's plan to absorb South-Sea stock into the Bank of England and East India Company to shore up public credit, while a secret committee was formed to investigate.",
+      "signals": [
+        "resolutions blaming speculative intermediaries ('stock-jobbers') for systemic damage",
+        "legal restraints on implicated executives (travel bans, asset freezes) pending investigation",
+        "government-engineered absorption of failed stock into stronger institutions to restore confidence",
+        "formation of a powerful investigative body (secret committee) with subpoena-like authority",
+        "political infighting and personal accusations breaking out during the inquiry process"
+      ],
+      "psychology": "Institutions respond to a systemic collapse by simultaneously restraining the accused, scapegoating intermediary speculators, and engineering a structural absorption of bad debt into stronger balance sheets to rebuild collective trust in the system.",
+      "keywords": {
+        "chart": [
+          "systemic bailout",
+          "debt restructuring",
+          "institutional absorption",
+          "credit repair"
+        ],
+        "news_sentiment": [
+          "government bailout",
+          "stock-jobbers blamed",
+          "asset freeze",
+          "parliamentary committee",
+          "Bank of England",
+          "East India Company",
+          "financial inquiry"
+        ]
+      },
+      "content": "[Illustration: BRITANNIA STRIPT BY A SOUTH-SEA DIRECTOR.[23]]\n\n[23] Britannia stript by a South-Sea Director. From _Het groote\nTafereel der Dwaasheid_.\n\nThe inquiry proceeded rapidly. The directors were ordered to lay before\nthe house a full account of all their proceedings. Resolutions were passed\nto the effect that the calamity was mainly owing to the vile arts of\nstock-jobbers, and that nothing could tend more to the reestablishment of\npublic credit than a law to prevent this infamous practice. Mr. Walpole\nthen rose, and said, that \"as he had previously hinted, he had spent some\ntime upon a scheme for restoring public credit, but that the execution of\nit depending upon a position which had been laid down as fundamental, he\nthought it proper, before he opened out his scheme, to be informed whether\nhe might rely upon that foundation. It was, whether the subscription of\npublic debts and encumbrances, money subscriptions, and other contracts,\nmade with the South-Sea company, should remain in the present state?\" This\nquestion occasioned an animated debate. It was finally agreed, by a\nmajority of 259 against 117, that all these contracts should remain in\ntheir present state, unless altered for the relief of the proprietors by a\ngeneral court of the South-Sea company, or set aside by due course of law.\nOn the following day, Mr. Walpole laid before a committee of the whole\nhouse his scheme for the restoration of public credit, which was, in\nsubstance, to engraft nine millions of South-Sea stock into the Bank of\nEngland, and the same sum into the East India company, upon certain\nconditions. The plan was favourably received by the house. After some few\nobjections, it was ordered that proposals should be received from the two\ngreat corporations. They were both unwilling to lend their aid, and the\nplan met with a warm but fruitless opposition at the general courts\nsummoned for the purpose of deliberating upon it. They, however,\nultimately agreed upon the terms on which they would consent to circulate\nthe South-Sea bonds, and their report being presented to the committee, a\nbill was brought in under the superintendence of Mr. Walpole, and safely\ncarried through both Houses of Parliament.\n\nA bill was at the same time brought in for restraining the South-Sea\ndirectors, governor, sub-governor, treasurer, cashier, and clerks from\nleaving the kingdom for a twelvemonth, and for discovering their estates\nand effects, and preventing them from transporting or alienating the same.\nAll the most influential members of the House supported the bill. Mr.\nShippen, seeing Mr. Secretary Craggs in his place, and believing the\ninjurious rumours that were afloat of that minister's conduct in the\nSouth-Sea business, determined to touch him to the quick. He said, he was\nglad to see a British House of Commons resuming its pristine vigour and\nspirit, and acting with so much unanimity for the public good. It was\nnecessary to secure the persons and estates of the South-Sea directors and\ntheir officers; \"but,\" he added, looking fixedly at Mr. Craggs as he\nspoke, \"there were other men in high station, whom, in time, he would not\nbe afraid to name, who were no less guilty than the directors.\" Mr. Craggs\narose in great wrath, and said, that if the innuendo were directed against\nhim, he was ready to give satisfaction to any man who questioned him,\neither in the House or out of it. Loud cries of order immediately arose on\nevery side. In the midst of the uproar, Lord Molesworth got up, and\nexpressed his wonder at the boldness of Mr. Craggs in challenging the\nwhole House of Commons. He, Lord Molesworth, though somewhat old, past\nsixty, would answer Mr. Craggs whatever he had to say in the House, and he\ntrusted there were plenty of young men beside him, who would not be afraid\nto look Mr. Craggs in the face out of the House. The cries of order again\nresounded from every side; the members arose simultaneously; every body\nseemed to be vociferating at once. The speaker in vain called order. The\nconfusion lasted several minutes, during which Lord Molesworth and Mr.\nCraggs were almost the only members who kept their seats. At last, the\ncall for Mr. Craggs became so violent, that he thought proper to submit to\nthe universal feeling of the House, and explain his unparliamentary\nexpression. He said, that by giving satisfaction to the impugners of his\nconduct in that House, he did not mean that he would fight, but that he\nwould explain his conduct. Here the matter ended, and the House proceeded\nto debate in what manner they should conduct their inquiry into the\naffairs of the South-Sea company, whether in a grand or a select\ncommittee. Ultimately, a secret committee of thirteen was appointed, with\npower to send for persons, papers, and records."
+    }
+  ]
+}

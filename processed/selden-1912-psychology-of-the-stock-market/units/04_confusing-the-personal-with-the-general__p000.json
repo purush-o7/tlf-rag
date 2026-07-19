@@ -1,0 +1,178 @@
+{
+  "book": "selden-1912-psychology-of-the-stock-market",
+  "chapter": "04_confusing-the-personal-with-the-general",
+  "passage": 0,
+  "units": [
+    {
+      "title": "Bias Induced by Being Committed to a Market Position",
+      "concept": "Position Bias",
+      "category": "behavioral-bias",
+      "tags": [
+        "neutral",
+        "confirmation-bias",
+        "commitment",
+        "long-short",
+        "psychology",
+        "self-test"
+      ],
+      "synopsis": "Traders unconsciously let their judgment be swayed by their hopes once they are heavily committed long or short, as illustrated by a wheat trader who flipped to the bull side for two days just to test whether he could talk himself out of his bearish conviction.",
+      "signals": [
+        "trader unconsciously interprets news in favor of the side they hold",
+        "sudden reversal of stated opinion without new market evidence",
+        "returning to original opinion with even stronger conviction after testing the other side"
+      ],
+      "psychology": "Being heavily committed to one side of the market unconsciously biases a trader's judgment toward hoping that side is correct, distorting otherwise objective analysis.",
+      "keywords": {
+        "chart": [
+          "position bias",
+          "long short bias",
+          "confirmation bias trading"
+        ],
+        "news_sentiment": [
+          "trader sentiment flip",
+          "bearish conviction",
+          "bullish argument reversal"
+        ]
+      },
+      "content": "In a previous chapter the fact has been mentioned that one of the greatest difficulties encountered by the active trader is that of keeping his mind in a balanced and unprejudiced condition when he is heavily committed to either the long or short side of the market. Unconsciously to himself, he permits his judgment to be swayed by his hopes.\n\nA former large speculator on the Chicago Board of Trade, after being short of the market and very bearish on wheat for a long time, one day surprised all his friends by covering everything, going long a moderate amount, and arguing violently on the bull side. For two days he maintained this position, but the market failed to go up. He then turned back to the short side, and had even more bear arguments at his tongue's end than before.\n\nTo a certain extent he did this to test the market, but still more to test himself—to see whether, by changing front and taking the other side, he could persuade himself out of his bearish opinions. When even this failed to make any real change in his views, he was reassured and was ready for a new and more aggressive campaign on the short side."
+    },
+    {
+      "title": "Self-Interest Warps Judgment—But the Market Cannot Be Argued With",
+      "concept": "Motivated Reasoning",
+      "category": "behavioral-bias",
+      "tags": [
+        "neutral",
+        "self-interest",
+        "rationalization",
+        "objectivity",
+        "general",
+        "sophistry"
+      ],
+      "synopsis": "People universally find reasons to justify what they want to believe (illustrated by the Smith-and-Jones contract dispute), but unlike ordinary life, the stock market cannot be persuaded or 'put over'—it responds only to real forces, not to a trader's opinions or logic.",
+      "signals": [
+        "recalling agreements or facts in a way that favors one's own interest",
+        "using logic to back up desires rather than to find truth",
+        "expecting the market to respond to one's own reasoning or wishes"
+      ],
+      "psychology": "Humans habitually train their judgment to serve their selfish interests and rarely examine where this bias begins; in most of life this can be gotten away with, but the market is indifferent to anyone's opinions or sophistries and will only respond to actual forces.",
+      "keywords": {
+        "chart": [],
+        "news_sentiment": [
+          "motivated reasoning",
+          "confirmation bias",
+          "market objectivity",
+          "wishful thinking trading"
+        ]
+      },
+      "content": "There is nothing peculiar about this condition. While it is especially difficult to maintain a balanced mind in regard to commitments in the markets, it is not easy to do so about anything that closely touches our personal interests. As a rule we can find plenty of reasons for doing what we very much want to do, and we are still more prolific with excuses for not doing what we don't want to do. Most of us change the old sophism \"Whatever is, is right\" to the more directly useful form \"Whatever I want is right.\" To many readers will occur at once the name of a man prominent in public life who seems very frequently to act on this motto.\n\nIf Smith and Jones have a verbal agreement, which afterwards turns out to be greatly to Jones' advantage, Smith's recollection is that it was merely a loose understanding which could be cancelled at any time, while Jones remembers it to have been a definite legal contract, perfectly enforceable if it had only been written. Talleyrand said that language was given us for the purpose of concealing thought. Likewise many seem to think that logic was given us for the purpose of backing up our desires.\n\nFew persons are so introspective as to be able to tell where this bias in favor of their own interests begins and where it leaves off. Still fewer bother to make the effort to tell. To a great extent we train our judgment to lend itself to our selfish interests. The question with us is not so much whether we have the facts of a situation correctly in mind, as whether we can \"put it over.\"\n\nWhen it comes to buying and selling stocks, there is no such thing as \"putting it over.\" The market is relentless. It cannot be budged by our sophistries. It will respond exactly to the forces and personalities which are working upon it, with no more regard for our opinions than if we couldn't vote. We cannot work for our own interests as in other lines of business—we can only fit our interests to the facts."
+    },
+    {
+      "title": "Trade the Position of the Market, Not Your Own Position In It",
+      "concept": "Objective Trading Discipline",
+      "category": "risk",
+      "tags": [
+        "neutral",
+        "stop-loss",
+        "profit-taking",
+        "discipline",
+        "objectivity",
+        "general"
+      ],
+      "synopsis": "Selden argues the successful trader must forget his own profit, loss, and entry price and act solely on what the market itself is doing—critiquing common broker advice like fixed profit targets and 'stop losses, let profits run' as meaningless without an actual read on market direction.",
+      "signals": [
+        "deciding to sell/buy based on entry price or size of profit/loss rather than market behavior",
+        "using arbitrary fixed point targets for profits or stop-losses",
+        "advisors urging a trader to take profit or cut losses based on the trader's account rather than market position",
+        "stubborn adherence to one's original opinion despite changing market evidence"
+      ],
+      "psychology": "The more a trader's mind dwells on his own profit or loss, the more his judgment becomes warped and blind to evidence that contradicts his preconceived position; true skill requires observation and interpretation rather than willful consistency, though a strong, disciplined mind is ultimately more successful once it masters objectivity.",
+      "keywords": {
+        "chart": [
+          "stop loss placement",
+          "profit target",
+          "trend continuation vs reversal"
+        ],
+        "news_sentiment": [
+          "cut losses let profits run",
+          "trading discipline",
+          "objective market analysis"
+        ]
+      },
+      "content": "To make the greatest success it is necessary for the trader to forget entirely his own position _in_ the market, his profits or losses, the relation of present prices to the point where he bought or sold, and to fix his thoughts upon the position _of_ the market. If the market is going down the trader must sell, no matter whether he has a profit or a loss, whether he bought a year ago or two minutes ago.\n\nHow far the average trader is from attaining this point of view is quickly seen from his conversation, and it is also true that a great deal of the literature of speculation absolutely fails to reach this conception.\n\n\"You have five points profit—you had better take it,\" advises the broker. Perhaps so, if you know nothing about the market; but if you understand the market the time to take your profit is when the upward movement shows signs of culminating, regardless of your own deal.\n\n\"Stop your losses; let your profits run\" is a saying which appeals to the novice as the essence of wisdom. But the whole question is _where_ to stop the losses and _how far_ to let the profits run. In other words, what is the _market_ going to do? If you can tell this your personal losses and profits will take care of themselves.\n\nHere is a man who has done a great deal of figuring and has proved to his own satisfaction that seven points is the correct profit to take in Union Pacific, while losses should be limited to two and one-half points. Nothing could be more foolish than these arbitrary figures. He is trying to make the market fit itself around his own trades, instead of adapting his trades to the market.\n\nIn any broker's office you will notice that a large part of the talk concerns the profits and losses of the traders. Brown had a profit of ten points and then let it get away from him. \"Great Scott!\" says his wise friend. \"What do you want? Aren't you satisfied with ten points profit?\" The reply should be, though it rarely is, \"Certainly not, if I think the market is going higher.\"\n\n\"Get them out with a small profit,\" I once heard one broker say to another. \"If you don't they will hang on and take a loss. They never get profit enough to satisfy them.\" A good policy, probably, if neither the broker nor his customer had any real knowledge of the market; but mere nonsense for the trader who aims to be in the slightest degree scientific.\n\nThe fact is that the more a trader allows his mind to dwell upon his own position in the market the more likely it is that his judgment will become warped so that his mind is blind to those considerations which do not fall in with his preconceived opinion.\n\nUntil you try it, you have almost no idea of the extent to which you may be rendered unreasonable by the mere fact that you are committed to one side of the market. \"In the market, to be consistent is to be stubborn,\" some one has said; and it is true that the man of strong will and logical intellect is often less successful than the more shallow and volatile observer, who is ready to whiffle about like the weathercock at any suspicion of a change in the wind. This is because the strong man has in this instance embarked upon an enterprise where he cannot use his natural force and determination—he can employ only his faculties of observation and interpretation. Yet in the end the man of character will be the more permanently successful, because he will eventually master his subject more thoroughly and attain a more judicial attitude."
+    },
+    {
+      "title": "How Hope, Fear, and Price-Level Anchoring Bias Different Classes of Traders",
+      "concept": "Anchoring to Entry Price / Price-Level Bias",
+      "category": "behavioral-bias",
+      "tags": [
+        "bullish",
+        "bearish",
+        "hope",
+        "fear",
+        "anchoring",
+        "capitulation",
+        "investor"
+      ],
+      "synopsis": "Naive traders ride hope on winning positions and blame 'manipulation' on losing ones until pain forces capitulation; more sophisticated investors avoid these traps but still get anchored to price levels, holding too long because a bull market habitually overshoots what looks like a 'fair' price, requiring genuine expert judgment to sell into continued good news.",
+      "signals": [
+        "raising profit expectations repeatedly as a position moves favorably (5 points then hope for 10, then 15-20)",
+        "blaming 'manipulation' or 'bear raids' for adverse price moves instead of reassessing the position",
+        "holding a long position despite persistently good news because there is 'no reason to sell'",
+        "market trading well past what previously looked like a fair valuation, discounting improved conditions",
+        "investor's prior experience of selling too early causing overconfidence in holding longer"
+      ],
+      "psychology": "Simple-minded traders are driven by illusions of hope when winning and denial/blame when losing, only capitulating once losses become financially painful. More intelligent investors overcome news-driven bias but remain anchored to a price level, failing to recognize that a rising price itself—independent of ongoing good news—can be the very reason to sell, especially because bull markets are known to run further than fair value before culminating.",
+      "keywords": {
+        "chart": [
+          "bull market overshoot",
+          "price level anchoring",
+          "blow-off top",
+          "distribution top"
+        ],
+        "news_sentiment": [
+          "manipulation blame",
+          "bear raid",
+          "bullish news continuation",
+          "investor capitulation",
+          "profit hope escalation"
+        ]
+      },
+      "content": "The more simple-minded, after once committing themselves to a position, are thereafter chiefly influenced and supported by the illusions of hope. They bought, probably, as a result of some bullish development. If prices have advanced, they find that the market \"looks strong,\" a good deal of encouraging news comes out on the tickers, and they hope for large profits. After five points in their favor, they hope for ten, and after ten they look for fifteen or twenty.\n\nOn the other hand, if prices decline they charge it to \"manipulation,\" \"bear raids,\" etc., and expect an early recovery. Much of the bear news appears to them to be put out maliciously, in order to cause prices to decline further. It is not until the decline begins to cause a painful encroachment upon their capital that they reach the point of saying, \"If 'they' can depress prices like this in the face of a bullish situation, what is the use of fighting them? By a flood of short sales, they can put prices down as much as they like\"—or something of the sort.\n\nSuch traders are suffering merely from youth, or lack of sound business sense, or both. They have a considerable period of study before them, if they persist until they get permanently profitable results. Most of them, of course, do not persist.\n\nA much more intelligent class, many of whom are properly to be considered as investors, do not allow their position in the market to blind them so far as current news or statistical developments are concerned, but do permit themselves to become biased in regard to the most important factor of all—the effect of a change in the price level.\n\nThey bought stocks in the expectation of an improved situation. The improved situation comes and prices rise. Nothing serious in the way of bear news appears. On the contrary, bull news continues plentiful. Under these conditions they see no reason for selling.\n\nYet there may be a most important reason for selling—namely, that prices have risen sufficiently to counterbalance the improved situation—and they would see and appreciate this fact if they were in the position of an uninterested observer.\n\nOne of the principal reasons why investors of this class allow themselves to become confused as to the influence of the price level is because a bull market nearly always goes unreasonably high before it culminates. The investor has perhaps, in several previous instances, sold out at what he thought was a fair price level, only to see the public run away with the market to a point where his profits would have been doubled if he had held on.\n\nIt is in such cases that an expert knowledge of speculation is essential. If the investor has not this knowledge, and cannot obtain the dependable advice of one who has it, then he must content himself with more moderate profits and forego the expectation of getting the full benefit of the advance. But with a fair knowledge of speculative influences, he can fix his mind on the development of the campaign, regardless of his own holdings, and can usually secure a larger profit than if he depended merely upon ordinary business \"common sense.\"\n\nThe mistake is made when, without any expert knowledge of speculation, he permits himself to hold on in the hope of higher prices after a level has been reached which has fairly discounted improved business conditions."
+    },
+    {
+      "title": "Even Experts See What They're Looking For: The 'Holes' Example",
+      "concept": "Confirmation Bias / Selective Perception",
+      "category": "price-action",
+      "tags": [
+        "bearish",
+        "overbought",
+        "hole",
+        "confirmation-bias",
+        "expert-trader",
+        "short-selling"
+      ],
+      "synopsis": "Even seasoned professionals are not immune to bias: an expert who has taken a short position anticipating a market top may start perceiving ordinary price dips as the 'hole' pattern signaling an overbought market, simply because he is primed to look for it.",
+      "signals": [
+        "a 'hole': a stock briefly finds no buyers and slips half a point to a point on light offerings before recovering",
+        "market otherwise appears bullish in sentiment but fails to absorb moderate selling",
+        "professional treats a 'hole' as a sign the market is over-bought",
+        "trader who has just taken a short position becomes prone to interpreting minor dips as confirming holes"
+      ],
+      "psychology": "Once a trader has formed a hypothesis (e.g., the market is over-bought) and positioned accordingly, his active imagination is prone to perceiving confirming evidence—like ordinary price dips—as the specific pattern he expects, even when it may not genuinely be present.",
+      "keywords": {
+        "chart": [
+          "hole pattern",
+          "overbought market",
+          "thin buying support",
+          "sudden price dip on light volume"
+        ],
+        "news_sentiment": [
+          "overbought signal",
+          "market weakness confirmation bias",
+          "short seller conviction"
+        ]
+      },
+      "content": "Not one trader in a thousand ever becomes so expert or so seasoned as to entirely overcome the influence his position in the market exerts upon his judgment. That influence appears in the most insidious and elusive ways. One of the principal difficulties of the expert is in preventing his active imagination from causing him to see what he is looking for just because he is looking for it.\n\nAn example will make this clear. The expert has learned from experience, let us say, that the appearance of \"holes\" in the market is a sign of weakness. By a \"hole\" is meant a condition of the market where it suddenly and unaccountably refuses to take stock. A few hundred shares of an active stock are offered for sale. Sentiment is generally bullish, but there is no buyer for that stock. Prices slip quickly down half a point or a point before buyers are found. This, in an active stock, is unusual; and although the price may recover, the professional does not forget this treacherous failure of the market to accept moderate offerings. He considers it a sign of an \"over-bought\" market.\n\nNow suppose the trader has calculated that an advance is about to culminate and has taken the short side in anticipation of that event. He suspects that the market is over-bought, but is not yet sure of it. Under these circumstances any little dip in the price will perhaps look to him like a \"hole,\" even though under other conditions he would not notice it or would think nothing about it. He is looking for the development of weakness and there is danger that his imagination may show him what he is looking for even though it isn't there!"
+    }
+  ]
+}

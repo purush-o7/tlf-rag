@@ -1,0 +1,187 @@
+{
+  "book": "mackay-1841-extraordinary-popular-delusions",
+  "chapter": "45_relics",
+  "passage": 30,
+  "units": [
+    {
+      "title": "Witch-Pricking as a Fear-Exploitation Trade / Unanimous Conviction",
+      "concept": "Herd Consensus and Professionalized Fear Exploitation",
+      "category": "behavioral-bias",
+      "tags": [
+        "bearish",
+        "capitulation",
+        "fear",
+        "groupthink",
+        "distribution",
+        "crowd",
+        "mania"
+      ],
+      "synopsis": "Once the witchcraft narrative took hold, conviction became near-universal (fewer than 1 in 100 acquittals) and an entire mercenary trade of 'witch-prickers' arose to profit from and perpetuate the fear, while social persecution alone was enough to make victims prefer death.",
+      "signals": [
+        "near-zero dissent or acquittal rate once a narrative becomes dominant",
+        "emergence of a professional class that profits from sustaining the fear/accusation cycle",
+        "social ostracism and reputational destruction preceding any formal punishment",
+        "victims capitulating (preferring death) purely from unbearable social pressure, independent of the underlying 'charge'"
+      ],
+      "psychology": "When a crowd narrative becomes total and self-reinforcing, dissent disappears, and opportunists emerge to industrialize and monetize the fear itself, deepening the delusion further.",
+      "keywords": {
+        "chart": [
+          "capitulation candle",
+          "panic selling volume spike",
+          "blow-off exhaustion",
+          "no dissent breakout"
+        ],
+        "news_sentiment": [
+          "extreme fear index",
+          "unanimous bearish sentiment",
+          "short seller vilification",
+          "witch hunt narrative",
+          "mob mentality market"
+        ]
+      },
+      "content": "Upon this confession many persons were executed. So strong was the popular feeling, that no one once accused of witchcraft was acquitted; at least acquittals did not average one in a hundred trials. Witch-finding, or witch-pricking, became a trade, and a set of mercenary vagabonds roamed about the country provided with long pins to run into the flesh of supposed criminals. It was no unusual thing then, nor is it now, that in aged persons there should be some spot on the body totally devoid of feeling. It was the object of the witch-pricker to discover this spot, and the unhappy wight who did not bleed when pricked upon it was doomed to the death. If not immediately cast into prison, her life was rendered miserable by the persecution of her neighbours. It is recorded of many poor women, that the annoyances they endured in this way were so excessive, that they preferred death."
+    },
+    {
+      "title": "Coerced Confessions Under Duress (Mackenzie's Account)",
+      "concept": "Capitulation Under Duress",
+      "category": "behavioral-bias",
+      "tags": [
+        "capitulation",
+        "fear",
+        "coercion",
+        "false-signal",
+        "psychology",
+        "distribution"
+      ],
+      "synopsis": "The Lord Advocate Sir George Mackenzie found that most accused 'confessed' not from guilt but from despair at social ruin, or from torture in prison, showing that a confession/signal extracted under duress reflects the pressure applied rather than the underlying truth.",
+      "signals": [
+        "a 'confession' or capitulation that appears to validate the crowd's thesis but was actually produced by unbearable pressure rather than genuine belief",
+        "a credible insider (Mackenzie) estimating that the majority of apparent confirmations were unjust or unfounded",
+        "torture/duress preceding confession, with no independent corroborating evidence",
+        "fear of retraction reinforcing continued false confirmation"
+      ],
+      "psychology": "Under sufficient duress, individuals will affirm a false narrative about themselves simply to escape suffering or social exclusion, and once given, fear of consequences prevents them from retracting it.",
+      "keywords": {
+        "chart": [
+          "forced liquidation",
+          "margin call selling",
+          "stop-loss cascade",
+          "panic capitulation low"
+        ],
+        "news_sentiment": [
+          "forced confession narrative",
+          "coerced admission",
+          "duress-driven statements",
+          "margin call forced selling"
+        ]
+      },
+      "content": "Sir George Mackenzie, the Lord Advocate, at the time when witch trials were so frequent, and himself a devout believer in the crime, relates, in his _Criminal Law_, first published in 1678, some remarkable instances of it. He says, \"I went, when I was a justice-depute, to examine some women who had confessed judicially; and one of them, who was a silly creature, told me, under secrecy, that she had not confessed because she was guilty, but being a poor creature, who wrought for her meat, and being defamed for a witch, she knew she should starve, for no person thereafter would either give her meat or lodging, and that all men would beat her and set dogs at her, and that, therefore, she desired to be out of the world; whereupon she wept most bitterly, and upon her knees called God to witness to what she said.\" Sir George, though not wholly elevated above the prejudices of his age upon this subject, was clear-sighted enough to see the danger to society of the undue encouragement given to the witch prosecutions. He was convinced that three-fourths of them were unjust and unfounded. He says, in the work already quoted, that the persons who were in general accused of this crime were poor ignorant men and women who did not understand the nature of the accusation, and who mistook their own superstitious fears for witchcraft. One poor wretch, a weaver, confessed that he was a warlock, and, being asked why, he replied, because \"he had seen the devil dancing, like a fly, about the candle!\" A simple woman, who, because she was called a witch, believed that she was, asked the judge upon the bench whether a person might be a witch and not know it? Sir George adds, that all the supposed criminals were subjected to severe torture in prison from their gaolers, who thought they did God good service by vexing and tormenting them; \"and I know,\" says this humane and enlightened magistrate, \"that this usage was the ground of all their confession; and albeit, the poor miscreants cannot prove this usage, the actors in it being the only witnesses; yet the judge should be jealous of it, as that which did at first elicit the confession, and for fear of which they dare not retract it.\""
+    },
+    {
+      "title": "Confirmation Bias in the Face of Disconfirming Evidence",
+      "concept": "Confirmation Bias",
+      "category": "behavioral-bias",
+      "tags": [
+        "confirmation-bias",
+        "denial",
+        "neutral",
+        "distribution",
+        "psychology"
+      ],
+      "synopsis": "A woman confessed to witchcraft only to escape a miserable life, then publicly declared her innocence at the moment of execution; the minister recording the event took even this declaration of innocence as further proof she was a witch, illustrating that true believers reinterpret all evidence, including direct disconfirmation, to fit their existing belief.",
+      "signals": [
+        "an observer interpreting even the strongest disconfirming evidence as confirmation of their prior thesis",
+        "a public reversal or 'confession retraction' being explained away rather than updating the belief",
+        "the phrase-worthy pattern of interpreting a clear contradiction as further proof, not a warning sign"
+      ],
+      "psychology": "Once a belief is deeply held, believers filter all incoming evidence, including outright contradiction, through the lens of that belief, so that nothing can ever falsify it in their eyes: \"none are so blind as those who will not see.\"",
+      "keywords": {
+        "chart": [
+          "denial rally",
+          "bull trap after bad news",
+          "ignoring bearish divergence",
+          "disbelief in reversal"
+        ],
+        "news_sentiment": [
+          "confirmation bias",
+          "cognitive dissonance investors",
+          "ignoring contradictory data",
+          "belief perseverance market"
+        ]
+      },
+      "content": "Another author,[31] also a firm believer in witchcraft, gives a still more lamentable instance of a woman who preferred execution as a witch to live on under the imputation. This woman, who knew that three others were to be strangled and burned on an early day, sent for the minister of the parish, and confessed that she had sold her soul to Satan. \"Whereupon being called before the judges, she was condemned to die with the rest. Being carried forth to the place of execution, she remained silent during the first, second, and third prayer, and then, perceiving that there remained no more but to rise and go to the stake, she lifted up her body, and, with a loud voice, cried out, 'Now all you that see me this day, know that I am now to die as a witch, by my own confession; and I free all men, especially the ministers and magistrates, of the guilt of my blood. I take it wholly upon myself. My blood be upon my own head. And, as I must make answer to the God of heaven presently, I declare I am as free of witchcraft as any child. But, being delated by a malicious woman, and put in prison under the name of a witch, disowned by my husband and friends, and seeing no ground of hope of ever coming out again, I made up that confession to destroy my own life, being weary of it, and choosing rather to die than to live.'\" As a proof of the singular obstinacy and blindness of the believers in witches, it may be stated that the minister who relates this story only saw in the dying speech of the unhappy woman an additional proof that she was a witch. True, indeed is it, that \"none are so blind as those who will not see.\"\n\n[31] _Satan's Invisible World Discovered_, by the Rev. G. Sinclair."
+    },
+    {
+      "title": "Authority Amplifying a Popular Delusion (King James's Demonology)",
+      "concept": "Authority Bias Reinforcing Crowd Delusion",
+      "category": "behavioral-bias",
+      "tags": [
+        "authority-bias",
+        "groupthink",
+        "bullish-narrative",
+        "distribution",
+        "institutional",
+        "propaganda"
+      ],
+      "synopsis": "Despite rational dissenting voices (Wierus, Pietro d'Apone, Reginald Scot) beginning to push back on the witchcraft narrative, King James VI published his 1597 treatise Demonology explicitly to attack and discredit the skeptics, using his authority to legitimize the ordeal (witch mark and water-floating tests) as valid proof and to demand execution.",
+      "signals": [
+        "credible skeptics/dissenters emerging just as a delusion peaks",
+        "a high-authority figure publicly attacking dissenters and reasserting the dominant narrative",
+        "authority endorsing lowered evidentiary standards (unreliable 'tests') to keep validating the narrative",
+        "a top-down figure who himself created the demand that their own credibility be seen to satisfy"
+      ],
+      "psychology": "A leader's public endorsement of a popular narrative — especially one attacking credible skeptics by name — lends legitimacy that overrides emerging rational dissent, allowing the delusion to keep expanding under institutional cover.",
+      "keywords": {
+        "chart": [
+          "narrative-driven rally",
+          "institutional endorsement spike",
+          "influencer pump"
+        ],
+        "news_sentiment": [
+          "authority endorsement",
+          "official narrative reinforcement",
+          "attacking skeptics",
+          "regulatory legitimization",
+          "guru validation"
+        ]
+      },
+      "content": "It is time, however, to return to James VI., who is fairly entitled to share with Pope Innocent, Sprenger, Bodinus, and Matthew Hopkins the glory or the odium of being at the same time a chief enemy and chief encourager of witchcraft. Towards the close of the sixteenth century, many learned men, both on the continent and in the isles of Britain, had endeavoured to disabuse the public mind on this subject. The most celebrated were Wierus, in Germany; Pietro d'Apone, in Italy; and Reginald Scot, in England. Their works excited the attention of the zealous James, who, mindful of the involuntary compliment which his merits had extorted from the devil, was ambitious to deserve it by still continuing \"his greatest enemie.\" In the year 1597, he published in Edinburgh his famous treatise on Demonology. Its design may be gathered from the following passage in the introduction: \"The fearful abounding,\" says the king, \"at this time and in this country of these detestable slaves of the devil, the witches or enchanters, hath moved me, beloved reader, to despatch in post this following treatise of mine, not in any wise, as I protest, to serve for a show of mine own learning and ingene [ingenuity], but only (moved of conscience) to press thereby, so far as I can, to resolve the doubting hearts of many, both that such assaults of Satan are most certainly practised, and that the instrument thereof merits most severely to be punished, against the damnable opinions of two, principally in our age; whereof the one called Scot, an Englishman, is not ashamed in public print to deny that there can be such thing as witchcraft, and so maintains the old error of the Sadducees in denying of spirits. The other, called Wierus, a German physician, sets out a public apology for all these crafts-folks, whereby procuring for them impunity, he plainly betrays himself to have been one of that profession.\" In other parts of this treatise, which the author had put into the form of a dialogue, to \"make it more pleasant and facile,\" he says: \"Witches ought to be put to death, according to the law of God, the civil and imperial law, and the municipal law of all Christian nations: yea, to spare the life, and not strike whom God bids strike and so severely punish in so odious a treason against God, is not only unlawful, but doubtless as great a sin in the magistrate as was Saul's sparing Agag.\" He says also that the crime is so abominable, that it may be proved by evidence which would not be received against any other offenders,--young children, who knew not the nature of an oath, and persons of an infamous character, being sufficient witnesses against them; but lest the innocent should be accused of a crime so difficult to be acquitted of, he recommends that in all cases the ordeal should be resorted to. He says, \"Two good helps may be used: the one is the finding of their mark, and the trying the insensibleness thereof; the other is their floating on the water,--for, as in a secret murther, if the dead carcass be at any time thereafter handled by the murtherer, it will gush out of blood, as if the blood were crying to Heaven for revenge of the murtherer (God having appointed that secret supernatural sign for trial of that secret unnatural crime), so that it appears that God hath appointed (for a supernatural sign of the monstrous impiety of witches) that the water shall refuse to receive them in her bosom that have shaken off them the sacred water of baptism, and wilfully refused the benefit thereof;--no, not so much as their eyes are able to shed tears (threaten and torture them as you please), while first they repent (God not permitting them to dissemble their obstinacy in so horrible a crime); albeit, the womenkind especially, be able otherwise to shed tears at every light occasion when they will, yea, although it were dissembling like the crocodiles.\"\n\n[Illustration: PIETRO D'APONE.]\n\nWhen such doctrines as these were openly promulgated by the highest authority in the realm, and who, in promulgating them, flattered, but did not force the public opinion, it is not surprising that the sad delusion should have increased and multiplied until the race of wizards and witches replenished the earth. The reputation which he lost by being afraid of a naked sword, he more than regained by his courage in combating the devil. The Kirk shewed itself a most zealous coadjutor, especially during those halcyon days when it was not at issue with the king upon other matters of doctrine and prerogative."
+    },
+    {
+      "title": "Institutionalization and Persistence of the Mania Across Regime Changes",
+      "concept": "Mania Persistence Beyond Its Original Catalyst",
+      "category": "psychology",
+      "tags": [
+        "mania",
+        "trend-persistence",
+        "institutional",
+        "long-term",
+        "distribution",
+        "scale"
+      ],
+      "synopsis": "Once formalized into law (the 1604 English act with graduated penalties), the witch persecution persisted with little variation in intensity through multiple, very different political regimes (James, the civil wars, Cromwell, Charles II), only easing slightly under Cromwell, and reached an estimated forty thousand executions over roughly eighty years.",
+      "signals": [
+        "a delusion becoming codified into formal rules/law, giving it durability independent of any one leader",
+        "the trend persisting essentially unchanged across multiple changes in leadership or regime",
+        "a large-scale, sustained casualty/cost count accumulating quietly over a long time frame",
+        "only a mild easing in intensity during otherwise favorable conditions (Cromwell's rule), not a reversal"
+      ],
+      "psychology": "A crowd delusion that becomes embedded in formal institutions (law, enforcement bodies) can outlive the specific conditions or leaders that created it, continuing to inflict cumulative damage across changing regimes until the underlying belief itself finally erodes.",
+      "keywords": {
+        "chart": [
+          "multi-year secular trend",
+          "institutionalized bubble",
+          "regime-independent uptrend",
+          "long grinding drawdown"
+        ],
+        "news_sentiment": [
+          "bubble outlasts leadership change",
+          "codified mania",
+          "structural persistence",
+          "cumulative losses over years"
+        ]
+      },
+      "content": "On his accession to the throne of England in 1603, James came amongst a people who had heard with admiration of his glorious deeds against the witches. He himself left no part of his ancient prejudices behind him; and his advent was the signal for the persecution to burst forth in England with a fury equal to that in Scotland. It had languished a little during the latter years of the reign of Elizabeth; but the very first parliament of King James brought forward the subject. James was flattered by their promptitude, and the act passed in 1604. On the second reading in the House of Lords, the bill passed into a committee, in which were twelve bishops. By it was enacted, \"That if any person shall use, practise, or exercise any conjuration of any wicked or evil spirit, or shall consult, covenant with, or feed any such spirit, the first offence to be imprisonment for a year, and standing in the pillory once a quarter; the second offence to be death.\"\n\nThe minor punishment seems but rarely to have been inflicted. Every record that has been preserved mentions that the witches were hanged and burned, or burned, without the previous strangling, \"alive and quick.\" During the whole of James's reign, amid the civil wars of his successor, the sway of the Long Parliament, the usurpation of Cromwell, and the reign of Charles II., there was no abatement of the persecution. If at any time it raged with less virulence, it was when Cromwell and the Independents were masters. Dr. Zachary Grey, the editor of an edition of \"Hudibras,\" informs us, in a note to that work, that he himself perused a list of three thousand witches who were executed in the time of the Long Parliament alone. During the first eighty years of the seventeenth century, the number executed has been estimated at five hundred annually, making the frightful total of forty thousand. Some of these cases deserve to be cited. The great majority resemble closely those already mentioned; but two or three of them let in a new light upon the popular superstition."
+    }
+  ]
+}

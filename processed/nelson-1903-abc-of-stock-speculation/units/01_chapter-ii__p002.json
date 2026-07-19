@@ -1,0 +1,186 @@
+{
+  "book": "nelson-1903-abc-of-stock-speculation",
+  "chapter": "01_chapter-ii",
+  "passage": 2,
+  "units": [
+    {
+      "title": "Buying Reactions in Bull Markets, Selling Rallies in Bear Markets",
+      "concept": "Buying on Reactions / Selling on Rallies",
+      "category": "price-action",
+      "tags": [
+        "bullish",
+        "bearish",
+        "pullback",
+        "reaction",
+        "rally",
+        "trend-following",
+        "entry-timing"
+      ],
+      "synopsis": "In a bull market, the time to begin buying is after a stock has declined four or five points from its last top; in a bear market, the time to begin selling is after a three-to-four point rally from the bottom.",
+      "signals": [
+        "stock down four or five points from the last previous top during an uptrend",
+        "stock up three or four points from the bottom during a downtrend",
+        "position of the stock relative to its recent fluctuations before entering"
+      ],
+      "psychology": "Waiting for a reaction against the prevailing trend lets a trader enter at a better price instead of chasing strength or weakness, avoiding buying tops or selling bottoms.",
+      "keywords": {
+        "chart": [
+          "pullback",
+          "swing high",
+          "swing low",
+          "reaction low",
+          "retracement points"
+        ],
+        "news_sentiment": [
+          "bull market",
+          "bear market",
+          "trend reversal sentiment"
+        ]
+      },
+      "content": "3. — Observe the position of your stock with relation to\nrecent fluctuations. In a bull market, the time to begin to\nbuy is when a stock has had four or five points decline from\nthe last previous top. In a bear market, the time to begin\nto sell is when such a stock has had three or four points\nrally from the bottom."
+    },
+    {
+      "title": "Holding Positions Through Expected Retracement Rallies",
+      "concept": "Expected Counter-Trend Retracement",
+      "category": "continuation",
+      "tags": [
+        "bullish",
+        "bearish",
+        "retracement",
+        "holding",
+        "conviction",
+        "rally"
+      ],
+      "synopsis": "A trader should stay with a stock until a fair profit is realized or there is good reason to conclude the original value estimate was wrong, since an active stock generally rallies back a portion of its decline, more so under favorable conditions.",
+      "signals": [
+        "price rallying back a portion of the prior decline",
+        "no new fact contradicting the original estimate of value",
+        "more retracement to be expected under favorable market conditions than adverse ones"
+      ],
+      "psychology": "Reflects patience and conviction — not exiting on every wiggle, but distinguishing a normal counter-trend retracement from a genuinely invalidated thesis.",
+      "keywords": {
+        "chart": [
+          "counter-trend rally",
+          "retracement",
+          "decline recovery"
+        ],
+        "news_sentiment": [
+          "valuation thesis",
+          "estimate of value"
+        ]
+      },
+      "content": "4.- — Stick to the stock bought until a fair profit or until\nthere is good reason for deciding that the first estimate of\nvalue was wrong. Eemember that an active stock will gen-\nerally rally from % per cent, to % per cent, of the amount\nof its decline under adverse conditions and more than that\nunder favorable conditions."
+    },
+    {
+      "title": "Money Management, Scale Trading, and Position-Size Discipline",
+      "concept": "Scale Trading / Averaging Into a Position",
+      "category": "risk",
+      "tags": [
+        "risk-management",
+        "scale-trading",
+        "averaging-down",
+        "position-sizing",
+        "short-selling",
+        "capital-allocation"
+      ],
+      "synopsis": "Keep enough capital to average down through a decline without becoming uneasy, trade with the prevailing trend, and don't scale up lot size with inadequate capital just because small lots have been profitable; short selling in small lots is generally accessible for a well-protected account.",
+      "signals": [
+        "capital reserved per point of scale-down (e.g., $2,500 for a ten-share scale)",
+        "buying in tranches so profit is realized on the average cost, not every lot",
+        "working the bull side in a bull market, bear side in a bear market",
+        "lot size increases only when capital adequately supports them",
+        "broker willingness to execute protected short-sale accounts"
+      ],
+      "psychology": "Warns against overconfidence after a string of small wins tempting a trader into oversized positions with inadequate capital — a few large losses can wipe out many small profits.",
+      "keywords": {
+        "chart": [
+          "scale down",
+          "average cost basis",
+          "position size"
+        ],
+        "news_sentiment": [
+          "margin requirements",
+          "broker sentiment on shorting"
+        ]
+      },
+      "content": "5. — Have money enough to see a decline through with-\nout becoming uneasy or over-burdened. $2,500 ought to\ntake care of a ten-share scale every point down — that is\nto say, supposing the first lot to be bought five points down\nfrom the top, $2,500 ought to carry the scale until the\nnatural recovery from the low point brings the lot out with\na profit on the average cost. It will not do to expect a\nprofit on every lot, but only on the average. In a bull\nk market it is better to always work on the bull side; in a\nbear market, on the bear side. There are usually more\nrallies in a bear market than there are relapses in a bull\nmarket.\n' 6. — ^Do not let success in making money in ten-share\n\nTHE ABC OF STOCK SPECULATION. 35\n\nlots create a belief that a bolder policy will be wiser and\nbegin to trade in 100-sliare lots with inadequate capital.\nA few hundred-share losses will wipe out a good many ten-\nshare profits.\n\n7. — There is not usually much difficulty in dealing in\nten-share lots on the short side. If one l^roker does not\nwish to do it. another probably will, especially for a cus-\ntomer who amply protects his account and who seems to\nunderstand what he is doing."
+    },
+    {
+      "title": "Dow's Three Movements of the Market",
+      "concept": "Dow Theory - Three Movements",
+      "category": "trend-framework",
+      "tags": [
+        "trend",
+        "dow-theory",
+        "primary-trend",
+        "secondary-swing",
+        "daily-fluctuation",
+        "volume",
+        "fundamentals"
+      ],
+      "synopsis": "The market simultaneously exhibits three movements — the day-to-day fluctuation, the medium swing (two weeks to a month or more), and the main movement (at least four years) — and the outside trader should track a chart of price, volume, and fundamentals for a few stocks alongside the published general market averages.",
+      "signals": [
+        "daily price noise, to be disregarded except by traders who pay no commissions",
+        "medium swing of two weeks to a month or more, the level for ordinary consideration",
+        "main movement lasting at least four years",
+        "chart of price movements kept for two or three stocks over months or years",
+        "volume of transactions recorded alongside price",
+        "notes on earnings, fixed charges, floating debt, and dividend earnings month to month",
+        "general market averages published daily"
+      ],
+      "psychology": "The surface appearance of the market is apt to be deceptive; sound trading cuts losses short, lets profits run, and tries to correctly discount the future rather than react to noise.",
+      "keywords": {
+        "chart": [
+          "primary trend",
+          "secondary swing",
+          "daily fluctuation",
+          "market averages"
+        ],
+        "news_sentiment": [
+          "earnings changes",
+          "dividend announcements",
+          "fixed charges",
+          "floating debt"
+        ]
+      },
+      "content": "36 THE ABC OF STOCK SPECULATION.\n\nCHAPTER yil.\n\n♦Three General Lines of Eeasoning.\n\nWe have spoken in a preceding article of the fact that\nthe experience of great interests in the market seems to\nhave crystallized into three general lines of reasoning.\n\nThe first is that the surface appearance of the market\nis apt to be deceptive. The second is that it is well in\ntrading to cut losses short and let profits run. The third\nis that correctly discounting the future is a sure and easy\nroad to wealth. The problem is how these rules which are\nundoubtedly sound, can be operated in a practical way.\n\nLet us take first the action of the general market with\nreference to the time to buy. The market is always to be\nconsidered as having three movements, all going on at the\nsam,e time. The first is the narrow movement from day\nto day. The second is the short swing, running from two\nweeks to a month or more; the third is the main move-\nment covering at least four years in its duration.\n\nThe day to day movement should be disregarded by\neverybody, except traders, who pay no commissions. The\nmedium swing is the one for ordinary consideration. The\noutside trader should not attempt to deal in more than\ntwo or three stocks at a time. He should keep a chart of\nthe price movements of these stocks so as to know their\nswings for months or years, and thus be able to tell readily\n\n♦Dow's Theory.\n\nTHE ABC OF STOCK SPECULATION. 37\n\nwhere in the general swing his particular stocks appear\nto be.\n\nHe should keep with his price movement a record of the\nvolume of transactions and notes of any special facts\nbearing on that property, such as increases or decreases\nin earnings, increases in fixed charges, development of\nfloating debt, and above all the actual dividend earnings\nas shown from month to month. He should observe the\nmovement of the general market as indicated by the aver-\nages published daily,* as this shows the market more\nclearly than it is shown by any one stock."
+    },
+    {
+      "title": "Practical Example: Scaling Into Union Pacific on a Reaction",
+      "concept": "Buying on a Reaction Within a Bull Market (worked example)",
+      "category": "price-action",
+      "tags": [
+        "bullish",
+        "reaction",
+        "scale-in",
+        "worked-example",
+        "union-pacific",
+        "entry-timing"
+      ],
+      "synopsis": "A worked example of the reaction-buying method: with Union Pacific undervalued during a confirmed bull market and down four points from its high with favorable earnings and outlook, the prudent trader buys about half the intended position and scales in the rest as price declines further.",
+      "signals": [
+        "thirty day swing of about 5 points; avoid buying once three of those points have already passed",
+        "stock clearly selling below its estimated value",
+        "confirmed four-year bull market underway",
+        "stock down about four points from its previous highest",
+        "favorable earnings, prospects, and a normal general market outlook",
+        "initial purchase of about half the intended position, remainder bought on further decline"
+      ],
+      "psychology": "Illustrates disciplined patience and risk control — entering partially, being willing to wait a long time for profit, and even reversing the trade if new developments invalidate the thesis, rather than committing the full position at once.",
+      "keywords": {
+        "chart": [
+          "Union Pacific",
+          "reaction low",
+          "scale-in entry",
+          "thirty-day swing"
+        ],
+        "news_sentiment": [
+          "Union Pacific earnings",
+          "railroad stock outlook",
+          "general market outlook normal"
+        ]
+      },
+      "content": "The main purpose of this study is to enable the trader\nto determine, first, the value of the stock he is in ; whether\nit is increasing or decreasing and, second, when the time\nto buy seems opportune. Assuming the thirty day swing\nto be about 5 points, it is in the highest degree desirable\nnot to buy when three of these points have passed, as such\na purchase limits the probable profits to about two points.\n\nIt is therefore generally wise to look for a low point on\na decline. Suppose, for instance, that Union Pacific was\nthe stock under consideration; that it was clearly selling\nbelow its value, and that a bull market for the four-year\nperiod was under way. Assuming further that in a period\nof reaction Union Pacific had fallen four points from the\nprevious highest. Assume earnings and prospects to be\nfavorable and the outlook for the general market to be\nabout normal.\n\nThis would be the time to begin to buy Union Pacifies.\nThe prudent trader, however, would take only part of Jiis\nline. He would buy perhaps one-half of the stock he\n\n*Se« Wall Street Journal.\n\n38 THE ABC OF STOCK SPECULATION.\n\nwanted and then give an order to buy the remainder as\nthe price declined. The fall might go much further than\nhe anticipated. It might be necessary to wait a long time\nfor profit. There might even be developments which\nwould make it wise to throw over the stock bought with\nthe hope of replacing it materially lower.\n\nThese, however, are all exceptions. In a majority of\ncases this method of choosing the time to buy, founded\nupon clear perception of value in the stock chosen and\nclose observation of the market swings under way will\nenable an operator to secure stock at a time and at a price\nwhich will give fair profits on the investment.\n\nTHE ABC OF STOCK SPECULATION. 39"
+    }
+  ]
+}

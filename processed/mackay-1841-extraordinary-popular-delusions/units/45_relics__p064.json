@@ -1,0 +1,178 @@
+{
+  "book": "mackay-1841-extraordinary-popular-delusions",
+  "chapter": "45_relics",
+  "passage": 64,
+  "units": [
+    {
+      "title": "Failed Legislative Attempts to Curb Duelling",
+      "concept": null,
+      "category": "general",
+      "tags": [
+        "duelling",
+        "legislation",
+        "reform",
+        "failed-regulation",
+        "aristocracy",
+        "reactive-policy"
+      ],
+      "synopsis": "After a fatal duel between two sitting MPs, Parliament moved to legislate against duelling, but the bill only crawled through its early readings, foreshadowing the weak follow-through typical of crisis-driven reform.",
+      "signals": [
+        "a shocking triggering event prompts an immediate legislative response",
+        "a bill is introduced with urgency but proceeds slowly through readings",
+        "public/institutional attention spikes right after the triggering incident"
+      ],
+      "psychology": "Institutions react quickly and visibly to a shocking event, but genuine appetite for reform is often shallow when the underlying custom is deeply entrenched in elite social norms.",
+      "keywords": {
+        "chart": [
+          "regulatory response after shock event",
+          "reactive policy timeline"
+        ],
+        "news_sentiment": [
+          "duelling reform bill",
+          "parliament crackdown attempt",
+          "crisis-driven legislation stalls"
+        ]
+      },
+      "content": "[66] See _Spectator_, Nos. 84, 97, and 99; and _Tatler_, Nos. 25,\n26, 29, 31, 38, and 39; and _Guardian_, No. 20.\n\nOn the 8th of May, 1711, Sir Cholmely Deering, M.P. for the county of\nKent, was slain in a duel by Mr. Richard Thornhill, also a member of the\nHouse of Commons. Three days afterwards, Sir Peter King brought the\nsubject under the notice of the legislature; and after dwelling at\nconsiderable length on the alarming increase of the practice, obtained\nleave to bring in a bill for the prevention and punishment of duelling. It\nwas read a first time that day, and ordered for a second reading in the\nensuing week."
+    },
+    {
+      "title": "Averted Duel Between the Duke of Marlborough and Earl Pawlet",
+      "concept": null,
+      "category": "psychology",
+      "tags": [
+        "honor-code",
+        "escalation",
+        "de-escalation",
+        "intervention",
+        "insult",
+        "aristocracy",
+        "authority-intervention"
+      ],
+      "synopsis": "A veiled public insult against the Duke of Marlborough set an honor-driven escalation toward a duel in motion, but Queen Anne's direct intervention and demand for a pledge halted it before violence occurred.",
+      "signals": [
+        "a public slight or veiled insult against a prominent figure goes unanswered in the moment",
+        "an informal intermediary relays an implicit challenge shortly afterward",
+        "a credible higher authority intervenes and extracts a binding pledge to stand down"
+      ],
+      "psychology": "Wounded pride and social expectation drive rapid escalation toward conflict once an insult is perceived, but intervention from a sufficiently credible authority can defuse the situation before the point of no return.",
+      "keywords": {
+        "chart": [
+          "escalation arrested before breakout",
+          "conflict de-escalation event"
+        ],
+        "news_sentiment": [
+          "tensions defused by intervention",
+          "authority steps in to prevent conflict",
+          "near-miss escalation averted"
+        ]
+      },
+      "content": "About the same time, the attention of the Upper House of Parliament was\nalso drawn to the subject in the most painful manner. Two of its most\nnoted members would have fought had it not been that Queen Anne received\nnotice of their intention, and exacted a pledge that they would desist;\nwhile a few months afterwards two other of its members lost their lives in\none of the most remarkable duels upon record. The first affair, which\nhappily terminated without a meeting, was between the Duke of Marlborough\nand the Earl Pawlet; the latter and fatal encounter was between the Duke\nof Hamilton and Lord Mohun.\n\nThe first arose out of a debate in the Lords upon the conduct of the Duke\nof Ormond in refusing to hazard a general engagement with the enemy, in\nwhich Earl Pawlet remarked that nobody could doubt the courage of the Duke\nof Ormond. \"He was not like a certain general, who led troops to the\nslaughter, to cause great numbers of officers to be knocked on the head in\na battle, or against stone walls, in order to fill his pockets by\ndisposing of their commissions.\" Every one felt that the remark was aimed\nat the Duke of Marlborough, but he remained silent, though evidently\nsuffering in mind. Soon after the House broke up, the Earl Pawlet received\na visit from Lord Mohun, who told him that the Duke of Marlborough was\nanxious to come to an explanation with him relative to some expressions he\nhad made use of in that day's debate, and therefore prayed him to \"go and\ntake a little air in the country.\" Earl Pawlet did not affect to\nmisunderstand the hint, but asked him in plain terms whether he brought a\nchallenge from the duke. Lord Mohun said his message needed no\nexplanation, and that he [Lord Mohun] would accompany the Duke of\nMarlborough. He then took his leave, and Earl Pawlet returned home and\ntold his lady that he was going out to fight a duel with the Duke of\nMarlborough. His lady, alarmed for her lord's safety, gave notice of his\nintention to the Earl of Dartmouth, who immediately, in the queen's name,\nsent to the Duke of Marlborough, and commanded him not to stir abroad. He\nalso caused Earl Pawlet's house to be guarded by two sentinels; and having\ntaken these precautions, informed the queen of the whole affair. Her\nMajesty sent at once for the duke, expressed her abhorrence of the custom\nof duelling, and required his word of honour that he would proceed no\nfurther. The duke pledged his word accordingly, and the affair terminated."
+    },
+    {
+      "title": "The Fatal Duel of the Duke of Hamilton and Lord Mohun",
+      "concept": null,
+      "category": "psychology",
+      "tags": [
+        "duel",
+        "escalation",
+        "honor-code",
+        "fatal-outcome",
+        "seconds",
+        "grudge",
+        "aristocracy"
+      ],
+      "synopsis": "A minor remark during a long-simmering lawsuit dispute escalated within a single day into a fatal duel in which both principals — and nearly their seconds — fought to the death.",
+      "signals": [
+        "a long-running unresolved grudge or dispute exists between two parties",
+        "a seemingly minor remark reignites the underlying tension",
+        "escalation from remark to formal challenge happens within hours",
+        "secondary parties (seconds) are drawn toward joining the primary conflict"
+      ],
+      "psychology": "Long-suppressed resentment from an unresolved grievance can be ignited instantly by a trivial trigger; once a challenge is issued, social codes of honor compel escalation to violence, overriding rational restraint.",
+      "keywords": {
+        "chart": [
+          "long consolidation followed by violent breakout",
+          "dormant conflict erupts sharply"
+        ],
+        "news_sentiment": [
+          "long-running dispute turns violent",
+          "legal feud escalates",
+          "minor remark sparks major conflict"
+        ]
+      },
+      "content": "The lamentable duel between the Duke of Hamilton and Lord Mohun took place\nin November 1712, and sprang from the following circumstances. A lawsuit\nhad been pending for eleven years between these two noblemen, and they\nlooked upon each other in consequence with a certain degree of coldness.\nThey met together on the 13th of November in the chambers of Mr. Orlebar,\na master in Chancery, when, in the course of conversation, the Duke of\nHamilton reflected upon the conduct of one of the witnesses in the cause,\nsaying that he was a person who had neither truth nor justice in him. Lord\nMohun, somewhat nettled at this remark applied to a witness favourable to\nhis side, made answer hastily, that Mr. Whiteworth, the person alluded to,\nhad quite as much truth and justice in him as the Duke of Hamilton. The\nduke made no reply, and no one present imagined that he took offence at\nwhat was said; and when he went out of the room he made a low and\ncourteous salute to the Lord Mohun. In the evening, General Macartney\ncalled twice upon the duke with a challenge from Lord Mohun, and failing\nin seeing him, sought him a third time at a tavern, where he found him,\nand delivered his message. The duke accepted the challenge, and the day\nafter the morrow, which was Sunday, the 15th of November, at seven in the\nmorning, was appointed for the meeting.\n\nAt that hour they assembled in Hyde Park, the duke being attended by his\nrelative Colonel Hamilton, and the Lord Mohun by General Macartney. They\njumped over a ditch into a place called the Nursery, and prepared for the\ncombat. The Duke of Hamilton, turning to General Macartney, said, \"_Sir,\nyou are the cause of this, let the event be what it will._\" Lord Mohun\ndid not wish that the seconds should engage, but the duke insisted that\n\"_Macartney should have a share in the dance._\" All being ready, the two\nprincipals took up their positions, and fought with swords so desperately,\nthat after a short time they both fell down mortally wounded. The Lord\nMohun expired upon the spot, and the Duke of Hamilton in the arms of his\nservants as they were carrying him to his coach."
+    },
+    {
+      "title": "Partisan Mob Fervor and Its Cooling After the Trial",
+      "concept": "Crowd Sentiment Euphoria and Cooling",
+      "category": "behavioral-bias",
+      "tags": [
+        "herd-behavior",
+        "partisan-bias",
+        "mob-sentiment",
+        "euphoria",
+        "sentiment-reversal",
+        "tribalism",
+        "narrative-driven",
+        "confirmation-bias"
+      ],
+      "synopsis": "Political factions each spun the fatal duel to blame their rivals, and a partisan mob loudly celebrated a favorable verdict in the heat of the moment — but once the \"popular delirium\" subsided, cooler reasoning led people to disbelieve the very claims the crowd had embraced.",
+      "signals": [
+        "opposing factions construct competing narratives to assign blame after a dramatic event",
+        "a crowd gathers and audibly celebrates an outcome favorable to its side (\"loud and repeated huzzas\")",
+        "rewards or bounties are offered while public outrage and attention are at their peak",
+        "initial emotionally-charged consensus later reverses once excitement fades and people \"reason coolly\""
+      ],
+      "psychology": "In-group loyalty and tribal narrative-building distort judgment during peak emotional excitement; once the crowd's fervor subsides, individuals reassess more rationally and often reverse convictions they held with certainty moments before — a mania-and-cooling cycle of crowd psychology.",
+      "keywords": {
+        "chart": [
+          "sentiment spike followed by mean reversion",
+          "euphoria peak then reversal",
+          "attention/volume spike around news event"
+        ],
+        "news_sentiment": [
+          "partisan spin after controversial event",
+          "mob celebrates verdict",
+          "public sentiment reversal",
+          "popular delirium subsides"
+        ]
+      },
+      "content": "This unhappy termination caused the greatest excitement not only in the\nmetropolis, but all over the country. The Tories, grieved at the loss of\nthe Duke of Hamilton, charged the fatal combat on the Whig party, whose\nleader, the Duke of Marlborough, had so recently set the example of\npolitical duels. They called Lord Mohun the bully of the Whig faction (he\nhad already killed three men in duels, and been twice tried for murder),\nand asserted openly that the quarrel was concocted between him and General\nMacartney to rob the country of the services of the Duke of Hamilton by\nmurdering him. It was also asserted that the wound of which the duke died\nwas not inflicted by Lord Mohun, but by Macartney; and every means was\nused to propagate this belief. Colonel Hamilton, against whom and\nMacartney the coroner's jury had returned a verdict of wilful murder,\nsurrendered a few days afterwards, and was examined before a privy council\nsitting at the house of Lord Dartmouth. He then deposed, that seeing Lord\nMohun fall, and the duke upon him, he ran to the duke's assistance; and\nthat he might with the more ease help him, he flung down both their\nswords, and as he was raising the duke up, _he saw Macartney make a push\nat him_. Upon this deposition, a royal proclamation was immediately\nissued, offering a reward of 500l. for the apprehension of Macartney, to\nwhich the Duchess of Hamilton afterwards added a reward of 300l.\n\nUpon the further examination of Colonel Hamilton, it was found that\nreliance could not be placed on all his statements, and that he\ncontradicted himself in several important particulars. He was arraigned at\nthe old Bailey for the murder of Lord Mohun, the whole political circles\nof London being in a fever of excitement for the result. All the Tory\nparty prayed for his acquittal, and a Tory mob surrounded the doors and\nall the avenues leading to the court of justice for many hours before the\ntrial began. The examination of witnesses lasted seven hours. The criminal\nstill persisted in accusing General Macartney of the murder of the Duke of\nHamilton, but in other respects, say the newspapers of the day,\nprevaricated foully. He was found guilty of manslaughter. This favourable\nverdict was received with universal applause, \"not only from the court and\nall the gentlemen present, but the common people shewed a mighty\nsatisfaction, which they testified by loud and repeated huzzas.\"[67]\n\n[67] _Post-Boy_, December 13th, 1712.\n\nAs the popular delirium subsided, and men began to reason coolly upon the\nsubject, they disbelieved the assertions of Colonel Hamilton that\nMacartney had stabbed the duke, although it was universally admitted that\nhe had been much too busy and presuming. Hamilton was shunned by all his\nformer companions, and his life rendered so irksome to him, that he sold\nout of the Guards and retired to private life, in which he died\nheart-broken four years afterwards.\n\nGeneral Macartney surrendered about the same time, and was tried for\nmurder in the Court of King's Bench. He was, however, found guilty of\nmanslaughter only.\n\nAt the opening of the session of Parliament of 1713, the queen made\npointed allusion in her speech to the frequency of duelling, and\nrecommended to the legislature to devise some speedy and effectual remedy\nfor it. A bill to that effect was brought forward, but thrown out on the\nsecond reading, to the very great regret of all the sensible portion of\nthe community."
+    },
+    {
+      "title": "Lenient vs. Severe Punishment as Deterrence: Byron-Chaworth and the Duchelas Case",
+      "concept": "Moral Hazard",
+      "category": "risk",
+      "tags": [
+        "moral-hazard",
+        "deterrence",
+        "consequences",
+        "leniency",
+        "punishment-severity",
+        "repeat-behavior",
+        "cross-jurisdiction"
+      ],
+      "synopsis": "A lenient manslaughter verdict for Lord Byron after a trivial, wine-fueled duel set a poor precedent that failed to discourage further duelling in England, in explicit contrast to France's much harsher punishment for a similar offense.",
+      "signals": [
+        "a harmful act is triggered by a minor provocation combined with impaired judgment (e.g., intoxication)",
+        "a light or lenient penalty follows a serious harmful outcome",
+        "commentary notes the behavior persists or is not discouraged after the lenient outcome",
+        "a contrasting jurisdiction applies severe, certain punishment for the same offense"
+      ],
+      "psychology": "When consequences for destructive behavior are mild, the behavior is not disincentivized and tends to persist (\"fell into no disrepute\"); harsher, certain punishment is implied to deter more effectively — a direct illustration of moral hazard and incentive design.",
+      "keywords": {
+        "chart": [
+          "behavior persistence despite weak penalty",
+          "repeated pattern after lenient outcome"
+        ],
+        "news_sentiment": [
+          "lenient verdict criticized as bad precedent",
+          "moral hazard from weak punishment",
+          "harsh penalty as deterrent",
+          "cross-country punishment comparison"
+        ]
+      },
+      "content": "A famous duel was fought in 1765 between Lord Byron and Mr. Chaworth. The\ndispute arose at a club-dinner, and was relative to which of the two had\nthe largest quantity of game on his estates. Infuriated by wine and\npassion, they retired instantly into an adjoining room, and fought with\nswords across a table, by the feeble glimmer of a tallow candle. Mr.\nChaworth, who was the more expert swordsman of the two, received a mortal\nwound, and shortly afterwards expired. Lord Byron was brought to trial for\nthe murder before the House of Lords; and it appearing clearly that the\nduel was not premeditated, but fought at once, and in the heat of passion,\nhe was found guilty of manslaughter only, and ordered to be discharged\nupon payment of his fees. This was a very bad example for the country, and\nduelling of course fell into no disrepute after such a verdict.\n\nIn France more severity was exercised. In the year 1769, the Parliament of\nGrenoble took cognisance of the delinquency of the Sieur Duchelas, one of\nits members, who challenged and killed in a duel a captain of the Flemish\nlegion. The servant of Duchelas officiated as second, and was arraigned\nwith his master for the murder of the captain. They were both found\nguilty. Duchelas was broken alive on the wheel, and the servant condemned\nto the galleys for life."
+    }
+  ]
+}

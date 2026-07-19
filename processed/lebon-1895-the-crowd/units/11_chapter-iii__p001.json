@@ -1,0 +1,140 @@
+{
+  "book": "lebon-1895-the-crowd",
+  "chapter": "11_chapter-iii",
+  "passage": 1,
+  "units": [
+    {
+      "title": "Authority Deference: Jury Errors Trace Back to Magistrates",
+      "concept": "Authority Bias / Deference to Perceived Expertise",
+      "category": "behavioral-bias",
+      "tags": [
+        "neutral",
+        "herd",
+        "authority-bias",
+        "deference",
+        "misattribution",
+        "crowd-vs-individual"
+      ],
+      "synopsis": "When a decision-making group (a jury) errs, the root cause is often an earlier, unchallenged judgment by a perceived authority (magistrates) that the group then defers to rather than independently verifies.",
+      "signals": [
+        "a group facing technical or complex information it cannot fully evaluate",
+        "the group leaning on the say-so of a prior 'expert' ruling instead of independent analysis",
+        "public blame landing on the visible decision-maker (the jury) rather than the upstream authority that pre-judged the case",
+        "a case where the accused was already presumed guilty by multiple gatekeepers before reaching the crowd for a verdict"
+      ],
+      "psychology": "A crowd confronted with matters beyond its expertise instinctively defers to figures it perceives as trained authorities, absorbing and repeating their pre-formed judgment rather than reasoning independently — so the crowd is blamed for errors actually seeded upstream.",
+      "keywords": {
+        "chart": [
+          "herd deference pattern",
+          "consensus follow-through after expert call",
+          "crowd reaction lag to authority signal"
+        ],
+        "news_sentiment": [
+          "analyst downgrade triggers retail selloff",
+          "expert consensus bias",
+          "authority-driven sentiment shift",
+          "blind trust in institutional guidance"
+        ]
+      },
+      "content": "Many writers, some of them most distinguished, have started of\nlate a strong campaign against the institution of the jury,\nalthough it is the only protection we have against the errors,\nreally very frequent, of a caste that is under no control.[25] A\nportion of these writers advocate a jury recruited solely from\nthe ranks of the enlightened classes; but we have already proved\nthat even in this case the verdicts would be identical with those\nreturned under the present system. Other writers, taking their\nstand on the errors committed by juries, would abolish the jury\nand replace it by judges. It is difficult to see how these\nwould-be reformers can forget that the errors for which the jury\nis blamed were committed in the first instance by judges, and\nthat when the accused person comes before a jury he has already\nbeen held to be guilty by several magistrates, by the juge\nd'instruction, the public prosecutor, and the Court of\nArraignment. It should thus be clear that were the accused to be\ndefinitely judged by magistrates instead of by jurymen, he would\nlose his only chance of being admitted innocent. The errors of\njuries have always been first of all the errors of magistrates.\nIt is solely the magistrates, then, who should be blamed when\nparticularly monstrous judicial errors crop up, such, for\ninstance, as the quite recent condemnation of Dr. L---- who,\nprosecuted by a juge d'instruction, of excessive stupidity, on\nthe strength of the denunciation of a half-idiot girl, who\naccused the doctor of having performed an illegal operation upon\nher for thirty francs, would have been sent to penal servitude\nbut for an explosion of public indignation, which had for result\nthat he was immediately set at liberty by the Chief of the State.\nThe honourable character given the condemned man by all his\nfellow-citizens made the grossness of the blunder self-evident.\nThe magistrates themselves admitted it, and yet out of caste\nconsiderations they did all they could to prevent the pardon\nbeing signed. In all similar affairs the jury, confronted with\ntechnical details it is unable to understand, naturally hearkens\nto the public prosecutor, arguing that, after all, the affair has\nbeen investigated by magistrates trained to unravel the most\nintricate situations. Who, then, are the real authors of the\nerror--the jurymen or the magistrates?"
+    },
+    {
+      "title": "The Crowd's Instinct for Nuance Over Rigid Rules",
+      "concept": "Crowd Discretion vs Rigid Rule-Based Judgment",
+      "category": "psychology",
+      "tags": [
+        "neutral",
+        "discretion",
+        "rule-based-vs-discretionary",
+        "empathy",
+        "crowd-behavior",
+        "fairness-instinct"
+      ],
+      "synopsis": "Unlike a rigid, rule-bound decision-maker that applies the same standard blindly to every case, a crowd (the jury) instinctively weighs context and circumstance, tempering strict rules with situational judgment.",
+      "signals": [
+        "a rule applied identically regardless of context producing an unjust or tone-deaf outcome",
+        "a group (rather than a lone rigid authority) softening a strict standard when circumstances warrant",
+        "the crowd distinguishing between superficially similar cases based on underlying context"
+      ],
+      "psychology": "A crowd, unlike an individual bound to apply the letter of the law with 'professional severity,' instinctively senses gradations of culpability and circumstance, and will temper an otherwise blind rule with human sympathy for the more sympathetic party.",
+      "keywords": {
+        "chart": [
+          "discretionary override of systematic signal",
+          "context-dependent exception to rule-based system"
+        ],
+        "news_sentiment": [
+          "public sympathy overriding strict rule enforcement",
+          "circumstantial leniency in crowd judgment",
+          "rule vs discretion debate"
+        ]
+      },
+      "content": "We should cling\nvigorously to the jury. It constitutes, perhaps, the only\ncategory of crowd that cannot be replaced by any individuality.\nIt alone can temper the severity of the law, which, equal for\nall, ought in principle to be blind and to take no cognisance of\nparticular cases. Inaccessible to pity, and heeding nothing but\nthe text of the law, the judge in his professional severity would\nvisit with the same penalty the burglar guilty of murder and the\nwretched girl whom poverty and her abandonment by her seducer\nhave driven to infanticide. The jury, on the other hand,\ninstinctively feels that the seduced girl is much less guilty\nthan the seducer, who, however, is not touched by the law, and\nthat she deserves every indulgence."
+    },
+    {
+      "title": "Unchecked Authority: The Risk of an Uncontrolled Caste",
+      "concept": "Concentration of Unchecked Power",
+      "category": "risk",
+      "tags": [
+        "neutral",
+        "unchecked-authority",
+        "concentration-risk",
+        "governance",
+        "no-accountability",
+        "caste-power"
+      ],
+      "synopsis": "A small, closed class of decision-makers (magistrates) that answers to no external check can exercise outsized, unaccountable power over others, with no requirement to justify actions or compensate for mistakes.",
+      "signals": [
+        "a decision-making body whose acts face no external audit or appeal",
+        "power to detain, restrict, or penalize exercised on 'a simple supposition' without obligation to justify it",
+        "prolonged exercise of that power (e.g., holding a position for months) followed by no indemnity if wrong",
+        "comparison to a historical instrument of unchecked authority (the lettre de cachet) now generalized to a whole class rather than a select few"
+      ],
+      "psychology": "A caste insulated from outside control does not need to persuade anyone of its correctness and so faces none of the self-correcting pressure that open, accountable groups face — unchecked authority tends toward abuse precisely because it is unchecked.",
+      "keywords": {
+        "chart": [
+          "no external audit trail on key decision node",
+          "single point of unaccountable control"
+        ],
+        "news_sentiment": [
+          "regulatory body unchecked power controversy",
+          "governance risk unaccountable institution",
+          "concentration of authority in single class of actors"
+        ]
+      },
+      "content": "The magistracy is, in point of fact, the only administration\nwhose acts are under no control. In spite of all its\nrevolutions, democratic France does not possess that right of\nhabeas corpus of which England is so proud. We have banished all\nthe tyrants, but have set up a magistrate in each city who\ndisposes at will of the honour and liberty of the citizens. An\ninsignificant juge d'instruction (an examining magistrate who has\nno exact counterpart in England.--Trans.), fresh from the\nuniversity, possesses the revolting power of sending to prison at\nwill persons of the most considerable standing, on a simple\nsupposition on his part of their guilt, and without being obliged\nto justify his act to any one. Under the pretext of pursuing his\ninvestigation he can keep these persons in prison for six months\nor even a year, and free them at last without owing them either\nan indemnity or excuses. The warrant in France is the exact\nequivalent of the lettre de cachet, with this difference, that\nthe latter, with the use of which the monarchy was so justly\nreproached, could only be resorted to by persons occupying a very\nhigh position, while the warrant is an instrument in the hands of\na whole class of citizens which is far from passing for being\nvery enlightened or very independent."
+    },
+    {
+      "title": "Crowds Are Open to Conviction, Castes Never Are",
+      "concept": "Crowd Persuadability vs Caste Rigidity",
+      "category": "psychology",
+      "tags": [
+        "neutral",
+        "crowd-vs-caste",
+        "persuadability",
+        "rigidity",
+        "sentiment-shift",
+        "closed-group-bias"
+      ],
+      "synopsis": "A crowd, despite its power, remains capable of being reasoned with and changing its judgment; a closed caste, by contrast, is essentially impervious to outside conviction once it has settled on a position.",
+      "signals": [
+        "a crowd's verdict or view shifting in response to new argument or appeal",
+        "a closed, self-protecting group defending its prior position 'out of caste considerations' regardless of evidence",
+        "an individual preferring judgment by an open group over judgment by an entrenched, self-interested one"
+      ],
+      "psychology": "Crowds, though powerful and sometimes dangerous, remain open — they can be moved by conviction and argument. Castes, being closed and self-protecting, resist correction even when their own error is self-evident, making them more to be feared than the crowd itself.",
+      "keywords": {
+        "chart": [
+          "retail sentiment reversal on new information",
+          "institutional positioning failing to budge despite contrary evidence"
+        ],
+        "news_sentiment": [
+          "market crowd sentiment shift",
+          "institutional groupthink resistant to correction",
+          "retail vs institutional persuadability",
+          "entrenched consensus vs shifting narrative"
+        ]
+      },
+      "content": "Being well acquainted with the psychology of castes, and also\nwith the psychology of other categories of crowds, I do not\nperceive a single case in which, wrongly accused of a crime, I\nshould not prefer to have to deal with a jury rather than with\nmagistrates. I should have some chance that my innocence would\nbe recognised by the former and not the slightest chance that it\nwould be admitted by the latter. The power of crowds is to be\ndreaded, but the power of certain castes is to be dreaded yet\nmore. Crowds are open to conviction; castes never are."
+    }
+  ]
+}

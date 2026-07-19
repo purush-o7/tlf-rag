@@ -1,0 +1,190 @@
+{
+  "book": "mackay-1841-extraordinary-popular-delusions",
+  "chapter": "40_cagliostro",
+  "passage": 0,
+  "units": [
+    {
+      "title": "Manufactured Mystique — Building False Authority Through Reputation",
+      "concept": "False Authority / Manufactured Mystique",
+      "category": "psychology",
+      "tags": [
+        "reputation",
+        "false-authority",
+        "credulity",
+        "deception",
+        "mystique",
+        "neutral"
+      ],
+      "synopsis": "A criminal drifter cultivates an unearned reputation as a sorcerer/alchemist and deliberately lets the myth spread, since an aura of secret power draws trust and opportunity more effectively than genuine credentials.",
+      "signals": [
+        "subject makes no effort to correct exaggerated rumors about their abilities",
+        "unverifiable claims of secret knowledge or power",
+        "past record of petty fraud concealed behind a mystique",
+        "rise in reputation untethered to any demonstrated result"
+      ],
+      "psychology": "People are drawn to claims of secret, forbidden knowledge (transmutation, occult power) and extend trust based on mystique rather than a verifiable track record; the operator exploits this by neither confirming nor denying flattering rumors.",
+      "keywords": {
+        "chart": [
+          "unverified claims rally",
+          "story stock",
+          "no-fundamentals runup"
+        ],
+        "news_sentiment": [
+          "self-proclaimed guru",
+          "secret formula",
+          "insider knowledge claims",
+          "hype without track record"
+        ]
+      },
+      "content": "This famous charlatan, the friend and successor of St. Germain, ran a\ncareer still more extraordinary. He was the arch-quack of his age, the\nlast of the great pretenders to the philosopher's stone and the water of\nlife, and during his brief season of prosperity, one of the most\nconspicuous characters of Europe.\n\nHis real name was Joseph Balsamo. He was born at Palermo, about the year\n1743, of humble parentage. He had the misfortune to lose his father during\nhis infancy, and his education was left in consequence to some relatives\nof his mother, the latter being too poor to afford him any instruction\nbeyond mere reading and writing. He was sent in his fifteenth year to a\nmonastery, to be taught the elements of chemistry and physic; but his\ntemper was so impetuous, his indolence so invincible, and his vicious\nhabits so deeply rooted, that he made no progress. After remaining some\nyears, he left it with the character of an uninformed and dissipated young\nman, with good natural talents but a bad disposition. When he became of\nage, he abandoned himself to a life of riot and debauchery, and entered\nhimself, in fact, into that celebrated fraternity, known in France and\nItaly as the \"Knights of Industry,\" and in England as the \"Swell Mob.\" He\nwas far from being an idle or unwilling member of the corps. The first way\nin which he distinguished himself was by forging orders of admission to\nthe theatres. He afterwards robbed his uncle, and counterfeited a will.\nFor acts like these, he paid frequent compulsory visits to the prisons of\nPalermo. Somehow or other he acquired the character of a sorcerer--of a\nman who had failed in discovering the secrets of alchymy, and had sold his\nsoul to the devil for the gold which he was not able to make by means of\ntransmutation. He took no pains to disabuse the popular mind on this\nparticular, but rather encouraged the belief than otherwise."
+    },
+    {
+      "title": "The Staged Treasure Scam — Fabricated Proof and the Silence of Victims",
+      "concept": "Staged Proof Confidence Scheme",
+      "category": "behavioral-bias",
+      "tags": [
+        "greed",
+        "fraud",
+        "staged-event",
+        "fabricated-proof",
+        "shame",
+        "silence",
+        "bearish-outcome"
+      ],
+      "synopsis": "A swindler stages an elaborate fake spectacle — a 'magic' treasure hunt complete with costumed accomplices — to rob a greedy mark, who afterward stays silent rather than report the crime for fear of public ridicule.",
+      "signals": [
+        "promise of effortless, disproportionate reward for a trivial favor",
+        "theatrical 'proof' event staged to overwhelm skepticism in the moment",
+        "urgency and secrecy (midnight, hidden location) that discourage outside verification",
+        "victim's later reluctance to report or expose the fraud"
+      ],
+      "psychology": "The lure of easy, extraordinary gain overrides normal caution; once defrauded, the victim's embarrassment and fear of ridicule silences him, letting the scheme go unpunished and undetected.",
+      "signals_note": "",
+      "keywords": {
+        "chart": [
+          "pump and dump setup",
+          "guaranteed-return scheme",
+          "unverified windfall promise"
+        ],
+        "news_sentiment": [
+          "victims too embarrassed to come forward",
+          "too good to be true offer",
+          "staged demonstration of returns",
+          "fake proof of profits"
+        ]
+      },
+      "content": "He at last\nmade use of it to cheat a silversmith named Marano, of about sixty ounces\nof gold, and was in consequence obliged to leave Palermo. He persuaded\nthis man that he could shew him a treasure hidden in a cave, for which\nservice he was to receive the sixty ounces of gold, while the silversmith\nwas to have all the treasure for the mere trouble of digging it up. They\nwent together at midnight to an excavation in the vicinity of Palermo,\nwhere Balsamo drew a magic circle, and invoked the devil to shew his\ntreasures. Suddenly there appeared half a dozen fellows, the accomplices\nof the swindler, dressed to represent devils, with horns on their heads,\nclaws to their fingers, and vomiting apparently red and blue flame. They\nwere armed with pitchforks, with which they belaboured poor Marano till he\nwas almost dead, and robbed him of his sixty ounces of gold and all the\nvaluables he carried about his person. They then made off, accompanied by\nBalsamo, leaving the unlucky silversmith to recover or die at his leisure.\nNature chose the former course; and soon after daylight he was restored to\nhis senses, smarting in body from his blows and in spirit for the\ndeception of which he had been the victim. His first impulse was to\ndenounce Balsamo to the magistrates of the town; but on further reflection\nhe was afraid of the ridicule that a full exposure of all the\ncircumstances would draw upon him; he therefore took the truly Italian\nresolution of being revenged on Balsamo, by murdering him at the first\nconvenient opportunity. Having given utterance to this threat in the\nhearing of a friend of Balsamo, it was reported to the latter, who\nimmediately packed up his valuables and quitted Europe."
+    },
+    {
+      "title": "Abandoning the Impossible Chase — Alchemy Versus a Real, Sellable Discovery",
+      "concept": "Sunk-Cost Pursuit vs. Pivoting to a Working Edge",
+      "category": "behavioral-bias",
+      "tags": [
+        "sunk-cost",
+        "pivot",
+        "impossible-goal",
+        "practical-edge",
+        "neutral",
+        "opportunity-cost"
+      ],
+      "synopsis": "Balsamo partners with an alchemist chasing the unattainable philosopher's stone, but talks him into shelving that impossible quest to instead monetize a real, working discovery (a flax-finishing process) — turning a genuine edge into steady profit rather than continuing to chase a fantasy.",
+      "signals": [
+        "years spent pursuing a goal with no verified precedent of success",
+        "a real, smaller edge available but ignored in favor of an impossible dream outcome",
+        "explicit decision to redirect effort from the unattainable goal to a proven method",
+        "steady, repeatable gains once effort is redirected to the working method"
+      ],
+      "psychology": "The temptation to keep chasing a transformative, all-or-nothing outcome can crowd out a modest but real and repeatable source of profit; recognizing and pivoting to the working edge is the rational move — notably it is the opportunist, not the true believer, who sees this first.",
+      "keywords": {
+        "chart": [
+          "chasing the next big trade",
+          "abandoning a losing strategy",
+          "switching to a proven setup"
+        ],
+        "news_sentiment": [
+          "holy grail trading system",
+          "get-rich-quick method",
+          "pivot to profitable strategy",
+          "sunk cost fallacy"
+        ]
+      },
+      "content": "He chose Medina, in Arabia, for his future dwelling-place, and there\nbecame acquainted with a Greek named Altotas, a man exceedingly well\nversed in all the languages of the East, and an indefatigable student of\nalchymy. He possessed an invaluable collection of Arabian manuscripts on\nhis favourite science, and studied them with such unremitting industry\nthat he found he had not sufficient time to attend to his crucibles and\nfurnaces without neglecting his books. He was looking about for an\nassistant when Balsamo opportunely presented himself, and made so\nfavourable an impression that he was at once engaged in that capacity. But\nthe relation of master and servant did not long subsist between them;\nBalsamo was too ambitious and too clever to play a secondary part, and\nwithin fifteen days of their first acquaintance they were bound together\nas friends and partners. Altotas, in the course of a long life devoted to\nalchymy, had stumbled upon some valuable discoveries in chemistry, one of\nwhich was an ingredient for improving the manufacture of flax, and\nimparting to goods of that material a gloss and softness almost equal to\nsilk. Balsamo gave him the good advice to leave the philosopher's stone\nfor the present undiscovered, and make gold out of their flax. The advice\nwas taken, and they proceeded together to Alexandria to trade, with a\nlarge stock of that article. They stayed forty days in Alexandria, and\ngained a considerable sum by their venture. They afterwards visited other\ncities in Egypt, and were equally successful. They also visited Turkey,\nwhere they sold drugs and amulets. On their return to Europe, they were\ndriven by stress of weather into Malta, and were hospitably received by\nPinto, the Grand Master of the Knights, and a famous alchymist. They\nworked in his laboratory for some months, and tried hard to change a\npewter platter into a silver one. Balsamo, having less faith than his\ncompanions, was sooner wearied; and obtaining from his host many letters\nof introduction to Rome and Naples, he left him and Altotas to find the\nphilosopher's stone and transmute the pewter platter without him."
+    },
+    {
+      "title": "Rebranding and the Elixir of Life — Confidence Itself as the Product",
+      "concept": "Placebo Effect of Confident Claims / Rebranding for Credibility",
+      "category": "psychology",
+      "tags": [
+        "rebranding",
+        "placebo",
+        "confidence",
+        "false-cure",
+        "credibility",
+        "bullish-hype"
+      ],
+      "synopsis": "After discarding a tarnished name, the charlatan adopts a grand new title and sweeping claims of miraculous powers, then profits by instilling such complete faith in his clients that they perceive real cures regardless of the treatment's actual efficacy.",
+      "signals": [
+        "identity or brand change to shed a damaged reputation",
+        "adoption of an impressive title or credential with no verifiable basis",
+        "grandiose, sweeping claims (cures 'all' diseases, halts aging, unlimited transmutation)",
+        "results attributed to client faith and belief rather than to a demonstrated mechanism",
+        "elite endorsements or introductions used to fast-track credibility"
+      ],
+      "psychology": "Total belief in a practitioner's power can itself produce a perceived cure — a placebo effect; confident, unwavering claims combined with elite social introductions generate trust that a legitimate but more measured practitioner cannot match.",
+      "keywords": {
+        "chart": [
+          "overpromising returns",
+          "guaranteed-profit marketing"
+        ],
+        "news_sentiment": [
+          "miracle-cure marketing",
+          "rebrand after scandal",
+          "unverified guru claims",
+          "celebrity endorsement hype",
+          "placebo-driven confidence"
+        ]
+      },
+      "content": "He had long since dropped the name of Balsamo on account of the many ugly\nassociations that clung to it; and during his travels had assumed at least\nhalf a score others, with titles annexed to them. He called himself\nsometimes the Chevalier de Fischio, the Marquis de Melissa, the Baron de\nBelmonte, de Pelligrini, d'Anna, de Fenix, de Harat, but most commonly the\nCount de Cagliostro. Under the latter title he entered Rome, and never\nafterwards changed it. In this city he gave himself out as the restorer of\nthe Rosicrucian philosophy; said he could transmute all metals into gold;\nthat he could render himself invisible, cure all diseases, and administer\nan elixir against old age and decay. His letters from the Grand Master\nPinto procured him an introduction into the best families. He made money\nrapidly by the sale of his _elixir vitæ_; and, like other quacks,\nperformed many remarkable cures by inspiring his patients with the most\ncomplete faith and reliance upon his powers; an advantage which the most\nimpudent charlatans often possess over the regular practitioner."
+    },
+    {
+      "title": "Word-of-Mouth Crowd Mania — And the Swindler Undone by Flattery",
+      "concept": "Herd FOMO Amplified by Enthusiastic Word-of-Mouth",
+      "category": "behavioral-bias",
+      "tags": [
+        "herd-behavior",
+        "fomo",
+        "word-of-mouth",
+        "vanity",
+        "flattery",
+        "greed",
+        "bullish-mania",
+        "reversal"
+      ],
+      "synopsis": "Enthusiastic intermediaries spread exaggerated word-of-mouth about Cagliostro's powers until crowds of the credulous and avaricious besiege his house hoping to share in promised riches; ironically, the same appetite for flattery that built his following makes Cagliostro himself an easy mark for a gang of fellow swindlers who dupe him out of money.",
+      "signals": [
+        "enthusiastic unpaid promoters amplifying claims to their own networks",
+        "crowds gathering in hope of secondhand access to promised wealth, with no direct verification",
+        "reputation snowballing faster than any demonstrated proof",
+        "target becomes vulnerable via excessive flattery, deference, and social validation from new acquaintances",
+        "unsecured lending or trust extended quickly once flattery lowers guard"
+      ],
+      "psychology": "Word-of-mouth enthusiasm from a few credulous believers compounds into a crowd stampede driven by fear of missing extraordinary wealth; the same vanity and desire for social validation that let a con artist exploit others leaves him exposed when others turn flattery and feigned deference on him.",
+      "keywords": {
+        "chart": [
+          "viral hype rally",
+          "crowd fomo buying",
+          "unverified promoter-driven runup",
+          "insider-circle scheme"
+        ],
+        "news_sentiment": [
+          "hype spreads by word of mouth",
+          "crowds flock to invest",
+          "affinity fraud",
+          "flattery used to extract loan",
+          "scammer conned by own tactics"
+        ]
+      },
+      "content": "While thus in a fair way of making his fortune he became acquainted with\nthe beautiful Lorenza Feliciana, a young lady of noble birth, but without\nfortune. Cagliostro soon discovered that she possessed accomplishments\nthat were invaluable. Besides her ravishing beauty, she had the readiest\nwit, the most engaging manners, the most fertile imagination, and the\nleast principle of any of the maidens of Rome. She was just the wife for\nCagliostro, who proposed himself to her, and was accepted. After their\nmarriage, he instructed his fair Lorenza in all the secrets of his\ncalling--taught her pretty lips to invoke angels, and genii, sylphs,\nsalamanders, and undines, and, when need required, devils and evil\nspirits. Lorenza was an apt scholar; she soon learned all the jargon of\nthe alchymists and all the spells of the enchanters; and thus accomplished\nthe hopeful pair set out on their travels, to levy contributions on the\nsuperstitious and the credulous.\n\nThey first went to Sleswig on a visit to the Count de St. Germain, their\ngreat predecessor in the art of making dupes, and were received by him in\nthe most magnificent manner. They no doubt fortified their minds for the\ncareer they had chosen by the sage discourse of that worshipful gentleman;\nfor immediately after they left him, they began their operations. They\ntravelled for three or four years in Russia, Poland, and Germany,\ntransmuting metals, telling fortunes, raising spirits, and selling the\n_elixir vitæ_ wherever they went; but there is no record of their doings\nfrom whence to draw a more particular detail. It was not until they made\ntheir appearance in England in 1776, that the names of the Count and\nCountess di Cagliostro began to acquire a European reputation. They\narrived in London in the July of that year, possessed of property, in\nplate, jewels, and specie, to the amount of about three thousand pounds.\nThey hired apartments in Whitcombe Street, and lived for some months\nquietly. In the same house there lodged a Portuguese woman, named Blavary,\nwho, being in necessitous circumstances, was engaged by the count as\ninterpreter. She was constantly admitted into his laboratory, where he\nspent much of his time in search of the philosopher's stone. She spread\nabroad the fame of her entertainer in return for his hospitality, and\nlaboured hard to impress every body with as full a belief in his\nextraordinary powers as she felt herself; but as a female interpreter of\nthe rank and appearance of Madame Blavary did not exactly correspond with\nthe count's notions either of dignity or decorum, he hired a person named\nVitellini, a teacher of languages, to act in that capacity. Vitellini was\na desperate gambler, a man who had tried almost every resource to repair\nhis ruined fortunes, including among the rest the search for the\nphilosopher's stone. Immediately that he saw the count's operations, he\nwas convinced that the great secret was his, and that the golden gates of\nthe palace of fortune were open to let him in. With still more enthusiasm\nthan Madame Blavary, he held forth to his acquaintance, and in all public\nplaces, that the count was an extraordinary man, a true adept, whose\nfortune was immense, and who could transmute into pure and solid gold as\nmuch lead, iron, and copper as he pleased. The consequence was, that the\nhouse of Cagliostro was besieged by crowds of the idle, the credulous, and\nthe avaricious, all eager to obtain a sight of the \"philosopher,\" or to\nshare in the boundless wealth which he could call into existence.\n\nUnfortunately for Cagliostro, he had fallen into evil hands. Instead of\nduping the people of England, as he might have done, he became himself the\nvictim of a gang of swindlers, who, with the fullest reliance on his\noccult powers, only sought to make money of him. Vitellini introduced to\nhim a ruined gambler like himself, named Scot, whom he represented as a\nScottish nobleman, attracted to London solely by his desire to see and\nconverse with the extraordinary man whose fame had spread to the distant\nmountains of the north. Cagliostro received him with great kindness and\ncordiality; and \"Lord\" Scot thereupon introduced a woman named Fry as Lady\nScot, who was to act as chaperone to the Countess di Cagliostro, and make\nher acquainted with all the noble families of Britain. Thus things went\nswimmingly. \"His lordship,\" whose effects had not arrived from Scotland,\nand who had no banker in London, borrowed two hundred pounds of the count.\nThey were lent without scruple, so flattered was Cagliostro by the\nattentions they paid him, the respect, nay veneration they pretended to\nfeel for him, and the complete deference with which they listened to every\nword that fell from his lips."
+    }
+  ]
+}

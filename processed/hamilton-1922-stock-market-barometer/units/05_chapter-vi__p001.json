@@ -1,0 +1,113 @@
+{
+  "book": "hamilton-1922-stock-market-barometer",
+  "chapter": "05_chapter-vi",
+  "passage": 1,
+  "units": [
+    {
+      "title": "The Barometer's Unique Long-Range Forecasting Power",
+      "concept": "Dow Theory - Discounting Mechanism",
+      "category": "trend-framework",
+      "tags": [
+        "forecasting",
+        "dow-theory",
+        "long-term",
+        "neutral",
+        "macro",
+        "index"
+      ],
+      "synopsis": "The stock market barometer is unique in its ability to predict general business conditions many months ahead, unlike other indices or even scientific weather forecasting, which can only reliably speak to broad tendencies, not precise short-term specifics.",
+      "signals": [
+        "Barometer movement precedes and forecasts the general business cycle by months",
+        "No other single index or combination of indices can claim the same predictive reach",
+        "Attempts at specific, short-range prophecy (weather or market) are unreliable guesses"
+      ],
+      "psychology": "Confidence in a systematic, impartial forecasting tool contrasted with the human tendency to overreach into precise short-term prediction, which invites embarrassing failure.",
+      "keywords": {
+        "chart": [
+          "long-term index trend",
+          "leading indicator vs business cycle",
+          "index divergence from economic data"
+        ],
+        "news_sentiment": [
+          "stock market as leading economic indicator",
+          "market forecasts recession",
+          "business conditions outlook"
+        ]
+      },
+      "content": "for the future. To use a much-abused word, the stock\nmarket barometer is unique. You will remember that\n\"unique\" is a word which takes no qualifying adjec-\ntive. Our barometer is not rather unique, or almost\nunique, or virtually unique. There is just one of it,\nand it cannot be duplicated. It does predict, as this\nsimple illustration has shown, the condition of business\nmany months ahead, and no other index, or combina-\ntion of indices, can assume to do that. Our highly\nscientific and competent Weather Bureau often ex-\nplodes the fallacy of any assumed radical change in\ngeneral weather conditions. It does not pretend to\ngo back to the glacial age. It tells us that there have\nbeen droughts and hard winters before, coming at\nuncertain and incalculable intervals. When it attempts\nspecific prophecy — a single particular from its immense\ncollection of generals — it is merely guessing. Does\nanybody who happened to be in Washington at the\ntime remember the \"fair and warmer\" weather\nprophesied over the Taft inauguration? I went over\nthe Pennsylvania Railroad on the following day, when\nthe storm had leveled every telegraph pole between\nNew York and Philadelphia. It was even said that\nsome of the special trains had so far missed the parade\nthat they were not in Washington then. Even the\naneroid barometer can only forecast a limited number\nof hours ahead, according to the atmospheric pressure.\n\nDigitized by VjOOQIC\n\nA UNIQUE QUALITY OF FORECAST 57"
+    },
+    {
+      "title": "Skepticism Toward Rigid Market Cycle Theories",
+      "concept": "Cycle Theory Critique",
+      "category": "trend-framework",
+      "tags": [
+        "cycle-theory",
+        "bull-market",
+        "bear-market",
+        "neutral",
+        "long-term",
+        "panic"
+      ],
+      "synopsis": "Hamilton warns against overweighting fixed-period cycle theories (such as Dow's supposed five-year bull/bear split or Babson's shorter expansion-contraction areas), noting that panics and crises can occur mid-swing rather than on a rhythmic schedule, and that truly predictable cycles would cease to cause crises at all.",
+      "signals": [
+        "A claimed rigid cycle (e.g., five-year bull, five-year bear) not actually borne out by market behavior",
+        "A panic or near-panic occurring in the middle of an established bull or bear swing rather than at a cycle 'turn'",
+        "Business depression that was already foreshadowed by a preceding downward stock market movement"
+      ],
+      "psychology": "Overconfidence in mechanical, rhythmical predictability (a behavioral bias toward pattern-seeking) blinds observers to the fact that a truly foreseeable crisis would be arbitraged away before it happened.",
+      "keywords": {
+        "chart": [
+          "multi-year cycle overlay",
+          "bull market duration comparison",
+          "bear market duration comparison",
+          "1901 Northern Pacific panic",
+          "1907 panic"
+        ],
+        "news_sentiment": [
+          "market cycle theory debunked",
+          "business cycle timing",
+          "panic mid-bull-market",
+          "1907 financial crisis",
+          "Babson business barometer"
+        ]
+      },
+      "content": "Cycles Overestimated\nThere are other compilations, and that of Harvard\nUniversity will be noticed in a more appropriate place.\n\nDigitized by VjOOQIC\n\nA UNIQUE QUALITY OF FORECAST 57\n\nI am inclined to think that all attach too much force\nto the cycle theory, very much as we have seen that\nCharles H. Dow did in splitting the favored ten-year\ncycle into an assumed but non-existent five-year bear\nmarket and a similar five-year bull market. But Mr.\nBabson would tell you that his areas of expansion\nand even of inflation, extending not five years but two\nyears or less than three in point of time, do not neces-\nsarily blow their tops off in a final explosion and that\nthe bottom does not drop out of his period of depres-\nsion. A stock market crisis may occur in the middle\nof a bull market, like the Northern Pacific panic of\n1901 ; or a near-panic, with a development more seri-\nous and radical, may occur in the course of a major\nbear swing in the stock market, as in 1907. Mr. Bab-\nson correctly shows that the latter was followed by\na business depression that had already been fore-\nshadowed in the downward stock market movement.\nIf all panics and industrial crises arose from the\nsame causes and could be predicted with the suggested\nrythmical certainty, they would never happen because\nthey would always be foreseen. This sounds some-\nthing like an Irish \"bull,\" but it may well stand as a\nstatement of the fact. Was it not an Irishman who\nsaid that an Irish bull differed from other bulls in the\nrespect that it was always pregnant? I do not here\ngo deeply into this question of cycles, because it is\nabundantly clear that the stock market is little moved\nby any such consideration.\n\nDigitized by VjOOQIC\n\n58 THE STOCK MARKET BAROMETER"
+    },
+    {
+      "title": "The Market as the Clearing House for All Facts",
+      "concept": "Dow Theory - The Market Discounts Everything",
+      "category": "trend-framework",
+      "tags": [
+        "discounting",
+        "dow-theory",
+        "neutral",
+        "aggregation",
+        "long-term",
+        "index"
+      ],
+      "synopsis": "The stock market movement is the impartial, orderly summation of countless tiny facts — building, bank clearings, trade, crops, politics, and more — that no single participant fully knows, meaning the market records aggregate truth the way a barometer records atmospheric pressure and cannot be manipulated for profit to any real extent.",
+      "signals": [
+        "No single market participant possesses complete knowledge of all underlying facts",
+        "The aggregate market movement nonetheless reflects the net effect of all those facts",
+        "Market movement is orderly/law-governed rather than random or engineered by any one party"
+      ],
+      "psychology": "Trust in the impartial, passionless aggregation of collective knowledge over any individual's or group's ability to know or manipulate the whole truth; belief in underlying order rather than randomness or conspiracy.",
+      "keywords": {
+        "chart": [
+          "broad market index vs economic composite",
+          "price action as aggregate of macro data"
+        ],
+        "news_sentiment": [
+          "market discounts all known information",
+          "efficient market hypothesis precursor",
+          "bank clearings",
+          "commodity prices",
+          "railroad earnings",
+          "crop conditions",
+          "gold movements"
+        ]
+      },
+      "content": "Order Is Heaven's First Law\n\nIf Wall Street is the general reservoir for the col-\nlection of the country's tiny streams of liquid capital,\nit is the clearing house for all the tiny contributions to\nthe sum of truth about the facts of business. It cannot\nbe too often repeated that the stock market movement\nrepresents the deductions from the accumulation of\nthat truth, including the facts on building and real\nestate, bank clearings, business failures, money condi-\ntions, foreign trade, gold movements, commodity\nprices, investment markets, crop conditions, railroad\nearnings, political factors and social conditions, but all\nof these with an almost limitless number of other\nthings, each having its tiny trickle of stock market\neffect.\n\nIt will be seen from this how true the postulate\nmade in an earlier discussion was when it was said\nthat nobody in Wall Street knows all the facts, to say\nnothing of the meaning of all the facts. But the\nimpartial, passionless market barometer records them\nas certainly as the column of mercury records the\natmospheric pressure. There is nothing fortuitous\nabout the stock market movement, and I think I have\nshown that it cannot to any profitable extent be per-\nverted to the ends of deception. There must be laws\ngoverning these things, and it is our present purpose\nto see if we cannot formulate them usefully. Many\nyears ago George W. Cable said: \"What we call\nchance may be the operation of a law so vast that we\nonly touch its orbit once or twice in a lifetime.\" There\n\nDigitized by VjOOQIC\n\nA UNIQUE QUALITY OF FORECAST 59\n\nis no need to lose ourselves in the mazes of predestina-\ntion and foreordination, or reduce the Westminster\nConfession to absurdity by saying that life is just one\ndamned thing after another. But we shall all recog-\nnize that order is Heaven's first law, and that organ-\nized society, in the Stock Exchange or elsewhere, will\ntend to obey that law even if the unaided individual\nintelligence is not great enough to grasp it.\n\nDigitized by VjOOQIC"
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "book": "mackay-1841-extraordinary-popular-delusions",
+  "chapter": "17_pope-john-xxii",
+  "passage": 0,
+  "units": [
+    {
+      "title": "Wealth Attributed to Alchemy: Confirmation Bias in Pope John XXII Legend",
+      "concept": "Confirmation Bias",
+      "category": "behavioral-bias",
+      "tags": [
+        "neutral",
+        "belief",
+        "greed",
+        "narrative-fallacy",
+        "unfalsifiable-claim",
+        "general",
+        "historical"
+      ],
+      "synopsis": "Believers attributed Pope John XXII's real fortune to secret alchemical gold-making rather than any mundane explanation, cherry-picking an ambiguous line from his own anti-fraud bull as 'proof' that only poor, false alchemists were being condemned.",
+      "signals": [
+        "large unexplained wealth is retroactively attributed to a secret/extraordinary method rather than ordinary means",
+        "ambiguous or cautionary official statements are reinterpreted by believers to support their pre-existing belief",
+        "circular reasoning: 'his book proves it was alchemy' with no independent evidence offered",
+        "the source of the alleged secret is deliberately unverifiable ('the pope took good care not to divulge it')"
+      ],
+      "psychology": "The crowd prefers an extraordinary, magical explanation for wealth over a mundane one, and will selectively quote or reinterpret ambiguous evidence to keep that preferred belief intact rather than update on it.",
+      "keywords": {
+        "chart": [],
+        "news_sentiment": [
+          "unexplained windfall",
+          "secret method claims",
+          "get-rich-quick narrative",
+          "cult following of a guru",
+          "cherry-picked evidence"
+        ]
+      },
+      "content": "POPE JOHN XXII.\n\nThis prelate is said to have been the friend and pupil of Arnold de\nVilleneuve, by whom he was instructed in all the secrets of alchymy.\nTradition asserts of him, that he made great quantities of gold, and died\nas rich as Croesus. He was born at Cahors, in the province of Guienne, in\nthe year 1244. He was a very eloquent preacher, and soon reached high\ndignity in the Church. He wrote a work on the transmutation of metals, and\nhad a famous laboratory at Avignon. He issued two bulls against the\nnumerous pretenders to the art, who had sprung up in every part of\nChristendom; from which it might be inferred that he was himself free from\nthe delusion. The alchymists claim him, however, as one of the most\ndistinguished and successful professors of their art, and say that his\nbulls were not directed against the real adepts, but the false pretenders.\nThey lay particular stress upon these words in his bull, \"Spondent, quas\nnon exhibent, divitias, _pauperes_ alchymistæ.\" These, it is clear, they\nsay, relate only to _poor_ alchymists, and therefore false ones. He died\nin the year 1344, leaving in his coffers a sum of eighteen millions of\nflorins. Popular belief alleged that he had made, and not amassed, this\ntreasure; and alchymists complacently cite this as a proof that the\nphilosopher's stone was not such a chimera as the incredulous pretended.\nThey take it for granted that John really left this money, and ask by what\npossible means he could have accumulated it. Replying to their own\nquestion, they say triumphantly, \"His book shews it was by alchymy, the\nsecrets of which he learned from Arnold de Villeneuve and Raymond Lulli.\nBut he was as prudent as all other hermetic philosophers. Whoever would\nread his book to find out his secret, would employ all his labour in vain;\nthe pope took good care not to divulge it.\""
+    },
+    {
+      "title": "The Self-Sealing Secret of Scheme Promoters",
+      "concept": "Unfalsifiable Secret Claim",
+      "category": "behavioral-bias",
+      "tags": [
+        "neutral",
+        "secrecy",
+        "greed",
+        "scam",
+        "unfalsifiable-claim",
+        "scarcity",
+        "general"
+      ],
+      "synopsis": "Mackay notes that alchemists (like modern scheme promoters) never actually reveal their claimed secret, excusing this by asserting the secret would lose its value the moment it were shared — a self-sealing justification that can never be tested or disproven.",
+      "signals": [
+        "a promoter claims a valuable secret method but always withholds the actual method",
+        "the excuse given for non-disclosure is that revealing it would destroy its value or effectiveness",
+        "the claim is structured so it can never be verified or falsified",
+        "audience accepts the non-disclosure excuse rather than treating it as a red flag"
+      ],
+      "psychology": "Promoters protect the monetizable mystique of a 'secret edge' by ensuring it is never actually disclosed, and their audience rationalizes this secrecy instead of recognizing it as evidence the secret may not exist.",
+      "keywords": {
+        "chart": [],
+        "news_sentiment": [
+          "secret trading system",
+          "undisclosed strategy",
+          "guru withholds method",
+          "get-rich-quick scheme",
+          "scarcity of information scam"
+        ]
+      },
+      "content": "Unluckily for their own credit, all these gold-makers are in the same predicament; their great\nsecret loses its worth most wonderfully in the telling, and therefore they\nkeep it snugly to themselves. Perhaps they thought that, if everybody\ncould transmute metals, gold would be so plentiful that it would be no\nlonger valuable, and that some new art would be requisite to transmute it\nback again into steel and iron. If so, society is much indebted to them\nfor their forbearance."
+    }
+  ]
+}

@@ -1,0 +1,173 @@
+{
+  "book": "mackay-1841-extraordinary-popular-delusions",
+  "chapter": "29_george-agricola",
+  "passage": 0,
+  "units": [
+    {
+      "title": "Agricola's Conversion from Alchemical Fantasy to Practical Skepticism",
+      "concept": null,
+      "category": "psychology",
+      "tags": [
+        "skepticism",
+        "belief-reversal",
+        "practical-experience",
+        "neutral",
+        "biography",
+        "evidence-based"
+      ],
+      "synopsis": "Agricola began as a fervent believer in the philosopher's stone, but years spent among skeptical, practical miners with no faith in alchemy gradually converted him away from the speculative belief.",
+      "signals": [
+        "long-held speculative belief with no supporting result over many years",
+        "prolonged immersion in a practical, evidence-driven peer environment",
+        "peer group uniformly lacking faith in the speculative premise"
+      ],
+      "psychology": "Even a fervent believer in a can't-fail scheme can be talked out of the delusion when repeatedly surrounded by practitioners who show no faith in it and by the total absence of any confirming result.",
+      "keywords": {
+        "chart": [
+          "failed setup with no confirmation",
+          "belief reversal after prolonged non-performance"
+        ],
+        "news_sentiment": [
+          "debunked scheme",
+          "sentiment reversal",
+          "skepticism overtaking speculative belief"
+        ]
+      },
+      "content": "GEORGE AGRICOLA.\n\nThis alchymist was born in the province of Misnia, in 1494. His real name\nwas _Bauer_, meaning a husbandman, which, in accordance with the common\nfashion of his age, he latinised into Agricola. From his early youth, he\ndelighted in the visions of the hermetic science. Ere he was sixteen, he\nlonged for the great elixir which was to make him live for seven hundred\nyears, and for the stone which was to procure him wealth to cheer him in\nhis multiplicity of days. He published a small treatise upon the subject\nat Cologne, in 1531, which obtained him the patronage of the celebrated\nMaurice duke of Saxony. After practising for some years as a physician at\nJoachimsthal, in Bohemia, he was employed by Maurice as superintendent of\nthe silver mines of Chemnitz. He led a happy life among the miners, making\nvarious experiments in alchymy while deep in the bowels of the earth. He\nacquired a great knowledge of metals, and gradually got rid of his\nextravagant notions about the philosopher's stone. The miners had no faith\nin alchymy; and they converted him to their way of thinking, not only in\nthat but in other respects. From their legends, he became firmly convinced\nthat the bowels of the earth were inhabited by good and evil spirits, and\nthat firedamp and other explosions sprang from no other causes than the\nmischievous propensities of the latter. He died in the year 1555, leaving\nbehind him the reputation of a very able and intelligent man."
+    },
+    {
+      "title": "Zachaire's Repeated Re-Investment Despite Mounting Losses",
+      "concept": "Sunk Cost Fallacy / Escalation of Commitment",
+      "category": "behavioral-bias",
+      "tags": [
+        "sunk-cost",
+        "escalation-of-commitment",
+        "chasing-losses",
+        "capital-erosion",
+        "leverage",
+        "bearish"
+      ],
+      "synopsis": "Across years, Zachaire repeatedly mortgaged his family land to fund fresh attempts at a failing scheme, each loss met not with an exit but with new capital, a new partner, or a new method.",
+      "signals": [
+        "capital steadily shrinking with each successive attempt (400 to 230 to 170 crowns)",
+        "repeatedly mortgaging or borrowing against core assets to fund further speculation",
+        "switching to a new expert, partner, or method after each failure instead of stopping",
+        "a partner's public overconfidence despite no actual proof of success"
+      ],
+      "psychology": "Each loss is rationalized as bad luck or an incomplete method rather than proof the underlying premise is false, so instead of cutting losses the speculator commits fresh, larger capital chasing the original promised payoff.",
+      "keywords": {
+        "chart": [
+          "averaging down",
+          "doubling down on a losing position",
+          "sequential capital erosion"
+        ],
+        "news_sentiment": [
+          "chasing losses",
+          "re-investing after failure",
+          "leveraging assets to fund speculation"
+        ]
+      },
+      "content": "DENIS ZACHAIRE.\n\nAutobiography, written by a wise man who was once a fool, is not only the\nmost instructive, but the most delightful of reading. Denis Zachaire, an\nalchymist of the sixteenth century, has performed this task, and left a\nrecord of his folly and infatuation in pursuit of the philosopher's stone,\nwhich well repays perusal. He was born in the year 1510, of an ancient\nfamily in Guienne, and was early sent to the university of Bordeaux, under\nthe care of a tutor to direct his studies. Unfortunately his tutor was a\nsearcher for the grand elixir, and soon rendered his pupil as mad as\nhimself upon the subject. With this introduction, we will allow Denis\nZachaire to speak for himself, and continue his narrative in his own\nwords: \"I received from home,\" says he, \"the sum of two hundred crowns for\nthe expenses of myself and master; but before the end of the year, all our\nmoney went away in the smoke of our furnaces. My master, at the same time,\ndied of a fever, brought on by the parching heat of our laboratory, from\nwhich he seldom or never stirred, and which was scarcely less hot than the\narsenal of Venice. His death was the more unfortunate for me, as my\nparents took the opportunity of reducing my allowance, and sending me only\nsufficient for my board and lodging, instead of the sum I required to\ncontinue my operations in alchymy.\n\n\"To meet this difficulty and get out of leading-strings, I returned home\nat the age of twenty-five, and mortgaged part of my property for four\nhundred crowns. This sum was necessary to perform an operation of the\nscience, which had been communicated to me by an Italian at Toulouse, and\nwho, as he said, had proved its efficacy. I retained this man in my\nservice, that we might see the end of the experiment. I then, by means of\nstrong distillations, tried to calcinate gold and silver; but all my\nlabour was in vain. The weight of the gold I drew out of my furnace was\ndiminished by one-half since I put it in, and my four hundred crowns were\nvery soon reduced to two hundred and thirty. I gave twenty of these to my\nItalian, in order that he might travel to Milan, where the author of the\nreceipt resided, and ask him the explanation of some passages which we\nthought obscure. I remained at Toulouse all the winter, in the hope of his\nreturn; but I might have remained there till this day if I had waited for\nhim, for I never saw his face again.\n\n\"In the succeeding summer there was a great plague, which forced me to\nquit the town. I did not, however, lose sight of my work. I went to\nCahors, where I remained six months, and made the acquaintance of an old\nman, who was commonly known to the people as 'the Philosopher;' a name\nwhich, in country places, is often bestowed upon people whose only merit\nis, that they are less ignorant than their neighbours. I shewed him my\ncollection of alchymical receipts, and asked his opinion upon them. He\npicked out ten or twelve of them, merely saying that they were better than\nthe others. When the plague ceased, I returned to Toulouse, and\nrecommenced my experiments in search of the stone. I worked to such effect\nthat my four hundred crowns were reduced to one hundred and seventy.\n\n\"That I might continue my work on a safer method, I made acquaintance, in\n1537, with a certain abbé who resided in the neighbourhood. He was smitten\nwith the same mania as myself, and told me that one of his friends, who\nhad followed to Rome in the retinue of the Cardinal d'Armagnac, had sent\nhim from that city a new receipt which could not fail to transmute iron\nand copper, but which would cost two hundred crowns. I provided half this\nmoney, and the abbé the rest; and we began to operate at our joint\nexpense. As we required spirits of wine for our experiment, I bought a tun\nof excellent _vin de Gaillac_. I extracted the spirit, and rectified it\nseveral times. We took a quantity of this, into which we put four marks of\nsilver and one of gold that had been undergoing the process of calcination\nfor a month. We put this mixture cleverly into a sort of horn-shaped\nvessel, with another to serve as a retort; and placed the whole apparatus\nupon our furnace to produce congelation. This experiment lasted a year;\nbut, not to remain idle, we amused ourselves with many other less\nimportant operations. We drew quite as much profit from these as from our\ngreat work.\n\n\"The whole of the year 1537 passed over without producing any change\nwhatever; in fact we might have waited till doomsday for the congelation\nof our spirits of wine. However, we made a projection with it upon some\nheated quicksilver; but all was in vain. Judge of our chagrin, especially\nof that of the abbé, who had already boasted to all the monks of his\nmonastery, that they had only to bring the large pump which stood in a\ncorner of the cloister, and he would convert it into gold: but this ill\nluck did not prevent us from persevering. I once more mortgaged my\npaternal lands for four hundred crowns, the whole of which I determined to\ndevote to a renewal of my search for the great secret. The abbé\ncontributed the same sum; and with these eight hundred crowns I proceeded\nto Paris, a city more abounding with alchymists than any other in the\nworld, resolved never to leave it until I had either found the\nphilosopher's stone or spent all my money. This journey gave the greatest\noffence to all my relations and friends, who, imagining that I was fitted\nto be a great lawyer, were anxious that I should establish myself in that\nprofession. For the sake of quietness, I pretended, at last, that such was\nmy object."
+    },
+    {
+      "title": "The Paris Circle: Groupthink and Excuse-Making Among Fellow Speculators",
+      "concept": "Groupthink / Confirmation Bias",
+      "category": "behavioral-bias",
+      "tags": [
+        "groupthink",
+        "confirmation-bias",
+        "rationalization",
+        "herd-behavior",
+        "peer-reinforcement",
+        "neutral"
+      ],
+      "synopsis": "Over a hundred alchemists in Paris, each pursuing a different failed method, met nightly to report progress; every one blamed a specific, fixable external cause for failure rather than the underlying premise, reinforcing the group's shared delusion.",
+      "signals": [
+        "a peer group of practitioners each following different variants of an unproven premise",
+        "regular meetings to share 'progress' where no one actually reports success",
+        "each participant attributing failure to an idiosyncratic, correctable cause (a cracked crucible, the wrong vessel)",
+        "a skeptical individual within the group refusing to fund others despite the shared belief"
+      ],
+      "psychology": "Groupthink and mutual reinforcement let a community of failed speculators sustain shared belief — every individual failure is explained away by a specific, correctable cause, so the group's confidence in the overall scheme never has to confront systematic disconfirmation.",
+      "keywords": {
+        "chart": [
+          "crowded trade",
+          "consensus positioning failing to play out"
+        ],
+        "news_sentiment": [
+          "groupthink",
+          "echo chamber",
+          "crowd consensus",
+          "confirmation bias among traders"
+        ]
+      },
+      "content": "After travelling for fifteen days, I arrived in Paris on the 9th of\nJanuary 1539. I remained for a month almost unknown; but I had no sooner\nbegun to frequent the amateurs of the science, and visited the shops of\nthe furnace-makers, than I had the acquaintance of more than a hundred\noperative alchymists, each of whom had a different theory and a different\nmode of working. Some of them preferred cementation; others sought the\nuniversal alkahest or dissolvent; and some of them boasted the great\nefficacy of the essence of emery. Some of them endeavoured to extract\nmercury from other metals, to fix it afterwards; and, in order that each\nof us should be thoroughly acquainted with the proceedings of the others,\nwe agreed to meet somewhere every night and report progress. We met\nsometimes at the house of one, and sometimes in the garret of another; not\nonly on week days, but on Sundays and the great festivals of the Church.\n'Ah!' one used to say, 'if I had the means of recommencing this\nexperiment, I should do something.' 'Yes,' said another, 'if my crucible\nhad not cracked, I should have succeeded before now;' while a third\nexclaimed, with a sigh, 'If I had but had a round copper vessel of\nsufficient strength, I would have fixed mercury with silver.' There was\nnot one among them who had not some excuse for his failure; but I was deaf\nto all their speeches. I did not want to part with my money to any of\nthem, remembering how often I had been the dupe of such promises."
+    },
+    {
+      "title": "The Foreign Gentleman's Trick: A Confidence Scheme Exploiting Belief",
+      "concept": "Confidence Scheme / Fabricated Proof of Success",
+      "category": "psychology",
+      "tags": [
+        "deception",
+        "confidence-scheme",
+        "false-signal",
+        "fraud",
+        "fake-proof",
+        "bearish-for-victim"
+      ],
+      "synopsis": "A foreign gentleman appeared to be genuinely transmuting metal by publicly selling 'gold and silver' at goldsmiths' shops, but eventually admitted the whole demonstration was an ingenious trick, showing how staged proof of success lures believers into trusting a fraud.",
+      "signals": [
+        "a stranger with a plausible cover story and staged, publicly visible 'proof' of results",
+        "victim persistently courting the source of the proof hoping to learn the secret behind it",
+        "the 'proof' later admitted, on pressure, to be staged rather than real"
+      ],
+      "psychology": "Manufactured evidence of success — a public, seemingly verifiable transaction — is far more persuasive than any promise, and eager believers will attach themselves to the source of that 'proof' rather than question how it was produced.",
+      "keywords": {
+        "chart": [
+          "fake breakout",
+          "manufactured volume spike",
+          "pump and dump"
+        ],
+        "news_sentiment": [
+          "fraud disclosure",
+          "fabricated success story",
+          "confidence scheme exposed"
+        ]
+      },
+      "content": "A Greek at last presented himself; and with him I worked a long time\nuselessly upon nails made of cinnabar or vermilion. I was also acquainted\nwith a foreign gentleman newly arrived in Paris, and often accompanied him\nto the shops of the goldsmiths to sell pieces of gold and silver, the\nproduce, as he said, of his experiments. I stuck closely to him for a long\ntime, in the hope that he would impart his secret. He refused for a long\ntime, but acceded at last on my earnest entreaty, and I found that it was\nnothing more than an ingenious trick. I did not fail to inform my friend\nthe abbé, whom I had left at Toulouse, of all my adventures; and sent him,\namong other matters, a relation of the trick by which this gentleman\npretended to turn lead into gold. The abbé still imagined that I should\nsucceed at last, and advised me to remain another year in Paris, where I\nhad made so good a beginning. I remained there three years; but,\nnotwithstanding all my efforts, I had no more success than I had had\nelsewhere."
+    },
+    {
+      "title": "Chasing the Patron's Reward: Hope of a Big Payoff Sustains the Pursuit",
+      "concept": "Chasing a Payoff / Hope-Driven Persistence",
+      "category": "behavioral-bias",
+      "tags": [
+        "hope",
+        "greed",
+        "chasing-reward",
+        "sunk-cost",
+        "bullish-expectation",
+        "patronage"
+      ],
+      "synopsis": "The prospect of a large reward from the king of Navarre pulled Zachaire back into the pursuit; even after being paid once but denied further favor, he lingered on hope of a future reward rather than walking away.",
+      "signals": [
+        "a large prospective reward dangled by a powerful, credible sponsor",
+        "a single partial success used to justify continued engagement",
+        "denial of further reward attributed to others' interference rather than the scheme's own failure",
+        "lingering on vague future prospects instead of exiting"
+      ],
+      "psychology": "The lure of one large future payoff — especially after a partial win that seems to validate the method — keeps hope alive and delays a rational exit even when the realistic odds of further reward are thin.",
+      "keywords": {
+        "chart": [
+          "chasing an extended target",
+          "holding for a bigger move after partial gain"
+        ],
+        "news_sentiment": [
+          "speculative reward expectation",
+          "holding out for a bigger payout",
+          "optimism after partial success"
+        ]
+      },
+      "content": "I had just got to the end of my money, when I received a letter from the\nabbé, telling me to leave every thing, and join him immediately at\nToulouse. I went accordingly, and found that he had received letters from\nthe king of Navarre (grandfather of Henry IV.). This prince was a great\nlover of philosophy, full of curiosity, and had written to the abbé that I\nshould visit him at Pau; and that he would give me three or four thousand\ncrowns if I would communicate the secret I had learned from the foreign\ngentleman. The abbé's ears were so tickled with the four thousand crowns,\nthat he let me have no peace night or day until he had fairly seen me on\nthe road to Pau. I arrived at that place in the month of May 1542. I\nworked away, and succeeded, according to the receipt I had obtained. When\nI had finished to the satisfaction of the king, he gave me the reward that\nI expected. Although he was willing enough to do me further service, he\nwas dissuaded from it by the lords of his court; even by many of those who\nhad been most anxious that I should come. He sent me then about my\nbusiness, with many thanks; saying, that if there was any thing in his\nkingdom which he could give me--such as the produce of confiscations or\nthe like--he should be most happy. I thought I might stay long enough for\nthese prospective confiscations, and never get them at last; and I\ntherefore determined to go back to my friend the abbé."
+    }
+  ]
+}

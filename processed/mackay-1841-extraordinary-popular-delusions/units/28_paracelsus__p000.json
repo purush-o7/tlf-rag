@@ -1,0 +1,154 @@
+{
+  "book": "mackay-1841-extraordinary-popular-delusions",
+  "chapter": "28_paracelsus",
+  "passage": 0,
+  "units": [
+    {
+      "title": "Crowd Worship of a Confident, Obscure Authority",
+      "concept": "Authority Bias / Guru Worship",
+      "category": "psychology",
+      "tags": [
+        "bullish",
+        "hype",
+        "overconfidence",
+        "authority-bias",
+        "crowd-psychology",
+        "guru",
+        "obscurity"
+      ],
+      "synopsis": "Paracelsus won mass admiration not through demonstrated results but through obscure, impenetrable writing and theatrical denunciations of established authorities, which the crowd mistook for genius.",
+      "signals": [
+        "a figure publicly dismisses all established experts/predecessors as frauds",
+        "claims of unique, secret knowledge or a 'new system' that supersedes everyone else",
+        "writing or speech deliberately obscure, yet praised more for being hard to understand",
+        "large crowds gathering to watch symbolic acts of defiance (e.g. burning the old texts/rejecting old models)",
+        "self-declared titles of supremacy ('I am the monarch of medicine')"
+      ],
+      "psychology": "Crowds conflate confidence and obscurity with expertise; the less a claim is understood, the more mystique and authority it can be granted, especially when delivered with theatrical certainty and contempt for prior consensus.",
+      "keywords": {
+        "chart": [
+          "parabolic hype rally",
+          "guru-driven breakout",
+          "unverified breakout on sentiment alone",
+          "low-volume speculative spike"
+        ],
+        "news_sentiment": [
+          "self-proclaimed guru",
+          "revolutionary new system",
+          "dismisses all experts",
+          "cult following forms",
+          "hype without track record",
+          "jargon-heavy claims"
+        ]
+      },
+      "content": "This philosopher, called by Naudé \"the zenith and rising sun of all the\nalchymists,\" was born at Einsiedeln, near Zurich, in the year 1493. His\ntrue name was Hohenheim; to which, as he himself informs us, were prefixed\nthe baptismal names of Aureolus Theophrastus Bombastes Paracelsus. The\nlast of these he chose for his common designation while he was yet a boy;\nand rendered it, before he died, one of the most famous in the annals of\nhis time. His father, who was a physician, educated his son for the same\npursuit. The latter was an apt scholar, and made great progress. By chance\nthe work of Isaac Hollandus fell into his hands, and from that time he\nbecame smitten with the mania of the philosopher's stone. All his thoughts\nhenceforth were devoted to metallurgy; and he travelled into Sweden that\nhe might visit the mines of that country, and examine the ores while they\nyet lay in the bowels of the earth. He also visited Trithemius at the\nmonastery of Spannheim, and obtained instructions from him in the science\nof alchymy. Continuing his travels, he proceeded through Prussia and\nAustria into Turkey, Egypt, and Tartary, and thence returning to\nConstantinople, learned, as he boasted, the art of transmutation, and\nbecame possessed of the _elixir vitæ_. He then established himself as a\nphysician in his native Switzerland at Zurich, and commenced writing works\nupon alchymy and medicine, which immediately fixed the attention of\nEurope. Their great obscurity was no impediment to their fame; for the\nless the author was understood, the more the demonologists, fanatics, and\nphilosopher's-stone hunters seemed to appreciate him. His fame as a\nphysician kept pace with that which he enjoyed as an alchymist, owing to\nhis having effected some happy cures by means of mercury and opium,--drugs\nunceremoniously condemned by his professional brethren. In the year 1526,\nhe was chosen professor of physics and natural philosophy in the\nUniversity of Basle, where his lectures attracted vast numbers of\nstudents. He denounced the writings of all former physicians as tending to\nmislead; and publicly burned the works of Galen and Avicenna, as quacks\nand impostors. He exclaimed, in presence of the admiring and\nhalf-bewildered crowd, who assembled to witness the ceremony, that there\nwas more knowledge in his shoe-strings than in the writings of these\nphysicians. Continuing in the same strain, he said, all the Universities\nin the world were full of ignorant quacks; but that he, Paracelsus,\noverflowed with wisdom. \"You will all follow my new system,\" said he, with\nfurious gesticulations, \"Avicenna, Galen, Rhazis, Montagnana, Memé,--you\nwill all follow me, ye professors of Paris, Montpellier, Germany, Cologne,\nand Vienna! and all ye that dwell on the Rhine and the Danube,--ye that\ninhabit the isles of the sea; and ye also, Italians, Dalmatians,\nAthenians, Arabians, Jews,--ye will all follow my doctrines, for I am the\nmonarch of medicine!\"\n\n[Illustration: PARACELSUS.]",
+      "_note": null
+    },
+    {
+      "title": "Reputational Collapse: From Revered to Discredited",
+      "concept": "Reputational Decay",
+      "category": "psychology",
+      "tags": [
+        "bearish",
+        "distribution",
+        "reputation-risk",
+        "credibility-loss",
+        "occult-claims",
+        "fear"
+      ],
+      "synopsis": "Paracelsus's public standing eroded rapidly once his personal conduct (drunkenness) became visible and his claims escalated into unverifiable, occult territory (commanding spirits, magic jewels), showing how fast crowd esteem can reverse once cracks appear.",
+      "signals": [
+        "a previously trusted figure begins showing visible personal weaknesses (e.g. public intoxication, erratic behaviour)",
+        "claims shift from demonstrable skill to unfalsifiable, mystical powers",
+        "reliance on symbolic props (a sword, a jewel) as 'proof' of hidden power rather than evidence",
+        "loss of a formal position/institutional backing following the credibility decline"
+      ],
+      "psychology": "Trust built on charisma is fragile; once visible flaws surface, the same crowd that idolized the figure quickly withdraws esteem, and escalating, unverifiable claims (spirits, magic) accelerate rather than restore credibility.",
+      "keywords": {
+        "chart": [
+          "reputation-driven stock decline",
+          "insider scandal selloff",
+          "credibility collapse after hype peak"
+        ],
+        "news_sentiment": [
+          "scandal erodes trust",
+          "unverifiable claims",
+          "occult/mystical justification",
+          "loses institutional backing",
+          "public misconduct"
+        ]
+      },
+      "content": "But he did not long enjoy the esteem of the good citizens of Basle. It is\nsaid that he indulged in wine so freely, as not unfrequently to be seen in\nthe streets in a state of intoxication. This was ruinous for a physician,\nand his good fame decreased rapidly. His ill fame increased in still\ngreater proportion, especially when he assumed the airs of a sorcerer. He\nboasted of the legions of spirits at his command; and of one especially,\nwhich he kept imprisoned in the hilt of his sword. Wetteras, who lived\ntwenty-seven months in his service, relates that he often threatened to\ninvoke a whole army of demons, and shew him the great authority which he\ncould exercise over them. He let it be believed that the spirit in his\nsword had custody of the elixir of life, by means of which he could make\nany one live to be as old as the antediluvians. He also boasted that he\nhad a spirit at his command, called \"Azoth,\" whom he kept imprisoned in a\njewel; and in many of the old portraits he is represented with a jewel,\ninscribed with the word \"Azoth, in his hand.\"",
+      "_note": null
+    },
+    {
+      "title": "Value Perceived by Effort, Not Outcome",
+      "concept": "Effort Heuristic in Valuing Outcomes",
+      "category": "behavioral-bias",
+      "tags": [
+        "neutral",
+        "value-perception",
+        "anchoring",
+        "fee-dispute",
+        "outcome-bias"
+      ],
+      "synopsis": "A cured patient refused to pay Paracelsus's fee because the cure came too quickly and easily, showing that people often judge the value of a result by the visible effort/time behind it rather than by the outcome itself.",
+      "signals": [
+        "a client resists paying for a fast, effective solution because it 'looked too easy'",
+        "disputes arise comparing promised reward against perceived effort rather than result achieved",
+        "a rapid, decisive success is undervalued relative to a slow, laborious one with the same outcome"
+      ],
+      "psychology": "People anchor perceived value to visible effort or time invested rather than to the actual result delivered, leading them to discount fast, skillful outcomes as somehow less deserving of reward.",
+      "keywords": {
+        "chart": [
+          "quick reversal undervalued by market",
+          "fast profitable trade disputed post-hoc"
+        ],
+        "news_sentiment": [
+          "fee dispute",
+          "value of quick results questioned",
+          "effort vs outcome bias",
+          "client refuses payment"
+        ]
+      },
+      "content": "If a sober prophet has little honour in his own country, a drunken one has\nstill less. Paracelsus found it at last convenient to quit Basle, and\nestablish himself at Strasbourg. The immediate cause of this change of\nresidence was as follows. A citizen lay at the point of death, and was\ngiven over by all the physicians of the town. As a last resource\nParacelsus was called in, to whom the sick man promised a magnificent\nrecompense, if, by his means, he were cured. Paracelsus gave him two small\npills, which the man took, and rapidly recovered. When he was quite well,\nParacelsus sent for his fee; but the citizen had no great opinion of the\nvalue of a cure which had been so speedily effected. He had no notion of\npaying a handful of gold for two pills, although they had saved his life,\nand he refused to pay more than the usual fee for a single visit.\nParacelsus brought an action against him, and lost it. This result so\nexasperated him, that he left Basle in high dudgeon.",
+      "_note": null
+    },
+    {
+      "title": "Posthumous Cult Sustains and Elaborates an Absurd Doctrine",
+      "concept": "Doctrine Outliving Its Founder",
+      "category": "behavioral-bias",
+      "tags": [
+        "neutral",
+        "cult-following",
+        "sect-formation",
+        "confirmation-bias",
+        "mania",
+        "legacy"
+      ],
+      "synopsis": "After Paracelsus died in poverty, a sect of followers (the Paracelsists) formed to perpetuate and elaborate his extravagant, unfalsifiable doctrines, illustrating how a charismatic figure's ideas can gain more adherents and more elaborate justification after death than during life.",
+      "signals": [
+        "a founder dies discredited or impoverished, yet followers organize into a formal school/sect afterward",
+        "the doctrine grows increasingly elaborate and unfalsifiable over time (e.g. linking every organ to a planet)",
+        "believers continue seeking the same unattainable goal (philosopher's stone, secret formula) the founder never delivered",
+        "founder's fame/following expands well beyond what was achieved in their lifetime"
+      ],
+      "psychology": "Belief systems tied to a charismatic figure can become self-sustaining institutions after the figure's death or disgrace, as followers rationalize and elaborate the original claims rather than testing them against results.",
+      "keywords": {
+        "chart": [
+          "cult-stock following persists after founder scandal",
+          "narrative-driven asset with no fundamentals"
+        ],
+        "news_sentiment": [
+          "sect forms around founder's ideas",
+          "doctrine persists after death",
+          "followers elaborate unfalsifiable claims",
+          "philosopher's stone chase",
+          "cult following grows posthumously"
+        ]
+      },
+      "content": "He resumed his wandering life, and travelled in Germany and Hungary,\nsupporting himself as he went on the credulity and infatuation of all\nclasses of society. He cast nativities--told fortunes--aided those who had\nmoney to throw away upon the experiment, to find the philosopher's\nstone--prescribed remedies for cows and pigs, and aided in the recovery of\nstolen goods. After residing successively at Nuremburg, Augsburg, Vienna,\nand Mindelheim, he retired in the year 1541 to Saltzbourg, and died in a\nstate of abject poverty in the hospital of that town.\n\nIf this strange charlatan found hundreds of admirers during his life, he\nfound thousands after his death. A sect of Paracelsists sprang up in\nFrance and Germany, to perpetuate the extravagant doctrines of their\nfounder upon all the sciences, and upon alchymy in particular. The chief\nleaders were Bodenstein and Dorneus. The following is a summary of his\ndoctrine, founded upon the supposed existence of the philosopher's stone;\nit is worth preserving from its very absurdity, and is altogether\nunparalleled in the history of philosophy. First of all, he maintained\nthat the contemplation of the perfection of the Deity sufficed to procure\nall wisdom and knowledge; that the Bible was the key to the theory of all\ndiseases, and that it was necessary to search into the Apocalypse to know\nthe signification of magic medicine. The man who blindly obeyed the will\nof God, and who succeeded in identifying himself with the celestial\nintelligences, possessed the philosopher's stone--he could cure all\ndiseases, and prolong life to as many centuries as he pleased; it being by\nthe very same means that Adam and the antediluvian patriarchs prolonged\ntheirs. Life was an emanation from the stars--the sun governed the heart,\nand the moon the brain. Jupiter governed the liver, Saturn the gall,\nMercury the lungs, Mars the bile, and Venus the loins. In the stomach of\nevery human being there dwelt a demon, or intelligence, that was a sort of\nalchymist in his way, and mixed, in their due proportions, in his\ncrucible, the various aliments that were sent into that grand laboratory,\nthe belly.[40] He was proud of the title of magician, and boasted that\nhe kept up a regular correspondence with Galen from hell; and that he\noften summoned Avicenna from the same regions to dispute with him on the\nfalse notions he had promulgated respecting alchymy, and especially\nregarding potable gold and the elixir of life. He imagined that gold could\ncure ossification of the heart, and, in fact, all diseases, if it were\ngold which had been transmuted from an inferior metal by means of the\nphilosopher's stone, and if it were applied under certain conjunctions of\nthe planets. The mere list of the works in which he advances these frantic\nimaginings, which he called a doctrine, would occupy several pages.\n\n[40] See the article \"Paracelsus,\" by the learned Renaudin, in the\n_Biographie Universelle_.",
+      "_note": null
+    }
+  ]
+}

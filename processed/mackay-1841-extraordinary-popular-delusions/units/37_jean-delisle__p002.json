@@ -1,0 +1,43 @@
+{
+  "book": "mackay-1841-extraordinary-popular-delusions",
+  "chapter": "37_jean-delisle",
+  "passage": 2,
+  "units": [
+    {
+      "title": "The Impostor's Refusal to Confess When Put to the Test",
+      "concept": "Escalation of Commitment (Sunk Cost / Denial Bias)",
+      "category": "behavioral-bias",
+      "tags": [
+        "neutral",
+        "denial",
+        "ego-preservation",
+        "excuse-making",
+        "capitulation-avoidance",
+        "deception",
+        "no-timeframe"
+      ],
+      "synopsis": "Confronted with a real-world test he cannot pass, the alchemist refuses to admit he is a fraud, instead inventing an excuse (blaming a lost formula from an 'Italian philosopher') rather than confessing failure — and maintains the lie until death.",
+      "signals": [
+        "A confident claim/thesis is finally put to a live, verifiable test",
+        "The claimant has no real basis to deliver ('no gold, and no double-bottomed crucible')",
+        "Instead of admitting error, the claimant shifts blame or invents a plausible-sounding excuse",
+        "The false narrative is maintained indefinitely, even at great personal cost, rather than retracted"
+      ],
+      "psychology": "Ego and fear of exposure drive continued denial even when the deception can no longer be substantiated; admitting fault is felt as more costly than persisting in the lie, so the individual doubles down on excuses rather than capitulating to the truth.",
+      "keywords": {
+        "chart": [
+          "failed breakout no follow-through",
+          "thesis invalidated by price action",
+          "excuse pattern after failed setup"
+        ],
+        "news_sentiment": [
+          "analyst refuses to admit failed call",
+          "guru blames external factor instead of retracting prediction",
+          "denial after prediction fails",
+          "doubling down on losing narrative"
+        ]
+      },
+      "content": "The Bishop of Senés visited him in prison, and promised him his liberty if\nhe would transmute a certain quantity of lead into gold before the king.\nThe unhappy man had no longer the means of carrying on the deception; he\nhad no gold, and no double-bottomed crucible or hollow wand to conceal it\nin, even if he had. He would not, however, confess that he was an\nimpostor; but merely said he did not know how to make the powder of\nprojection, but had received a quantity from an Italian philosopher, and\nhad used it all in his various transmutations in Provence. He lingered for\nseven or eight months in the Bastille, and died from the effects of his\nwound, in the forty-first year of his age."
+    }
+  ]
+}

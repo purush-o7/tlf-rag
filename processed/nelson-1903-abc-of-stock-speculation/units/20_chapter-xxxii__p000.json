@@ -1,0 +1,166 @@
+{
+  "book": "nelson-1903-abc-of-stock-speculation",
+  "chapter": "20_chapter-xxxii",
+  "passage": 0,
+  "units": [
+    {
+      "title": "Consolidation Rumor Mania and Stock Watering (1881 Boom)",
+      "concept": "Consolidation Speculation / Stock Watering",
+      "category": "behavioral-bias",
+      "tags": [
+        "bullish",
+        "mania",
+        "consolidation",
+        "stock-watering",
+        "merger-speculation",
+        "greed",
+        "historical",
+        "railroads"
+      ],
+      "synopsis": "During the 1881 boom, mere rumors of corporate consolidation combined with stock dilution ('watering') drove huge speculative advances in shares of companies with no dividend history or near-term prospects.",
+      "signals": [
+        "rumors of consolidation between two non-competing companies",
+        "low-priced, thinly-traded stocks suddenly bid up sharply on merger talk",
+        "stock distributions ('watering') of 100% or more issued alongside the rumor",
+        "stocks with no dividend history or prospects trading at multiples of their prior price",
+        "large point advances across an entire group of related issues in a short period"
+      ],
+      "psychology": "Greed and speculative hope override fundamentals; the mere prospect of consolidation and the dilution trick of issuing more paper create an illusion of value, drawing investors into stocks with no earnings support.",
+      "keywords": {
+        "chart": [
+          "consolidation rally",
+          "merger speculation breakout",
+          "low-price stock run-up",
+          "stock dividend distribution"
+        ],
+        "news_sentiment": [
+          "railroad consolidation rumor",
+          "merger speculation",
+          "stock watering",
+          "capital stock increase",
+          "non-dividend-paying stock rally"
+        ]
+      },
+      "content": "The 1903 autumn collapse of numerous stocks, inflated in the progress of the crazy \"boom\" of that season to the highest prices on record, suggested Reminiscences. There are many of such reminiscences in point.\n\nThe first half of 1881 was a period much resembling the first four months of 1901. Burlington and Quincy had risen 221/2 points, St. Paul 28, Northwestern 23, Lake Shore, 1734, Louisville 591/2, New York Central 271/2, Panama Railway 60, Western Union 57. This is the account of the period by a conservative reviewer of the time:\n\n\"In the present era, consolidation is the word, and nothing in the financial world has now such charms for investors and capitalists as this magic term. Let the stocks of two non-competing companies each be selling at 20, with few buyers; let a consolidation be proposed, share for share, and immediately the stocks are run up to 30 — 40 — 50 — as the case may be. Add one more element to the transaction — water — in the shape of a stock distribution of 100 per cent, or more, and the original amount of stock, selling for only 20, is found to be worth par. This illustration may present an extreme view of the case in the details mentioned, but the general fact is indisputable that a large number of stocks on roads that have never paid a dividend, nor have any prospect of paying one for some years to come, are now selling at 60 to 100, which last year were considered dear at 20 to 40.\"\n\nThere was a somewhat familiar ring to the description when applied to markets of 1901-2."
+    },
+    {
+      "title": "Boom Collapse Blamed on 'Thunderclap' News (1881)",
+      "concept": "Thunderclap News Shock / Boom Collapse",
+      "category": "psychology",
+      "tags": [
+        "bearish",
+        "collapse",
+        "shock-news",
+        "thunderclap",
+        "inside-support",
+        "historical",
+        "general-market"
+      ],
+      "synopsis": "After the 1881 boom peaked, a string of unrelated adverse events was blamed for the ensuing collapse, though the market was already vulnerable from overextension; declines were only briefly cushioned by 'inside interests.'",
+      "signals": [
+        "unexpected, unrelated news events arriving in quick succession after an extended rally",
+        "commentary describing the events as 'thunderclaps from a clear sky'",
+        "brief price support attributed to 'inside interests' rather than genuine demand",
+        "broad market declines of 10 to 20 points (with sharper intervening drops) following the boom"
+      ],
+      "psychology": "Markets and commentators attribute a collapse to sudden external shocks, but the real cause is the prior overextension of the boom; insiders provide temporary support, likely to distribute their own holdings rather than to genuinely defend prices.",
+      "keywords": {
+        "chart": [
+          "broad market decline after rally",
+          "dead-cat bounce",
+          "support from large buyers",
+          "boom top reversal"
+        ],
+        "news_sentiment": [
+          "unexpected shock news",
+          "market panic trigger",
+          "insider support buying",
+          "railroad rate war",
+          "crop failure market impact"
+        ]
+      },
+      "content": "President Garfield was shot on July 2. A railroad rate-war broke out almost the next week; following which, the hot winds ruined the corn crop. All these occurrences were described, as usual, as \"thunderclaps from a clear sky.\" The markets collapsed, with intervals of support from \"inside interests.\" By autumn, stocks were down as a rule 10 to 20 points, the intervening decline having been much more severe."
+    },
+    {
+      "title": "1882 Boom: Overproduction Profits Followed by a Money Squeeze",
+      "concept": "Boom-Bust Cycle / Credit Tightening",
+      "category": "risk",
+      "tags": [
+        "bearish",
+        "credit-tightening",
+        "overproduction",
+        "tariff",
+        "panic",
+        "money-market",
+        "historical"
+      ],
+      "synopsis": "The 1882 boom produced large late-year advances fueled by rumor, but a sudden spike in money rates and the collapse of unsustainable steel-trade profits from overproduction triggered mill closures and a sharp market decline.",
+      "signals": [
+        "large point advances concentrated late in the boom (e.g., a burst in September)",
+        "prices 'hanging fire' then scoring further 'marked advances' on rumor alone",
+        "call money rate spiking abruptly (e.g., from 'easy' conditions to 20%, then 30%)",
+        "bank surplus reserve turning into a sudden deficit",
+        "commentary noting industry profits (e.g., from tariff-protected overproduction) are unsustainable",
+        "subsequent plant/mill closures and broad declines of roughly 10-25 points across leading issues"
+      ],
+      "psychology": "Speculators extrapolate abnormally high, tariff- and demand-driven profits as permanent, ignoring that such profits invite overproduction and cannot be sustained; when credit suddenly tightens, the excess is exposed and the boom unwinds into a severe depression.",
+      "keywords": {
+        "chart": [
+          "call money rate spike",
+          "bank reserve deficit",
+          "sector-wide rollover",
+          "boom-to-bust decline"
+        ],
+        "news_sentiment": [
+          "money market tightening",
+          "steel trade overproduction",
+          "tariff-driven profits",
+          "mill closures",
+          "railroad rate war",
+          "bank reserve deficit"
+        ]
+      },
+      "content": "In most respects, 1882 resembled 1902 exactly as 1881 resembled 1901. The \"boom\" of 1882 occurred later in the year. Up to midsummer, advances of more than 10 points or thereabouts were not numerous. September's high level, however, showed upward movements such as 33 in New Jersey Central, 24 in St. Paul, 34 in Lackawanna, 23 in Illinois Central, and 58 in Manitoba. From then until November, prices hung fire; they even scored \"marked advances,\" with the help of rumors from Mr. Vanderbilt. On November 18 money was described as \"easy and in a normal condition.\" On Monday, November 20, it rose to 20 per cent.; it touched 30 later on. The surplus bank reserve had vanished, and a deficit of $3,000,000 took its place. It was said in a contemporary journal on November 25:\n\nStock market fluctuations have been so violent that feeling has almost verged on panic. The two points are the railroad war and the condition of the steel trade. Production of steel rails was enormously stimulated by rapid railroad building and the high tariff, and profits of manufacturers for a time were fabulous. It was a foregone conclusion (this was written long after the event) that mills could not keep up these profits.\n\nThey certainly did not keep them up, and depression was very severe, with a number of leading mills closed down during the autumn. The close of the year showed some such declines from the earlier autumn prices as 19 in Burlington and Quincy, 23 in Lackawanna, 11 in New York Central, 18 in Union Pacific, 22 in Manitoba, 23 in Pullman, 25 in Oregon Navigation. This was the last of the \"big booms\" of the period."
+    },
+    {
+      "title": "The 1899 'Flower Boom' — A Manipulated Pump and Dump",
+      "concept": "Pump and Dump / Distribution by a Manipulator",
+      "category": "psychology",
+      "tags": [
+        "bearish",
+        "pump-and-dump",
+        "manipulation",
+        "distribution",
+        "retail-trap",
+        "tip-driven",
+        "historical"
+      ],
+      "synopsis": "The 1899 'Flower boom' was driven almost entirely by stock-jobbing tips rather than real value; when the chief manipulator suddenly died, the inflated stocks collapsed within a day, leaving the public holding shares he had already sold.",
+      "signals": [
+        "large speculative rallies in low-quality or weak stocks (e.g., a non-earning transit company) fueled by 'tips' from commission offices",
+        "a single dominant manipulator or operator apparently driving the rally across many issues",
+        "a sudden triggering event (here, the manipulator's death) followed by an immediate sharp one-day price collapse",
+        "manipulator's estate/vaults found holding little or none of the inflated stock",
+        "broad, proportional declines across the related industrial and railway names shortly after the leader's stock breaks",
+        "money market conditions playing little role in the collapse, pointing to manipulation rather than credit stress as the cause"
+      ],
+      "psychology": "The public chases rumor-fueled 'tips' distributed by insiders and piles into a stock with no real merit; the manipulator quietly sells (distributes) into that public demand, and once he is gone the buying support vanishes, leaving the crowd holding the loss — a classic pump-and-dump.",
+      "keywords": {
+        "chart": [
+          "parabolic rally reversal",
+          "one-day gap down",
+          "blow-off top",
+          "distribution top"
+        ],
+        "news_sentiment": [
+          "stock manipulation",
+          "market tip",
+          "pool operator",
+          "manipulator death market impact",
+          "pump and dump scheme"
+        ]
+      },
+      "content": "Passing over a long series of minor \"booms,\" such as those of 1885, 1886, 1890, and 1895— nearly all of which were upset by the money market's rebellion against the excesses of the speculators — we come to 1899. The famous \"Flower boom\" was one of the most hollow in the entire series. It now appears laughable that the hopes of a great market should have been pivoted on such a stock as Brooklyn Rapid Transit, but so it was. The genial atmosphere of the commission office where stock-jobbing \"tips\" were distributed to the unwary had its effect on the whole community and on the whole stock list. \"Brooklyn\" itself rose not quite 60 points; but there were other advances like the 25-point rise in Burlington, New Jersey Central's advance of 25, Lackawanna's 22, Manhattan Elevated's 36, Metropolitan's 81, and New York Central's 20. The chief manipulator died suddenly on May 13. None, or practically none, of the wind-bag stocks were found in his vaults by his executors. He at least had sold out what he had; but the public was left to sell the rest. The bell-wether stock of the entire list fell 37 points within a day, and has never touched its high price since. Manhattan Elevated dropped off 28 points of its recent inflated price, Metropolitan 54, and the standard railway shares some 15 to 20 points. The new-fledged industrials, which had shared in the happy movement, tumbled in similar proportion. The interesting fact of the \"boom\" of 1899 was that the money market played little part in tripping up the Stock Exchange."
+    }
+  ]
+}

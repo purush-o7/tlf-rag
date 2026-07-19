@@ -1,0 +1,80 @@
+{
+  "book": "mackay-1841-extraordinary-popular-delusions",
+  "chapter": "45_relics",
+  "passage": 15,
+  "units": [
+    {
+      "title": "Superstitious Omens Force a Change of Course",
+      "concept": "Herd Behavior Under Fear",
+      "category": "psychology",
+      "tags": [
+        "fear",
+        "superstition",
+        "herd-behavior",
+        "capitulation",
+        "crowd-panic",
+        "unfounded-signal"
+      ],
+      "synopsis": "An army ignores rational leadership and pushes its commander into action not because of any real threat, but because of a comet, shooting stars, and a howling fanatic's doom-laden prophecy.",
+      "signals": [
+        "A group acts on an ambiguous or unrelated external event (comet, omen) rather than fundamentals",
+        "A single vocal alarmist amplifies fear across the whole group",
+        "Leadership yields to collective anxiety despite having no direct evidence of danger",
+        "Action taken 'to be safe' after a period of complacency, triggered by symbolic rather than substantive cause"
+      ],
+      "psychology": "Collective fear and superstition override individual rational judgment; an ambiguous omen combined with a loud alarmist is enough to force a whole group — including its leader — into action, illustrating how crowds react to symbolic fear triggers rather than real evidence.",
+      "keywords": {
+        "chart": [
+          "capitulation candle",
+          "panic selloff",
+          "sudden reversal after complacency",
+          "sentiment-driven gap"
+        ],
+        "news_sentiment": [
+          "panic",
+          "fear-driven selling",
+          "unfounded rumor",
+          "doom prediction",
+          "crowd hysteria",
+          "superstition"
+        ]
+      },
+      "content": "The superstition of his soldiers recalled him at length to a sense\nof his duty: a comet was seen for several successive nights, which was\nthought to menace them with the vengeance of Heaven for their delay.\nShooting stars gave them similar warning; and a fanatic, of the name of\nJoachim, with his drawn sword in his hand, and his long hair streaming\nwildly over his shoulders, went through the camp, howling all night long,\nand predicting plague, famine, and every other calamity, if they did not\nset out immediately. Richard did not deem it prudent to neglect the\nintimations; and, after doing humble penance for his remissness, he set\nsail for Acre."
+    },
+    {
+      "title": "A Legend's Fear Outlives the Reality",
+      "concept": "Legacy Sentiment / Reputation Persistence",
+      "category": "behavioral-bias",
+      "tags": [
+        "reputation",
+        "legacy-fear",
+        "sentiment-lag",
+        "folklore",
+        "anchoring",
+        "long-tail-memory"
+      ],
+      "synopsis": "Long after Richard's actual military threat had passed, his mere name continued to provoke fear and was invoked reflexively to explain unrelated events, showing how a reputation for danger can persist and keep shaping behavior decades after the underlying risk is gone.",
+      "signals": [
+        "A past shock or dominant actor's name/reputation is still invoked to explain unrelated, later events",
+        "Fear or caution persists in a population long after the original catalyst is no longer active",
+        "Anecdotal or folkloric references used as a stand-in for present-day risk assessment"
+      ],
+      "psychology": "Reputational fear becomes detached from the actual, current threat and persists as an anchor in collective memory, causing people to attribute unrelated present-day events (a horse shying) to a long-past cause, much as markets can keep pricing in fear from a past shock well after the real risk has faded.",
+      "keywords": {
+        "chart": [
+          "stale risk premium",
+          "lingering volatility after event has passed",
+          "sentiment slow to normalize"
+        ],
+        "news_sentiment": [
+          "reputation risk",
+          "legacy fear",
+          "market memory",
+          "overhang from past shock",
+          "residual panic"
+        ]
+      },
+      "content": "[17] Richard left a high reputation in Palestine. So much terror\ndid his name occasion, that the women of Syria used it to\nfrighten their children for ages afterwards. Every\ndisobedient child became still when told that King Richard\nwas coming. Even men shared the panic that his name created;\nand a hundred years afterwards, whenever a horse shied at any\nobject in the way, his rider would exclaim, \"What! dost thou\nthink King Richard is in the bush?\""
+    }
+  ]
+}

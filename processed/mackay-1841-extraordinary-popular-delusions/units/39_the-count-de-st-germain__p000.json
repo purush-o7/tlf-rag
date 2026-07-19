@@ -1,0 +1,157 @@
+{
+  "book": "mackay-1841-extraordinary-popular-delusions",
+  "chapter": "39_the-count-de-st-germain",
+  "passage": 0,
+  "units": [
+    {
+      "title": "Manufacturing Mystique and Authority",
+      "concept": null,
+      "category": "behavioral-bias",
+      "tags": [
+        "psychology",
+        "authority-bias",
+        "halo-effect",
+        "credibility",
+        "manipulation",
+        "crowd-behavior",
+        "neutral"
+      ],
+      "synopsis": "St. Germain built an aura of unquestionable authority through claims of immortality, secrecy about his origins, erudition, ready evasive answers, and powerful patronage, causing even educated elites to extend him unearned trust.",
+      "signals": [
+        "individual makes extraordinary, unverifiable claims about age, expertise, or powers",
+        "subject cultivates secrecy around personal history, income, or methods",
+        "confident, detailed, ready answers deflect probing or skeptical questions",
+        "association with powerful patrons or figures of authority lends borrowed credibility",
+        "lavish, magnificent display used to reinforce an image of superiority"
+      ],
+      "psychology": "Confident presentation, guarded privacy, and association with authority figures cause people to defer without probing further — an early illustration of the halo effect and authority bias, where perceived competence in one area (memory, learning, wealth) is generalized into unwarranted trust in extraordinary claims.",
+      "keywords": {
+        "chart": [
+          "guru track record",
+          "unverified performance claims",
+          "pump promoter profile"
+        ],
+        "news_sentiment": [
+          "market guru credibility",
+          "insider claims",
+          "celebrity endorsement stock",
+          "affinity fraud",
+          "confidence scheme"
+        ]
+      },
+      "content": "This adventurer was of a higher grade than the last, and played a distinguished part at the court of Louis XV. He pretended to have discovered the elixir of life, by means of which he could make any one live for centuries; and allowed it to believed that his own age was upwards of two thousand years. He entertained many of the opinions of the Rosicrucians; boasted of his intercourse with sylphs and salamanders; and of his power of drawing diamonds from the earth, and pearls from the sea, by the force of his incantations. He did not lay claim to the merit of having discovered the philosopher's stone; but devoted so much of his time to the operations of alchymy, that it was very generally believed, that if such a thing as the philosopher's stone had ever existed, or could be called into existence, he was the man to succeed in finding it.\n\nIt has never yet been discovered what was his real name, or in what country he was born. Some believed, from the Jewish cast of his handsome countenance, that he was the \"wandering Jew;\" others asserted that he was the issue of an Arabian princess, and that his father was a salamander; while others, more reasonable, affirmed him to be the son of a Portuguese Jew established at Bourdeaux. He first carried on his imposture in Germany, where he made considerable sums by selling an elixir to arrest the progress of old age. The Maréchal de Belle-Isle purchased a dose of it; and was so captivated with the wit, learning, and good manners of the charlatan, and so convinced of the justice of his most preposterous pretensions, that he induced him to fix his residence in Paris. Under the marshal's patronage, he first appeared in the gay circles of that capital. Every one was delighted with the mysterious stranger; who, at this period of his life, appears to have been about seventy years of age, but did not look more than forty-five. His easy assurance imposed upon most people. His reading was extensive, and his memory extraordinarily tenacious of the slightest circumstances. His pretension to have lived for so many centuries naturally exposed him to some puzzling questions, as to the appearance, life, and conversation of the great men of former days; but he was never at a loss for an answer. Many who questioned him for the purpose of scoffing at him, refrained in perplexity, quite bewildered by his presence of mind, his ready replies, and his astonishing accuracy on every point mentioned in history. To increase the mystery by which he was surrounded, he permitted no person to know how he lived. He dressed in a style of the greatest magnificence; sported valuable diamonds in his hat, on his fingers, and in his shoe-buckles; and sometimes made the most costly presents to the ladies of the court. It was suspected by many that he was a spy, in the pay of the English ministry; but there never was a tittle of evidence to support the charge. The king looked upon him with marked favour, was often closeted with him for hours together, and would not suffer any body to speak disparagingly of him. Voltaire constantly turned him into ridicule; and, in one of his letters to the King of Prussia, mentions him as \"un comte pour rire;\" and states that he pretended to have dined with the holy fathers at the Council of Trent!\n\nIn the _Memoirs of Madame du Hausset_, chamber-woman to Madame du Pompadour, there are some amusing anecdotes of this personage. Very soon after his arrival in Paris, he had the _entrée_ of her dressing-room; a favour only granted to the most powerful lords at the court of her royal lover. Madame was fond of conversing with him; and, in her presence, he thought fit to lower his pretensions very considerably; but he often allowed her to believe that he had lived two or three hundred years at least. \"One day,\" says Madame du Hausset, \"madame said to him, in my presence, 'What was the personal appearance of Francis I.? He was a king I should have liked.' 'He was, indeed, very captivating,' replied St. Germain; and he proceeded to describe his face and person, as that of a man whom he had accurately observed. 'It is a pity he was too ardent. I could have given him some good advice, which would have saved him from all his misfortunes: but he would not have followed it; for it seems as if a fatality attended princes, forcing them to shut their ears to the wisest counsel.' 'Was his court very brilliant?' inquired Madame du Pompadour. 'Very,' replied the count; 'but those of his grandsons surpassed it. In the time of Mary Stuart and Margaret of Valois, it was a land of enchantment--a temple sacred to pleasures of every kind.' Madame said, laughing, 'You seem to have seen all this.' 'I have an excellent memory,' said he, 'and have read the history of France with great care. I sometimes amuse myself, not by making, but by letting, it be believed that I lived in old times.'\n\n\"'But you do not tell us your age,' said Madame du Pompadour to him on another occasion; 'and yet you pretend you are very old. The Countess de Gergy, who was, I believe, ambassadress at Vienna some fifty years ago, says she saw you there, exactly the same as you now appear.'\n\n\"'It is true, madame,' replied St. Germain; 'I knew Madame de Gergy many years ago.'\n\n\"'But, according to her account, you must be more than a hundred years old?'\n\n\"'That is not impossible,' said he, laughing; 'but it is much more possible that the good lady is in her dotage.'\n\n\"'You gave her an elixir, surprising for the effects it produced; for she says, that during a length of time, she only appeared to be eighty-four; the age at which she took it. Why don't you give it to the king?'\n\n\"'Oh, madam,' he exclaimed, 'the physicians would have me broken on the wheel, were I to think of drugging his majesty.'\""
+    },
+    {
+      "title": "Escalating Crowd Credulity",
+      "concept": "Herd Credulity Escalation",
+      "category": "behavioral-bias",
+      "tags": [
+        "crowd-behavior",
+        "credulity",
+        "escalation",
+        "fomo",
+        "mania",
+        "social-proof",
+        "bullish"
+      ],
+      "synopsis": "Once a crowd begins to believe extraordinary claims about a person or story, competitive one-upmanship drives belief to ever more absurd extremes, as shown when a mimic posing as St. Germain found audiences ready to accept outrageous, blasphemous claims without question.",
+      "signals": [
+        "a popular narrative or rumor about an individual/asset starts gaining traction",
+        "belief intensifies without new verifying evidence, driven by social competition to 'believe most'",
+        "impersonators, copycats, or unrelated actors exploit an established reputation to spread even less credible claims",
+        "no pushback or skepticism from the group despite increasingly implausible details",
+        "the story is repeated and amplified within days, hardening into 'common knowledge'"
+      ],
+      "psychology": "'People, when once they have taken the start, vie with each other who shall believe most' — social proof and one-upmanship cause belief and hype to snowball past all reasonable bounds, a dynamic mirrored in market manias and rumor-driven rallies.",
+      "keywords": {
+        "chart": [
+          "parabolic rally",
+          "meme stock mania",
+          "rumor-driven spike"
+        ],
+        "news_sentiment": [
+          "market mania",
+          "herd behavior",
+          "social proof",
+          "viral rumor stock",
+          "speculative frenzy"
+        ]
+      },
+      "content": "When the world begins to believe extraordinary things of an individual, there is no telling where its extravagance will stop. People, when once they have taken the start, vie with each other who shall believe most. At this period all Paris resounded with the wonderful adventures of the Count de St. Germain; and a company of waggish young men tried the following experiment upon its credulity: A clever mimic, who, on account of the amusement he afforded, was admitted into good society, was taken by them, dressed as the Count de St. Germain, into several houses in the Rue du Marais. He imitated the count's peculiarities admirably, and found his auditors open-mouthed to believe any absurdity he chose to utter. No fiction was too monstrous for their all-devouring credulity. He spoke of the Saviour of the world in terms of the greatest familiarity; said he had supped with him at the marriage in Canaan of Galilee, where the water was miraculously turned into wine. In fact, he said he was an intimate friend of his, and had often warned him to be less romantic and imprudent, or he would finish his career miserably. This infamous blasphemy, strange to say, found believers; and ere three days had elapsed, it was currently reported that St. Germain was born soon after the deluge, and that he would never die!"
+    },
+    {
+      "title": "Calibrated Claims and Vivid Detail Sustain False Trust",
+      "concept": null,
+      "category": "behavioral-bias",
+      "tags": [
+        "psychology",
+        "narrative-detail",
+        "credibility",
+        "overconfidence",
+        "false-track-record",
+        "risk",
+        "neutral"
+      ],
+      "synopsis": "St. Germain moderated his claims for skeptical, educated listeners while using vivid, richly detailed storytelling to make fabrications feel credible, and dispensed unproven 'systems' (elixir, diet) that followers trusted despite no real evidence of efficacy — one follower who trusted the system died an ordinary death anyway.",
+      "signals": [
+        "claims are scaled down or moderated when facing more discerning or skeptical audiences",
+        "vivid sensory and circumstantial detail (dress, weather, room furniture) is used to make a fabricated account feel authentic",
+        "a proprietary 'system' or 'method' is offered with confident but unverifiable promises",
+        "believers continue following the system even when authority figures (e.g., a spouse) warn against the source's reputation",
+        "disconfirming outcomes are ignored rather than causing belief to update"
+      ],
+      "psychology": "Highly specific, vivid detail creates an illusion of authenticity ('three persons out of four were generally inclined to credit him'), while followers who adopt an unproven system fail to update on contrary outcomes — the Baron's ordinary death at seventy-three despite following the regimen did not discredit the system in believers' eyes.",
+      "keywords": {
+        "chart": [
+          "backtest overfitting",
+          "curve-fit strategy claims",
+          "survivorship bias track record"
+        ],
+        "news_sentiment": [
+          "unproven trading system",
+          "guru promised method",
+          "overconfident claims",
+          "disconfirmed prediction ignored"
+        ]
+      },
+      "content": "St. Germain himself was too much a man of the world to assert any thing so monstrous; but he took no pains to contradict the story. In all his conversations with persons of rank and education, he advanced his claims modestly, and as if by mere inadvertency, and seldom pretended to a longevity beyond three hundred years, except when he found he was in company with persons who would believe any thing. He often spoke of Henry VIII. as if he had known him intimately, and of the Emperor Charles V. as if that monarch had delighted in his society. He would describe conversations which took place with such an apparent truthfulness, and be so exceedingly minute and particular as to the dress and appearance of the individuals, and even the weather at the time and the furniture of the room, that three persons out of four were generally inclined to credit him. He had constant applications from rich old women for an elixir to make them young again, and it would appear gained large sums in this manner. To those whom he was pleased to call his friends he said his mode of living and plan of diet were far superior to any elixir, and that any body might attain a patriarchal age by refraining from drinking at meals, and very sparingly at any other time. The Baron de Gleichen followed this system, and took great quantities of senna leaves, expecting to live for two hundred years. He died, however, at seventy-three. The Duchess de Choiseul was desirous of following the same system, but the duke her husband in much wrath forbade her to follow any system prescribed by a man who had so equivocal a reputation as M. de St. Germain."
+    },
+    {
+      "title": "Ostentatious Wealth as a Trust and Persuasion Signal",
+      "concept": null,
+      "category": "behavioral-bias",
+      "tags": [
+        "halo-effect",
+        "wealth-display",
+        "trust-signal",
+        "generosity",
+        "manipulation",
+        "greed",
+        "neutral"
+      ],
+      "synopsis": "St. Germain used displays of genuine, extravagant jewels to project legitimacy and supernatural power (claiming a Rosicrucian ability to conjure gems), then gave jewels away as calculated generosity that won favor and disarmed skepticism among the court.",
+      "signals": [
+        "conspicuous, verifiable displays of wealth or resources used to imply special powers or superior status",
+        "affected indifference to wealth ('despise all this wealth') used to reinforce a mystical or superior narrative",
+        "unsolicited gifts and generosity used to build goodwill and buy off doubters",
+        "third-party experts (e.g., a jeweler) validate the wealth is genuine, amplifying credibility",
+        "initial skepticism from an observer dissolves once pressured by social context to accept the gift/claim"
+      ],
+      "psychology": "Visible, verified wealth acts as a trust signal — onlookers infer competence or supernatural power from opulence, and small acts of generosity (gifting jewels) purchase loyalty and suppress scrutiny, echoing how ostentatious 'proof of success' is used to recruit believers into speculative schemes.",
+      "keywords": {
+        "chart": [
+          "lifestyle flexing promoter",
+          "fake wealth signaling",
+          "luxury proof of profits"
+        ],
+        "news_sentiment": [
+          "finfluencer lifestyle flex",
+          "proof of wealth scam",
+          "gifting to build trust",
+          "affinity fraud generosity"
+        ]
+      },
+      "content": "Madame du Hausset says she saw St. Germain and conversed with him several times. He appeared to her to be about fifty years of age, was of the middle size, and had fine expressive features. His dress was always simple, but displayed much taste. He usually wore diamond rings of great value, and his watch and snuff-box were ornamented with a profusion of precious stones. One day, at Madame du Pompadour's apartments, where the principal courtiers were assembled, St. Germain made his appearance in diamond knee and shoe buckles of so fine a water, that madame said she did not think the king had any equal to them. He was entreated to pass into the antechamber and undo them, which he did, and brought them to madame for closer inspection. M. de Gontant, who was present, said their value could not be less than two hundred thousand livres, or upwards of eight thousand pounds sterling. The Baron de Gleichen, in his _Memoirs_, relates that the count one day shewed him so many diamonds, that he thought he saw before him all the treasures of Aladdin's lamp; and adds, that he had had great experience in precious stones, and was convinced that all those possessed by the count were genuine. On another occasion St. Germain shewed Madame du Pompadour a small box, containing topazes, emeralds, and diamonds worth half a million of livres. He affected to despise all this wealth, to make the world more easily believe that he could, like the Rosicrucians, draw precious stones out of the earth by the magic of his song. He gave away a great number of these jewels to the ladies of the court; and Madame du Pompadour was so charmed with his generosity, that she gave him a richly enamelled snuff-box as a token of her regard, on the lid of which was beautifully painted a portrait of Socrates, or some other Greek sage, to whom she compared him. He was not only lavish to the mistresses, but to the maids. Madame du Hausset says: \"The count came to see Madame du Pompadour, who was very ill, and lay on the sofa. He shewed her diamonds enough to furnish a king's treasury. Madame sent for me to see all those beautiful things. I looked at them with an air of the utmost astonishment; but I made signs to her that I thought them all false. The count felt for something in a pocket-book about twice as large as a spectacle-case, and at length drew out two or three little paper packets, which he unfolded, and exhibited a superb ruby. He threw on the table, with a contemptuous air, a little cross of green and white stones. I looked at it, and said it was not to be despised. I then put it on, and admired it greatly. The count begged me to accept it; I refused. He urged me to take it. At length he pressed so warmly, that madame, seeing it could not be worth more than a thousand livres, made me a sign to accept it. I took the cross, much pleased with the count's politeness.\""
+    }
+  ]
+}

@@ -1,0 +1,181 @@
+{
+  "book": "lebon-1895-the-crowd",
+  "chapter": "07_chapter-iii",
+  "passage": 2,
+  "units": [
+    {
+      "title": "Acquired/Artificial Prestige from Status and Symbols",
+      "concept": "Authority Bias (Status-Symbol Halo Effect)",
+      "category": "behavioral-bias",
+      "tags": [
+        "authority-bias",
+        "halo-effect",
+        "status-symbols",
+        "crowd-psychology",
+        "neutral",
+        "titles",
+        "deference"
+      ],
+      "synopsis": "External markers of rank, fortune, or title — uniforms, robes, aristocratic titles — confer prestige and unearned authority regardless of the bearer's actual merit, and crowds defer to these symbols almost automatically.",
+      "signals": [
+        "presence of official titles, uniforms, robes, or rank insignia",
+        "deference given to a person because of position or fortune rather than demonstrated competence",
+        "even normally skeptical or independent-minded people softening in the presence of rank",
+        "credibility assumed purely from outward trappings of authority"
+      ],
+      "psychology": "The crowd's automatic, near-involuntary awe toward symbols of rank and authority; the symbol substitutes for judgment of actual worth, and even the 'most unbending' skeptic is not immune.",
+      "keywords": {
+        "chart": [
+          "blue-chip halo premium",
+          "celebrity CEO stock premium",
+          "brand-name valuation premium"
+        ],
+        "news_sentiment": [
+          "celebrity endorsement effect",
+          "star CEO effect",
+          "prestigious board members",
+          "rating agency authority bias"
+        ]
+      },
+      "content": "Acquired or artificial prestige is much the most common. The\nmere fact that an individual occupies a certain position,\npossesses a certain fortune, or bears certain titles, endows him\nwith prestige, however slight his own personal worth. A soldier\nin uniform, a judge in his robes, always enjoys prestige. Pascal\nhas very properly noted the necessity for judges of robes and\nwigs. Without them they would be stripped of half their\nauthority. The most unbending socialist is always somewhat\nimpressed by the sight of a prince or a marquis; and the\nassumption of such titles makes the robbing of tradesmen an easy\nmatter.[18]\n\n[18] The influence of titles, decorations, and uniforms on crowds\nis to be traced in all countries, even in those in which the\nsentiment of personal independence is the most strongly\ndeveloped. I quote in this connection a curious passage from a\nrecent book of travel, on the prestige enjoyed in England by\ngreat persons.\n\n\"I had observed, under various circumstances, the peculiar sort\nof intoxication produced in the most reasonable Englishmen by the\ncontact or sight of an English peer.\n\n\"Provided his fortune enables him to keep up his rank, he is sure\nof their affection in advance, and brought into contact with him\nthey are so enchanted as to put up with anything at his hands.\nThey may be seen to redden with pleasure at his approach, and if\nhe speaks to them their suppressed joy increases their redness,\nand causes their eyes to gleam with unusual brilliance. Respect\nfor nobility is in their blood, so to speak, as with Spaniards\nthe love of dancing, with Germans that of music, and with\nFrenchmen the liking for revolutions. Their passion for horses\nand Shakespeare is less violent, the satisfaction and pride they\nderive from these sources a less integral part of their being.\nThere is a considerable sale for books dealing with the peerage,\nand go where one will they are to be found, like the Bible, in\nall hands.\""
+    },
+    {
+      "title": "Prestige of Repeated/Received Opinion",
+      "concept": "Consensus Illusion via Repetition",
+      "category": "behavioral-bias",
+      "tags": [
+        "consensus-bias",
+        "repetition-effect",
+        "anchoring",
+        "received-wisdom",
+        "neutral",
+        "crowd-psychology"
+      ],
+      "synopsis": "Opinions and reputations (literary, artistic, or by extension market) that are repeated unquestioned over time acquire a prestige that becomes unchallengeable, paralyzing independent judgment regardless of the opinion's actual truth or value.",
+      "signals": [
+        "a valuation or narrative repeated across commentators/media without independent verification",
+        "reluctance to challenge an established consensus even as underlying facts weaken",
+        "reputations that persist purely because 'everyone has always said so'",
+        "popularity of an opinion untethered from evidence of its accuracy"
+      ],
+      "psychology": "Crowds and individuals crave ready-made opinions; the popularity of a belief is governed by accumulated repetition and prestige, not by the measure of truth it contains, and prestige itself blinds people to seeing the thing as it really is.",
+      "keywords": {
+        "chart": [
+          "analyst consensus rating",
+          "price target herding",
+          "sell-side consensus"
+        ],
+        "news_sentiment": [
+          "consensus estimates",
+          "widely held view",
+          "conventional wisdom",
+          "analyst herd narrative"
+        ]
+      },
+      "content": "The prestige of which I have just spoken is exercised by persons;\nside by side with it may be placed that exercised by opinions,\nliterary and artistic works, &c. Prestige of the latter kind is\nmost often merely the result of accumulated repetitions.\nHistory, literary and artistic history especially, being nothing\nmore than the repetition of identical judgments, which nobody\nendeavours to verify, every one ends by repeating what he learnt\nat school, till there come to be names and things which nobody\nwould venture to meddle with. For a modern reader the perusal of\nHomer results incontestably in immense boredom; but who would\nventure to say so? The Parthenon, in its present state, is a\nwretched ruin, utterly destitute of interest, but it is endowed\nwith such prestige that it does not appear to us as it really is,\nbut with all its accompaniment of historic memories. The special\ncharacteristic of prestige is to prevent us seeing things as they\nare and to entirely paralyse our judgment. Crowds always, and\nindividuals as a rule, stand in need of ready-made opinions on\nall subjects. The popularity of these opinions is independent of\nthe measure of truth or error they contain, and is solely\nregulated by their prestige."
+    },
+    {
+      "title": "Personal Prestige — Innate Magnetic Fascination (Napoleon)",
+      "concept": "Charismatic Authority",
+      "category": "psychology",
+      "tags": [
+        "charisma",
+        "leadership",
+        "fascination",
+        "crowd-psychology",
+        "neutral",
+        "obedience",
+        "historical-example"
+      ],
+      "synopsis": "Unlike acquired prestige, personal prestige is an innate magnetic quality possessed by a rare few — great leaders and founders — that compels obedience and admiration on contact, independent of formal title, illustrated by Napoleon overpowering hostile generals at first sight.",
+      "signals": [
+        "a leader who commands outsized deference from peers or subordinates without formal rank or track record to justify it",
+        "skeptical insiders reversing their hostility upon first personal contact with the figure",
+        "prestige growing in direct proportion to accumulated glory/success, reaching quasi-divine status among followers"
+      ],
+      "psychology": "Personal fascination overrides rational skepticism and social equality; those exposed to it feel compelled to obey and even fear the figure despite themselves, comparable to a wild-beast tamer's hold over an animal that could destroy him.",
+      "keywords": {
+        "chart": [
+          "founder-led company premium",
+          "key-man risk",
+          "charismatic CEO valuation"
+        ],
+        "news_sentiment": [
+          "cult of personality CEO",
+          "founder charisma",
+          "visionary leader premium"
+        ]
+      },
+      "content": "I now come to personal prestige. Its nature is very different\nfrom that of artificial or acquired prestige, with which I have\njust been concerned. It is a faculty independent of all titles,\nof all authority, and possessed by a small number of persons whom\nit enables to exercise a veritably magnetic fascination on those\naround them, although they are socially their equals, and lack\nall ordinary means of domination. They force the acceptance of\ntheir ideas and sentiments on those about them, and they are\nobeyed as is the tamer of wild beasts by the animal that could\neasily devour him.\n\nThe great leaders of crowds, such as Buddha, Jesus, Mahomet, Joan\nof Arc, and Napoleon, have possessed this form of prestige in a\nhigh degree, and to this endowment is more particularly due the\nposition they attained. Gods, heroes, and dogmas win their way\nin the world of their own inward strength. They are not to be\ndiscussed: they disappear, indeed, as soon as discussed.\n\nThe great personages I have just cited were in possession of\ntheir power of fascination long before they became illustrious,\nand would never have become so without it. It is evident, for\ninstance, that Napoleon at the zenith of his glory enjoyed an\nimmense prestige by the mere fact of his power, but he was\nalready endowed in part with this prestige when he was without\npower and completely unknown. When, an obscure general, he was\nsent, thanks to influential protection, to command the army of\nItaly, he found himself among rough generals who were of a mind\nto give a hostile reception to the young intruder dispatched them\nby the Directory. From the very beginning, from the first\ninterview, without the aid of speeches, gestures, or threats, at\nthe first sight of the man who was to become great they were\nvanquished. Taine furnishes a curious account of this interview\ntaken from contemporary memoirs.\n\n\"The generals of division, amongst others Augereau, a sort of\nswashbuckler, uncouth and heroic, proud of his height and his\nbravery, arrive at the staff quarters very badly disposed towards\nthe little upstart dispatched them from Paris. On the strength\nof the description of him that has been given them, Augereau is\ninclined to be insolent and insubordinate; a favourite of Barras,\na general who owes his rank to the events of Vendemiaire who has\nwon his grade by street-fighting, who is looked upon as bearish,\nbecause he is always thinking in solitude, of poor aspect, and\nwith the reputation of a mathematician and dreamer. They are\nintroduced, and Bonaparte keeps them waiting. At last he\nappears, girt with his sword; he puts on his hat, explains the\nmeasures he has taken, gives his orders, and dismisses them.\nAugereau has remained silent; it is only when he is outside that\nhe regains his self-possession and is able to deliver himself of\nhis customary oaths. He admits with Massena that this little\ndevil of a general has inspired him with awe; he cannot\nunderstand the ascendency by which from the very first he has\nfelt himself overwhelmed.\"\n\nBecome a great man, his prestige increased in proportion as his\nglory grew, and came to be at least equal to that of a divinity\nin the eyes of those devoted to him. General Vandamme, a rough,\ntypical soldier of the Revolution, even more brutal and energetic\nthan Augereau, said of him to Marshal d'Arnano in 1815, as on one\noccasion they mounted together the stairs of the Tuileries:\n\"That devil of a man exercises a fascination on me that I cannot\nexplain even to myself, and in such a degree that, though I fear\nneither God nor devil, when I am in his presence I am ready to\ntremble like a child, and he could make me go through the eye of\na needle to throw myself into the fire.\"\n\nNapoleon exercised a like fascination on all who came into\ncontact with him.[19]\n\n[19] Thoroughly conscious of his prestige, Napoleon was aware\nthat he added to it by treating rather worse than stable lads the\ngreat personages around him, and among whom figured some of those\ncelebrated men of the Convention of whom Europe had stood in\ndread. The gossip of the period abounds in illustrations of this\nfact. One day, in the midst of a Council of State, Napoleon\ngrossly insults Beugnot, treating him as one might an unmannerly\nvalet. The effect produced, he goes up to him and says, \"Well,\nstupid, have you found your head again?\" Whereupon Beugnot, tall\nas a drum-major, bows very low, and the little man raising his\nhand, takes the tall one by the ear, \"an intoxicating sign of\nfavour,\" writes Beugnot, \"the familiar gesture of the master who\nwaxes gracious.\" Such examples give a clear idea of the degree\nof base platitude that prestige can provoke. They enable us to\nunderstand the immense contempt of the great despot for the men\nsurrounding him--men whom he merely looked upon as \"food for\npowder.\"\n\nDavoust used to say, talking of Maret's devotion and of his own:\n\"Had the Emperor said to us, `It is important in the interest of\nmy policy that Paris should be destroyed without a single person\nleaving it or escaping,' Maret I am sure would have kept the\nsecret, but he could not have abstained from compromising himself\nby seeing that his family got clear of the city. On the other\nhand, I, for fear of letting the truth leak out, would have let\nmy wife and children stay.\""
+    },
+    {
+      "title": "Prestige's Power to Override Rational Resistance (Return from Elba)",
+      "concept": "Charismatic Authority Overcoming Organized Opposition",
+      "category": "psychology",
+      "tags": [
+        "charisma",
+        "crowd-psychology",
+        "obedience",
+        "reversal",
+        "neutral",
+        "leadership",
+        "reputation-persistence"
+      ],
+      "synopsis": "Sufficient personal prestige can overturn organized, sworn opposition almost instantly, as with Napoleon's return from Elba, and prestige can outlive its holder, persisting powerfully enough to excuse even destructive acts.",
+      "signals": [
+        "a charismatic figure abruptly reversing organized, committed opposition merely by reappearing",
+        "a leader's or brand's reputation growing after their departure or downfall rather than fading",
+        "harmful or negative outcomes going unpunished or unquestioned because of the perpetrator's prestige"
+      ],
+      "psychology": "Prestige generates near-total submission that bypasses deliberation entirely, and its power to override judgment does not require the person's active presence — legacy and legend perpetuate it, shielding reputation from scrutiny of harmful acts.",
+      "keywords": {
+        "chart": [
+          "reputation premium despite scandal",
+          "brand resilience post-founder",
+          "comeback rally"
+        ],
+        "news_sentiment": [
+          "comeback narrative",
+          "legacy protects reputation",
+          "scandal-proof brand",
+          "founder return"
+        ]
+      },
+      "content": "It is necessary to bear in mind the astounding power exerted by\nfascination of this order to understand that marvellous return\nfrom the Isle of Elba, that lightning-like conquest of France by\nan isolated man confronted by all the organised forces of a great\ncountry that might have been supposed weary of his tyranny. He\nhad merely to cast a look at the generals sent to lay hands on\nhim, and who had sworn to accomplish their mission. All of them\nsubmitted without discussion.\n\n\"Napoleon,\" writes the English General Wolseley, \"lands in France\nalmost alone, a fugitive from the small island of Elba which was\nhis kingdom, and succeeded in a few weeks, without bloodshed, in\nupsetting all organised authority in France under its legitimate\nking; is it possible for the personal ascendency of a man to\naffirm itself in a more astonishing manner? But from the\nbeginning to the end of this campaign, which was his last, how\nremarkable too is the ascendency he exercised over the Allies,\nobliging them to follow his initiative, and how near he came to\ncrushing them!\"\n\nHis prestige outlived him and continued to grow. It is his\nprestige that made an emperor of his obscure nephew. How\npowerful is his memory still is seen in the resurrection of his\nlegend in progress at the present day. Ill-treat men as you\nwill, massacre them by millions, be the cause of invasion upon\ninvasion, all is permitted you if you possess prestige in a\nsufficient degree and the talent necessary to uphold it.\n\nI have invoked, no doubt, in this case a quite exceptional\nexample of prestige, but one it was useful to cite to make clear\nthe genesis of great religions, great doctrines, and great\nempires. Were it not for the power exerted on the crowd by\nprestige, such growths would be incomprehensible."
+    },
+    {
+      "title": "Prestige of Modest Origin — Achievement-Based Reputation",
+      "concept": "Achievement-Based Prestige",
+      "category": "psychology",
+      "tags": [
+        "reputation",
+        "achievement",
+        "persuasion",
+        "crowd-psychology",
+        "neutral",
+        "opposition-reversal",
+        "legacy"
+      ],
+      "synopsis": "Prestige need not stem from military conquest or religious awe; sustained will combined with personal fascination applied to a major achievement (e.g., a landmark engineering feat) can convert entrenched, unanimous opposition into support, and the resulting prestige endures for generations.",
+      "signals": [
+        "a determined individual overturning entrenched institutional or public opposition through persistence and personal persuasion rather than force",
+        "opponents converting to supporters after direct personal contact with the figure",
+        "lasting public honors (ceremonies, statues) commemorating the achievement long after the fact, signaling durable prestige"
+      ],
+      "psychology": "Personal fascination combined with demonstrated strength of will converts skeptics and opponents into allies on contact, and public memory subsequently converts the achievement into enduring, self-reinforcing prestige.",
+      "keywords": {
+        "chart": [
+          "visionary founder premium",
+          "long-term reputation premium",
+          "turnaround valuation re-rating"
+        ],
+        "news_sentiment": [
+          "turnaround visionary",
+          "opposition-to-support narrative",
+          "legacy achievement honors"
+        ]
+      },
+      "content": "Prestige, however, is not based solely on personal ascendency,\nmilitary glory, and religious terror; it may have a more modest\norigin and still be considerable. Our century furnishes several\nexamples. One of the most striking ones that posterity will\nrecall from age to age will be supplied by the history of the\nillustrious man who modified the face of the globe and the\ncommercial relations of the nations by separating two continents.\nHe succeeded in his enterprise owing to his immense strength of\nwill, but also owing to the fascination he exercised on those\nsurrounding him. To overcome the unanimous opposition he met\nwith, he had only to show himself. He would speak briefly, and\nin face of the charm he exerted his opponents became his friends.\nThe English in particular strenuously opposed his scheme; he had\nonly to put in an appearance in England to rally all suffrages.\nIn later years, when he passed Southampton, the bells were rung\non his passage; and at the present day a movement is on foot in\nEngland to raise a statue in his honour."
+    }
+  ]
+}

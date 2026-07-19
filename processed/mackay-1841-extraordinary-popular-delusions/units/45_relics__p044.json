@@ -1,0 +1,142 @@
+{
+  "book": "mackay-1841-extraordinary-popular-delusions",
+  "chapter": "45_relics",
+  "passage": 44,
+  "units": [
+    {
+      "title": "Rationalizing the Method: Poison Over the Dagger",
+      "concept": "Moral Licensing",
+      "category": "psychology",
+      "tags": [
+        "rationalization",
+        "moral-licensing",
+        "denial",
+        "plausible-deniability",
+        "individual-behavior",
+        "historical-anecdote"
+      ],
+      "synopsis": "An assassin refuses the poniard as 'disgraceful' but readily agrees to poison, showing how people choose the method that lets them preserve a favorable self-image even when the intended harm is identical; the plot fails only by an unrelated stroke of chance.",
+      "signals": [
+        "a preferred 'clean' or deniable method chosen over an equally harmful but visceral one",
+        "self-justifying language framing an unethical act as more honorable or professional",
+        "reliance on an untraceable, symptomless method to avoid suspicion",
+        "outcome hinging on an unrelated accident rather than detection or virtue"
+      ],
+      "psychology": "Moral licensing/rationalization: actors avoid methods that feel viscerally dishonorable while readily committing equally harmful acts framed as clean, deniable, or professional, protecting their self-image rather than the victim.",
+      "keywords": {
+        "chart": [],
+        "news_sentiment": [
+          "moral licensing",
+          "rationalization bias",
+          "denial",
+          "self-deception",
+          "reputation management"
+        ]
+      },
+      "content": "In the memoirs of the last Duke of Guise, who made a Quixotic attempt, in 1648, to seize upon the government of Naples, we find some curious particulars relative to the popular feeling with regard to poisoning. A man named Gennaro Annese, who, after the short and extraordinary career of Masaniello the fisherman, had established himself as a sort of captain-general of the populace, rendered himself so obnoxious to the Duke of Guise, that the adherents of the latter determined to murder him. The captain of the guard, as the duke himself very coolly informs us, was requested to undertake this office. It was suggested to him that the _poniard_ would be the most effectual instrument, but the man turned up his eyes with pious horror at the proposition. He was ready to _poison_ Gennaro Annese whenever he might be called upon to do so; but to poniard him, he said, would be disgraceful, and unbecoming an officer of the guards! At last, poison was agreed upon, and Augustino Molla, an attorney in the duke's confidence, brought the bottle containing the liquid to shew it to his master. The following is the Duke's own account:\n\n\"Augustino came to me at night, and told me: 'I have brought you something which will free you from Gennaro. He deserves death, and it is no great matter after what fashion justice is done upon him. Look at this vial, full of clear and beautiful water: in four days' time, it will punish all his treasons. The captain of the guard has undertaken to give it him; and as it has no taste at all, Gennaro will suspect nothing.'\"\n\nThe duke further informs us that the dose was duly administered; but that Gennaro, fortunately for himself, ate nothing for dinner that day but cabbage dressed with oil, which acting as an antidote, caused him to vomit profusely, and saved his life. He was exceedingly ill for five days, but never suspected that he had been poisoned."
+    },
+    {
+      "title": "Contagion of a Profit-Driven Illicit Trade Despite Punishment",
+      "concept": "Social Contagion / Herd Behavior in Illicit Markets",
+      "category": "behavioral-bias",
+      "tags": [
+        "contagion",
+        "herd-behavior",
+        "copycat",
+        "social-proof",
+        "deterrence-failure",
+        "crowd-psychology",
+        "recidivism"
+      ],
+      "synopsis": "Once poison-vending proved profitable and hard to detect, it spread rapidly through a secret network of Roman wives; even public torture, executions, and mass floggings failed to stop the practice, showing how a profitable, low-detection-risk behavior propagates through a crowd and resists deterrence.",
+      "signals": [
+        "a network or secret society coordinating and normalizing a covert behavior (nightly meetings at La Spara's house)",
+        "a suspicious statistical pattern emerging in the population (unusual abundance of young widows)",
+        "an undercover sting confirming widespread practice once authorities investigate",
+        "severe punishment (executions, public whipping) followed by continued recurrence of the same behavior"
+      ],
+      "psychology": "Herd/copycat behavior reinforced by secrecy, profit motive, and low perceived risk of detection; deterrence fails to end the behavior because the underlying incentive and social network persist beneath the surface.",
+      "keywords": {
+        "chart": [],
+        "news_sentiment": [
+          "social contagion",
+          "copycat crime",
+          "herd behavior",
+          "deterrence failure",
+          "crowd psychology",
+          "recidivism"
+        ]
+      },
+      "content": "In process of time, poison-vending became a profitable trade. Eleven years after this period, it was carried on at Rome to such an extent, that the sluggish government was roused to interference. Beckmann, in his _History of Inventions_, and Lebret, in his _Magazin zum Gebrauche der Staaten Kirche Geschichte_, or _Magazine of Materials for a History of a State Church_, relates that, in the year 1659, it was made known to Pope Alexander VII. that great numbers of young women had avowed in the confessional that they had poisoned their husbands with slow poisons. The Catholic clergy, who in general hold the secrets of the confessional so sacred, were shocked and alarmed at the extraordinary prevalence of the crime. Although they refrained from revealing the names of the penitents, they conceived themselves bound to apprise the head of the Church of the enormities that were practised. It was also the subject of general conversation in Rome that young widows were unusually abundant. It was remarked, too, that if any couple lived unhappily together, the husband soon took ill and died. The papal authorities, when once they began to inquire, soon learned that a society of young wives had been formed, and met nightly, for some mysterious purpose, at the house of an old woman named Hieronyma Spara. This hag was a reputed witch and fortune-teller, and acted as president of the young viragos, several of whom, it was afterwards ascertained, belonged to the first families of Rome.\n\nIn order to have positive evidence of the practices of this female conclave, a lady was employed by the government to seek an interview with them. She dressed herself out in the most magnificent style; and having been amply provided with money, she found but little difficulty, when she had stated her object, of procuring an audience of La Spara and her sisterhood. She pretended to be in extreme distress of mind on account of the infidelities and ill-treatment of her husband, and implored La Spara to furnish her with a few drops of the wonderful elixir, the efficacy of which in sending cruel husbands to \"their last long sleep\" was so much vaunted by the ladies of Rome. La Spara fell into the snare, and sold her some of her \"drops\" at a price commensurate with the supposed wealth of the purchaser.\n\nThe liquor thus obtained was subjected to an analysis, and found to be, as was suspected, a slow poison; clear, tasteless, and limpid, like that spoken of by the Duke of Guise. Upon this evidence, the house was surrounded by the police, and La Spara and her companions taken into custody. La Spara, who is described as having been a little ugly old woman, was put to the torture, but obstinately refused to confess her guilt. Another of the women, named La Gratiosa, had less firmness, and laid bare all the secrets of the infernal sisterhood. Taking a confession extorted by anguish on the rack at its true value (nothing at all), there is still sufficient evidence to warrant posterity in the belief of their guilt. They were found guilty, and condemned, according to their degrees of culpability, to various punishments. La Spara, Gratiosa, and three young women, who had poisoned their husbands, were hanged together at Rome. Upwards of thirty women were whipped publicly through the streets; and several, whose high rank screened them from more degrading punishment, were banished from the country, and mulcted in heavy fines. In a few months afterwards, nine women more were hanged for poisoning; and another bevy, including many young and beautiful girls, were whipped half naked through the streets of Rome."
+    },
+    {
+      "title": "Scaling the Black Market: Tiered Dosing and Trusted-Brand Disguise",
+      "concept": "Deceptive Branding to Exploit Trust",
+      "category": "psychology",
+      "tags": [
+        "deception",
+        "branding",
+        "trust-exploitation",
+        "scaling",
+        "segmentation",
+        "fraud",
+        "halo-effect"
+      ],
+      "synopsis": "As the poison trade matured, vendors like Tophania scaled to hundreds of victims by customizing doses to customer-specified timelines and disguising the product under a revered religious name, exploiting public and official trust to evade customs scrutiny and sustain the fraud through repeated evasion.",
+      "signals": [
+        "a product or service tiered to a customer-specified outcome or timeline (doses for a week, a month, six months)",
+        "rapid scaling of an illicit or fraudulent operation once demand and low detection risk are proven",
+        "use of a trusted, venerated, or authoritative name to disguise a product's true nature",
+        "inspectors/regulators deferring to reputation rather than verifying substance",
+        "constant relocation, identity changes, and seeking protective cover to elude ongoing detection",
+        "free samples or favors extended to sustain loyalty within a user base"
+      ],
+      "psychology": "Exploitation of authority/halo-effect trust bias: people, including officials, extend less scrutiny to anything associated with a revered or credible name, allowing a fraud to scale and persist under a false veneer of legitimacy.",
+      "keywords": {
+        "chart": [],
+        "news_sentiment": [
+          "brand trust exploitation",
+          "halo effect",
+          "regulatory blind spot",
+          "product segmentation",
+          "scam scaling",
+          "fraud evasion"
+        ]
+      },
+      "content": "This severity did not put a stop to the practice, and jealous women and avaricious men, anxious to step into the inheritance of fathers, uncles, or brothers, resorted to poison. As it was quite free from taste, colour, and smell, it was administered without exciting suspicion. The skilful vendors compounded it of different degrees of strength, so that the poisoners had only to say whether they wanted their victims to die in a week, a month, or six months, and they were suited with corresponding doses. The vendors were chiefly women, of whom the most celebrated was a hag named Tophania, who was in this way accessory to the death of upwards of six hundred persons. This woman appears to have been a dealer in poisons from her girlhood, and resided first at Palermo and then at Naples. That entertaining traveller, Father Lebat, has given, in his letters from Italy, many curious particulars relating to her. When he was at Civita Vecchia, in 1719, the Viceroy of Naples discovered that poison was extensively sold in the latter city, and that it went by the name of _aqueta_, or little-water. On making further inquiry, he ascertained that Tophania (who was by this time near seventy years of age, and who seems to have begun her evil courses very soon after the execution of La Spara,) sent large quantities of it to all parts of Italy in small vials, with the inscription, \"Manna of St. Nicholas of Barri.\"\n\nThe tomb of St. Nicholas of Barri was celebrated throughout Italy. A miraculous oil was said to ooze from it, which cured nearly all the maladies that flesh is heir to, provided the recipient made use of it with the due degree of _faith_. La Tophania artfully gave this name to her poison to elude the vigilance of the custom-house officers, who, in common with every body else, had a pious respect for St. Nicholas de Barri and his wonderful oil.\n\nThe poison was similar to that manufactured by La Spara. Hahnemann the physician, and father of the homoeopathic doctrine, writing upon this subject, says it was compounded of arsenical neutral salts, occasioning in the victim a gradual loss of appetite, faintness, gnawing pains in the stomach, loss of strength, and wasting of the lungs. The Abbé Gagliardi says, that a few drops of it were generally poured into tea, chocolate, or soup, and its effects were slow, and almost imperceptible. Garelli, physician to the Emperor of Austria, in a letter to Hoffmann, says it was crystallised arsenic, dissolved in a large quantity of water by decoction, with the addition (for some unexplained purpose) of the herb _cymbalaria_. The Neapolitans called it _Aqua Toffnina_; and it became notorious all over Europe under the name of _Aqua Tophania_.\n\nAlthough this woman carried on her infamous traffic so extensively, it was extremely difficult to meet with her. She lived in continual dread of discovery. She constantly changed her name and residence; and pretending to be a person of great godliness, resided in monasteries for months together. Whenever she was more than usually apprehensive of detection she sought ecclesiastical protection. She was soon apprised of the search made for her by the Viceroy of Naples, and, according to her practice, took refuge in a monastery. Either the search after her was not very rigid, or her measures were exceedingly well taken; for she contrived to elude the vigilance of the authorities for several years. What is still more extraordinary, as shewing the ramifications of her system, her trade was still carried on to as great an extent as before. Lebat informs us that she had so great a sympathy for poor wives who hated their husbands and wanted to get rid of them, but could not afford to buy her wonderful _aqua_, that she made them presents of it."
+    },
+    {
+      "title": "Calling the Bluff: Viceroy vs. Church Threats",
+      "concept": "Asymmetric Threat Costs (Calling the Bluff)",
+      "category": "risk",
+      "tags": [
+        "bluff",
+        "leverage",
+        "threat-asymmetry",
+        "standoff",
+        "counter-move",
+        "institutional-risk",
+        "authority"
+      ],
+      "synopsis": "When church authorities threatened excommunication and stirred public unrest to shield a fugitive, the viceroy neutralized the threat by recognizing it would cost the archbishop as much as it cost him, and applied targeted counter-pressure instead of backing down.",
+      "signals": [
+        "a threatened retaliation whose execution would also harm the party issuing it (mutual-harm leverage)",
+        "escalating public or institutional pressure around a contested, high-visibility action",
+        "counter-pressure aimed at a decision-maker's own vulnerability rather than direct confrontation with the threat itself",
+        "the threat ultimately not being carried out once its cost to the issuer is exposed"
+      ],
+      "psychology": "A threat is only as credible as its cost to the one making it; by exposing the archbishop's self-interest (starving his own city), the viceroy called the bluff rather than yielding to intimidation, demonstrating that confident, informed resolve can defuse an apparently powerful counter-threat.",
+      "keywords": {
+        "chart": [],
+        "news_sentiment": [
+          "calling the bluff",
+          "game theory standoff",
+          "mutual assured cost",
+          "institutional pressure",
+          "regulatory brinkmanship"
+        ]
+      },
+      "content": "She was not allowed, however, to play at this game for ever; she was at length discovered in a nunnery, and her retreat cut off. The viceroy made several representations to the superior to deliver her up, but without effect. The abbess, supported by the archbishop of the diocese, constantly refused. The public curiosity was in consequence so much excited at the additional importance thus thrust upon the criminal, that thousands of persons visited the nunnery in order to catch a glimpse of her.\n\nThe patience of the viceroy appears to have been exhausted by these delays. Being a man of sense, and not a very zealous Catholic, he determined that even the Church should not shield a criminal so atrocious. Setting the privileges of the nunnery at defiance, he sent a troop of soldiers, who broke over the walls, and carried her away _vi et armis_. The archbishop, Cardinal Pignatelli, was highly indignant, and threatened to excommunicate and lay the whole city under interdict. All the inferior clergy, animated by the _esprit du corps_, took up the question, and so worked upon the superstitious and bigoted people, that they were ready to rise in a mass to storm the palace of the viceroy and rescue the prisoner.\n\nThese were serious difficulties; but the viceroy was not a man to be daunted. Indeed, he seems to have acted throughout with a rare union of astuteness, coolness, and energy. To avoid the evil consequences of the threatened excommunication, he placed a guard round the palace of the archbishop, judging that the latter would not be so foolish as to launch out an anathema which would cause the city to be starved, and himself in it. The market-people would not have dared to come to the city with provisions so long as it remained under the ban. There would have been too much inconvenience to himself and his ghostly brethren in such a measure; and, as the viceroy anticipated, the good cardinal reserved his thunders for some other occasion."
+    }
+  ]
+}

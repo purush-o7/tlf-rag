@@ -1,0 +1,180 @@
+{
+  "book": "mackay-1841-extraordinary-popular-delusions",
+  "chapter": "05_money-mania-the-mississippi-scheme",
+  "passage": 11,
+  "units": [
+    {
+      "title": "Pump-and-Dump Bubble Scheme Promotion",
+      "concept": "Pump and Dump",
+      "category": "behavioral-bias",
+      "tags": [
+        "bearish",
+        "distribution",
+        "hype",
+        "insider-selling",
+        "mania",
+        "greed",
+        "new-issue"
+      ],
+      "synopsis": "Promoters launched implausible companies purely to inflate share prices, sold out at the first rise, and let the scheme collapse the next day, ruining the buyers left holding shares.",
+      "signals": [
+        "Sudden proliferation of speculative new share issues with implausible or vague business purposes",
+        "Founders/projectors selling out immediately once shares rise, rather than building the business",
+        "Scheme collapses ('at an end') the morning after insiders exit",
+        "Absurd or joke-like stated business purpose (e.g. 'deal boards out of saw-dust', perpetual motion wheel) still attracts rapid subscription"
+      ],
+      "psychology": "Projectors exploit an already-excited public mind, knowing shares will attract buyers regardless of merit; they extract profit by dumping onto credulous subscribers at the first opportunity.",
+      "keywords": {
+        "chart": [
+          "ipo pop and abandon",
+          "new issue price spike then collapse",
+          "insider selling after listing"
+        ],
+        "news_sentiment": [
+          "bubble company",
+          "dubious ipo prospectus",
+          "pump and dump scheme",
+          "fraudulent stock promotion"
+        ]
+      },
+      "content": "Some of these schemes were plausible enough, and, had they been undertaken\nat a time when the public mind was unexcited, might have been pursued with\nadvantage to all concerned. But they were established merely with the view\nof raising the shares in the market. The projectors took the first\nopportunity of a rise to sell out, and next morning the scheme was at an\nend. Maitland, in his _History of London_, gravely informs us, that one of\nthe projects which received great encouragement, was for the establishment\nof a company \"to make deal boards out of saw-dust.\" This is no doubt\nintended as a joke; but there is abundance of evidence to shew that dozens\nof schemes, hardly a whit more reasonable, lived their little day, ruining\nhundreds ere they fell. One of them was for a wheel for perpetual\nmotion--capital one million; another was \"for encouraging the breed of\nhorses in England, and improving of glebe and church lands, and repairing\nand rebuilding parsonage and vicarage houses.\" Why the clergy, who were so\nmainly interested in the latter clause, should have taken so much interest\nin the first, is only to be explained on the supposition that the scheme\nwas projected by a knot of the fox-hunting parsons, once so common in\nEngland. The shares of this company were rapidly subscribed for."
+    },
+    {
+      "title": "\"Nobody to Know What It Is\" — Blind Speculation",
+      "concept": "Blind Speculation / FOMO Bubble",
+      "category": "psychology",
+      "tags": [
+        "bullish",
+        "fomo",
+        "greed",
+        "mania",
+        "no-disclosure",
+        "crowd-behavior"
+      ],
+      "synopsis": "An anonymous promoter raised a huge sum in five hours for a company that disclosed literally nothing about its business, proving crowds will subscribe purely on promised profit and fear of missing out, with no due diligence at all.",
+      "signals": [
+        "Capital raised rapidly with zero explanation of the underlying business",
+        "Promise of an extraordinary, disproportionate return with details deferred to 'later'",
+        "Only a small deposit required upfront, lowering the psychological barrier to buy in",
+        "Promoter disappears immediately after collecting subscriptions"
+      ],
+      "psychology": "Buyers act on fear of missing out and blind trust in promised profit, subscribing to something with literally no stated rationale simply because others are subscribing; contemporary commentary (Swift) likens subscribers to drowning men jostling each other while opportunists on the sidelines feed on the wrecks.",
+      "keywords": {
+        "chart": [
+          "anonymous ipo capital raise spike",
+          "no-disclosure offering volume surge"
+        ],
+        "news_sentiment": [
+          "blind pool offering",
+          "ponzi-style scheme",
+          "vanishing promoter fraud",
+          "fomo driven subscription"
+        ]
+      },
+      "content": "But the most absurd and preposterous of all, and which shewed, more completely\nthan any other, the utter madness of the people, was one started by an\nunknown adventurer, entitled \"_A company for carrying on an undertaking of\ngreat advantage, but nobody to know what it is_.\" Were not the fact stated\nby scores of credible witnesses, it would be impossible to believe that\nany person could have been duped by such a project. The man of genius who\nessayed this bold and successful inroad upon public credulity, merely\nstated in his prospectus that the required capital was half a million, in\nfive thousand shares of 100l. each, deposit 2l. per share. Each\nsubscriber, paying his deposit, would be entitled to 100l. per annum per\nshare. How this immense profit was to be obtained, he did not condescend\nto inform them at that time, but promised that in a month full particulars\nshould be duly announced, and a call made for the remaining 98l. of the\nsubscription. Next morning, at nine o'clock, this great man opened an\noffice in Cornhill. Crowds of people beset his door, and when he shut up\nat three o'clock, he found that no less than one thousand shares had been\nsubscribed for, and the deposits paid. He was thus, in five hours, the\nwinner of 2000l. He was philosopher enough to be contented with his\nventure, and set off the same evening for the Continent. He was never\nheard of again.\n\nWell might Swift exclaim, comparing Change Alley to a gulf in the South\nSea:\n\n\"Subscribers here by thousands float,\nAnd jostle one another down,\nEach paddling in his leaky boat,\nAnd here they fish for gold and drown.\n\nNow buried in the depths below,\nNow mounted up to heaven again,\nThey reel and stagger to and fro,\nAt their wit's end, like drunken men.\n\nMeantime, secure on Garraway cliffs,\nA savage race, by shipwrecks fed,\nLie waiting for the foundered skiffs,\nAnd strip the bodies of the dead.\""
+    },
+    {
+      "title": "Globe Permits — Speculative Premium on a Bare Right",
+      "concept": "Speculation on Derivative/Contingent Claims",
+      "category": "price-action",
+      "tags": [
+        "bullish",
+        "derivative",
+        "premium",
+        "speculation",
+        "scarcity",
+        "greed"
+      ],
+      "synopsis": "Simple stamped playing-cards conveying only the future right to subscribe to a proposed manufactory traded for as much as sixty guineas, showing how mania can price a mere claim on future opportunity far above any intrinsic worth.",
+      "signals": [
+        "A traded instrument conveys only a future right or permission, not any current asset or business",
+        "Instrument has no formal backing (a wax seal on a playing card) yet commands a large cash premium",
+        "Issuer behind the underlying project later implicated in fraud/scandal"
+      ],
+      "psychology": "Speculators bid up mere rights of future participation, valuing the chance to resell the claim itself rather than any underlying business substance.",
+      "keywords": {
+        "chart": [
+          "rights trading premium",
+          "warrant speculation spike",
+          "when-issued trading surge"
+        ],
+        "news_sentiment": [
+          "subscription rights bubble",
+          "speculative permits trading",
+          "trading on rumor of future offering"
+        ]
+      },
+      "content": "Another fraud that was very successful was that of the \"Globe _Permits_,\"\nas they were called. They were nothing more than square pieces of\nplaying-cards, on which was the impression of a seal, in wax, bearing the\nsign of the Globe Tavern, in the neighbourhood of Exchange Alley, with the\ninscription of \"Sail-Cloth Permits.\" The possessors enjoyed no other\nadvantage from them than permission to subscribe at some future time to a\nnew sail-cloth manufactory, projected by one who was then known to be a\nman of fortune, but who was afterwards involved in the peculation and\npunishment of the South-Sea directors. These permits sold for as much as\nsixty guineas in the Alley."
+    },
+    {
+      "title": "Greater Fool Theory and Price Chaos in the Crowd",
+      "concept": "Greater Fool Theory",
+      "category": "behavioral-bias",
+      "tags": [
+        "neutral",
+        "greed",
+        "distribution",
+        "crowd-behavior",
+        "inefficiency",
+        "mania"
+      ],
+      "synopsis": "Many buyers did not believe in the schemes at all but bought expecting to quickly resell at a premium to more credulous buyers, and the resulting crowd frenzy caused the same shares to trade at markedly different prices within feet of each other.",
+      "signals": [
+        "Buyers openly disbelieve the underlying business case but purchase anyway, expecting quick resale",
+        "Persons of high social standing participate alongside casual speculators, lending false legitimacy",
+        "Identical shares trade at significantly different prices simultaneously in the same market due to crowding/confusion",
+        "Credible, sober voices (e.g. a known statesman) publicly warn of impending ruin while the crowd ignores them"
+      ],
+      "psychology": "Participants don't need to believe a scheme is sound — only that they can offload it to a 'greater fool' before it collapses; extreme crowding and confusion in the market itself degrades price discovery, and warnings from the 'thinking few' are drowned out by the majority's infatuation.",
+      "keywords": {
+        "chart": [
+          "price dispersion for same security",
+          "illiquid market arbitrage gap",
+          "retail crowding volume spike"
+        ],
+        "news_sentiment": [
+          "greater fool theory",
+          "speculative mania warnings ignored",
+          "stock jobbing",
+          "market infatuation"
+        ]
+      },
+      "content": "Persons of distinction, of both sexes, were deeply engaged in all these\nbubbles; those of the male sex going to taverns and coffee-houses to meet\ntheir brokers, and the ladies resorting for the same purpose to the shops\nof milliners and haberdashers. But it did not follow that all these people\nbelieved in the feasibility of the schemes to which they subscribed; it\nwas enough for their purpose that their shares would, by stock-jobbing\narts, be soon raised to a premium, when they got rid of them with all\nexpedition to the really credulous. So great was the confusion of the\ncrowd in the alley, that shares in the same bubble were known to have been\nsold at the same instant ten per cent higher at one end of the alley than\nat the other. Sensible men beheld the extraordinary infatuation of the\npeople with sorrow and alarm. There were some both in and out of\nparliament who foresaw clearly the ruin that was impending. Mr. Walpole\ndid not cease his gloomy forebodings. His fears were shared by all the\nthinking few, and impressed most forcibly upon the government."
+    },
+    {
+      "title": "Regulatory Crackdown Ends the Bubble Mania",
+      "concept": "Regulatory Intervention as Bubble-Bursting Catalyst",
+      "category": "reversal",
+      "tags": [
+        "bearish",
+        "reversal",
+        "regulation",
+        "distribution",
+        "capitulation",
+        "dissolution"
+      ],
+      "synopsis": "A royal proclamation banning the bubble companies failed to stop trading, but a subsequent formal privy-council order dismissing every petition and dissolving all the schemes marked the definitive, externally-forced end of the mania.",
+      "signals": [
+        "Government issues a public warning/proclamation declaring speculative schemes unlawful, with penalties for brokers",
+        "Speculators and the public continue trading despite the warning ('roguish speculators still carried them on')",
+        "A formal legal order subsequently dismisses the underlying charter petitions and dissolves the companies outright",
+        "A long list of named speculative petitions/companies is published together at the point of dissolution"
+      ],
+      "psychology": "The mania does not end through investor realization but through external regulatory force; the crowd keeps encouraging the schemes even after being warned, requiring an authoritative shutdown to break the cycle.",
+      "keywords": {
+        "chart": [
+          "regulatory crackdown stock collapse",
+          "bubble company delisting",
+          "forced dissolution price drop"
+        ],
+        "news_sentiment": [
+          "regulatory crackdown on speculation",
+          "company charters revoked",
+          "bubble act",
+          "government dissolves speculative companies"
+        ]
+      },
+      "content": "On the 11th\nof June, the day the parliament rose, the king published a proclamation,\ndeclaring that all these unlawful projects should be deemed public\nnuisances, and prosecuted accordingly, and forbidding any broker, under a\npenalty of five hundred pounds, from buying or selling any shares in them.\nNotwithstanding this proclamation, roguish speculators still carried them\non, and the deluded people still encouraged them. On the 12th of July, an\norder of the Lords Justices assembled in privy council was published,\ndismissing all the petitions that had been presented for patents and\ncharters, and dissolving all the bubble companies. The following copy of\ntheir lordships' order, containing a list of all these nefarious projects,\nwill not be deemed uninteresting at the present time, when, at periodic\nintervals, there is but too much tendency in the public mind to indulge in\nsimilar practices:\n\n\"At the Council Chamber, Whitehall, the 12th day of July, 1720.\nPresent, their Excellencies the Lords Justices in Council.\n\n\"Their Excellencies the Lords Justices, in council, taking into\nconsideration the many inconveniences arising to the public from several\nprojects set on foot for raising of joint-stock for various purposes, and\nthat a great many of his majesty's subjects have been drawn in to part\nwith their money on pretence of assurances that their petitions for\npatents and charters to enable them to carry on the same would be granted:\nto prevent such impositions, their excellencies this day ordered the said\nseveral petitions, together with such reports from the Board of Trade, and\nfrom his majesty's attorney and solicitor-general, as had been obtained\nthereon, to be laid before them; and after mature consideration thereof,\nwere pleased, by advice of his majesty's privy council, to order that the\nsaid petitions be dismissed, which are as follow:\n\n\"1. Petition of several persons, praying letters patent for carrying on a\nfishing trade by the name of the Grand Fishery of Great Britain.\n\n\"2. Petition of the Company of the Royal Fishery of England, praying\nletters patent for such further powers as will effectually contribute to\ncarry on the said fishery.\n\n\"3. Petition of George James, on behalf of himself and divers persons of\ndistinction concerned in a national fishery, praying letters patent of\nincorporation, to enable them to carry on the same.\n\n\"4. Petition of several merchants, traders, and others, whose names are\nthereunto subscribed, praying to be incorporated for reviving and carrying\non a whale fishery to Greenland and elsewhere.\n\n\"5. Petition of Sir John Lambert and others thereto subscribing, on behalf\nof themselves and a great number of merchants, praying to be incorporated\nfor carrying on a Greenland trade, and particularly a whale fishery in\nDavis's Straits.\n\n\"6. Another petition for a Greenland trade.\n\n\"7. Petition of several merchants, gentlemen, and citizens, praying to be\nincorporated for buying and building of ships to let or freight.\n\n\"8. Petition of Samuel Antrim and others, praying for letters patent for\nsowing hemp and flax.\n\n\"9. Petition of several merchants, masters of ships, sail-makers, and\nmanufacturers of sail-cloth, praying a charter of incorporation, to enable\nthem to carry on and promote the said manufactory by a joint-stock.\n\n\"10. Petition of Thomas Boyd and several hundred merchants, owners and\nmasters of ships, sail-makers, weavers, and other traders, praying a\ncharter of incorporation, empowering them to borrow money for purchasing\nlands, in order to the manufacturing sail-cloth and fine holland.\n\n\"11. Petition on behalf of several persons interested in a patent granted\nby the late King William and Queen Mary for the making of linen and\nsail-cloth, praying that no charter may be granted to any persons\nwhatsoever for making sail-cloth, but that the privilege now enjoyed by\nthem may be confirmed, and likewise an additional power to carry on the\ncotton and cotton-silk manufactures.\n\n\"12. Petition of several citizens, merchants, and traders in London, and\nothers, subscribers to a British stock for a general insurance from fire\nin any part of England, praying to be incorporated for carrying on the\nsaid undertaking.\n\n\"13. Petition of several of his majesty's loyal subjects of the city of\nLondon and other parts of Great Britain, praying to be incorporated for\ncarrying on a general insurance from losses by fire within the kingdom of\nEngland.\n\n\"14. Petition of Thomas Surges and others his majesty's subjects thereto\nsubscribing, in behalf of themselves and others, subscribers to a fund of\n1,200,000l. for carrying on a trade to his majesty's German dominions,\npraying to be incorporated by the name of the Harburg Company.\n\n\"15. Petition of Edward Jones, a dealer in timber, on behalf of himself\nand others, praying to be incorporated for the importation of timber from\nGermany.\n\n\"16. Petition of several merchants of London, praying a charter of\nincorporation for carrying on a salt-work.\n\n\"17. Petition of Captain Macphedris of London, merchant, on behalf of\nhimself and several merchants, clothiers, hatters, dyers, and other\ntraders, praying a charter of incorporation empowering them to raise a\nsufficient sum of money to purchase lands for planting and rearing a wood\ncalled madder, for the use of dyers.\n\n\"18. Petition of Joseph Galendo of London, snuff-maker, praying a patent\nfor his invention to prepare and cure Virginia tobacco for snuff in\nVirginia, and making it into the same in all his majesty's dominions.\""
+    }
+  ]
+}

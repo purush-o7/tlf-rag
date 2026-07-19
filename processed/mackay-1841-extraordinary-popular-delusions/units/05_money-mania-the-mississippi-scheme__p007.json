@@ -1,0 +1,153 @@
+{
+  "book": "mackay-1841-extraordinary-popular-delusions",
+  "chapter": "05_money-mania-the-mississippi-scheme",
+  "passage": 7,
+  "units": [
+    {
+      "title": "Bank Run, Currency Reform, and Mob Violence",
+      "concept": "Bank Run / Panic",
+      "category": "psychology",
+      "tags": [
+        "bearish",
+        "panic",
+        "capitulation",
+        "crowd-behavior",
+        "bank-run",
+        "fear",
+        "historical"
+      ],
+      "synopsis": "The regency reversed restrictions on hoarding coin and began exchanging bank-notes for specie to restore credit, but the resulting rush to the bank turned so violent that people were crushed to death and one was shot, showing how a fix for a collapsing bubble can itself ignite panic.",
+      "signals": [
+        "sudden reversal of restrictive monetary rules signals authorities are fighting a credit collapse",
+        "long, dense queues or crowds forming at a bank or exchange point",
+        "use of a substitute or lower-value medium (copper instead of silver) due to scarcity of the primary currency",
+        "reports of injuries or deaths from crowd crush at a financial institution",
+        "military or security forces deployed to control crowds and a subsequent violent incident"
+      ],
+      "psychology": "Desperate crowd urgency to convert paper claims into hard money before the scheme fails, escalating from anxious queuing into violence, and finally into open rage once losses and deaths accumulate.",
+      "keywords": {
+        "chart": [
+          "bank run",
+          "panic selling",
+          "capitulation volume spike",
+          "liquidity crisis"
+        ],
+        "news_sentiment": [
+          "bank run",
+          "currency crisis",
+          "credit collapse",
+          "public panic",
+          "mob violence finance"
+        ]
+      },
+      "content": "The Chancellor, D'Aguesseau, who had been dismissed in 1718 for his\nopposition to the projects of Law, was now recalled to aid in the\nrestoration of credit. The regent acknowledged too late, that he had\ntreated with unjustifiable harshness and mistrust one of the ablest, and\nperhaps the sole honest public man of that corrupt period. He had retired\never since his disgrace to his country house at Fresnes, where, in the\nmidst of severe but delightful philosophic studies, he had forgotten the\nintrigues of an unworthy court. Law himself, and the Chevalier de\nConflans, a gentleman of the regent's household, were despatched in a\npost-chaise with orders to bring the ex-chancellor to Paris along with\nthem. D'Aguesseau consented to render what assistance he could, contrary\nto the advice of his friends, who did not approve that he should accept\nany recal to office of which Law was the bearer. On his arrival in Paris,\nfive counsellors of the parliament were admitted to confer with the\nCommissary of Finance; and on the 1st of June an order was published\nabolishing the law which made it criminal to amass coin to the amount of\nmore than five hundred livres. Every one was permitted to have as much\nspecie as he pleased. In order that the bank-notes might be withdrawn,\ntwenty-five millions of new notes were created, on the security of the\nrevenues of the city of Paris, at two-and-a-half per cent. The bank-notes\nwithdrawn were publicly burned in front of the Hôtel de Ville. The new\nnotes were principally of the value of ten livres each; and on the 10th of\nJune the bank was re-opened, with a sufficiency of silver coin to give in\nchange for them.\n\n[Illustration: D'AGUESSEAU.]\n\nThese measures were productive of considerable advantage. All the\npopulation of Paris hastened to the bank to get coin for their small\nnotes; and silver becoming scarce, they were paid in copper. Very few\ncomplained that this was too heavy, although poor fellows might be\ncontinually seen toiling and sweating along the streets, laden with more\nthan they could comfortably carry, in the shape of change for fifty\nlivres. The crowds around the bank were so great, that hardly a day passed\nthat some one was not pressed to death. On the 9th of July, the multitude\nwas so dense and clamorous that the guards stationed at the entrance of\nthe Mazarin Gardens closed the gate and refused to admit any more. The\ncrowd became incensed, and flung stones through the railings upon the\nsoldiers. The latter, incensed in their turn, threatened to fire upon the\npeople. At that instant one of them was hit by a stone, and, taking up\nhis piece, he fired into the crowd. One man fell dead immediately, and\nanother was severely wounded. It was every instant expected that a general\nattack would have been commenced upon the bank; but the gates of the\nMazarin Gardens being opened to the crowd, who saw a whole troop of\nsoldiers, with their bayonets fixed ready to receive them, they contented\nthemselves by giving vent to their indignation in groans and hisses.\n\nEight days afterwards the concourse of people was so tremendous that\nfifteen persons were squeezed to death at the doors of the bank. The\npeople were so indignant that they took three of the bodies on stretchers\nbefore them, and proceeded, to the number of seven or eight thousand, to\nthe gardens of the Palais Royal, that they might shew the regent the\nmisfortunes that he and Law had brought upon the country. Law's coachman,\nwho was sitting at the box of his master's carriage, in the court-yard of\nthe palace, happened to have more zeal than discretion, and, not liking\nthat the mob should abuse his master, he said, loud enough to be overheard\nby several persons, that they were all blackguards, and deserved to be\nhanged. The mob immediately set upon him, and thinking that Law was in the\ncarriage, broke it to pieces. The imprudent coachman narrowly escaped with\nhis life. No further mischief was done; a body of troops making their\nappearance, the crowd quietly dispersed, after an assurance had been given\nby the regent that the three bodies they had brought to shew him should be\ndecently buried at his own expense. The parliament was sitting at the time\nof this uproar, and the president took upon himself to go out and see what\nwas the matter. On his return he informed the councillors that Law's\ncarriage had been broken by the mob. All the members rose simultaneously,\nand expressed their joy by a loud shout, while one man, more zealous in\nhis hatred than the rest, exclaimed, \"_And Law himself, is_ he _torn to\npieces?_\"[13]\n\n[13] The Duchess of Orleans gives a different version of this\nstory; but whichever be the true one, the manifestation of\nsuch feeling in a legislative assembly was not very\ncreditable. She says that the president was so transported\nwith joy, that he was seized with a rhyming fit, and,\nreturning into the hall, exclaimed to the members:\n\n\"_Messieurs! Messieurs! bonne nouvelle!\nLe carrosse de Lass est reduit en cannelle!_\""
+    },
+    {
+      "title": "Company of the Indies' Monopoly Privilege and Parliamentary Backlash",
+      "concept": "Institutional Backlash Against a Bubble Scheme",
+      "category": "general",
+      "tags": [
+        "bearish",
+        "distribution",
+        "institutional-pushback",
+        "monopoly",
+        "regulation",
+        "backlash",
+        "historical"
+      ],
+      "synopsis": "To shore up the credit of the failing Company of the Indies, the regent granted it an exclusive monopoly on maritime trade, but the move was so unpopular that parliament refused to register the decree and was exiled for its defiance, illustrating institutional resistance once a bubble's true costs to ordinary participants become visible.",
+      "signals": [
+        "a failing scheme is propped up with expanded exclusive privileges or monopoly rights rather than genuine repair",
+        "widespread petitions or public opposition against protective measures granted to an insider entity",
+        "a regulatory or legislative body refusing to ratify a decree tied to the scheme",
+        "authorities punishing dissenting institutions (e.g., exile of officials) rather than addressing the underlying grievance"
+      ],
+      "psychology": "Public consent turns into open institutional defiance once a privileged scheme is perceived to threaten the livelihoods of ordinary participants, reflecting the shift from tolerance to resistance as a bubble's damage becomes undeniable.",
+      "keywords": {
+        "chart": [],
+        "news_sentiment": [
+          "monopoly privilege backlash",
+          "regulatory pushback",
+          "parliament refuses decree",
+          "bailout unpopular",
+          "insider privilege protest"
+        ]
+      },
+      "content": "Much, undoubtedly, depended on the credit of the Company of the Indies,\nwhich was answerable for so great a sum to the nation. It was therefore\nsuggested in the council of the ministry, that any privileges which could\nbe granted to enable it to fulfil its engagements, would be productive of\nthe best results. With this end in view, it was proposed that the\nexclusive privilege of all maritime commerce should be secured to it, and\nan edict to that effect was published. But it was unfortunately forgotten\nthat by such a measure all the merchants of the country would be ruined.\nThe idea of such an immense privilege was generally scouted by the nation,\nand petition on petition was presented to the parliament that they would\nrefuse to register the decree. They refused accordingly, and the regent,\nremarking that they did nothing but fan the flame of sedition, exiled them\nto Blois. At the intercession of D'Aguesseau, the place of banishment was\nchanged to Pontoise, and thither accordingly the councillors repaired,\ndetermined to set the regent at defiance. They made every arrangement for\nrendering their temporary exile as agreeable as possible. The president\ngave the most elegant suppers, to which he invited all the gayest and\nwittiest company of Paris. Every night there was a concert and ball for\nthe ladies. The usually grave and solemn judges and councillors joined in\ncards and other diversions, leading for several weeks a life of the most\nextravagant pleasure, for no other purpose than to shew the regent of how\nlittle consequence they deemed their banishment, and that, when they\nwilled it, they could make Pontoise a pleasanter residence than Paris."
+    },
+    {
+      "title": "Satirical Songs and the Rapid Rise-and-Ruin Epigram",
+      "concept": "Boom-Bust Mania Cycle",
+      "category": "psychology",
+      "tags": [
+        "mania",
+        "euphoria",
+        "crash",
+        "bearish",
+        "satire",
+        "greed",
+        "ruin",
+        "historical"
+      ],
+      "synopsis": "Public satire and songs mocking Law circulated widely, including a popular epigram tracing a speculator's fortune from buying shares on Monday to gaining millions by Tuesday and ending in the hospital by Saturday, compressing the euphoria-to-ruin arc of the bubble into a single week.",
+      "signals": [
+        "proliferation of satirical songs, caricatures, or jokes about a speculative scheme signals public sentiment has turned",
+        "popular culture referencing overnight riches followed swiftly by ruin",
+        "widespread public mockery of a scheme's promoters as a lagging indicator of crowd disillusionment"
+      ],
+      "psychology": "The epigram compresses the full emotional arc of a mania — greed-driven buying, euphoric gains, lifestyle inflation, and sudden ruin — into a single week, reflecting how quickly crowd sentiment can flip from euphoria to despair.",
+      "keywords": {
+        "chart": [
+          "parabolic rise and collapse",
+          "blow-off top",
+          "mania to crash"
+        ],
+        "news_sentiment": [
+          "speculative mania satire",
+          "public mockery of bubble",
+          "overnight riches to ruin",
+          "stock market satire songs"
+        ]
+      },
+      "content": "Of all the nations in the world the French are the most renowned for\nsinging over their grievances. Of that country it has been remarked with\nsome truth, that its whole history may be traced in its songs. When Law,\nby the utter failure of his best-laid plans, rendered himself obnoxious,\nsatire of course seized hold upon him; and while caricatures of his person\nappeared in all the shops, the streets resounded with songs, in which\nneither he nor the regent was spared. Many of these songs were far from\ndecent; and one of them in particular counselled the application of all\nhis notes to the most ignoble use to which paper can be applied. But the\nfollowing, preserved in the letters of the Duchess of Orleans, was the\nbest and the most popular, and was to be heard for months in all the\n_carrefours_ in Paris. The application of the chorus is happy enough:\n\nAussitôt que Lass arriva\nDans notre bonne ville,\nMonsieur le Régent publia\nQue Lass serait utile\nPour rétablir la nation.\n_La faridondaine! la faridondon!_\nMais il nous a tous enrichi,\n_Biribi!_\n_A la façon de Barbari,_\n_Mon ami!_\n\nCe parpaillot, pour attirer\nTout l'argent de la France,\nSongea d'abord à s'assurer\nDe notre confiance.\nIl fit son abjuration,\n_La faridondaine! la faridondon!_\nMais le fourbe s'est converti,\n_Biribi!_\n_A la façon de Barbari,_\n_Mon ami!_\n\nLass, le fils aîné de Satan\nNous met tous à l'aumône,\nIl nous a pris tout notre argent\nEt n'en rend à personne.\nMais le Régent, humain et bon,\n_La faridondaine! la faridondon!_\nNous rendra ce qu'on nous a pris,\n_Biribi!_\n_A la façon de Barbari,_\n_Mon ami!_\n\nThe following epigram is of the same date:\n\n_Lundi_, j'achetai des actions;\n_Mardi_, je gagnai des millions;\n_Mercredi_, j'arrangeai mon ménage,\n_Jeudi_, je pris un équipage,\n_Vendredi_, je m'en fus au bal,\n_Et Samedi_, à l'hôpital."
+    },
+    {
+      "title": "The 'Goddess of Shares' Caricature: Allegory of Mania and Its End",
+      "concept": "Bubble Mania Allegory",
+      "category": "psychology",
+      "tags": [
+        "mania",
+        "greed",
+        "distribution",
+        "crowd",
+        "fomo",
+        "bearish",
+        "allegory",
+        "historical"
+      ],
+      "synopsis": "A widely circulated caricature depicted a 'Goddess of Shares' driven by the 'Goddess of Folly' in a chariot that trampled legitimate commerce, with crowds fighting over shares and chasing soap bubbles blown by a demon, the chariot's path leading inevitably to buildings labeled the madhouse, the hospital, and the poorhouse.",
+      "signals": [
+        "popular imagery or media depicting speculative crowds chasing 'bubbles' or easy fortune",
+        "allegorical warnings equating speculative frenzy with folly or madness circulating in public discourse",
+        "imagery of legitimate business or commerce being trampled or ignored during a mania",
+        "narratives attaching ruinous end-states (madness, illness, poverty) to a speculative scheme"
+      ],
+      "psychology": "The allegory captures the crowd's blind, competitive scramble for illusory gains (bubbles that burst on contact) driven by folly rather than reason, with the mania inevitably funneling participants toward madness, sickness, or poverty — a vivid picture of collective greed and its consequences.",
+      "keywords": {
+        "chart": [
+          "speculative bubble",
+          "mania blow-off",
+          "distribution top"
+        ],
+        "news_sentiment": [
+          "bubble caricature",
+          "speculative mania allegory",
+          "goddess of folly",
+          "financial satire cartoon",
+          "bubble mania warning"
+        ]
+      },
+      "content": "Among the caricatures that were abundantly published, and that shewed as\nplainly as graver matters, that the nation had awakened to a sense of its\nfolly, was one, a fac-simile of which is preserved in the _Mémoires de la\nRégence_. It was thus described by its author: \"The 'Goddess of Shares,'\nin her triumphal car, driven by the Goddess of Folly. Those who are\ndrawing the car are impersonations of the Mississippi, with his wooden\nleg, the South Sea, the Bank of England, the Company of the West of\nSenegal, and of various assurances. Lest the car should not roll fast\nenough, the agents of these companies, known by their long fox-tails and\ntheir cunning looks, turn round the spokes of the wheels, upon which are\nmarked the names of the several stocks and their value, sometimes high and\nsometimes low, according to the turns of the wheel. Upon the ground are\nthe merchandise, day-books and ledgers of legitimate commerce, crushed\nunder the chariot of Folly. Behind is an immense crowd of persons, of all\nages, sexes, and conditions, clamoring after Fortune, and fighting with\neach other to get a portion of the shares which she distributes so\nbountifully among them. In the clouds sits a demon, blowing bubbles of\nsoap, which are also the objects of the admiration and cupidity of the\ncrowd, who jump upon one another's backs to reach them ere they burst.\nRight in the pathway of the car, and blocking up the passage, stands a\nlarge building, with three doors, through one of which it must pass, if it\nproceeds farther, and all the crowd along with it. Over the first door are\nthe words, '_Hôpital des Foux_,' over the second, '_Hôpital des Malades_,'\nand over the third, '_Hôpital des Gueux_.'\" Another caricature represented\nLaw sitting in a large cauldron, boiling over the flames of popular\nmadness, surrounded by an impetuous multitude, who were pouring all their\ngold and silver into it, and receiving gladly in exchange the bits of\npaper which he distributed among them by handfuls."
+    }
+  ]
+}

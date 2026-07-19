@@ -1,0 +1,191 @@
+{
+  "book": "wyckoff-1910-studies-in-tape-reading",
+  "chapter": "01_iooo",
+  "passage": 0,
+  "units": [
+    {
+      "title": "Volume Interpretation in Individual Stocks: Proportional Volume",
+      "concept": "Proportional Volume Analysis",
+      "category": "volume",
+      "tags": [
+        "bullish",
+        "bearish",
+        "accumulation",
+        "volume",
+        "tape-reading",
+        "large-lots",
+        "equities"
+      ],
+      "synopsis": "Wyckoff shows how to judge whether large-lot purchases or sales on the tape are meaningful by comparing lot size against a stock's normal level of activity, using tape excerpts from Union Pacific, American Locomotive, and Northwest.",
+      "signals": [
+        "large round lots appearing relative to a stock's typical volume",
+        "big lots concentrated on the down side even after a strong opening, signaling persistent pressure",
+        "an oversized lot in a normally sluggish, low-activity stock signaling the start of new speculative demand",
+        "buyers at the market absorbing offers at the high price, with subsequent bids quickly filled"
+      ],
+      "psychology": "Large buyers or sellers reveal their presence and urgency through transaction sizes that are unusual for that specific issue; the tape reader infers intent by judging what counts as abnormal for each stock's own habits rather than applying a fixed rule.",
+      "keywords": {
+        "chart": [
+          "unusual volume spike",
+          "relative volume vs average",
+          "large block trade",
+          "volume climax on decline"
+        ],
+        "news_sentiment": [
+          "institutional accumulation",
+          "block trade activity",
+          "unusual trading volume news"
+        ]
+      },
+      "content": "# Iooo .\n\nIOOO .\n\n56-\n\n200 .\n\n182 .\n\n1500 . Ys\n\n200J4\n\n. 3500 i\n\nVs\n\n. 2000\n\n. Vz.\n\nIn a case like the following, Union\nPacific is being bought on a decline\nwhenever round lots come into the mar-\nket:\n\nu\n\n200\n\n. iSiy2 . 2600 . s/a . y2\n\n. 200 .\n\nVs.%\n\n. % • 4000 . % . 1500 .\n\nH>\n\nExamples\n\nTake the opening and subsequent\ntransactions in American Locomotive one\nday last fall:\n\n200.\n1900.\n100.\n100.\n100.\n600.\n100.\n600.\n100.\n200.\n100.\n\n.47%\n.46%\n.46%\n.46y2\n.46%\n\n• 46%\n\n.46%\n\n.46\n\n.45%\n\n.45%\n\n.46\n\n100...\n100...\n100...\n200...\n100...\n11 A\n300...\n100...\n100...\n100...\n100...\n\n45%\n46%\n46\n\n46%\n46%\nM.\n46%\n46%\n46\n45%\n46\n\n100.\n100.\n600.\n500.\n200.\n100.\n106.\n400.\n100.\n400.\n100.\n\n..45%\n\n..46\n\n..45%\n\n..45%\n\n..45%\n\n..45%\n\n..45%\n\n-.45%\n\n..45%\n\n..45%\n\n..45%\n\n—77—\n\nTape Reading\n\nHere the opening market price was\n4&H @ 47/4) and the buyers of 200\nshares \"at the market\" paid the high\nprice. All bids at 46^ were then rilled.\nThis is proved by the next sale, which is\nat 46^. The big lots thereafter are\nmostly on the down side, showing that\npressure still existed. The indications\nwere, therefore, that the stock would go\nlower. A lot of 1900 shares in a stock\nlike Locomotive is a large lot ; in Union\nPacific it would be of frequent occur-\nrence, even in comparatively dull mar-\nkets.\n\nProportional Volumes niust be valued in proportion\n\nVolumes to the activity of the market, as well as\n\nthe relative activity of that particular is-\nsue. No set rule can be established. I\nhave seen a Tape Reader make money\nby following the lead of a 1000-share lot\nof Northwest which someone took at a\nfraction above the last sale. Ordinarily\nNorthwest is a sluggish investment stock,\nand this size lot appeared as the fore-\nrunner of an active speculative de-\nmand."
+    },
+    {
+      "title": "Concealed Floor Accumulation and How It Appears on the Tape",
+      "concept": "Wyckoff Accumulation (Concealed Buying)",
+      "category": "volume",
+      "tags": [
+        "bullish",
+        "accumulation",
+        "floor-trading",
+        "tape-reading",
+        "concealment",
+        "equities"
+      ],
+      "synopsis": "Describes how a broker instructed to secretly accumulate control of a stock buys everything offered while feigning restraint and marking the price down when possible, and how this concealed buying still leaves a readable, upward-weighted footprint on the tape.",
+      "signals": [
+        "large lot taken at the high offered price right at the opening",
+        "broker re-offering stock at slightly lower prices to mask genuine buying intent",
+        "small sales following a large opening print, indicating only light selling pressure",
+        "buyer absorbing offered stock and following up with additional purchases at the same or a slightly higher price",
+        "net weight of volume sitting on the up side despite deliberate attempts to hold price down"
+      ],
+      "psychology": "An operator conceals large buying by pretending to sell and only lifting the price when it helps accumulation, so true demand hides behind a facade of restrained bidding — yet the net direction of volume on the tape still betrays the underlying accumulation regardless of who is doing the buying.",
+      "keywords": {
+        "chart": [
+          "accumulation phase",
+          "stealth buying",
+          "absorption at price level",
+          "volume climax"
+        ],
+        "news_sentiment": [
+          "insider accumulation",
+          "control of company being acquired",
+          "concealed stake building"
+        ]
+      },
+      "content": "Now let us see what happens on the\nfloor to produce the above-described ef-\nfect on the tape — let us prove that our\ntheory is correct. A few years ago the\ncontrol of a certain railroad was being\nbought on the floor of the New York\nStock Exchange. One house was given\nall the orders, with instructions to dis-\ntribute them and conceal the buying as\nmuch as possible. The original order\n\n—78—\n\nFloor\n\nVolumes and Their Significance\n\nfor the day would read, \"Take every-\nthing that is offered up to 38.\" As 38\nwas about 3 points above the market of\nthe day before, this left considerable lee-\nway for the broker to whom the buying\norder was entrusted.\n\nHe would instruct his floor broker as\nfollows: \"The stock closed last night\nat 35. You take everything offered up\nto 35^2 and then report to me how\nthings stand. Don't bid for the stock;\njust take it as it is offered and mark it\ndown whenever you can.\"\n\nIn such a case the floor member stands 9,n the\nin the crowd awaiting the opening. On\nthe instant of ten o'clock the chairman's\ngavel strikes and the crowd begins yell-\ning. Someone offers \"2000 at an eighth.\"\nAnother broker says \"Five for five hun-\ndred.\" Our broker takes the 2000 at %,\nthen offers it at % himself, so as to keep\nthe price down. Others then offer one\nor two hundred shares at ^, so he with-\ndraws his offer, as he wishes to accumu-\nlate and only offers or sells when it helps\nhim buy more, or puts the price down.\nThe buyer at 35 has 300 shares of his\nlot cancelled, so he alters his bid to \"35\nfor two hundred.\" The other sellers\nsupply him and he then bids \"% for a\nhundred.\" Our broker sells him 100 at\n% just to get the market down. Some-\none comes in with \"a thousand at five.\"\nOur broker says, \"Til take it.\" Five\nhundred more is offered at %. This he\nalso takes.\n\n-79—\n\nTape Reading\nLet us see how the tape records these\n\ntransactions :\n\n2000 . 35^ . 200 . 35 . 34^\n\n. 1000 . 35 . 500 . Ys\n\nThe Tape Reader interprets this:\nOpening bid and asked price was proba-\nbly 35 @Vk >* someone took the large lot\nat the high price. The two sales follow-\ning were in small lots, showing light\npressure. The iooo@35 after 34%\nshows that on the %@S market the buy-\ner took the stock at the offered price and\nfollowed it up by taking 500 more at\nthe eighth. The weight is on the up\nside and it does not matter whether the\nbuyer is one individual or a dozen, the\nmomentary trend is upward."
+    },
+    {
+      "title": "Marking a Stock Down: Manipulative Distribution and Resistance",
+      "concept": "Markdown / Distribution",
+      "category": "volume",
+      "tags": [
+        "bearish",
+        "distribution",
+        "markdown",
+        "manipulation",
+        "resistance",
+        "floor-trading"
+      ],
+      "synopsis": "Explains how a manipulator depresses a stock by offering and selling more than natural demand exists, pushing price down in fractional steps, and how encountering strong buying resistance at a level shows up as a distinctive cluster of repeated trades on the tape.",
+      "signals": [
+        "broker offering stock down in successive fractional decrements to force price lower",
+        "selling into every available bid rather than waiting for demand",
+        "sudden cluster of many trades repeating around one price level, indicating resistance / hidden demand there",
+        "broker leaving the crowd to phone his principal after meeting an obstacle",
+        "brief rally once selling pressure is temporarily removed, with floor traders bidding up for a scalp"
+      ],
+      "psychology": "The manipulator exploits the market's willingness to sell into weakness ('the Lord is on the side of the heaviest battalions'); when unexpected resistance appears, floor traders sense the pressure has lifted and speculatively bid the price up, hoping to scalp a quick fractional gain before the real trend reasserts itself.",
+      "keywords": {
+        "chart": [
+          "markdown phase",
+          "support test",
+          "selling climax",
+          "price rejection at support",
+          "absorption at resistance"
+        ],
+        "news_sentiment": [
+          "stock manipulation",
+          "bear raid",
+          "coordinated selling pressure"
+        ]
+      },
+      "content": "Marking To get the opposite side, let us suppose\n\nDown a manipulator is desirous of depressing\n\na stock. This can be accomplished by\noffering and selling more than there is a\ndemand for, or by coaxing or frighten-\ning other holders into throwing over their\nshares. It makes no difference whose\nstock is sold; \"The Lord is on the side\nof the heaviest battalions,\" as Addison\n. Cammock used to say. When a manipu-\nlator puts a broker into a crowd with\norders to mark it down, the broker sup-\nplies all bids and then offers it down to\nthe objective point or until he meets re-\n\nVolumes and Their Significance\n\nsistance too strong for him to overcome\nwithout the loss of a large block of\nstock.\n\nThe issue in question is selling around\n80, we will say, and the broker's orders\nare to \"put it to 77.\" Going into the\ncrowd, he finds 500 wanted at 79% and\n300 offered at 80. Last sale, 100 at 80.\n\n'Til sell you that five hundred at sev-\nen-eighths. A thousand or any part at\nthree-quarters\" he shouts.\n\n\"I'll take two hundred at three-quar-\nters,\" says another broker.\n\n\"A half for five hundred\" yells a\nvoice. \"Sold!\" is the response. \"A half\nfor five hundred more.\" \"Sold !\" \"That's\na thousand I sold you at a half. Five\nhundred at three-eighths !\"\n\n\"Ill take a hundred at three-eighths/'\ncomes a voice.\n\n\"You're on !\" is the reply.\n\n\"Quarter for five hundred.\"\n\n\"Sold !\" is the quick response.\n\nHis pounding of the stock would re-\nveal itself on the tape as follows :\n\nHow It\nis Done\n\nX\n\n80 . 500 . 79^8 . 200 . 34\n\n1000 . y2 . ys . 500 . %\n\n-\n\nIf he met strong resistance at 79 it\nDuld appear on the tape something like\n\n—81-\n\nTape Reading\n\nX\n\nygYs . iooo . 79 . 500 . 79 . 800 . 79 . 300\n\n. Yq. iooo . 79 . 500 . y^ . y$ . 200 . Y2\n\n9 ■ -\n\nResistance showing that at 79 there was a demand\n\nfor more than he was willing to supply\n(there might have been 10,000 shares\nwanted at 79).\n\nFrequently a broker meeting such an\nobstacle will leave the crowd long enough\nto 'phone his principal. His departure\nopens the way for a rally, as the stock\nis no longer under pressure, and the large\nbuying order at 79 is something for floor\ntraders to fall back on. So those in the\ncrowd bid it up to Y* in hopes of scalp-\ning a fraction on the long side."
+    },
+    {
+      "title": "Two Opposing Brokers and the Tape as a Consensus 'Pair of Scales'",
+      "concept": "Tape Reading as Composite Consensus",
+      "category": "price-action",
+      "tags": [
+        "neutral",
+        "turning-point",
+        "tape-reading",
+        "supply-demand",
+        "consensus",
+        "psychology"
+      ],
+      "synopsis": "When one broker depresses a stock while another accumulates it simultaneously, the tape shows a struggle whose resolution marks a turning point; Wyckoff frames the tape as a 'pair of scales' that nets aggregate opinion, manipulation, and real supply/demand into one reliable signal, regardless of who is behind the orders.",
+      "signals": [
+        "alternating down-marking offers met by immediate absorption of every round lot that appears",
+        "inability to know in advance how far price will be pushed, but a recognizable push-and-absorb pattern",
+        "watching closely for the turning point in this pattern as the buy signal",
+        "a sudden demand or burst of liquidation prompting a new plan, a revised plan, or a decision to wait"
+      ],
+      "psychology": "The tape reader does not care about the identity or motive behind the orders — manipulator, floor trader group, or the public — because the tape nets all forces into one honest, weighted verdict, making it more trustworthy than what anyone hears, knows, or thinks.",
+      "keywords": {
+        "chart": [
+          "turning point",
+          "reversal signal",
+          "supply demand battle",
+          "climactic volume",
+          "accumulation vs distribution tug of war"
+        ],
+        "news_sentiment": [
+          "market sentiment consensus",
+          "smart money vs public positioning",
+          "tape reading signal"
+        ]
+      },
+      "content": "Take another case where two brokers\nare put into the crowd — one to depress\nthe stock and the other to accumulate it.\nThey play into each other's hands, and\nthe tape makes the following report of\nwhat happens:\n\nX\n\n80^ .\n\n80 .\n\n200 .\n\n79/8 • H .\n\nIOOO . ^8\n\n54 200\n\n• 5A\n\n. 500\n\n■ 3A • 300\n\n■ 3A- X ■\n\nH- »\n\n500\n\nv».''j\n\nH • 500 . }\n\ni-Vs-\n\n—82—\n\nVolumes and Their Significance\n\nWere we on the floor we should see\none broker offering the stock down,\nwhile the other grabbed every round lot\nthat appeared. We cannot tell how far\ndown the stock will be put, but when\nthese indications appear it makes us\nwatch closely for the turning point, which\nis our time to buy.\n\nSo far as the Tape Reader is con-\ncerned, he does not care whether the\nmove is made by a manipulator, a group\nof floor traders, the public or a combina-\ntion of all.\n\nThe figures on the tape represent the\nconsensus of opinion, the effect of manip-\nulation and the supply and demand, all\ncombined into concrete units. That is\nwhy tape indications are more reliable\nthan what anyone hears, knows or\nthinks.\n\nWith this idea of the pair of scales A Pair\nclearly implanted in our minds, we scan °* Scales\nthe tape, mentally weighing the leaders\nin our effort to learn on which side the\ntendency is strongest. Not a detail must\nescape our notice. A sudden demand or\na burst of liquidation may enable us to\nform a new plan, revise an old one or bid\nus wait."
+    },
+    {
+      "title": "Limits of Volume Reading: Divergence, Small Lots, and Practical Study",
+      "concept": "Limitations and Verification of Volume Analysis",
+      "category": "volume",
+      "tags": [
+        "neutral",
+        "divergence",
+        "small-lots",
+        "poor-response",
+        "risk",
+        "turning-point",
+        "practice"
+      ],
+      "synopsis": "Wyckoff cautions that volume signals are not infallible — a stock's apparent strength can diverge from the rest of the market, as in the September 1908 case and the Reading January 1909 'poor response' example — and stresses studying small lots alongside large ones, practicing with real tape and real trades rather than paper trading, and recognizing that major turning points in active leaders require substantial volume to reverse.",
+      "signals": [
+        "one or two stocks being rushed up while other active issues show clear distribution at the same time",
+        "transactions in a single stock swelling abnormally out of proportion to its own history and to the rest of the market",
+        "'poor response' — heavy apparent demand that nonetheless fails to sustain a further advance and falls back",
+        "large lots shifting from the up side to the down side after a top forms, while small lots shift the opposite way",
+        "turning points in active leaders like Union and Reading typically requiring roughly 25,000 to 50,000 shares of opposing volume to reverse the trend"
+      ],
+      "psychology": "Traders can be misled by localized strength that isn't confirmed by the broader list; genuine conviction requires cross-checking against the rest of the market, and only real-money practice — not imaginary paper trades — builds the discipline needed to correctly read these divergences under pressure.",
+      "keywords": {
+        "chart": [
+          "volume divergence",
+          "poor response to volume",
+          "distribution at top",
+          "abnormal volume spike",
+          "small lot analysis",
+          "turning point volume threshold"
+        ],
+        "news_sentiment": [
+          "market breadth divergence",
+          "distribution signals in broad market",
+          "1908 stock market conditions"
+        ]
+      },
+      "content": "These volume indications are not al-\nways clear. Nor are they infallible. It\ndoes not do to rely upon the indications\nof any one stock to the exclusion of the\nrest. There was a time, in September,\n1908, when certain stocks (Union and\nReading, if memory is correct) were be-\n\n—83—\n\nTape Reading\n\ning rushed up, while the volume indica-\ntions in the other active stocks showed\nclearly that they were being distributed\nas fast as the market would take them.\nThis happens very frequently on a large\nor small scale. Especially is it apparent\nat the turning point of a big swing\nwhere accumulation or distribution re-\nquires some days to complete.\n\nStudy of Volumes can be studied from the re-\n\nVolumes ports printed in the New York Evening\n\nSun or the Wall Street Journal, but the\nreal way to study them is from the tape.\nIf one is unable to spend five hours a\nday at the tape while the ticker is in op-\neration, he can arrange with one of the\nboys in his broker's office to wind the\ntape up each day and save it for him.\nThis is done most expeditiously by using\nan automatic reel, which can be had at\nany store where telegraph instruments\nare sold. The tape can then be taken\nhome and studied at leisure. A second\nreel in the study makes it easy to un-\nwind, after which the tape can be made\nto run across one's desk just as though\nit were coming from the ticker.\n\nIn studying under these conditions do\nnot let yourself be deceived as to your\nability to make money on paper. Imag-\ninary trades prove nothing in Tape\nReading. The way to test your powers\nis to get into the game. Let it be on as\nsmall a scale as you like, but make actual\ntrades with real money.\n\nThere are times when the foregoing\n\n—84—\n\nVolumes and Their Significance\n\nrule of volumes indicates almost the re-\nverse of what we have explained. One\nof these instances was described in our\nlast chapter. In this case the trans-\nactions in Reading suddenly swelled out\nof all proportion to the rest of the mar-\nket and its own previous volume. Not-\nwithstanding the predominance of ap-\nparent demand, the resistance offered\n(whether legitimate or artificial) became\ntoo great for the stock to overcome, and\nit fell back from 144^$. On the way\nup these volumes alone suggested a pur-\nchase, but the tape showed abnormal\ntransactions accompanied by poor re-\nsponse from the rest of the list. This\nsuggested manipulation and warned the\noperator to be cautious on the bull side.\nThe volume in Reading was sustained\neven after the stock reacted, but the\nlarge lots were evidently thrown over at\nthe bid prices. On the way up the vol-\numes were nearly all on the up side and\nthe small lots on the down side. After\n144^ was reached the large lots were\non the down side and the small lots on\nthe up.\n\nIt is just as important to study the\nsmall as the large lots. The smaller\nquantities are like the feathers on an\narrow — they indicate that the business\npart of the arrow is at the other end. In\nother words, the smaller lots keep one\nconstantly informed as to what fraction\nforms the other side of the market. To\nillustrate : During the first five trades in\n\nPoor\nResponse -\n\nThe Small\nLots\n\n-85—\n\nTape Reading\n\nVolumes at\n\nTurning\n\nPoints\n\n700..\n\n500..\n5000..\n1700..\n\n200..\n4300..\n3700..\n\n100..\n12\n5000..\n1300..\n3000..\n5000..\n2100..\n2200..\n3500..\n4000..\n3000..\n2500..\n3500..\n\n400..\n1000..\n\n500..\n1100..\n2000..\n2500..\n1000..\n\n.143%\n.143%\n.143%\n.143%\n.143%\n.143%\n\n• 143%\n.144\nM.\n.144\n.143%\n.144\n.144%\n.144%\n.144%\n.144%\n.144%\n.144%\n.144%\n.144\n.144%\n.144\n.144%\n.144\n.143%\n.143%\n\n• 143%\n\nTurning point in Reading, morning of Jan. 4, 1909 —\nthe day oi the Consolidated Gas collapse\n\nReading, recorded above, the market\nquotation is shown to have been Y%@Y ;\nit then changed to Ya@?A and again to\n%@4. On the way down it got to be\n4@%, and at this level the small lots\nwere particularly valuable in showing\nthe pressure which existed.\n\nStocks like Union and Reading usually\nmake this sort of a turning point on a\nvolume of from 25,000 to 50,000 shares.\nThat is, when they meet with opposition\non an advance or a decline it must be in\n\n-86—\n\nVolumes and Their Significance\n\nsome such quantity in order to stem the\ntide."
+    }
+  ]
+}

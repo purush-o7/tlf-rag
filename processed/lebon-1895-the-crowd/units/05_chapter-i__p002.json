@@ -1,0 +1,111 @@
+{
+  "book": "lebon-1895-the-crowd",
+  "chapter": "05_chapter-i",
+  "passage": 2,
+  "units": [
+    {
+      "title": "Credentialed Discontent Breeds Readiness to Revolt",
+      "concept": "Mass Discontent as Revolutionary Fuel",
+      "category": "psychology",
+      "tags": [
+        "crowd",
+        "discontent",
+        "herd",
+        "fear",
+        "unemployment",
+        "revolt",
+        "mass-psychology",
+        "neutral"
+      ],
+      "synopsis": "Le Bon argues that an education system producing far more diploma-holders than the economy can employ creates a large class of frustrated, credentialed people who become ready to support any revolt, regardless of its cause or leadership.",
+      "signals": [
+        "Oversupply of credentialed/qualified individuals relative to available positions",
+        "Widespread refusal to accept lower-status or hands-on roles once 'qualified'",
+        "A large cohort expressing generalized grievance rather than a specific complaint",
+        "Simultaneous dependence on and hostility toward the governing authority"
+      ],
+      "psychology": "A crowd of people who feel entitled by credential but are denied the reward they expect becomes indiscriminately discontented; this diffuse, unfocused frustration makes the mass willing to join any revolt or disruptive movement, not because of belief in a specific cause but because idle discontent itself seeks an outlet.",
+      "keywords": {
+        "chart": [
+          "crowd behavior",
+          "mass sentiment extremes",
+          "herd positioning buildup"
+        ],
+        "news_sentiment": [
+          "unemployment discontent",
+          "social unrest",
+          "credential glut",
+          "public frustration with authorities",
+          "revolt readiness"
+        ]
+      },
+      "content": "The State, which manufactures by dint of textbooks all these persons possessing diplomas, can only utilise a small number of them, and is forced to leave the others without employment. It is obliged in consequence to resign itself to feeding the first mentioned and to having the others as its enemies. From the top to the bottom of the social pyramid, from the humblest clerk to the professor and the prefect, the immense mass of persons boasting diplomas besiege the professions. While a business man has the greatest difficulty in finding an agent to represent him in the colonies, thousands of candidates solicit the most modest official posts. There are 20,000 schoolmasters and mistresses without employment in the department of the Seine alone, all of them persons who, disdaining the fields or the workshops, look to the State for their livelihood. The number of the chosen being restricted, that of the discontented is perforce immense. The latter are ready for any revolution, whoever be its chiefs and whatever the goal they aim at. The acquisition of knowledge for which no use can be found is a sure method of driving a man to revolt."
+    },
+    {
+      "title": "Book-Learning Without Direct Experience Distorts Perception",
+      "concept": "Theoretical Knowledge vs. Lived Experience Bias",
+      "category": "behavioral-bias",
+      "tags": [
+        "overconfidence",
+        "experience",
+        "theory-vs-practice",
+        "judgment",
+        "neutral",
+        "learning-bias"
+      ],
+      "synopsis": "Citing Taine, Le Bon contrasts sterile classroom/book instruction with the incremental, sensory-driven learning gained through direct daily contact with real conditions, arguing only the latter builds sound judgment, initiative, and character.",
+      "signals": [
+        "Reliance on memorized theory or textbook rules without hands-on exposure",
+        "Confidence in a domain that comes from certification rather than repeated real-world contact",
+        "Absence of the 'trifling perceptions of detail' that only come from being embedded in the actual environment",
+        "A gap between what a person can recite and what they can actually judge or act on"
+      ],
+      "psychology": "Ideas and sound judgment form only through repeated, involuntary sensory exposure to real conditions over time; skipping this in favor of abstract study produces people who can recite knowledge but lack the intuitive 'feel' needed to act well, leaving them prone to poor judgment when reality departs from the textbook.",
+      "keywords": {
+        "chart": [
+          "screen time vs theory",
+          "experience-based judgment",
+          "pattern recognition from repetition"
+        ],
+        "news_sentiment": [
+          "overreliance on credentials",
+          "theory vs practice debate",
+          "apprenticeship learning"
+        ]
+      },
+      "content": "\"Ideas, he says, are only formed in their natural and normal surroundings; the promotion of the growth is effected by the innumerable impressions appealing to the senses which a young man receives daily in the workshop, the mine, the law court, the study, the builder's yard, the hospital; at the sight of tools, materials, and operations; in the presence of customers, workers, and labour, of work well or ill done, costly or lucrative. In such a way are obtained those trifling perceptions of detail of the eyes, the ear, the hands, and even the sense of smell, which, picked up involuntarily, and silently elaborated, take shape within the learner, and suggest to him sooner or, later this or that new combination, simplification, economy, improvement, or invention. The young Frenchman is deprived, and precisely at the age when they are most fruitful, of all these precious contacts, of all these indispensable elements of assimilation. For seven or eight years on end he is shut up in a school, and is cut off from that direct personal experience which would give him a keen and exact notion of men and things and of the various ways of handling them.\""
+    },
+    {
+      "title": "Cramming for Exams Produces Illusory, Perishable Competence",
+      "concept": "Cram-and-Forget Illusion of Mastery",
+      "category": "behavioral-bias",
+      "tags": [
+        "overconfidence",
+        "illusion-of-skill",
+        "burnout",
+        "short-lived-knowledge",
+        "neutral"
+      ],
+      "synopsis": "Taine observes that most students who cram for a one-time exam are briefly 'living repertories' of knowledge that evaporates within a month, leaving mental vigor depleted and producing a used-up, static professional rather than a capable, growing one.",
+      "signals": [
+        "Peak demonstrated knowledge concentrated on a single high-stakes evaluation event",
+        "Rapid decay of retained knowledge shortly after the test/credentialing moment",
+        "A person settling into a narrow, repetitive function immediately after certification",
+        "Declining capacity for further growth once the credential is obtained"
+      ],
+      "psychology": "The pressure to appear maximally knowledgeable at one evaluative moment produces a temporary, brittle competence that is mistaken for real mastery; once the test pressure is gone, the knowledge is not retained or built upon, and the person's capacity for growth quietly stalls, an illusion of expertise mistaken for the real thing by both the individual and the system that certified them.",
+      "keywords": {
+        "chart": [
+          "peak-then-decay skill pattern",
+          "one-off performance vs sustained competence"
+        ],
+        "news_sentiment": [
+          "credential inflation",
+          "burnout after certification",
+          "exam-driven education critique"
+        ]
+      },
+      "content": "\" . . . At least nine out of ten have wasted their time and pains during several years of their life--telling, important, even decisive years. Among such are to be counted, first of all, the half or two-thirds of those who present themselves for examination--I refer to those who are rejected; and then among those who are successful, who obtain a degree, a certificate, a diploma, there is still a half or two-thirds--I refer to the overworked. Too much has been demanded of them by exacting that on a given day, on a chair or before a board, they should, for two hours in succession, and with respect to a group of sciences, be living repertories of all human knowledge. In point of fact they were that, or nearly so, for two hours on that particular day, but a month later they are so no longer. They could not go through the examination again. Their too numerous and too burdensome acquisitions slip incessantly from their mind, and are not replaced. Their mental vigour has declined, their fertile capacity for growth has dried up, the fully-developed man appears, and he is often a used-up man. Settled down, married, resigned to turning in a circle, and indefinitely in the same circle, he shuts himself up in his confined function, which he fulfils adequately, but nothing more. Such is the average yield: assuredly the receipts do not balance the expenditure. In England or America, where, as in France previous to 1789, the contrary proceeding is adopted, the outcome obtained is equal or superior.\""
+    }
+  ]
+}

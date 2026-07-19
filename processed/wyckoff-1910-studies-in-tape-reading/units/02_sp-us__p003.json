@@ -1,0 +1,186 @@
+{
+  "book": "wyckoff-1910-studies-in-tape-reading",
+  "chapter": "02_sp-us",
+  "passage": 3,
+  "units": [
+    {
+      "title": "Backtesting a Figure Chart System",
+      "concept": null,
+      "category": "general",
+      "tags": [
+        "backtesting",
+        "figure-chart",
+        "discipline",
+        "paper-trading",
+        "testing",
+        "neutral"
+      ],
+      "synopsis": "Wyckoff proposes a rigorous, blind test of any figure-chart trading system — fixed rules, hidden stock/period, and paper-traded orders revealed only progressively — and states he has never met anyone who made money trading a figure chart over an extended period.",
+      "signals": [
+        "Have someone else prepare the chart with the stock name and period concealed",
+        "Write a fixed set of rules to be followed with no deviation or guesswork",
+        "Cover the chart and slide the paper to the right gradually to simulate real time",
+        "Record every hypothetical order and execution as if actually trading",
+        "Judge the system by results over several months, not isolated trades"
+      ],
+      "psychology": "Traders overestimate a charting method's edge until forced to test it blindly and mechanically over an extended period, at which point the illusion of profitability tends to collapse.",
+      "keywords": {
+        "chart": [
+          "figure chart backtest",
+          "point and figure system test",
+          "mechanical trading rules"
+        ],
+        "news_sentiment": [
+          "chart trading skepticism",
+          "technical analysis profitability studies"
+        ]
+      },
+      "content": "Let anyone who thinks he can make\nmoney following a Figure Chart or\nany other kind of a chart have a friend\nprepare it, keeping secret the name of\nthe stock and the period covered. Then\nput down on paper a positive set of\nrules which are to be strictly adhered\nto, so that there can be no guesswork.\nEach situation will then call for a cer-\ntain play and no deviation is to be\nallowed. Cover up with a sheet of Make a\npaper all but the beginning of the Test\nchart, gradually sliding the paper to\nthe right as you progress. Record\neach order and execution just as if\nactually trading. Put Rollo Tape down\nas coppering every trade and when\ndone send him a check for what you\nhave lost.\n\nI have yet to meet the man who\nhas made money trading on a Figure\nChart over an extended period.\n\nAny kind of a chart will show some\nprofits at times, but the test is: How\nmuch money will it make during sev-\neral months' operations?"
+    },
+    {
+      "title": "Figure Chart Accumulation/Distribution and the Count Rule",
+      "concept": "Point and Figure Count",
+      "category": "price-action",
+      "tags": [
+        "accumulation",
+        "distribution",
+        "figure-chart",
+        "count-rule",
+        "point-and-figure",
+        "neutral"
+      ],
+      "synopsis": "The figure chart's chief value is signaling accumulation and distribution ranges ahead of an important move; some traders also count the unbroken run of same-level figures in a base to project how far the subsequent move will travel, though Wyckoff notes many exceptions.",
+      "signals": [
+        "A long horizontal line of repeated figures (e.g., 19s and 20s) at the bottom of a decline suggests accumulation",
+        "Counting the number of unbroken same-level figures to project the point-move (e.g., twelve 20s implying a twelve-point rise from 20)",
+        "Watch for the moment accumulation or distribution completes, since that is when marking up or down begins",
+        "A longer/wider base implies insiders intend a larger, more important move and need more time to build the position"
+      ],
+      "psychology": "Insiders require more time and volume to accumulate or distribute a position ahead of a larger move, so the width of the base is thought to reflect the scale of their intent — though the rule holds only some of the time.",
+      "keywords": {
+        "chart": [
+          "point and figure count rule",
+          "accumulation base width",
+          "distribution range",
+          "figure chart signal"
+        ],
+        "news_sentiment": [
+          "insider accumulation",
+          "smart money positioning"
+        ]
+      },
+      "content": "The Figure Chart can be used in\nother ways. Some people construct\nfigure charts showing each fractional\nchange instead of the full points. The\nidea may also be used in connection\nwith the Dow, Jones & Co. average\n\nr-131—\n\nTape Reading\n\nprices. But for the practical Tape\nReader the full figure chart first de-\nscribed is about the only one we can\nrecommend.\n\nIts value to the Tape Reader lies\nchiefly in its indications of accumula-\ntion and distribution. These frequent-\nly (not always) warn the operator in\nadvance of an important move and put\nhim on the watch for the moment when\neither process is completed and the\nmarking up or down begins.\n\nThe chart gives the direction of com-\ning moves ; the tape says \"when.\"\n\nSome people claim to be able to pre-\ndict how far such a movement will go\nby counting the number of full figures\nwhich form an unbroken line. In a\ncase where a stock shows a long hori-\nzontal line of 19s and 20s at the bot-\ntom of a decline, and a count of the 20s\nshows that there are twelve of them,\nthis is taken as an indication that there\nwill be a rise of twelve points from 20.\nFigure charts seem to bear this out in\nsome instances, but like the majority\nof chart indications, there are very\nMany ^ many exceptions to the rule. There\n\nExceptions appears some little foundation for the\n\nsupposition, however, as it is logical\nto suppose that the more important\nthe contemplated move, the more stock\nwill the insiders wish to buy and the\nlonger time will be required in which\nto accumulate it."
+    },
+    {
+      "title": "Single-Stock Charts vs. the Full Tape",
+      "concept": "Tape Reading vs Chart Reading",
+      "category": "price-action",
+      "tags": [
+        "tape-reading",
+        "chart-limitations",
+        "distribution",
+        "manipulation",
+        "reciprocal-influence",
+        "bearish",
+        "neutral"
+      ],
+      "synopsis": "A single stock's chart is distorted because every stock's movements affect every other, and a pivotal stock can be used as a lever or club to sway the whole market — luring chart-only traders long right before concealed distribution completes and the stock breaks; full tape reading avoids this by seeing the entire market at once.",
+      "signals": [
+        "A pivotal/leading stock's chart flashes a strong buying signal while it is actually being used to hold up or hammer the general list",
+        "Concealed distribution completing in a leverage stock shortly after an apparently bullish chart signal",
+        "A quick, sharp break following a chart-based long entry in a manipulated pivotal issue"
+      ],
+      "psychology": "Reliance on one stock's chart breeds false confidence because it ignores manipulation of a pivotal issue used to influence the whole market; the tape reader who watches everything reads the true trend more accurately than the chart player limited to one issue.",
+      "keywords": {
+        "chart": [
+          "pivotal stock manipulation",
+          "single stock chart distortion",
+          "concealed distribution breakdown"
+        ],
+        "news_sentiment": [
+          "market leadership stock manipulation",
+          "general list correlation to leader"
+        ]
+      },
+      "content": "The ordinary single line chart which\n\n—132—\n\nInfluences\n\nThe Use of Charts as Guides and Indicators\n\nis so widely used, is valuable chiefly\nas a compact history of a stock's move-\nments. If the stock which is charted\nwere the only one in the market, its\ngyrations would be less erratic and its\nchart, therefore, a more reliable indi-\ncator of its trend and destination. But\nwe must keep before us the incontro-\nvertible fact that the movements of\nevery stock are to a greater or lesser Reciprocal\nextent affected by those of every other\nstock. This in a large measure ac-\ncounts for the instability of stock\nmovements as recorded in single line\ncharts.\n\nThen, too, as shown in foregoing\nstudies in this series, one stock may\nbe the lever with which the whole mar-\nket is being held up, or the club with\nwhich the general list is being pound-\ned. A chart of the pivotal stock might\ngive a strong buying indication, where-\nupon the blind chart devotee would\ngo long to his ultimate regret; for\nwhen the concealed distribution was\ncompleted his stock would probably\nbreak quickly and badly.\n\nThis shows clearly the advantage of\nTape Reading over chart playing. The\nTape Reader sees everything that is\ngoing on; the chart player's vision is\nlimited to one issue. Both aim to get\nin right and go with the trend, but the\neye that comprehends the market as\na whole is the one which can read this\ntrend most accurately."
+    },
+    {
+      "title": "Composite and Volume Charts as Supplementary Trend Tools",
+      "concept": "Trend Definition (Higher Highs/Higher Lows)",
+      "category": "trend-framework",
+      "tags": [
+        "trend-definition",
+        "composite-chart",
+        "volume-chart",
+        "higher-highs",
+        "higher-lows",
+        "resistance",
+        "ex-dividend",
+        "neutral"
+      ],
+      "synopsis": "Describes building a composite chart of leading stocks' daily high/low averages as a mechanical trend supplement, defines uptrends and downtrends by consecutive higher or lower tops and bottoms, introduces volume-based charts for spotting accumulation/distribution and manipulative campaigns, and concludes that tape reading should still take precedence over any mechanical chart aid.",
+      "signals": [
+        "Average daily high/low of 8-10 leading stocks (railroads and industrials) plotted together as a composite trend guide",
+        "Uptrend = consecutive higher tops and higher bottoms (stairs going up); downtrend = repeated steps to lower levels",
+        "A series of tops or bottoms at the same level indicates resistance",
+        "Zig-zag price action on very small volume signals lifelessness; the same zig-zag on normal or abnormally large volume signals accumulation or distribution",
+        "A volume chart showing quantity absorbed at each price level, compared horizontally across levels",
+        "Adjust ex-dividend prices by shifting the scale so relative position is preserved, rather than treating the dividend as a straight price decline",
+        "Vertical volume bars with +/- marks for net daily advance or decline, used to detect the start or end of a manipulative campaign"
+      ],
+      "psychology": "Mechanical chart aids can supplement judgment but also distract attention from the tape itself; a trader who waits for the chart-confirmed broad-market trend avoids fighting it even when a single stock's own campaign looks well planned.",
+      "keywords": {
+        "chart": [
+          "composite average high low chart",
+          "higher highs higher lows trend",
+          "volume chart accumulation distribution",
+          "ex-dividend price adjustment",
+          "manipulative campaign volume chart"
+        ],
+        "news_sentiment": [
+          "broad market trend versus individual stock",
+          "dividend ex-date price adjustment"
+        ]
+      },
+      "content": "—133—\n\nTape Reading\n\nIf one wishes a mechanical trend in-\ndicator as a supplement and a guide\n. to his Tape Reading, he had best keep\na chart composed of the average daily\nhigh and low of eight or ten leading\nstocks. For convenience in figuring\nthis average it is well to take ten\nA Composite stocks, say Union, Reading, St. Paul,\nChart Pennsylvania, N. Y. Central and Erie\n\namong the railroads, and Amalgama-\nted, Smelters, Steel and Car Foundry\namong the industrials. First find the\naverage high and average low for the\nday and make a chart showing which\nwas touched first. This will be found\na more reliable guide than the Dow,\nJones averages, which only consider\n• the closing bid of each day, and which,\nas strongly illustrated in the May,\n1901, panic, frequently do not fairly\nrepresent the day's actual fluctuations.\n\nSuch a composite chart is of no val-\nue to the Tape Reader who scalps and\ncloses out everything daily. But it\nshould benefit those who read the tape\nfor the purpose of catching the im-\nportant five or ten point moves. Such\na trader will make no commitments not\nin accordance with the trend, as shown\nby this chart. His reason is that even\na well planned bull campaign in a\nstock will not usually be pushed to\ncompletion in the face of a down trend\nin the general market. Therefore he\nwaits until the trend conforms to his\nindication.\n\n—134—\n\nThe Use of Charts as Guides and Indicators\n\nIt seems hardly necessary to say that\nan up trend in any chart is indicated\nby consecutive higher tops and bot-\ntoms, like stairs going up, and the re-\nverse by repeated steps toward a low-\ner level. A series of tops or bottoms\nat the same level shows resistance. A\nprotracted zig-zag within a short radi-\nus accompanied by very small volume\nmeans lifelessness, but with normal or\nabnormally large volume, accumula-\ntion or distribution is more or less evi-\ndenced.\n\nThere is a style of chart which was The Volume\noriginated by \"The Analyst,\" it being Chart\nespecially adapted to the study of vol-\numes. The following rough sketch\nwill give an idea of it:\n\nVolume Chart\n\nWhen made to cover a day's move-\nments in a stock, this chart is particu-\nlarly valuable in showing the quantity\nof stock absorbed at various levels.\n\n— 135 —\n\nDividends\n\nTape Reading\n\nComparisons are readily made by add-\ning the quantities horizontally. Many\nother suggestions will be derived from\nthe study of this chart.\n\nAn important point in connection\nwith the making of charts is the treat-\nment of a stock which sells ex-divi-\ndend. Many people consider a divi-\ndend as equal to a corresponding de-\ncline in market price ; in fact, the most\nprominent publisher of charts follows\nthis method. We do not agree. In\nour opinion when a stock sells ex-divi-\ndend the scale should be changed so\nthat the stock will show the same rela-\ntive position as before the dividend.\nFor instance, if a stock is 138 before a\ndividend amounting to 2 per cent and\nsells at 136 ex-dividend, the 138 line\nbecomes the 136 line, etc.\n\nThere is another form of chart which\nis sometimes valuable in detecting the\nbeginning and end of a manipulative\ncampaign. It is based principally on\nvolumes and affords a ready indicator\nof any unusual activity in a stock. The\nscale is set at the side to represent the\nvolume and the vertical lines are\ndrawn to show the number of shares\nfor the day. A plus or minus sign at\nthe top of each vertical line may be used\nto indicate a net advance or decline for\nthe day. Some people add to this an ob-\nlique line to show the range for the day.\n\nThe proficient Tape Reader will\ndoubtless prefer to discard all me-\n\n—136—\n\nThe Use of Charts as Guides and Indicators\n\nchanical helps, because they interfere\nwith his sensing the trend. Besides,\nif he keeps the charts himself the very\n\nVolume\n\nZ5ooo\nzoooo\n\n15000\n\nChart Showing Daily Volume and Width of Swing\n\nact of running them distracts his at-\ntention from the tape on which his eye\nshould be constantly riveted. This\ncan of course be overcome by employ-\ning an assistant ; but taking everything\ninto consideration — the division of at-\ntention, the contradictions and the con-\nfusing situations which will frequently\nresult — we advise students to stand\nfree of mechanical helps so far as it is\npossible.\n\nOur correspondent in saying \"a\nchart is but a copy of the tape\" doubt-\nless refers to the chart of one stock.\nThe full tape cannot possibly be chart-\ned. The tape does tell the story, but\n\n— 137—\n\nStick to the\nTape\n\nTape Reading\n\ncharting one or two stocks is like re-\ncording the actions of one individual\nas exemplifying the actions of a very\nlarge family.\n\n—118—"
+    },
+    {
+      "title": "Absorption, Distribution, and Reversing Position With the Tape",
+      "concept": "Absorption and Distribution",
+      "category": "volume",
+      "tags": [
+        "absorption",
+        "distribution",
+        "supply-demand",
+        "watchfulness",
+        "short-covering",
+        "reversal",
+        "intraday",
+        "bearish"
+      ],
+      "synopsis": "Wyckoff uses an ink-and-blotter analogy to explain absorption (demand exceeding supply, driving prices up until saturated) and distribution (supply exceeding demand, driving liquidation), then illustrates with a real intraday tape example — Union Pacific, December 21, 1908 — how a Tape Reader must quickly reverse and reverse again as the trend shifts within a single day.",
+      "signals": [
+        "Large quantities absorbed at the offered and progressively higher prices, with prices leaping forward = strong absorption/demand",
+        "Market stalling and hanging at a price level once absorptive demand is satisfied",
+        "Increasing rate of liquidation (drops) as supply exceeds demand = distribution and a search for a lower level",
+        "Fresh selling in sufficient volume right after entering long, signaling weakness and a possible reversal to short",
+        "Short covering emerging alongside relative strength in related stocks (e.g., Southern Pacific), suggesting downside pressure is temporarily off"
+      ],
+      "psychology": "The Tape Reader must treat absorption and distribution as constantly shifting forces and be willing to switch position immediately when new evidence contradicts the prior read, rather than clinging to an initial view even after being caught wrong twice in one day.",
+      "keywords": {
+        "chart": [
+          "absorption distribution volume",
+          "union pacific december 1908 tape",
+          "short covering reversal",
+          "intraday trend reversal"
+        ],
+        "news_sentiment": [
+          "market absorption of supply",
+          "distribution phase liquidation",
+          "short covering rally"
+        ]
+      },
+      "content": "IX. Daily Trades vs. Long Pull\nOperations\n\nJUST now I took a small triangu-\nlar piece of blotting paper\nthree-eighths of an inch at its\nwidest, and stuck it on the end\nof a pin. I then threw a blot of ink on\na paper and put the blotter into contact.\nThe ink fairly jumped up into the blot-\nter, leaving the paper comparatively dry.\n\nThis is exactly how the market acts Absorption\non the tape when its absorptive pow-\ners are greater than the supply — large\nquantities are taken at the offered\nprices and at the higher levels. Prices\nleap forward. The demand seems in-\nsatiable.\n\nAfter two or three blots had thus\nbeen absorbed, the hotter would take no\nmore. It was thoroughly saturated. Its\ndemands were satisfied. Just in this\nway the market comes to a standstill at\nthe top of a rise and hangs there. Sup-\nply and demand are equalized at the new\nprice level.\n\nThen I filled my pen with ink, and\nlet the fluid run off the point and onto\nthe blotter. (This illustrated the dis-\ntribution of stocks in the market) Be*\n\n—139—\n\nTape Reading\n\nyond a certain point the blotter would\ntake no more. A drop formed and fell\nto the paper. (Supply exceeded de-\nmand.) The more I put on the blot-\nter the faster fell the drops. (Liqui-\ndation—market seeking a lower level.)\n\nThis is a simple way of fixing in our\nminds the principal opposing forces\nthat are constantly operating in the\nmarket — absorption and distribution,\ndemand and supply, support and pres-\nsure. The more adept a Tape Reader\nbecomes in weighing and measuring\nthese elements, the more successful he\nwill be.\n\nBut he must remember that even his\nmost accurate readings will often be\nnullified by events which are transpir-\ning every moment of the day. His\nstock may start upward with a rush —\napparently there is power enough to\ncarry it several points; but after advan-\ncing a couple of points it may run up\nagainst a larger quantity of stock than\ncan be obsorbed, or some unforeseen\nincident may change the whole corn-\nWatchfulness plexion of the market. The Tape Reader\nmust be quick to detect such changes,\nswitch his position and go with this new-\nly formed trend.\n\nTo show how an operator may be\ncaught twice on the wrong side in one\nday and still come out ahead, let us\nlook at the tape of December 21, 1908.\n\nUnion Pacific opened below the pre-\nvious night's close: 500 . 179 . 6000 .\n\n' L\" —140—\n\nDaily Trades vs. Long Pull Operations\n\n178^4 and for the first few moments\nlooked as though there was some in-\nside support. Supposing the Tape\nReader had\n\nbought 100 Union Pacific at 178%,\n\nhe would have soon noticed fresh sell-\ning orders in sufficient volume to pro-\nduce weakness. Upon this he would\nhave immediately\n\nsold 200 Union Pacific at 178J4,\n\nputting him short one hundred at the\nlatter price. The weakness increased\nand after a drive to 176^, two or three\nwarnings were given that the pressure\nwas temporarily off. A comparative-\nly strong undertone developed in\nSouthern Pacific as well as other\nstocks and short covering began in a Mistake\nUnion Pacific, which came 600 . 176^\n. 1000 . J4, then 177%. Assuming\nthat the operator considered this the\nturn, he would have\n\nbought 200 Union Pacific at 176%,\n\nwhich was the next quotation. This\nwould have put him long. Thereafter\nthe market showed more resiliency, but\nonly small lots appeared on the tape."
+    }
+  ]
+}

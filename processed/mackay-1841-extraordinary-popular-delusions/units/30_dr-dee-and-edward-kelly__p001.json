@@ -1,0 +1,182 @@
+{
+  "book": "mackay-1841-extraordinary-popular-delusions",
+  "chapter": "30_dr-dee-and-edward-kelly",
+  "passage": 1,
+  "units": [
+    {
+      "title": "Manufactured Scarcity to Hook a Wealthy Mark",
+      "concept": "Scarcity Principle (Confidence-Trick Grooming)",
+      "category": "psychology",
+      "tags": [
+        "greed",
+        "fomo",
+        "manufactured-scarcity",
+        "grooming",
+        "credulity",
+        "exclusivity",
+        "confidence-scheme"
+      ],
+      "synopsis": "Dee and Kelly identify Laski as wealthy, credulous, and quietly overextended, then deliberately withhold access to their mystical demonstrations to inflame his desire before finally admitting him — a scarcity tactic that raises perceived value.",
+      "signals": [
+        "target has visible wealth plus a hidden financial weakness",
+        "target already holds a prior belief the operator can exploit",
+        "deliberate delay or gatekeeping of access to build anticipation",
+        "staged 'proof' events (testimonials, apparitions, demonstrations) timed to whet appetite"
+      ],
+      "psychology": "Scarcity and delayed gratification amplify desire; a mark who already wants to believe is easiest to entangle, and withholding access converts curiosity into urgency.",
+      "keywords": {
+        "chart": [
+          "accumulation before breakout",
+          "low float squeeze",
+          "quiet basing before news"
+        ],
+        "news_sentiment": [
+          "insider tip",
+          "exclusive access",
+          "limited allocation",
+          "early investor hype",
+          "pre-launch buzz"
+        ]
+      },
+      "content": "On the appointed day Count Laski came, attended by a numerous retinue, and expressed such open and warm admiration of the wonderful attainments of his host, that Dee turned over in his own mind how he could bind irretrievably to his interests a man who seemed so well inclined to become his friend. Long acquaintance with Kelly had imbued him with all the roguery of that personage, and he resolved to make the Pole pay dearly for his dinner. He found out before many days that he possessed great estates in his own country, as well as great influence, but that an extravagant disposition had reduced him to temporary embarrassment. He also discovered that he was a firm believer in the philosopher's stone and the water of life. He was therefore just the man upon whom an adventurer might fasten himself. Kelly thought so too; and both of them set to work to weave a web, in the meshes of which they might firmly entangle the rich and credulous stranger. They went very cautiously about it; first throwing out obscure hints of the stone and the elixir, and finally of the spirits, by means of whom they could turn over the pages of the book of futurity, and read the awful secrets inscribed therein. Laski eagerly implored that he might be admitted to one of their mysterious interviews with Uriel and the angels; but they knew human nature too well to accede at once to the request. To the count's entreaties they only replied by hints of the difficulty or impropriety of summoning the spirits in the presence of a stranger, or of one who might perchance have no other motive than the gratification of a vain curiosity; but they only meant to whet the edge of his appetite by this delay, and would have been sorry indeed if the count had been discouraged. To shew how exclusively the thoughts both of Dee and Kelly were fixed upon their dupe at this time, it is only necessary to read the introduction to their first interview with the spirits, related in the volume of Dr. Casaubon. The entry made by Dee, under the date of the 25th of May, 1583, says, that when the spirit appeared to them, \"I [John Dee] and E. K. [Edward Kelly] sat together, conversing of that noble Polonian Albertus Laski, his great honour here with us obtained, and of his great liking among all sorts of the people.\" No doubt they were discussing how they might make the most of the \"noble Polonian,\" and concocting the fine story with which they afterwards excited his curiosity, and drew him firmly within their toils. \"Suddenly,\" says Dee, as they were thus employed, \"there seemed to come out of the oratory a spiritual creature, like a pretty girl of seven or nine years of age, attired on her head, with her hair rolled up before and hanging down behind, with a gown of silk, of changeable red and green, and with a train. She seemed to play up and down, and seemed to go in and out behind the books; and as she seemed to go between them, the books displaced themselves, and made way for her.\""
+    },
+    {
+      "title": "Tailored, Unfalsifiable Promises Secure Total Buy-In",
+      "concept": "Confirmation Bias / Unfalsifiable Promise",
+      "category": "behavioral-bias",
+      "tags": [
+        "confirmation-bias",
+        "unfalsifiable-claims",
+        "overcommitment",
+        "greed",
+        "narrative-driven",
+        "all-in"
+      ],
+      "synopsis": "Once Laski has witnessed the staged spirit-vision, Dee and Kelly deliver prophecies calibrated exactly to his personal ambitions (kingship, glory, immortality), securing his total commitment — he relocates his entire household to Poland to fund them.",
+      "signals": [
+        "promises calibrated precisely to the target's stated desires, not generic claims",
+        "claims structured so they cannot be tested or falsified in the near term",
+        "target restructures life or finances (relocation, liquidation) around the promise",
+        "target 'consents at once' with no further due diligence once the story fits"
+      ],
+      "psychology": "A story fitted precisely to a person's specific ambition converts curiosity into total commitment; people already inclined to believe seize on vivid confirmation of their own hopes.",
+      "keywords": {
+        "chart": [
+          "breakout on narrative confirmation",
+          "gap up on story-driven news",
+          "momentum chase into hype"
+        ],
+        "news_sentiment": [
+          "price target tailored to narrative",
+          "story stock",
+          "narrative-driven rally",
+          "analyst hype matching investor thesis"
+        ]
+      },
+      "content": "With such tales as these they lured on the Pole from day to day, and at last persuaded him to be a witness of their mysteries. Whether they played off any optical delusions upon him, or whether, by the force of a strong imagination, he deluded himself, does not appear, but certain it is that he became a complete tool in their hands, and consented to do whatever they wished him. Kelly, at these interviews, placed himself at a certain distance from the wondrous crystal, and gazed intently upon it, while Dee took his place in a corner, ready to set down the prophecies as they were uttered by the spirits. In this manner they prophesied to the Pole that he should become the fortunate possessor of the philosopher's stone; that he should live for centuries, and be chosen King of Poland, in which capacity he should gain many great victories over the Saracens, and make his name illustrious over all the earth. For this purpose it was necessary, however, that Laski should leave England, and take them with him, together with their wives and families; that he should treat them all sumptuously, and allow them to want for nothing. Laski at once consented; and very shortly afterwards they were all on the road to Poland."
+    },
+    {
+      "title": "Escalating Commitment Through Repeated Failure, Then Flight",
+      "concept": "Sunk Cost Fallacy / Escalation of Commitment",
+      "category": "risk",
+      "tags": [
+        "sunk-cost",
+        "escalation-of-commitment",
+        "capital-destruction",
+        "denial",
+        "capitulation",
+        "ruin"
+      ],
+      "synopsis": "Despite the transmutation experiment failing every single time, Laski keeps funding ever-larger attempts until forced to sell mortgaged estates, capitulating only when ruin is imminent — after which the schemers move on to a new patron before being expelled from that court too.",
+      "signals": [
+        "repeated failure answered by 'recommence on a grander scale' instead of stopping",
+        "continued funding driven by an imagined future payoff, not evidence",
+        "capitulation/awakening arrives only at the brink of total loss",
+        "operators relocate to a new sponsor or venue as soon as one source dries up or turns hostile"
+      ],
+      "psychology": "Sunk cost fallacy and hope of an imagined windfall keep a victim pouring in more capital after each failure instead of cutting losses; recognition of the fraud comes only at the point of near-total ruin.",
+      "keywords": {
+        "chart": [
+          "averaging down into a downtrend",
+          "doubling down on a losing position",
+          "capitulation low",
+          "failure to cut losses"
+        ],
+        "news_sentiment": [
+          "company keeps missing guidance but investors add more",
+          "turnaround narrative repeated after each miss",
+          "promoter expelled and relocates to new venture"
+        ]
+      },
+      "content": "It took them upwards of four months to reach the count's estates in the neighbourhood of Cracow. In the mean time, they led a pleasant life, and spent money with an unsparing hand. When once established in the count's palace, they commenced the great hermetic operation of transmuting iron into gold. Laski provided them with all necessary materials, and aided them himself with his knowledge of alchymy; but, somehow or other, the experiment always failed at the very moment it ought to have succeeded, and they were obliged to recommence operations on a grander scale. But the hopes of Laski were not easily extinguished. Already, in idea, the possessor of countless millions, he was not to be cast down for fear of present expenses. He thus continued from day to day, and from month to month, till he was at last obliged to sell a portion of his deeply-mortgaged estates to find aliment for the hungry crucibles of Dee and Kelly, and the no less hungry stomachs of their wives and families. It was not till ruin stared him in the face that he awoke from his dream of infatuation, too happy, even then, to find that he had escaped utter beggary. Thus restored to his senses, his first thought was how to rid himself of his expensive visitors. Not wishing to quarrel with them, he proposed that they should proceed to Prague, well furnished with letters of recommendation to the Emperor Rudolph. Our alchymists too plainly saw that nothing more was to be made of the almost destitute Count Laski. Without hesitation, therefore, they accepted the proposal, and set out forthwith to the imperial residence. They had no difficulty, on their arrival at Prague, in obtaining an audience of the emperor. They found him willing enough to believe that such a thing as the philosopher's stone existed, and flattered themselves that they had made a favourable impression upon him; but, from some cause or other--perhaps the look of low cunning and quackery upon the face of Kelly--the emperor conceived no very high opinion of their abilities. He allowed them, however, to remain for some months at Prague, feeding themselves upon the hope that he would employ them; but the more he saw of them, the less he liked them; and, when the pope's nuncio represented to him that he ought not to countenance such heretic magicians, he gave orders that they should quit his dominions within four-and-twenty hours. It was fortunate for them that so little time was given them; for, had they remained six hours longer, the nuncio had received orders to procure a perpetual dungeon or the stake for them."
+    },
+    {
+      "title": "Concealing Insolvency to Preserve the Illusion of Success",
+      "concept": null,
+      "category": "psychology",
+      "tags": [
+        "impression-management",
+        "denial",
+        "false-front",
+        "credibility",
+        "distribution",
+        "bearish"
+      ],
+      "synopsis": "Reduced to near-starvation after exhausting Laski's funds, Dee and Kelly hide their poverty from the world because admitting it would instantly destroy the credibility of their claim to possess the philosopher's stone.",
+      "signals": [
+        "operators concealing financial distress to protect a claimed track record",
+        "outward appearance of success maintained while actually insolvent",
+        "small side income used to survive quietly until the next big target appears"
+      ],
+      "psychology": "A claimed edge or secret loses all credibility the instant the claimant is seen needing money; preserving the illusion of success is treated as more important than solvency itself.",
+      "keywords": {
+        "chart": [
+          "fund reports gains despite redemption halts",
+          "opaque NAV reporting"
+        ],
+        "news_sentiment": [
+          "fund manager denies liquidity problems",
+          "lifestyle signaling despite losses",
+          "hidden insolvency",
+          "track record concealment"
+        ]
+      },
+      "content": "Not knowing well whither to direct their steps, they resolved to return to Cracow, where they had still a few friends; but, by this time, the funds they had drawn from Laski were almost exhausted, and they were many days obliged to go dinnerless and supperless. They had great difficulty to keep their poverty a secret from the world; but they managed to bear privation without murmuring, from a conviction that if the fact were known, it would militate very much against their pretensions. Nobody would believe that they were possessors of the philosopher's stone, if it were once suspected that they did not know how to procure bread for their subsistence. They still gained a little by casting nativities, and kept starvation at arm's length, till a new dupe, rich enough for their purposes, dropped into their toils, in the shape of a royal personage."
+    },
+    {
+      "title": "Serial Affinity Fraud: Moving From Dupe to Tailored Dupe",
+      "concept": "Affinity Fraud",
+      "category": "behavioral-bias",
+      "tags": [
+        "affinity-fraud",
+        "serial-fraud",
+        "tailored-pitch",
+        "credulity",
+        "greed",
+        "repeat-pattern"
+      ],
+      "synopsis": "After exhausting one victim, Dee and Kelly move on to King Stephen and then Count Rosenberg, each time customizing the same underlying false promise to that individual's personal ambition — power for one, immortality for another — showing a repeatable fraud pattern targeting new marks serially.",
+      "signals": [
+        "operators pivot to a new, wealthier target as soon as the prior one is exhausted or wary",
+        "the false product stays the same but the pitch is customized to each victim's specific desire",
+        "the pattern repeats across multiple victims over years, sustained by small interim income between marks",
+        "predictions grow more extreme (500 years of life) as trust with the current mark deepens"
+      ],
+      "psychology": "A fraud need not change its substance to keep working — reframing the same false promise around each new victim's personal ambition exploits ego and desire, letting wealthy, credulous individuals be targeted serially rather than once.",
+      "keywords": {
+        "chart": [
+          "same promoter repeats pattern across new tickers",
+          "recurring pump-and-dump signature"
+        ],
+        "news_sentiment": [
+          "same fraudster different investors",
+          "affinity fraud",
+          "serial scam pattern",
+          "promoter targets new investor group",
+          "tailored investment pitch"
+        ]
+      },
+      "content": "Having procured an introduction to Stephen king of Poland, they predicted to him that the Emperor Rudolph would shortly be assassinated, and that the Germans would look to Poland for his successor. As this prediction was not precise enough to satisfy the king, they tried their crystal again, and a spirit appeared who told them that the new sovereign of Germany would be Stephen of Poland. Stephen was credulous enough to believe them, and was once present when Kelly held his mystic conversations with the shadows of his crystal. He also appears to have furnished them with money to carry on their experiments in alchymy; but he grew tired, at last, of their broken promises and their constant drains upon his pocket, and was on the point of discarding them with disgrace, when they met with another dupe, to whom they eagerly transferred their services. This was Count Rosenberg, a nobleman of large estates at Trebona in Bohemia. So comfortable did they find themselves in the palace of this munificent patron, that they remained nearly four years with him, faring sumptuously, and having an almost unlimited command of his money. The count was more ambitious than avaricious: he had wealth enough, and did not care for the philosopher's stone on account of the gold, but of the length of days it would bring him. They had their predictions, accordingly, all ready framed to suit his character. They prophesied that he should be chosen king of Poland; and promised, moreover, that he should live for five hundred years to enjoy his dignity, provided always that he found them sufficient money to carry on their experiments."
+    }
+  ]
+}

@@ -1,0 +1,177 @@
+{
+  "book": "lefevre-1923-reminiscences-of-a-stock-operator",
+  "chapter": "02_er-three",
+  "passage": 0,
+  "units": [
+    {
+      "title": "Only One Side to the Market: The Right Side",
+      "concept": "The Right Side of the Market",
+      "category": "psychology",
+      "tags": [
+        "neutral",
+        "conviction",
+        "bull-bias",
+        "bear-bias",
+        "market-philosophy",
+        "risk"
+      ],
+      "synopsis": "Lefèvre argues the market has no bull or bear side, only the 'right side,' and contrasts imaginary paper trading with the real test of conviction when actual money (and real consequences) are on the line.",
+      "signals": [
+        "trader identifies as permanently 'bullish' or 'bearish' rather than following price",
+        "paper-trading or hypothetical results inflate confidence untested by real risk",
+        "conviction that only holds when nothing is actually at stake"
+      ],
+      "psychology": "Ego attachment to being right about direction (bull or bear) rather than being right about the market itself; false confidence from consequence-free 'ghost' trading versus the fear and discipline required when real capital is exposed.",
+      "keywords": {
+        "chart": [
+          "trend direction neutral",
+          "market bias",
+          "no directional bias price action"
+        ],
+        "news_sentiment": [
+          "bull vs bear debate",
+          "market direction sentiment",
+          "trader overconfidence"
+        ]
+      },
+      "content": "I t takes a man a long time to learn all the lessons of all\nhis mistakes. They say there are two sides to\neverything. But there is only one side to the stock\nmarket; and it is not the bull side or the bear side, but\nthe right side. It took me longer to get that general\nprinciple fixed firmly in my mind than it did most of the\nmore technical phases of the game of stock speculation.\n\nI have heard of people who amuse themselves\nconducting imaginary operations in the stock market to\nprove with imaginary dollars how right they are.\nSometimes these ghost gamblers make millions. It is very\neasy to be a plunger that way. It is like the old story of the\nman who was going to fight a duel the next day.\n\nHis second asked him, \"Are you a good shot?\"\n\n\"Well,\" said the duelist, \"I can snap the stem of a\nwineglass at twenty paces,\" and he looked modest.\n\n\"That's all very well,\" said the unimpressed second. \"But\ncan you snap the stem of the wineglass while the\nwineglass is pointing a loaded pistol straight at your\nheart?\""
+    },
+    {
+      "title": "Backing Opinions With Money; Cutting Losses Without Breeding Indecision",
+      "concept": "Loss Limiting Without Indecision",
+      "category": "risk",
+      "tags": [
+        "stop-loss",
+        "conviction",
+        "capital-preservation",
+        "self-belief",
+        "drawdown",
+        "discipline"
+      ],
+      "synopsis": "A trader must commit real money to opinions and only advance a position when sure, while still cutting losses promptly when wrong — without letting that discipline turn into paralysis or hesitation.",
+      "signals": [
+        "position only added to / advanced when confident retreat won't be needed",
+        "losses cut decisively when the trade is wrong, not held out of hope",
+        "repeated total wipeouts followed by recovery of capital and confidence"
+      ],
+      "psychology": "Fear of loss can breed indecision, but disciplined stop-loss behavior combined with unwavering self-belief allows a trader to survive being flat broke multiple times and keep trying again.",
+      "keywords": {
+        "chart": [
+          "stop loss placement",
+          "drawdown recovery"
+        ],
+        "news_sentiment": [
+          "risk management discipline",
+          "trader resilience after losses"
+        ]
+      },
+      "content": "With me I must back my opinions with my money. My\nlosses have taught me that I must not begin to advance\n\nuntil I am sure I shall not have to retreat. But if I cannot\nadvance I do not move at all. I do not mean by this that a\nman should not limit his losses when he is wrong. He\nshould. But that should not breed indecision. All my life I\nhave made mistakes, but in losing money I have gained\nexperience and accumulated a lot of valuable don'ts. I\nhave been flat broke several times, but my loss has never\nbeen a total loss. Otherwise, I wouldn't be here now. I\nalways knew I would have another chance and that I\nwould not make the same mistake a second time. I\nbelieved in myself."
+    },
+    {
+      "title": "Distrust of Tips: Relying Only on Your Own Judgment",
+      "concept": "Tip Dependence Bias",
+      "category": "behavioral-bias",
+      "tags": [
+        "tips",
+        "herd-mentality",
+        "self-reliance",
+        "dependency",
+        "neutral",
+        "judgment"
+      ],
+      "synopsis": "Lefèvre rejects trading on other people's tips because it makes the trader dependent on someone else's presence and judgment for both entry and exit, arguing only one's own analysis can reliably produce big money.",
+      "signals": [
+        "entering or exiting a position based on someone else's recommendation rather than own analysis",
+        "no independent plan for when to sell/close a tipped position",
+        "reliance on a single external source (broker, friend, 'Smith') for trade timing"
+      ],
+      "psychology": "Outsourcing decision-making to a tipster creates a dependency that leaves the trader stranded when the source is unavailable; genuine conviction and skill require years of self-directed practice, not borrowed opinions.",
+      "keywords": {
+        "chart": [
+          "stock tips",
+          "insider tip driven stocks"
+        ],
+        "news_sentiment": [
+          "hot stock tips",
+          "analyst recommendations",
+          "rumor driven trading"
+        ]
+      },
+      "content": "A man must believe in himself and his judgment if he\nexpects to make a living at this game. That is why I don't\nbelieve in tips. If I buy stocks on Smith's tip I must sell\nthose same stocks on Smith's tip. I am depending on him.\nSuppose Smith is away on a holiday when the selling time\ncomes around? No, sir, nobody can make big money on\nwhat someone else tells him to do. I know from\nexperience that nobody can give me a tip or a series of\ntips that will make more money for me than my own\njudgment. It took me five years to learn to play the game\nintelligently enough to make big money when I was right."
+    },
+    {
+      "title": "Bucket-Shop Tape Reading Fails Without General Principles",
+      "concept": "Tape Reading Without a Broader Framework",
+      "category": "price-action",
+      "tags": [
+        "tape-reading",
+        "overtrading",
+        "execution",
+        "bucket-shop",
+        "intraday",
+        "losses"
+      ],
+      "synopsis": "Moving from bucket shops to a real Stock Exchange house, Lefèvre traded the same way — betting on small tape fluctuations — and lost nearly half his stake on his first day because he ignored execution realities and general market principles.",
+      "signals": [
+        "rapid in-and-out trading purely on tape fluctuations (1,100 shares in two hours)",
+        "some individual trades profitable but net result a large loss from overtrading",
+        "no adjustment for real order execution/slippage versus a bucket shop",
+        "sticking to reading the tape while ignoring broader general principles of the game"
+      ],
+      "psychology": "Overconfidence from bucket-shop success ('beating the shop' rather than the real market) blinded the trader to the fact that a skill honed in one environment (pure bet-on-fluctuation gambling) doesn't transfer to real market speculation without understanding execution and general principles.",
+      "keywords": {
+        "chart": [
+          "tape reading",
+          "scalping small moves",
+          "intraday overtrading pattern"
+        ],
+        "news_sentiment": [
+          "1901 Wall Street trading activity",
+          "brokerage house trading volume"
+        ]
+      },
+      "content": "I didn't have as many interesting experiences as you\nmight imagine. I mean, the process of learning how to\nspeculate does not seem very dramatic at this distance. I\nwent broke several times, and that is never pleasant, but\nthe way I lost money is the way everybody loses money\nwho loses money in Wall Street. Speculation is a hard and\ntrying business, and a speculator must be on the job all\nthe time or he'll soon have no job to be on.\n\nMy task, as I should have known after my early reverses at\nFullerton's, was very simple: To look at speculation from\nanother angle. But I didn't know that there was much\nmore to the game than I could possibly learn in the\nbucket shops. There I thought I was beating the game\nwhen in reality I was only beating the shop. At the same\ntime the tape-reading ability that trading in bucket-shops\ndeveloped in me and the training of my memory have\nbeen extremely valuable. Both of these things came easy\nto me. I owe my early success as a trader to them and not\nto my brains or knowledge, because my mind was\nuntrained and my ignorance was colossal. The game\ntaught me the game. And it didn't spare the rod while\nteaching.\n\nI remember my very first day in New York. I told you how\nthe bucket shops, by refusing to take my business, drove\nme to seek a reputable commission house. One of the\nboys in the office where I got my first job was working for\nHarding Brothers, members of the New York Stock\nExchange. I arrived in this city in the morning, and before\none o'clock that same day I had opened an account with\nthe firm and was ready to trade.\n\nI didn't explain to you how natural it was for me to trade\nthere exactly as I had done in the bucket shops, where all\nI did was to bet on fluctuations and catch small but sure\nchanges in prices. Nobody offered to point out the\nessential differences or set me right. If somebody had\ntold me my method would not work I nevertheless would\nhave tried it out to make sure for myself, for when I am\nwrong only one thing convinces me of it, and that is, to\n\nlose money. And I am only right when I make money. That\nis speculating.\n\nThey were having some pretty lively times those days and\nthe market was very active. That always cheers up a\nfellow. I felt at home right away. There was the old familiar\nquotation board in front of me, talking a language that I\nhad learned before I was fifteen years old. There was a\nboy doing exactly the same thing I used to do in the first\noffice I ever worked in. There were the customers—same\nold bunch—looking at the board or standing by the ticket\ncalling out the prices and talking about the market. The\nmachinery was to all appearances the same machinery\nthat I was used to. The atmosphere was the atmosphere I\nhad breathed since I had made my first stock-market\nmoney—$3.12 in Burlington. The same kind of ticker and\nthe same kind of traders, therefore the same kind of\ngame. And remember, I was only twenty-two. I suppose I\nthought I knew the game from A to Z. Why shouldn't I?\n\nI watched the board and saw something that looked\ngood to me. It was behaving right. I bought a hundred at\n84. I got out at 85 in less than a half hour. Then I saw\nsomething else I liked, and I did the same thing; took\nthree-quarters of a point net within a very short time. I\nbegan well, didn't I?\n\nNow mark this: On that, my first day as a customer of a\nreputable Stock Exchange house, and only two hours of it\nat that, I traded in eleven hundred shares of stock,\njumping in and out. And the net result of the day's\noperations was that I lost exactly eleven hundred dollars.\nThat is to say, on my first attempt, nearly one-half of my\n\nstake went up the flue. And remember, some of the\ntrades showed me a profit. But I quit eleven hundred\ndollars minus for the day.\n\nIt didn't worry me, because I couldn't see where there\nwas anything wrong with me. My moves, also, were right\nenough, and if I had been trading in the old\nCosmopolitan shop I'd have broken better than even.\n\nThat the machine wasn't as it ought to be, my eleven\nhundred vanished dollars plainly told me. But as long as\nthe machinist was all right there was no need to stew.\nIgnorance at twenty-two isn't a structural defect.\n\nAfter a few days I said to myself, \"I can't trade this way\nhere. The ticker doesn't help as it should!\" But I let it go at\nthat without getting down to bed rock. I kept it up, having\ngood days and bad days, until I was cleaned out. I went\nto old Fullerton and got him to stake me to five hundred\ndollars. And I came back from St. Louis, as I told you, with\nmoney I took out of the bucket shops there—a game I\ncould always beat.\n\nI played more carefully and did better for a while. As soon\nas I was in easy circumstances I began to live pretty well.\n\nI made friends and had a good time. I was not quite\ntwenty-three, remember; all alone in New York with easy\nmoney in my pockets and the belief in my heart that I was\nbeginning to understand the new machine.\n\nI was making allowances for the actual execution of my\norders on the floor of the Exchange, and moving more\ncautiously. But I was still sticking to the tape—that is, I\n\nwas still ignoring general principles; and as long as I did\nthat I could not spot the exact trouble with my game."
+    },
+    {
+      "title": "The 1901 Boom and the Northern Pacific Corner Setup",
+      "concept": "Northern Pacific Corner of 1901",
+      "category": "reversal",
+      "tags": [
+        "mania",
+        "greed",
+        "corner",
+        "short-squeeze",
+        "capitulation",
+        "bearish",
+        "distribution",
+        "1901-boom"
+      ],
+      "synopsis": "During the speculative mania of the 1901 boom, Lefèvre stayed bearish overall but held Northern Pacific long on tape-reading grounds; the Harriman-Morgan battle for control of Northern Pacific set up a historic corner, and he anticipated an initial sharp break followed by a quick recovery and bargain buying.",
+      "signals": [
+        "public buying 'Any Old Thing' indiscriminately during a mania (record share-volume days)",
+        "large rival groups (Harriman vs. Morgan/Hill) both accumulating the same stock, absorbing the float",
+        "a stock (Northern Pacific) behaving stronger than the broader tape while other names looked bought to a standstill",
+        "sudden large buy orders from a syndicate broker signaling a control battle / impending corner",
+        "expectation of a sharp break in the general market followed by a fast recovery and bargain-hunting opportunity"
+      ],
+      "psychology": "Crowd euphoria and greed during a boom overrides caution ('everybody except themselves was making money'); the trader stays contrarian/bearish against the mania while recognizing a specific stock's abnormal strength signals informed accumulation, then positions for the fear-driven washout and rebound that follow a cornering battle between giants.",
+      "keywords": {
+        "chart": [
+          "short squeeze",
+          "stock corner",
+          "record volume day",
+          "V-shaped recovery",
+          "relative strength during broad decline"
+        ],
+        "news_sentiment": [
+          "1901 stock market boom",
+          "Northern Pacific corner",
+          "Harriman Morgan battle",
+          "speculative mania Wall Street",
+          "market panic and recovery"
+        ]
+      },
+      "content": "We ran into the big boom of 1901 and I made a great deal\nof money—that is, for a boy. You remember those times?\nThe prosperity of the country was unprecedented. We\nnot only ran into an era of industrial consolidations and\ncombinations of capital that beat anything we had had\nup to that time, but the public went stock mad. In\nprevious flush times, I have heard. Wall Street used to\nbrag of two-hundred-and-fifty-thousand-share days,\nwhen securities of a par value of twenty-five million\ndollars changed hands. But in 1901 we had a three-\nmillion-share day. Everybody was making money. The\nsteel crowd came to town, a horde of millionaires with no\nmore regard for money than drunken sailors. The only\ngame that satisfied them was the stock market. We had\nsome of the biggest high rollers the Street ever saw: John\nW. Gates, of 'Bet-you-a-million' fame, and his friends, like\nJohn A. Drake, Loyal Smith, and the rest; the Reid-Leeds-\nMoore crowd, who sold part of their steel holdings and\nwith the proceeds bought in the open market the actual\nmajority of the stock of the great Rock Island system; and\nSchwab and Frick and Phipps and the Pittsburg coterie;\nto say nothing of scores of men who were lost in the\nshuffle but would have been called great plungers at any\nother time. A fellow could buy and sell all the stock there\nwas. Keene made a market for the U.S. Steel shares. A\nbroker sold one hundred thousand shares in a few\nminutes. A wonderful time! And there were some\nwonderful winnings. And no taxes to pay on stock sales!\nAnd no day of reckoning in sight.\n\nOf course, after a while, I heard a lot of calamity howling\nand the old stagers said everybody—except themselves—\nhad gone crazy. But everybody except themselves was\nmaking money. I knew, of course, there must be a limit to\nthe advances and an end to the crazy buying of A.O.T.—\nAny Old Thing—and I got bearish. But every time I sold I\nlost money, and if it hadn't been that I ran darn quick I'd\nhave lost a heap more. I looked for a break, but I was\nplaying safe—making money when I bought and chipping\nit out when I sold short—so that I wasn't profiting by the\nboom as much as you'd think when you consider how\nheavily I used to trade, even as a boy.\n\nThere was one stock that I wasn't short of, and that was\nNorthern Pacific. My tape reading came in handy. I\nthought most stocks had been bought to a standstill, but\nLittle Nipper behaved as if it were going still higher. We\nknow now that both the common and the preferred were\nbeing steadily absorbed by the Kuhn-Loeb-Harriman\ncombination. Well, I was long a thousand shares of\nNorthern Pacific common, and held it against the advice\nof everybody in the office. When it got to about 110 I had\nthirty points profit, and I grabbed it. It made my balance\nat my brokers' nearly fifty thousand dollars, the greatest\namount of money I had been able to accumulate up to\nthat time. It wasn't so bad for a chap who had lost every\ncent trading in that selfsame office a few months before.\n\nIf you remember, the Harriman crowd notified Morgan\nand Hill of their intention to be represented in the\nBurlington-Great Northern-Northern Pacific combination,\nand then the Morgan people at first instructed Keene to\nbuy fifty thousand shares of N.P. to keep the control in\n\ntheir possession. I have heard that Keene told Robert\nBacon to make the order one hundred and fifty thousand\nshares and the bankers did. At all events, Keene sent one\nof his brokers, Eddie Norton, into the N.P. crowd and he\nbought one hundred thousand shares of the stock. This\nwas followed by another order, I think, of fifty thousand\nshares additional, and the famous corner followed. After\nthe market closed on May 8,1901, the whole world knew\nthat a battle of financial giants was on. No two such\ncombinations of capital had ever opposed each other in\nthis country. Harriman against Morgan; an irresistible\nforce meeting an immovable object.\n\nThere I was on the morning of May ninth with nearly fifty\nthousand dollars in cash and no stocks. As I told you, I\nhad been very bearish for some days, and here was my\nchance at last. I knew what would happen—an awful\nbreak and then some wonderful bargains. There would be\na quick recovery and big profits—for those who had\npicked up the bargains. It didn't take Sherlock Holmes to\nfigure this out. We were going to have an opportunity to\ncatch them coming and going, not only for big money\nbut for sure money."
+    }
+  ]
+}

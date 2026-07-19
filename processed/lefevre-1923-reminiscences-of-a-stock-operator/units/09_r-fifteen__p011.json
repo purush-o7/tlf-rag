@@ -1,0 +1,197 @@
+{
+  "book": "lefevre-1923-reminiscences-of-a-stock-operator",
+  "chapter": "09_r-fifteen",
+  "passage": 11,
+  "units": [
+    {
+      "title": "The Dormant, Unownable Stock",
+      "concept": "Illiquid Stock Trap (No Buyers, No Sellers)",
+      "category": "psychology",
+      "tags": [
+        "neutral",
+        "illiquid",
+        "no-volume",
+        "stagnation",
+        "long-term",
+        "equity",
+        "distribution"
+      ],
+      "synopsis": "A fundamentally sound but thinly distributed stock (Imperial Steel) goes nowhere for years because insiders' control of supply deters short sellers while lack of speculative appeal deters buyers, trapping any holder in a dead position.",
+      "signals": [
+        "stock listed with only a minority of shares in public hands (majority held by insiders/syndicate)",
+        "price neither rises nor falls for extended periods despite favorable earnings reports",
+        "no significant trading activity after listing",
+        "good news from insiders fails to produce any price reaction"
+      ],
+      "psychology": "Sellers avoid shorting because an insider-controlled float can be squeezed at will; buyers avoid it because there's no speculative excitement or price momentum, leaving the stock in a psychological no-man's-land that quietly punishes anyone who holds it.",
+      "keywords": {
+        "chart": [
+          "flat price action",
+          "low volume consolidation",
+          "tight range no breakout",
+          "dead stock",
+          "thin float"
+        ],
+        "news_sentiment": [
+          "closely held stock",
+          "low float",
+          "insider control",
+          "no market interest",
+          "underwriting syndicate"
+        ]
+      },
+      "content": "I am well aware that all these generalities do not sound\nespecially impressive. Generalities seldom do. Possibly\nI may succeed better if I give a concrete example. I'll\ntell you how I marked up the price of a stock 30 points,\nand in so doing accumulated only seven thousand shares\nand developed a market that would absorb almost any\namount of stock.\n\nIt was Imperial Steel. The stock had been brought out by\nreputable people and it had been fairly well tipped as a\nproperty of value. About 30 per cent of the capital stock\nwas placed with the general public through various Wall\nStreet houses, but there had been no significant activity\nin the shares after they were listed. From time to time\nsomebody would ask about it and one or another insider\n—members of the original underwriting syndicate—would\nsay that the company's earnings were better than\nexpected and the prospects more than encouraging. This\nwas true enough and very good as far as it went, but not\nexactly thrilling. The speculative appeal was absent, and\nfrom the investor's point of view the price stability and\ndividend permanency of the stock were not yet\ndemonstrated. It was a stock that never behaved\nsensationally. It was so gentlemanly that no corroborative\nrise ever followed the insiders' eminently truthful reports.\nOn the other hand, neither did the price decline.\n\nImperial Steel remained unhonored and unsung and\nuntipped, content to be one of those stocks that don't go\ndown because nobody sells and that nobody sells\nbecause nobody likes to go short of a stock that is not\nwell distributed; the seller is too much at the mercy of\nthe loaded-up inside clique. Similarly, there is no\ninducement to buy such a stock. To the investor Imperial\nSteel therefore remained a speculation. To the speculator\nit was a dead one—the kind that makes an investor of you\nagainst your will by the simple expedient of falling into a\ntrance the moment you go long of it. The chap who is\ncompelled to lug a corpse a year or two always loses\nmore than the original cost of the deceased; he is sure to\nfind himself tied up with it when some really good things\ncome his way."
+    },
+    {
+      "title": "Structuring the Manipulation Deal: Contingent Fee and Trust Agreement",
+      "concept": "Contingent-Fee Manipulation with Trust-Locked Insider Stock",
+      "category": "risk",
+      "tags": [
+        "neutral",
+        "risk-management",
+        "insider-syndicate",
+        "calls",
+        "options",
+        "due-diligence",
+        "equity"
+      ],
+      "synopsis": "Before agreeing to mark up Imperial Steel, the operator independently verified the company's value, took payment purely as calls contingent on a successful advance, and had the insiders lock their 70% stake in a trust agreement so he wouldn't become a dumping ground for their shares.",
+      "signals": [
+        "independent fact-finding on a company's fundamentals before committing to a campaign",
+        "compensation structured as options/calls tied to price appreciation rather than flat cash",
+        "majority insider holdings placed under a binding trust/lock-up agreement before the campaign begins",
+        "acceptance that some minority float remains an unavoidable, but statistically small, risk"
+      ],
+      "psychology": "A manipulator (or any operator taking a large position) protects against being used as an exit liquidity source by insiders; aligning fee to outcome only works profitably if downside from uncontrolled selling is fenced off in advance.",
+      "keywords": {
+        "chart": [
+          "accumulation base before markup",
+          "call option strike ladder",
+          "lock-up expiry"
+        ],
+        "news_sentiment": [
+          "insider lock-up agreement",
+          "call options compensation",
+          "underwriting syndicate deal",
+          "bull pool manipulation"
+        ]
+      },
+      "content": "One day the foremost member of the Imperial Steel\nsyndicate, acting for himself and associates, came to see\nme. They wished to create a market for the stock, of\nwhich they controlled the undistributed 70 per cent. They\nwanted me to dispose of their holdings at better prices\nthan they thought they would obtain if they tried to sell in\nthe open market. They wanted to know on what terms I\nwould undertake the job.\n\nI told him that I would let him know in a few days. Then I\nlooked into the property. I had experts go over the\nvarious departments of the company—industrial,\ncommercial and financial. They made reports to me\nwhich were unbiased. I wasn't looking for the good or the\nbad points, but for the facts, such as they were.\n\nThe reports showed that it was a valuable property. The\nprospects justified purchases of the stock at the\nprevailing market price—if the investor were willing to\nwait a little. Under the circumstances an advance in the\nprice would in reality be the commonest and most\nlegitimate of all market movements—to wit, the process\nof discounting the future. There was therefore no reason\nthat I could see why I should not conscientiously and\nconfidently undertake the bull manipulation of Imperial\nSteel.\n\nI let my man know my mind and he called at my office to\ntalk the deal over in detail. I told him what my terms\nwere. For my services I asked no cash, but calls on one\nhundred thousand shares of the Imperial Steel stock. The\nprice of the calls ran up from 70 to 100. That may seem\nlike a big fee to some. But they should consider that the\ninsiders were certain they themselves could not sell one\nhundred thousand shares, or even fifty thousand shares,\nat 70. There was no market for the stock. All the talk\nabout wonderful earnings and excellent prospects had\nnot brought in buyers, not to any great extent. In\naddition, I could not get my fee in cash without my\nclients first making some millions of dollars. What I stood\nto make was not an exorbitant selling commission. It was\na fair contingent fee.\n\nKnowing that the stock had real value and that general\nmarket conditions were bullish and therefore favorable\nfor an advance in all good stocks, I figured that I ought to\ndo pretty well. My clients were encouraged by the\nopinions I expressed, agreed to my terms at once, and\nthe deal began with pleasant feelings all around.\n\nI proceeded to protect myself as thoroughly as I could.\nThe syndicate owned or controlled about 70 per cent of\nthe outstanding stock. I had them deposit their 70 per\ncent under a trust agreement. I didn't propose to be used\nas a dumping ground for the big holders. With the\nmajority holdings thus securely tied up, I still had 30 per\ncent of scattered holdings to consider, but that was a risk\nI had to take. Experienced speculators do not expect ever\nto engage in utterly riskless ventures. As a matter of fact,\nit was not much more likely that all the untrusteed stock\nwould be thrown on the market at one fell swoop than\nthat all the policyholders of a life-insurance company\nwould die at the same hour, the same day. There are\nunprinted actuarial tables of stock-market risks as well as\nof human mortality."
+    },
+    {
+      "title": "Absorbing Overhead Supply to Clear the Line of Least Resistance",
+      "concept": "Line of Least Resistance (Supply Absorption)",
+      "category": "price-action",
+      "tags": [
+        "bullish",
+        "absorption",
+        "overhead-supply",
+        "breakout",
+        "accumulation",
+        "tape-reading",
+        "equity"
+      ],
+      "synopsis": "Before pushing a price up, the operator first quietly bought up all the stock offered at and above the current price to remove overhead resistance, letting the tape itself signal an obvious upward path that drew in traders he then sold into.",
+      "signals": [
+        "quiet buying of all available offers at the current price and slightly above before any public push",
+        "resistance/overhead supply disappears, and the tape shows the path of least resistance turning upward",
+        "traders and floor observers start buying purely because the rising tendency is now visible on tape",
+        "operator sells into the newly created demand rather than forcing stock onto the market"
+      ],
+      "signals_note": null,
+      "psychology": "Once visible resistance is cleared, price action itself becomes the most persuasive 'tip' — traders chase the obvious trend without needing rumors or explicit promotion, illustrating how the tape (price/volume behavior) shapes crowd sentiment more effectively than talk.",
+      "keywords": {
+        "chart": [
+          "overhead resistance absorption",
+          "breakout above prior supply zone",
+          "line of least resistance",
+          "low-float breakout",
+          "quiet accumulation before markup"
+        ],
+        "news_sentiment": [
+          "stock advance explanation",
+          "financial press momentum coverage",
+          "tape reading",
+          "no bull tips given",
+          "obvious rising tendency"
+        ]
+      },
+      "content": "Having protected myself from some of the avoidable\ndangers of a stock-market deal of that sort, I was ready to\nbegin my campaign. Its objective was to make my calls\nvaluable. To do this I must put up the price and develop a\nmarket in which I could sell one hundred thousand shares\n—the stock in which I held options.\n\nThe first thing I did was to find out how much stock was\nlikely to come on the market on an advance. This was\neasily done through my brokers, who had no trouble in\nascertaining what stock was for sale at or a little above\nthe market. I don't know whether the specialists told\nthem what orders they had on their books or not. The\nprice was nominally 70, but I could not have sold one\nthousand shares at that price. I had no evidence of even\na moderate demand at that figure or even a few points\nlower. I had to go by what my brokers found out. But it\nwas enough to show me how much stock there was for\nsale and how little was wanted.\n\nAs soon as I had a line on these points I quietly took all\nthe stock that was for sale at 70 and higher. When I say\n\"I\" you will understand that I mean my brokers. The sales\nwere for account of some of the minority holders\nbecause my clients naturally had cancelled whatever\nselling orders they might have given out before they tied\nup their stock.\n\nI didn't have to buy very much stock. Moreover, I knew\nthat the right kind of advance would bring in other\nbuying orders—and, of course, selling orders also.\n\nI didn't give bull tips on Imperial Steel to anybody. I didn't\nhave to. My job was to seek directly to influence\nsentiment by the best possible kind of publicity. I do not\nsay that there should never be bull propaganda. It is as\nlegitimate and indeed as desirable to advertise the value\nof a new stock as to advertise the value of woolens or\nshoes or automobiles. Accurate and reliable information\nshould be given by the public. But what I meant was that\nthe tape did all that was needed for my purpose. As I said\nbefore, the reputable newspapers always try to print\nexplanations for market movements. It is news. Their\nreaders demand to know not only what happens in the\nstock market but why it happens. Therefore without the\nmanipulator lifting a finger the financial writers will print\nall the available information and gossip, and also analyse\nthe reports of earnings, trade condition and outlook; in\nshort, whatever may throw light on the advance.\nWhenever a newspaperman or an acquaintance asks my\nopinion of a stock and I have one I do not hesitate to\nexpress it. I do not volunteer advice and I never give tips,\nbut I have nothing to gain in my operations from secrecy.\nAt the same time I realise that the best of all tipsters, the\nmost persuasive of all salesmen, is the tape.\n\nWhen I had absorbed all the stock that was for sale at 70\nand a little higher I relieved the market of that pressure,\nand naturally that made clear for trading purposes the\nline of least resistance in Imperial Steel. It was manifestly\nupward. The moment that fact was perceived by the\nobservant traders on the floor they logically assumed that\nthe stock was in for an advance the extent of which they\ncould not know; but they knew enough to begin buying.\nTheir demand for Imperial Steel, created exclusively by\nthe obviousness of the stock's rising tendency—the tape's\ninfallible bull tip!—I promptly filled. I sold to the traders\nthe stock that I had bought from the tired-out holders at\nthe beginning. Of course this selling was judiciously\ndone; I contented myself with supplying the demand. I\nwas not forcing my stock on the market and I did not\nwant too rapid an advance. It wouldn't have been good\nbusiness to sell out the half of my one hundred thousand\nshares at that stage of the proceedings. My job was to\nmake a market on which I might sell my entire line."
+    },
+    {
+      "title": "Cycling Buy-the-Dip, Sell-the-Rally on the Way Up",
+      "concept": "Stepped Accumulation-Markup Cycle",
+      "category": "continuation",
+      "tags": [
+        "bullish",
+        "pullback",
+        "higher-low",
+        "profit-taking",
+        "swing",
+        "equity",
+        "accumulation"
+      ],
+      "synopsis": "After each rally stalled and disappointed bulls sold off, the operator bought the dip to halt the decline, then repeated the buy-absorb-and-sell cycle from progressively higher levels, methodically working the price upward in stages.",
+      "signals": [
+        "price rally stalls once fresh buying demand is exhausted",
+        "disappointed bulls and those whose reason for buying vanished begin selling on the stall",
+        "operator repurchases stock a few points below where it was sold, halting the decline and drying up further selling",
+        "each subsequent advance starts from a higher base than the last, with sellers-on-the-way-up who regret not having sold near the prior top"
+      ],
+      "psychology": "Traders who missed selling near a top vow to sell 'on the next rally,' but many change their minds as the trend resumes; meanwhile quick-profit takers reliably sell into strength, so a manipulator/trend rider must absorb both types of supply repeatedly to keep the trend intact.",
+      "keywords": {
+        "chart": [
+          "stepped uptrend",
+          "higher lows",
+          "buy the dip",
+          "sell the rally then reload",
+          "consolidation between markup legs"
+        ],
+        "news_sentiment": [
+          "profit taking after rally",
+          "disappointed bulls selling",
+          "stock resumes uptrend",
+          "rally sellers regret"
+        ]
+      },
+      "content": "But even though I sold only as much as the traders were\nanxious to buy, the market was temporarily deprived of\nmy own buying power, which I had hitherto exerted\nsteadily. In due course the traders' purchases ceased and\nthe price stopped rising. As soon as that happened there\nbegan the selling by disappointed bulls or by those\ntraders whose reasons for buying disappeared the instant\nthe rising tendency was checked. But I was ready for this\nselling, and on the way down I bought back the stock I\nhad sold to the traders a couple of points higher. This\nbuying of stock I knew was bound to be sold in turn\nchecked the downward course; and when the price\nstopped going down the selling orders stopped coming\nin.\n\nI then began all over again. I took all the stock that was\nfor sale on the way up—it wasn't very much—and the\nprice began to rise a second time; from a higher starting\npoint than 70. Don't forget that on the way down there\nare many holders who wish to heaven they had sold\ntheirs but won't do it three or four points from the top.\nSuch speculators always vow they will surely sell out if\nthere is a rally. They put in their orders to sell on the way\nup, and then they change their minds with the change in\nthe stock's price-trend. Of course there is always profit\ntaking from safe-playing quick runners to whom a profit is\nalways a profit to be taken.\n\nAll I had to do after that was to repeat the process;\nalternately buying and selling; but always working higher."
+    },
+    {
+      "title": "Bull Flurries as Publicity to Widen the Market",
+      "concept": "Manufactured Bull Flurry (Publicity Spurt)",
+      "category": "behavioral-bias",
+      "tags": [
+        "bullish",
+        "volatility-spike",
+        "publicity",
+        "speculative-public",
+        "greed",
+        "equity",
+        "distribution"
+      ],
+      "synopsis": "Periodically forcing a sharp, sudden price spurt ('bull flurry') served as free advertising that generated talk and drew in both professional traders and action-seeking retail speculators, whose resulting demand the operator then supplied while keeping the overall advance controlled.",
+      "signals": [
+        "a sudden, sharp price spurt after overhead supply has already been absorbed",
+        "the spurt generates market chatter and press coverage without any direct tipping",
+        "increased participation from professional traders and momentum-chasing public speculators following the spurt",
+        "seller keeps the follow-through advance bounded in extent and speed rather than letting it run unchecked"
+      ],
+      "psychology": "A large fraction of the speculating public is drawn simply by visible action/excitement rather than analysis; a sharp, attention-grabbing price move exploits this appetite for action to manufacture fresh demand that can be sold into, effectively using volatility itself as advertising.",
+      "keywords": {
+        "chart": [
+          "sharp spike then consolidation",
+          "volatility spurt",
+          "volume surge on news-free rally",
+          "engineered breakout candle"
+        ],
+        "news_sentiment": [
+          "sudden rally sparks interest",
+          "speculative public jumps in",
+          "stock making headlines",
+          "momentum chasing retail"
+        ]
+      },
+      "content": "Sometimes, after you have taken all the stock that is for\nsale, it pays to rush up the price sharply, to have what\nmight be called little bull flurries in the stock you are\nmanipulating. It is excellent advertising, because it makes\ntalk and also brings in both the professional traders and\nthat portion of the speculating public that likes action. It\nis, I think, a large portion. I did that in Imperial Steel, and\nwhatever demand was created by those spurts I supplied.\nMy selling always kept the upward movement within\nbounds both as to extent and as to speed. In buying on\nthe way down and selling on the way up I was doing more\nthan marking up the price: I was developing the\nmarketability of Imperial Steel."
+    }
+  ]
+}

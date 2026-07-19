@@ -1,0 +1,184 @@
+{
+  "book": "mackay-1841-extraordinary-popular-delusions",
+  "chapter": "45_relics",
+  "passage": 33,
+  "units": [
+    {
+      "title": "Post Hoc Reasoning as Proof of Guilt",
+      "concept": "Post Hoc Confirmation Bias",
+      "category": "behavioral-bias",
+      "tags": [
+        "neutral",
+        "confirmation-bias",
+        "coincidence",
+        "false-causation",
+        "crowd-belief",
+        "long-term"
+      ],
+      "synopsis": "Witnesses treated the children's recovery beginning at the moment of conviction as proof of the accused's guilt, illustrating how a coincidental timing is seized upon as causal confirmation of a pre-existing belief.",
+      "signals": [
+        "A claim of causation rests solely on two events happening at the same time, with no independent mechanism shown",
+        "The party citing the coincidence already holds a strong prior belief the 'proof' conveniently supports",
+        "Refusal to confess or provide counter-evidence is treated as further confirmation rather than as neutral or exculpatory"
+      ],
+      "psychology": "Once a belief (guilt, or a market thesis) is fixed, any coincident event is reinterpreted as confirming evidence, reinforcing the original conviction rather than testing it.",
+      "keywords": {
+        "chart": [
+          "price move coinciding with unrelated announcement",
+          "spurious correlation timing"
+        ],
+        "news_sentiment": [
+          "post hoc reasoning",
+          "correlation vs causation",
+          "confirmation bias",
+          "coincidental timing cited as proof"
+        ]
+      },
+      "content": "The jury then retired, and in about half an hour returned a verdict of\nguilty upon all the indictments, being thirteen in number. The next\nmorning the children came with their father to the lodgings of Sir Matthew\nHale, very well, and quite restored to their usual health. Mr. Pacey,\nbeing asked at what time their health began to improve, replied, that they\nwere quite well in half an hour after the conviction of the prisoners.\n\nMany attempts were made to induce the unfortunate women to confess their\nguilt; but in vain, and they were both hanged."
+    },
+    {
+      "title": "A Mania Loses Its Grip as Institutional Skepticism Spreads",
+      "concept": "Mania Exhaustion via Institutional Skepticism",
+      "category": "psychology",
+      "tags": [
+        "bearish",
+        "distribution",
+        "exhaustion",
+        "crowd-behavior",
+        "skepticism",
+        "long-term"
+      ],
+      "synopsis": "Under Chief Justice Holt, appeals to common sense won acquittals in every case, and the public mood shifted to feeling 'blood enough had been shed' — remaining flare-ups were now noticed as exceptions rather than accepted as routine, a sign the underlying mania was thinning out.",
+      "signals": [
+        "A credible authority repeatedly persuades the crowd (jury) toward the skeptical view instead of the consensus view",
+        "Language shifts from routine acceptance of the phenomenon to explicit fatigue or regret about past excess",
+        "Recurrences that once passed unremarked now draw notice and scrutiny, signaling the crowd no longer treats them as normal",
+        "Frequency of the extreme behavior visibly declines even before formal rules change"
+      ],
+      "psychology": "A once-dominant mania erodes not by sudden reversal but by an authority figure repeatedly modeling doubt until the crowd's default assumption flips from belief to fatigue and self-consciousness about prior excess.",
+      "keywords": {
+        "chart": [
+          "declining volume on repeated pattern attempts",
+          "failed retests signaling exhaustion",
+          "waning momentum after a long trend"
+        ],
+        "news_sentiment": [
+          "market fatigue",
+          "sentiment shift toward skepticism",
+          "analyst pushback gaining traction",
+          "'enough damage done' narrative"
+        ]
+      },
+      "content": "Eleven trials were instituted before Chief Justice Holt for witchcraft,\nbetween the years 1694 and 1701. The evidence was of the usual character;\nbut Holt appealed so successfully in each case to the common sense of the\njury, that they were every one acquitted. A general feeling seemed to\npervade the country that blood enough had been shed upon these absurd\ncharges. Now and then, the flame of persecution burnt up in a remote\ndistrict; but these instances were no longer looked upon as mere matters\nof course. They appear, on the contrary, to have excited much attention; a\nsure proof, if no other were to be obtained, that they were becoming\nunfrequent."
+    },
+    {
+      "title": "The Jury Convicts Despite the Judge's Open Disbelief",
+      "concept": "Divergence Between Elite Skepticism and Crowd Verdict",
+      "category": "psychology",
+      "tags": [
+        "neutral",
+        "divergence",
+        "crowd-behavior",
+        "skepticism",
+        "absurd-evidence",
+        "long-term"
+      ],
+      "synopsis": "At the 1711 trial of Jane Wenham, the judge visibly mocked the flimsy 'evidence' (crooked pins, cat-faced cats, bewitched feathers) yet the jury still returned a guilty verdict, showing that an informed authority's open disbelief does not automatically override an entrenched crowd conviction.",
+      "signals": [
+        "Testimony is internally absurd or contradictory (e.g., 'evidence' destroyed before it could be examined) yet still persuasive to the deciding group",
+        "The authority figure (judge/informed party) openly signals disbelief through sarcasm or pointed questioning, but is overruled by the group vote",
+        "The accused offers no real defense, yet the crowd convicts anyway on the strength of anecdote and confirmation",
+        "A verdict is quietly reversed after the fact (pardon) once outside the pressure of crowd consensus, showing the divergence was real"
+      ],
+      "psychology": "Even when the most informed participant clearly signals that the prevailing belief is baseless, the crowd's inertia can still carry a verdict — until enough time or distance from the group allows a correction (the pardon) to be made.",
+      "keywords": {
+        "chart": [
+          "price rallying/selling off against fundamentals",
+          "retail buying into a move institutions are fading"
+        ],
+        "news_sentiment": [
+          "smart money vs retail divergence",
+          "analyst skepticism ignored by market",
+          "crowd conviction against the evidence",
+          "later reversal or correction of a rushed verdict"
+        ]
+      },
+      "content": "A case of witchcraft was tried in 1711, before Lord Chief Justice Powell;\nin which, however, the jury persisted in a verdict of guilty, though the\nevidence was of the usual absurd and contradictory character, and the\nenlightened judge did all in his power to bring them to a right\nconclusion. The accused person was one Jane Wenham, better known as the\nWitch of Walkerne; and the persons who were alleged to have suffered from\nher witchcraft were two young women, named Thorne and Street. A witness,\nnamed Mr. Arthur Chauncy, deposed, that he had seen Ann Thorne in several\nof her fits, and that she always recovered upon prayers being said, or if\nJane Wenham came to her. He related, that he had pricked the prisoner\nseveral times in the arms, but could never fetch any blood from her; that\nhe had seen her vomit pins, when there were none in her clothes or within\nher reach; and that he had preserved several of them, which he was ready\nto produce. The judge, however, told him that was needless, _as he\nsupposed they were crooked pins_.\n\nMr. Francis Bragge, another witness, deposed, that strange \"cakes\" of\nbewitched feathers having been taken from Ann Thorne's pillow, he was\nanxious to see them. He went into a room where some of these feathers\nwere, and took two of the cakes, and compared them together. They were\nboth of a circular figure, something larger than a crown piece; and he\nobserved that the small feathers were placed in a nice and curious order,\nat equal distances from each other, making so many radii of the circle, in\nthe centre of which the quill-ends of the feathers met. He counted the\nnumber of these feathers, and found them to be exactly thirty-two in each\ncake. He afterwards endeavoured to pull off two or three of them, and\nobserved that they were all fastened together by a sort of viscous matter,\nwhich would stretch seven or eight times in a thread before it broke.\nHaving taken off several of these feathers, he removed the viscous matter\nwith his fingers, and found under it, in the centre, some short hairs,\nblack and grey, matted together, which he verily believed to be cat's\nhair. He also said, that Jane Wenham confessed to him that she had\nbewitched the pillow, and had practised witchcraft for sixteen years.\n\nThe judge interrupted the witness at this stage, and said, he should very\nmuch like to see an enchanted feather, and seemed to wonder when he was\ntold that none of these strange cakes had been preserved. His lordship\nasked the witness why he did not keep one or two of them, and was informed\nthat they had all been burnt, in order to relieve the bewitched person of\nthe pains she suffered, which could not be so well effected by any other\nmeans.\n\nA man, named Thomas Ireland, deposed, that hearing several times a great\nnoise of cats crying and screaming about his house, he went out and\nfrightened them away, and they all ran towards the cottage of Jane Wenham.\nOne of them he swore positively had a face very like Jane Wenham's.\nAnother man, named Burville, gave similar evidence, and swore that he had\noften seen a cat with Jane Wenham's face. Upon one occasion he was in Ann\nThorne's chamber, when several cats came in, and among them the cat above\nstated. This witness would have favoured the court with a much longer\nstatement, but was stopped by the judge, who said he had heard quite\nenough.\n\nThe prisoner, in her defence, said nothing, but that \"she was a clear\nwoman.\" The learned judge then summed up, leaving it to the jury to\ndetermine whether such evidence as they had heard was sufficient to take\naway the prisoner's life upon the indictment. After a long deliberation\nthey brought in their verdict, that she was guilty upon the evidence. The\njudge then asked them whether they found her guilty upon the indictment of\nconversing with the devil in the shape of a cat? The sapient foreman very\ngravely answered, \"We find her guilty of _that_.\" The learned judge then\nvery reluctantly proceeded to pass sentence of death; but, by his\npersevering exertions, a pardon was at last obtained, and the wretched old\nwoman was set at liberty."
+    },
+    {
+      "title": "The Final Unwind: From Last Execution to Repeal of the Statute",
+      "concept": "Capitulation and Unwind of a Crowd Mania",
+      "category": "psychology",
+      "tags": [
+        "bearish",
+        "capitulation",
+        "unwind",
+        "long-term",
+        "crowd-behavior",
+        "distribution"
+      ],
+      "synopsis": "After the last execution in 1716, sporadic popular flare-ups continued for two decades while elite opinion quietly worked against the belief, until the enabling law was formally repealed in 1736 and the mania shrank from an epidemic, socially sanctioned phenomenon to an isolated, individual prejudice.",
+      "signals": [
+        "A final, extreme instance of the old behavior occurs, after which no comparable instance recurs — a de facto last gasp",
+        "Sporadic crowd-driven flare-ups persist for a long period even as elite/institutional opinion has already turned against the trend",
+        "The behavior shifts from 'epidemic' (socially normal, widespread) to 'individual' (confined to outliers), a key marker of a mania's end",
+        "Formal rules/structures that enabled the mania are only removed well after sentiment has already turned"
+      ],
+      "psychology": "A mania does not end at a single point; it decays gradually as elite opinion 'silently works a cure' while the crowd still occasionally lapses into the old behavior, and the mania is only pronounced fully over once it becomes a rare individual aberration rather than a shared social norm — the formal repeal of rules lags this psychological end.",
+      "keywords": {
+        "chart": [
+          "final capitulation spike with no follow-through",
+          "long slow bleed after a blow-off top",
+          "trend fading from broad participation to isolated pockets"
+        ],
+        "news_sentiment": [
+          "last hurrah of a trend",
+          "regulatory change lagging sentiment shift",
+          "mania fading from mainstream to fringe",
+          "final capitulation event"
+        ]
+      },
+      "content": "In the year 1716, a woman and her daughter--the latter only nine years of\nage--were hanged at Huntingdon for selling their souls to the devil, and\nraising a storm by pulling off their stockings and making a lather of\nsoap. This appears to have been the last judicial execution in England.\nFrom that time to the year 1736, the populace raised at intervals the old\ncry, and more than once endangered the lives of poor women by dragging\nthem through ponds on suspicion; but the philosophy of those who, from\ntheir position, sooner or later give the tone to the opinions and morals\nof the poor, was silently working a cure for the evil. The fear of witches\nceased to be epidemic, and became individual, lingering only in minds\nfettered by inveterate prejudice or brutalising superstition. In the year\n1736, the penal statute of James I. was finally blotted from the\nstatute-book, and suffered no longer to disgrace the advancing\nintelligence of the country. Pretenders to witchcraft, fortune-tellers,\nconjurors, and all their train, were liable only to the common punishment\nof rogues and impostors--imprisonment and the pillory."
+    },
+    {
+      "title": "Scotland's Self-Feeding Persecution, a Contrarian Correction, and a Relapse After the Lull",
+      "concept": "Reflexive Feedback Loop and Relapse After a Lull",
+      "category": "psychology",
+      "tags": [
+        "bearish",
+        "feedback-loop",
+        "relapse",
+        "contrarian",
+        "capitulation",
+        "crowd-behavior",
+        "long-term"
+      ],
+      "synopsis": "Harsher enforcement in Scotland produced more accused witches rather than fewer, a self-reinforcing loop the magistrates failed to recognize as their own doing, until a skeptic (Sir George Mackenzie) forced stricter evidentiary standards that freed the innocent — yet even after sixteen quiet years the mania relapsed violently in the 1697 Paisley case before public disgust finally set in.",
+      "signals": [
+        "Enforcement/severity increases and the target phenomenon's apparent frequency rises in tandem, with authorities not recognizing that their own actions are generating the supply",
+        "A credible skeptical voice changes the standard of evidence required, and outcomes (acquittals, discharges) shift markedly once applied",
+        "A long quiet period with 'not one instance on record' creates a false sense that the mania has ended",
+        "A relapse occurs anyway, driven by a single unreliable source (a spiteful child's accusations) whose claims escalate to implicate many others",
+        "The relapse produces overt public disgust and contemporary criticism once discovered, aiding the mania's final discrediting"
+      ],
+      "psychology": "Punitive zeal can be reflexive: the harder authorities crack down, the more 'evidence' of the problem they manufacture, mistaking a self-created supply for a genuine surge. A rigorous skeptic can break this loop by changing what counts as proof. But a long lull can breed false confidence — the mania can still resurge from an unreliable trigger, and it is only the public revulsion following such a relapse that cements the delusion's final decline.",
+      "keywords": {
+        "chart": [
+          "escalating pattern following tighter rules/margin calls",
+          "false calm before a final blow-off",
+          "resurgence after an apparent trend death",
+          "reflexive feedback between price and forced selling"
+        ],
+        "news_sentiment": [
+          "reflexivity",
+          "self-fulfilling crackdown",
+          "contrarian analyst changes the narrative",
+          "relapse after a quiet period",
+          "public backlash discrediting a trend",
+          "unreliable source driving a rumor cascade"
+        ]
+      },
+      "content": "In Scotland, the delusion also assumed the same phases, and was gradually\nextinguished in the light of civilisation. As in England, the progress of\nimprovement was slow. Up to the year 1665, little or no diminution of the\nmania was perceptible. In 1643, the General Assembly recommended that the\nprivy council should institute a standing commission, composed of any\n\"understanding gentlemen or magistrates,\" to try the witches, who were\nstated to have increased enormously of late years. In 1649, an act was\npassed, confirmatory of the original statute of Queen Mary, explaining\nsome points of the latter which were doubtful, and enacting severe\npenalties, not only against witches themselves, but against all who\ncovenanted with them, or sought by their means to pry into the secrets of\nfuturity, or cause any evil to the life, lands, or limbs of their\nneighbours. For the next ten years, the popular madness upon this subject\nwas perhaps more furious than ever; upwards of four thousand persons\nsuffered for the crime during that interval. This was the consequence of\nthe act of parliament and the unparalleled severity of the magistrates;\nthe latter frequently complained that for two witches they burned one day,\nthere were ten to burn the next: they never thought that they themselves\nwere the cause of the increase. In a single circuit, held at Glasgow, Ayr,\nand Stirling, in 1659, seventeen unhappy creatures were burned by judicial\nsentence for trafficking with Satan. In one day (November 7, 1661), the\nprivy council issued no less than fourteen commissions for trials in the\nprovinces. Next year, the violence of the persecution seems to have\nabated. From 1662 to 1668, although \"the understanding gentlemen and\nmagistrates\" already mentioned, continued to try and condemn, the High\nCourt of Justiciary had but one offender of this class to deal with, and\nshe was acquitted. James Welsh, a common pricker, was ordered to be\npublicly whipped through the streets of Edinburgh for falsely accusing a\nwoman of witchcraft; a fact which alone proves that the superior court\nsifted the evidence in these cases with much more care and severity than\nit had done a few years previously. The enlightened Sir George Mackenzie,\nstyled by Dryden \"the noble wit of Scotland,\" laboured hard to introduce\nthis rule into court, that the confessions of the witches should be held\nof little worth, and that the evidence of the prickers and other\ninterested persons should be received with distrust and jealousy. This was\nreversing the old practice, and saved many innocent lives. Though a firm\nbeliever both in ancient and modern witchcraft, he could not shut his eyes\nto the atrocities daily committed under the name of justice. In his work\non the Criminal Law of Scotland, published in 1678, he says, \"From the\nhorridness of this crime, I do conclude that, of all others, it requires\nthe clearest relevancy and most convincing probature; and I condemn, next\nto the witches themselves, those cruel and too forward judges who burn\npersons by thousands as guilty of this crime.\" In the same year, Sir John\nClerk plumply refused to serve as a commissioner on trials for witchcraft,\nalleging, by way of excuse, \"that he was not himself good conjuror enough\nto be duly qualified.\" The views entertained by Sir George Mackenzie were\nso favourably received by the Lords of Session, that he was deputed, in\n1680, to report to them on the cases of a number of poor women who were\nthen in prison awaiting their trial. Sir George stated that there was no\nevidence against them whatever but their own confessions, which were\nabsurd and contradictory, and drawn from them by severe torture. They were\nimmediately discharged.\n\nFor the next sixteen years the Lords of Session were unoccupied with\ntrials for witchcraft. Not one is entered upon the record. But in 1697 a\ncase occurred which equalled in absurdity any of those that signalised the\ndark reign of King James. A girl named Christiana Shaw, eleven years of\nage, the daughter of John Shaw of Bargarran, was subject to fits; and\nbeing of a spiteful temper, she accused her maid-servant, with whom she\nhad frequent quarrels, of bewitching her. Her story unfortunately was\nbelieved. Encouraged to tell all the persecutions of the devil which the\nmaid had sent to torment her, she in the end concocted a romance that\ninvolved twenty-one persons. There was no other evidence against them but\nthe fancies of this lying child, and the confessions which pain had\nextorted from them; but upon this no less than five women were condemned\nbefore Lord Blantyre and the rest of the commissioners, appointed\nspecially by the privy council to try this case. They were burned on the\nGreen at Paisley. The warlock of the party, one John Reed, who was also\ncondemned, hanged himself in prison. It was the general belief in Paisley\nthat the devil had strangled him lest he should have revealed in his last\nmoments too many of the unholy secrets of witchcraft. This trial excited\nconsiderable disgust in Scotland. The Rev. Mr. Bell, a contemporary\nwriter, observed that, in this business, \"persons of more goodness and\nesteem than most of their calumniators were defamed for witches.\" He adds,\nthat the persons chiefly to blame were \"certain ministers of too much\nforwardness and absurd credulity, and some topping professors in and about\nGlasgow.\"[34]\n\n[34] Preface to _Law's Memorials_, edited by Sharpe."
+    }
+  ]
+}

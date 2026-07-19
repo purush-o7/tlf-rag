@@ -1,0 +1,176 @@
+{
+  "book": "nelson-1903-abc-of-stock-speculation",
+  "chapter": "01_chapter-ii",
+  "passage": 1,
+  "units": [
+    {
+      "title": "Wall Street Speculation and Public Morality",
+      "concept": null,
+      "category": "psychology",
+      "tags": [
+        "speculation",
+        "wall-street",
+        "morality",
+        "honesty",
+        "gambling",
+        "crowd-behavior"
+      ],
+      "synopsis": "Nelson argues speculation in Wall Street is no more immoral than the speculation inherent in ordinary business — it is simply conducted openly rather than disguised, and honesty is the only policy that succeeds there in the long run.",
+      "signals": [],
+      "psychology": "The public condemns open speculation more harshly than disguised speculation elsewhere because it is uncomfortable seeing the 'get rich quick' and 'something for nothing' impulses displayed without pretense; Wall Street's rigid, transparent rules actually make honesty a practical necessity for survival.",
+      "keywords": {
+        "chart": [],
+        "news_sentiment": [
+          "wall street ethics",
+          "speculation vs investing debate",
+          "market gambling perception",
+          "trader reputation honesty"
+        ]
+      },
+      "content": "It is true that speculation in Wall Street is looked upon as being especially immoral by comparison with speculation elsewhere. It is, however, part of almost every manufacturer's business or of every merchant's business to speculate in raw materials or goods, and nobody thinks of finding fault with either for doing so. In Wall Street speculation stands alone, without any business disguise, for all men to see. There is no difference between one kind of speculation and another so far as essence is concerned; the only difference is that one is disguised and the other is not. It may be noted, moreover, that where the speculation is not disguised it is apt to be more honest than where it hides under a cloak of business enterprise. All men are gamblers and always will be more or less for the \"get rich quick\" idea, and the chances of \"something for nothing\" will always prove irresistibly attractive to human nature.\n\nThe plain fact of the matter is that the general suspicion of and hostility toward Wall Street find their root in the fact that the race for money is carried on simply, openly in the light of day, without pretense or hypocrisy of any kind, and without attempt to cloak the passions that have existed since man first came upon the earth. If gambling be wrong, the principal charge that can be levied against Wall Street is that it is there carried on openly, under simple but rigid rules, and Wall Street does not care who knows it. Elsewhere it goes on in essence just the same, but disguised in a multitude of ways. In these days most forms of business must of their very nature contain a large element of speculation. We do not see that speculation becomes more immoral by being openly carried on.\n\nWall Street has rather less use for an habitual liar than have other places. It has no use at all for a man who does not keep his word. It may be true that honesty is the best policy in Wall Street, simply for reasons of convenience, but that it is the best policy no one can deny. In fact, it is the only policy that in the long run is successful. We do not think that this is necessarily an argument against the morality of Wall Street."
+    },
+    {
+      "title": "Scientific Speculation and the Rothschild Contrarian Principle",
+      "concept": "Rothschild Contrarian Principle",
+      "category": "behavioral-bias",
+      "tags": [
+        "contrarian",
+        "manipulation",
+        "crowd-behavior",
+        "accumulation",
+        "distribution",
+        "bucket-shops",
+        "buy-low-sell-high"
+      ],
+      "synopsis": "The Rothschild rule — buy a known-value property when the public wants to sell, and sell when the public wants to buy — reflects the fact that the public habitually buys and sells at the wrong times because manipulators drive the market against them.",
+      "signals": [
+        "Public/crowd consensus is heavily one-sided (e.g., 'all our customers are getting long' or 'all short') — treat as a contrary indicator",
+        "Manipulated advances where the public buys only after the move is well along",
+        "Bucket shops losing money or closing out during extraordinary rises, signaling the public is finally winning after buying 'wrong'"
+      ],
+      "psychology": "The public buys on manipulated advances after they are already well underway and sells into weakness, buying when manipulators wish to sell and selling when manipulators wish to buy — a systematic tendency to act with, not against, the herd at the wrong moments.",
+      "keywords": {
+        "chart": [
+          "contrarian entry against crowd positioning",
+          "manipulated rally distribution",
+          "public buying climax"
+        ],
+        "news_sentiment": [
+          "retail sentiment extremes",
+          "crowd long/short positioning",
+          "market manipulation news",
+          "contrarian investing signals"
+        ]
+      },
+      "content": "CHAPTER V. Scientific Speculation.\n\nThe question whether there is such a thing as scientific speculation is often asked. Various answers of a somewhat affirmative character have been given but they have generally been hedged about with so many qualifications as to be nearly useless for practical purposes. The experiences of operators have, however, crystallized into some general rules worth heeding.\n\nThe maxim \"buy cheap and sell dear\" is as old as speculation itself, but it leaves unsolved the question of when a security of a commodity is cheap and when it is dear, and this is the vital point.\n\nThe elder Rothschilds are said to have acted on the principle that it was well to buy a property of known value when others wanted to sell and to sell when others wanted to buy. There is a great deal of sound wisdom in this. The public, as a whole, buys at the wrong time and sells at the wrong time. The reason is that markets are made in part by manipulation and the public buys on manipulated advances and after they are well along. Hence it buys at the time when manipulators wish to sell and sells when manipulators wish to buy.\n\nIn some commission offices, there are traders who, as a rule, go against whatever the outside customers of the house are doing. When members of the firm say, \"all our customers are getting long of stocks,\" these traders sell out; but they buy when the firm says, \"the customers are all short.\" There are of course, exceptions to this rule. If there were no exceptions, the keepers of bucket shops would all get rich. When the market has an extraordinary rise, the public makes money, in spite of beginning its purchases at what would ordinarily be the wrong time, and this is when the bucket shops either lose their money or close out in order to keep such money of customers as they have in hand.\n\nAll this points to the soundness of the Rothschild principle of buying a property of known value when the public generally is disposed to sell; or of selling it when the general public thinks it a time to buy."
+    },
+    {
+      "title": "Cut Losses Short, Let Profits Run (Daniel Drew's Rule)",
+      "concept": "Cut Losses Short, Let Profits Run",
+      "category": "risk",
+      "tags": [
+        "risk-management",
+        "stop-loss",
+        "loss-aversion",
+        "discipline",
+        "profit-taking",
+        "disposition-effect"
+      ],
+      "synopsis": "Daniel Drew's maxim to cut losses short and let profits run is sound doctrine, but the public does the exact opposite — taking small profits quickly while holding losing positions in hope of recovery until small losses balloon into large ones.",
+      "signals": [
+        "Stock purchased rises — hold and let the profit run rather than closing early",
+        "Stock purchased falls — exit quickly on the reasoning that the original thesis was wrong",
+        "Portfolio review shows many small profits wiped out by one large loss — sign of undisciplined loss-cutting",
+        "A string of small stopped-out losses (roughly 1.5–2 points) tempts a trader to abandon the discipline right before it would have paid off"
+      ],
+      "psychology": "The average operator reverses the sound rule out of hope and fear: he grabs small gains for certainty but freezes on a losing position, waiting for the price to 'come back,' until mounting losses force a discouraged exit near the bottom — a classic loss-aversion pattern, made worse because a few discouraging small stopped losses tempt traders to abandon the discipline just before it would have worked.",
+      "keywords": {
+        "chart": [
+          "trailing stop on winning position",
+          "hard stop-loss exit on breakdown",
+          "small loss cluster before reversal"
+        ],
+        "news_sentiment": [
+          "trader psychology loss aversion",
+          "disposition effect retail investors",
+          "cut losses let winners run"
+        ]
+      },
+      "content": "Daniel Drew used to say, \"cut your losses short, but let your profits run.\" This was good preaching, but \"Uncle Dan\" did not, in his later years, practice his rule, when it would have been better for him if he had. The thought here is unquestionably one of the sound principles in trading. It means that if a stock has been purchased and it goes up, it is well to wait; but if it goes down, it is well to stop the loss quickly on the ground that the theory on which the purchase was made was wrong.\n\nThe public, as a whole, exactly reverses this rule. The average operator, when he sees two or three points profit, takes it; but, if a stock goes against him two or three points, he holds on waiting for the price to recover, with, oftentimes, the result of seeing a loss of two or three points run into a loss of ten points. He then becomes discouraged and sells out near the bottom to protect the margin in which he has left.\n\nHow many operators in looking over their books find a considerable number of small profits swept away by one large loss? When a trader finds by his accounts that his profits have been relatively large and his losses relatively small, he can make up his mind that he is learning how to trade.\n\nThe trouble with carrying out this plan is that a series of losses of from 1 1/2 to 2 points are very discouraging. A trader who sees that he has taken twice or three times a loss of two points when, if he had waited a few days he need not have taken any loss, is very apt to decide that he will not cut his losses short any more, but will wait, and this is the time when the recovery does not come."
+    },
+    {
+      "title": "Jay Gould's Foresight-and-Patience Method",
+      "concept": "Foresight and Patience Method",
+      "category": "general",
+      "tags": [
+        "forecasting",
+        "patience",
+        "position-holding",
+        "value",
+        "long-term",
+        "conviction"
+      ],
+      "synopsis": "Jay Gould's approach was to carefully forecast a stock's future conditions, commit deliberately, and then exercise great patience awaiting results — a sound but demanding method that fails when the forecast omits essential factors.",
+      "signals": [
+        "Careful analysis of future conditions in a property before committing capital",
+        "Existing conditions contain readable 'signals of danger or encouragement' for those who study them carefully"
+      ],
+      "psychology": "Success depends on courage and patience holding firm through a well-researched position; traders lose both when their forecast turns out incomplete, since an unforeseen omitted factor makes the whole prediction — and the patience built on it — worthless.",
+      "keywords": {
+        "chart": [
+          "long-term conviction hold",
+          "fundamental forecast position"
+        ],
+        "news_sentiment": [
+          "long-term investment thesis",
+          "patient capital",
+          "fundamental forecasting stocks"
+        ]
+      },
+      "content": "Mr. Jay Gould said his policy was to endeavor to foresee future conditions in a property and then, having made his commitments carefully, to exercise great patience in awaiting results. This also is sound doctrine, but proceeds along very different lines. Assuming the ability to foresee the future, it is the wisest of all courses; but many who have tried this method have found that the omission of essential factors made their forecast valueless, and both their courage and their patience of little avail. Nevertheless, this method should not be discarded on account of the difficulties involved. Within limitations, the future can be foreseen. The present is always tending toward the future and there are always in existing conditions signals of danger or encouragement for those who read with care."
+    },
+    {
+      "title": "Two General Methods of Trading: Stop-Order Trading vs. Value-Based Scale Trading",
+      "concept": "Scale Trading",
+      "category": "risk",
+      "tags": [
+        "scale-trading",
+        "stop-order",
+        "position-sizing",
+        "averaging-down",
+        "capital-requirements",
+        "bull-market",
+        "bear-market",
+        "value"
+      ],
+      "synopsis": "Nelson contrasts two trading methods — guessing direction on active stocks with protective stop orders, versus buying a known-value stock in equal lots on a fixed percentage scale down through a decline — and argues small operators need far more capital than they typically allocate to trade the scale method safely.",
+      "signals": [
+        "Method 1: trade active, liquid stocks large enough for stop orders to execute cleanly at the chosen point",
+        "Method 2: know the stock's approximate value and the general market's trend before committing",
+        "Scale buying: purchase the first lot at the judged right price/time, then add an equal lot every set percentage (e.g., 1%) down as the decline continues",
+        "Large operators average down confidently because they trust their value estimate, buying more as a 'cheap' stock gets cheaper",
+        "Capital check: ~30-point annual high/low swings mean scale buyers should prepare for a possible 20–30 point decline, potentially 30 add-on lots",
+        "Recommended setup: ~$2,500 capital for ten-share lots in a good railroad stock, starting purchases after a 5-point decline in a bull market or 10-point decline in a bear market, adding every point down and holding all shares bought",
+        "Stock selection for the essential-points checklist: railroad, dividend-paying, fairly active, priced below value for bull-side trades and above value for bear-side trades, with value judged roughly from dividend-supporting earnings",
+        "Determine whether a 4–5 year bull or bear market is underway using average prices before selecting a side"
+      ],
+      "psychology": "Small operators fear they've 'overlooked something' when a stock keeps declining and are tempted to sell instead of averaging down, and they routinely under-capitalize their scale plans (assuming a 10% margin justifies large lot sizes), which produces losses; conservative trading for steady interest, rather than chasing a fortune with large risk, is what actually tends to build wealth.",
+      "keywords": {
+        "chart": [
+          "stop-loss order execution",
+          "averaging down on decline",
+          "scale buying every point down",
+          "high-low range 30 points annual",
+          "bull market bear market multi-year cycle"
+        ],
+        "news_sentiment": [
+          "railroad stock dividend earnings",
+          "value investing scale in",
+          "position sizing capital requirements",
+          "conservative trading vs speculation"
+        ]
+      },
+      "content": "CHAPTER VI. The Two General Methods of Trading.\n\nThere are two general methods of trading. One is to deal in active stocks in comparatively large amounts, relying for protection upon stop orders. In this method of trading it is not necessary to know much about the values. The point of chief importance is that the stock should be active enough to permit the execution of the stop order at the point selected so as to cut losses short. The operator, by this method, guesses which way the stock will move. If he guesses right, he lets his profits run. If he guesses wrong, he goes out on the stop order. If he can guess right as often as he can guess wrong, he is fairly sure of profits.\n\nThe other system is an entirely different proposition. It starts with the assumption that the operator knows approximately the value of the stock in which he proposes to deal. It assumes that he has considered the tendency of the general market; that he realizes whether the stock in which he proposes to deal is relatively up or down, and that he feels sure of its value for at least months to come.\n\nSuppose this to exist: The operator lays out his plan of campaign on the theory that he will buy his first lot of stock at what he considers the right price and the right time, and will then buy an equal amount every 1 per cent, down as far as the decline may go.\n\nThis method of trading is the one generally employed by large operators. They know the value of the stock in which they propose to deal, and are therefore reasonably secure in following a decline. They feel about a stock as merchants feel about buying staple goods. If an article is cheap at $100, they know it is cheaper at $90, and will strain a point to buy at $80 or at $70, knowing that the price must recover. This is the way a large operator looks at his favorite stocks and this is why he generally makes money in them.\n\nThe disadvantage of the small operator in following this method is two-fold. He does not absolutely know the value of the stock. That is, he may know the truth up to a certain point, but beyond that is an unknown factor which interferes with the result. When the price of a stock declines considerably, the small operator always fears that he has overlooked something of importance, and he is therefore tempted to sell instead of averaging his holdings.\n\nThe second disadvantage of the small operator in following this policy is that he seldom provides sufficient capital for his requirements. Thousands of speculators believe that because 10 per cent, is a common speculative margin, that $1,000 justifies them in trading in hundred share lots. This impression produces losses continually.\n\nThe man who has $1,000 for speculation is not well equipped for trading in even 10 share lots, if he proposes to deal on a scale. A comparison of high and low prices of active stocks shows frequently a difference of 30 points in a year. Any operator proposing to follow a stock down, buying on a scale, should make his preparations for a possible fall of from 20 to 30 points. Assuming that he does not begin to buy until his stock is 5 points down from the top, there is still a possibility of having to buy 30 lots before the turn will come.\n\nIf, however, an outsider will provide $2,500 as his speculative capital and will trade in ten-share lots in a thoroughly good railroad stock, beginning his purchases only after a decline of five points in a rising market, and ten points in a bear market, following the decline with purchases every point down, and retaining all the stock bought, he seldom need make a loss.\n\nSuch campaigns require time, patience, and the pursuance of a fixed policy, but whoever will follow this policy will find himself able to get a high rate of interest on the capital invested. It is an old saying in Wall Street that the man who begins to speculate in stocks with the intention of making a fortune, usually goes broke, whereas the man who trades with a view of getting good interest on his money, sometimes gets rich.\n\nThis is only another way of saying that money is made by conservative trading rather than by the effort to get large profits by taking large risks. After allowing for all the risks involved, we think the outsider who wants to trade in stocks has a better chance working in small lots on a scale than in any other way, provided he will pay attention to certain essential points, which for convenience of reference we will enumerate in order.\n\n1. — Bull markets and bear markets run four and five years at a time. Determine by the average prices, which one is under way.\n\n2. Determine the stock or stocks to trade in. They should be railroad stocks, dividend payers, not too low, nor too high, fairly active, and for the bull side below their value; for the bear side above their value. Values are determined roughly by the earnings available for dividends."
+    }
+  ]
+}

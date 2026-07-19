@@ -1,0 +1,194 @@
+{
+  "book": "lefevre-1923-reminiscences-of-a-stock-operator",
+  "chapter": "09_r-fifteen",
+  "passage": 13,
+  "units": [
+    {
+      "title": "Bearish Conviction Must Precede the Position, Not Follow It",
+      "concept": "Motivated Reasoning / Analysis Before Position",
+      "category": "behavioral-bias",
+      "tags": [
+        "bearish",
+        "conviction",
+        "manipulation",
+        "distribution",
+        "pool",
+        "delayed-selling",
+        "confirmation-bias"
+      ],
+      "synopsis": "Livermore recounts how a pool (Pete Products) delayed his advised selling and was forced to liquidate at worse prices, and rebuts the accusation that his bearish call was motivated by an unrelated short position rather than independent analysis.",
+      "signals": [
+        "a pool or client overriding a trader's timing advice out of hope prices will hold",
+        "forced liquidation at progressively worse prices after a delay",
+        "accusations that a market call was self-serving rather than analytical",
+        "conviction (bullish/bearish) formed before, not after, a position is taken"
+      ],
+      "psychology": "The pool's principals (Prentiss) let hope and ego override professional timing advice, then rationalized the bad outcome; Livermore insists sound trading requires forming a market view first and only then acting on it, warning against reasoning backwards from an existing position to justify it.",
+      "keywords": {
+        "chart": [
+          "distribution pattern",
+          "failed support defense",
+          "forced liquidation",
+          "breakdown after prolonged holding"
+        ],
+        "news_sentiment": [
+          "pool liquidation",
+          "insider selling pressure",
+          "delayed exit",
+          "market manipulation dispute"
+        ]
+      },
+      "content": "The Pete Products pool, as I expected, was hung up with all they held to begin with and with all they had to take in their futile effort to hold up the price. In the end they did liquidate; but at much lower figures than they would have got if Prentiss had let me sell when and as I wished. It could not be otherwise. But Prentiss still thinks he was right—or says he does. I understand he says the reason I gave him the advice I did was that I was short of other stocks and the general market was going up. It implies, of course, that the break in Pete Products that would have resulted from selling out the pool's holdings at any price would have helped my bear position in other stocks.\n\nThat is all tommyrot. I was not bearish because I was short of stocks. I was bearish because that was the way I sized up the situation, and I sold stocks short only after I turned bearish. There never is much money in doing things wrong end to; not in the stock market. My plan for selling the pool's stock was based on what the experience of twenty years told me alone was feasible and therefore wise. Prentiss ought to have been enough of a trader to see it as plainly as I did. It was too late to try to do anything else."
+    },
+    {
+      "title": "A Manipulator Cannot Overpower the Market — Success Depends on Conditions Being Right",
+      "concept": "Manipulation Requires Favorable Market Conditions",
+      "category": "general",
+      "tags": [
+        "manipulation",
+        "investor-vs-speculator",
+        "market-conditions",
+        "neutral",
+        "wash-sales",
+        "distribution"
+      ],
+      "synopsis": "No manipulator, however skilled or well-financed, can move a stock against the general market and public sentiment; sound manipulation is really sound trading principles applied to selling stock to speculators rather than the deceptive mechanics (like wash sales) popularly imagined.",
+      "signals": [
+        "large operator or syndicate attempting to move a stock against the prevailing market trend",
+        "success of a big distribution coinciding with a favorable general market and receptive public mood",
+        "stock being sold to speculators (quick-profit seekers) versus bonds/stock sold to investors (safety seekers)"
+      ],
+      "psychology": "Outsiders hold the delusion that a manipulator can single-handedly control a stock's price; in reality even famous operators like Keene succeeded chiefly because the broad market and public state of mind were already aligned in their favor, not through cleverness or capital alone.",
+      "keywords": {
+        "chart": [
+          "large-block distribution",
+          "syndicate selling",
+          "price support during distribution",
+          "general market trend alignment"
+        ],
+        "news_sentiment": [
+          "stock pool manipulation",
+          "syndicate selling large block",
+          "market manipulation history",
+          "U.S. Steel 1901 Keene"
+        ]
+      },
+      "content": "I suppose Prentiss shares the delusion of thousands of outsiders who think a manipulator can do anything. He can't. The biggest thing Keene did was his manipulation of U.S. Steel common and preferred in the spring of 1901. He succeeded not because he was clever and resourceful and not because he had a syndicate of the richest men in the country back of him. He succeeded partly because of those reasons but chiefly because the general market was right and the public's state of mind was right.\n\nIt isn't good business for a man to act against the teachings of experience and against common sense. But the suckers in Wall Street are not all outsiders. Prentiss' grievance against me is what I have just told you. He feels sore because I did my manipulation not as I wanted to but as he asked me to.\n\nThere isn't anything mysterious or underhanded or crooked about manipulation designed to sell a stock in bulk provided such operations are not accompanied by deliberate misrepresentations. Sound manipulation must be based on sound trading principles. People lay great stress on old-time practices, such as wash sales. But I can assure you that the mere mechanics of deception count for very little. The difference between stock-market manipulation and the over-the-counter sale of stocks and bonds is in the character of the clientele rather than in the character of the appeal. J. P. Morgan & Co. sell an issue of bonds to the public—that is, to investors. A manipulator disposes of a block of stock to the public—that is, to speculators. An investor looks for safety, for permanence of the interest return on the capital he invests. The speculator looks for a quick profit."
+    },
+    {
+      "title": "Reputation Creates Demand: The Public Seeks Successors to Famous Operators",
+      "concept": "Halo Effect / Reputation-Driven Herd Demand",
+      "category": "behavioral-bias",
+      "tags": [
+        "reputation",
+        "herd-behavior",
+        "halo-effect",
+        "promoters",
+        "neutral",
+        "gossip",
+        "wall-street"
+      ],
+      "synopsis": "After a famous operator like Keene faded from activity, Wall Street's promoters and banking houses sought out whoever the newspapers had magnified into his successor, showing how manufactured reputation—not necessarily demonstrated manipulation skill—drives demand for an operator's services.",
+      "signals": [
+        "newspapers exaggerating a trader's wins and losses, inflating rumor with each retelling",
+        "promoters and banks approaching a trader specifically because of press-driven reputation",
+        "a vacuum left when a famous operator retires or dies, with the Street searching for a 'successor'",
+        "distinguishing true manipulators from merely rich, successful promoters of their own companies"
+      ],
+      "psychology": "The public and professional Wall Street crave a recognizable name to attach big-money stories to; reputation compounds through gossip and repetition independent of the underlying facts, and that manufactured fame itself becomes the credential that attracts real business.",
+      "keywords": {
+        "chart": [
+          "large operator accumulation pattern",
+          "known operator's stock involvement"
+        ],
+        "news_sentiment": [
+          "operator reputation",
+          "Wall Street rumors",
+          "famous trader comeback",
+          "promoter seeking manipulator",
+          "Keene reputation Wall Street"
+        ]
+      },
+      "content": "The manipulator necessarily finds his primary market among speculators—who are willing to run a greater than normal business risk so long as they have a reasonable chance to get a big return on their capital. I myself never have believed in blind gambling. I may plunge or I may buy one hundred shares. But in either case I must have a reason for what I do.\n\nI distinctly remember how I got into the game of manipulation—that is, in the marketing of stocks for others. It gives me pleasure to recall it because it shows so beautifully the professional Wall Street attitude toward stock-market operations. It happened after I had \"come back\"—that is, after my Bethlehem Steel trade in 1915 started me on the road to financial recovery.\n\nI traded pretty steadily and had very good luck. I have never sought newspaper publicity, but neither have I gone out of my way to hide myself. At the same time, you know that professional Wall Street exaggerates both the successes and the failures of whichever operator happens to be active; and, of course, the newspapers hear about him and print rumors. I have been broke so many times, according to the gossips, or have made so many millions, according to the same authorities, that my only reaction to such reports is to wonder how and where they are born. And how they grow! I have had broker friend after broker friend bring the same story to me, a little changed each time, improved, more circumstantial.\n\nAll this preface is to tell you how I first came to undertake the manipulation of a stock for someone else. The stories the newspapers printed of how I had paid back in full the millions I owed did the trick. My plungings and my winnings were so magnified by the newspapers that I was talked about in Wall Street. The day was past when an operator swinging a line of two hundred thousand shares of stock could dominate the market. But, as you know, the public always desires to find successors to the old leaders. It was Mr. Keene's reputation as a skillful stock operator, a winner of millions on his own hook, that made promoters and banking houses apply to him for selling large blocks of securities. In short, his services as manipulator were in demand because of the stories the Street had heard about his previous successes as a trader.\n\nBut Keene was gone—passed on to that heaven where he once said he wouldn't stay a moment unless he found Sysonby there waiting for him. Two or three other men who made stock-market history for a few months had relapsed into the obscurity of prolonged inactivity. I refer particularly to certain of those plunging Westerners who came to Wall Street in 1901 and after making many millions out of their Steel holdings remained in Wall Street. They were in reality superpromoters rather than operators of the Keene type. But they were extremely able, extremely rich and extremely successful in the securities of the companies which they and their friends controlled. They were not really great manipulators, like Keene or Governor Flower. Still, the Street found in them plenty to gossip about and they certainly had a following among the professionals and the sportier commission houses. After they ceased to trade actively the Street found itself without manipulators; at least, it couldn't read about them in the newspapers."
+    },
+    {
+      "title": "Bull-Market Topping Psychology: Hope Blinds the Top, Dullness Breeds Pessimism",
+      "concept": "Boom Top Psychology / Anchoring on Price Not Value",
+      "category": "psychology",
+      "tags": [
+        "bullish",
+        "distribution",
+        "topping",
+        "greed",
+        "hope",
+        "public",
+        "boom",
+        "on-paper-profits"
+      ],
+      "synopsis": "During a boom the public buys anything touted regardless of value, and near the top keeps calling each new high 'surely the top' while the stock keeps climbing; after the boom, it isn't prices falling but the public's state of mind turning cautious and the market going dull that ends the easy selling of stock, and the era's big gains for the public are made only on paper.",
+      "signals": [
+        "public buying speculative or war/theme-driven stocks indiscriminately during a boom",
+        "belated company promotions launched late in a boom cycle to catch remaining appetite",
+        "repeated 'this must be the top' calls at each new high as a stock keeps advancing (e.g., 30, then 50, then 60-85)",
+        "market turning merely dull (not necessarily falling) after a boom, coinciding with a shift in public sentiment from optimism to caution",
+        "outsiders correctly avoiding the top but then failing to take profits, giving back gains"
+      ],
+      "psychology": "Hope vitiates the average investor's vision so no price ever feels like the real top; buyers react to prices and fears rather than underlying values or conditions, chasing each new high until the boom ends—at which point it is a change in collective state of mind, not necessarily a price decline, that halts the buying and leaves the public's biggest gains unrealized, existing only on paper.",
+      "keywords": {
+        "chart": [
+          "parabolic rally",
+          "blow-off top",
+          "distribution after extended advance",
+          "stalling rally on low volume",
+          "market going dull at highs"
+        ],
+        "news_sentiment": [
+          "boom euphoria",
+          "hot IPO frenzy",
+          "retail buying frenzy",
+          "market sentiment turning cautious",
+          "public sentiment after boom",
+          "paper profits"
+        ]
+      },
+      "content": "You remember the big bull market that began when the Stock Exchange resumed business in 1915. As the market broadened and the Allies' purchases in this country mounted into billions we ran into a boom. As far as manipulation went, it wasn't necessary for anybody to lift a finger to create an unlimited market for a war bride. Scores of men made millions by capitalizing contracts or even promises of contracts. They became successful promoters, either with the aid of friendly bankers or by bringing out their companies on the Curb market. The public bought anything that was adequately touted.\n\nWhen the bloom wore off the boom, some of these promoters found themselves in need of help from experts in stock salesmanship. When the public is hung up with all kinds of securities, some of them purchased at higher prices, it is not an easy task to dispose of untried stocks. After a boom the public is positive that nothing is going up. It isn't that buyers become more discriminating, but that the blind buying is over. It is the state of mind that has changed. Prices don't even have to go down to make people pessimistic. It is enough if the market gets dull and stays dull for a time.\n\nIn every boom companies are formed primarily if not exclusively to take advantage of the public's appetite for all kinds of stocks. Also there are belated promotions.\n\nThe reason why promoters make that mistake is that being human they are unwilling to see the end of the boom. Moreover, it is good business to take chances when the possible profit is big enough. The top is never in sight when the vision is vitiated by hope. The average man sees a stock that nobody wanted at twelve dollars or fourteen dollars a share suddenly advance to thirty—which surely is the top—until it rises to fifty. That is absolutely the end of the rise. Then it goes to sixty; to seventy; to seventy-five. It then becomes a certainty that this stock, which a few weeks ago was selling for less than fifteen, can't go any higher. But it goes to eighty; and to eighty-five. Whereupon the average man, who never thinks of values but of prices, and is not governed in his actions by conditions but by fears, takes the easiest way—he stops thinking that there must be a limit to the advances. That is why those outsiders who are wise enough not to buy at the top make up for it by not taking profits. The big money in booms is always made first by the public—on paper. And it remains on paper."
+    },
+    {
+      "title": "The War-Boom Credit Machine: 'Boy Bankers' Fund Promoters Indiscriminately",
+      "concept": "Easy Credit Fueling Speculative Promotion",
+      "category": "general",
+      "tags": [
+        "credit-boom",
+        "promoters",
+        "wwi",
+        "speculation",
+        "neutral",
+        "banking",
+        "over-financing"
+      ],
+      "synopsis": "Introducing the Jim Barnes/Consolidated Stove episode, Livermore describes how during the WWI boom, banks eager to deploy a flood of incoming European gold financed promoters and munitions men with little scrutiny, with youthful 'boy bankers' replacing conservative gray-haired presidents as the era's chief financiers.",
+      "signals": [
+        "banks and trust companies aggressively financing speculative promoters and contract-holders during a boom",
+        "credit extended based on connections or claimed access to lucrative contracts rather than proven business fundamentals",
+        "a shift toward younger, less conservative bank leadership during a speculative era",
+        "a promoter needing outside help (e.g., a known trader) to market or distribute stock once the boom cools"
+      ],
+      "psychology": "A flood of capital (from Allied war financing) pushed banks to compete for lending outlets, rewarding youth and boldness over caution; this indiscriminate credit expansion enabled overnight fortunes for promoters, setting up the later need for skilled distribution once the easy-buying public state of mind faded.",
+      "keywords": {
+        "chart": [
+          "new issue flood during boom",
+          "over-financed sector",
+          "curb market listings surge"
+        ],
+        "news_sentiment": [
+          "easy credit boom",
+          "wartime financing excess",
+          "bank lending to speculators",
+          "new company promotions surge",
+          "war contract financing"
+        ]
+      },
+      "content": "HUtwentvtwo\n\nO ne day Jim Barnes, who not only was one of my principal brokers but an intimate friend as well, called on me. He said he wanted me to do him a great favor. He never before had talked that way, and so I asked him to tell me what the favor was, hoping it was something I could do, for I certainly wished to oblige him. He then told me that his firm was interested in a certain stock; in fact, they had been the principal promoters of the company and had placed the greater part of the stock. Circumstances had arisen that made it imperative for them to market a rather large block. Jim wanted me to undertake to do the marketing for him. The stock was Consolidated Stove.\n\nI did not wish to have anything to do with it for various reasons. But Barnes, to whom I was under some obligations, insisted on the personal-favor phase of the matter, which alone could overcome my objections. He was a good fellow, a friend, and his firm, I gathered, was pretty heavily involved, so in the end I consented to do what I could.\n\nIt has always seemed to me that the most picturesque point of difference between the war boom and other booms was the part that was played by a type new in stock-market affairs—the boy banker.\n\nThe boom was stupendous and its origins and causes were plainly to be grasped by all. But at the same time the greatest banks and trust companies in the country certainly did all they could to help make millionaires overnight of all sorts and conditions of promoters and munition makers. It got so that all a man had to do was to say that he had a friend who was a friend of a member of one of the Allied commissions and he would be offered all the capital needed to carry out the contracts he had not yet secured. I used to hear incredible stories of clerks becoming presidents of companies doing a business of millions of dollars on money borrowed from trusting trust companies, and of contracts that left a trail of profits as they passed from man to man. A flood of gold was pouring into this country from Europe and the banks had to find ways of impounding it.\n\nThe way business was done might have been regarded with misgivings by the old, but there didn't seem to be so many of them about. The fashion for gray-haired presidents of banks was all very well in tranquil times, but youth was the chief qualification in these strenuous times. The banks certainly did make enormous profits.\n\nJim Barnes and his associates, enjoying the friendship and confidence of the youthful president of the Marshall National Bank, decided to consolidate three well-known stove companies and sell the stock of the new company to the public that for months had been buying any old thing in the way of engraved stock certificates."
+    }
+  ]
+}

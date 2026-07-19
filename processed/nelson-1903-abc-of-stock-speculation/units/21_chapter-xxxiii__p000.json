@@ -1,0 +1,181 @@
+{
+  "book": "nelson-1903-abc-of-stock-speculation",
+  "chapter": "21_chapter-xxxiii",
+  "passage": 0,
+  "units": [
+    {
+      "title": "Trading in Unissued Securities (\"When Issued\" Contracts)",
+      "concept": "When Issued Trading",
+      "category": "general",
+      "tags": [
+        "neutral",
+        "when-issued",
+        "bonds",
+        "syndicate",
+        "curb-market",
+        "pre-listing",
+        "arbitrage"
+      ],
+      "synopsis": "Describes the practice of trading contracts for securities before they are actually issued (\"when, as, and if issued\"), which began with the 1895 Government 4% bonds and later spread to railroad reorganizations and new stock listings like United States Steel.",
+      "signals": [
+        "curb-market quotes trading ahead of a security's official listing",
+        "large gap between syndicate offering price and 'when issued' curb price",
+        "old/parent shares fluctuating until 'when issued' price of the new security establishes a fair exchange ratio",
+        "traders attempting arbitrage between the curb and the Stock Exchange"
+      ],
+      "psychology": "Investors' eagerness to secure allocation of an anticipated new issue before public offering creates speculative demand that pushes 'when issued' prices above the initial offering price.",
+      "keywords": {
+        "chart": [
+          "when issued trading",
+          "pre-listing price discovery",
+          "curb market new issue",
+          "syndicate bond pricing"
+        ],
+        "news_sentiment": [
+          "new bond issue announcement",
+          "syndicate underwriting",
+          "when-issued contracts",
+          "new stock listing curb trading"
+        ]
+      },
+      "content": "Trading in unissued securities, in advance of their actual distribution, started in this country in connection with the issue of the new Government 4 per cent, bonds, which were bought by the Morgan-Belmont syndicate on February 19, 1895. A somewhat similar practice had previously been in vogue in Europe, having originated in the desire of investors to arrange for the purchase of bonds or stocks in advance, when new issues were expected to come out. They naturally appealed to their banker to put through the transaction, and it came to be a common thing to fix upon the price which investors were to pay. This naturally led to trading in contracts for the new securities, based upon the estimated value which different persons thought they were worth.\n\nMessrs. Morgan and Belmont had so arranged the terms for the flotation of the $62,315,000 of new Government 4s — so they thought — that those placed abroad would not be resold to this country right away, which would tend to defeat the purpose for which they were issued. But the foreign bankers were experts at disposing of securities before they were issued. Before the Secretary of the Treasury had put out the first lot a large number had changed hands at a sharp advance in price, and in many instances the original buyers never saw the securities which they had turned over. What they were really dealing in were contracts to deliver United States Government 4s, \"when, as, and if issued.\" The syndicate got the bonds at 104% and offered them to the public at 112% on the next day. On February 25, only 5 days after the offer to the public, trading in the new bonds, \"When issued,\" began in the unlisted department of the Stock Exchange, the initial sale being at 118%, or 5% above the price at which they were offered to the public. The price ran up to 119% before the end of the week. On March 14, when the first bonds appeared, the price did not go above 120.\n\nWhile there was much of a speculative character about the trading in the new bonds, most of the buying above 118, before the securities were issued, represented the execution of orders for investors who had failed to get any when they were offered at 112%, and who thought they might have to pay still higher prices after the certificates came out. In this case they did not gain much by buying the \"when issued\" contracts.\n\nThe trading in Government bonds before issued opened up to American traders visions of great possibilities in getting an early start in new securities, and when the reorganizations of Northern Pacific, Reading, Atchison, and other railroad properties came along a little later dealing in contracts became a common thing on the Broad Street curb. For a long time the foreign bankers, who are experts in figuring out the niceties of \"arbitrage\" and of exchange transactions, did most of the business in the \"when issued\" contracts. One of their number says that profits of from $25,000 to $50,000 were sometimes made in a single security before the certificates came out. They made large amounts out of Northern Pacific, but some of them came out with a small loss on Atchison bonds and stocks, because they had made a mistake in not allowing enough margin for interest. Interest is a very important item. The method of operators consists in buying the old shares and selling the prospective new ones against the former. In determining the price at which to sell the new the interval of time before the new are issued is taken into consideration, since interest must be paid on the shares which have been bought, and they must be carried until they can be exchanged. The trouble in the case of the Atchison was that the new securities did not come out until a later time than had been expected.\n\nThe important part which contracts for securities \"when issued\" may play, was perhaps best illustrated by the first transactions in those of the United States Steel Corporation on the Broad Street curb. These prices really determined the movements of Federal Steel, Steel and Wire, and other subsidiary shares on the Stock Exchange. For several days it was not known just what the old shares ought to be worth in the exchange for new, and they fluctuated wildly until the relationship was determined by watching the prices of United States Steel shares when issued. The common started on the curb at 38, and the preferred at 82% in the second week of March, last year. That an investor benefited by buying before issued seemed clear from the fact that when the new shares came out and they were introduced on the Stock Exchange, on March 28, the common started off at 42% and the preferred at 92%. From the standpoint of the person who wanted to buy the old shares and sell the new against them it was a difficult task, because of the restrictions placed upon the exchange of securities. Some of the traders tried a little of what was termed \"arbitraging\" between the Stock Exchange and the curb, figuring out, as they thought, a profit of 4 or 5 points, but they gave it up when they realized how completely the syndicate controlled the situation."
+    },
+    {
+      "title": "Risks of Trading Unissued Securities",
+      "concept": null,
+      "category": "risk",
+      "tags": [
+        "neutral",
+        "risk",
+        "short-squeeze",
+        "settlement-risk",
+        "supply-uncertainty",
+        "bonds"
+      ],
+      "synopsis": "Explains the dangers of contracting to deliver securities before they exist, illustrated by the 1902 San Francisco bond case and United States Steel bonds: scarcity can force a fictitious short-squeeze price, an uncertain final issue size can force delivery of a more valuable security than sold, and an issue can be cancelled entirely.",
+      "signals": [
+        "seller contractually obligated to deliver a security not yet issued",
+        "actual issue size turning out smaller than announced",
+        "temporary scarcity driving 'when issued' price to an inflated figure",
+        "an announced issue being cancelled outright by the issuer"
+      ],
+      "psychology": "Sellers assumed ample future supply ('enough to go around') and underweighted settlement/delivery risk, leaving them exposed when scarcity or cancellation upended their assumptions.",
+      "keywords": {
+        "chart": [
+          "short squeeze unissued security",
+          "bond issue size reduction",
+          "delivery default when issued"
+        ],
+        "news_sentiment": [
+          "bond issue cancelled",
+          "new issue size reduced",
+          "syndicate settlement dispute",
+          "government withdraws bond issue"
+        ]
+      },
+      "content": "The dangers sometimes incident to trading in unissued securities are illustrated by the San Francisco bond case (1902) and that of the United States Steel bonds, which it was proposed to issue, partly for the retirement of preferred stock and partly for betterments. Syndicate agreements provide, as a rule, that the participants shall take their proportion of the new securities issued, and find a way to dispose of them. It has been a common habit for syndicate members to make contracts for the sale of the securities \"when, as, and if issued,\" so as to get them off their hands as soon as possible. In the case of most of the companies promoted or reorganized by Mr. Morgan, the syndicate members were expected to take their proportion of the securities, unless it was specifically agreed that the managers were to dispose of them. No negotiable certificates were issued permitting of the transfer of subscriptions, as in the case of the San Francisco Street Railway Company, financed by Brown Brothers & Co. The subscriptions of the latter are dealt in on the curb, exactly like stocks.\n\nThe trouble in the case of the 'Frisco bonds doubtless arose from the fact that the agreement provided that the members should take the stock to which they were entitled. They might also be compelled to take the new bonds unless the bankers were able to sell them to better advantage — or such part as the bankers did not sell. It was possibly inadvertence on the part of the subscribers that caused them to sell the new 'Frisco bonds, not knowing whether they would have the certificates to deliver; or, they may have thought there would be \"enough to go around\" when $20,000,000 were issued. The small amount of San Francisco bonds that came out at the start, as well as the possibility that only $50,000,000, instead of $250,000,000 of United States Steel bonds might have been issued, illustrate two of the dangers that may arise from selling securities in advance. In the one case a temporary scarcity rendered it possible to run the price up to a fictitious figure, assuming that the contract was literally enforced which compelled the seller to deliver them the moment they were issued. In the second instance, a smaller issue of United States Steel bonds would render it necessary for the seller to deliver a really more valuable security than he thought he had sold, and he might have to take a loss.\n\nOf course, there is always the risk that plans may be changed and the securities will not be issued at all. A notable instance which caused quite an uproar was the announcement of a new issue of India stocks by the British Government some years ago. These were extensively traded in \"when issued,\" but the Government changed its mind, and all of the transactions had to be declared off."
+    },
+    {
+      "title": "The Tipster's Reliability",
+      "concept": null,
+      "category": "psychology",
+      "tags": [
+        "neutral",
+        "tipster",
+        "hindsight-bias",
+        "advisory",
+        "credibility"
+      ],
+      "synopsis": "Nelson introduces a piece written by an advertising tipster, noting that tipsters are generally less trustworthy guides than honest brokers and are typically skilled at explaining market moves only after they have already occurred.",
+      "signals": [
+        "promotional tipster literature presented as market analysis",
+        "commentary that explains a move only after it has already run its course"
+      ],
+      "psychology": "Hindsight bias: tipsters appear insightful by narrating price moves after the fact rather than genuinely forecasting them, which readers should discount accordingly.",
+      "keywords": {
+        "chart": [],
+        "news_sentiment": [
+          "stock tipster",
+          "market advisory service",
+          "hindsight market commentary",
+          "advertising tipster"
+        ]
+      },
+      "content": "The Tipster's Point of View.\n\nThe stock market from the tipster's point of view is not uninteresting. As a guide, however, he is invariably less valuable than an honest broker, and is usually very clever in \"calling\" market movements after they have run their course.\n\nThe following \"study\" of stock speculation is the work of an advertising tipster, and the reader will be his own judge of its value."
+    },
+    {
+      "title": "Insider Manipulation: The Accumulation Phase of a Bull Campaign",
+      "concept": "Insider Accumulation Campaign",
+      "category": "trend-framework",
+      "tags": [
+        "bullish",
+        "accumulation",
+        "manipulation",
+        "smart-money",
+        "leaders",
+        "bear-arguments",
+        "shakeout"
+      ],
+      "synopsis": "A tipster's account claims that large operators plan bull campaigns in advance, spreading bearish narratives (elections, war scares, tight money, crop damage) to induce public selling while quietly accumulating stock, with 'leader' stocks advancing first before laggards follow.",
+      "signals": [
+        "persistent bearish news narratives while price fails to break down further",
+        "market rising in the face of bad news",
+        "leading stocks advancing rapidly while other issues remain flat, followed later by laggards catching up",
+        "gradual, uneven early advance with occasional breaks designed to encourage more short selling"
+      ],
+      "psychology": "Crowd susceptibility to fear-driven narratives (war, tight money, elections) lets insiders accumulate at depressed prices while convincing the public to stay bearish or keep selling.",
+      "keywords": {
+        "chart": [
+          "accumulation phase",
+          "leader stocks breakout",
+          "price ignoring bad news",
+          "smart money buying dips"
+        ],
+        "news_sentiment": [
+          "war scare",
+          "tight money",
+          "crop damage news",
+          "election uncertainty",
+          "bear campaign rumors"
+        ]
+      },
+      "content": "WALL STREET'S GREAT GAME.\n\nOver 90 per cent, of the transactions on the Exchange are purely speculative— mere betting on quotations. So, likewise, 90 per cent, of the fluctuations are based on manipulation, and not on the values of the properties or outside conditions. Good or bad crops have a very close relationship with the country's actual prosperity, and should be the paramount factor in stock market values; but the Insiders are supreme in Wall Street, and manipulate prices up and down without much regard for crops, earnings or any outside factors. Nobody can shut his eyes to the fact that in a bull market (that is, when insiders are long), stocks go up in the face of bad news, and in a bear market (insiders short), prices go down, no matter how rosy the outlook. Every extended movement is planned in advance and controlled throughout by the shrewdest financial generals in the world. They know the actual — not the published — conditions of the properties whose stocks are to be handled. They know when natural conditions warrant a bull or a bear campaign. They leave nothing to chance, but their trump card is the weakness of human nature.\n\nWhen the plans have been arranged for a bull campaign, or extended upward movement, every sort of bear argument imaginable is used to induce the public to sell; elections, war scares, stringent money, damaged crops, gold exports, etc., etc., are resurrected and used effectively year after year. Meanwhile, the insiders are quietly accumulating stocks and checking every advance at certain figures. Finally, when all is ready, and the vast majority of speculators bearish, and declines seem inevitable, the bull market commences — often upon the actual happening of some anticipated bad news. The advance is at first very gradual; some stocks rise, others remain stationary, while a break is made in one or two, to encourage the bears in putting out more \"short lines.\" Presently the \"leaders\" advance more rapidly, and the others begin to move up. Each stock has its individual range and peculiarity in moving, though toward the end of a campaign those stocks which have been lagging behind come forward with a rush. The importance, therefore, of confining your attention to the leaders during the first half of a campaign, can readily be seen. The money made on them can be transferred to the \"specialties\" before the latter have had their advance."
+    },
+    {
+      "title": "Distribution and the Bull Market Top",
+      "concept": "Distribution Top",
+      "category": "reversal",
+      "tags": [
+        "bearish",
+        "distribution",
+        "euphoria",
+        "topping",
+        "greed",
+        "unloading"
+      ],
+      "synopsis": "As the bull campaign matures, rising prices and bullish press create public euphoria and a final buying rush; insiders use this demand to 'unload' their holdings, after which the market stalls and gradually turns down despite continued good news, marking the top.",
+      "signals": [
+        "a final rush of buying with heavy volume and great public excitement",
+        "unanimous bullish sentiment in the press with 'not a cloud in the financial horizon'",
+        "price fails to advance further despite continued good news",
+        "gradual decline punctuated by repeated false upward rallies after the peak"
+      ],
+      "psychology": "Public greed and FOMO peak near the top just as insiders quietly distribute ('unload') their shares into that demand, so good news stops moving price and the trend reverses.",
+      "keywords": {
+        "chart": [
+          "blow-off top",
+          "distribution volume spike",
+          "failure to make new highs on good news",
+          "false rally after top"
+        ],
+        "news_sentiment": [
+          "market euphoria",
+          "record highs bullish sentiment",
+          "good news but market stalls",
+          "insider selling into strength"
+        ]
+      },
+      "content": "During all this time there have been thousands of fluctuations, like surface waves, but the tide is on the flood and prices steadily rise. Every one becomes enthusiastic over improving business. The \"sneaking\" bull market has developed into a \"creeping\" bull market and the \"lambs\" are at last making money. Finally there comes a grand rush to buy, accompanied with great excitement and the wildest optimistic rumors. Enormous quantities of stocks are handled, and this is the finish, for a time, at least, of the bull campaign. Insiders are \"unloading\"; and although newspapers, financial writers, news bureaus, and every bull artifice that can be devised, are used to \"jolly\" the public into buying, though everything looks rosy and there is not a cloud in the financial horizon, the market comes to a stand. Spite of good news prices sag. Gradually but surely and with many false upward starts, the market falls."
+    }
+  ]
+}

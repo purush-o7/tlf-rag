@@ -1,0 +1,173 @@
+{
+  "book": "selden-1912-psychology-of-the-stock-market",
+  "chapter": "03_confusing-the-present-with-the-futurediscounting",
+  "passage": 1,
+  "units": [
+    {
+      "title": "Overextended Speculators Drive Absurd Fluctuations",
+      "concept": "Overextension / Forced Covering",
+      "category": "behavioral-bias",
+      "tags": [
+        "bearish",
+        "bullish",
+        "short-covering",
+        "panic",
+        "overextension",
+        "capitulation",
+        "equities"
+      ],
+      "synopsis": "Traders who are overloaded with a position (short or long) become hypersensitive to minor news because their exposure magnifies fear, causing them to buy or dump stock on trivial or even absurd pretexts.",
+      "signals": [
+        "Sharp, seemingly irrational price move on flimsy or unrelated news",
+        "Market-wide short covering rally on minor bullish news",
+        "Heavy long liquidation ('throwing stock') on a minor or irrelevant negative rumor",
+        "Move size disproportionate to the actual news content"
+      ],
+      "psychology": "A trader's fear (or greed) scales with the size of their position rather than with the actual significance of the news; an overloaded short fears any bullish news, an overloaded long fears any bearish rumor, however absurd.",
+      "keywords": {
+        "chart": [
+          "short covering rally",
+          "capitulation spike",
+          "low volume news spike",
+          "overbought reversal",
+          "forced liquidation candle"
+        ],
+        "news_sentiment": [
+          "short squeeze",
+          "margin call selling",
+          "panic buying rumor",
+          "irrelevant geopolitical rumor market reaction"
+        ]
+      },
+      "content": "It is the overextended speculator who causes most of the fluctuations\nthat look absurd to the sober observer. It does not take much to make\na man buy when he is short of stocks “up to his neck.” A bit of news\nwhich he would regard as insignificant at any other time will then\nassume an exaggerated importance in his eyes. His fears increase in\ngeometrical proportion to the size of his line of stocks. Likewise the\noverloaded bull may begin to “throw his stocks” on some absurd story of\na war between Honduras and Roumania, without even stopping to look up\nthe geographical location of the countries involved."
+    },
+    {
+      "title": "Fear of What 'The Other Fellow' Will Do",
+      "concept": "Reflexive Fear of Crowd Reaction",
+      "category": "psychology",
+      "tags": [
+        "neutral",
+        "fear",
+        "crowd-behavior",
+        "rumor",
+        "small-moves",
+        "risk"
+      ],
+      "synopsis": "Small, seemingly absurd market fluctuations arise not from the news itself but from traders' fear that others will act (or panic-sell) on that news, creating a self-reinforcing chain of anticipatory selling.",
+      "signals": [
+        "Minor decline following an unimportant rumor with no real fundamental impact",
+        "Selling driven by fear of a possible bear raid rather than the underlying fact",
+        "Widespread 'lightening of load' by many holders acting on the same shared fear"
+      ],
+      "psychology": "One need not personally believe a rumor to act on it; fear that other market participants might act on it (or that bears might exploit it as a pretext for a raid) is enough to trigger defensive selling, and this fear compounds across many similarly-minded holders.",
+      "keywords": {
+        "chart": [
+          "minor gap down on rumor",
+          "low-conviction sell-off",
+          "quick fade after rumor spike"
+        ],
+        "news_sentiment": [
+          "bear raid rumor",
+          "market reaction to unfounded rumor",
+          "crowd anticipation selling",
+          "rumor-driven decline"
+        ]
+      },
+      "content": "Fluctuations based on absurdities are always relatively small. They\nare due to an exaggerated fear of what “the other fellow” may do.\nPersonally, you do not fear a war between Honduras and Roumania; but\nmay not the rumor be seized upon by the bears as an excuse for a raid?\nAnd you have too many stocks to be comfortable if such a break should\noccur. Moreover, even if the bears do not raid the market, will there\nnot be a considerable number of persons who, like yourself, will fear\nsuch a raid, and will therefore lighten their load of stocks, thus\ncausing some decline?"
+    },
+    {
+      "title": "The Professional Trader Trades the Crowd's Reaction, Not the Facts",
+      "concept": "Tape Reading / Trading the Crowd's Reaction",
+      "category": "psychology",
+      "tags": [
+        "neutral",
+        "short-term",
+        "tape-reading",
+        "crowd-behavior",
+        "professional-trading"
+      ],
+      "synopsis": "Professional short-term traders base decisions not on the news itself but on what they observe the news is actually causing other participants to do, monitored via order flow on the floor or tape.",
+      "signals": [
+        "Divergence between the 'importance' of a news item and its actual observed impact on order flow",
+        "Real-time shifts in buying/selling pressure on the tape following a news release"
+      ],
+      "psychology": "Short-term professional operators shift their basis for action from 'what is true' to 'what others believe and are doing,' effectively trading the crowd's reaction rather than the underlying fact.",
+      "keywords": {
+        "chart": [
+          "tape reading",
+          "order flow shift after news",
+          "intraday reaction to headline"
+        ],
+        "news_sentiment": [
+          "market reaction vs news importance",
+          "order flow sentiment",
+          "floor trader positioning"
+        ]
+      },
+      "content": "The professional trader, following this line of reasoning to the limit,\neventually comes to base all his operations for short turns in the\nmarket not on the facts but on what he believes the facts will cause\nothers to do—or more accurately, perhaps, on what he _sees_ that the\nnews _is_ causing others to do; for such a trader is likely to keep his\nfinger constantly on the pulse of buying and selling as it throbs on\nthe floor of the Exchange or as recorded on the tape."
+    },
+    {
+      "title": "The Danger of the 'They' Theory for Non-Professionals",
+      "concept": "They Theory (Second-Guessing the Crowd)",
+      "category": "behavioral-bias",
+      "tags": [
+        "neutral",
+        "overthinking",
+        "discounting",
+        "retail",
+        "risk",
+        "crowd-behavior"
+      ],
+      "synopsis": "Non-professional traders should avoid trying to out-guess what 'others' will do, since this speculative second-guessing abandons common sense, and the market usually discounts even mere possibilities faster than an individual can profitably anticipate.",
+      "signals": [
+        "Trader rationale based primarily on assumptions about what other market participants believe, rather than direct analysis",
+        "Attempts to trade ahead of a 'discounted possibility' rather than a confirmed fact"
+      ],
+      "psychology": "Speculating about others' irrationality is itself a trap that abandons independent judgment; it is dangerous because it assumes others are foolish while overestimating one's own ability to out-time the market's discounting mechanism.",
+      "keywords": {
+        "chart": [
+          "market discounting rumor before confirmation",
+          "priced-in expectation"
+        ],
+        "news_sentiment": [
+          "market already priced in",
+          "discounting a possibility",
+          "crowd psychology second-guessing"
+        ]
+      },
+      "content": "The non-professional, however, will do well not to let his mind stray\ntoo far into the unknown territory of what others may do. Like the\n“They” theory of values, it is dangerous ground in that it leads\ntoward the abdication of common sense; and after all, others may not\nprove to be such fools as we think they are. While the market is likely\nto discount even a possibility, the chances are very much against _our_\nbeing able to discount the possibility profitably."
+    },
+    {
+      "title": "Avoid Historical Parallels — Analyze Each Situation Individually",
+      "concept": "Case-by-Case Market Analysis",
+      "category": "trend-framework",
+      "tags": [
+        "neutral",
+        "discounting",
+        "news-cycle",
+        "framework",
+        "extreme-prices"
+      ],
+      "synopsis": "Rather than relying on rules or historical analogies, each market situation should be broken into its component elements and analyzed fresh, since extreme prices tend to occur precisely when news is most emphatic and widely known, after which the trader must reassess forward.",
+      "signals": [
+        "Price reaching an extreme coinciding with peak news saturation/emphasis on the topic",
+        "Reliance on a 'historical parallel' as the sole basis for a trade thesis",
+        "Situations composed of familiar elements but combined in a new way"
+      ],
+      "psychology": "There is a temptation to reduce markets to fixed rules or historical analogies for comfort, but genuine analysis requires treating each situation as new and forward-looking, since maximum news dissemination often marks the price extreme itself.",
+      "keywords": {
+        "chart": [
+          "blow-off top on peak news coverage",
+          "climax price at news saturation",
+          "reversal after extreme sentiment"
+        ],
+        "news_sentiment": [
+          "peak media coverage of story",
+          "widely disseminated news extreme",
+          "news saturation reversal signal"
+        ]
+      },
+      "content": "In this matter of discounting, as in connection with most other stock\nmarket phenomena, the most useful hint that can be given is to avoid\nall efforts to reduce the movement of prices to rules, measures, or\nsimilarities and to analyze each case by itself. Historical parallels\nare likely to be misleading. Every situation is new, though usually\ncomposed of familiar elements. Each element must be weighed by itself\nand the probable result of the combination estimated. In most cases\nthe problem is by no means impossible, but the student must learn to\nlook into the future and to consider the present only as a guide to\nthe future. Extreme prices will come at the time when the news is most\nemphatic and most widely disseminated. When that point is passed the\nquestion must always be, “What next?”"
+    }
+  ]
+}

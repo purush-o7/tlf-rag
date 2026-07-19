@@ -1,0 +1,170 @@
+{
+  "book": "mackay-1841-extraordinary-popular-delusions",
+  "chapter": "33_the-rosicrucians",
+  "passage": 2,
+  "units": [
+    {
+      "title": "Decline and Quiet Persistence of the Rosicrucian Sect in England",
+      "concept": null,
+      "category": "psychology",
+      "tags": [
+        "neutral",
+        "fringe-belief",
+        "low-attention",
+        "survivorship",
+        "in-group",
+        "historical",
+        "obscure-publication"
+      ],
+      "synopsis": "After losing prominence, the sect drew little public attention, yet occasional obscure works kept appearing solely to prove the belief system had not died out.",
+      "signals": [
+        "declining public attention/interest over time",
+        "sparse, low-circulation 'proof of life' publications appearing intermittently",
+        "niche insider works that fail to attract notice from the wider public"
+      ],
+      "psychology": "Fringe adherents feel compelled to periodically demonstrate their belief system's continued existence even after the wider public has lost interest — identity investment in the belief outlives its social or evidentiary support.",
+      "keywords": {
+        "chart": [],
+        "news_sentiment": [
+          "fringe theory",
+          "niche following",
+          "dormant narrative",
+          "obscure publication",
+          "declining interest"
+        ]
+      },
+      "content": "After his time there was some diminution of the sect in England. They excited but little attention, and made no effort to bring themselves into notice. Occasionally some obscure and almost incomprehensible work made its appearance, to shew the world that the folly was not extinguished. Eugenius Philalethes, a noted alchymist, who has veiled his real name under this assumed one, translated _The Fame and Confession of the Brethren of the Rosie Cross_, which was published in London in 1652. A few years afterwards, another enthusiast, named John Heydon, wrote two works on the subject: the one entitled _The Wise Man's Crown, or the Glory of the Rosie Cross_; and the other, _The Holy Guide, leading the way to unite Art and Nature with the Rosie Crosse uncovered_. Neither of these attracted much notice."
+    },
+    {
+      "title": "Heydon's Claims of Miraculous Powers and Credulous Testimony",
+      "concept": null,
+      "category": "behavioral-bias",
+      "tags": [
+        "credulity",
+        "authority-bias",
+        "confirmation-bias",
+        "anecdote",
+        "guru",
+        "supernatural-claims",
+        "unfalsifiable"
+      ],
+      "synopsis": "Heydon presents secondhand, unverifiable anecdotes of miracle-working 'brethren' as proof of his sect's supernatural authority, illustrating how dramatic testimony substitutes for evidence.",
+      "signals": [
+        "reliance on unverifiable personal anecdotes as 'proof'",
+        "appeals to secret or insider knowledge held only by a select few",
+        "claims of powers conveniently impossible to test or falsify (controlling weather, curing all disease, transmuting metals)",
+        "vague deferred promises of revelation ('when I see you again, I will tell you')"
+      ],
+      "psychology": "Belief in a charismatic authority figure is reinforced by dramatic, unfalsifiable anecdotes rather than evidence — prior investment in the doctrine makes any anecdote, however implausible, feel confirmatory.",
+      "keywords": {
+        "chart": [],
+        "news_sentiment": [
+          "guru claims",
+          "insider secret",
+          "unverified testimonial",
+          "miracle claim",
+          "too good to be true"
+        ]
+      },
+      "content": "A third book was somewhat more successful; it was called _A new Method of Rosicrucian Physic; by John Heydon, the servant of God and the Secretary of Nature_. A few extracts will shew the ideas of the English Rosicrucians about this period. Its author was an attorney, \"practising (to use his own words) at Westminster Hall all term times as long as he lived, and in the vacations devoting himself to alchymical and Rosicrucian meditation.\" In his preface, called by him an Apologue for an Epilogue, he enlightens the public upon the true history and tenets of his sect. Moses, Elias, and Ezekiel were, he says, the most ancient masters of the Rosicrucian philosophy. Those few then existing in England and the rest of Europe, were as the eyes and ears of the great king of the universe, seeing and hearing all things; seraphically illuminated; companions of the holy company of unbodied souls and immortal angels; turning themselves, Proteus-like, into any shape, and having the power of working miracles. The most pious and abstracted brethren could slack the plague in cities, silence the violent winds and tempests, calm the rage of the sea and rivers, walk in the air, frustrate the malicious aspect of witches, cure all diseases, and turn all metals into gold. He had known in his time two famous brethren of the Rosie Cross, named Walfourd and Williams, who had worked miracles in his sight, and taught him many excellent predictions of astrology and earthquakes. \"I desired one of these to tell me,\" says he, \"whether my complexion were capable of the society of my good genius. 'When I see you again,' said he (which was when he pleased to come to me, for I knew not where to go to him), 'I will tell you.' When I saw him afterwards, he said, 'You should pray to God; for a good and holy man can offer no greater or more acceptable service to God than the oblation of himself--his soul.' He said also, that the good genii were the benign eyes of God, running to and fro in the world, and with love and pity beholding the innocent endeavours of harmless and single-hearted men, ever ready to do them good and to help them.\""
+    },
+    {
+      "title": "Heydon's Invented Doctrine: Fasting Without Food and Ritual Symbolism",
+      "concept": null,
+      "category": "behavioral-bias",
+      "tags": [
+        "motivated-reasoning",
+        "doubling-down",
+        "rationalization",
+        "ritual",
+        "dogma",
+        "cult-practice",
+        "escalation"
+      ],
+      "synopsis": "Heydon builds increasingly convoluted rationalizations to defend the claim that eating is unnecessary, then describes an invented ritual symbol and secret meeting places, showing how a doctrine expands ad hoc to explain away contradictions.",
+      "signals": [
+        "escalating, elaborate rationalizations when a core claim meets an obvious contradiction (e.g., a 'plaster of meat' substituting for eating)",
+        "appeals to obscure or distant precedent to support an implausible claim",
+        "invented rituals or symbols carrying heavy meaning but no external verification",
+        "secret, unlocatable meeting places that shield the belief from outside scrutiny"
+      ],
+      "psychology": "When a core belief is threatened by obvious counter-evidence, adherents generate increasingly convoluted rationalizations rather than abandoning the belief — motivated reasoning and escalation of commitment.",
+      "keywords": {
+        "chart": [],
+        "news_sentiment": [
+          "rationalization",
+          "cognitive dissonance",
+          "unfalsifiable claim",
+          "cult doctrine",
+          "secret society"
+        ]
+      },
+      "content": "Heydon held devoutly true that dogma of the Rosicrucians which said that neither eating nor drinking was necessary to men. He maintained that any one might exist in the same manner as that singular people dwelling near the source of the Ganges, of whom mention was made in the travels of his namesake, Sir Christopher Heydon, who had no mouths, and therefore could not eat, but lived by the breath of their nostrils; except when they took a far journey, and then they mended their diet with the smell of flowers. He said that in really pure air \"there was a fine foreign fatness,\" with which it was sprinkled by the sunbeams, and which was quite sufficient for the nourishment of the generality of mankind. Those who had enormous appetites, he had no objection to see take animal food, since they could not do without it; but he obstinately insisted that there was no necessity why they should _eat_ it. If they put a plaster of nicely-cooked meat upon their epigastrium, it would be sufficient for the wants of the most robust and voracious! They would by that means let in no diseases, as they did at the broad and common gate, the mouth, as any one might see by example of drink; for all the while a man sat in water, he was never athirst. He had known, he said, many Rosicrucians, who by applying wine in this manner, had fasted for years together. In fact, quoth Heydon, we may easily fast all our life, though it be three hundred years, without any kind of meat, and so cut off all danger of disease.\n\nThis \"sage philosopher\" further informed his wondering contemporaries that the chiefs of the doctrine always carried about with them to their place of meeting their symbol, called the R.C. which was an ebony cross, flourished and decked with roses of gold; the cross typifying Christ's sufferings upon the cross for our sins, and the roses of gold the glory and beauty of his Resurrection. This symbol was carried alternately to Mecca, Mount Calvary, Mount Sinai, Haran, and to three other places, which must have been in mid-air, called _Cascle_, _Apamia_ and _Chaulateau Virissa Caunuch_, where the Rosicrucian brethren met when they pleased, and made resolution of all their actions. They always took their pleasures in one of these places, where they resolved all questions of whatsoever had been done, was done, or should be done in the world, from the beginning to the end thereof. \"And these,\" he concludes, \"are the men called Rosicrucians!\""
+    },
+    {
+      "title": "Addison's Rosicrucian: The Great Secret Was Only Contentment",
+      "concept": null,
+      "category": "psychology",
+      "tags": [
+        "deflation",
+        "mystique",
+        "rationalization",
+        "neutral",
+        "hype-vs-reality",
+        "insight",
+        "grandiose-language"
+      ],
+      "synopsis": "A century-old mystical doctrine, when pressed, turns out to describe nothing more than ordinary contentment dressed in extravagant metaphor — grandiose language masking a mundane core.",
+      "signals": [
+        "florid, metaphor-heavy language used to describe a claimed 'secret' or special edge",
+        "when questioned closely, the impressive claim reduces to a common, unremarkable truth",
+        "listener must mentally 'translate' jumbled language to find the real, trivial meaning underneath"
+      ],
+      "psychology": "Grandiose rhetoric can create the illusion of a special, hidden edge; stripped of its language, the substance is often ordinary — a caution against mistaking eloquence or mystique for genuine informational advantage.",
+      "keywords": {
+        "chart": [],
+        "news_sentiment": [
+          "overhyped secret",
+          "buzzword",
+          "jargon-heavy pitch",
+          "substance vs hype",
+          "snake oil"
+        ]
+      },
+      "content": "Towards the end of the seventeenth century, more rational ideas took possession of the sect, which still continued to boast of a few members. They appear to have considered that contentment was the true philosopher's stone, and to have abandoned the insane search for a mere phantom of the imagination. Addison, in _The Spectator_,[45] gives an account of his conversation with a Rosicrucian; from which it may be inferred that the sect had grown wiser in their deeds, though in their talk they were as foolish as ever. \"I was once,\" says he, \"engaged in discourse with a Rosicrucian about the great secret. He talked of the secret as of a spirit which lived within an emerald, and converted every thing that was near it to the highest perfection that it was capable of. 'It gives a lustre,' says he, 'to the sun, and water to the diamond. It irradiates every metal, and enriches lead with all the properties of gold. It heightens smoke into flame, flame into light, and light into glory.' He further added, 'that a single ray of it dissipates pain and care and melancholy from the person on whom it falls. In short,' says he, 'its presence naturally changes every place into a kind of heaven.' After he had gone on for some time in this unintelligible cant, I found that he jumbled natural and moral ideas together into the same discourse, and that his great secret was nothing else but content.\"\n\n[45] No. 574. Friday, July 30th, 1714."
+    },
+    {
+      "title": "Jacob Böhmen: From Tradesman to Prophet, and the Persistence of His Sect Despite Persecution",
+      "concept": null,
+      "category": "psychology",
+      "tags": [
+        "identity-fusion",
+        "sunk-cost",
+        "persecution",
+        "martyrdom",
+        "in-group-loyalty",
+        "founder-effect",
+        "escalation"
+      ],
+      "synopsis": "A shoemaker abandons his stable trade after encountering Rosicrucian ideas, sinks into poverty writing alchemical-religious works, ignores official warnings to stop, and his disciples later endure imprisonment, torture, and even execution for the same belief.",
+      "signals": [
+        "abandonment of a stable livelihood to pursue an all-consuming belief system",
+        "continued escalation of commitment after official warnings or losses ('neglected this good advice' after being reprimanded)",
+        "founder's followers persisting and radicalizing after his death",
+        "believers absorbing severe costs (imprisonment, torture, execution) rather than exiting the belief"
+      ],
+      "psychology": "Strong identification with a novel belief system can override rational cost-benefit calculation — believers escalate commitment in the face of warnings, financial ruin, and even mortal danger, and this commitment often transfers to a founder's disciples after his death.",
+      "keywords": {
+        "chart": [],
+        "news_sentiment": [
+          "cult founder",
+          "escalating commitment",
+          "persecution of believers",
+          "sunk cost fallacy",
+          "followers double down"
+        ]
+      },
+      "content": "JACOB BÖHMEN.\n\nIt is now time to speak of Jacob Böhmen, who thought he could discover the secret of the transmutation of metals in the Bible, and who invented a strange heterogeneous doctrine of mingled alchymy and religion, and founded upon it the sect of the Aurea-crucians. He was born at Görlitz, in Upper Lusatia, in 1575, and followed till his thirtieth year the occupation of a shoemaker. In this obscurity he remained, with the character of a visionary and a man of unsettled mind, until the promulgation of the Rosicrucian philosophy in his part of Germany, toward the year 1607 or 1608. From that time he began to neglect his leather, and buried his brain under the rubbish of metaphysics. The works of Paracelsus fell into his hands; and these, with the reveries of the Rosicrucians, so completely engrossed his attention, that he abandoned his trade altogether, sinking, at the same time, from a state of comparative independence into poverty and destitution. But he was nothing daunted by the miseries and privations of the flesh; his mind was fixed upon the beings of another sphere, and in thought he was already the new apostle of the human race. In the year 1612, after a meditation of four years, he published his first work, entitled _Aurora, or the Rising of the Sun_; embodying the ridiculous notions of Paracelsus, and worse confounding the confusion of that writer. The philosopher's stone might, he contended, be discovered by a diligent search of the Old and New Testaments, and more especially of the Apocalypse, which alone contained all the secrets of alchymy. He contended that the divine grace operated by the same rules, and followed the same methods, that the divine providence observed in the natural world; and that the minds of men were purged from their vices and corruptions in the very same manner that metals were purified from their dross, namely, by fire.\n\nBesides the sylphs, gnomes, undines, and salamanders, he acknowledged various ranks and orders of demons. He pretended to invisibility and absolute chastity. He also said that, if it pleased him, he could abstain for years from meat and drink, and all the necessities of the body. It is needless, however, to pursue his follies any further. He was reprimanded for writing this work by the magistrates of Görlitz, and commanded to leave the pen alone and stick to his wax, that his family might not become chargeable to the parish. He neglected this good advice, and continued his studies; burning minerals and purifying metals one day, and mystifying the Word of God on the next. He afterwards wrote three other works, as sublimely ridiculous as the first. The one was entitled _Metallurgia_, and has the slight merit of being the least obscure of his compositions. Another was called _The Temporal Mirror of Eternity_; and the last his _Theosophy revealed_, full of allegories and metaphors,\n\n\"All strange and geason,\nDevoid of sense and ordinary reason.\"\n\nBöhmen died in 1624, leaving behind him a considerable number of admiring disciples. Many of them became, during the seventeenth century, as distinguished for absurdity as their master; amongst whom may be mentioned Gifftheil, Wendenhagen, John Jacob Zimmermann, and Abraham Frankenberg. Their heresy rendered them obnoxious to the Church of Rome; and many of them suffered long imprisonment and torture for their faith. One, named Kuhlmann, was burned alive at Moscow, in 1684, on a charge of sorcery. Böhmen's works were translated into English, and published, many years afterwards, by an enthusiast named William Law."
+    }
+  ]
+}

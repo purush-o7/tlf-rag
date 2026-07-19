@@ -1,0 +1,183 @@
+{
+  "book": "nelson-1903-abc-of-stock-speculation",
+  "chapter": "13_chapter-xxv",
+  "passage": 0,
+  "units": [
+    {
+      "title": "The Consolidated Exchange's Disputed 'Primary Market' Claim",
+      "concept": null,
+      "category": "general",
+      "tags": [
+        "neutral",
+        "market-structure",
+        "exchange",
+        "institutional",
+        "historical",
+        "primary-market",
+        "regulation"
+      ],
+      "synopsis": "Describes the origins of the New York Consolidated Stock Exchange (from mining and oil certificate trading to Stock Exchange share dealing) and refutes its claim to be a 'primary market,' noting that only the Stock Exchange's quotations are legally recognized and that Consolidated memberships were priced far below Stock Exchange memberships.",
+      "signals": [
+        "exchange cannot deal in many inactive stocks that are listed elsewhere",
+        "large disparity in membership price versus the recognized primary exchange ($2,500 vs $83,000 in 1902)",
+        "quotations not recognized as official in legal disputes",
+        "history of scandalous failures and bucket-shop representation within the institution"
+      ],
+      "psychology": "An exchange cultivates an appearance of legitimacy and primacy to attract credulous small speculators, even though its actual authority and market depth are limited.",
+      "keywords": {
+        "chart": [
+          "consolidated exchange",
+          "stock exchange membership price",
+          "exchange quotations"
+        ],
+        "news_sentiment": [
+          "exchange history",
+          "market structure regulation",
+          "exchange membership value",
+          "bucket shop scandal"
+        ]
+      },
+      "content": "The speculator should have a clear idea of the Consoli-\ndated Exchange, its advantages and disadvantages and rela-\ntion to the Stock Exchange. This is necessary inasmuch\nas the Consolidated Exchange has at times afforded a mar-\nket for many thousand small speculators in stocks, particu-\narly those living out of town. The Consolidated Exchange\nis generally advertised as the \"N. Y. Con. Stock Ex-\nchange.\" It is a consolidation of a mining exchange and\nan oil exchange. In the '70's and '80's it was the scene\nof violent speculation in mining stocks, and certificates\nrepresenting crude oil in lots of 1,000 barrels. Accom-\npanying the decline of speculation in mining shares and\noil certificates, the members decided to trade in the active\nstocks dealt in on the Stock Exchange. To-day the trad-\ning in mining shares is on a nominal basis only, while\nthe pipe line certificate as a speculative factor has been\nentirely eliminated, hence the name New York Consoli-\ndated Stock and Petroleum Exchange is a misnomer, and\nthe substitution of the assumed title — \"N. Y. Con. Stock\nExchange.\" Almost the entire floor of the Consolidated\nExchange is now devoted to dealing in Stock Exchange\nshares. In the main, the dealings are confined to frac-\ntured lots; in fact the bulk of the trading is in 10 share-\n\n130 THE ABC OF STOCK SPECULATION.\n\nlots. Certain members of the Consolidated Exchange\nare accustomed to say that their Board is the \"primary\nmarket\" for speculation in fractional lots. This is not so.\nThe Stock Exchange is the primary market for the sale of\neach and every stock dealt in thereon. On its quotations,\nquestions before courts of law are decided and its prices are\nrecognized as official in any legal dispute involving the\nprice of 1 share or its multiple. Then again, inasmuch,\nas it is impossible to deal on the Consolidated Exchange\nin many inactive stocks listed on the Stock Exchange, the\nlimitations of such a market obviously make the claim to a\n\"primary market\" absurd. And again, it is possible to\nconceive of the complete elimination of the Consolidated\nExchange, without thereby affecting investors, speculators,\nor those corporate interests which have listed their se-\ncurities on the Stock Exchange after compliance with the\nrules of the latter institution.\n\nWhether the Consolidated Exchange is or is not a useful\npublic institution are questions which will not be an-\nswered here. Membership on the Consolidated Excliange\nis nominally quoted at $2,500. Stock Exchange member-\nships (in 1902) commanded $83,000. The disparity in\nvalues is also calculated to cheapen the \"primary market\"\nclaim. In connection with the Consolidated Exchango\nthere have been many scandalous failures in which credu-\nlous investors have in the aggregate been robbed of a large\namount of money. Bucket shops have secured representa-\ntion in the institution, and the later-day management has\nnot yet been able to overcome the corruption which was\nfostered in the early '^D's,"
+    },
+    {
+      "title": "Quotation Speed as a Trading Advantage",
+      "concept": "Information/Speed Advantage",
+      "category": "general",
+      "tags": [
+        "neutral",
+        "information-asymmetry",
+        "ticker",
+        "quotation-lag",
+        "speed-edge",
+        "market-structure"
+      ],
+      "synopsis": "Explains how the Consolidated Exchange relied on slower tickers and a hand-posted blackboard for Stock Exchange quotations, so traders with access to the fast ticker or a direct phone line to the Stock Exchange floor could trade at a real price/speed advantage over competitors.",
+      "signals": [
+        "blackboard quotations posted manually and lagging the ticker",
+        "two classes of ticker service: fast (Stock Exchange members only) vs slower (Consolidated Exchange, hotels, public)",
+        "access to a fast ticker or direct telephone line to the floor",
+        "ability to undersell or outbid rivals by fractions or full points during a broad/excited market"
+      ],
+      "psychology": "Possessing faster, more current information breeds confidence to quote aggressively against rivals who are, unknowingly, trading on stale prices.",
+      "keywords": {
+        "chart": [
+          "ticker quote lag",
+          "quotation delay",
+          "fast ticker vs slow ticker"
+        ],
+        "news_sentiment": [
+          "market data speed",
+          "quotation service",
+          "information asymmetry trading"
+        ]
+      },
+      "content": "Of all Consolidated Exchange assets and possessions fig-\nuratively the most valual)le is the \"black-board.\" This\n\"black-board\" is the largest in the country. Its length\nis almost that of a city block. Two men are employed\nfrom 10 A. M. to 3 P. M. to post thereon the quotations\nreceived by a telegraph operator who calls them oif as rap-\nidly as they are received. Where the quotations come from\nno one knows, as the Stock Exchange does not recognize\nthe Consolidated Exchange and would not permit it to\nuse the official prices if any means could be devised to ex-\nclusively hold them. It is reasonable to believe, however,\nthat the Consolidated Exchange has at some remote point\nsecured a Stock Exchange ticker or connection with a\ntelegraph wire on which Stock Exchange quotations are\ntransmitted. There are two stock quotation telegraph\ncompanies. One supplies tickers transmitting quotations\nto Stock Exchange members exclusively. That is the fast-\nest ticker service. The other, and slower ticker, by per-\nhaps one or two minutes, can be obtained by Consolidated\nExchange firms, hotels and public places generally, pro-\nvided two members of the Stock Exchange will indorse\nthe application of the person who wishes to rent one or\nmore. On the floor of the Consolidated Exchange there\nare two of the slower tickers separated from and apart\nfrom the blackboard. Many efforts have been made by\nthe Stock Exchange to have those tickers removed, but in\nthe legal contests resulting from such attempts the Con-\nsolidated Exchange has successfully maintained its right\nto possession and use. How the two tickers on the Con-\nsolidated Exchange floor are used by the members will\n\n132 THE ABC OF STOCK SPECULATION-.\n\nhereafter be explained. The Consolidated Exchange has a\nsmall ticker service of its own, but to it no particular im-\nportance is attached. Now Stock Exchange quotations are\nalso received by Consolidated Exchange members m one\nother way, although this fact is not generally known, and\ncertainly not by the public. It requires no explanation to\nunderstand that inasmuch as the Consolidated Exchange\nmust rely on its two slow tickers on its floor, and its posted\nblackboard quotations which are slower than the ticker\n(because they are probably transmitted from a similar\nticker) that the speculator who can get Stock Exchange\nprices through the medium of the fast ticker or by tele-\nphone from the floor of the Stock Exchange can trade at\na substantial advantage over his competitors. Taking ad-\nvantage of his \"quick\" prices he can, when there is a broad\nmarket, undersell or outbid his fellow members by %'s, 14's\nor even full points, provided they are dependent on the\nslower quotation facilities."
+    },
+    {
+      "title": "The Seven Types of Consolidated Exchange Traders",
+      "concept": null,
+      "category": "general",
+      "tags": [
+        "neutral",
+        "market-participants",
+        "commission-firm",
+        "bucket-shop",
+        "scalping",
+        "arbitrage",
+        "fractional-lot"
+      ],
+      "synopsis": "Enumerates the seven categories of participants who traded on the Consolidated Exchange, ranging from legitimate commission firms to disguised bucket shops, self-directed cost-saving speculators, scalping room-traders, quote-speed arbitrageurs, cross-market arbitrage traders, and inter-broker execution brokers.",
+      "signals": [
+        "legitimate commission firm executing customer orders per the rules",
+        "illegitimate commission firm (bucket shop) evading the rules",
+        "self-directed speculator trading own account to save commission",
+        "room-trader scalping fractions and squaring up daily",
+        "trader relying on faster quotation service for edge",
+        "arbitrage trader working New York, Philadelphia, and Boston markets",
+        "broker executing orders for other brokers"
+      ],
+      "psychology": "",
+      "keywords": {
+        "chart": [
+          "room trader scalping",
+          "arbitrage trading multiple exchanges"
+        ],
+        "news_sentiment": [
+          "commission broker types",
+          "market maker categories",
+          "arbitrage trading history"
+        ]
+      },
+      "content": "Trading on the Consolidated Exchange is conducted by\nthe following dealers:\n\n(1) The legitimate commission firm which executes\nand closes out its customers' transactions without departing\nfrom the recognized rules.\n\n(2) The illegitimate commission firm, which is in fact\na bucket shop, and which evades the rules.\n\n(3) The speculator who trades for his own account to\nsave commissions and expenses that trading through a\nStock Exchange house would necessitate.\n\n(4) The room-trader who scalps fractions and \"evens\nup\" his business at the end of each session.\n\nTHE ABC OF STOCK SPECULATION. 133\n\n(5) The trader who relys upon quick quotation ser-\nvice in order to make profitable ventures.\n\n(6) The arbitrage trader who trades between the New\nYork, Philadelphia and Boston markets.\n\n(7) The broker who executes orders for other brokers.\nTotal membership in the Consolidated Exchange is lim-\nited to 2,400 and about one-fifth of that number are active\nmembers."
+    },
+    {
+      "title": "Commission Costs and Market Depth by Lot Size",
+      "concept": null,
+      "category": "risk",
+      "tags": [
+        "neutral",
+        "commission",
+        "liquidity",
+        "fractional-lot",
+        "market-depth",
+        "transaction-cost",
+        "carrying-interest"
+      ],
+      "synopsis": "Compares commission rates and effective market quality for small fractional lots versus larger blocks on the Consolidated Exchange, concluding that 10-share trades in active stocks got favorable pricing, but large or inactive-stock orders faced too little depth, and interest was charged from the day of purchase.",
+      "signals": [
+        "commission of 1/16% raised to 1/8% for fractional lots (50 shares or under), matching Stock Exchange rate",
+        "1/6% each way (1/8% round trip) charged on lots of 50+ shares",
+        "fractional-lot prices in the most active stocks can approximate Stock Exchange prices within 1/8-1/4%",
+        "market too narrow for 100-500 share orders, forcing execution back on the Stock Exchange at full commission",
+        "little to no market for inactive stocks",
+        "interest/carrying charges applied daily from date of purchase rather than by weekly settlement"
+      ],
+      "psychology": "",
+      "keywords": {
+        "chart": [
+          "fractional lot pricing",
+          "market depth by order size",
+          "carrying charge interest"
+        ],
+        "news_sentiment": [
+          "brokerage commission rates",
+          "small lot trading costs",
+          "market liquidity by size"
+        ]
+      },
+      "content": "Legitimate commission firms are not few and transact\na very respectable volume of business. Their customers,\nas a rule, are 10-share traders, although many firms have\ncustomers who deal in 100 share lots and more. Up to\n1902 the commission charged for a fractional share trade\n— 50 shares or under — was 1-16 of 1 per cent, or one half\nthe Stock Exchange commission, but the rate was increased\n])y vote of members to % of 1 per cent., thus placing the\ntwo Boards on a parity; but on lots of 50 shares or more\nthe charge is 1-6 of 1 per cent, each way or !/§ of 1 per.\ncent, for the round transaction. In the three or four most\nactive stocks on the Consolidated Exchange the commis-\nsion broker contends that he can always give his customer\nthe Stock Exchange price or one approximating it % or\n1/4 per cent. On the other hand, he holds that the frac-\ntional lot trader — as distinguished from the 100 share\ntrader — is at a disadvantage on the Stock Exchange inas-\nmuch as custom compels him to accept or pay 1/4, i/^, %, 1\nper cent, or even more on 10 shares as it is offered or\nbought. There are also times when he can give his cus-\ntomer the advantage of fractions, as during an excited ris-\ning market the Consolidated Exchange prices will rise\n\n134 THE ABC OF STOCK SPECULATION.\n\nfaster than those on the Stock Exchange, but it is obvious\nthat in such an instance that which works to the advantage\nof the seller must be the disadvantage of the buyer, while\nthe proposition is exactly reversed if the speculation is\nfor the decline, as distinguished from the rise. The Con-\nsolidated Exchange member will at times when he does\nnot find a broad market execute large orders on the Stock\nExchange paying the regular commission of %. This\nlatter fact proves that his own market has clearly defined\nlimitations as distinguished from the primary market, and\nalso that he has telephonic — almost instantaneous — con-\nnection with the floor of the Stock Exchange. The fol-\nlowing conclusions regarding the facilities of the Consoli-\ndated Exchange commission firm which executes its orders\nare fair:\n\n(1) The market for fractional lots in the favorite and\nmost active speculative stocks is an excellent one and a\ntrader in 10 share certificates can usually buy and sell\ncloser to Stock Exchange 100 share lot prices than he can\non the Stock Exchange itself.\n\n(3) The market for large blocks of stocks is too nar-\nrow for traders of the 100 to 500 share class.\n\n(3) There is no market, or at least only a nominal\nmarket for inactive stocks. Thus, it frequently happens\nthat a stock will become the center of speculative activity\non the Stock Exchange. If it is maintained, the Consoli-\ndated Exchange may take it up for a brief period, when\nwith a cessation of activity on the Stock Exchange hold-\nings of small amounts must make concessions on the Con-\nsolidated Exchange.\n\nTHE ABC OF STOCK SPECULATIOIT. 135\n\n(4) A few Consolidated Exchange houses charge 6 per\ncent, interest throughout the year from the day of pur-\nchase. Among others the rate is usually higher than the\nStock Exchange rate. During the period when the weekly\nsettlement was in practice, there were no interest carrying\ncharges for stocks from Monday until Saturday. Stocks\ncarried over Saturday also carried one week's interest.\nThe Exchange having unwisely adopted the daily clearing\nplan, interest is charged from the day of purchase. The\nplan of clearing stocks is identical with that of the Stock\nExchange — balances in stocks are received and delivered\neach day."
+    },
+    {
+      "title": "Bucket Shops and the 'Bucketing' of Customer Orders",
+      "concept": "Bucketing (Order-Matching Fraud)",
+      "category": "risk",
+      "tags": [
+        "neutral",
+        "fraud",
+        "bucket-shop",
+        "broker-risk",
+        "counterparty-risk",
+        "order-matching",
+        "getting-names"
+      ],
+      "synopsis": "Describes how disreputable firms operating under a veneer of Exchange respectability would simultaneously place a customer's buy order and a matching sell order through colluding brokers who traded with each other rather than executing in the open market — a practice called 'getting names' or 'bucketing.'",
+      "signals": [
+        "firm employs multiple brokers on the exchange floor",
+        "buy order and an offsetting sell order at the same price transmitted simultaneously by phone",
+        "colluding brokers 'come together' and match/'bucket' the order between themselves",
+        "practice referred to as 'getting names' when direct matching isn't possible",
+        "firm outwardly presents as a legitimate exchange-connected house"
+      ],
+      "psychology": "Exploits a customer's trust in an ostensibly respectable, exchange-affiliated broker to disguise a fraudulent, self-dealing execution as a genuine market transaction.",
+      "keywords": {
+        "chart": [],
+        "news_sentiment": [
+          "bucket shop fraud",
+          "order bucketing scandal",
+          "broker collusion"
+        ]
+      },
+      "content": "There are fewer bucket shops on the Consolidated Ex-\nchange to-day than there have been in the past. Certain\nfirms of this description find that they can secure more\nbusiness through an Exchange connection than without\none. Their business is transacted under the cloak of re-\nspectability. Such a house, for example, receives your\norder to buy 10 or 100 shares of stock. It employs on\nthe Exchange five or ten brokers as necessity may require.\nThe order to buy at a price is transmitted over the tele-\nphone to the Exchange and at the same time an order to\nsell at the same price is also transmitted. The two brokers\nthen \"come together\" if they can and \"match\" or \"bucket\"\nthe order. They know each other and endeavor to trade\nwith each other, whenever possible. When this is not\npossible the buying and selling order is executed as near\nthe first purchase or selling price as the market will permit.\nThis is called \"getting names.\" Having executed such a\ntransaction, the firm in question finds itself in the posi-"
+    }
+  ]
+}

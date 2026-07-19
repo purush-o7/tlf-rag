@@ -1,0 +1,163 @@
+{
+  "book": "lefevre-1923-reminiscences-of-a-stock-operator",
+  "chapter": "09_r-fifteen",
+  "passage": 18,
+  "units": [
+    {
+      "title": "Insider Distribution Disguised as \"Bear Raid\" Explanations",
+      "concept": "Distribution Disguised as Bear Raid",
+      "category": "psychology",
+      "tags": [
+        "bearish",
+        "distribution",
+        "insider-selling",
+        "denial",
+        "rumor",
+        "downtrend",
+        "equities",
+        "fear"
+      ],
+      "synopsis": "Insiders sell quietly once a company's business turns down, then blame the resulting decline on \"bear raids\" via reassuring public statements to keep outsiders from selling; the stock keeps falling because it is genuinely oversupplied by inside selling, not raided by bears.",
+      "signals": [
+        "Stock declines with no public announcement or warning from the company",
+        "A \"leading insider\" or director issues a statement calling the decline a bear raid or bear drive",
+        "Statements promise unchanged business conditions and hint at a coming dividend increase",
+        "News tickers report rumors of a coming short squeeze that never materializes",
+        "Stock fails to rally despite claims that shorts will be forced to cover",
+        "Protracted decline with no apparent bottom"
+      ],
+      "psychology": "Insiders quietly distribute shares as the company's outlook worsens, then publicly deny any problem and blame bear raiders to prevent panic selling and keep buyers absorbing their stock; the public, wanting reassurance, believes the comforting explanation and holds or buys, compounding its losses.",
+      "keywords": {
+        "chart": [
+          "distribution top",
+          "heavy insider selling",
+          "decline on no news",
+          "failed short-squeeze rally",
+          "protracted downtrend with no bottom"
+        ],
+        "news_sentiment": [
+          "insider selling denial",
+          "bear raid accusation",
+          "prominent director statement",
+          "no fundamental reason for decline",
+          "rumored short squeeze"
+        ]
+      },
+      "content": "prices. There is nothing to put the price down, so why should they sell? But the moment there is a turn for the worse in the company's business, what happens? Do they come out with statements or warnings or the faintest of hints? Not much. The trend is now downward. Just as they bought without any flourish of trumpets when the company's business turned for the better, they now silently sell. On this inside selling the stock naturally declines. Then the public begins to get the familiar \"explanations.\" A \"leading insider\" asserts that everything is O.K. and the decline is merely the result of selling by bears who are trying to affect the general market. If on one fine day, after the stock has been declining for some time, there should be a sharp break, the demand for \"reasons\" or \"explanations\" becomes clamorous. Unless somebody says something the public will fear the worst. So the news-tickers now print something like this: \"When we asked a prominent director of the company to explain the weakness in the stock, he replied that the only conclusion he could arrive at was that the decline today was caused by a bear drive. Underlying conditions are unchanged. The business of the company was never better than at present and the probabilities are that unless something entirely unforeseen happens in the meanwhile, there will be an increase in the rate at the next dividend meeting. The bear party in the market has become aggressive and the weakness in the stock was clearly a raid intended to dislodge weakly held stock.\"\n\nThe news-tickers, wishing to give good measure, as likely as not will go on to state that they are \"reliably informed\" that most of the stock bought on the day's decline was taken by inside interests and that the bears will find that they have sold themselves into a trap. There will be a day of reckoning.\n\nIn addition to the losses sustained by the public through believing bullish statements and buying stocks, there are the losses that come through being dissuaded from selling out. The next best thing to having people buy the stock the \"prominent insider\" wishes to sell is to prevent people from selling the same stock when he does not wish to support or accumulate it. What is the public to believe after reading the statement of the \"prominent director?\" What can the average outsider think? Of course, that the stock should never have gone down; that it was forced down by bear-selling and that as soon as the bears stop the insiders will engineer a punitive advance during which the shorts will be driven to cover at high prices. The public properly believes this because it is exactly what would happen if the decline had in truth been caused by a bear raid. The stock in question, notwithstanding all the threats or promises of a tremendous squeeze of the over-extended short interest, does not rally. It keeps on going down. It can't help it. There has been too much stock fed to the market from the inside to be digested.\n\nAnd this inside stock that has been sold by the \"prominent directors\" and \"leading insiders\" becomes a football among the professional traders. It keeps on going down. There seems to be no bottom for it. The insiders knowing that trade conditions will adversely affect the company's future earnings do not dare to support that stock until the next turn for the better in the company's business. Then there will be inside buying and inside silence.\n\nI have done my share of trading and have kept fairly well posted on the stock market for many years and I can say that I do not recall an instance when a bear raid caused a stock to decline extensively. What was called bear raiding was nothing but selling based on accurate knowledge of real conditions. But it would not do to say that the stock declined on inside selling or on inside non-buying. Everybody would hasten to sell and when everybody sells and nobody buys there is the dickens to pay.\n\nThe public ought to grasp firmly this one point: That the real reason for a protracted decline is never bear raiding. When a stock keeps on going down you can bet there is something wrong with it, either with the market for it or with the company. If the decline were unjustified the stock would soon sell below its real value and that would bring in buying that would check the decline. As a matter of fact, the only time a bear can make big money selling a stock is when that stock is too high. And you can gamble your last cent on the certainty that insiders will not proclaim that fact to the world."
+    },
+    {
+      "title": "Case Study: New York, New Haven & Hartford Railroad Collapse (255 to 12)",
+      "concept": "Distribution Disguised as Bear Raid",
+      "category": "psychology",
+      "tags": [
+        "bearish",
+        "insider-selling",
+        "denial",
+        "case-study",
+        "distribution",
+        "railroad",
+        "downtrend",
+        "1902"
+      ],
+      "synopsis": "The New Haven railroad's fall from $255 to $12 illustrates a protracted decline caused entirely by insiders quietly reducing holdings after reckless overpaid acquisitions, while public denials and continued dividends kept New England investors holding on.",
+      "signals": [
+        "A blue-chip, widely trusted stock becomes overvalued as management overpays for acquisitions",
+        "Insiders begin reducing holdings quietly as they learn the real condition of the company",
+        "Public/community dismisses any negative commentary as slanderous given the stock's reputation",
+        "Reassuring \"nothing wrong\" statements accompany continued new low records",
+        "Dividends continue to be paid even as the underlying decline accelerates",
+        "Stock never rallies despite talk of a bear squeeze, and insiders sell at successively lower but still favorable prices"
+      ],
+      "psychology": "Community pride and reputation tied to holding a \"gilt-edged\" stock made investors dismiss warnings as near-treasonous, while insiders exploited that trust to keep distributing shares at the best available prices under cover of denials that anything was wrong.",
+      "keywords": {
+        "chart": [
+          "long multi-year downtrend",
+          "repeated new low records",
+          "255 to 12 breakdown",
+          "blue-chip stock collapse"
+        ],
+        "news_sentiment": [
+          "New Haven railroad decline",
+          "Mellen policies",
+          "insider selling denial",
+          "overpaid trolley acquisition",
+          "gilt-edged stock deplorable decline"
+        ]
+      },
+      "content": "Of course, the classic example is the New Haven. Everybody knows today what only a few knew at the time. The stock sold at 255 in 1902 and was the premier railroad investment of New England. A man in that part of the country measured his respectability and standing in the community by his holdings of it. If somebody had said that the company was on the road to insolvency he would not have been sent to jail for saying it. They would have clapped him in an insane asylum with other lunatics. But when a new and aggressive president was placed in charge by Mr. Morgan and the debacle began, it was not clear from the first that the new policies would land the road where it did. But as property after property began to be saddled in the Consolidated Road at inflated prices, a few clear sighted observers began to doubt the wisdom of the Mellen policies. A trolley system was bought for two million and sold to the New Haven for $10,000,000; whereupon a reckless man or two committed lese majeste by saying that the management was acting recklessly. Hinting that not even the New Haven could stand such extravagance was like impugning the strength of Gibraltar.\n\nOf course, the first to see breakers ahead were the insiders. They became aware of the real condition of the company and they reduced their holdings of the stock.\n\nOn their selling as well as on their non-support, the price of New England's gilt-edged railroad stock began to yield. Questions were asked, and explanations were demanded as usual; and the usual explanations were promptly forthcoming. \"Prominent insiders\" declared that there was nothing wrong that they knew of and that the decline was due to reckless bear selling. So the \"investors\" of New England kept their holdings of New York, New Haven & Hartford stock. Why shouldn't they? Didn't insiders say there was nothing wrong and cry bear selling? Didn't dividends continue to be declared and paid?\n\nIn the meantime the promised squeeze of the bears did not come but new low records did. The insider selling became more urgent and less disguised. Nevertheless public spirited men in Boston were denounced as stockjobbers and demagogues for demanding a genuine explanation for the stock's deplorable decline that meant appalling losses to everybody in New England who had wanted a safe investment and a steady dividend payer.\n\nThat historic break from $255 to $12 a share never was and never could have been a bear drive. It was not started and it was not kept up by bear operations. The insiders sold right along and always at higher prices than they could have done if they had told the truth or allowed the truth to be told. It did not matter whether the price was 250 or 200 or 150 or 100 or 50 or 25, it still was too high for that stock, and the insiders knew it and the public did not. The public might profitably consider the disadvantages under which it labors when it tries to make money buying and selling the stock of a company concerning whose affairs only a few men are in position to know the whole truth."
+    },
+    {
+      "title": "Case Study: Intervale Oil Pool Distribution and Blaming the \"Raider\"",
+      "concept": "Distribution Disguised as Bear Raid",
+      "category": "psychology",
+      "tags": [
+        "bearish",
+        "pool",
+        "distribution",
+        "manipulation",
+        "scapegoat",
+        "case-study",
+        "denial"
+      ],
+      "synopsis": "A manipulative pool ran Intervale Oil's price up and then sold into the advance and subsequent break, publicly blaming trader Larry Livingston as a \"raider\" rather than admitting they were distributing, leaving outside buyers holding on for a squeeze that never came.",
+      "signals": [
+        "Organized pool runs a stock's price up and finds buyers on the advance",
+        "Pool sells into strength, causing a quick sharp break",
+        "Public demand for an explanation of the weakness follows",
+        "Pool members blame an individual short-seller/\"raider\" instead of acknowledging their own selling",
+        "Pool continues selling well below its average cost basis, remaining profitable even as the price keeps falling",
+        "Outside buyers who bought near the top hold on, awaiting a squeeze that never occurs"
+      ],
+      "psychology": "When distribution by a pool triggers a decline, participants shift blame to a scapegoat rather than admit they are selling, encouraging trapped outside buyers to keep holding in hope of a reversal or squeeze that never arrives.",
+      "keywords": {
+        "chart": [
+          "pump and dump pattern",
+          "pool distribution after run-up",
+          "sharp break following advance",
+          "failure to hold gains"
+        ],
+        "news_sentiment": [
+          "stock pool manipulation",
+          "blaming short seller for decline",
+          "bull pool selling",
+          "raid accusation against trader"
+        ]
+      },
+      "content": "The stocks which have had the worst breaks in the past 20 years did not decline on bear raiding. But the easy acceptance of that form of explanation has been responsible for losses by the public amounting to millions upon millions of dollars. It has kept people from selling who did not like the way his stock was acting and would have liquidated if they had not expected the price to go right back after the bears stopped their raiding. I used to hear Keene blamed in the old days. Before him they used to accuse Charley Woerishoffer or Addison Cammack. Later on I became the stock excuse.\n\nI recall the case of Intervale Oil. There was a pool in it that put the stock up and found some buyers on the advance. The manipulators ran the price to 50. There the pool sold and there was a quick break. The usual demand for explanations followed. Why was Intervale so weak? Enough people asked this question to make the answer important news. One of the financial news tickers called up the brokers who knew the most about Intervale Oil's advance and ought to be equally well posted as to the decline. What did these brokers, members of the bull pool, say when the news agency asked them for a reason that could be printed and sent broadcast over the country? Why, that Larry Livingston was raiding the market! And that wasn't enough. They added that they were going to \"get\" him. But of course, the Intervale pool continued to sell. The stock only stood then about $12 a share and they could sell it down to 10 or lower and their average selling price would still be above cost.\n\nIt was wise and proper for insiders to sell on the decline. But for outsiders who had paid 35 or 40, it was a different matter. Reading what the tickers printed there outsiders held on and waited for Larry Livingston to get what was coming to him at the hands of the indignant inside pool."
+    },
+    {
+      "title": "Public Overstaying Bull Markets Due to False Explanations",
+      "concept": null,
+      "category": "behavioral-bias",
+      "tags": [
+        "bullish",
+        "overstaying",
+        "denial",
+        "greed",
+        "bull-market",
+        "behavioral-bias"
+      ],
+      "synopsis": "In bull markets the public typically makes early profits but later gives them back by overstaying, a tendency reinforced by believing \"bear raid\" narratives instead of the unnamed insiders' true, self-serving motives.",
+      "signals": [
+        "Public holds through a decline believing repeated \"bear raid\" narratives",
+        "Gains made early in a bull run are given back by holding too long",
+        "Explanations for weakness come from unnamed or vaguely identified insiders"
+      ],
+      "psychology": "Belief in comforting but false explanations for a decline causes investors to overstay positions past the point of profitability, turning earlier gains into losses.",
+      "keywords": {
+        "chart": [
+          "late-cycle bull market",
+          "give-back of prior gains",
+          "failure to exit near highs"
+        ],
+        "news_sentiment": [
+          "overstaying a bull market",
+          "bear raid narrative",
+          "unnamed insider claims",
+          "denial of real decline cause"
+        ]
+      },
+      "content": "In a bull market and particularly in booms the public at first makes money which it later loses simply by overstaying the bull market. This talk of \"bear raids\" helps them to overstay. The public should beware of explanations that explain only what unnamed insiders wish the public to believe."
+    }
+  ]
+}

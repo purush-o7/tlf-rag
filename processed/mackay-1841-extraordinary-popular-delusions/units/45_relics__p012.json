@@ -1,0 +1,151 @@
+{
+  "book": "mackay-1841-extraordinary-popular-delusions",
+  "chapter": "45_relics",
+  "passage": 12,
+  "units": [
+    {
+      "title": "Charismatic Preacher Triggers Mass Crusade Enrollment",
+      "concept": "Herd Behavior / Charismatic-Leader Effect",
+      "category": "behavioral-bias",
+      "tags": [
+        "bullish",
+        "herd-behavior",
+        "social-proof",
+        "authority-bias",
+        "contagion",
+        "mania",
+        "crowd-psychology"
+      ],
+      "synopsis": "A single charismatic figure's public preaching and symbolic ceremonies triggered rapid, self-reinforcing mass participation across nobility, commoners, women, and eventually a foreign emperor, spreading from France into Germany.",
+      "signals": [
+        "a trusted/charismatic figurehead publicly commits to a cause via visible ceremony",
+        "rapid enrollment across otherwise disparate groups (nobility, commoners, women)",
+        "symbolic tokens of commitment distributed to reinforce buy-in (crosses sewn on shoulders)",
+        "contagion spreading geographically once initial momentum is visible (France to Germany)",
+        "a high-status latecomer (the Emperor) 'catching the contagion' validates and accelerates the move"
+      ],
+      "psychology": "Crowds defer to a figure perceived as sanctified or authoritative and follow visible peer commitment rather than independent risk assessment; guilt or personal motive in the leader (Louis VII's remorse over Vitry) becomes amplified into a mass movement once a trusted preacher channels it.",
+      "keywords": {
+        "chart": [
+          "volume surge on catalyst",
+          "breakout on news",
+          "participation expansion",
+          "momentum acceleration"
+        ],
+        "news_sentiment": [
+          "influencer endorsement",
+          "viral crowd enthusiasm",
+          "herd buying",
+          "authority-driven sentiment shift",
+          "copycat participation"
+        ]
+      },
+      "content": "One of the first converts he made was in himself a host. Louis VII. was\nboth superstitious and tyrannical, and, in a fit of remorse for the\ninfamous slaughter he had authorised at the sacking of Vitry, he made a\nvow to undertake the journey to the Holy Land.[10] He was in this\ndisposition when St. Bernard began to preach, and wanted but little\npersuasion to embark in the cause. His example had great influence upon\nthe nobility, who, impoverished as many of them were by the sacrifices\nmade by their fathers in the holy wars, were anxious to repair their\nruined fortunes by conquests on a foreign shore. These took the field with\nsuch vassals as they could command, and in a very short time an army was\nraised amounting to two hundred thousand men. At Vezelai the monarch\nreceived the cross from the hands of St. Bernard, on a platform elevated\nin sight of all the people. Several nobles, three bishops, and his queen,\nEleanor of Aquitaine, were present at this ceremony, and enrolled\nthemselves under the banner of the cross, St. Bernard cutting up his red\nsacerdotal vestments, and making crosses of them, to be sewn on the\nshoulders of the people. An exhortation from the Pope was read to the\nmultitude, granting remission of their sins to all who should join the\nCrusade, and directing that no man on that holy pilgrimage should encumber\nhimself with heavy baggage and vain superfluities, and that the nobles\nshould not travel with dogs or falcons, to lead them from the direct road,\nas had happened to so many during the first Crusade.\n\n[10] The sacking of Vitry reflects indelible disgrace upon Louis\nVII. His predecessors had been long engaged in resistance to\nthe outrageous powers assumed by the Popes, and Louis\ncontinued the same policy. The ecclesiastical chapter of\nBourges, having elected an archbishop without his consent, he\nproclaimed the election to be invalid, and took severe and\nprompt measures against the refractory clergy. Thibault count\nde Champagne took up arms in defence of the Papal authority,\nand entrenched himself in the town of Vitry. Louis\nimmediately took the field to chastise the rebel, and he\nbesieged the town with so much vigour that the count was\nforced to surrender. Upwards of thirteen hundred of the\ninhabitants, fully one half of whom were women and children,\ntook refuge in the church; and, when the gates of the city\nwere opened, and all resistance had ceased, Louis inhumanly\ngave orders to set fire to the sacred edifice, and a thousand\npersons perished in the flames.\n\nThe command of the army was offered to St. Bernard; but he wisely refused\nto accept a station for which his habits had unqualified him. After\nconsecrating Louis with great solemnity, at St. Denis, as chief of the\nexpedition, he continued his course through the country, stirring up the\npeople wherever he went. So high an opinion was entertained of his\nsanctity, that he was thought to be animated by the spirit of prophecy,\nand to be gifted with the power of working miracles. Many women, excited\nby his eloquence, and encouraged by his predictions, forsook their\nhusbands and children, and, clothing themselves in male attire, hastened\nto the war.\n\nSuger, the able minister of Louis, endeavoured to dissuade him from\nundertaking so long a journey at a time when his own dominions so much\nneeded his presence. But the king was pricked in his conscience by the\ncruelties of Vitry, and was anxious to make the only reparation which the\nreligion of that day considered sufficient. He was desirous, moreover, of\ntestifying to the world, that though he could brave the temporal power of\nthe Church when it encroached upon his prerogatives, he could render all\ndue obedience to its spiritual decrees whenever it suited his interest or\ntallied with his prejudices to do so. Suger, therefore, implored in vain,\nand Louis received the pilgrim's staff at St. Denis, and made all\npreparations for his pilgrimage.\n\nIn the mean time St. Bernard passed into Germany, where similar success\nattended his preaching. The renown of his sanctity had gone before him,\nand he found every where an admiring audience. Thousands of people, who\ncould not understand a word he said, flocked around him to catch a glimpse\nof so holy a man; and the knights enrolled themselves in great numbers in the\nservice of the cross, each receiving from his hands the symbol of the\ncause. But the people were not led away as in the days of Gottschalk. We\ndo not find that they rose in such tremendous masses of two and three\nhundred thousand men, swarming over the country like a plague of locusts.\nStill the enthusiasm was very great. The extraordinary tales that were\ntold and believed of the miracles worked by the preacher brought the\ncountry people from far and near. Devils were said to vanish at his sight,\nand diseases of the most malignant nature to be cured by his touch.[11]\nThe Emperor Conrad caught at last the contagion from his subjects, and\ndeclared his intention to follow the cross."
+    },
+    {
+      "title": "Leader's Own Report Inflates Success Beyond the Facts",
+      "concept": "Narrative Inflation vs. Fundamentals",
+      "category": "behavioral-bias",
+      "tags": [
+        "bearish-warning",
+        "hype",
+        "narrative-gap",
+        "exaggeration",
+        "self-reported-success",
+        "sentiment-vs-fundamentals"
+      ],
+      "synopsis": "St. Bernard's own account to the Pope claimed towns emptied of every fighting man, but the actual levy was modest and could not have produced the depopulation described, showing how a promoter's narrative can outrun the real numbers.",
+      "signals": [
+        "the promoter of a move issues a glowing self-reported account of its success",
+        "claimed scale of participation/impact is dramatically larger than what could plausibly be verified",
+        "the inflated story continues to circulate and reinforce enthusiasm even as actual figures lag far behind"
+      ],
+      "psychology": "Promoters conflate persuasive, 'poetical' exaggeration with literal truth, and the crowd accepts the inflated story because it confirms and justifies the enthusiasm already in motion, widening the gap between narrative and fundamentals.",
+      "keywords": {
+        "chart": [
+          "divergence between hype and volume",
+          "price stalls despite bullish headlines",
+          "failure to confirm reported catalyst"
+        ],
+        "news_sentiment": [
+          "overstated success claims",
+          "unverified growth numbers",
+          "promotional press release",
+          "hype vs actual data discrepancy"
+        ]
+      },
+      "content": "St. Bernard himself wrote a letter to the Pope detailing his success, and stating, that in several towns there did not remain a single male inhabitant capable of bearing arms, and that every where castles and towns were to be seen filled with women weeping for their absent husbands. But in spite of this apparent enthusiasm, the numbers who really took up arms were inconsiderable, and not to be compared to the swarms of the first Crusade. A levy of no more than two hundred thousand men, which was the utmost the number amounted to, could hardly have depopulated a country like France, to the extent mentioned by St. Bernard. His description of the state of the country appears, therefore, to have been much more poetical than true."
+    },
+    {
+      "title": "Crowds Compete in Credulity Over Unverified Miracle Tales",
+      "concept": "Confirmation Bias / Social Credulity",
+      "category": "behavioral-bias",
+      "tags": [
+        "fomo",
+        "credulity",
+        "confirmation-bias",
+        "rumor",
+        "unverified-claims",
+        "social-proof"
+      ],
+      "synopsis": "People who could not personally witness the claimed miracles nevertheless trusted others' secondhand reports and competed to appear the most credulous, illustrating how belief can spread through a crowd without any direct evidence.",
+      "signals": [
+        "an official-sounding tally lends false precision/credibility to unverifiable claims (miracles counted 'about ten per day')",
+        "most of the crowd cannot directly observe the claimed event but believes it anyway on hearsay",
+        "social status becomes attached to displaying belief, so credulity is amplified rather than checked"
+      ],
+      "psychology": "Individuals substitute others' testimony for direct evidence and seek social validation by outdoing peers in belief, producing a self-reinforcing cycle of unverified conviction.",
+      "keywords": {
+        "chart": [
+          "rumor-driven spike with no fundamental confirmation",
+          "unconfirmed-catalyst rally"
+        ],
+        "news_sentiment": [
+          "unverified rumor spreading",
+          "secondhand claims amplified",
+          "social media credulity",
+          "viral unconfirmed reports"
+        ]
+      },
+      "content": "[11] Philip, Archdeacon of the cathedral of Liege, wrote a\ndetailed account of all the miracles performed by St. Bernard\nduring thirty-four days of his mission. They averaged about\nten per day. The disciples of St. Bernard complained bitterly\nthat the people flocked around their master in such numbers,\nthat they could not see half the miracles he performed. But\nthey willingly trusted the eyes of others, as far as faith in\nthe miracles went, and seemed to vie with each other whose\ncredulity should be greatest."
+    },
+    {
+      "title": "Overconfident Army Betrayed by Untrustworthy Guides Suffers Catastrophic Losses",
+      "concept": "Misplaced Trust / Overconfidence Leading to Ruin",
+      "category": "risk",
+      "tags": [
+        "bearish",
+        "betrayal",
+        "overconfidence",
+        "capitulation",
+        "drawdown",
+        "risk-management",
+        "counterparty-risk"
+      ],
+      "synopsis": "Conrad's large, seemingly strong army relied on guides supplied by a resentful ally with every incentive to see them fail, was led into terrain lacking food and water, and was decimated, showing how unverified reliance on a conflicted counterparty can turn apparent strength into catastrophic loss.",
+      "signals": [
+        "a large force/position built up rapidly appears strong on paper (150,000 men) but is not independently vetted",
+        "the party providing critical guidance/information has a conflicting incentive to see you fail (Manuel wanted the crusaders gone)",
+        "the crowd is led into unfamiliar, resource-poor terrain without independent verification of the route/thesis",
+        "loss unfolds rapidly and disproportionately once conditions turn (150,000 reduced to 50,000-60,000)",
+        "confusion and disorientation replace effective response once initial confidence is punctured"
+      ],
+      "psychology": "Overconfidence bred by sheer scale and unchecked momentum caused the crowd to skip due diligence on a conflicted counterparty; once committed and disoriented, retreat was impossible and losses compounded rapidly rather than being cut early.",
+      "keywords": {
+        "chart": [
+          "blow-off top followed by collapse",
+          "capitulation candle",
+          "sharp drawdown after peak positioning",
+          "failed breakout reversal"
+        ],
+        "news_sentiment": [
+          "conflicted-advisor warning",
+          "counterparty risk exposure",
+          "overleveraged position unwind",
+          "trust betrayed by insider/advisor"
+        ]
+      },
+      "content": "The preparations were carried on so vigorously under the orders of Conrad,\nthat in less than three months he found himself at the head of an army\ncontaining at least one hundred and fifty thousand effective men, besides\na great number of women who followed their husbands and lovers to the war.\nOne troop of them rode in the attitude and armour of men: their chief wore\ngilt spurs and buskins, and thence acquired the epithet of the\ngolden-footed lady. Conrad was ready to set out long before the French\nmonarch, and in the month of June 1147, he arrived before Constantinople,\nhaving passed through Hungary and Bulgaria without offence to the\ninhabitants.\n\n[Illustration: PILGRIM'S STAFF.]\n\nManuel Comnenus, the Greek emperor, successor not only to the throne but\nto the policy of Alexius, looked with alarm upon the new levies who had\ncome to eat up his capital and imperil its tranquillity. Too weak to\nrefuse them a passage through his dominions, too distrustful of them to\nmake them welcome when they came, and too little assured of the advantages\nlikely to result to himself from the war, to feign a friendship which he\ndid not feel, the Greek emperor gave offence at the very outset. His\nsubjects, in the pride of superior civilisation, called the Germans\nbarbarians; while the latter, who, if semi-barbarous, were at least honest\nand straightforward, retorted upon the Greeks by calling them double-faced\nknaves and traitors. Disputes continually arose between them, and Conrad,\nwho had preserved so much good order among his followers during their\npassage, was unable to restrain their indignation when they arrived at\nConstantinople. For some offence or other which the Greeks had given them,\nbut which is rather hinted at than stated by the scanty historians of the\nday, the Germans broke into the magnificent pleasure-garden of the\nemperor, where he had a valuable collection of tame animals, for which the\ngrounds had been laid out in woods, caverns, groves, and streams, that\neach might follow in captivity his natural habits. The enraged Germans,\nmeriting the name of barbarians that had been bestowed upon them, laid\nwaste this pleasant retreat, and killed or let loose the valuable animals\nit contained. Manuel, who is said to have beheld the devastation from his\npalace windows without power or courage to prevent it, was completely\ndisgusted with his guests, and resolved, like his predecessor Alexius, to\nget rid of them on the first opportunity. He sent a message to Conrad\nrespectfully desiring an interview, but the German refused to trust\nhimself within the walls of Constantinople. The Greek emperor, on his\npart, thought it compatible neither with his dignity nor his safety to\nseek the German, and several days were spent in insincere negotiations.\nManuel at length agreed to furnish the crusading army with guides to\nconduct it through Asia Minor; and Conrad passed over the Hellespont with\nhis forces, the advanced guard being commanded by himself, and the rear by\nthe warlike Bishop of Freysinghen.\n\nHistorians are almost unanimous in their belief that the wily Greek gave\ninstructions to his guides to lead the army of the German emperor into\ndangers and difficulties. It is certain that, instead of guiding them\nthrough such districts of Asia Minor as afforded water and provisions,\nthey led them into the wilds of Cappadocia, where neither was to be\nprocured, and where they were suddenly attacked by the sultan of the\nSeljukian Turks, at the head of an immense force. The guides, whose\ntreachery is apparent from this fact alone, fled at the first sight of the\nTurkish army, and the Christians were left to wage unequal warfare with\ntheir enemy, entangled and bewildered in desert wilds. Toiling in their\nheavy mail, the Germans could make but little effective resistance to the\nattacks of the Turkish light horse, who were down upon them one instant,\nand out of sight the next. Now in the front and now in the rear, the agile\nfoe showered his arrows upon them, enticing them into swamps and hollows,\nfrom which they could only extricate themselves after long struggles and\ngreat losses. The Germans, confounded by this mode of warfare, lost all\nconception of the direction they were pursuing, and went back instead of\nforward. Suffering at the same time for want of provisions, they fell an\neasy prey to their pursuers. Count Bernhard, one of the bravest leaders of\nthe German expedition, was surrounded, with his whole division, not one of\nwhom escaped the Turkish arrows. The emperor himself had nearly fallen a\nvictim, and was twice severely wounded. So persevering was the enemy, and\nso little able were the Germans to make even a shew of resistance, that\nwhen Conrad at last reached the city of Nice, he found that, instead of\nbeing at the head of an imposing force of one hundred thousand foot and\nseventy thousand horse, he had but fifty or sixty thousand men, and these\nin the most worn and wearied condition."
+    }
+  ]
+}

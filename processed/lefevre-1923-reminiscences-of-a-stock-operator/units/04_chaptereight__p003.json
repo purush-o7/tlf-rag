@@ -1,0 +1,184 @@
+{
+  "book": "lefevre-1923-reminiscences-of-a-stock-operator",
+  "chapter": "04_chaptereight",
+  "passage": 3,
+  "units": [
+    {
+      "title": "Confirmation Bias Fuels a Bear Conviction",
+      "concept": "Confirmation Bias",
+      "category": "behavioral-bias",
+      "tags": [
+        "bearish",
+        "confirmation-bias",
+        "short-selling",
+        "breakdown",
+        "no-bid",
+        "conviction",
+        "daily",
+        "equities"
+      ],
+      "synopsis": "Mounting paper profits and a stock breaking down with 'no market for it' were read as confirmation of a bearish thesis, prompting the trader to add to shorts across the board and rush back to the market to act on it.",
+      "signals": [
+        "stock opens below a key prior rally/resistance level and keeps breaking down",
+        "broker reports of 'no market' or no bids for a stock",
+        "growing unrealized (paper) profit on an existing short position",
+        "widespread declines across many stocks simultaneously, confirming a broad bear market"
+      ],
+      "psychology": "Traders treat an accumulating paper profit as objective proof of being right, which reduces self-doubt and pushes them to press the position harder rather than question it; the urge to be physically close to the market during a confirmed move creates restless urgency.",
+      "keywords": {
+        "chart": [
+          "breakdown",
+          "no bid",
+          "gap down",
+          "broad market decline",
+          "short position add"
+        ],
+        "news_sentiment": [
+          "no market for stock",
+          "bear market breadth",
+          "stock breaks down further"
+        ]
+      },
+      "content": "The next day Anaconda opened below 296. Oliver Black,\nwho was waiting for a further rally, had come down early\nto be Johnny-on-the-spot when the stock crossed 320. I\ndon't know how much of it he was long of or whether he\nwas long of it all. But he didn't laugh when he saw the\nopening prices, nor later in the day when the stock broke\nstill more and the report came back to us in Palm Beach\nthat there was no market for it at all.\n\nOf course that was all the confirmation any man needed.\nMy growing paper profit kept reminding me that I was\nright, hour by hour. Naturally I sold some more stocks.\nEverything! It was a bear market. They were all going\ndown. The next day was Friday, Washington's Birthday. I\ncouldn't stay in Florida and fish because I had put out a\nvery fair short line, for me. I was needed in New York.\nWho needed me? I did! Palm Beach was too far, too\nremote. Too much valuable time was lost telegraphing\nback and forth.\n\nI left Palm Beach for New York. On Monday I had to lie in\nSt. Augustine three hours, waiting for a train. There was a\nbroker's office there, and naturally I had to see how the\nmarket was acting while I was waiting. Anaconda had\nbroken several points since the last trading day. As a\nmatter of fact, it didn't stop going down until the big\nbreak that fall."
+    },
+    {
+      "title": "Being Right Isn't Enough Without Risk Control",
+      "concept": "Risk Management over Being Right",
+      "category": "risk",
+      "tags": [
+        "risk-management",
+        "position-sizing",
+        "bearish",
+        "discipline",
+        "drawdown",
+        "psychology",
+        "general"
+      ],
+      "synopsis": "Despite having been correct on a prior major bear call, the trader had still gone broke from poor risk management, teaching him that being right is worthless without disciplined position handling and that timing and practice matter as much as theory.",
+      "signals": [],
+      "psychology": "After a painful loss suffered while being directionally correct, the trader now favors partial profit-taking and reduced exposure ('playing safe') because the psychological comfort of locking in gains outweighs squeezing out the last move; he reframes himself as needing to be both a student and a speculator, combining study with disciplined execution.",
+      "keywords": {
+        "chart": [
+          "short covering",
+          "partial profit taking",
+          "reduced position sizing"
+        ],
+        "news_sentiment": [
+          "risk management lesson",
+          "speculator discipline",
+          "trading psychology"
+        ]
+      },
+      "content": "I got to New York and traded on the bear side for about\nfour months. The market had frequent rallies as before,\nand I kept covering and putting them out again. I didn't,\nstrictly speaking, sit tight. Remember, I had lost every\ncent of the three hundred thousand dollars I made out of\nthe San Francisco earthquake break. I had been right,\nand nevertheless had gone broke. I was now playing safe\n—because after being down a man enjoys being up, even\nif he doesn't quite make the top. The way to make money\nis to make it. The way to make big money is to be right at\nexactly the right time. In this business a man has to think\nof both theory and practice. A speculator must not be\nmerely a student, he must be both a student and a\nspeculator."
+    },
+    {
+      "title": "Shorting a Manipulated Good-News Rally",
+      "concept": "Distribution Under Cover of Good News",
+      "category": "price-action",
+      "tags": [
+        "bearish",
+        "distribution",
+        "bull-trap",
+        "dividend",
+        "short-selling",
+        "insider-selling",
+        "news-driven",
+        "equities"
+      ],
+      "synopsis": "An unexpected extra-dividend announcement that rallied the market was interpreted not as bullish but as insiders manufacturing good news to unload stock before an impending downturn, prompting an aggressive short sale directly into the strength.",
+      "signals": [
+        "a company raises its dividend or releases unexpectedly positive news while broader conditions are clearly deteriorating",
+        "a sharp rally on that news despite an established primary bear trend",
+        "price later trading well below the levels quoted at the time the news broke"
+      ],
+      "psychology": "Bull cliques and insiders, driven by wishful thinking and self-interest, use favorable announcements to prop up price and offload shares onto the public before bad news becomes unavoidable; a disciplined speculator recognizes the manipulation instead of sharing the crowd's hope, and treats the 'dare' of good news in a bear market as a green light to sell short.",
+      "keywords": {
+        "chart": [
+          "dividend increase",
+          "rally into resistance",
+          "bull trap",
+          "distribution top"
+        ],
+        "news_sentiment": [
+          "extra dividend announcement",
+          "insider selling",
+          "bull manipulation",
+          "market rallies on dividend news"
+        ]
+      },
+      "content": "I did pretty well, even if I can now see where my\ncampaign was tactically inadequate. When summer came\nthe market got dull. It was a cinch that there would be\nnothing doing in a big way until well along in the fall.\nEverybody I knew had gone or was going to Europe. I\nthought that would be a good move for me. So I cleaned\nup. When I sailed for Europe I was a trifle more than\nthree-quarters of a million to the good. To me that looked\nlike some balance.\n\nI was in Aix-les-Bains enjoying myself. I had earned my\nvacation. It was good to be in a place like that with plenty\nof money and friends and acquaintances and everybody\nintent upon having a good time. Not much trouble about\nhaving that, in Aix. Wall Street was so far away that I\nnever thought about it, and that is more than I could say\nof any resort in the United States. I didn't have to listen to\ntalk about the stock market. I didn't need to trade. I had\n\nenough to last me quite a long time, and besides, when I\ngot back I knew what to do to make much more than I\ncould spend in Europe that summer.\n\nOne day I saw in the Paris Herald a dispatch from New\nYork that Smelters had declared an extra dividend. They\nhad run the price of the stock and the entire market had\ncome back quite strong. Of course that changed\neverything for me in Aix. The news simply meant that the\nbull cliques were still fighting desperately against\nconditions—against common sense and against common\nhonesty, for they knew what was coming and were\nresorting to such schemes to put up the market in order\nto unload stocks before the storm struck them. It is\npossible they really did not believe the danger was as\nserious or as close at hand as I thought. The big men of\nthe Street are as prone to be wishful thinkers as the\npoliticians or the plain suckers. I myself can't work that\nway. In a speculator such an attitude is fatal. Perhaps a\nmanufacturer of securities or a promoter of new\nenterprises can afford to indulge in hope-jags.\n\nAt all events, I knew that all bull manipulation was\nforedoomed to failure in that bear market. The instant I\nread the dispatch I knew there was only one thing to do\nto be comfortable, and that was to sell Smelters short.\nWhy, the insiders as much as begged me on their knees\nto do it, when they increased the dividend rate on the\nverge of a money panic. It was as infuriating as the old\n\"dares\" of your boyhood. They dared me to sell that\nparticular stock short.\n\nI cabled some selling orders in Smelter and advised my\nfriends in New York to go short of it. When I got my report\nfrom the brokers I saw the price they got was six points\nbelow the quotations I had seen in the Paris Herald. It\nshows you what the situation was.\n\nMy plans had been to return to Paris at the end of the\nmonth and about three weeks later sail for New York, but\nas soon as I received the cabled reports from my brokers\nI went back to Paris. The same day I arrived I called at the\nsteamship offices and found there was a fast boat leaving\nfor New York the next day. I took it.\n\nThere I was, back in New York, almost a month ahead of\nmy original plans, because it was the most comfortable\nplace to be short of the market in. I had well over half a\nmillion in cash available for margins. My return was not\ndue to my being bearish but to my being logical."
+    },
+    {
+      "title": "The Discovery That Speculation Requires Studying General Conditions",
+      "concept": "Studying General Conditions",
+      "category": "trend-framework",
+      "tags": [
+        "macro",
+        "discipline",
+        "tape-reading",
+        "sucker-play",
+        "conviction",
+        "general",
+        "equities"
+      ],
+      "synopsis": "The trader's real breakthrough was realizing that consistent success requires studying overall market and economic conditions to anticipate probabilities, not just tape-reading technique, and that no one is immune to costly 'sucker plays.'",
+      "signals": [
+        "rising call-money rates occurring alongside falling stock prices as a macro confirmation of a bear thesis",
+        "recognizing when trading success stems from broad conditional analysis versus blind technical betting"
+      ],
+      "psychology": "Public credit for a winning campaign gets exaggerated by onlookers who value only the money made, not the analytical process behind it; the trader shifts from betting blindly and mastering pure technique to earning results through hard study and clear thinking, while acknowledging that overconfidence still exposes anyone to costly sucker plays.",
+      "keywords": {
+        "chart": [
+          "call money rate",
+          "macro confirmation",
+          "market breadth decline"
+        ],
+        "news_sentiment": [
+          "trader credited with market break",
+          "speculator reputation",
+          "commentary on bear raids"
+        ]
+      },
+      "content": "I sold more stocks. As money got tighter call-money rates\nwent higher and prices of stocks lower. I had foreseen it.\nAt first, my foresight broke me. But now I was right and\nprospering. However, the real joy was in the\nconsciousness that as a trader I was at last on the right\ntrack. I still had much to learn but I knew what to do. No\nmore floundering, no more half-right methods. Tape\nreading was an important part of the game; so was\nbeginning at the right time; so was sticking to your\nposition. But my greatest discovery was that a man must\nstudy general conditions, to size them so as to be able to\nanticipate probabilities. In short, I had learned that I had\nto work for my money. I was no longer betting blindly or\nconcerned with mastering the technic of the game, but\n\nwith earning my successes by hard study and clear\nthinking. I also found out that nobody was immune from\nthe danger of making sucker plays. And for a sucker play\na man gets sucker pay; for the paymaster is on the job\nand never loses the pay envelope that is coming to you.\n\nOur office made a great deal of money. My own\noperations were so successful that they began to be\ntalked about and, of course, were greatly exaggerated. I\nwas credited with starting the breaks in various stocks.\nPeople I didn't know by name used to come and\ncongratulate me. They all thought the most wonderful\nthing was the money I had made. They did not say a word\nabout the time when I first talked bearish to them and\nthey thought I was a crazy bear with a stock-market\nloser's vindictive grouch. That I had foreseen the money\ntroubles was nothing. That my brokers' bookkeeper had\nused a third of a drop of ink on the credit side of the\nledger under my name was a marvellous achievement to\nthem.\n\nFriends used to tell me that in various offices the Boy\nPlunger in Harding Brothers' office was quoted as making\nall sorts of threats against the bull cliques that had tried\nto mark up prices of various stocks long after it was plain\nthat the market was bound to seek a much lower level. To\nthis day they talk of my raids."
+    },
+    {
+      "title": "Tightening Call-Money Market as a Panic Precursor",
+      "concept": "Credit/Liquidity Squeeze Preceding a Panic",
+      "category": "indicator",
+      "tags": [
+        "bearish",
+        "liquidity-crisis",
+        "call-money-rate",
+        "capitulation",
+        "panic",
+        "1907",
+        "credit-crunch"
+      ],
+      "synopsis": "A behind-the-scenes freeze-up in the call-money market—lenders hiding from large borrowers, sky-high interest rates, and brokers unable to borrow to meet margin calls—served as the mechanical, credit-market precursor to the climactic panic selling of October 24, 1907.",
+      "signals": [
+        "call-money rates spiking far above normal (fluctuating 100-150% per annum)",
+        "lenders avoiding public loan posts to escape being forced to lend to weak or over-extended borrowers",
+        "brokers privately whispering loan offers instead of dealing openly at the usual post",
+        "an unusually large crowd at the money post unable to secure funds",
+        "forced margin-call selling with no buyers and 'no money in there'"
+      ],
+      "psychology": "Capitulation psychology among 'bulls and optimists and wishful thinkers' who avoided taking a small loss early are now forced into total forced liquidation; widespread panic and helplessness ('everybody is busted right now') sets in once credit access disappears entirely.",
+      "keywords": {
+        "chart": [
+          "call money rate spike",
+          "margin call selling",
+          "liquidity crisis",
+          "1907 panic",
+          "capitulation volume"
+        ],
+        "news_sentiment": [
+          "credit crunch",
+          "call loan rates soar",
+          "Wall Street panic 1907",
+          "margin calls forced selling"
+        ]
+      },
+      "content": "From the latter part of September on, the money market\nwas megaphoning warnings to the entire world. But a\nbelief in miracles kept people from selling what remained\nof their speculative holdings. Why a broker told me a\n\nstory the first week of October that made me feel almost\nashamed of my moderation.\n\nYou remember that money loans used to be made on the\nfloor of the Exchange around the Money Post. Those\nbrokers who had received notice from their banks to pay\ncall loans knew in a general way how much money they\nwould have to borrow afresh. And of course the banks\nknew their position so far as loanable funds were\nconcerned, and those which had money to loan would\nsend it to the Exchange. This bank money was handled\nby a few brokers whose principal business was time\nloans. At about noon the renewal rate for the day was\nposted. Usually this represented a fair average of the\nloans made up to that time. Business was as a rule\ntransacted openly by bids and offers, so that everyone\nknew what was going on. Between noon and about two\no'clock there was ordinarily not much business done in\nmoney, but after delivery time—namely, 2:15 P.M.—\nbrokers would know exactly what their cash position for\nthe day would be, and they were able either to go to the\nMoney Post and lend the balances that they had over or\nto borrow what they required. This business also was\ndone openly.\n\nWell, sometime early in October the broker I was telling\nyou about came to me and told me that brokers were\ngetting so they didn't go to the Money Post when they\nhad money to loan. The reason was that members of a\ncouple of well-known commission houses were on watch\nthere, ready to snap up any offerings of money. Of course\nno lender who offered money publicly could refuse to\nlend to these firms. They were solvent and the collateral\n\nwas good enough. But the trouble was that once these\nfirms borrowed money on call there was no prospect of\nthe lender getting that money back. They simply said\nthey couldn't pay it back and the lender would willy-nilly\nhave to renew the loan. So any Stock Exchange house\nthat had money to loan to its fellows used to send its men\nabout the floor instead of to the Post, and they would\nwhisper to good friends, \"Want a hundred?\" meaning,\n\n\"Do you wish to borrow a hundred thousand dollars?\" The\nmoney brokers who acted for the banks presently\nadopted the same plan, and it was a dismal sight to\nwatch the Money Post. Think of it!\n\nWhy, he also told me that it was a matter of Stock\nExchange etiquette in those October days for the\nborrower to make his own rate of interest. You see, it\nfluctuated between 100 and 150 per cent per annum. I\nsuppose by letting the borrower fix the rate the lender in\nsome strange way didn't feel so much like a usurer. But\nyou bet he got as much as the rest. The lender naturally\ndid not dream of not paying a high rate. He played fair\nand paid whatever the others did. What he needed was\nthe money and was glad to get it.\n\nThings got worse and worse. Finally there came the awful\nday of reckoning for the bulls and the optimists and the\nwishful thinkers and those vast hordes that, dreading the\npain of a small loss at the beginning, were now about to\nsuffer total amputation—without anaesthetics. A day I\nshall never forget, October 24,1907.\n\nReports from the money crowd early indicated that\nborrowers would have to pay whatever the lenders saw fit\n\nto ask. There wouldn't be enough to go around. That day\nthe money crowd was much larger than usual. When\ndelivery time came that afternoon there must have been\na hundred brokers around the Money Post, each hoping\nto borrow the money that his firm urgently needed.\nWithout money they must sell what stocks they were\ncarrying on margin—sell at any price they could get in a\nmarket where buyers were as scarce as money—and just\nthen there was not a dollar in sight.\n\nMy friend's partner was as bearish as I was. The firm\ntherefore did not have to borrow, but my friend, the\nbroker I told you about, fresh from seeing the haggard\nfaces around the Money Post, came to me. He knew I was\nheavily short of the entire market.\n\nHe said, \"My God, Larry! I don't know what's going to\nhappen. I never saw anything like it. It can't go on.\nSomething has got to give. It looks to me as if everybody\nis busted right now. You can't sell stocks, and there is\nabsolutely no money in there.\"\n\n\"How do you mean?\" I asked."
+    }
+  ]
+}

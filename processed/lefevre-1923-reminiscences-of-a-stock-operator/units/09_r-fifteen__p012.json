@@ -1,0 +1,180 @@
+{
+  "book": "lefevre-1923-reminiscences-of-a-stock-operator",
+  "chapter": "09_r-fifteen",
+  "passage": 12,
+  "units": [
+    {
+      "title": "Creating Market Confidence and Liquidity Through a Markup Campaign",
+      "concept": "Pool Manipulation / Markup Campaign",
+      "category": "price-action",
+      "tags": [
+        "bullish",
+        "markup",
+        "liquidity",
+        "confidence",
+        "accumulation",
+        "manipulation",
+        "options",
+        "breakout"
+      ],
+      "synopsis": "Sustained, controlled buying that avoids violent price swings gradually convinces professionals and the public that a stock's rise is permanent, which then draws in fresh demand and lets the operator profit further via calls as the price climbs.",
+      "signals": [
+        "two-sided liquidity with no over-violent fluctuations despite active buying/selling",
+        "price holds its gains rather than giving them back after being marked up",
+        "public begins buying only after the stock has already proven itself by rising ('the proof was the rise')",
+        "use of call options layered across a wide price range to leverage a markup campaign",
+        "an outside party (e.g. a banking house) makes an offer to acquire control once confidence is established"
+      ],
+      "psychology": "The crowd infers safety and value from the fact of a price rise itself rather than independent analysis — belief in the permanence of a move becomes self-reinforcing once professionals and the public both buy into it.",
+      "keywords": {
+        "chart": [
+          "steady markup without violent swings",
+          "breakout to round-number price (par)",
+          "sustained uptrend on controlled volume",
+          "graduated call options across price range"
+        ],
+        "news_sentiment": [
+          "stock reaches new high",
+          "growing belief in rally's permanence",
+          "everybody wants to buy after the rise",
+          "bank makes acquisition offer following price strength"
+        ]
+      },
+      "content": "After I began my operations in it there never was a time when a man could not buy or sell the stock freely; I mean by this, buy or sell a reasonable amount without causing over-violent fluctuations in the price. The fear of being left high and dry if he bought, or squeezed to death if he sold, was gone. The gradual spread among the professionals and the public of a belief in the permanence of the market for Imperial Steel had much to do with creating confidence in the movement; and, of course, the activity also put an end to a lot of other objections. The result was that after buying and selling a good many thousands of shares I succeeded in making the stocks sell at par. At one hundred dollars a share everybody wanted to buy Imperial Steel. Why not? Everybody now knew that it was a good stock; that it had been and still was a bargain. The proof was the rise. A stock that could go thirty points from 70 could go up thirty more from par. That is the way a good many argued.\n\nIn the course of marking up the price those thirty points I accumulated only seven thousand shares. The price on this line averaged me almost exactly 85. That meant a profit of fifteen points on it; but, of course, my entire profit, still on paper, was much more. It was a safe enough profit, for I had a market for all I wanted to sell. The stock would sell higher on judicious manipulation and I had graduated calls on one hundred thousand shares beginning at 70 and ending at 100.\n\nCircumstances prevented me from carrying out certain plans of mine for converting my paper profits into good hard cash. It had been, if I do say so myself, a beautiful piece of manipulation, strictly legitimate and deservedly successful. The property of the company was valuable and the stock was not dear at the higher price. One of the members of the original syndicate developed a desire to secure the control of the property—a prominent banking house with ample resources. The control of a prosperous and growing concern like the Imperial Steel Corporation is possibly more valuable to a banking firm than to individual investors. At all events, this firm made me an offer for all my options on the stock. It meant an enormous profit for me, and I instantly took it. I am always willing to sell out when I can do so in a lump at a good profit. I was quite content with what I made out of it.\n\nBefore I disposed of my calls on the hundred thousand shares I learned that these bankers had employed more experts to make a still more thorough examination of the property. Their reports showed enough to bring me in the offer I got. I kept several thousand shares of the stock for investment. I believe in it."
+    },
+    {
+      "title": "The Waterlogged Stock — When Buying Stops Producing Results",
+      "concept": "Effort vs. Result (Failure to Respond to Buying)",
+      "category": "price-action",
+      "tags": [
+        "bearish",
+        "exhaustion",
+        "effort-vs-result",
+        "sell-signal",
+        "distribution",
+        "resistance"
+      ],
+      "synopsis": "A stock that stops rising despite continued buying pressure is signaling a problem, and that unresponsiveness alone is a reliable cue to sell — unlike a sound stock that can be nursed back after a normal decline.",
+      "signals": [
+        "price fails to advance further despite sustained, active buying",
+        "stock feels 'heavy' or unresponsive compared to how it previously reacted to demand",
+        "contrast with a genuinely sound stock, which recovers from a decline when conditions are right"
+      ],
+      "psychology": "",
+      "keywords": {
+        "chart": [
+          "price stalls despite continued volume/demand",
+          "failure to make new highs on buying pressure",
+          "heavy tape",
+          "loss of upward momentum despite support"
+        ],
+        "news_sentiment": [
+          "stock fails to rally despite buying interest",
+          "demand not translating into price gains"
+        ]
+      },
+      "content": "There wasn't anything about my manipulation of Imperial Steel that wasn't normal and sound. As long as the price went up on my buying I knew I was O.K. The stock never got waterlogged, as a stock sometimes does. When you find that it fails to respond adequately to your buying you don't need any better tip to sell. You know that if there is any value to a stock and general market conditions are right you can always nurse it back after a decline, no matter if it's twenty points. But I never had to do anything like that in Imperial Steel."
+    },
+    {
+      "title": "Trading Without Emotion — Never Argue with the Tape",
+      "concept": "Emotional Discipline in Trading",
+      "category": "psychology",
+      "tags": [
+        "neutral",
+        "discipline",
+        "ego",
+        "emotion",
+        "dispassionate",
+        "temper"
+      ],
+      "synopsis": "Even highly successful, shrewd businessmen frequently let ego and irritation override trading discipline, treating the market's behavior as a personal affront and losing money precisely because they lose their temper first.",
+      "signals": [
+        "trader reacts emotionally to price action as if it were a personal slight",
+        "trader tries to force the market to behave a certain way rather than accepting the tape",
+        "prior success in business or markets does not prevent lapses in dispassionate judgment"
+      ],
+      "psychology": "Personalizing impersonal price action — taking the market's refusal to cooperate as an insult — lets pride and temper override rational, principle-based decision-making.",
+      "keywords": {
+        "chart": [],
+        "news_sentiment": [
+          "trader frustration with market behavior",
+          "forcing trades against prevailing trend"
+        ]
+      },
+      "content": "In my manipulation of stocks I never lose sight of basic trading principles. Perhaps you wonder why I repeat this or why I keep on harping on the fact that I never argue with the tape or lose my temper at the market because of its behavior. You would think—wouldn't you?—that shrewd men who have made millions in their own business and in addition have successfully operated in Wall Street at times would realise the wisdom of playing the game dispassionately. Well, you would be surprised at the frequency with which some of our most successful promoters behave like peevish women because the market does not act the way they wish it to act. They seem to take it as a personal slight, and they proceed to lose money by first losing their temper."
+    },
+    {
+      "title": "Distribution Principle — Big Selling Happens on the Way Down",
+      "concept": "Distribution (Selling Into a Weakening Market)",
+      "category": "price-action",
+      "tags": [
+        "bearish",
+        "distribution",
+        "pool",
+        "markdown",
+        "breakdown",
+        "bull-swing-end",
+        "selling"
+      ],
+      "synopsis": "A pool manager brought in to unload a large position finds the stock has no follow-up buying from the public despite full promotional support, concluding that bulk selling can't be done on an advance — it has to happen on the way down from the top, because the lack of demand reflects a market-wide problem, not a stock-specific one.",
+      "signals": [
+        "stock fails to attract public follow-through even when made as attractive as possible and fully supported",
+        "the operator becomes the only buyer in the market rather than one of several",
+        "inability to sell size except into declines",
+        "broader market judged to be near the end of a bull swing, making the stock unlikely to be an exception"
+      ],
+      "psychology": "A pool manager's reluctance to accept that no natural buyers remain, and the instinct to keep 'supporting' a stock rather than acknowledge deteriorating demand as a market-level signal.",
+      "keywords": {
+        "chart": [
+          "lack of follow-through buying after markup",
+          "stock stalls near prior high despite support",
+          "broad market rolling over near cycle top",
+          "distribution before markdown"
+        ],
+        "news_sentiment": [
+          "pool struggles to unload holdings",
+          "public loses interest despite promotion",
+          "stock poised to break below round number",
+          "bull market showing signs of exhaustion"
+        ]
+      },
+      "content": "There has been much gossip about a disagreement between John Prentiss and myself. People have been led to expect a dramatic narrative of a stock-market deal that went wrong or some double-crossing that cost me—or him—millions; or something of that sort. Well, it wasn't.\n\nPrentiss and I had been friendly for years. He had given me at various times information that I was able to utilise profitably, and I had given him advice which he may or may not have followed. If he did he saved money. He was largely instrumental in the organisation and promotion of the Petroleum Products Company. After a more or less successful market debut general conditions changed for the worse and the new stock did not fare as well as Prentiss and his associates had hoped. When basic conditions took a turn for the better Prentiss formed a pool and began operations in Pete Products.\n\nI cannot tell you anything about his technique. He didn't tell me how he worked and I didn't ask him. But it was plain that notwithstanding his Wall Street experience and his undoubted cleverness, whatever it was he did proved of little value and it didn't take the pool long to find out that they couldn't get rid of much stock. He must have tried everything he knew, because a pool manager does not ask to be superseded by an outsider unless he feels unequal to the task, and that is the last thing the average man likes to admit. At all events he came to me and after some friendly preliminaries he said he wanted me to take charge of the market for Pete Products and dispose of the pool's holdings, which amounted to a little over one hundred thousand shares. The stock was selling at 102 to 103.\n\nThe thing looked dubious to me and I declined his proposition with thanks. But he insisted that I accept. He put it on personal grounds, so that in the end I consented. I constitutionally dislike to identify myself with enterprises in the success of which I cannot feel confidence, but I also think a man owes something to his friends and acquaintances. I said I would do my best, but I told him I did not feel very cocky about it and I enumerated the adverse factors that I would have to contend with. But all Prentiss said to that was that he wasn't asking me to guarantee millions in profits to the pool. He was sure that if I took hold I'd make out well enough to satisfy any reasonable being.\n\nWell, there I was, engaged in doing something against my own judgment. I found, as I feared, a pretty tough state of affairs, due in great measure to Prentiss' own mistakes while he was manipulating the stock for account of the pool. But the chief factor against me was time. I was convinced that we were rapidly approaching the end of a bull swing and therefore that the improvement in the market, which had so encouraged Prentiss, would prove to be merely a short-lived rally. I feared that the market would turn definitely bearish before I could accomplish much with Pete Products. However, I had given my promise and I decided to work as hard as I knew how.\n\nI started to put up the price. I had moderate success. I think I ran it up to 107 or thereabouts, which was pretty fair, and I was even able to sell a little stock on balance. It wasn't much, but I was glad not to have increased the pool's holdings. There were a lot of people not in the pool who were just waiting for a small rise to dump their stock, and I was a godsend to them. Had general conditions been better I also would have done better. It was too bad that I wasn't called in earlier. All I could do now, I felt, was to get out with as little loss as possible to the pool.\n\nI sent for Prentiss and told him my views. But he started to object. I then explained to him why I took the position I did. I said: \"Prentiss, I can feel very plainly the pulse of the market. There is no follow-up in your stock. It is no trick to see just what the public's reaction is to my manipulation. Listen: When Pete Products is made as attractive to traders as possible and you give it all the support needed at all times and notwithstanding all that you find that the public leaves it alone you may be sure that there is something wrong, not with the stock but with the market. There is absolutely no use in trying to force matters. You are bound to lose if you do. A pool manager should be willing to buy his own stock when he has company. But when he is the only buyer in the market he'd be an ass to buy it. For every five thousand shares I buy the public ought to be willing or able to buy five thousand more. But I certainly am not going to do all the buying. If I did, all I would succeed in doing would be to get soaked with a lot of long stock that I don't want.\n\nThere is only one thing to do, and that is to sell. And the only way to sell is to sell.\"\n\n\"You mean, sell for what you can get?\" asked Prentiss.\n\n\"Right!\" I said. I could see he was getting ready to object. \"If I am to sell the pool's stock at all you can make up your mind that the price is going to break through par and\n\n\"Oh, no! Never!\" he yelled. You'd have imagined I was asking him to join a suicide club.\n\n\"Prentiss,\" I said to him, \"it is a cardinal principle of stock manipulation to put up a stock in order to sell it. But you don't sell in bulk on the advance. You can't. The big selling is done on the way down from the top. I cannot put up your stock to 125 or 130. I'd like to, but it can't be done. So you will have to begin your selling from this level. In my opinion all stocks are going down, and Petroleum Products isn't going to be the one exception. It is better for it to go down now on the pool's selling than for it to break next month on selling by some one else. It will go down anyhow.\""
+    },
+    {
+      "title": "Denial of a Bear Market — Ego and Reputation Over Evidence",
+      "concept": "Denial / Refusal to Accept a Trend Reversal",
+      "category": "behavioral-bias",
+      "tags": [
+        "bearish",
+        "denial",
+        "ego",
+        "bear-market",
+        "capitulation",
+        "loss-aversion",
+        "conviction"
+      ],
+      "synopsis": "Despite Livermore's tested conviction that the bull market had ended, Prentiss refused to let his stock decline for reputational and collateral reasons, insisted on supporting it against the trend, and ended up buying into a confirmed decline instead of selling — the opposite of the sound approach.",
+      "signals": [
+        "insider refuses to sell into weakness, citing concerns about the stock's 'record' or its status as loan collateral rather than fundamentals",
+        "supporting/buying orders placed against a broad market already confirmed to be turning bearish",
+        "one party's belief rests on hope while the other's rests on verified tests across multiple stocks",
+        "forced buying (against a declining trend) replaces planned selling once denial wins out"
+      ],
+      "psychology": "Refusal to accept an unwelcome trend reversal out of pride, reputational concern, and sunk-cost/collateral pressure, substituting wishful belief for tested market evidence — in contrast to acting only on verified conviction.",
+      "keywords": {
+        "chart": [
+          "broad market decline confirmed across multiple stocks",
+          "stock supported against prevailing downtrend",
+          "buying pressure absorbed without price recovery"
+        ],
+        "news_sentiment": [
+          "insider refuses to accept bear market",
+          "company defends stock price amid market weakness",
+          "collateral concerns drive support buying",
+          "denial of trend reversal among promoters"
+        ]
+      },
+      "content": "I can't see that I said anything harrowing, but you could have heard his howls in China. He simply wouldn't listen to such a thing. It would never do. It would play the dickens with the stock's record, to say nothing of inconvenient possibilities at the banks where the stock was held as collateral on loans, and so on.\n\nI told him again that in my judgment nothing in the world could prevent Pete Products from breaking fifteen or twenty points, because the entire market was headed that way, and I once more said it was absurd to expect his stock to be a dazzling exception. But again my talk went for nothing. He insisted that I support the stock.\n\nHere was a shrewd business man, one of the most successful promoters of the day, who had made millions in Wall Street deals and knew much more than the average man about the game of speculation, actually insisting on supporting a stock in an incipient bear market. It was his stock, to be sure, but it was nevertheless bad business. So much so that it went against the grain and I again began to argue with him. But it was no use. He insisted on putting in supporting orders.\n\nOf course when the general market got weak and the decline began in earnest Pete Products went with the rest. Instead of selling I actually bought stock for the insiders' pool—by Prentiss' orders.\n\nThe only explanation is that Prentiss did not believe the bear market was right on top of us. I myself was confident that the bull market was over. I had verified my first surmise by tests not alone in Pete Products but in other stocks as well. I didn't wait for the bear market to announce its safe arrival before I started selling. Of course I didn't sell a share of Pete Products, though I was short of other stocks."
+    }
+  ]
+}

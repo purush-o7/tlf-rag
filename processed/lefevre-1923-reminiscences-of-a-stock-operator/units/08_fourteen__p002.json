@@ -1,0 +1,179 @@
+{
+  "book": "lefevre-1923-reminiscences-of-a-stock-operator",
+  "chapter": "08_fourteen",
+  "passage": 2,
+  "units": [
+    {
+      "title": "Covering Shorts on an Unexpected Break",
+      "concept": "Turning Paper Profits Into Real Money",
+      "category": "risk",
+      "tags": [
+        "bearish",
+        "short-covering",
+        "breakdown",
+        "capitulation",
+        "liquidity",
+        "demoralization",
+        "stocks"
+      ],
+      "synopsis": "Livermore explains that an unexpected bad-news break, though not the reason he originally entered his short, gave him the liquid, panicky market needed to cover a huge short position and convert paper profits into real cash without moving price against himself.",
+      "signals": [
+        "sudden sharp break/panic driven by unexpected news",
+        "a 'big market' with enough volume to absorb a large covering order",
+        "a large pre-existing short position built up in advance of the news",
+        "waiting for the break rather than forcing an exit into a thin market"
+      ],
+      "psychology": "Fear-driven capitulation among the crowd supplies the liquidity a large trader needs to exit; the operator must already be positioned correctly so the accident works in his favor rather than against him.",
+      "keywords": {
+        "chart": [
+          "panic selloff",
+          "gap down",
+          "high volume breakdown",
+          "short covering rally"
+        ],
+        "news_sentiment": [
+          "market break",
+          "surprise bad news",
+          "short covering",
+          "panic selling"
+        ]
+      },
+      "content": "me to push things along. The market was bound to go my way, and, knowing that, I could afford to wait. After I doubled up I didn't make another trade for a long time. About seven weeks after I put out my full line, we had the famous \"leak,\" and stocks broke badly. It was said that somebody had advance news from Washington that President Wilson was going to issue a message that would bring back the dove of peace to Europe in a hurry. Of course the war-bride boom was started and kept up by the World War, and peace was a bear item. When one of the cleverest traders on the floor was accused of profiting by advance information he simply said he had sold stocks not on any news but because he considered that the bull market was overripe. I myself had doubled my line of shorts seven weeks before. On the news the market broke badly and I naturally covered. It was the only play possible. When something happens on which you did not count when you made your plans it behooves you to utilise the opportunity that a kindly fate offers you. For one thing, on a bad break like that you have a big market, one that you can turn around in, and that is the time to turn your paper profits into real money. Even in a bear market a man cannot always cover one hundred and twenty thousand shares of stock without putting up the price on himself. He must wait for the market that will allow him to buy that much at no damage to his profit as it stands him on paper."
+    },
+    {
+      "title": "Don't Sell at the Top; Don't Marry a Market Position",
+      "concept": "Line of Least Resistance",
+      "category": "trend-framework",
+      "tags": [
+        "neutral",
+        "flexibility",
+        "reaction",
+        "bias",
+        "bullish",
+        "bearish",
+        "trend"
+      ],
+      "synopsis": "Livermore warns against trying to sell exactly at the top—better to sell after a reaction that fails to rally—and stresses that accidents in the market tend to confirm the 'line of least resistance,' so a trader must be willing to switch from bullish to bearish (or back) rather than staying loyal to one side.",
+      "signals": [
+        "a reaction (pullback) followed by failure to rally, used as the sell signal instead of the exact top",
+        "repeated news events lining up with the market's underlying direction, confirming the line of least resistance",
+        "willingness to flip from bull to bear (or vice versa) as market character changes"
+      ],
+      "psychology": "Traders become emotionally 'married' to a bullish or bearish view and resist switching sides even after the market's true path has shifted.",
+      "keywords": {
+        "chart": [
+          "failed rally",
+          "reaction low",
+          "trend reversal",
+          "lower high"
+        ],
+        "news_sentiment": [
+          "market top",
+          "trend change",
+          "sentiment shift"
+        ]
+      },
+      "content": "I should like to point out that I was not counting on that particular break at that particular time for that particular reason. But, as I have told you before, my experience of thirty years as a trader is that such accidents are usually along the line of least resistance on which I base my position in the market. Another thing to bear in mind is this: Never try to sell at the top. It isn't wise. Sell after a reaction if there is no rally. I cleared about three million dollars in 1916 by being bullish as long as the bull market lasted and then by being bearish when the bear market started. As I said before, a man does not have to marry one side of the market till death do them part."
+    },
+    {
+      "title": "Exploiting a Demoralization Break to Cover Profitably (Palm Beach, 1917)",
+      "concept": "Covering Shorts on Complete Demoralization",
+      "category": "price-action",
+      "tags": [
+        "bearish",
+        "gap-down",
+        "capitulation",
+        "short-covering",
+        "news-driven",
+        "stocks",
+        "wheat"
+      ],
+      "synopsis": "A surprise geopolitical shock (the Unrestricted Warfare note) caused stocks to gap sharply lower the next morning, giving Livermore—already short—the liquidity to cover a large short position in U.S. Steel and other stocks for a large profit.",
+      "signals": [
+        "an overnight/opening gap of several points against the prevailing trend",
+        "market-wide 'uproar' or panic at the open",
+        "large holders' sell offers going unfilled just before the break, signaling everyone expects a whopping opening decline",
+        "a pre-existing large short line positioned ahead of the news"
+      ],
+      "psychology": "Panic and uncertainty at the open create forced selling and a wide, liquid market; the prepared trader capitalizes on the crowd's demoralization instead of being caught in it.",
+      "keywords": {
+        "chart": [
+          "gap down open",
+          "panic open",
+          "overnight gap",
+          "short covering"
+        ],
+        "news_sentiment": [
+          "war news shock",
+          "peace negotiations",
+          "unrestricted submarine warfare note",
+          "geopolitical shock market reaction"
+        ]
+      },
+      "content": "That winter I went South, to Palm Beach, as I usually do for a vacation, because I am very fond of salt-water fishing. I was short of stocks and wheat, and both lines showed me a handsome profit. There wasn't anything to annoy me and I was having a good time. Of course unless I go to Europe I cannot really be out of touch with the stock or commodities markets. For instance, in the Adirondacks I have a direct wire from my broker's office to my house. In Palm Beach I used to go to my broker's branch office regularly. I noticed that cotton, in which I had no interest, was strong and rising. About that time—this was in 1917—I heard a great deal about the efforts that President Wilson was making to bring about peace. The reports came from Washington, both in the shape of press dispatches and private advice to friends in Palm Beach. That is the reason why one day I got the notion that the course of the various markets reflected confidence in Mr. Wilson's success. With peace supposedly close at hand, stocks and wheat ought to go down and cotton up. I was all set as far as stocks and wheat went, but I had not done anything in cotton in some time. At 2:20 that afternoon I did not own a single bale, but at 2:25 my belief that peace was impending made me buy fifteen thousand bales as a starter. I proposed to follow my old system of trading—that is, of buying my full line—which I have already described to you. That very afternoon, after the market closed, we got the Unrestricted Warfare note. There wasn't anything to do except to wait for the market to open the next day. I recall that at Gridley's that night one of the greatest captains of industry in the country was offering to sell any amount of United States Steel at five points below the closing price that afternoon. There were several Pittsburgh millionaires within hearing. Nobody took the big man's offer. They knew there was bound to be a whopping big break at the opening. Sure enough, the next morning the stock and commodity markets were in an uproar, as you can imagine. Some stocks opened eight points below the previous night's close. To me that meant a heaven-sent opportunity to cover all my shorts profitably. As I said before, in a bear market it is always wise to cover if complete demoralisation suddenly develops. That is the only way, if you swing a good-sized line, of turning a big paper profit into real money both quickly and without regrettable reductions. For instance, I was short fifty thousand shares of United States Steel alone. Of course I was short of other stocks, and when I saw I had the market to cover in. I did. My profits amounted to about one and a half million dollars. It was not a chance to disregard."
+    },
+    {
+      "title": "The Cotton Loss: Cutting Losses and the Temptation to Rationalize",
+      "concept": "Cutting Losses",
+      "category": "behavioral-bias",
+      "tags": [
+        "bearish",
+        "loss-aversion",
+        "rationalization",
+        "discipline",
+        "cotton",
+        "drawdown"
+      ],
+      "synopsis": "Livermore's cotton long, bought on the same peace bet, gapped down sharply overnight against him; although his stated rule is to cut a loss the instant he's convinced he's wrong, he hesitated and ultimately reframed the loss as merely reduced profit ('a matter of bookkeeping') instead of confronting it directly.",
+      "signals": [
+        "an overnight adverse gap against a freshly opened position",
+        "hesitation to exit despite a stated rule of immediate loss-cutting",
+        "reframing a realized loss as a smaller 'profit' via mental accounting rather than booking it as a loss",
+        "a losing bet based on an external event (a political outcome) rather than the market's own line of least resistance"
+      ],
+      "psychology": "Loss aversion and mental accounting let a trader soften the sting of a loss by netting it against unrelated gains, even while claiming discipline of cutting losses instantly; distraction (being on vacation) also weakened his usual promptness.",
+      "keywords": {
+        "chart": [
+          "gap down against long position",
+          "overnight loss",
+          "failed breakout long"
+        ],
+        "news_sentiment": [
+          "cotton price shock",
+          "peace talks collapse",
+          "german unrestricted warfare note"
+        ]
+      },
+      "content": "Cotton, of which I was long fifteen thousand bales, bought in the last half hour of the trading the previous afternoon, opened down five hundred points. Some break! It meant an overnight loss of three hundred and seventy-five thousand dollars. While it was perfectly clear that the only wise play in stocks and wheat was to cover on the break I was not so clear as to what I ought to do in cotton. There were various things to consider, and while I always take my loss the moment I am convinced I am wrong, I did not like to take that loss that morning. Then I reflected that I had gone South to have a good time fishing instead of perplexing myself over the course of the cotton market. And, moreover, I had taken such big profits in my wheat and in stocks that I decided to take my loss in cotton. I would figure that my profit had been a little more than one million instead of over a million and a half. It was all a matter of bookkeeping, as promoters are apt to tell you when you ask too many questions. If I hadn't bought that cotton just before the market closed the day before, I would have saved that four hundred thousand dollars. It shows you how quickly a man may lose big money on a moderate line. My main position was absolutely correct and I benefited by an accident of a nature diametrically opposite to the considerations that led me to take the position I did in stocks and wheat. Observe, please, that the speculative line of least resistance again demonstrated its value to a trader. Prices went as I expected, notwithstanding the unexpected market factor introduced by the German note. If things had turned out as I had figured I would have been 100 per cent right in all three of my lines, for with peace stocks and wheat would have gone down and cotton would have gone kiting up. I would have cleaned up in all three. Irrespective of peace or war, I was right in my position on the stock market and in wheat and that is why the unlooked-for event helped. In cotton I based my play on something that might happen outside of the market—that is, I bet on Mr. Wilson's success in his peace negotiations. It was the German military leaders who made me lose the cotton bet."
+    },
+    {
+      "title": "Paying Debts in Full and Trusting Away Capital for Safekeeping",
+      "concept": "Capital Preservation from Oneself",
+      "category": "risk",
+      "tags": [
+        "capital-preservation",
+        "discipline",
+        "self-control",
+        "trust",
+        "behavioral",
+        "general"
+      ],
+      "synopsis": "After clearing his debts in one lump payment, Livermore placed money into annuities and irrevocable trusts for his wife and son, protecting capital not just from market losses but from his own—and traders' general—tendency to spend whatever money they can access.",
+      "signals": [
+        "setting aside a portion of trading profits into vehicles that cannot be touched even by the trader themselves (irrevocable trusts, annuities)",
+        "paying obligations in a single lump sum rather than piecemeal to mark financial recovery",
+        "structuring finances to withstand pressure from oneself or family members to release protected funds"
+      ],
+      "psychology": "Recognizes a behavioral bias that 'a man will spend anything he can lay his hands on,' so structural, irreversible barriers are used to defend savings against one's own future impulses and against a spouse being pressured to release funds.",
+      "keywords": {
+        "chart": [],
+        "news_sentiment": [
+          "speculator personal finance",
+          "trading capital management",
+          "risk of ruin"
+        ]
+      },
+      "content": "When I returned to New York early in 1917 I paid back all the money I owed, which was over a million dollars. It was a great pleasure to me to pay my debts. I might have paid it back a few months earlier, but I didn't for a very simple reason. I was trading actively and successfully and I needed all the capital I had. I owed it to myself as well as to the men I considered my creditors to take every advantage of the wonderful markets we had in 1915 and 1916. I knew that I would make a great deal of money and I wasn't worrying because I was letting them wait a few months longer for money many of them never expected to get back. I did not wish to pay off my obligations in driblets or to one man at a time, but in full to all at once. So as long as the market was doing all it could for me I just kept on trading on as big a scale as my resources permitted. I wished to pay interest, but all those creditors who had signed releases positively refused to accept it. The man I paid off the last of all was the chap I owed the eight hundred dollars to, who had made my life a burden and had upset me until I couldn't trade. I let him wait until he heard that I had paid off all the others. Then he got his money. I wanted to teach him to be considerate the next time somebody owed him a few hundreds. And that is how I came back. After I paid off my debts in full I put a pretty fair amount into annuities. I made up my mind I wasn't going to be strapped and uncomfortable and minus a stake ever again. Of course, after I married I put some money in trust for my wife. And after the boy came I put some in trust for him. The reason I did this was not alone the fear that the stock market might take it away from me, but because I knew that a man will spend anything he can lay his hands on. By doing what I did my wife and child are safe from me. More than one man I know has done the same thing, but has coaxed his wife to sign off when he needed the money, and he has lost it. But I have fixed it up so that no matter what I want or what my wife wants, that trust holds. It is absolutely safe from all attacks by either of us; safe from my market needs; safe even from a devoted wife's love. I'm taking no chances!"
+    }
+  ]
+}

@@ -1,0 +1,181 @@
+{
+  "book": "mackay-1841-extraordinary-popular-delusions",
+  "chapter": "45_relics",
+  "passage": 32,
+  "units": [
+    {
+      "title": "Institutional Authority Fueling Mass Persecution",
+      "concept": "Herd Behavior",
+      "category": "psychology",
+      "tags": [
+        "herd-behavior",
+        "authority-bias",
+        "mania",
+        "mass-delusion",
+        "institutional-endorsement",
+        "fear",
+        "reversal"
+      ],
+      "synopsis": "When institutions lend official authority to a prevailing belief, they suppress dissent and drive a delusion to extremes, with correction arriving only after significant damage is done.",
+      "signals": [
+        "An authority figure or institution formally endorses a fringe belief or practice",
+        "Front-line officials (magistrates, gatekeepers) are pressured to accept flawed evidence/consensus without independent scrutiny",
+        "Large-scale harm accumulates before sentiment reverses 'in high places'"
+      ],
+      "psychology": "Once a body with authority backs a belief, subordinate decision-makers defer to it rather than exercise independent judgment, allowing a delusion to compound long before elite opinion catches up and reverses course.",
+      "keywords": {
+        "chart": [
+          "parabolic rally",
+          "blow-off top",
+          "late-stage breakout",
+          "volume climax"
+        ],
+        "news_sentiment": [
+          "mania",
+          "bubble",
+          "frenzy",
+          "crowd conviction",
+          "official endorsement"
+        ]
+      },
+      "content": "But such an opinion was not formed in high places before hundreds of\ninnocent persons had fallen victims. The parliaments had encouraged the\ndelusion both in England and Scotland; and by arming these fellows with a\nsort of authority, had in a manner forced the magistrates and ministers to\nreceive their evidence."
+    },
+    {
+      "title": "Coerced Capitulation Under Social Pressure — The Case of Mr. Louis",
+      "concept": "Capitulation",
+      "category": "psychology",
+      "tags": [
+        "capitulation",
+        "social-proof",
+        "scapegoating",
+        "fear",
+        "forced-confession",
+        "isolation"
+      ],
+      "synopsis": "An innocent, respected individual is abandoned by his own community the moment suspicion falls on him, and under sustained coercion capitulates with a false confession — despite reasserting his true position once removed from that pressure.",
+      "signals": [
+        "A previously trusted figure is suddenly ostracized once accused/targeted, even by long-time supporters",
+        "Confession or capitulation occurs only under direct coercive pressure from an interrogator",
+        "Lucidity and conviction return once the immediate coercive pressure is lifted (e.g., at trial)"
+      ],
+      "psychology": "Social abandonment isolates the individual, and sustained coercion extracts a capitulation that does not reflect true conviction — much as a trader capitulates and sells into weakness under pressure, only to see the original thesis reassert itself once the pressure is gone.",
+      "keywords": {
+        "chart": [
+          "capitulation candle",
+          "panic sell-off",
+          "climactic volume",
+          "false breakdown"
+        ],
+        "news_sentiment": [
+          "forced liquidation",
+          "panic selling",
+          "scapegoat",
+          "reversal after capitulation"
+        ]
+      },
+      "content": "The fate of one poor old gentleman, who fell a\nvictim to the arts of Hopkins in 1646, deserves to be recorded. Mr. Louis,\na venerable clergyman, upwards of seventy years of age, and who had been\nrector of Framlingham, in Suffolk, for fifty years, excited suspicion that\nhe was a wizard. Being a violent royalist, he was likely to meet with no\nsympathy at that time; and even his own parishioners, whom he had served\nso long and so faithfully, turned their backs upon him as soon as he was\naccused. Placed under the hands of Hopkins, who knew so well how to bring\nthe refractory to confession, the old man, the light of whose intellect\nhad become somewhat dimmed from age, confessed that he was a wizard. He\nsaid he had two imps that continually excited him to do evil; and that one\nday, when he was walking on the sea-coast, one of them prompted him to\nexpress a wish that a ship, whose sails were just visible in the distance,\nmight sink. He consented, and saw the vessel sink before his eyes. He was,\nupon this confession, tried and condemned. On his trial, the flame of\nreason burned up as brightly as ever. He denied all that had been alleged\nagainst him, and cross-examined Hopkins with great tact and severity.\nAfter his condemnation, he begged that the funeral service of the Church\nmight be read for him. The request was refused, and he repeated it for\nhimself from memory as he was led to the scaffold."
+    },
+    {
+      "title": "Circular Reasoning as Proof — The Scottish Woman's Trial",
+      "concept": "Confirmation Bias",
+      "category": "behavioral-bias",
+      "tags": [
+        "confirmation-bias",
+        "circular-reasoning",
+        "weak-evidence",
+        "fear",
+        "conviction"
+      ],
+      "synopsis": "A witness's self-serving, unfalsifiable claim ('none talk to themselves but witches') is accepted as conclusive proof, showing how a belief system reinterprets any evidence — even contradicted testimony — as confirmation.",
+      "signals": [
+        "A claim is treated as true because it fits the preferred narrative, not because it withstands scrutiny",
+        "Contradicting testimony from credible corroborating witnesses is disregarded in favor of testimony that confirms the desired conclusion",
+        "An unfalsifiable rule is invoked to explain away any counter-evidence"
+      ],
+      "psychology": "Confirmation bias leads participants to accept flimsy or circular 'evidence' that supports an existing belief while dismissing stronger evidence that contradicts it — the same mechanism traders use to justify a position by cherry-picking supportive signals and ignoring disconfirming data.",
+      "keywords": {
+        "chart": [
+          "cherry-picked indicator alignment",
+          "ignored divergence"
+        ],
+        "news_sentiment": [
+          "selective evidence",
+          "confirmation of thesis",
+          "dismissed contrary data"
+        ]
+      },
+      "content": "A poor woman in Scotland was executed upon evidence even less strong than\nthis. John Bain, a common pricker, swore that, as he passed her door, he\nheard her talking to the devil. She said, in defence, that it was a\nfoolish practice she had of talking to herself, and several of her\nneighbours corroborated her statement; but the evidence of the pricker was\nreceived. He swore that none ever talked to themselves who were not\nwitches. The devil's mark being found upon her, the additional testimony\nof her guilt was deemed conclusive, and she was \"convict and brynt.\""
+    },
+    {
+      "title": "Emergence of Contrarian Skepticism Amid a Fading Mania",
+      "concept": "Contrarian Divergence from Consensus",
+      "category": "psychology",
+      "tags": [
+        "contrarian",
+        "divergence",
+        "skepticism",
+        "fading-momentum",
+        "sentiment-shift",
+        "minority-view"
+      ],
+      "synopsis": "As the witch-trial mania persists, a skeptical minority ('Sadducees') slowly emerges among the educated class, openly diverging from consensus even as believers defend the old doctrine, marking the gradual, uneven decline of a long-running crowd delusion.",
+      "signals": [
+        "Frequency of extreme consensus-driven actions (trials/condemnations) begins to decline gradually rather than reverse sharply",
+        "A vocal minority begins publicly dissenting from the dominant belief while not fully rejecting it",
+        "Defenders of the consensus produce elaborate justificatory work in response to growing dissent",
+        "Different tiers of decision-makers (local vs. senior judges) diverge in how strictly they still apply the old belief"
+      ],
+      "psychology": "A crowd delusion does not end abruptly; it erodes as an initially small, more informed group begins to question consensus openly, provoking a defensive backlash from believers before the broader view eventually shifts — analogous to smart money diverging from retail sentiment ahead of a broader trend change.",
+      "keywords": {
+        "chart": [
+          "momentum divergence",
+          "declining volume on rallies",
+          "distribution phase"
+        ],
+        "news_sentiment": [
+          "growing skepticism",
+          "minority dissent",
+          "waning consensus",
+          "contrarian commentary"
+        ]
+      },
+      "content": "From the year 1652 to 1682, these trials diminished annually in number,\nand acquittals were by no means so rare as they had been. To doubt in\nwitchcraft was no longer dangerous. Before country justices, condemnations\non the most absurd evidence still continued; but when the judges of the\nland had to charge the jury, they took a more humane and philosophical\nview. By degrees, the educated classes (comprised in those days within\nvery narrow limits) openly expressed their unbelief of modern witchcraft,\nalthough they were not bold enough to deny its existence altogether.\nBetween them and the believers in the old doctrine fierce arguments\nensued, and the sceptics were designated Sadducees. To convince them, the\nlearned and Reverend Joseph Glanvil wrote his well-known work,\n_Sadducismus Triumphatus_, and _The Collection of Relations_; the first\npart intended as a philosophical inquiry into witchcraft, and the power of\nthe devil \"to assume a mortal shape:\" the latter containing what he\nconsidered a multitude of well-authenticated modern instances."
+    },
+    {
+      "title": "Groupthink and Authority Validation — The Bury St Edmunds Witch Trial",
+      "concept": "Groupthink",
+      "category": "behavioral-bias",
+      "tags": [
+        "groupthink",
+        "confirmation-bias",
+        "authority-bias",
+        "fear",
+        "weak-evidence",
+        "self-fulfilling-prophecy",
+        "panic"
+      ],
+      "synopsis": "In the trial of Amy Duny and Rose Cullender, flimsy and self-fulfilling evidence (the children's fits reproduced even when touched by an uninvolved person) is nonetheless validated by respected authorities — a noted physician and a senior judge — who reason from prior belief rather than the evidence itself, showing how expert and institutional endorsement entrenches a crowd delusion despite disconfirming data.",
+      "signals": [
+        "A triggering grievance (a refused sale) precedes accusations, and prior reputation ('ugliness' and existing suspicion) shapes interpretation of ambiguous events",
+        "A control test that undermines the accusation (the girl reacting the same way when touched by a non-accused person) is dismissed rather than treated as disconfirming evidence",
+        "Respected experts and authorities publicly validate the phenomenon using theoretical reasoning rather than direct evidentiary scrutiny",
+        "The presiding authority explicitly grounds the verdict in prior doctrine/tradition ('the Scriptures affirmed it,' existing laws) rather than weighing the case evidence independently"
+      ],
+      "psychology": "Groupthink and authority bias combine: once respected figures (a renowned physician, a senior judge) lend credibility to the crowd's belief, disconfirming evidence is reinterpreted or ignored, and the decision is anchored to pre-existing doctrine rather than the facts in front of them — the same dynamic that lets a market consensus persist even after credible warning signs emerge, because authoritative voices keep validating the prevailing narrative.",
+      "keywords": {
+        "chart": [
+          "confirmation of trend despite divergence",
+          "ignored warning signal",
+          "consensus top formation"
+        ],
+        "news_sentiment": [
+          "expert validation of narrative",
+          "authority endorsement",
+          "dismissed contrary evidence",
+          "entrenched consensus"
+        ]
+      },
+      "content": "[Illustration: SIR MATTHEW HALE.]\n\nBut though progress was made, it was slow. In 1664, the venerable Sir\nMatthew Hale condemned two women, named Amy Duny and Rose Cullender, to\nthe stake at St. Edmondsbury, upon evidence the most ridiculous. These two\nold women, whose ugliness gave their neighbours the first idea that they\nwere witches, went to a shop to purchase herrings, and were refused.\nIndignant at the prejudice against them, they were not sparing of their\nabuse. Shortly afterward, the daughter of the herring-dealer fell sick,\nand a cry was raised that she was bewitched by the old women who had been\nrefused the herrings. This girl was subject to epileptic fits. To discover\nthe guilt of Amy Duny and Rose Cullender, the girl's eyes were blinded\nclosely with a shawl, and the witches were commanded to touch her. They\ndid so, and she was immediately seized with a fit. Upon this evidence they\nwere sent to prison. The girl was afterwards touched by an indifferent\nperson, and the force of her imagination was so great, that, thinking it\nwas again the witches, she fell down in a violent fit as before. This,\nhowever, was not received in favour of the accused.\n\nThe following extract, from the published reports of the trial, will shew\nthe sort of evidence which was received:\n\n\"Samuel Pacey, of Leystoff (a good, sober man), being sworn, said that, on\nThursday the 10th of October last, his younger daughter, Deborah, about\nnine years old, was suddenly taken so lame that she could not stand on her\nlegs, and so continued till the 17th of the same month, when the child\ndesired to be carried to a bank on the east side of the house, looking\ntowards the sea; and, while she was sitting there, Amy Duny came to this\nexaminant's house to buy some herrings, but was denied. Then she came\ntwice more, but, being as often denied, she went away discontented and\ngrumbling. At this instant of time, the child was taken with terrible\nfits, complaining of a pain in her stomach, as if she was pricked with\npins, shrieking out with a voice like a whelp, and thus continued till the\n30th of the same month. This examinant further saith, that Amy Duny,\nhaving long had the reputation of a witch, and his child having, in the\nintervals of her fits, constantly cried out on her as the cause of her\ndisorder, saying, that the said Amy did appear to her and fright her; he\nhimself did suspect the said Amy to be a witch, and charged her with being\nthe cause of his child's illness, and set her in the stocks. Two days\nafter, his daughter Elizabeth was taken with such strange fits, that they\ncould not force open her mouth without a tap; and the younger child being\nin the same condition, they used to her the same remedy. Both children\ngrievously complained that Amy Duny and another woman, whose habit and\nlooks they described, did appear to them and torment them, and would cry\nout, 'There stands Amy Duny! There stands Rose Cullender!' the other\nperson who afflicted them. Their fits were not alike. Sometimes they were\nlame on the right side; sometimes on the left; and sometimes so sore, that\nthey could not bear to be touched. Sometimes they were perfectly well in\nother respects, but they could not _hear_; at other times they could not\n_see_. Sometimes they lost their speech for one, two, and once for eight\ndays together. At times they had swooning fits, and, when they could\nspeak, were taken with a fit of coughing, and vomited phlegm and crooked\npins; and once a great twopenny nail, with above forty pins; which nail\nhe, the examinant, saw vomited up, with many of the pins. The nail and\npins were produced in the court. Thus the children continued for two\nmonths, during which time the examinant often made them read in the New\nTestament, and observed, when they came to the words _Lord Jesus_, or\n_Christ_, they could not pronounce them, but fell into a fit. When they\ncame to the word _Satan_, or _devil_, they would point, and say, 'This\nbites, but makes me speak right well.' Finding his children thus tormented\nwithout hopes of recovery, he sent them to his sister, Margaret Arnold, at\nYarmouth, being willing to try whether change of air would help them.\n\n\"Margaret Arnold was the next witness. Being sworn, she said, that about\nthe 30th of November, Elizabeth and Deborah Pacey came to her house, with\nher brother, who told her what had happened, and that he thought his\nchildren bewitched. She, this examinant, did not much regard it, supposing\nthe children had played tricks, and put the pins into their mouths\nthemselves. She therefore took all the pins from their clothes, sewing\nthem with thread instead of pinning them. But, notwithstanding, they\nraised, at times, at least thirty pins in her presence, and had terrible\nfits; in which fits they would cry out upon Amy Duny and Rose Cullender,\nsaying, that they saw them and heard them threatening, as before; that\nthey saw things like mice running about the house; and one of them catched\none, and threw it into the fire, which made a noise like a rat. Another\ntime the younger child, being out of doors, a thing like a bee would have\nforced itself into her mouth, at which the child ran screaming into the\nhouse, and before this examinant could come at her, fell into a fit, and\nvomited a twopenny nail, with a broad head. After that, this examinant\nasked the child how she came by this nail, when she answered, 'The bee\nbrought the nail, and forced it into my mouth.' At other times, the eldest\nchild told this examinant that she saw flies bring her crooked pins. She\nwould then fall into a fit, and vomit such pins. One time the said child\nsaid she saw a mouse, and crept under the table to look for it; and\nafterwards, the child seemed to put something into her apron, saying, 'She\nhad caught it.' She then ran to the fire, and threw it in, on which there\ndid appear to this examinant something like a flash of gunpowder, although\nshe does own she saw nothing in the child's hand. Once the child, being\nspeechless, but otherwise very sensible, ran up and down the house,\ncrying, 'Hush! hush!' as if she had seen poultry; but this examinant saw\nnothing. At last the child catched at something, and threw it into the\nfire. Afterwards, when the child could speak, this examinant asked her\nwhat she saw at the time? She answered that she saw a duck. Another time\nthe youngest child said, after a fit, that Amy Duny had been with her, and\ntempted her to drown herself, or cut her throat, or otherwise destroy\nherself. Another time they both cried out upon Amy Duny and Rose\nCullender, saying, 'Why don't you come yourselves? Why do you send your\nimps to torment us?'\"\n\nThe celebrated Sir Thomas Brown, the author of _Vulgar Errors_, was also\nexamined as a witness upon the trial. Being desired to give his opinion of\nthe three persons in court, he said he was clearly of opinion that they\nwere bewitched. He said there had lately been a discovery of witches in\nDenmark, who used the same way of tormenting persons, by conveying crooked\npins, needles, and nails into their bodies. That he thought, in such\ncases, the devil acted upon human bodies by natural means, namely, by\nexciting and stirring up the superabundant humours; he did afflict them in\na more surprising manner by the same diseases their bodies were usually\nsubject to; that these fits might be natural, only raised to a great\ndegree by the subtlety of the devil, co-operating with the malice of these\nwitches.\n\n[Illustration: SIR THOMAS BROWN.]\n\nThe evidence being concluded, Sir Matthew Hale addressed the jury. He\nsaid, he would waive repeating the evidence, to prevent any mistake, and\ntold the jury there were two things they had to inquire into. First,\nWhether or not these children were bewitched; secondly, Whether these\nwomen did bewitch them. He said, he did not in the least doubt there were\nwitches; first, Because the Scriptures affirmed it; secondly, Because the\nwisdom of all nations, particularly our own, had provided laws against\nwitchcraft, which implied their belief of such a crime. He desired them\nstrictly to observe the evidence, and begged of God to direct their hearts\nin the weighty concern they had in hand, since, to condemn the innocent\nand let the guilty go free are both an abomination to the Lord."
+    }
+  ]
+}

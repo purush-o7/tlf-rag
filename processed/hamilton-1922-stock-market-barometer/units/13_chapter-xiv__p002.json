@@ -1,0 +1,84 @@
+{
+  "book": "hamilton-1922-stock-market-barometer",
+  "chapter": "13_chapter-xiv",
+  "passage": 2,
+  "units": [
+    {
+      "title": "1909 Top: Barometer's Break Signals a Downward Swing",
+      "concept": "Primary Trend Reversal Signal (Post-Top Break)",
+      "category": "trend-framework",
+      "tags": [
+        "bearish",
+        "reversal",
+        "breakout",
+        "dow-theory",
+        "secondary-reaction",
+        "railroads",
+        "1909"
+      ],
+      "synopsis": "A sharp break in the railroad average a month after its high was read by The Wall Street Journal as the type of move that has often marked the start of a downward swing, prompting continued warnings even as the broader market stayed firm through secondary reactions.",
+      "signals": [
+        "A pronounced one-day break in the average occurring roughly a month after the average recorded its high",
+        "This type of break has historically 'often marked the commencement of a downward swing'",
+        "Averages looking 'more bearish than they have done in a long period' even after the crowd assumes 'all the bad news is out'",
+        "Only modified secondary downward swings following the break, rather than an immediate collapse",
+        "The size of rally required to re-establish the old bull market used as a gauge of underlying depression in the barometer"
+      ],
+      "psychology": "The crowd assumes bad news is already priced in and expects the bull move to resume, while the barometer's purely technical reading of the price averages warns of underlying weakness beneath surface market firmness — requiring discipline to trust the tape over prevailing optimism.",
+      "keywords": {
+        "chart": [
+          "railroad average break",
+          "1909 market top",
+          "secondary reaction",
+          "Dow Jones Railroad Average",
+          "post-high breakdown"
+        ],
+        "news_sentiment": [
+          "bull market top 1909",
+          "bad news already discounted",
+          "conservative market forecast",
+          "Wall Street Journal averages warning"
+        ]
+      },
+      "content": "A Sound and Conservative Forecast\n\nWith regard to the use of the barometer in the turn\nof the market in 1909, The Wall Street Journal on\n\nSeptember nth, a month after the railroads had re-\ncorded their high, said:\n\n\"The movement of the average on Thursday's break was one\nwhich has often marked the commencement of a downward\nswing. The indication as yet is not very authoritative, but\nwhatever we may think about a resumption of the bull move-\nment, 'now that all the bad news is out,' the averages un-\ndoubtedly look more bearish than they have done in a long\nperiod.\n\n\"Pessimism has never been the policy of this paper, but\nit published an earnest plea for conservatism when the market\nwas at the top. Nothing has occurred since which has not\nemphasized the position taken.\"\n\nFrom that time forward, although the market, as\nwe have seen, was remarkably firm, showing only\nmodified secondary downward swings practically up\nto the end of the year, The Wall Street Journal con-\ntinued to draw lessons of warning from the averages.\nOn October 28th it said, after pointing out the extent\nof the rally necessary to re-establish the old bull\nmarket:\n\n\"There is no pretense here to pass an opinion upon the market\nfrom any other point of view than a purely technical one, based\nupon the experience of the price movements as shown in the\naverage record of many years, but the depression in the bar-\nometer, here evidenced, is well worthy of the consideration of\nthoughtful traders.\""
+    },
+    {
+      "title": "Unpopularly Bearish Near the Top: Going Against the Crowd",
+      "concept": "Contrarian Barometer Reading vs. Crowd Sentiment",
+      "category": "psychology",
+      "tags": [
+        "bearish",
+        "contrarian",
+        "distribution",
+        "crowd-sentiment",
+        "top",
+        "1909",
+        "sentiment-divergence"
+      ],
+      "synopsis": "Even though the public widely believed a new bull market was starting for 1910 and the averages sat near their highs, the barometer's technical reading turned unpopularly bearish, dismissing both the crowd's bull-market conviction and non-technical bear arguments like the cost of living.",
+      "signals": [
+        "Widespread public/crowd belief in an imminent new bull market",
+        "Averages trading within a very few points of the top at the time of the bearish call",
+        "Non-technical narratives (e.g. 'high cost of living') being floated as bear arguments, distinct from the averages themselves",
+        "Recurring seasonal talk of a 'January boom' at the start of each year, discouraged as unsupported by the barometer",
+        "A forecast being 'unpopularly' bearish — i.e., diverging sharply from prevailing crowd opinion"
+      ],
+      "psychology": "Effective use of the barometer requires being willing to stand against the crowd — issuing a bearish call precisely when the majority is convinced of a new bull run and prices sit near their highs — because the reading rests strictly on technical price-average behavior rather than popular narrative, cost-of-living arguments, or seasonal folklore like the 'January boom.'",
+      "keywords": {
+        "chart": [
+          "Dow Jones Industrial Average December 1909",
+          "railroad average near top",
+          "sentiment divergence at market top"
+        ],
+        "news_sentiment": [
+          "January boom",
+          "high cost of living bear argument",
+          "1910 bull market sentiment",
+          "unpopular bearish forecast",
+          "contrarian call near market high"
+        ]
+      },
+      "content": "Growing Effectiveness of the Barometer\n\nRemarking how widely the idea of a bull market in\n1910 was then held, The Wall Street Journal was\n\nunpopularly bearish on December 18, 1909, although\nboth averages were within a very few points of the\ntop. It is interesting to note that one of the bear\narguments (other than that of the averages) discussed\nat that time was the high cost of living! On Decem-\nber 28th, any idea of a January boom — a movement\nalways talked of at the beginning of the year — was\nrather cruelly discouraged. It would be easy to mul-\ntiply examples. It is sufficient here to show, before\ntaking up the discussion of the four years of some-\nwhat indecisive market movements which preceded the\nwar, how faithfully the stock market barometer,\ntwelve years ago, was already serving its purpose."
+    }
+  ]
+}

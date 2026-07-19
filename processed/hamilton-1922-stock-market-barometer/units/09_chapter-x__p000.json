@@ -1,0 +1,144 @@
+{
+  "book": "hamilton-1922-stock-market-barometer",
+  "chapter": "09_chapter-x",
+  "passage": 0,
+  "units": [
+    {
+      "title": "Dow's Theory and the Limits of Prediction: Unforeseeable Shocks",
+      "concept": "Dow Theory — Exogenous Shock Exception",
+      "category": "trend-framework",
+      "tags": [
+        "dow-theory",
+        "major-swing",
+        "secondary-reaction",
+        "exogenous-shock",
+        "bear-market",
+        "neutral",
+        "framework-limits"
+      ],
+      "synopsis": "Dow's theory (major swing, secondary reaction, daily fluctuation) works as a barometer of business conditions, but genuinely unforeseeable exogenous shocks like the 1906 San Francisco earthquake fall outside what it can anticipate, so analysts must guard against treating a well-fitting theory as infallible dogma.",
+      "signals": [
+        "An external shock (natural disaster, war, etc.) with no market precedent strikes a market already in a reactionary phase",
+        "Ask whether the current move is an arrested main bull movement or merely an accentuated secondary reaction"
+      ],
+      "psychology": "Warns against dogmatic overconfidence in a theory that has 'worked too well' — every rule has an exception, and the market can only price in what is foreseeable, not sudden acts of God.",
+      "keywords": {
+        "chart": [
+          "1906 bull market top",
+          "major swing vs secondary reaction",
+          "Dow theory exception"
+        ],
+        "news_sentiment": [
+          "natural disaster market impact",
+          "earthquake stock market reaction",
+          "exogenous shock equities"
+        ]
+      },
+      "content": "IN discussions such as these It is necessary to antici-\npate objections and explain apparent discrepancies.\nThere is nothing more deceptively fascinating than a\nh]^othesis which holds together too well. Out of\nthat sort of theory much obstinate dogma arises, which\nseems able to continue its existence after time has\nproved the theory unsound or inadequate. We have\nestablished what is called Dow's theory of the price\nmovement — the major swing, the secondary reaction\nor rally, and the daily fluctuation — and out of it have\nbeen able to evolve a working method of reading the\nstock market barometer so constituted. But we are\nto guard ourselves against being too cocksure, and to\nrecognize that while there is no rule without an excep-\ntion, any exception should prove the rule.\n\nThe San Francisco Earthquake\n\nThe year 1906 presents an interesting problem in\nthis way. It is the problem of an arrested main bull\nmovement or an accentuated secondary reaction, ac-\ncording to the way you look at it. It has been said\nthat major bull markets and bear markets alike tend\nto overrun themselves. If the stock market were\nomniscient it would protect itself against this over-\ninflation or ovcr-liquidation, as it automatically pro-\ntects itself against everything which it can possibly\nforesee. But we must concede that, even when we\nhave allowed for the further established fact that the\nstock market represents the sum of all available knowl-\nedge about the conditions of business and the influences\nwhich affect business, it cannot protect itself against\nwhat it cannot foresee. It could not foresee the San\nFrancisco earthquake of April i8| 1906, or the sub-\nsequent devastating fire."
+    },
+    {
+      "title": "Bull Markets Overrun Themselves Without a Clear Distribution Top",
+      "concept": "Absence of Warning Line of Distribution at Major Top",
+      "category": "reversal",
+      "tags": [
+        "bullish",
+        "distribution",
+        "overrun",
+        "topping",
+        "major-swing",
+        "neckline-absent",
+        "bull-market"
+      ],
+      "synopsis": "Major bull swings often overrun themselves and top out with no clear warning line of distribution, as happened in the run from September 1903 to January 1906 (and again in 1919), leaving the subsequent gradual decline looking like an ordinary secondary reaction rather than a trend change.",
+      "signals": [
+        "Bull market has run long and hard, appearing overrun/overbought",
+        "Decline off the high lacks the characteristic distribution pattern usually seen at major tops",
+        "Rate of decline is gradual, not precipitous, suggesting resumption rather than reversal"
+      ],
+      "psychology": "The market cannot fully protect itself against the excesses of its own optimism during an overrun bull swing, since the lack of a visible distribution line leaves participants uncertain whether the trend has actually turned.",
+      "keywords": {
+        "chart": [
+          "distribution top absence",
+          "overrun bull market 1919",
+          "major swing high January 1906"
+        ],
+        "news_sentiment": [
+          "market overextended bull run",
+          "topping without distribution signal"
+        ]
+      },
+      "content": "Effect on the Stock Market\n\nBut the San Francisco earthquake came up in a\nclear sky, and took an already reactionary stock mar-\nket by surprise. You will remember the clause in the\nLloyds ship insurance policies which excepts \"the act\nof God and the King's enemies.\" This aberration of\nNature was an exception, and it went far to explain\nan exceptional year in the record of the stock-market\nbarometer. There was an undoubted bull market\nfrom September, 1903, reaching a high point in Janu-\nary, 1906. It did not hold that point without reces-\nsion; and it may be said that as a general rule there\nis often no marked warning line of distribution at the\ntop of a major bull swing, especially when that bull\nswing has overrun itself, as, for instance, it did in\n19 19. The market in the spring of 1906 was declining,\nbut with no such precipitancy as to indicate the bull\nmarket would not be resumed, or had even been much\noverbought when the earthquake occurred. We must\nremember how serious the losses were. The convul-\nsion set up a fire in the ruins of the immense number\nof collapsed houses or those shaken to their founda-\ntions, and this fire rapidly assumed the proportions\nof what the insurance companies call a conflagration."
+    },
+    {
+      "title": "Panic Decline, the 40–60% Rally Rule, and Scare vs. Confidence Shock",
+      "concept": "Panic Decline Recovery Pattern",
+      "category": "price-action",
+      "tags": [
+        "panic",
+        "capitulation",
+        "rally",
+        "weak-holders",
+        "fear",
+        "bullish",
+        "accumulation",
+        "volume"
+      ],
+      "synopsis": "A panic-type decline (such as the 1906 earthquake break) tends to be followed by a sharp rally of 40–60% of the drop, then a slower irregular sag back toward the old low that shakes out weak holders; the first decline is pure scare while the second, slower decline reflects a deeper shock to confidence, and price falling well below underlying value is itself a bullish sign.",
+      "signals": [
+        "A sudden sharp break resembling a panic",
+        "A rally that retraces roughly 40-60% of the panic decline",
+        "A subsequent slower, grinding decline back toward (not below) the prior low — the 'test'",
+        "Price trading well below assessed business value"
+      ],
+      "psychology": "The first, fast leg down is pure scare/surprise; the second, slower leg is the market absorbing a genuine shock to confidence and squeezing out weak holders who were bailed out during the initial panic rally.",
+      "keywords": {
+        "chart": [
+          "panic decline sharp rally",
+          "40 to 60 percent retracement",
+          "retest of prior low after panic",
+          "1906 railroad average decline"
+        ],
+        "news_sentiment": [
+          "panic selling recovery pattern",
+          "market shock to confidence",
+          "price below value bullish signal"
+        ]
+      },
+      "content": "Sound Prediction Under Difficulties\n\nWhen the stock market is taken by such a surprise\nthere is a violent break closely akin to that of a panic.\nThe basis of a panic, when analyzed, is essentially\nsurprise. It cannot be said that the stock market of\n1906, in the last days of April, got out of hand. But\nthe decline had been suflSiciently serious. The twenty\nrailroad stocks which sold at 138.36 on January 22,\n1906, on May 3d had declined over eighteen points;\nthe twelve industrials then used had reacted from\none hundred and three on January 19th to 86.45 on\nthe later date. There seems to be some sort of uni-\nformity which obtains in breaks like this. Experience\nrecords a recovery of part of the panic break, with a\nsubsequent and much slower decline which really tests\nthe strength of the stock market. In fact. The Wall\nStreet Journal of July 6, 1 906, called attention to this\nfact, in predicting a general recovery from the show-\ning of the averages. It said :\n\n'It is a uniform experience, over the years when such averages\nhave been kept, that a panic decline is followed by a sharp rally\nof from 40 per cent to 60 per cent of the movement, and then by\nan irregular sag ultimately carrying the price to about the old\nlow point. It seems to need this to bale out the weak holders\nwho were helped over the panic. It could hardly be said that\nthe break on the San Francisco disaster was exactly of the panic\nclass, and the market in rallying recovered to 131.05 in the case\nof the railroad stocks, which is only 1.61 below the price at which\nthe earthquake decline started. The rally, however, does repre-\nsent about 60 per cent of the decline since January 22d, and the\ncourse of the market since has been curiously parallel to the\nmovement observed after a panic rally. It seems fair to infer\nthat liquidation of very much the same kind as that following a\npanic has been necessary.'\n\nSeriousness of the Disaster\n\nAt this distance of time we may easily forget how\nserious the San Francisco disaster was. The loss direct\nhas been estimated at $600,000,000. The Aetna Fire\nInsurance Company admitted that the conflagration\nhad cost it the savings of forty years. If that was the\neffect on the strongest fire insurance company in the\nUnited States, and one of the strongest in the world,\nhow severe must have been the consequences else-\nwhere. It was all very well for the shallow, half-\ntaught optimist to say that broken windows made work\nfor glaziers and manufacturers of glass. But it cost\nyou something to put in a new pane, and the money\nyou spent on it would have been spent on something\nelse, while, as Bastiat said, you would still have your\nwindow. If that sort of reasoning were good, the\nquick road to prosperity would be to burn down all\nthe cities in the United States.\n\nWe see that the railroad stocks suffered more than\nthe industrials, and we should remember that they\nwere in a higher class, both relatively and positively.\nBut in a sudden and demoralizing break people sell\nthe things for which there is some market in order\nto protect those for which there is no market. As\nThe Wall Street Journal put it at that time: \"The\nfirst decline in a panic is scare, and the second and\nslower decline is the demonstration of the general\nshock to confidence;\" going on to say, in speaking\nof the market on July 2d, that the line of prices was\nwell below the line of values and that the indications\nwere bullish."
+    },
+    {
+      "title": "Reliability of the Major Swing vs. Difficulty of Forecasting Secondary Movements",
+      "concept": "Dow Theory — Major Trend Reliability",
+      "category": "trend-framework",
+      "tags": [
+        "major-swing",
+        "secondary-reaction",
+        "forecasting",
+        "reliability",
+        "bull-market",
+        "bear-market",
+        "accumulation"
+      ],
+      "synopsis": "Reviewing the record, Dow-theory deductions about the direction of the major swing proved correct far more often than not — including correctly reading 1906 as an accumulation phase within an ongoing bull market — even though the theory cannot pinpoint exact turning points; forecasting the secondary reaction is inherently much harder than reading the primary trend, much as it's easier to forecast weather over a wide region than for one city on one day.",
+      "signals": [
+        "A correctly-read accumulation line forming within what still looks like a broader bull market",
+        "Superficial/secondary moves making observers bearish in a bull market or bullish in a bear market, while the major-trend deduction still holds",
+        "Claims of single-interest manipulation in a heavily-traded, broad average — historically shown to be relatively unimportant against the scale of trading volume"
+      ],
+      "psychology": "Confidence in the barometer should be calibrated to what it is actually good at — persistently and correctly reading the major trend — while humility is warranted about calling exact turns or secondary moves, avoiding both false certainty and the temptation to abandon a sound major-trend read because of noisy short-term action.",
+      "keywords": {
+        "chart": [
+          "accumulation line 1906",
+          "major trend vs secondary reaction",
+          "bull market turning December 1906"
+        ],
+        "news_sentiment": [
+          "market manipulation single interest",
+          "Dow theory track record",
+          "forecasting major trend reliability"
+        ]
+      },
+      "content": "Rally From a Break in a Bull Market\n\nThis inference proved correct, and it has been the\ncustom, which is followed in these discussions, to con-\nsider the bull market which began in September, 1903,\nas actually terminating and turning to the bear side,\nnot in January, 1906, but in December of the same\nyear. At the time the bullish inference quoted was\npublished the market was making a line which proved,\nas the analyst correctly surmised, to be one of accumu-\nlation. The forecast was soon verified, and on August\n2 1st The Wall Street Journal again discussed the\nmarket from the point of view of the averages. There\nwas a greatly active market at that time, and it re-\nmarked how absurd it was to suppose that within two\nhours of trading on a Saturday one single interest\ncould possibly manipulate one million six hundred thou-\nsand shares. This is a useful confirmation, coming\nout of the past of fifteen years ago, of what we have\nalready seen for ourselves in demonstrating the rela-\ntive unimportance of manipulation. In that discussion\nThe Wall Street Journal went on to say: \"We can\nonly suppose that the long decline between January\n22d and July 2d represented a somewhat extended\nbear swing in a bull market.\"\n\nAverage Deductions Uniformly Correct\n\nRemember that this correct inference was drawn at\nthe time, and not after the event. I could easily go\nback and show how trustworthy these deductions have\nbeen over the twenty-odd years since Dow formulated\nhis theory. It would be absurd to say that it was\npossible to call the exact turn in the major swings,\nmuch less anticipate the unexpected. But these studies\nin the price movement did what was much more useful\nfrom the point of view of those using the barometer\nfrom day to day: they were continually right when\nthey said of a major movement that it was still in\nprogress, even when a deceptive secondary movement\nhad made superficial observers bearish in a bull market\nor bullish in a bear market.\n\nThere is a story, probably apocryphal, of James R.\nKeene saying that he would be well content to be\nright 51 per cent of the time. I don't believe he ever\nsaid it. He must have found a much larger percentage\nnecessary. The balance in his favor would not have\npaid operating costs, to say nothing of keeping a\nracing stable. But the deductions from the evidence\nof the price movement have been right, as the printed\nrecord proves, much the most of the time. After\nsearching both the record and my conscience I can\nfind no instance of a radical misinterpretation of the\nmeaning of the barometer. The studies based upon\nits use were uniformly able to anticipate what the\npublic was thinking about business before the public\nknew its own thoughts. The errors, where any oc-\ncurred, were mainly due to the almost impossibility of\nforecasting the secondary movement of the market.\nThis is really much more difficult than the interpreting\nof the major swing, just as it is easier for the Weather\nBureau to forecast weather for a large area than it\nis to say whether it will rain in New York to-morrow\nmorning."
+    }
+  ]
+}

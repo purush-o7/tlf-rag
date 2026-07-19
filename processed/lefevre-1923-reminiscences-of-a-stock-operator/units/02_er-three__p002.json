@@ -1,0 +1,169 @@
+{
+  "book": "lefevre-1923-reminiscences-of-a-stock-operator",
+  "chapter": "02_er-three",
+  "passage": 2,
+  "units": [
+    {
+      "title": "Ticker Lag Between Quote and Floor Price",
+      "concept": null,
+      "category": "risk",
+      "tags": [
+        "neutral",
+        "execution",
+        "slippage",
+        "ticker-lag",
+        "out-of-town-trading",
+        "risk"
+      ],
+      "synopsis": "Out-of-town traders relying on wired quotations face an unavoidable time lag between the ticker price they see and the actual price on the exchange floor, creating execution risk no broker can fully guarantee away.",
+      "signals": [
+        "trading via wire/telegraph from a location distant from the exchange floor",
+        "delay between quotation received and order transmission/execution",
+        "broker claims of guaranteed price parity with the floor"
+      ],
+      "psychology": "Frustration and skepticism toward promises of perfect execution when physical/technological distance makes true price matching impossible.",
+      "keywords": {
+        "chart": [
+          "ticker lag",
+          "quote staleness",
+          "execution slippage"
+        ],
+        "news_sentiment": [
+          "bucket shop",
+          "out-of-town broker",
+          "order execution delay"
+        ]
+      },
+      "content": "\"Yes,\" I said, \"but that does not alter the fact that the\norders have to be executed by somebody, and nobody\nliving can guarantee how the market will be or how close\nthe ticker's prices are to the actual prices on the floor of\nthe Exchange. By the time a man gets the quotation here\nand he hands in an order and it's telegraphed to New\nYork, some valuable time has gone. I might better go\nback to New York and lose my money there in\nrespectable company.\""
+    },
+    {
+      "title": "Bucketeers Disguised as Legitimate Brokers",
+      "concept": "Bucket Shop Manipulation",
+      "category": "psychology",
+      "tags": [
+        "bullish",
+        "bearish",
+        "manipulation",
+        "fraud",
+        "distribution",
+        "retail",
+        "fleecing"
+      ],
+      "synopsis": "A bucketeering firm used elaborate camouflage—contradictory tip telegrams to different customer groups, discretionary trading pools, and staged bull drives—to look like a legitimate brokerage while systematically fleecing unsophisticated customers.",
+      "signals": [
+        "firm sends opposing buy and sell tip telegrams to different customer cohorts on the same stock simultaneously",
+        "a small real trade executed through a reputable exchange firm used as a 'legitimate' report to deflect bucketing accusations",
+        "customers pressured to sign discretionary trading authorizations giving the firm control of their money",
+        "a stock 'bulled on paper' to draw in customers before a sharp drive wipes out thin margins",
+        "marketing targeted at unsophisticated or vulnerable customers"
+      ],
+      "psychology": "Exploiting trust and the desire for easy inside-information profits among vulnerable, unsophisticated investors by manufacturing an appearance of legitimacy.",
+      "keywords": {
+        "chart": [
+          "pump and dump",
+          "wash trading",
+          "artificial rally then reversal"
+        ],
+        "news_sentiment": [
+          "bucket shop fraud",
+          "boiler room tips",
+          "discretionary account abuse"
+        ]
+      },
+      "content": "They were not a regular bucket shop, but bucketeers, alleged\nbrokers who bucketed their orders but nevertheless went\nthrough an elaborate camouflage to convince the world\nthat they were regular brokers engaged in a legitimate\nbusiness. They were one of the oldest of that class firms.\n\nThey were the prototype at that time of the same sort of\nbrokers that went broke this year by the dozen. The\ngeneral principles and methods were the same, though\nthe particular devices for fleecing the public differed\nsomewhat, certain details having been changed when\nthe old tricks became too well known.\n\nThese people used to send out tips to buy or sell a\ncertain stock—hundreds of telegrams advising the instant\npurchase of a certain stock and hundreds recommending\nother customers to sell the same stock, on the old racing-\ntipster plan. Then orders to buy and sell would come in.\nThe firm would buy and sell, say, a thousand of that stock\nthrough a reputable Stock Exchange firm and get a\nregular report on it. This report they would show to any\ndoubting Thomas who was impolite enough to speak\nabout bucketing customers' orders.\n\nThey also used to form discretionary pools in the office\nand as a great favor allowed their customers to authorize\nthem, in writing, to trade with the customer's money and\nin the customer's name, as they in their judgment\ndeemed best. That way the most cantankerous customer\nhad no legal redress when the money disappeared.\n\nThey'd bull a stock, on paper, and put the customers in\nand then they'd execute one of the old-fashioned bucket-\nshop drives and wipe out hundreds of shoe-string\nmargins. They did not spare anyone, women, school¬\nteachers and old men being their best bet."
+    },
+    {
+      "title": "Bucketeer's Cynical Philosophy: Milk Them Then Move On",
+      "concept": "Broker Moral Hazard",
+      "category": "behavioral-bias",
+      "tags": [
+        "bullish",
+        "bearish",
+        "greed",
+        "conflict-of-interest",
+        "churning",
+        "retail",
+        "neutral"
+      ],
+      "synopsis": "A bucket-shop partner openly admits that since customers are doomed to lose regardless of what they buy or sell, the firm's rational strategy is to extract as much money as fast as possible and then replace the burned-out customer with a fresh one.",
+      "signals": [
+        "contradictory buy/sell telegrams sent to the same customer base on consecutive days to generate churn in both directions",
+        "a firm insider justifying the practice by admitting customers 'are bound to lose their money anyhow'",
+        "management framing customer turnover ('a new crop') as an acceptable, expected cost of business"
+      ],
+      "psychology": "Moral hazard from misaligned incentives — when the house profits from customer loss regardless of direction, it prioritizes fast extraction over building trust or retention.",
+      "keywords": {
+        "chart": [],
+        "news_sentiment": [
+          "broker conflict of interest",
+          "churning customer accounts",
+          "boiler room tactics"
+        ]
+      },
+      "content": "One chap I met did tell me a story about seeing six\nhundred telegrams go out one day advising customers to\nget aboard a certain stock and six hundred telegrams to\nother customers strongly urging them to sell that same\nstock, at once.\n\n\"Yes, I know the trick,\" I said to the chap who was telling\nme.\n\n\"Yes,\" he said. \"But the next day they sent telegrams to\nthe same people advising them to close out their interest\nin everything and buy—or sell—another stock. I asked the\nsenior partner, who was in the office, 'Why do you do\nthat? The first part I understand. Some of your customers\nare bound to make money on paper for a while, even if\nthey and the others eventually lose. But by sending out\ntelegrams like this you simply kill them all. What's the big\nidea?'\n\n\"'Well,' he said, 'the customers are bound to lose their\nmoney anyhow, no matter what they buy, or how or\nwhere or when. When they lose their money I lose the\ncustomers. Well, I might as well get as much of their\nmoney as I can—and then look for a new crop.'\""
+    },
+    {
+      "title": "Beating Bucket Shops by Spreading Small Stakes Across Many Brokers",
+      "concept": null,
+      "category": "risk",
+      "tags": [
+        "neutral",
+        "risk-management",
+        "diversification",
+        "margin",
+        "discipline",
+        "capital-building"
+      ],
+      "synopsis": "The narrator rebuilds his trading stake by opening small, low-margin accounts across several bucket-shop-style brokers, trading conservatively and steadily winning on balance despite the house's structural edge over customers.",
+      "signals": [
+        "opening multiple small accounts across several brokers simultaneously to spread exposure",
+        "trading small at first to avoid drawing the broker's suspicion",
+        "brokers expecting high-frequency, thin-margin traders to eventually go bust",
+        "achieving a positive result 'on balance' over time rather than winning every trade"
+      ],
+      "psychology": "Disciplined patience and calculated risk-taking used to exploit favorable execution terms within a structurally rigged system, while aware the broker's own incentive is to see the customer fail.",
+      "keywords": {
+        "chart": [
+          "low margin trading",
+          "position sizing across multiple accounts"
+        ],
+        "news_sentiment": [
+          "bucket shop trading strategy",
+          "building a trading stake",
+          "broker margin requirements"
+        ]
+      },
+      "content": "Anyhow, I made up my mind that I would see what\ntrading advantages of this firm offered over what you\nmight call the legitimate brokers. I didn't have much\nmoney to put up as margin, and firms that bucketed\norders were naturally much more liberal in that respect,\nso that a few hundred dollars went much further in their\noffices.\n\nI was busy going around and finding out all I could about\nseveral other brokerage concerns of the same bucketing\nkind. It seemed to me that if I could be sure of getting my\nwinnings out of their clutches the only way of my getting\ntogether some real money was to trade in these near\nbucket shops.\n\nWhen I had learned all I could I opened accounts with\nthree firms. I had taken a small office and had direct wires\nrun to the three brokers.\n\nI traded in a small way so they wouldn't get frightened off\nat the very start. I made money on balance and they were\nnot slow in telling me that they expected real business\nfrom customers who had direct wires to their offices.\n\nThey did not hanker for pikers. They figured that the more\nI did the more I'd lose, and the more quickly I was wiped\nout the more they'd make. It was a sound enough theory\nwhen you consider that these people necessarily dealt\nwith averages and the average customer was never long-\nlived, financially speaking. A busted customer can't trade.\nA half-crippled customer can whine and insinuate things\nand make trouble of one or another kind that hurts\nbusiness.\n\nI also established a connection with a local firm that had\na direct wire to its New York correspondent, who were\nalso members of the New York Stock Exchange. I had a\nstock ticker put in and I began to trade conservatively. As\nI told you, it was pretty much like trading in bucket shops,\nonly it was a little slower.\n\nIt was a game that I could beat, and I did. I never got it\ndown to such a fine point that I could win ten times out\nof ten; but I won on balance, taking it week in and week\nout. I was again living pretty well, but always saving\nsomething, to increase the stake that I was to take back\nto Wall Street. I got a couple of wires into two more of\nthese bucketing brokerage houses, making five in all—\nand, of course, my good firm."
+    },
+    {
+      "title": "\"Copper Your Customers\": The Adversarial Broker-Client Relationship",
+      "concept": null,
+      "category": "psychology",
+      "tags": [
+        "bullish",
+        "bearish",
+        "distrust",
+        "adversarial",
+        "house-edge",
+        "record-keeping",
+        "neutral"
+      ],
+      "synopsis": "The narrator notes that his brokers' records consistently diverged in the house's favor, illustrating the old adage that a broker's incentive can be to bet against its own customers rather than merely profit from commissions.",
+      "signals": [
+        "account or report discrepancies between broker and trader records that consistently favor the broker",
+        "brokers treating a customer's winnings as if they were only 'temporary loans'",
+        "a brokerage's profit model departing from a fixed commission toward directly profiting from customer losses"
+      ],
+      "psychology": "Structural distrust between speculator and broker — when the house's economic interest opposes the customer's, the relationship becomes adversarial rather than a service relationship.",
+      "keywords": {
+        "chart": [],
+        "news_sentiment": [
+          "broker customer conflict of interest",
+          "copper your customers adage",
+          "house edge in trading"
+        ]
+      },
+      "content": "There were times when my plans went wrong and my\nstocks did not run true to form, but they did the opposite\nof what they should have done if they had kept up their\nregard for precedent. But they did not hit me very hard—\nthey couldn't, with my shoestring margins. My relations\nwith my brokers were friendly enough. Their accounts\nand records did not always agree with mine, and the\ndifferences uniformly happened to be against me.\n\nCurious coincidence—not! But I fought for my own and\nusually had my way in the end. They always had the hope\nof getting away from me what I had taken from them.\nThey regarded my winnings as temporary loans, I think.\n\nThey really were not sporty, being in the business to\nmake money by hook or by crook instead of being\ncontent with the house percentage. Since suckers always\nlose money when they gamble in stocks—they never\nreally speculate—you'd think these fellows would run\nwhat you might call the legitimate illegitimate business. But\nthey didn't. \"Copper your customers and grow rich\" is an\nold and true adage, but they did not seem ever to have\nheard of it and didn't stop at plain bucketing."
+    }
+  ]
+}

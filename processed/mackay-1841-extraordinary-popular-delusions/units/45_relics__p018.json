@@ -1,0 +1,155 @@
+{
+  "book": "mackay-1841-extraordinary-popular-delusions",
+  "chapter": "45_relics",
+  "passage": 18,
+  "units": [
+    {
+      "title": "Overreach Beyond One's Strength: Pelagius's Failed March on Cairo",
+      "concept": "Overconfidence Bias",
+      "category": "behavioral-bias",
+      "tags": [
+        "overconfidence",
+        "hubris",
+        "overextension",
+        "retreat",
+        "neutral",
+        "risk-management",
+        "capitulation"
+      ],
+      "synopsis": "Cardinal Pelagius pressed an attack on Cairo without first confirming his force was adequate, only discovering the shortfall once committed, then found his retreat route cut off and was forced to negotiate from a position of weakness.",
+      "signals": [
+        "leader commits to an aggressive move before verifying resources/capacity are sufficient",
+        "inadequacy of position only becomes clear after being deep into the commitment",
+        "retreat path becomes unavailable once conditions change (rising Nile/opened sluices), trapping the overextended party",
+        "party that once refused terms is forced to sue for the same terms later, on worse footing"
+      ],
+      "psychology": "Confidence built from an initial success (the conquest of Damietta) led to riotous complacency and then a rash advance, with no contingency planned for a reversal of conditions; the group had to accept unfavorable terms it had earlier spurned once its overreach was exposed.",
+      "keywords": {
+        "chart": [
+          "blow-off top",
+          "failed breakout",
+          "overextended rally",
+          "exhaustion move",
+          "reversal after overextension"
+        ],
+        "news_sentiment": [
+          "overconfidence",
+          "hubris",
+          "premature commitment",
+          "forced retreat",
+          "capitulation to prior rejected terms"
+        ]
+      },
+      "content": "Several months were spent in Damietta. The climate either weakened the frames or obscured the understandings of the Christians; for, after their conquest, they lost all energy, and abandoned themselves more unscrupulously than ever to riot and debauchery. John of Brienne, who, by right of his wife, was the nominal sovereign of Jerusalem, was so disgusted with the pusillanimity, arrogance, and dissensions of the chiefs, that he withdrew entirely from them and retired to Acre. Large bodies also returned to Europe, and Cardinal Pelagius was left at liberty to blast the whole enterprise whenever it pleased him. He managed to conciliate John of Brienne, and marched forward with these combined forces to attack Cairo. It was only when he had approached within a few hours' march of that city that he discovered the inadequacy of his army. He turned back immediately; but the Nile had risen since his departure; the sluices were opened, and there was no means of reaching Damietta. In this strait, he sued for the peace he had formerly spurned, and, happily for himself, found the generous brothers Camhel and Cohreddin still willing to grant it. Damietta was soon afterwards given up, and the cardinal returned to Europe. John of Brienne retired to Acre, to mourn the loss of his kingdom, embittered against the folly of his pretended friends, who had ruined where they should have aided him. And thus ended the sixth Crusade."
+    },
+    {
+      "title": "Ostracism by Authority Overridden by Self-Interest: The Templars and Excommunication",
+      "concept": "Authority Bias vs. Self-Interest",
+      "category": "behavioral-bias",
+      "tags": [
+        "authority-bias",
+        "herd-behavior",
+        "self-interest",
+        "distrust",
+        "sentiment-shift",
+        "neutral",
+        "capitulation"
+      ],
+      "synopsis": "A powerful authority's condemnation (the Pope's excommunication of Frederic) initially caused the whole group to shun him, but once continuing to follow the authority's line began to compromise the group's own interests, they abandoned that stance and sided with him regardless.",
+      "signals": [
+        "a respected/feared authority issues a blanket negative verdict, and the crowd initially follows it without independent judgement",
+        "a sub-group that would lose out by continuing to comply breaks from the consensus once self-interest is threatened",
+        "sentiment flips from unanimous distrust to full support once the practical incentive changes",
+        "the party being shunned proceeds independently, and the crowd joins only once its own action-path is set"
+      ],
+      "psychology": "Fear of and deference to a powerful authority (the Pope) initially drove uniform group behavior (shunning Frederic) even against the group's practical needs; but institutional actors with real stakes (Templars, Hospitallers) will defect from authority-driven consensus once continued compliance costs them, revealing that apparent conviction was really conformity.",
+      "keywords": {
+        "chart": [
+          "sentiment reversal",
+          "capitulation into a trend",
+          "late-joining participants",
+          "flow reversal"
+        ],
+        "news_sentiment": [
+          "analyst downgrade herd effect",
+          "institutional defection",
+          "authority-driven sell-off reversing",
+          "self-interest overriding consensus"
+        ]
+      },
+      "content": "It was here that he first experienced the evil effects of excommunication. The Christians of Palestine refused to aid him in any way, and looked with distrust, if not with abhorrence, upon him. The Templars, Hospitallers, and other knights, shared at first the general feeling; but they were not men to yield a blind obedience to a distant potentate, especially when it compromised their own interests. When, therefore, Frederic prepared to march upon Jerusalem without them, they joined his banners to a man."
+    },
+    {
+      "title": "Complacency from Unearned Fortune Breeds Insolence and Bad Terms",
+      "concept": "Complacency Bias",
+      "category": "behavioral-bias",
+      "tags": [
+        "complacency",
+        "insolence",
+        "entitlement",
+        "double-standard",
+        "neutral",
+        "distribution",
+        "greed"
+      ],
+      "synopsis": "A favorable settlement obtained largely through the generosity of an opponent, rather than earned strength, made the beneficiaries insolent and ungrateful, causing them to demand more than the deal warranted and to reject the legitimacy of the very terms that saved them.",
+      "signals": [
+        "favorable outcome achieved via counterparty generosity/weakness rather than one's own strength",
+        "beneficiaries apply a double standard (demanding a privilege for themselves while denying it to others)",
+        "group becomes emboldened and picks fights over the legitimacy of a deal that was actually to their benefit",
+        "unearned gains are followed by demands beyond what current strength justifies"
+      ],
+      "psychology": "Receiving a good outcome without having to fight hard for it removed any sense of proportion or gratitude, breeding entitlement; the group mistook a gift for an earned position of strength and acted with the overconfidence appropriate to the latter.",
+      "keywords": {
+        "chart": [
+          "overextension after an easy rally",
+          "unearned gap-up",
+          "complacent price action before a pullback"
+        ],
+        "news_sentiment": [
+          "market complacency",
+          "entitlement after a bailout/favorable deal",
+          "greed following an easy win",
+          "overreach after a generous settlement"
+        ]
+      },
+      "content": "This happy termination did not satisfy the bigoted Christians of Palestine. The tolerance they sought for themselves, they were not willing to extend to others, and they complained bitterly of the privilege of free worship allowed to their opponents. Unmerited good fortune had made them insolent, and they contested the right of the emperor to become a party to any treaty, as long as he remained under the ecclesiastical ban."
+    },
+    {
+      "title": "Disunited Leadership Squanders an Opponent's Own Disarray",
+      "concept": "Coordination Failure",
+      "category": "behavioral-bias",
+      "tags": [
+        "disunity",
+        "lack-of-coordination",
+        "wasted-opportunity",
+        "neutral",
+        "risk",
+        "general",
+        "leadership-conflict"
+      ],
+      "synopsis": "Even when the opposing side was itself divided by rival claimants and should have been easy to exploit, the crusaders' failure to act under one plan meant individual gains could not be built on and individual losses could not be recovered, so the collective opportunity was wasted.",
+      "signals": [
+        "each participant in a coalition acts independently, with no shared plan, despite a common goal",
+        "opponent's internal disarray creates an opening, but the group's own lack of coordination prevents exploiting it",
+        "a gain made by one actor cannot be reinforced because others are not aligned to follow through",
+        "a loss suffered by one actor cannot be offset or rescued because the group has no coordinated response"
+      ],
+      "psychology": "Each leader pursued independent, self-directed action rather than subordinating to a collective strategy, so the group's aggregate strength was never actually brought to bear even though external conditions (a divided enemy) favored a decisive, coordinated push.",
+      "keywords": {
+        "chart": [
+          "choppy uncoordinated price action",
+          "failed follow-through after a breakout",
+          "gains not confirmed by broad participation"
+        ],
+        "news_sentiment": [
+          "fragmented institutional response",
+          "lack of consensus strategy",
+          "opportunity missed due to internal conflict",
+          "coalition disarray"
+        ]
+      },
+      "content": "The dissensions of their foes ought to have made them united, but as in all previous Crusades, each feudal chief was master of his own host, and acted upon his own responsibility, and without reference to any general plan. The consequence was that nothing could be done. A temporary advantage was gained by one leader, who had no means of improving it; while another was defeated, without means of retrieving himself. Thus the war lingered till the battle of Gaza, when the king of Navarre was defeated with great loss, and compelled to save himself from total destruction by entering into a hard and oppressive treaty with the emir of Karac."
+    }
+  ]
+}

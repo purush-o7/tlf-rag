@@ -1,0 +1,49 @@
+{
+  "book": "selden-1912-psychology-of-the-stock-market",
+  "chapter": "05_the-panic-and-the-boom",
+  "passage": 1,
+  "units": [
+    {
+      "title": "Liquid Capital Exhaustion Signals the End of a Bull Market",
+      "concept": "Liquid Capital Exhaustion",
+      "category": "indicator",
+      "tags": [
+        "bearish",
+        "reversal",
+        "credit-cycle",
+        "top",
+        "macro",
+        "bonds",
+        "interest-rates",
+        "distribution"
+      ],
+      "synopsis": "Just as an oversupply of liquid capital kicks off a bull market after a panic, the exhaustion of that liquid capital is what brings the bull movement to an end; this exhaustion can be tracked through specific credit-market indicators rather than price action alone.",
+      "signals": [
+        "Rising call money rates",
+        "Loss of the excess of deposits over loans in New York clearinghouse banks",
+        "Steady rise in commercial paper rates",
+        "Sagging market for high-grade bonds"
+      ],
+      "psychology": "Selden frames this less as crowd emotion and more as a mechanical capital cycle: cheap, abundant capital fuels speculative buying and drives the market up; as that capital gets absorbed into the boom, tightening credit conditions choke off the buying power needed to sustain further advances, ending the bull run even before sentiment visibly turns.",
+      "keywords": {
+        "chart": [
+          "call money rate",
+          "commercial paper rate",
+          "clearinghouse bank deposits",
+          "high-grade bond yields",
+          "credit tightening",
+          "bull market top"
+        ],
+        "news_sentiment": [
+          "tightening credit conditions",
+          "rising short-term interest rates",
+          "bond market weakness",
+          "liquidity squeeze",
+          "end of bull market",
+          "capital exhaustion"
+        ]
+      },
+      "content": "It is generally more difficult to distinguish the end of a stock market boom than to decide when a panic is definitely over. The principle of the thing is simple enough, however. It was an oversupply of liquid capital that started the market upward after the panic was over. Similarly it is exhaustion of liquid capital which brings the bull movement to an end. This exhaustion is shown by higher call money rates, loss of the excess of deposits over loans in New York clearinghouse banks, a steady rise in commercial paper rates, and a sagging market for high-grade bonds."
+    }
+  ]
+}

@@ -1,0 +1,143 @@
+{
+  "book": "mackay-1841-extraordinary-popular-delusions",
+  "chapter": "41_present-state-of-alchymy",
+  "passage": 7,
+  "units": [
+    {
+      "title": "Oneiro-criticism: Interpreting Dreams as an Arbitrary Signal System",
+      "concept": "Illusory Pattern Recognition (Apophenia)",
+      "category": "behavioral-bias",
+      "tags": [
+        "neutral",
+        "pattern-seeking",
+        "confirmation-bias",
+        "superstition",
+        "signal-noise",
+        "retail",
+        "general"
+      ],
+      "synopsis": "Mackay describes the ancient practice of dream-interpretation, where arbitrary and often contradictory rules ('interpretation by contraries') are applied to random nightly imagery, and notes a thriving commercial trade in dream-interpretation manuals sold to the credulous.",
+      "signals": [
+        "A rule is applied inconsistently (e.g. dreaming of pigs is lucky, but dreaming of bullocks is unlucky) with no underlying logic",
+        "An entire taxonomy of meaning is assigned to inherently random inputs (specific flowers, trees, fruits each given a fixed 'prediction')",
+        "A commercial industry exists selling interpretive certainty to an uninformed audience (dream-books running to fifty editions, ~11,000 copies/year)"
+      ],
+      "psychology": "The human mind imposes structure and meaning onto random or noisy phenomena, then treats the imposed structure as a reliable predictive system; a market of 'interpreters' or guidebooks profits from this need for certainty, regardless of the system's actual validity.",
+      "keywords": {
+        "chart": [
+          "random walk noise",
+          "overfit indicator rules",
+          "spurious pattern signal",
+          "backtest curve-fitting"
+        ],
+        "news_sentiment": [
+          "market superstition",
+          "tip sheet demand",
+          "astrology trading signals",
+          "unverified prediction systems"
+        ]
+      },
+      "content": "ONEIRO-CRITICISM, or the art of interpreting dreams, is a relic of the\nmost remote ages, which has subsisted through all the changes that moral\nor physical revolutions have operated in the world. The records of five\nthousand years bear abundant testimony to the universal diffusion of the\nbelief, that the skilful could read the future in dreams. The rules of the\nart, if any existed in ancient times, are not known; but in our day, one\nsimple rule opens the whole secret. Dreams, say all the wiseacres in\nChristendom, are to be interpreted by contraries. Thus, if you dream of\nfilth, you will acquire something valuable; if you dream of the dead, you\nwill hear news of the living; if you dream of gold and silver, you run a\nrisk of being without either; and if you dream you have many friends, you\nwill be persecuted by many enemies. The rule, however, does not hold good\nin all cases. It is fortunate to dream of little pigs, but unfortunate to\ndream of big bullocks. If you dream you have lost a tooth, you may be sure\nthat you will shortly lose a friend; and if you dream that your house is\non fire, you will receive news from a far country. If you dream of vermin,\nit is a sign that there will be sickness in your family; and if you dream\nof serpents, you will have friends who, in the course of time, will prove\nyour bitterest enemies; but, of all dreams, it is most fortunate if you\ndream that you are wallowing up to your neck in mud and mire. Clear water\nis a sign of grief; and great troubles, distress, and perplexity are\npredicted, if you dream that you stand naked in the public streets, and\nknow not where to find a garment to shield you from the gaze of the\nmultitude.\n\nIn many parts of Great Britain, and the continents of Europe and America,\nthere are to be found elderly women in the villages and country-places\nwhose interpretations of dreams are looked upon with as much reverence as\nif they were oracles. In districts remote from towns it is not uncommon to\nfind the members of a family regularly every morning narrating their\ndreams at the breakfast-table, and becoming happy or miserable for the day\naccording to their interpretation. There is not a flower that blossoms, or\nfruit that ripens, that, dreamed of, is not ominous of either good or evil\nto such people. Every tree of the field or the forest is endowed with a\nsimilar influence over the fate of mortals, if seen in the night-visions.\nTo dream of the ash, is the sign of a long journey; and of an oak,\nprognosticates long life and prosperity. To dream you stript the bark off\nany tree, is a sign to a maiden of an approaching loss of a character; to\na married woman, of a family bereavement; and to a man, of an accession of\nfortune. To dream of a leafless tree, is a sign of great sorrow; and of a\nbranchless trunk, a sign of despair and suicide. The elder-tree is more\nauspicious to the sleeper; while the fir-tree, better still, betokens all\nmanner of comfort and prosperity. The lime-tree predicts a voyage across\nthe ocean; while the yew and the alder are ominous of sickness to the\nyoung and of death to the old.[62] Among the flowers and fruits charged\nwith messages for the future, the following is a list of the most\nimportant, arranged from approved sources, in alphabetical order:\n\n_Asparagus_, gathered and tied up in bundles, is an omen of tears.\nIf you see it growing in your dreams, it is a sign of good\nfortune.\n\n_Aloes_, without a flower, betokens long life; in flower, betokens\na legacy.\n\n_Artichokes_. This vegetable is a sign that you will receive, in a\nshort time, a favour from the hands of those from whom you\nwould least expect it.\n\n_Agrimony_. This herb denotes that there will be sickness in your\nhouse.\n\n_Anemone_ predicts love.\n\n_Auriculas_, in beds, denote luck; in pots, marriage; while to\ngather them, foretells widowhood.\n\n_Bilberries_ predict a pleasant excursion.\n\n_Broom-flowers_ an increase of family.\n\n_Cauliflowers_ predict that all your friends will slight you, or\nthat you will fall into poverty and find no one to pity you.\n\n_Dock-leaves_, a present from the country.\n\n_Daffodils_. Any maiden who dreams of daffodils is warned by her\ngood angel to avoid going into a wood with her lover, or into\nany dark or retired place where she might not be able to make\npeople hear her if she cried out. Alas for her if she pay no\nattention to the warning!\n\n\"Never again shall she put garland on;\nInstead of it she'll wear sad cypress now,\nAnd bitter elder broken from the bough.\"\n\n_Figs_, if green, betoken embarrassment; if dried, money to the\npoor, and mirth to the rich.\n\n_Hearts-ease_ betokens heart's pain.\n\n_Lilies_ predict joy; _water-lilies_, danger from the sea.\n\n_Lemons_ betoken a separation.\n\n_Pomegranates_ predict happy wedlock to those who are single, and\nreconciliation to those who are married and have disagreed.\n\n_Quinces_ prognosticate pleasant company.\n\n_Roses_ denote happy love, not unmixed with sorrow from other\nsources.\n\n_Sorrel_. To dream of this herb is a sign that you will shortly\nhave occasion to exert all your prudence to overcome some\ngreat calamity.\n\n_Sunflowers_ shew that your pride will be deeply wounded.\n\n_Violets_ predict evil to the single, and joy to the married.\n\n_Yellow-flowers_ of any kind predict jealousy.\n\n_Yew-berries_ predict loss of character to both sexes.\n\n[62] It is quite astonishing to see the great demand there is,\nboth in England and France, for dream-books, and other trash\nof the same kind. Two books in England enjoy an extraordinary\npopularity, and have run through upwards of fifty editions in\nas many years in London alone, besides being reprinted in\nManchester, Edinburgh, Glasgow, and Dublin. One is _Mother\nBridget's Dream-book and Oracle of Fate_; the other is the\n_Norwood Gipsy_. It is stated, on the authority of one who is\ncurious in these matters, that there is a demand for these\nworks, which are sold at sums varying from a penny to\nsixpence, chiefly to servant-girls and imperfectly-educated\npeople, all over the country, of upwards of eleven thousand\nannually; and that at no period during the last thirty years\nhas the average number sold been less than this. The total\nnumber during this period would thus amount to 330,000."
+    },
+    {
+      "title": "Non-Universality of Interpretive Rules Across Regions",
+      "concept": "Arbitrary/Non-Transferable Rule Systems",
+      "category": "behavioral-bias",
+      "tags": [
+        "neutral",
+        "confirmation-bias",
+        "non-universal",
+        "false-confidence",
+        "cross-market",
+        "general"
+      ],
+      "synopsis": "The same dream symbol is read as favorable in one region and unfavorable in another (an English girl's rose vs. a Norman woman's rose, an Englishman's oak vs. a Swiss's oak), showing that the 'rules' have no objective basis and are self-serving local constructs.",
+      "signals": [
+        "Identical input (the same symbol/pattern) produces opposite 'predictions' depending only on who is interpreting it",
+        "Believers still act on the rule with full emotional conviction despite its inconsistency across users"
+      ],
+      "psychology": "People treat locally-learned interpretive conventions as if they were universal laws, generating false confidence in a rule that would fail to replicate elsewhere — a warning against trusting a pattern or 'edge' just because it feels internally consistent within one's own habitual frame.",
+      "keywords": {
+        "chart": [
+          "non-repeatable pattern",
+          "region-specific signal failure",
+          "out-of-sample breakdown"
+        ],
+        "news_sentiment": [
+          "conflicting analyst interpretations",
+          "inconsistent signal readings",
+          "cross-market divergence"
+        ]
+      },
+      "content": "It should be observed that the rules for the interpretation of dreams are\nfar from being universal. The cheeks of the peasant girl of England glow\nwith pleasure in the morning after she has dreamed of a rose, while the\n_paysanne_ of Normandy dreads disappointment and vexation for the very\nsame reason. The Switzer who dreams of an oak-tree does not share in the\nEnglishman's joy; for he imagines that the vision was a warning to him\nthat, from some trifling cause, an overwhelming calamity will burst over\nhim. Thus do the ignorant and the credulous torment themselves; thus do\nthey spread their nets to catch vexation, and pass their lives between\nhopes which are of no value and fears which are a positive evil."
+    },
+    {
+      "title": "Omens and the Negativity Bias of Self-Inflicted Fear",
+      "concept": "Negativity Bias",
+      "category": "psychology",
+      "tags": [
+        "bearish",
+        "fear",
+        "negativity-bias",
+        "anxiety",
+        "self-inflicted",
+        "general"
+      ],
+      "synopsis": "People are far more inventive at frightening themselves with trivial 'bad omens' than at finding cause for optimism in ordinary events, and this fear is not limited to the ignorant — even generals and scholars are unsettled by meaningless signs like a candle's guttering or a howling dog.",
+      "signals": [
+        "A trivial, causally irrelevant event (a falling star, a cricket's chirp, a coal popping from a fire) is treated as a meaningful warning",
+        "The emotional reaction to a 'bad' sign is disproportionate to any plausible real-world consequence",
+        "Educated or otherwise rational individuals still react fearfully despite acknowledging the belief is irrational"
+      ],
+      "psychology": "Human beings are more skilled at manufacturing anxiety from ambiguous, meaningless stimuli than at deriving comfort from them; the fear response persists even when the believer intellectually rejects its validity, showing that emotional reaction can override reasoned judgment (analogous to reacting to noise-level market fluctuations as if they were meaningful danger signals).",
+      "keywords": {
+        "chart": [
+          "overreaction to noise",
+          "false alarm signal",
+          "fear-driven selloff on non-event"
+        ],
+        "news_sentiment": [
+          "irrational fear",
+          "panic on minor news",
+          "sentiment overreaction",
+          "doom narrative"
+        ]
+      },
+      "content": "OMENS. Among the other means of self-annoyance upon which men have\nstumbled, in their vain hope of discovering the future, signs and omens\nhold a conspicuous place. There is scarcely an occurrence in nature which,\nhappening at a certain time, is not looked upon by some persons as a\nprognosticator either of good or evil. The latter are in the greatest\nnumber, so much more ingenious are we in tormenting ourselves than in\ndiscovering reasons for enjoyment in the things that surround us. We go\nout of our course to make ourselves uncomfortable; the cup of life is not\nbitter enough to our palate, and we distil superfluous poison to put into\nit, or conjure up hideous things to frighten ourselves at, which would\nnever exist if we did not make them. \"We suffer,\" says Addison,[63] \"as\nmuch from trifling accidents as from real evils. I have known the shooting\nof a star spoil a night's rest, and have seen a man in love grow pale and\nlose his appetite upon the plucking of a merrythought. A screech-owl at\nmidnight has alarmed a family more than a band of robbers; nay, the voice\nof a cricket has struck more terror than the roaring of a lion. There is\nnothing so inconsiderable which may not appear dreadful to an imagination\nthat is filled with omens and prognostics. A rusty nail or a crooked pin\nshoot up into prodigies.\"\n\n[63] _Spectator_, No. 7, March 8, 1710-11.\n\nThe century and a quarter that has passed away since Addison wrote has\nseen the fall of many errors. Many fallacies and delusions have been\ncrushed under the foot of Time since then; but this has been left\nunscathed, to frighten the weak-minded and embitter their existence. A\nbelief in omens is not confined to the humble and uninformed. A general\nwho led an army with credit has been known to feel alarmed at a\nwinding-sheet in the candle; and learned men, who had honourably and\nfairly earned the highest honours of literature, have been seen to gather\ntheir little ones around them, and fear that one would be snatched away,\nbecause,\n\n\"When stole upon the time the dead of night,\nAnd heavy sleep had closed up mortal eyes,\"\n\na dog in the street was howling at the moon. Persons who would acknowledge\nfreely that the belief in omens was unworthy of a man of sense, have yet\nconfessed at the same time that, in spite of their reason, they have been\nunable to conquer their fears of death when they heard the harmless insect\ncalled the death-watch ticking in the wall, or saw an oblong hollow coal\nfly out of the fire."
+    },
+    {
+      "title": "Thirteen at Table: A Specific Superstition and Its Rational Reframing",
+      "concept": "Triskaidekaphobia and Rational Reframing of Fear",
+      "category": "psychology",
+      "tags": [
+        "bearish",
+        "fear",
+        "superstition",
+        "reframing",
+        "risk",
+        "general"
+      ],
+      "synopsis": "Everyday superstitions (spilled salt, walking under a ladder, thirteen diners at a table) are catalogued as widespread evil omens, but Mackay closes on Beranger's poem, which reframes the dreaded outcome (death) as benign once looked at rationally rather than fearfully.",
+      "signals": [
+        "A specific, widely-shared taboo triggers dread despite having no causal mechanism (e.g., the number of people at a table)",
+        "A wry, rational counter-observation exposes the absurdity of the fear (Dr. Kitchener's remark that thirteen is only truly unlucky when there's food for twelve)",
+        "The fear resolves when the feared outcome is reframed from threat to natural, even beneficial, event"
+      ],
+      "psychology": "Fear attaches itself to arbitrary numeric or ritual triggers and is sustained by social consensus rather than evidence; the antidote offered is not denial of the feared event but a deliberate reframing of it — facing the outcome calmly rather than being ruled by dread, which spares the sufferer needless ongoing anguish.",
+      "keywords": {
+        "chart": [
+          "superstitious risk aversion",
+          "irrational stop-loss trigger",
+          "number-based avoidance bias"
+        ],
+        "news_sentiment": [
+          "market fear index",
+          "irrational panic selling",
+          "reframing risk narrative",
+          "calm-vs-fear investor sentiment"
+        ]
+      },
+      "content": "Many other evil omens besides those mentioned above alarm the vulgar and\nthe weak. If a sudden shivering comes over such people, they believe that,\nat that instant, an enemy is treading over the spot that will one day be\ntheir grave. If they meet a sow when they first walk abroad in the\nmorning, it is an omen of evil for that day. To meet an ass, is in like\nmanner unlucky. It is also very unfortunate to walk under a ladder; to\nforget to eat goose on the festival of St. Michael; to tread upon a\nbeetle, or to eat the twin nuts that are sometimes found in one shell.\nWoe, in like manner, is predicted to that wight who inadvertently upsets\nthe salt; each grain that is overthrown will bring to him a day of sorrow.\nIf thirteen persons sit at table, one of them will die within the year;\nand all of them will be unhappy. Of all evil omens this is the worst. The\nfacetious Dr. Kitchener used to observe that there was one case in which\nhe believed that it was really unlucky for thirteen persons to sit down to\ndinner, and that was when there was only dinner enough for twelve.\nUnfortunately for their peace of mind, the great majority of people do not\ntake this wise view of the matter. In almost every country of Europe the\nsame superstition prevails, and some carry it so far as to look upon the\nnumber thirteen as in every way ominous of evil; and if they find thirteen\ncoins in their purse, cast away the odd one like a polluted thing. The\nphilosophic Beranger, in his exquisite song, _Thirteen at Table_, has\ntaken a poetical view of this humiliating superstition, and mingled, as is\nhis wont, a lesson of genuine wisdom in his lay. Being at dinner, he\noverthrows the salt, and, looking round the room, discovers that he is the\nthirteenth guest. While he is mourning his unhappy fate, and conjuring up\nvisions of disease and suffering and the grave, he is suddenly startled by\nthe apparition of Death herself, not in the shape of a grim foe, with\nskeleton-ribs and menacing dart, but of an angel of light, who shews the\nfolly of tormenting ourselves with the dread of her approach, when she is\nthe friend, rather than the enemy, of man, and frees us from the fetters\nwhich bind us to the dust.\n\nIf men could bring themselves to look upon death in this manner, living\nwell and wisely till her inevitable approach, how vast a store of grief\nand vexation would they spare themselves!"
+    }
+  ]
+}

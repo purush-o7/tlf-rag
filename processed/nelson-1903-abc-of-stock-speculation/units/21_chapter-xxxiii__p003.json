@@ -1,0 +1,201 @@
+{
+  "book": "nelson-1903-abc-of-stock-speculation",
+  "chapter": "21_chapter-xxxiii",
+  "passage": 3,
+  "units": [
+    {
+      "title": "Cut Losses, Let Profits Run — Trading Discipline Maxims",
+      "concept": "Cut Losses, Let Profits Run",
+      "category": "risk",
+      "tags": [
+        "risk-management",
+        "discipline",
+        "trend-following",
+        "stop-loss",
+        "neutral",
+        "general-wisdom",
+        "position-sizing"
+      ],
+      "synopsis": "A collection of aphorisms urging traders to move with the prevailing trend, keep winning trades open until they reverse, close losers promptly, and value judgment and self-control over mere information.",
+      "signals": [
+        "Trade closes against the position after being favorable — exit",
+        "Identify which side (bull/bear) the dominant trend/leader is on before acting",
+        "A trading system that stops being followed under stress signals a discipline failure, not a system failure"
+      ],
+      "psychology": "Emphasizes emotional discipline: preserving one's 'spirit' (confidence/composure) matters more than any single loss, and judgment must govern impulse and greed for information.",
+      "keywords": {
+        "chart": [
+          "trend continuation",
+          "stop order placement",
+          "trailing stop"
+        ],
+        "news_sentiment": [
+          "trader discipline",
+          "risk management rules",
+          "cut losses let profits run"
+        ]
+      },
+      "content": "A wise leader watches closely the current of events and\ngoes with it — not against it.\n\nLearn which side of the market he is on and you quick-\nly discover the cause of the pain.\n\nJudgment is the best protector of energy; information\nis the best iirotector for resources.\n\nThose who lament their misfortunes are generally they\nwho do not recognize their opportunities.\n\nHe who loses money loses much; he who loses a friend\nloses more, but he who loses his spirit loses all.\n\nIf the trade goes in your favor, follow it until the last\ntrade goes against you, then close the transaction.\n\nHe that at twenty understands nothing, at thirty knows\nnothing, at forty has nothing, will lead a wretched old age.\n\nWhen you buy and the trade goes in your favor, follow\nit up; but when the last purchase goes against you, close\nthe transaction and take your profits on all the other\ntrades.\n\nAll systems at times work out well. Most or all of\nthem break down in practice sooner or later, partly, how-\never, through the inability or unwillingness of traders to\nfollow them when following the rule becomes expensive or\ndangerous. Many systems are founded upon the tendency\nin the market toward action and reaction, and they are\noftentimes a help, but should always be put in a secondary\nplace, the preference being given to values."
+    },
+    {
+      "title": "Exhaustion Swings, Triple Tops, and Reversal Signals After Extended Moves",
+      "concept": "Exhaustion Reversal",
+      "category": "reversal",
+      "tags": [
+        "reversal",
+        "exhaustion",
+        "triple-top",
+        "bearish",
+        "bullish",
+        "distribution",
+        "short-term-swing",
+        "top-picking"
+      ],
+      "synopsis": "Extended advances or declines tend to run about three or four days before becoming exhausted and reversing; strong closes after all-day advances, excessive excitement, and triple-top patterns all warn of an approaching turn, though the exact top or bottom can never be identified with certainty until after the fact.",
+      "signals": [
+        "Prices close strong after an all-day advance — next move often downward",
+        "Widespread excitement and high prices across the board — sell for a turn",
+        "Move has run three or four days — watch for exhaustion and a turn",
+        "A triple-top followed by relapse — Street theory of a coming large decline, act only with substantial supporting reasons",
+        "After a large advance: a fast bear-driven/stop-loss decline followed by a slower decline from selling pressure",
+        "Stocks with the largest preceding advances tend to have the largest declines",
+        "Market halts after a rise, turns irregular, and develops weak spots"
+      ],
+      "psychology": "Rallies near a top frighten bears into covering just as bulls grow weakest in conviction at the top; the difficulty of timing tops means even skilled traders (e.g., the short-seller who lost five times before catching the swing) must accept repeated failed attempts before success.",
+      "keywords": {
+        "chart": [
+          "triple top",
+          "exhaustion move",
+          "three to four day swing",
+          "strong close reversal",
+          "distribution top"
+        ],
+        "news_sentiment": [
+          "market euphoria",
+          "excessive bullish excitement",
+          "top-picking risk"
+        ]
+      },
+      "content": "When prices close strong, after an all-day advance, the\nnext move is generally downward.\n\nWhen there is much excitement and high prices for\neverything, the market should be sold for a good turn.\n\nIt seems to be a law of panics that the stocks which\nhave the largest preceding advances have also the largest\ndeclines.\n\nA market which halts after a rise, which becomes irreg-\nular and which develops weak spots, is more apt to foster\nfalling than rising prices, although this is not invariably\nthe case.\n\nIn active markets, an advancing or declining move-\nment will generally run three or four days, when it be-\ncomes exhausted, and an opportunity is ofEered for making\na profitable turn in the opposite direction.\n\n\"Believing a stock had reached the top of an advance,\nI sold it short five times losing each time before I\ncaught the swing. My losses were speedily recovered and\nI closed out with a handsome profit on the deal.\" — A Suc-\ncessful Trader.\n\nIt is one of the Street theories that a triple-top fol-\nlowed by relapse is evidence of coming large decline. This,\nhowever, is not sufficiently certain to justify action except\nwhen supported by substantial reasons. It does suggest,\nhowever, that the forces which tend to check advance be-\ncome strong about that level.\n\nIn a relapse, after a large advance, there are usually two\nstages; first, a quick decline, due to bear attacks and the\nexecution of stop orders, and second, a slow fall on the\npreponderance of selling over buying orders. The decline\nis often very irregular, full of rallies and making, as seen\nfrom day to day, a feverish trading market.\n\nWhen the market stops going up and momentum is\nlost, there usually grows up a balance of selling, which\ngradually brings declines. At such time, it is always\nwise to endeavor to sell when the market is very strong\nand not when it is weak, as rallies always frighten bears\nat the top of an advance, just as a bull is always weakest\nin his stomach at the time when he ought to have most\nstrength.\n\nThere is no way of telling when the top of an advance\nor the bottom of a decline has been reached until tome\ntime after such top or bottom has been made. Sometimes\npeople are able to guess when prices are at the top or at\nthe bottom, but such guessers are of their nature of no\nparticular value, and it is a proverb in Wall Street that\nonly a foolish speculator hopes to buy stocks at the lowest\nand sell them at the highest. The speculator with exper-\nience knows that no one can do this with certainty or regu-\nlarity."
+    },
+    {
+      "title": "Credit Cycles, Business Cycles, and Large-Operator Behavior",
+      "concept": "Credit-Driven Market Cycle",
+      "category": "trend-framework",
+      "tags": [
+        "credit-cycle",
+        "business-cycle",
+        "manipulation",
+        "large-operators",
+        "accumulation",
+        "distribution",
+        "neutral",
+        "macro"
+      ],
+      "synopsis": "Bull markets typically end when confidence in credit weakens, causing business contraction and unemployment in a self-reinforcing cycle; large operators finance campaigns with borrowed money (driving loan/deposit expansion), must persist through adverse moves due to size, and use both force and persuasion to move stocks, while genuine value ultimately determines price.",
+      "signals": [
+        "Shrinking confidence in credit at the start of a bull-market halt",
+        "Expansion in bank loans and deposits together — sign a large interest has borrowed heavily for a campaign",
+        "Large operators resisting the market at times / permitting reactions at others to draw in both tendency-buyers and dip-buyers",
+        "Buying the best stocks on declines tends to be justified by later events",
+        "Selling the worst stocks on advances is theoretically sound but can be upset by short covering"
+      ],
+      "psychology": "Manipulation relies far more on persuading people they want something than on forcing them to buy; large operators cannot exit quickly once committed and must disregard short-term pain, profiting from persistence rather than flexibility.",
+      "keywords": {
+        "chart": [
+          "loan and deposit expansion",
+          "credit contraction",
+          "value versus price divergence"
+        ],
+        "news_sentiment": [
+          "credit conditions",
+          "bank lending growth",
+          "business cycle turn",
+          "large operator accumulation",
+          "stock manipulation"
+        ]
+      },
+      "content": "A halt in a bull period almost always starts with some-\nthing which lessens confidence in. credits. When credits\nbegin to shrink, business begins to contract, and as this\nthrows labor out of employment, the great circle is estab-\nlished and generally runs until self -correction takes place.\n\nIt should always be remembered that credit falls as\nrapidly as it rises and that it is possible for credit resources\nto be swept away not only by decreases in actual values,\nbut by any loss of confidence which restricts operations\non a large scale. Credit is and must remain the basis of\nbusiness, the basis of speculation, and the foundation on\nwhich values rest.\n\nBuyers of stocks belong to two classes : those who trade\non tendencies and who take hold wherever the market is\nactive without much reference to values or prices, and\nthose who always try to buy when prices are off instead\nof when they are up. A powerful interest undertaking to\nhandle the market will try to get both classes of buyers;\nhence will resist the market at times to encourage one set\nand permit reactions at another to encourage others.\n\nAll stocks will move more or less with the general\nmarket, but value will tell in the long run. The policy of\nbuying the best stocks on declines is almost always justified\nby the event. The policy of selling the worst stocks on\nadvances is theoretically wise, but is sometimes upset in\npractice, because so many people do the same thing as to\nkeep the stock strong by the covering that takes place, but\nin this case, also, value will finally determine the price.\n\nManipulation of stocks, as it is termed in Wall Street,\nis a process that has for its object the forcing or the per-\nsuading of other people to buy or sell a given stock or bond.\nWhere force is used once, persuasion is probably used\ntwenty times. It is difficult to force anyone to buy some-\nthing at a given price unless he feels that he must have\nit. It is often a relatively easy task to induce people to\nbuy something by making them think that they want it.\n\nCycles in business may not be subject to scientific demon-\nstration, but the theory has for a century worked well in\npractice. The reasons given why business should increase\nfor a number of years, and then for a number of years run\nbackwards may or may not be sound. But action based on\nbelief that this will occur has been sound. When the\nturn comes, there is always something to help the move-\nment along, no matter whether the tendency is up or\ndown.\n\nIt must be remembered that when large operators have\ncommitted themselves on one side or the other, they can-\nnot change their position quickly, as can be done by\nsmaller traders. They are oftentimes obliged to stick to\na position for awhile, even when they would be glad to\nchange. It is equally true and equally important to\nremember that large operators must disregard temporary\nconditions, and they make their money by persistence and\nby overcoming difficulties.\n\nWhen large operators enter upon a stock campaign,\nihe first thing they do is to provide funds on a scale com-\nmensurate with the undertaking. They either borrow or\narrange to borrow great sums of money. This monej^, or\nits credit equivalent, is loaned by a bank to an individual,\nhut when deposited by the individual it becomes a deposit\nof the bank. This is why loans and deposits usually\nI move together. What the banks give out as loans they take\nin as deposits. Hence, a large expansion in loans and de-\nposits means that some interest has borrowed a great deal\nof money and is either using it on account of some past\ntransactions, or is holding it for some future use."
+    },
+    {
+      "title": "Swing Reaction Theory — Stop Orders and the Three-Eighths Retracement",
+      "concept": "Three-Eighths Retracement",
+      "category": "price-action",
+      "tags": [
+        "retracement",
+        "swing",
+        "stop-order",
+        "pullback",
+        "neutral",
+        "reaction",
+        "narrow-range"
+      ],
+      "synopsis": "The market moves in swings around a center point approximating fair value, so any primary price move tends to be followed by a reaction of roughly three-eighths (or up to about half) of the initial move; stop orders are only useful once the market breaks out of a narrow trading range.",
+      "signals": [
+        "Market confined to a narrow range — stop orders are a needless expense here",
+        "Increasing weakness across days of trading — bias toward decline",
+        "Market hardening on trading — bias toward advance",
+        "Strength and weakness roughly balanced — expect short, choppy turns",
+        "A primary move of two or three points typically swings back about half that advance",
+        "Any primary move likely followed by a reaction of at least three-eighths of the first swing"
+      ],
+      "psychology": "Momentum carries prices past fair value in both directions, making reaction/retracement a near-inevitable mechanical consequence of any sustained move rather than a sentiment shift.",
+      "keywords": {
+        "chart": [
+          "three-eighths retracement",
+          "fifty percent retracement",
+          "swing high swing low",
+          "stop order breakout",
+          "narrow trading range"
+        ],
+        "news_sentiment": [
+          "market volatility narrow range",
+          "breakout confirmation"
+        ]
+      },
+      "content": "Whenever the market moves out of a narrow rut, stop\norders are essential. While the market remains within\nnarrow limits stop orders are a needless waste of money.\nThere is no way of telling when the market will change\nfrom narrow swings to a prolonged move except by a\nsteady watch of what takes place. If, as a result of days\nof trading there is increasing weakness, the chances are\nfor decline. If the market hardens on trading, the\nchances are for advance. As long as strength and weak-\nness seem to about balance each other, the chances are for\nshort turns.\n\nThe movement of the market is always in swings. The\ncenter point stands for close approximation to values.\nWhere prices go clown, the momentum carries them too\nfar and when they go up the same thing occurs; hence re-\naction in both is inevitable. The same thing is true with\nregard to small speculative movements. If the price of a\nstock is run up two or three points, it very generally\nswings back about half of the amount of the advance.\nThere are exceptions where changes in value or a fixed\nspeculative purpose makes an abnormal movement, but in\na free-trading stock there is more than an average chance\nthat any primary movement will be followed by a reacting\nmovement of at least three-eighths of the first, swing."
+    },
+    {
+      "title": "Panic Market Anatomy, News Effects, and the Public vs. Bankers",
+      "concept": "Panic Decline Pattern",
+      "category": "reversal",
+      "tags": [
+        "panic",
+        "capitulation",
+        "bearish",
+        "recovery",
+        "fear",
+        "news-driven",
+        "public-participation",
+        "volume"
+      ],
+      "synopsis": "Panics follow a fairly consistent multi-day course — a low around the second day, a recovery of more than half the decline within days to weeks, then a slow give-back — during which fear causes even the best stocks to be sold indiscriminately; news mainly moves markets during bear breaks/panics rather than bull markets, and ultimately it is the public's participation, not bankers or traders, that makes or breaks a sustained move.",
+      "signals": [
+        "Panicky market typically lasts about parts of three days",
+        "Lowest prices usually made on the second day of a panic",
+        "Recovery from panic lows usually exceeds half the decline, culminating within a week to (at most, historically) thirty days",
+        "After recovery, a slow decline erasing at least half the recovery follows (all of it and more in a bear market)",
+        "Best-quality stocks sold off as hard as or harder than poor-quality stocks during panics (forced selling of loaned/margined shares)",
+        "News has little effect in bull markets but becomes forcefully effective ahead of receiverships, bankruptcies, and disasters",
+        "Public buying (or its absence) on an advance determines whether banker- or trader-driven moves actually hold"
+      ],
+      "psychology": "In panics, fear overrides valuation and forces indiscriminate liquidation of good stocks alongside bad because they are the only ones with a ready market; more broadly, prices ultimately rest on public participation, with traders and bankers only able to move prices within narrower or wider limits ahead of the crowd.",
+      "keywords": {
+        "chart": [
+          "panic low on day two",
+          "post-panic recovery",
+          "capitulation selling",
+          "slow decline after recovery"
+        ],
+        "news_sentiment": [
+          "panic selling",
+          "receivership bankruptcy news",
+          "banking interests support statement",
+          "public participation in rally",
+          "forced margin liquidation"
+        ]
+      },
+      "content": "\"There is never any news on a bull market. The only\ntime when news in its fullest sense is effective is when\nreceiverships, bankruptcies and disasters generally are\npending. Then the news is effective in forcing breaks.\nNow the idea prevails as always that no news is good news.\nThere are times when the market is helped by news, as\nin a time of panic, when some statement is made of forth-\ncoming steps by banking interests to protect the market.\nSuch action causes a rally after a break or acts as a check\nto forced legislation.^' — Peter Bennett.\n\nA lesson taught by panics is that in times of great fear\nand anxiety values are disregarded and the best stocks go\noff as much or more than the worst. Indeed, when people\nhave to have money they sell the best stocks because there\nis some market for them, while there is no market at all\nfor others. Furthermore, the best stocks are likely to be\nin loans and loans are sold out while the poorer stocks,\nwhich have been paid for, do not come out because they are\nnot forced out.\n\nPanics in the stock market have a well defined course.\nThe record since 1873 shows only two exceptions to the\nrule, the rule prevailing in all other cases. A panicky\nmarket usually lasts during parts of three days, although\nthis is not invariable. The lowest prices are usually made\non the second day. From those prices there is a recovery\namounting usually to more than half the amount of the\ndecline from the level of prices prevailing before the\npanic. This recovery culminates within a week and some-\ntimes not for thirty days, but in all cases prior to the\nMay 9, 1901 panic, within thirty days. After that comes\na slow decline during which prices lose at least half of\ntheir recovery and in case of a bear market all the re-\ncovery and more is lost.\n\nNothing is more common than to hear people say that\nthe big bankers can do what they please with the stock\nmarket, and yet nothing is further from the truth.\nThe stock market is in the end made by the public and by\nno one else, if the smaller fluctuations and minor \"swings'*\nbe disregarded. Traders can move prices within narrow\nlimits; bankers can move them within wider limits, but\nwithout the public the market tends constantly to\nequilibrium. Stocks go off when traders sell and rally\nwhen they cover; stocks advance when bankers bid them\nup, but decline unless the public buys on the advance.\nBoth traders and bankers can and generally do anticipate\nthe public in its operations, but if the public does not do\nwhat is expected of it nothing is gained thereby."
+    }
+  ]
+}

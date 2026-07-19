@@ -1,0 +1,185 @@
+{
+  "book": "wyckoff-1910-studies-in-tape-reading",
+  "chapter": "02_sp-us",
+  "passage": 6,
+  "units": [
+    {
+      "title": "Trailing Stops to Insure and Maximize Profits",
+      "concept": "Trailing Stop Order",
+      "category": "risk",
+      "tags": [
+        "risk-management",
+        "stop-loss",
+        "trailing-stop",
+        "short-selling",
+        "neutral",
+        "intraday",
+        "profit-protection"
+      ],
+      "synopsis": "Wyckoff describes progressively moving a stop order closer to the market price as a trade moves favorably, first to eliminate risk of loss and then to lock in an increasing share of the open profit, illustrated by a live short trade in Reading.",
+      "signals": [
+        "Move stop to breakeven as soon as the trade shows a profit",
+        "Tighten the stop further after each successive favorable swing",
+        "Place the stop especially close during a suspected final/climactic move",
+        "Tighten stops further in the final minutes of the session if closing all positions daily",
+        "After a short at a price, consider trailing stop to just above the last reaction low (e.g. 51 1/4 after breaking to 51)"
+      ],
+      "psychology": "Guards against the trader's own reluctance to take profits and against greed/hope causing a winning trade to turn into a loss; forces systematic, unemotional profit-taking.",
+      "keywords": {
+        "chart": [
+          "trailing stop",
+          "stop order placement",
+          "climactic decline",
+          "reaction low",
+          "breakeven stop"
+        ],
+        "news_sentiment": [
+          "stop order risk management",
+          "trailing stop strategy",
+          "day trading stop placement"
+        ]
+      },
+      "content": "Speaking of stop orders : The ways\nin which one may manipulate his stops\nfor protection and advantage, become\nStop Orders more numerous as experience is ac-\nquired. Remembering that the Tape\nReader is operating for a fractional\naverage profit per trade, or per day,\n- he cannot afford to let a point profit\n\nrun into a loss, or fail to \"plug\" a lar-\nger profit at a point where at least a\nportion of it will be preserved.\n\nOne of my recent day's trading will\nillustrate this idea. I had just closed\nout a couple of trades, in which there\nhad been losses totaling slightly over\na point. Both were on the long side.\nThe market began to show signs of a\nbreak, and singling out Reading as the\nmost vulnerable, I got short of it at\n150^4. In a few moments it sold below\n150. My stop was moved down so\nthere couldn't be a loss, and soon a\nslight rally and another break gave\n; me a new stop which insured a profit,\ncome what might. A third drive start-\ned, and I pushed the stop down to\nwithin % of the tape price at the time,\nas it was late in the day and I consid-\nered this the final plunge. By the time\nmy order reached the floor the price\nwas -well away from this latest stop\nand when the selling became most vio-\nlent I told my broker to cover \"at the\nmarket. \" The price paid was within\n% ol the bottom for the day, and net-\nted 2^i after commissions wefe paid.\n\n—160—\n\nVarious Examples and Suggestions\n\nI strongly advocate this method of\nprofit insuring. The scientific elimi- Elimination\nnation of loss is one of the most im- of Losses\nportant factors in the art, and the oper-\nator who fails to properly protect his\npaper profits will find that many a\npoint which he thought he had cinched\nhas slipped away from him.\n\nIt is also a question whether, in such\na case, the trade had better not be\nstopped out than closed out. When\nyou push a stop close behind a rise or\na decline, you leave the way open for\na further profit; but when you close\nthe trade of your own volition, you\nshut off all such chances. If it is your\nhabit to close out everything before\nthree o'clock daily, the stop may be\nplaced closer than ordinarily during\nthe last fifteen minutes of the session,\nand when a sharp move in the desired\ndirection occurs, the closing out may\nbe done by a stop only a fraction away\nfrom the extreme price. This whole\nplan of using stops is a sort of squeez-\ning out the last drop of profit from\neach trade and never losing any part\nthat can possibly be retained.\n\nSuppose the operator sells a stock\nshort at 53 and it breaks to 51. He is\nfoolish not to bring his stop down to\n51% unless the market is ripe for a\nheavy decline. With his stop at this\npoint he has two chances out of three\nthat the result will be satisfactory: (1)\nThe price may go lower and yield a\n\n—161—\n\nTape Reading\n\nfurther profit ; (2) The normal rally\nto 52 will catch his stop and enable\nhim to put the stock out again at that\nprice. The third contingency is that\nit will rally to about 51J4, catch his\nstop and then go lower. He can scarce-\nly mourn over the loss of a further\nprofit in such a case.\nScalping on ■ if the stock refuses to rally the full\n\nBoth Sides point tQ which it is entitled, that is, if\n\nit comes up to 51^2 or ^ and still acts\nheavy, it may be expected to break\nlower, and there usually is ample\ntime to get short again at a price\nthat will at least cover commiss-\nions."
+    },
+    {
+      "title": "Avoid Scalping Both Sides of the Market Simultaneously",
+      "concept": "Divided Attention / Conflicting Positions Bias",
+      "category": "behavioral-bias",
+      "tags": [
+        "psychology",
+        "focus",
+        "conflicting-positions",
+        "long-short",
+        "neutral",
+        "intraday",
+        "judgment"
+      ],
+      "synopsis": "Holding a long in one stock and a short in another at the same time confuses judgment because the trader unconsciously interprets every tape development as favorable, forgetting the opposing position; Wyckoff advises closing one trade before opening the opposite-side trade.",
+      "signals": [
+        "Simultaneously long one stock and short another",
+        "Interpreting bullish and bearish tape signals both as favorable",
+        "Best practice: cover/close the current trade (ideally on a dip/recession) before entering the opposite-side trade",
+        "Decide in advance which of two setups offers the best opportunity so action is instant when the moment arrives"
+      ],
+      "psychology": "A bearish indication is favorable to one open position and unfavorable to the other, splitting the mind's clarity; per Dickson G. Watts, the trader must 'act so as to keep the mind clear, the judgment trustworthy,' which is impossible when working both sides of the market at once.",
+      "keywords": {
+        "chart": [
+          "conflicting positions",
+          "long and short simultaneously",
+          "divided attention trading"
+        ],
+        "news_sentiment": [
+          "trading psychology divided focus",
+          "Dickson Watts speculation as a fine art",
+          "clear judgment trading"
+        ]
+      },
+      "content": "There is nothing more confusing\nthan to attempt scalping on both sides\nof the market at once. You may go\nlong of a stock which is being put up\nor is going up for some special reason,\nand short of another stock which is\npersistently weak. Both trades may\npan out successfully, but meantime the\njudgment will be interfered with and\nsome foolish mistake will be made in\nfour cases out of five. As Dickson G.\nWatts said, \"Act so as to keep the\nmind clear, the judgment trustworthy.\"\nThe mind is not clear when the trader\nis working actively on two opposing\nsides of the market. A bearish indica-\ntion is favorable to one trade, and un-\nfavorable to the other. He finds him-\nself interpreting every development as\nbeing to his advantage and forgetting\n\n— 162—\n\nVarious Examples and Suggestions\n\nthe important fact that he is also on\nthe opposite side.\n\nIt is much better if you are short\nof one stock and see another that looks\nlike a purchase, to wait until you have\ncovered your short trade (on a dip if\npossible), and then take the long side\nof the other issue. The best time for\nboth covering and going long is on a\nrecession which in such a case serves a\ndouble purpose. The mind should be\nmade up in advance as to which deal\noffers the best chance for profit, so that\nwhen the moment for action ar-\nrives there will be nothing to do\nbut act."
+    },
+    {
+      "title": "Tape Reading's Edge: Volume Confirmation Through a Move's Full Cycle",
+      "concept": "Volume Confirmation of Trend",
+      "category": "volume",
+      "tags": [
+        "volume",
+        "trend-framework",
+        "confirmation",
+        "bullish",
+        "reaction",
+        "breakout",
+        "market-support"
+      ],
+      "synopsis": "By eliminating weaker candidates, the tape reader enters at the start of a move or on the first reaction, then validates continuation by requiring rising volume on advances, lighter volume on reactions, and each new swing reaching a higher high — tape reading claims to be the only method that gets a trader in, keeps them informed throughout, and gets them out at culmination.",
+      "signals": [
+        "Enter at the inception of a move, or on the first reaction after it starts",
+        "Anticipate the level of the first reaction and judge confirmation by how price behaves there",
+        "For a bull move: volume must increase on advances and the broader market must offer support or at least not oppose it",
+        "Reactions/pullbacks should show smaller volume than advances (light pressure)",
+        "Each upward swing should be of longer duration and make a new high",
+        "Abandon the trade if price fails to come up to these expectations after entry"
+      ],
+      "psychology": "Confidence built through a process of elimination and continuous validation rather than blind holding; the trader is expected to abandon a thesis promptly once volume/price behavior fails to confirm it.",
+      "keywords": {
+        "chart": [
+          "volume confirmation",
+          "higher highs",
+          "light pullback volume",
+          "reaction low",
+          "trend continuation",
+          "breakout volume"
+        ],
+        "news_sentiment": [
+          "market breadth confirmation",
+          "sector support for a stock move",
+          "tape reading trend confirmation"
+        ]
+      },
+      "content": "This is one great advantage the\nTape Reader has over other operators\nwho do not employ market science.\nBy a process of elimination he decides\nwhich side of the market and which\nstock affords the best opportunity. He e mg m\neither gets in at the inception of a\nmovement or waits for the first reac-\ntion after the move has started. He\nknows just about where his stock will\ncome on the reaction and judges by\nthe way it then acts whether his first\nimpression is confirmed or nullified.\nAfter he gets in it must come up to\nexpectations or he should abandon the\ntrade. If it is a bull move, the volume\nmust increase and the rest of the mar-\nket offer some support or at least not\noppose it. The reactions must show a\nsmaller volume than the advances, in-\ndies—\n\nTape Reading\n\ndicating light pressure, and each up-\nward swing must be of longer duration\nand reach a new high level, or it\nwill mean that the rise has spent\nits force either temporarily or fin-\nally.\n\nTape Reading is the only known\n\nmethod of trading which gets you in\n\nat the beginning, keeps you posted\n\nAdvantages of throughout the move, and gets you out\n\nTape Reading when ** has culminated.\n\nIf anything more approacfting per-\nfection in this regard exists will some-\none kindly come to the front with\nit?\n\nHas anyone ever heard of a man, a\nmethod, system, or anything else that\nthat will do this for you in Wall\nStreet?\n\nIt has made fortunes for the com-\nparatively few who have followed it.\n\nIt is an art in which one can become\nhighly expert and more and more suc-\ncessful as practice and experience\nsandpapers his work and shows him what\nto avoid.\n\nI should like to hear from my read-\ners who have followed this series,\nwhether they have been operating un-\nder its guidance or not. I should like\nto know how many have started to\nperfect themselves in Tape Reading,\nand how many have been aided indi-\nrectly; what portions and which ideas\nhave benefited them most ; what points\nare not clear or still uncovered. Please\n\n-164—\n\nVarious Examples and Suggestions\n\nwrite me fully and I will try to answer\nin the two subsequent numbers, which\nwill close the series. Address Rollo\nTape, care of The Ticker."
+    },
+    {
+      "title": "Mental Poise and Obstacles: Overtrading, Anxiety, and Trendless Markets",
+      "concept": "Overtrading / Emotional Discipline",
+      "category": "psychology",
+      "tags": [
+        "psychology",
+        "overtrading",
+        "anxiety",
+        "discipline",
+        "choppy-market",
+        "neutral",
+        "emotional-control"
+      ],
+      "synopsis": "Wyckoff lists mental obstacles that degrade a tape reader's performance: trading too often, anxiety to hit profit/loss targets, and operating in trendless, directionless markets where few reliable signals appear.",
+      "signals": [
+        "Trading on marginal setups instead of waiting for only the choicest opportunities",
+        "Feeling urgency to make a certain profit or avoid a loss within a set time period",
+        "A rising rate of losing trades coinciding with an unusual losing streak (signal to suspend operations and diagnose cause)",
+        "Prices drifting up and down without trend ('like a ship without a rudder') with few positive indications developing"
+      ],
+      "psychology": "Emotional attachment to outcomes — haste, fear, ambition, or the need to 'make a record' — warps judgment; the ideal state is total mental poise, playing 'as though the game were dominoes,' with profits developing naturally rather than being forced, likened to a hen that must be left undisturbed to lay eggs properly.",
+      "keywords": {
+        "chart": [
+          "choppy sideways market",
+          "trendless price action",
+          "low conviction signals"
+        ],
+        "news_sentiment": [
+          "overtrading psychology",
+          "trading discipline anxiety",
+          "emotional trading mistakes"
+        ]
+      },
+      "content": "M\n\nENTAL poise is an indispen-\nsable factor in Tape Reading.\nThe mind should be absolute-\nly free to concentrate upon\nthe work ; there should be no feeling that\ncertain things are to be accomplished\nwithin a given time; no fear, anxiety or\nambition.\n\nWhen a Tape Reader has his emotions\n• well in hand, he will play as though the\n\ngame were dominoes. When anything\ninterferes with this attitude it should be\neliminated. If, for example, there be an\n• unusual series of losses, the trader had\n\n, better suspend operations until he dis-\n\ncovers the cause.\n\nFollowing are some of the obstacles\nwhich are likely to be encountered :\n\nTrading I# One may ^e tracun& to° often.\n\nToo Often Many opportunities for profit develop\n\nfrom each day's movements; only the\nvery choicest should be acted upon.\nThere should be no haste. The market\nwill be there to-morrow in case to-day's\nopportunities do not meet requirements.\n2. Anxiety to make a record, to avoid\nlosses, to secure a certain profit for the\n\nObstacles to Be Overcome\n\nday or period will greatly warp the judg-\nment, and lead to a low percentage of\nprofits. Tape Reading is a good deal like\nlaying eggs. If the hen is not left to\npick up the necessary foods and retire in\npeace to her nest, she will not produce\nproperly. If she is worried by dogs and\nsmall boys, or tries to lay seven eggs out\nof material for six, the net proceeds may\nlook like an omelet.\n\nThe Tape Reader's profits should de-\nvelop naturally. He should buy or sell\nbecause it is the thing to do — not be-\ncause he wants to make a profit or fears\nto make a loss.\n\n3. The market may be unsuited to\nTape Reading operations. When prices\ndrift up and down without trend, like a\nship without a rudder, and few positive\nindications develop, the percentage of\nlosing trades is apt to be high. When\nthis condition continues it is well to hold\noff until the character of the market\nchanges."
+    },
+    {
+      "title": "Broker Execution Speed Matters to Fine-Margin Trading",
+      "concept": "Order Execution Quality",
+      "category": "risk",
+      "tags": [
+        "execution",
+        "broker-service",
+        "order-slips",
+        "intraday",
+        "neutral",
+        "operational-risk"
+      ],
+      "synopsis": "Because tape reading trades on razor-thin fractional margins, slow or poor broker execution erodes edge; Wyckoff describes targeting sub-minute market order executions and using a specially designed order slip to speed handling.",
+      "signals": [
+        "Market order executions averaging over two minutes indicate poor broker service",
+        "Stop orders should be reported quickly since they sit on the floor at the proper post until triggered",
+        "Track execution time as a performance metric (Wyckoff cites reducing his average to under one minute, with a best case of twenty-five seconds)",
+        "Use a distinguishing/specialized order slip format to speed order handling"
+      ],
+      "psychology": "",
+      "keywords": {
+        "chart": [],
+        "news_sentiment": [
+          "order execution speed",
+          "broker service quality",
+          "trade execution latency"
+        ]
+      },
+      "content": "4. One's broker may be giving poor Poor Service\nservice. In a game as fine as this, every\n\nfraction counts. Executions of market\norders should average not over two\nminutes. Stop orders should be report-\ned in less time as such orders are on the\nfloor and at the proper post when they\nbecome operative. By close attention to\ndetails in the handling of my orders, I\nhave been able to reduce the average\ntime of my executions to less than one\nminute. The quickest report obtained\n\n—167—\n\nTape Reading\n\nthus far required but twenty-five seconds.\nTo the best of my knowledge this is a\nrecord for New York Stock Exchange\nexecutions of orders given from an of-\nfice.\n\nA considerable portion of my orders\nate executed in from thirty to forty sec-\nonds, varying according to whether my\nbroker is near the 'phone or in a distant\ncrowd when the orders reach the floor\nand how far the definitive \"crowd\" is\nfrom his 'phone.\n\nI have arranged a special order slip\nwhich distinguishes my orders. It reads :\n\nSpecial\nOrder Slip"
+    }
+  ]
+}

@@ -1,0 +1,145 @@
+{
+  "book": "mackay-1841-extraordinary-popular-delusions",
+  "chapter": "29_george-agricola",
+  "passage": 1,
+  "units": [
+    {
+      "title": "Renouncing the Pursuit, Then Doubling Down (Sunk Cost)",
+      "concept": "Sunk Cost Fallacy / Escalation of Commitment",
+      "category": "behavioral-bias",
+      "tags": [
+        "neutral",
+        "sunk-cost",
+        "re-entry",
+        "capital-erosion",
+        "warning-ignored",
+        "multi-year",
+        "obsession"
+      ],
+      "synopsis": "After a trusted advisor tells him his method is worthless and to start over on sound principles, Zachaire — already down to a fraction of his original stake — resolves to quit, but instead spends years re-studying, mortgages more of his estate, and re-enters the pursuit.",
+      "signals": [
+        "capital already reduced to a small fraction of the original stake (176 of 800 crowns) before the next commitment",
+        "an outside expert explicitly advises abandoning the current approach",
+        "a stated resolution to quit that is reversed within the same episode",
+        "additional assets pledged or mortgaged to fund a renewed attempt",
+        "a prolonged 'research' phase used to justify re-entry rather than exit"
+      ],
+      "psychology": "Having already sunk most of his capital, Zachaire cannot treat the loss as final; expert advice to quit is 'approved of' in principle but not acted on, and further reading and reflection are used to rationalize mortgaging more of his patrimony and resuming the same pursuit under a new plan.",
+      "keywords": {
+        "chart": [
+          "averaging down after major drawdown",
+          "re-entry after stop-out",
+          "position sizing after large loss"
+        ],
+        "news_sentiment": [
+          "expert warning to exit ignored",
+          "investor doubles down after losses",
+          "reallocates savings after failed strategy"
+        ]
+      },
+      "content": "\"I learned that, on the road between Pau and Toulouse, there resided a\nmonk who was very skilful in all matters of natural philosophy. On my\nreturn, I paid him a visit. He pitied me very much, and advised me, with\nmuch warmth and kindness of expression, not to amuse myself any longer\nwith such experiments as these, which were all false and sophistical; but\nthat I should read the good books of the old philosophers, where I might\nnot only find the true matter of the science of alchymy, but learn also\nthe exact order of operations which ought to be followed. I very much\napproved of this wise advice; but before I acted upon it, I went back to\nmy abbé of Toulouse, to give him an account of the eight hundred crowns\nwhich we had had in common, and, at the same time, share with him such\nreward as I had received from the king of Navarre. If he was little\nsatisfied with the relation of my adventures since our first separation,\nhe appeared still less satisfied when I told him I had formed a resolution\nto renounce the search for the philosopher's stone. The reason was that he\nthought me a good artist. Of our eight hundred crowns, there remained but\none hundred and seventy-six. When I quitted the abbé, I went to my own\nhouse with the intention of remaining there, till I had read all the old\nphilosophers, and of then proceeding to Paris.\n\n\"I arrived in Paris on the day after All Saints, of the year 1546, and\ndevoted another year to the assiduous study of great authors. Among\nothers, the _Turba Philosophorum_ of the Good Trevisan, the _Remonstrance\nof Nature to the Wandering Alchymist_, by Jean de Meung, and several\nothers of the best books; but, as I had no right principles, I did not\nwell know what course to follow.\n\n\"At last I left my solitude, not to see my former acquaintances, the\nadepts and operators, but to frequent the society of true philosophers.\nAmong them I fell into still greater uncertainties; being, in fact,\ncompletely bewildered by the variety of operations which they shewed me.\nSpurred on, nevertheless, by a sort of frenzy or inspiration, I threw\nmyself into the works of Raymond Lulli and of Arnold de Villeneuve. The\nreading of these, and the reflections I made upon them, occupied me for\nanother year, when I finally determined on the course I should adopt. I\nwas obliged to wait, however, until I had mortgaged another very\nconsiderable portion of my patrimony. This business was not settled until\nthe beginning of Lent, 1549, when I commenced my operations. I laid in a\nstock of all that was necessary, and began to work the day after Easter."
+    },
+    {
+      "title": "Ridicule from Friends and Family, Comfort Found in Isolation",
+      "concept": "Persistence Through Social Doubt / Isolation Reinforcing Conviction",
+      "category": "psychology",
+      "tags": [
+        "neutral",
+        "social-pressure",
+        "isolation",
+        "conviction",
+        "fear",
+        "criticism",
+        "echo-chamber"
+      ],
+      "synopsis": "Friends and relatives openly mock and threaten to physically stop Zachaire's venture, but he presses on regardless, and a plague that cuts off social contact removes the dissenting voices and lets his conviction proceed unchallenged.",
+      "signals": [
+        "outside observers questioning whether enough money has already been lost",
+        "accusations that the activity looks illegitimate or suspicious to others",
+        "alternative, more conventional paths suggested by family",
+        "explicit threats to forcibly shut down the activity",
+        "removal of dissenting voices (isolation) coinciding with renewed confidence"
+      ],
+      "psychology": "External criticism is experienced as 'persecution' rather than useful signal; the operator finds 'comfort' in the very activity being criticized, and once circumstance (the plague) isolates him from doubters, he is free to continue undisturbed — conviction surviving by removal of dissent rather than by refutation of it.",
+      "keywords": {
+        "chart": [
+          "holding through drawdown despite consensus bearish calls",
+          "trader isolates from peer feedback"
+        ],
+        "news_sentiment": [
+          "family and friends warn against risky investment",
+          "investor dismisses widespread criticism",
+          "loss of outside scrutiny precedes escalation"
+        ]
+      },
+      "content": "It was not, however, without some disquietude and opposition from my\nfriends who came about me; one asking me what I was going to do, and\nwhether I had not already spent money enough upon such follies? Another\nassured me that, if I bought so much charcoal, I should strengthen the\nsuspicion already existing, that I was a coiner of base money. Another\nadvised me to purchase some place in the magistracy, as I was already a\nDoctor of Laws. My relations spoke in terms still more annoying to me, and\neven threatened that, if I continued to make such a fool of myself, they\nwould send a posse of police-officers into my house, and break all my\nfurnaces and crucibles into atoms. I was wearied almost to death by this\ncontinued persecution; but I found comfort in my work and in the progress\nof my experiment, to which I was very attentive, and which went on bravely\nfrom day to day. About this time, there was a dreadful plague in Paris,\nwhich interrupted all intercourse between man and man, and left me as much\nto myself as I could desire."
+    },
+    {
+      "title": "The 'Great Trial': Reading Ambiguous Signs as Confirmation",
+      "concept": "Confirmation Bias",
+      "category": "behavioral-bias",
+      "tags": [
+        "bullish",
+        "confirmation-bias",
+        "false-signal",
+        "euphoria",
+        "greed",
+        "validation",
+        "single-event"
+      ],
+      "synopsis": "After years of failed attempts, Zachaire interprets a textbook-predicted colour sequence as proof his method finally works, then treats a single unverified trial (quicksilver into gold) as full vindication, producing intense but privately-held joy.",
+      "signals": [
+        "an outcome interpreted through a pre-existing framework that predicted it in advance",
+        "a single, unreplicated trial treated as decisive proof",
+        "strong emotional payoff (joy) immediately following the 'confirming' event",
+        "deliberate concealment of the win rather than public verification"
+      ],
+      "psychology": "The three colours are noticed only because the philosophers' texts said to expect them, and one successful-seeming trial is enough to convert years of failure into certainty; the reaction is private euphoria and gratitude rather than any impulse to independently verify the result.",
+      "keywords": {
+        "chart": [
+          "single trade success mistaken for validated edge",
+          "pattern seen because it was expected"
+        ],
+        "news_sentiment": [
+          "investor claims breakthrough after one favorable outcome",
+          "unverified success reported as proof of concept"
+        ]
+      },
+      "content": "I soon had the satisfaction to remark the progress and succession of the three colours which, according to the\nphilosophers, always prognosticate the approaching perfection of the work.\nI observed them distinctly, one after the other; and next year, being\nEaster Sunday, 1550, I made the great trial. Some common quicksilver,\nwhich I put into a small crucible on the fire, was, in less than an hour,\nconverted into very good gold. You may judge how great was my joy, but I\ntook care not to boast of it. I returned thanks to God for the favour he\nhad shewn me, and prayed that I might only be permitted to make such use\nof it as would redound to his glory."
+    },
+    {
+      "title": "Quiet Liquidation and Flight: Success Story as Cover for Ruin",
+      "concept": "Denial and Face-Saving Exit After Loss",
+      "category": "psychology",
+      "tags": [
+        "bearish",
+        "denial",
+        "capitulation",
+        "shame",
+        "liquidation",
+        "exit",
+        "loss-aversion"
+      ],
+      "synopsis": "Rather than publicizing his claimed triumph, Zachaire quietly liquidates all his property, disperses the proceeds, and relocates abroad to live modestly — behavior Mackay concludes was really the flight of a man ruined by the venture, hiding his shame behind a story of success.",
+      "signals": [
+        "a claimed win followed by full liquidation of remaining assets rather than reinvestment or disclosure",
+        "abrupt, unexplained relocation away from the community that witnessed the losses",
+        "local observers reading the departure as evidence of ruin rather than of success",
+        "a public narrative of triumph that doesn't match the private behavior of quietly exiting and dispersing funds"
+      ],
+      "psychology": "The behavior after the supposed breakthrough (selling everything, settling debts, fleeing without fanfare) contradicts the story of a man who has found unlimited wealth; the narrator concludes the 'success' account was constructed to mask the shame of being 'reduced to poverty,' a face-saving retreat rather than a victory lap.",
+      "keywords": {
+        "chart": [
+          "quiet liquidation of a losing position",
+          "capitulation exit disguised as strategic withdrawal"
+        ],
+        "news_sentiment": [
+          "investor claims success but liquidates and disappears",
+          "unexplained exit reads as concealment of losses",
+          "narrative of triumph inconsistent with actual asset disposal"
+        ]
+      },
+      "content": "\"On the following day, I went towards Toulouse to find, the abbé, in\naccordance with a mutual promise, that we should communicate our\ndiscoveries to each other. On my way, I called in to see the sage monk who\nhad assisted me with his counsels; but I had the sorrow to learn that they\nwere both dead. After this, I would not return to my own home, but retired\nto another place, to await one of my relations whom I had left in charge\nof my estate. I gave him orders to sell all that belonged to me, as well\nmovable as immovable--to pay my debts with the proceeds, and divide all\nthe rest among those in any way related to me who might stand in need of\nit, in order that they might enjoy some share of the good fortune which\nhad befallen me. There was a great deal of talk in the neighbourhood about\nmy precipitate retreat; the wisest of my acquaintance imagining that,\nbroken down and ruined by my mad expenses, I sold my little remaining\nproperty, that I might go and hide my shame in distant countries.\n\n\"My relative already spoken of rejoined me on the 1st of July, after\nhaving performed all the business I had entrusted him with. We took our\ndeparture together, to seek a land of liberty. We first retired to\nLausanne, in Switzerland, when, after remaining there for some time, we\nresolved to pass the remainder of our days in some of the most celebrated\ncities of Germany, living quietly and without splendour.\"\n\nThus ends the story of Denis Zachaire, as written by himself. He has not\nbeen so candid at its conclusion as at its commencement, and has left the\nworld in doubt as to his real motives for pretending that he had\ndiscovered the philosopher's stone. It seems probable that the sentence he\nputs into the mouths of his wisest acquaintances was the true reason of\nhis retreat; that he was, in fact, reduced to poverty, and hid his shame\nin foreign countries. Nothing further is known of his life, and his real\nname has never yet been discovered. He wrote a work on alchymy, entitled\n_The true Natural Philosophy of Metals_."
+    }
+  ]
+}

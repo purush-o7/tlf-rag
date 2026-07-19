@@ -1,0 +1,109 @@
+{
+  "book": "mackay-1841-extraordinary-popular-delusions",
+  "chapter": "35_borri",
+  "passage": 1,
+  "units": [
+    {
+      "title": "The Impostor's Reversal of Fortune",
+      "concept": null,
+      "category": "psychology",
+      "tags": [
+        "bearish",
+        "capitulation",
+        "fear",
+        "distribution",
+        "risk",
+        "individual",
+        "downfall"
+      ],
+      "synopsis": "Having burned goodwill in Copenhagen, Borri fled from country to country seeking safety, but his declining luck ('star of fortune') led to his arrest and forced public recantation — illustrating how an operator's position deteriorates once credibility and support run out.",
+      "signals": [
+        "repeated flight to new territory after losing support in the previous one",
+        "increasing exposure to scrutiny/authorities as the scheme unravels",
+        "a chance event (a misdirected letter, a coincidental political meeting) turning the outcome decisively negative",
+        "capitulation/recantation offered to avoid total loss once caught"
+      ],
+      "psychology": "An individual who thrived on deception grows desperate as options narrow, ultimately choosing capitulation (public recantation) over total ruin — prioritizing survival over conviction once cornered.",
+      "keywords": {
+        "chart": [
+          "capitulation",
+          "distribution top",
+          "smart money exit",
+          "trend reversal after extended run"
+        ],
+        "news_sentiment": [
+          "fraud exposed",
+          "arrest of scheme operator",
+          "forced confession",
+          "operator flees jurisdiction"
+        ]
+      },
+      "content": "As he had made more enemies than friends in Copenhagen, and had nothing to\nhope from the succeeding sovereign, he sought an asylum in another\ncountry. He went first to Saxony; but met so little encouragement, and\nencountered so much danger from the emissaries of the Inquisition, that he\ndid not remain there many months. Anticipating nothing but persecution in\nevery country that acknowledged the spiritual authority of the pope, he\nappears to have taken the resolution to dwell in Turkey, and turn\nMussulman. On his arrival at the Hungarian frontier, on his way to\nConstantinople, he was arrested on suspicion of being concerned in the\nconspiracy of the Counts Nadasdi and Frangipani, which had just been\ndiscovered. In vain he protested his innocence, and divulged his real name\nand profession. He was detained in prison, and a letter despatched to the\nEmperor Leopold, to know what should be done with him. The star of his\nfortunes was on the decline. The letter reached Leopold at an unlucky\nmoment. The pope's nuncio was closeted with his majesty; and he no sooner\nheard the name of Joseph Francis Borri, than he demanded him as a prisoner\nof the Holy See. The request was complied with; and Borri, closely\nmanacled, was sent under an escort of soldiers to the prison of the\nInquisition at Rome. He was too much of an impostor to be deeply tinged\nwith fanaticism, and was not unwilling to make a public recantation of his\nheresies, if he could thereby save his life. When the proposition was made\nto him, he accepted it with eagerness. His punishment was to be commuted\ninto the hardly less severe one of perpetual imprisonment; but he was too\nhappy to escape the clutch of the executioner at any price, and he made\nthe _amende honorable_ in face of the assembled multitudes of Rome on the\n27th of October 1672. He was then transferred to the prisons of the Castle\nof St. Angelo, where he remained till his death, twenty-three years\nafterwards."
+    },
+    {
+      "title": "Queen Christina's Persistent Belief in the Philosopher's Stone",
+      "concept": "Belief Perseverance / Sunk Cost Fallacy",
+      "category": "behavioral-bias",
+      "tags": [
+        "sunk-cost",
+        "confirmation-bias",
+        "fraud",
+        "speculation",
+        "denial",
+        "individual-investor"
+      ],
+      "synopsis": "Even after Borri had been convicted and imprisoned as an impostor, Queen Christina continued visiting him, funding his search for the philosopher's stone, and believing in its possibility until her death — showing how conviction in a discredited pursuit can outlast overwhelming evidence against it.",
+      "signals": [
+        "continuing to fund/support an operator after they have been formally exposed or convicted",
+        "seeking personal validation from the discredited source rather than independent evidence",
+        "granting special exceptions or privileges to keep the pursuit alive",
+        "unwavering belief in the underlying premise persisting until the believer's own end"
+      ],
+      "psychology": "Wishful thinking and sunk-cost commitment override clear institutional judgment (the Inquisition's conviction of Borri as a fraud); the believer keeps investing money and trust because acknowledging the loss would mean abandoning a cherished hope.",
+      "keywords": {
+        "chart": [
+          "averaging down on losing position",
+          "holding through confirmed breakdown",
+          "ignoring stop loss signal"
+        ],
+        "news_sentiment": [
+          "investor denial after fraud conviction",
+          "continued backing of discredited promoter",
+          "belief in debunked scheme"
+        ]
+      },
+      "content": "It is said that, towards the close of his life, considerable\nindulgence was granted him; that he was allowed to have a laboratory, and\nto cheer the solitude of his dungeon by searching for the philosopher's\nstone. Queen Christina, during her residence at Rome, frequently visited\nthe old man, to converse with him upon chemistry and the doctrines of the\nRosicrucians. She even obtained permission that he should leave his prison\noccasionally for a day or two, and reside in her palace, she being\nresponsible for his return to captivity. She encouraged him to search for\nthe great secret of the alchymists, and provided him with money for the\npurpose. It may well be supposed that Borri benefited most by this\nacquaintance, and that Christina got nothing but experience. It is not\nsure that she gained even that; for until her dying day she was convinced\nof the possibility of finding the philosopher's stone, and ready to assist\nany adventurer either zealous or impudent enough to pretend to it."
+    },
+    {
+      "title": "Spread of the Delusion Through Published Writings",
+      "concept": null,
+      "category": "general",
+      "tags": [
+        "contagion",
+        "dissemination",
+        "legacy",
+        "publication",
+        "occult-philosophy"
+      ],
+      "synopsis": "Even from prison, Borri's writings were published and went on to influence later works on the same esoteric philosophy, showing how the ideas behind a discredited scheme can keep circulating and shaping public interest long after the original operator is exposed.",
+      "signals": [
+        "publication of an exposed operator's material continuing after conviction",
+        "secondary authors building further works from the original discredited material",
+        "sustained public/reader interest in the underlying claims despite known fraud"
+      ],
+      "psychology": "Public fascination with claims of hidden knowledge or secret wealth persists independent of the credibility of its original source, allowing a discredited idea to keep propagating through new works and audiences.",
+      "keywords": {
+        "chart": [
+          "speculative narrative persistence",
+          "recycled promotional material"
+        ],
+        "news_sentiment": [
+          "fraudster's writings still influential",
+          "book fuels continued speculation",
+          "discredited scheme's ideas live on"
+        ]
+      },
+      "content": "After Borri had been about eleven years in confinement, a small volume was\npublished at Cologne, entitled _The Key of the Cabinet of the Chevalier\nJoseph Francis Borri, in which are contained many curious Letters upon\nChemistry and other Sciences, written by him, together with a Memoir of\nhis Life_. This book contained a complete exposition of the Rosicrucian\nphilosophy, and afforded materials to the Abbé de Villars for his\ninteresting _Count de Gabalis_, which excited so much attention at the\nclose of the seventeenth century.\n\nBorri lingered in the prison of St. Angelo till 1695, when he died, in his\neightieth year. Besides _The Key of the Cabinet_, written originally in\nCopenhagen, in 1666, for the edification of King Frederick III., he\npublished a work upon alchymy and the secret sciences, under the title of\n_The Mission of Romulus to the Romans_."
+    }
+  ]
+}

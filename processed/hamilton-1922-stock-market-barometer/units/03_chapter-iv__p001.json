@@ -1,0 +1,105 @@
+{
+  "book": "hamilton-1922-stock-market-barometer",
+  "chapter": "03_chapter-iv",
+  "passage": 1,
+  "units": [
+    {
+      "title": "The 'Responses' Method — Reading Leading Stocks and Public Follow-Through",
+      "concept": "Responses (Leading Stock Follow-Through)",
+      "category": "price-action",
+      "tags": [
+        "bullish",
+        "manipulation",
+        "leading-stocks",
+        "tape-reading",
+        "follow-through",
+        "intraday",
+        "accumulation"
+      ],
+      "synopsis": "A tape-reading method where large operators test sentiment by advancing two or three leading stocks; if the rest of the list follows (public response), it signals the broader market will be lifted further, and if it doesn't follow, the advance attempt is usually abandoned.",
+      "signals": [
+        "Two or three leading stocks pushed up by buying or manipulation",
+        "Observation of whether other stocks on the list rise in sympathy shortly after",
+        "Public/other stocks buying in immediately after seeing leaders rise = bullish response",
+        "Leaders advance but others fail to follow = public not disposed to buy, advance likely discontinued",
+        "Can be read intraday by watching the tape, or at day's close by checking whether stocks 'put up' within a session were followed by the general market"
+      ],
+      "psychology": "A large operator manipulates or buys leading stocks to gauge whether the public is bullish enough to chase the move; the public's imitative buying (or refusal to buy) reveals true underlying sentiment and demand.",
+      "keywords": {
+        "chart": [
+          "leading stocks breakout",
+          "sympathy rally",
+          "sector leaders vs laggards divergence",
+          "intraday leader follow-through"
+        ],
+        "news_sentiment": [
+          "market breadth follow-through",
+          "leading stocks rally",
+          "sector rotation confirmation",
+          "public buying interest"
+        ]
+      },
+      "content": "\"A method employed by some operators of large experience is that of respons es. The theory involved is this: The market isX always under liiore or less manipulation. A large operator who j is seeking to advance the market does not buy everything on the I list, but puts up two or three leading stocks either by legitimate \\ ^ buying or by manipulation. He then watches the effect on I the other stocks. If sentiment is bullish, and people are dis- \\ posed to take hold, those who see this rise in two or three stocks ) immediately begin to buy other stocks and the market rises to J a higher level. This is the public response, and is an indication that the leading stocks will be given another lift and that the general market will follow.\n\n'If, however, leading stocks are advanced and others do not follow, it is evidence that the public is not disposed to buy. As soon as this is clear the attempt to advance prices is generally discontinued. This method is employed more particularly by those who watch the tape. But it can be read at the close of the day in any case, by seeing which stocks were put up within stated hours, and whether the general market followed or not."
+    },
+    {
+      "title": "Reading the Market by Values — Discounting Future Worth",
+      "concept": "Reading the Market from the Standpoint of Values",
+      "category": "trend-framework",
+      "tags": [
+        "neutral",
+        "valuation",
+        "discounting",
+        "forward-looking",
+        "investors",
+        "manipulation",
+        "medium-term"
+      ],
+      "synopsis": "The market is not random but represents a deliberate effort by well-informed operators to adjust current prices toward the values a stock is expected to have three to six months in the future; understanding true value is key to interpreting price movements.",
+      "signals": [
+        "Compare current price advances against what investors/speculators might pay for the stock 3-6 months hence",
+        "Assess whether manipulators or investors are pushing price toward an estimated future value (e.g., ten to twenty points above present)",
+        "Distinguish deliberate value-driven price adjustment from random/erratic price action"
+      ],
+      "psychology": "Far-sighted, well-informed operators act not on whether a price can merely be pushed up, but on whether the underlying value will justify investors paying materially more within a few months — market moves reflect collective anticipation of future worth rather than random chance.",
+      "keywords": {
+        "chart": [
+          "price target vs intrinsic value gap",
+          "multi-month price advance toward valuation",
+          "smart money accumulation ahead of value re-rating"
+        ],
+        "news_sentiment": [
+          "forward earnings expectations",
+          "analyst fair value estimates",
+          "institutional accumulation ahead of catalyst",
+          "value re-rating outlook"
+        ]
+      },
+      "content": "The best way of reading the market is to read from the standpoint of vidues. The market is not like a balloon plunging hither and thither in the wind. As a whole, it represents a serious, well-considered efiFort on the part of far-sighted and well-informed men to adjust prices to such values as exist or which are expected to exist in the not too remote future. The thought with great operators is not whether a price can be advanced, but whether the value of property which they propose to buy will lead investors and speculators six months hence to take stock at figures from ten to twenty points above present prices.\n\n\"In reading the market, therefore, the main point is to discover what a stock can be expected to be worth three months hence and then to see whether manipulators or investors are advancing the price of that stock toward those figures. It is often possible to read movements in the market very clearly in this way. To know values is to comprehend the meaning of movements in the market.'*"
+    },
+    {
+      "title": "Caution on Untested Assumptions — the Coin-Toss Fallacy in Market Theory",
+      "concept": null,
+      "category": "psychology",
+      "tags": [
+        "neutral",
+        "statistical-validity",
+        "theory-critique",
+        "long-term",
+        "skepticism",
+        "general"
+      ],
+      "synopsis": "Hamilton notes that some of Dow's underlying assumptions are unproven and that claiming advances and declines 'equalize' over time is as trivial and unfalsifiable as saying heads and tails even out over many coin tosses, but still commends Dow's clarity and honest treatment of speculation as fact rather than moralizing or gambling.",
+      "signals": [],
+      "psychology": "A caution against accepting a market theory's assumptions merely because they sound plausible or self-evidently balance out over time, without actual long-run empirical verification.",
+      "keywords": {
+        "chart": [],
+        "news_sentiment": [
+          "market theory skepticism",
+          "statistical validity of trading rules",
+          "long-run backtesting of market cycles"
+        ]
+      },
+      "content": "There are assumptions here to which modifications might be offered, but there is no need. It would be impossible to show, except by the research of records covering at least half a century, that there are as many days of advance as of decline. The information would be valueless if obtained. It amounts to saying that heads and tails will equalize themselves if a coin is spun a sufficient number of times.\n\nBut what may be commended is Dow's clarity and sterling good sense. What he had to say was worth saying and he stopped when he had said it — a rare virtue in editorial writing. His feeling for the essential fact and for the underlying truth, without which the fact is bare and impertinent, will be readily remarked. He dealt with speculation as a fact, and could still show forth its truth without profitless moralizing, or confusing it with gambling."
+    }
+  ]
+}

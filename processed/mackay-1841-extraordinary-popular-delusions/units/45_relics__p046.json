@@ -1,0 +1,171 @@
+{
+  "book": "mackay-1841-extraordinary-popular-delusions",
+  "chapter": "45_relics",
+  "passage": 46,
+  "units": [
+    {
+      "title": "Sensationalized Trial Sparks Copycat Poisonings",
+      "concept": "Social Contagion / Copycat Effect",
+      "category": "psychology",
+      "tags": [
+        "neutral",
+        "contagion",
+        "imitation",
+        "media-coverage",
+        "mania",
+        "crowd-behavior"
+      ],
+      "synopsis": "Saturating public coverage of a sensational trial did not deter imitation; instead it planted the method in the public imagination, causing a wave of copycat offenders rather than suppressing the behavior.",
+      "signals": [
+        "a single scandal or event dominates public conversation",
+        "exhaustive media detail on the method/mechanism used",
+        "rise in similar incidents shortly after peak publicity, not before"
+      ],
+      "psychology": "Widespread fascination with a scandal normalizes and publicizes a previously obscure method, lowering the psychological barrier to imitation ('if it worked for them, it can work for me') rather than acting as a deterrent.",
+      "keywords": {
+        "chart": [
+          "copycat rally after news event",
+          "sector-wide move following single headline",
+          "parabolic move post-media-coverage"
+        ],
+        "news_sentiment": [
+          "sensationalized trial",
+          "copycat effect",
+          "media saturation",
+          "public fixation on scandal"
+        ]
+      },
+      "content": "During the trial, all Paris was in commotion. La Brinvilliers was the only subject of conversation. All the details of her crimes were published, and greedily devoured; and the idea of secret poisoning first put into the heads of hundreds, who afterwards became guilty of it."
+    },
+    {
+      "title": "Crowd Canonizes a Proven Murderer as a Saint",
+      "concept": "Crowd Folly / Irrational Veneration",
+      "category": "psychology",
+      "tags": [
+        "neutral",
+        "crowd-folly",
+        "cult-behavior",
+        "cognitive-dissonance",
+        "mania",
+        "relic-seeking"
+      ],
+      "synopsis": "Immediately after a public execution for proven, admitted murder, crowds reframed the criminal as a martyred saint and sought her ashes as miracle-curing relics, showing how emotional narrative can completely override established fact.",
+      "signals": [
+        "crowds gathering to venerate a discredited or condemned figure right after damning proof is public",
+        "a 'martyr' or victim narrative spontaneously replacing the factual record",
+        "collection of memorabilia/relics tied to a disgraced figure or failed venture"
+      ],
+      "psychology": "Crowds crave spectacle and meaning; once an emotionally charged narrative takes hold, confirmation bias and collective emotional contagion let belief detach entirely from evidence, even evidence the crowd itself just witnessed.",
+      "keywords": {
+        "chart": [
+          "buying the dip on a disgraced or scandal-hit stock",
+          "meme-driven rally despite confirmed bad news"
+        ],
+        "news_sentiment": [
+          "martyr narrative",
+          "cult following forms after scandal",
+          "public sympathy overrides guilt"
+        ]
+      },
+      "content": "On the morrow, the populace came in crowds to collect her ashes to preserve them as relics. She was regarded as a martyred saint, and her ashes were supposed to be endowed, by divine grace, with the power of curing all diseases. Popular folly has often canonised persons whose pretensions to sanctity were extremely equivocal; but the disgusting folly of the multitude, in this instance, has never been surpassed."
+    },
+    {
+      "title": "Undetectability Redirects Behavior Toward the 'Safer' Illicit Method",
+      "concept": "Risk Perception & Detection Avoidance",
+      "category": "risk",
+      "tags": [
+        "risk",
+        "detection-avoidance",
+        "moral-hazard",
+        "low-visibility",
+        "mania",
+        "behavior-shift"
+      ],
+      "synopsis": "Once a low-detection method (scentless, tasteless poison) became known, even people who would never risk an overt weapon like a pistol or dagger adopted it, while more traceable methods of wrongdoing declined in near-exact proportion.",
+      "signals": [
+        "a hard-to-trace technique proliferates while an overt/traceable equivalent declines at roughly the same rate",
+        "participants who normally avoid high-visibility risk shift into a quieter, harder-to-attribute method",
+        "adoption driven by ease and low detection probability rather than by any change in underlying motive"
+      ],
+      "psychology": "Perceived low probability of detection outweighs moral or legal deterrents, lowering the threshold for participation — a risk-reward miscalibration where opacity itself, not the size of any actual reward, drives the behavior.",
+      "keywords": {
+        "chart": [
+          "dark pool / off-exchange volume spike",
+          "spoofing or layering pattern",
+          "unusual options activity ahead of news with no visible footprint"
+        ],
+        "news_sentiment": [
+          "hard-to-detect fraud scheme",
+          "regulatory blind spot",
+          "low enforcement risk cited as driver"
+        ]
+      },
+      "content": "It was now that the mania for poisoning began to take hold of the popular mind. From this time until the year 1682, the prisons of France teemed with persons accused of this crime; and it is very singular that other offences decreased in a similar proportion. We have already seen the extent to which it was carried in Italy. It was, if possible, surpassed in France. The diabolical ease with which these murders could be effected, by means of these scentless and tasteless poisons, enticed the evil-minded. Jealousy, revenge, avarice, even petty spite, alike resorted to them. Those who would have been deterred, by fear of detection, from using the pistol or the dagger, or even strong doses of poison, which kill at once, employed slow poisons without dread."
+    },
+    {
+      "title": "Fortune-Tellers Stage Fake Confirmations of Their Own Prophecies",
+      "concept": "Staged Confirmation / Self-Fulfilling Signal Manipulation",
+      "category": "psychology",
+      "tags": [
+        "manipulation",
+        "staged-signal",
+        "confirmation-bias",
+        "fraud",
+        "deception",
+        "fabricated-evidence"
+      ],
+      "synopsis": "Lavoisin and Lavigoreux bribed servants to stage a 'confirming' event, like breaking glass, timed exactly to their death predictions, manufacturing false corroboration that made their fabricated forecasts appear validated.",
+      "signals": [
+        "a prediction or tip is followed by a suspiciously well-timed 'independent' confirming event",
+        "insiders or paid parties producing corroborating evidence for a forecaster's claim",
+        "vague predictions that only become 'confirmed' after a staged occurrence"
+      ],
+      "psychology": "People place outsized trust in a prophecy or tip once an apparently independent sign seems to confirm it, not realizing the sign itself was manufactured — exploiting confirmation bias to manufacture credibility.",
+      "keywords": {
+        "chart": [
+          "pump-and-dump 'confirmation' candle on thin volume",
+          "fake breakout followed by staged news"
+        ],
+        "news_sentiment": [
+          "paid stock promoter",
+          "fabricated confirmation of a tip",
+          "insider-staged news event"
+        ]
+      },
+      "content": "They generally took care to be instrumental in fulfilling their own predictions. They used to tell their wretched employers that some sign of the approaching death would take place in the house, such as the breaking of glass or china; and they paid servants considerable fees to cause a breakage, as if by accident, exactly at the appointed time."
+    },
+    {
+      "title": "Impunity for the Powerful Prolongs the Underlying Crime Wave",
+      "concept": "Moral Hazard from Unequal Enforcement",
+      "category": "risk",
+      "tags": [
+        "moral-hazard",
+        "impunity",
+        "unequal-enforcement",
+        "risk",
+        "continuation",
+        "deterrence-failure"
+      ],
+      "synopsis": "While lesser offenders were tortured and executed, the wealthy, well-connected Penautier and Cardinal de Bonzy escaped real consequence; the author states this visible impunity, far more than the severe punishments, kept the poisoning mania raging for two more years.",
+      "signals": [
+        "high-status or well-connected offenders escape punishment while lower-status offenders face severe penalties",
+        "the underlying misconduct continues or accelerates specifically after a visible instance of impunity",
+        "public commentary framing enforcement as class-selective ('his star' quip)"
+      ],
+      "psychology": "Observing that powerful actors face no real consequence undermines the deterrent effect of punishment for everyone else, signaling that the risk-adjusted payoff of the misconduct remains favorable — the core mechanism of moral hazard.",
+      "keywords": {
+        "chart": [
+          "stock unaffected by fraud charges against executives",
+          "no-penalty rally after a scandal involving insiders"
+        ],
+        "news_sentiment": [
+          "executive escapes charges",
+          "no consequences for insiders",
+          "regulatory capture",
+          "selective enforcement"
+        ]
+      },
+      "content": "Before her death, proceedings were instituted against M. de Penautier, treasurer of the province of Languedoc, and receiver-general for the clergy, who was accused by a lady, named St. Laurent, of having poisoned her husband, the late receiver-general, in order to obtain his appointment. The circumstances of this case were never divulged, and the greatest influence was exerted to prevent it from going to trial. He was known to have been intimate with Sainte Croix and Madame de Brinvilliers, and was thought to have procured his poisons from them. The latter, however, refused to say any thing which might implicate him. The inquiry was eventually stifled, after Penautier had been several months in the Bastille.\n\nThe Cardinal de Bonzy was accused by the gossips of the day of being an accomplice of Penautier. The cardinal's estates were burdened with the payment of several heavy annuities; but, about the time that poisoning became so fashionable, all the annuitants died off, one after the other. The cardinal, in talking of these annuitants, afterwards used to say, \"Thanks to my star, I have outlived them all!\" A wit, seeing him and Penautier riding in the same carriage, cried out, in allusion to this expression, \"There go the Cardinal de Bonzy and his _star_!\"\n\nThe severe punishment of criminals of this note might have helped to abate the fever of imitation among the vulgar;--their comparative impunity had a contrary tendency. The escape of Penautier, and the wealthy Cardinal de Bonzy his employer, had the most pernicious effect. For two years longer the crime continued to rage, and was not finally suppressed till the stake had blazed, or the noose dangled, for upwards of a hundred individuals."
+    }
+  ]
+}

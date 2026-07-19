@@ -1,0 +1,189 @@
+{
+  "book": "mackay-1841-extraordinary-popular-delusions",
+  "chapter": "45_relics",
+  "passage": 26,
+  "units": [
+    {
+      "title": "Mass witch-hunt executions built on coerced confessions (Verneuil, Poitiers, Trois Echelles)",
+      "concept": "Mass Hysteria / Confession Cascade",
+      "category": "behavioral-bias",
+      "tags": [
+        "mania",
+        "crowd-psychology",
+        "confession",
+        "torture",
+        "capitulation",
+        "fear",
+        "contagion",
+        "bearish"
+      ],
+      "synopsis": "A wave of witchcraft accusations spreads across France in the 1560s-70s, with each forced confession (extracted under torture or duress) treated as further proof of a vast underlying conspiracy, escalating the panic and its death toll.",
+      "signals": [
+        "accusations spreading rapidly across disconnected locations in a short time span",
+        "confessions obtained under duress accepted uncritically as confirming evidence",
+        "self-reinforcing narratives (naming hundreds of 'accomplices') used to justify further crackdowns",
+        "public, ritualized punishment reinforcing the crowd's belief in the threat"
+      ],
+      "psychology": "Fear-driven groupthink where authorities and the public reinforce one another's belief in a hidden threat; forced confessions are mistaken for independent corroboration, creating a runaway confirmation loop rather than genuine evidence.",
+      "keywords": {
+        "chart": [
+          "capitulation cluster",
+          "cascading sell-off",
+          "panic wave",
+          "contagion spread"
+        ],
+        "news_sentiment": [
+          "mass panic",
+          "witch hunt metaphor",
+          "forced confession",
+          "crowd hysteria",
+          "moral panic escalation"
+        ]
+      },
+      "content": "In the year 1561, five poor women of Verneuil were accused of transforming\nthemselves into cats, and in that shape attending the sabbath of the\nfiends--prowling around Satan, who presided over them in the form of a\ngoat, and dancing, to amuse him, upon his back. They were found guilty,\nand burned.[27]\n\n[27] Bodin, p. 95 Garinet, p. 125; _Anti-demon de Serclier_,\np. 346.\n\nIn 1564, three wizards and a witch appeared before the Presidents Salvert\nand D'Avanton: they confessed, when extended on the rack, that they\nanointed the sheep-pens with infernal unguents to kill the sheep; that\nthey attended the sabbath, where they saw a great black goat, which spoke\nto them, and made them kiss him, each holding a lighted candle in his hand\nwhile he performed the ceremony. They were all executed at Poitiers.\n\nIn 1571 the celebrated sorcerer Trois Echelles was burned in the Place de\nGrève in Paris. He confessed, in the presence of Charles IX., and of the\nMarshals de Montmorency, De Retz, and the Sieur du Mazille, physician to\nthe king, that he could perform the most wonderful things by the aid of a\ndevil to whom he had sold himself. He described at great length the\nsaturnalia of the fiends, the sacrifices which they offered up, the\ndebaucheries they committed with the young and handsome witches, and the\nvarious modes of preparing the infernal unguent for blighting cattle. He\nsaid he had upwards of twelve hundred accomplices in the crime of\nwitchcraft in various parts of France, whom he named to the king, and many\nof whom were afterwards arrested and suffered execution."
+    },
+    {
+      "title": "Gilles Garnier and Jacques Rollet: torture-induced confession as 'proof'",
+      "concept": "Coerced Confession Loop",
+      "category": "behavioral-bias",
+      "tags": [
+        "confession",
+        "torture",
+        "false-evidence",
+        "fear",
+        "capitulation",
+        "execution",
+        "bearish"
+      ],
+      "synopsis": "The detailed, grotesque indictment against Gilles Garnier is 'confirmed' only after he is put to the rack, illustrating how the crowd's belief system generated its own supporting testimony rather than independent facts; a similar pattern recurs with Jacques Rollet.",
+      "signals": [
+        "an elaborate, highly specific narrative built before any confession exists",
+        "confession appearing only after torture, then accepted as validating the pre-existing narrative",
+        "reliance on large numbers of witnesses testifying to fit an already-assumed conclusion",
+        "swift, public execution closing the loop and reinforcing the crowd's certainty"
+      ],
+      "psychology": "Once a belief (here, lycanthropy) is culturally entrenched, any confession—however produced—is read as objective confirmation; the process manufactures the very evidence it claims to be testing, a self-fulfilling verification bias.",
+      "keywords": {
+        "chart": [
+          "forced capitulation print",
+          "confirmation trap",
+          "false breakout confirmed by volume spike"
+        ],
+        "news_sentiment": [
+          "coerced confession",
+          "manufactured evidence",
+          "confirmation bias",
+          "trial by torture"
+        ]
+      },
+      "content": "At Dôle, two years afterwards, Gilles Garnier, a native of Lyons, was\nindicted for being a _loup-garou_, or man-wolf, and for prowling in that\nshape about the country at night to devour little children. The indictment\nagainst him, as read by Henri Camus, doctor of laws and counsellor of the\nking, was to the effect that he, Gilles Garnier, had seized upon a little\ngirl, twelve years of age, whom he drew into a vineyard and there killed,\npartly with his teeth and partly with his hands, seeming like wolf's paws;\nthat from thence he trailed her bleeding body along the ground with his\nteeth into the wood of La Serre, where he ate the greatest portion of her\nat one meal, and carried the remainder home to his wife; that upon another\noccasion, eight days before the festival of All Saints, he was seen to\nseize another child in his teeth, and would have devoured her had she not\nbeen rescued by the country people, and that the said child died a few\ndays afterwards of the injuries he had inflicted; that fifteen days after\nthe same festival of All Saints, being again in the shape of a wolf, he\ndevoured a boy thirteen years of age, having previously torn off his leg\nand thigh with his teeth, and hid them away for his breakfast on the\nmorrow. He was furthermore indicted for giving way to the same diabolical\nand unnatural propensities even in his shape of a man; and that he had\nstrangled a boy in a wood with the intention of eating him, which crime he\nwould have effected if he had not been seen by the neighbours and\nprevented.\n\nGilles Garnier was put to the rack after fifty witnesses had deposed\nagainst him. He confessed every thing that was laid to his charge. He was\nthereupon brought back into the presence of his judges, when Dr. Camus, in\nthe name of the parliament of Dôle, pronounced the following sentence:\n\n\"Seeing that Gilles Garnier has, by the testimony of credible witnesses,\nand by his own spontaneous confession, been proved guilty of the\nabominable crimes of lycanthropy and witchcraft, this court condemns him,\nthe said Gilles, to be this day taken in a cart from this spot to the\nplace of execution, accompanied by the executioner (_maître exécuteur de\nla haute justice_), where he, by the said executioner, shall be tied to a\nstake and burned alive, and that his ashes be then scattered to the winds.\nThe court further condemns him, the said Gilles, to the costs of this\nprosecution.\"\n\n\"Given at Dôle, this 18th day of January, 1573.\"\n\nIn 1578, the parliament of Paris was occupied for several days with the\ntrial of a man named Jacques Rollet. He also was found guilty of being a\n_loup-garou_, and in that shape devouring a little boy. He was burnt alive\nin the Place de Grève."
+    },
+    {
+      "title": "Institutional escalation: French parliaments compete to legislate against witchcraft",
+      "concept": "Institutional Herd Behavior",
+      "category": "behavioral-bias",
+      "tags": [
+        "groupthink",
+        "escalation",
+        "institutional",
+        "herding",
+        "regulatory-crackdown",
+        "fear",
+        "bearish"
+      ],
+      "synopsis": "Multiple regional parliaments (Melun, Rouen, Bourdeaux, Tours, Rheims) independently pass increasingly severe decrees against witchcraft and related practices within a few years, each reinforcing the others' sense of urgency without new evidence of an actual increase in threat.",
+      "signals": [
+        "multiple independent authorities issuing similar severe rulings in a short window",
+        "escalating scope of the crackdown (from witches to fortune-tellers, conjurors, amulet-wearers)",
+        "possession of ambiguous items (a book of spells) treated as sufficient proof of guilt",
+        "each jurisdiction citing the mania as justification for even tougher rules"
+      ],
+      "psychology": "Institutions mimic one another's alarm rather than independently verifying the underlying threat, producing a herd-driven regulatory overreaction—each parliament's severity becomes social proof for the next.",
+      "keywords": {
+        "chart": [
+          "cascading regulatory selloff",
+          "sector-wide crackdown reaction"
+        ],
+        "news_sentiment": [
+          "regulatory crackdown",
+          "institutional herding",
+          "policy panic",
+          "copycat legislation"
+        ]
+      },
+      "content": "In 1579, so much alarm was excited in the neighbourhood of Melun by the\nincrease of witches and _loup-garous_, that a council was held to devise\nsome measures to stay the evil. A decree was passed that all witches and\nconsulters with witches should be punished with death; and not only those,\nbut fortune-tellers and conjurors of every kind. The parliament of Rouen\ntook up the same question in the following year, and decreed that the\npossession of a _grimoire_, or book of spells, was sufficient evidence of\nwitchcraft, and that all persons on whom such books were found should be\nburned alive. Three councils were held in different parts of France in the\nyear 1583, all in relation to the same subject. The parliament of\nBourdeaux issued strict injunctions to all curates and clergy whatever to\nuse redoubled efforts to root out the crime of witchcraft. The parliament\nof Tours was equally peremptory, and feared the judgments of an offended\nGod if all these dealers with the devil were not swept from the face of\nthe land. The parliament of Rheims was particularly severe against the\n_noueurs d'aiguillette_, or \"tyers of the knot\"--people of both sexes who\ntook pleasure in preventing the consummation of marriage, that they might\ncounteract the command of God to our first parents to increase and\nmultiply. This parliament held it to be sinful to wear amulets to preserve\nfrom witchcraft; and that this practice might not be continued within its\njurisdiction, drew up a form of exorcism, which would more effectually\ndefeat the agents of the devil, and put them to flight."
+    },
+    {
+      "title": "The Auvergne wolf-wife: circumstantial anecdote treated as conclusive proof",
+      "concept": "Confirmation Bias from Anecdotal Evidence",
+      "category": "behavioral-bias",
+      "tags": [
+        "confirmation-bias",
+        "anecdote",
+        "narrative",
+        "fear",
+        "accusation",
+        "bearish",
+        "neutral"
+      ],
+      "synopsis": "A hunter's tale of severing a wolf's paw, which turns out to resemble his friend's wife's hand, leads the husband to instantly accept the werewolf narrative and expose her, showing how a striking coincidence overrides the absence of real evidence.",
+      "signals": [
+        "a single vivid coincidence (the ring) accepted as decisive proof",
+        "immediate leap from suspicion to public exposure without independent verification",
+        "physical detail (a bleeding stump) retrofitted to confirm the pre-existing story",
+        "public spectacle of punishment following an emotionally compelling but thin case"
+      ],
+      "psychology": "A dramatic, emotionally resonant detail short-circuits critical evaluation; once the mind matches a coincidence to an expected narrative, it stops searching for alternative explanations—classic confirmation bias under a background of pre-existing fear.",
+      "keywords": {
+        "chart": [
+          "narrative-driven spike",
+          "coincidence-triggered move"
+        ],
+        "news_sentiment": [
+          "confirmation bias",
+          "anecdotal evidence",
+          "rumor-driven accusation",
+          "narrative fallacy"
+        ]
+      },
+      "content": "A case of witchcraft, which created a great sensation in its day, occurred\nin 1588, at a village in the mountains of Auvergne, about two leagues from\nApchon. A gentleman of that place being at his window, there passed a\nfriend of his who had been out hunting, and who was then returning to his\nown house. The gentleman asked his friend what sport he had had; upon\nwhich the latter informed him that he had been attacked in the plain by a\nlarge and savage wolf, which he had shot at without wounding, and that he\nhad then drawn out his hunting-knife and cut off the animal's fore-paw as\nit sprang upon his neck to devour him. The huntsman upon this put his hand\ninto his bag to pull out the paw, but was shocked to find that it was a\nwoman's hand, with a wedding-ring on the finger. The gentleman immediately\nrecognised his wife's ring, \"which,\" says the indictment against her,\n\"made him begin to suspect some evil of her.\" He immediately went in\nsearch of her, and found her sitting by the fire in the kitchen, with her\narm hidden underneath her apron. He tore off her apron with great\nvehemence, and found that she had no hand, and that the stump was even\nthen bleeding. She was given into custody, and burnt at Riom in presence\nof some thousands of spectators.[28]\n\n[28] Tablier. See also Boguet, _Discours sur les Sorciers_; and M.\nJules Garinet, _Histoire de la Magie_, p. 150."
+    },
+    {
+      "title": "A rare skeptical acquittal, and the mania's spread to England despite the Reformation",
+      "concept": "Contrarian Skepticism vs. Cross-Border Contagion",
+      "category": "psychology",
+      "tags": [
+        "skepticism",
+        "contrarian",
+        "contagion",
+        "reversal",
+        "institutional",
+        "fear",
+        "bearish"
+      ],
+      "synopsis": "A rare 1589 examination by physicians finds no real evidence of witchcraft in fourteen condemned prisoners and secures their release, but this reasoned exception is isolated; the same mania later takes hold in England and Scotland even though the Reformation had rooted out many other errors.",
+      "signals": [
+        "independent physical/physiological testing (pin-pricking for insensibility) actually performed rather than assumed",
+        "examiners explicitly noting poverty, confusion, or mental illness in the accused rather than malice",
+        "a rational verdict ('need medicine, not punishment') overturning the presumption of guilt",
+        "the same underlying belief resurfacing in a new region/institution after a delay, showing the panic wasn't tied to one culture or church"
+      ],
+      "psychology": "Genuine independent verification (rather than assumed guilt) is what allows the crowd's belief to break down, but such episodes are rare exceptions; the broader delusion persists across borders and even across reform movements because the underlying fear and social reinforcement are stronger than isolated instances of scrutiny.",
+      "keywords": {
+        "chart": [
+          "contrarian reversal signal",
+          "false-signal disconfirmation",
+          "delayed contagion to new market"
+        ],
+        "news_sentiment": [
+          "skeptical inquiry",
+          "debunking",
+          "mania spreads abroad",
+          "delayed contagion",
+          "rational dissent"
+        ]
+      },
+      "content": "In the midst of these executions, rare were the gleams of mercy. Few\ninstances are upon record of any acquittal taking place when the crime was\nwitchcraft. The discharge of fourteen persons by the parliament of Paris,\nin the year 1589, is almost a solitary example of a return to reason.\nFourteen persons condemned to death for witchcraft appealed against the\njudgment to the parliament of Paris, which for political reasons had been\nexiled to Tours. The parliament named four commissioners--Pierre Pigray,\nthe king's surgeon, and Messieurs Leroi, Renard, and Falaiseau, the king's\nphysicians--to visit and examine these witches, and see whether they had\nthe mark of the devil upon them. Pigray, who relates the circumstance in\nhis work on Surgery (book vii. chap. 10), says the visit was made in\npresence of two counsellors of the court. The witches were all stripped\nnaked, and the physicians examined their bodies very diligently, pricking\nthem in all the marks they could find to see whether they were insensible\nto pain, which was always considered a certain proof of guilt. They were,\nhowever, very sensible of the pricking, and some of them called out very\nlustily when the pins were driven into them. \"We found them,\" continues\nPierre Pigray, \"to be very poor, stupid people, and some of them insane.\nMany of them were quite indifferent about life, and one or two of them\ndesired death as a relief for their sufferings. Our opinion was, that they\nstood more in need of medicine than of punishment; and so we reported to\nthe parliament. Their case was thereupon taken into further consideration;\nand the parliament, after mature counsel amongst all the members, ordered\nthe poor creatures to be sent to their homes, without inflicting any\npunishment upon them.\"\n\nSuch was the dreadful state of Italy, Germany, and France during the\nsixteenth century, which was far from being the worst crisis of the\npopular madness with regard to witchcraft. Let us see what was the state\nof England during the same period. The Reformation, which in its progress\nhad rooted out so many errors, stopped short at this, the greatest error\nof all. Luther and Calvin were as firm believers in witchcraft as Pope\nInnocent himself; and their followers shewed themselves more zealous\npersecutors than the Romanists. Dr. Hutchinson, in his work on Witchcraft,\nasserts that the mania manifested itself later in England, and raged with\nless virulence than on the continent. The first assertion only is true;\nfor though the persecution began later both in England and Scotland, its\nprogress was as fearful as elsewhere.\n\nIt was not until more than fifty years after the issuing of the bull of\nInnocent VIII. that the legislature of England thought fit to make any\nmore severe enactments against sorcery than those already in operation.\nThe statute of 1541 was the first that specified the particular crime of\nwitchcraft. At a much earlier period many persons had suffered death for\nsorcery, in addition to other offences; but no executions took place for\nattending the witches' sabbath, raising tempests, afflicting cattle with\nbarrenness, and all the fantastic trumpery of the continent. Two statutes\nwere passed in 1551: the first relating to false prophecies, caused\nmainly, no doubt, by the impositions of Elizabeth Barton, the holy maid of\nKent, in 1534; and the second against conjuration, witchcraft, and\nsorcery. But even this enactment did not consider witchcraft as penal in\nitself, and only condemned to death those who, by means of spells,\nincantations, or contracts with the devil, attempted the lives of their\nneighbours. The statute of Elizabeth, in 1562, at last recognised\nwitchcraft as a crime of the highest magnitude, whether exerted or not to\nthe injury of the lives, limbs, and possessions of the community. From\nthat date the persecution may be fairly said to have commenced in England.\nIt reached its climax in the early part of the seventeenth century, which\nwas the hottest period of the mania all over Europe."
+    }
+  ]
+}

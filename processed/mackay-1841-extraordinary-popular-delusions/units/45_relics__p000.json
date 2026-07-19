@@ -1,0 +1,156 @@
+{
+  "book": "mackay-1841-extraordinary-popular-delusions",
+  "chapter": "45_relics",
+  "passage": 0,
+  "units": [
+    {
+      "title": "Every Age Has Its Peculiar Folly",
+      "concept": "Mass Popular Delusion",
+      "category": "psychology",
+      "tags": [
+        "mania",
+        "crowd-psychology",
+        "herd-behavior",
+        "greed",
+        "imitation",
+        "religious-fervor",
+        "neutral"
+      ],
+      "synopsis": "Mackay frames every era as prone to some collective madness driven by the love of gain, the craving for excitement, or simple imitation, amplified when political or religious causes are added to the mix; he sets up the Crusades as the archetypal case.",
+      "signals": [
+        "widespread enthusiasm for a scheme, project, or 'phantasy' spreading across a population",
+        "participation driven by profit motive, desire for excitement, or copying others rather than independent judgment",
+        "an economic/social mania reinforced or amplified by political or religious ideology",
+        "sharply divergent narratives after the fact — one dismissing participants as irrational, another romanticizing them as heroic"
+      ],
+      "psychology": "Mass enthusiasm arises from a combination of financial motive, thrill-seeking, and social imitation, which becomes especially potent and hard to resist once ideological or religious fervor is layered on top.",
+      "keywords": {
+        "chart": [
+          "mania",
+          "speculative bubble",
+          "herd behavior",
+          "crowd extremes"
+        ],
+        "news_sentiment": [
+          "mass hysteria",
+          "speculative mania",
+          "herd mentality",
+          "greed and fear cycle",
+          "popular delusion"
+        ]
+      },
+      "content": "Every age has its peculiar folly; some scheme, project, or phantasy into which it plunges, spurred on either by the love of gain, the necessity of excitement, or the mere force of imitation. Failing in these, it has some madness, to which it is goaded by political or religious causes, or both combined. Every one of these causes influenced the Crusades, and conspired to render them the most extraordinary instance upon record of the extent to which popular enthusiasm can be carried. History in her solemn page informs us, that the Crusaders were but ignorant and savage men, that their motives were those of bigotry unmitigated, and that their pathway was one of blood and tears. Romance, on the other hand, dilates upon their piety and heroism, and portrays, in her most glowing and impassioned hues, their virtue and magnanimity, the imperishable honour they acquired for themselves, and the great services they rendered to Christianity. In the following pages we shall ransack the stores of both, to discover the true spirit that animated the motley multitude who took up arms in the service of the cross, leaving history to vouch for facts, but not disdaining the aid of contemporary poetry and romance, to throw light upon feelings, motives, and opinions."
+    },
+    {
+      "title": "Pilgrimage Boom and the Fraudulent Relic Trade",
+      "concept": "Speculative Demand Attracting Counterfeit Supply",
+      "category": "behavioral-bias",
+      "tags": [
+        "credulity",
+        "fraud",
+        "herd-behavior",
+        "scarcity-mania",
+        "counterfeit-supply",
+        "demand-driven-pricing",
+        "fashion-following"
+      ],
+      "synopsis": "As pilgrimage to the Holy Land grew from a niche devotional act into a mass movement swollen by piety, fashion, and vanity, genuine scarcity of holy objects gave way to a market flooded with fake relics sold at extravagant prices to credulous buyers.",
+      "signals": [
+        "a formerly niche activity becomes fashionable, drawing participants motivated by social proof and vanity rather than the original purpose",
+        "escalating prices paid for scarce/symbolic goods disconnected from any verifiable intrinsic value",
+        "the physical volume of 'genuine' supply being claimed (relics of the true cross) implausibly exceeds what could exist",
+        "unscrupulous sellers emerge specifically to manufacture supply for unmet, credulous demand"
+      ],
+      "psychology": "Buyers driven by piety, fashion, and a desire to retell their adventures are willing to pay extravagant sums for objects of dubious authenticity; sellers rationally exploit that undiscriminating demand by manufacturing counterfeit 'relics.'",
+      "keywords": {
+        "chart": [
+          "speculative demand surge",
+          "price inflation on scarce asset",
+          "counterfeit supply flood"
+        ],
+        "news_sentiment": [
+          "fraud",
+          "counterfeit goods",
+          "speculative buying frenzy",
+          "credulous investors",
+          "fear of missing out"
+        ]
+      },
+      "content": "In order to understand thoroughly the state of public feeling in Europe at the time when Peter the Hermit preached the holy war, it will be necessary to go back for many years anterior to that event. We must make acquaintance with the pilgrims of the eighth, ninth, and tenth centuries, and learn the tales they told of the dangers they had passed and the wonders they had seen. Pilgrimages to the Holy Land seem at first to have been undertaken by converted Jews, and by Christian devotees of lively imagination, pining with a natural curiosity to visit the scenes which of all others were most interesting in their eyes. The pious and the impious alike flocked to Jerusalem,--the one class to feast their sight on the scenes hallowed by the life and sufferings of their Lord, and the other, because it soon became a generally received opinion, that such a pilgrimage was sufficient to rub off the long score of sins, however atrocious. Another and very numerous class of pilgrims were the idle and roving, who visited Palestine then as the moderns visit Italy or Switzerland now, because it was the fashion, and because they might please their vanity by retailing, on their return, the adventures they had met with. But the really pious formed the great majority. Every year their numbers increased, until at last they became so numerous as to be called the \"armies of the Lord.\" Full of enthusiasm, they set the dangers and difficulties of the way at defiance, and lingered with holy rapture on every scene described by the Evangelists. To them it was bliss indeed to drink the clear waters of the Jordan, or be baptised in the same stream where John had baptised the Saviour. They wandered with awe and pleasure in the purlieus of the Temple, on the solemn Mount of Olives, or the awful Calvary, where a God had bled for sinful men. To these pilgrims every object was precious. Relics were eagerly sought after; flagons of water from Jordan, or panniers of mould from the hill of the Crucifixion, were brought home, and sold at extravagant prices to churches and monasteries. More apocryphal relics, such as the wood of the true cross, the tears of the Virgin Mary, the hems of her garments, the toe-nails and hair of the Apostles--even the tents that Paul had helped to manufacture--were exhibited for sale by the knavish in Palestine, and brought back to Europe \"with wondrous cost and care.\" A grove of a hundred oaks would not have furnished all the wood sold in little morsels as remnants of the true cross; and the tears of Mary, if collected together, would have filled a cistern."
+    },
+    {
+      "title": "Tolls Levied on a Captive Mania",
+      "concept": "Rent Extraction from Inelastic Demand",
+      "category": "general",
+      "tags": [
+        "rent-seeking",
+        "captive-demand",
+        "toll",
+        "monetization",
+        "authority-exploitation",
+        "inelastic-demand"
+      ],
+      "synopsis": "Once pilgrim traffic became a reliable revenue stream, Palestine's rulers shifted from tolerant encouragement to imposing a per-head entry tax, extracting value from a devoted crowd that had no real option to withdraw from participation.",
+      "signals": [
+        "a captive or highly motivated group with inelastic demand becomes a target for fees/tolls once its numbers are large enough to be profitable",
+        "the fee disproportionately burdens the least wealthy participants, who cannot simply exit despite hardship",
+        "wealthier participants informally subsidize poorer ones to keep the group moving, sustaining the mania rather than curbing it",
+        "public outcry against the toll fails to stop it once officials recognize the revenue opportunity"
+      ],
+      "psychology": "Administrators recognize that a devoted crowd's demand is inelastic — pilgrims will not turn back for a fee — and extract value accordingly; the pilgrims' own social solidarity (rich paying for poor) absorbs the friction and keeps the flow, and the revenue, intact.",
+      "keywords": {
+        "chart": [
+          "toll extraction",
+          "fee-driven friction",
+          "rent-seeking on captive flow"
+        ],
+        "news_sentiment": [
+          "taxation of speculative activity",
+          "transaction fees",
+          "exploitation of captive market",
+          "toll on demand"
+        ]
+      },
+      "content": "For upwards of two hundred years the pilgrims met with no impediment in Palestine. The enlightened Haroun Al Reschid, and his more immediate successors, encouraged the stream which brought so much wealth into Syria, and treated the wayfarers with the utmost courtesy. The race of Fatemite caliphs,--who, although in other respects as tolerant, were more distressed for money, or more unscrupulous in obtaining it, than their predecessors of the house of Abbas,--imposed a tax of a bezant for each pilgrim that entered Jerusalem. This was a serious hardship upon the poorer sort, who had begged their weary way across Europe, and arrived at the bourne of all their hopes without a coin. A great outcry was immediately raised, but still the tax was rigorously levied. The pilgrims unable to pay were compelled to remain at the gate of the holy city until some rich devotee arriving with his train, paid the tax and let them in. Robert of Normandy, father of William the Conqueror, who, in common with many other nobles of the highest rank, undertook the pilgrimage, found on his arrival scores of pilgrims at the gate, anxiously expecting his coming to pay the tax for them. Upon no occasion was such a boon refused. The sums drawn from this source were a mine of wealth to the Moslem governors of Palestine, imposed as the tax had been at a time when pilgrimages had become more numerous than ever."
+    },
+    {
+      "title": "The Millennial Panic of the Year 1000",
+      "concept": "Apocalyptic Panic / Herd Flight",
+      "category": "psychology",
+      "tags": [
+        "fear",
+        "panic",
+        "herd-behavior",
+        "capitulation",
+        "doomsday",
+        "mass-migration",
+        "bearish"
+      ],
+      "synopsis": "A widespread belief that the world was ending near the year 1000 triggered a self-reinforcing panic in which ambiguous natural events were read as confirming omens, driving huge numbers of people to abandon normal life and stampede toward Jerusalem.",
+      "signals": [
+        "a belief that catastrophe/collapse is imminent spreads rapidly through nearly the entire population, not just a fringe",
+        "ambiguous or routine phenomena (meteors, earthquakes, storms) get reinterpreted as confirming signals, feeding the panic further",
+        "people abandon homes, occupations, and normal economic activity to act on the belief",
+        "the panic's scale overwhelms existing support systems, forcing participants into worsening hardship they hadn't anticipated"
+      ],
+      "psychology": "Fear of imminent divine judgment triggers a herd flight across virtually the whole of society; because the panic is self-reinforcing, every ambiguous natural event is interpreted as further confirmation, deepening the stampede rather than calming it, even as the swelling crowd worsens conditions for everyone in it.",
+      "keywords": {
+        "chart": [
+          "panic selloff",
+          "capitulation",
+          "mass exodus",
+          "blow-off event"
+        ],
+        "news_sentiment": [
+          "panic",
+          "doomsday prophecy",
+          "mass hysteria",
+          "apocalyptic fear",
+          "herd flight",
+          "self-reinforcing panic"
+        ]
+      },
+      "content": "A strange idea had taken possession of the popular mind at the close of the tenth and commencement of the eleventh century. It was universally believed that the end of the world was at hand; that the thousand years of the Apocalypse were near completion, and that Jesus Christ would descend upon Jerusalem to judge mankind. All Christendom was in commotion. A panic terror seized upon the weak, the credulous, and the guilty, who in those days formed more than nineteen-twentieths of the population. Forsaking their homes, kindred, and occupation, they crowded to Jerusalem to await the coming of the Lord, lightened, as they imagined, of a load of sin by their weary pilgrimage. To increase the panic, the stars were observed to fall from heaven, earthquakes to shake the land, and violent hurricanes to blow down the forests. All these, and more especially the meteoric phenomena, were looked upon as the forerunners of the approaching judgments. Not a meteor shot athwart the horizon that did not fill a district with alarm, and send away to Jerusalem a score of pilgrims, with staff in hand and wallet on their back, praying as they went for the remission of their sins. Men, women, and even children, trudged in droves to the holy city, in expectation of the day when the heavens would open, and the Son of God descend in his glory. This extraordinary delusion, while it augmented the numbers, increased also the hardships of the pilgrims. Beggars became so numerous on all the highways between the west of Europe and Constantinople, that the monks, the great almsgivers upon these occasions, would have brought starvation within sight of their own doors, if they had not economised their resources, and left the devotees to shift for themselves as they could. Hundreds of them were glad to subsist upon the berries that ripened by the road, who, before this great flux, might have shared the bread and flesh of the monasteries."
+    }
+  ]
+}

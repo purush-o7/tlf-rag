@@ -1,0 +1,180 @@
+{
+  "book": "lefevre-1923-reminiscences-of-a-stock-operator",
+  "chapter": "04_chaptereight",
+  "passage": 2,
+  "units": [
+    {
+      "title": "Testing a Cornered Stock's Real Supply",
+      "concept": "Order Flow / Supply Test",
+      "category": "price-action",
+      "tags": [
+        "bearish",
+        "short-selling",
+        "order-flow",
+        "cornered-stock",
+        "breakdown",
+        "tape-reading"
+      ],
+      "synopsis": "When a stock's price holds firm because traders are too afraid to sell it, placing several large sell orders simultaneously can break the artificial floor and reveal how thin the real support is.",
+      "signals": [
+        "Price holds steady despite being widely regarded as 'sure suicide' to short (one-sided, fear-driven sentiment)",
+        "Placing multiple large sell orders through different brokers at the same time to probe true supply",
+        "A sharp, fast breakdown once real competitive selling pressure hits a price that had seemed pinned"
+      ],
+      "psychology": "The Street's fear of selling had created an artificial floor; once genuine competitive selling pressure appeared, the crowd's confidence collapsed and the price gave way immediately, showing the prior calm was fear-driven rather than fundamentally supported.",
+      "keywords": {
+        "chart": [
+          "cornered stock breakdown",
+          "supply test",
+          "gap down on heavy selling",
+          "support collapse"
+        ],
+        "news_sentiment": [
+          "short squeeze",
+          "cornered stock",
+          "bear raid",
+          "forced selling"
+        ]
+      },
+      "content": "I figured that the price held because the Street was afraid to sell it. So one day I gave to two brokers each an order to sell four thousand shares, at the same time.\n\nYou ought to have seen that cornered stock, that it was sure suicide to go short of, take a headlong dive when those competitive orders struck it. I let 'em have a few thousand more. The price was 111 when I started selling it. Within a few minutes I took in my entire short line at 92."
+    },
+    {
+      "title": "Taking Profits After a Big Decline and Avoiding Overtrading",
+      "concept": null,
+      "category": "psychology",
+      "tags": [
+        "bearish",
+        "profit-taking",
+        "discipline",
+        "overtrading",
+        "risk-management",
+        "bear-market"
+      ],
+      "synopsis": "After a large decline had already 'discounted the immediate future,' Livingston closes out his shorts rather than greedily pressing the trade, drawing on past lessons about overtrading and about being wiped out by counter-trend rallies.",
+      "signals": [
+        "A large, fast decline that has plausibly priced in the near-term bad news",
+        "No longer feeling bullish or bearish enough to justify holding for a further move",
+        "Recognizing that market conditions are temporarily 'not right' to keep trading"
+      ],
+      "psychology": "Fear of repeating past mistakes — trading in and out of season regardless of conditions, and being financially broken by sharp rallies against an open position — drove the decision to cash in and step away; there was also a personal need to lock in the profit as proof of having been right.",
+      "keywords": {
+        "chart": [
+          "capitulation decline",
+          "oversold bounce risk",
+          "post-selloff consolidation"
+        ],
+        "news_sentiment": [
+          "market crash 1907",
+          "panic selling",
+          "short covering rally risk"
+        ]
+      },
+      "content": "I had a wonderful time after that, and in February of 1907 I cleaned up. Great Northern preferred had gone down sixty or seventy points, and other stocks in proportion. I had made a good bit, but the reason I cleaned up was that I figured that the decline had discounted the immediate future. I looked for a fair recovery, but I wasn't bullish enough to play for a turn. I wasn't going to lose my position entirely. The market would not be right for me to trade in for a while. The first ten thousand I made in the bucket shops I lost because I traded in and out of season, every day, whether or not conditions were right. I wasn't making that mistake twice. Also, don't forget that I had gone broke a little while before because I had seen this break too soon and started selling before it was time. Now when I had a big profit I wanted to cash in so that I could feel I had been right. The rallies had broken me before. I wasn't going to let the next rally wipe me out. Instead of sitting tight I went to Florida. I love fishing and I needed a rest. I could get both down there. And besides, there are direct wires between Wall Street and Palm Beach."
+    },
+    {
+      "title": "A Rally Within a Bear Market Is Not a Trend Change",
+      "concept": "Primary Trend vs. Secondary Reaction",
+      "category": "trend-framework",
+      "tags": [
+        "bearish",
+        "bull-trap",
+        "contrarian",
+        "crowd-sentiment",
+        "bear-market",
+        "rally"
+      ],
+      "synopsis": "Seeing a ten-point rally reported in the news, Livingston judges it a normal secondary reaction within an ongoing bear market rather than a reversal, and treats the crowd's renewed bullish talk as confirmation that conditions still favor selling.",
+      "signals": [
+        "A sharp rally after a prolonged decline that disregards underlying monetary/fundamental conditions",
+        "Traders and the public turning bullish again and expecting the rally to run further",
+        "A fast, tape-driven crowd of quick-action traders who don't look far ahead"
+      ],
+      "psychology": "The crowd, including seasoned traders, gets swept up in a moderate rally and starts talking bullish again, expecting a known bear to fight the trend; this herd optimism after a bear-market rally is read as a sign the reaction has gone far enough to be sold, rather than as evidence of a genuine reversal.",
+      "keywords": {
+        "chart": [
+          "bear market rally",
+          "secondary reaction",
+          "dead cat bounce",
+          "counter-trend rally"
+        ],
+        "news_sentiment": [
+          "bear market rally",
+          "bullish sentiment shift",
+          "market disregards fundamentals"
+        ]
+      },
+      "content": "I cruised off the coast of Florida. The fishing was good. I was out of stocks. My mind was easy. I was having a fine time. One day off Palm Beach some friends came alongside in a motor boat. One of them brought a newspaper with him. I hadn't looked at one in some days and had not felt any desire to see one. I was not interested in any news it might print. But I glanced over the one my friend brought to the yacht, and I saw that the market had had a big rally; ten points and more.\n\nI told my friends that I would go ashore with them. Moderate rallies from time to time were reasonable. But the bear market was not over; and here was Wall Street or the fool public or desperate bull interests disregarding monetary conditions and marking up prices beyond reason or letting somebody else do it. It was too much for me. I simply had to take a look at the market. I didn't know what I might or might not do. But I knew that my pressing need was the sight of the quotation board.\n\nMy brokers, Harding Brothers, had a branch office in Palm Beach. When I walked in I found there a lot of chaps I knew. Most of them were talking bullish. They were of the type that trade on the tape and want quick action. Such traders don't care to look ahead very far because they don't need to with their style of play. I told you how I'd got to be known in the New York office as the Boy Plunger. Of course people always magnify a fellow's winnings and the size of the line he swings. The fellows in the office had heard that I had made a killing in New York on the bear side and they now expected that I again would plunge on the short side. They themselves thought the rally would go a good deal further, but they rather considered it my duty to fight it.\n\nI had come down to Florida on a fishing trip. I had been under a pretty severe strain and I needed my holiday. But the moment I saw how far the recovery in prices had gone I no longer felt the need of a vacation. I had not thought of just what I was going to do when I came ashore. But now I knew I must sell stocks. I was right, and I must prove it in my old and only way—by saying it with money. To sell the general list would be a proper, prudent, profitable and even patriotic action."
+    },
+    {
+      "title": "The New-High Breakout Theory (Round-Number Crossings)",
+      "concept": "Round Number Breakout",
+      "category": "continuation",
+      "tags": [
+        "bullish",
+        "breakout",
+        "new-high",
+        "round-number",
+        "tape-reading",
+        "momentum"
+      ],
+      "synopsis": "Livingston's trading theory holds that when a stock crosses a round number like 100, 200, or 300 for the first time, it tends to keep going well beyond that level, so buying immediately on the crossing tends to be profitable even for a trader who is otherwise bearish on the broader market.",
+      "signals": [
+        "A stock approaching or crossing a round-number level (100/200/300) for the first time",
+        "Strong, fast price action ('leaps and bounds') with an aggressive buying party evident",
+        "Tape showing buying stronger than selling, suggesting the move has more room to run"
+      ],
+      "psychology": "Timid traders avoid buying at new high records out of fear, but historical precedent for this pattern gave Livingston the confidence to act against that instinct; the trade was also motivated by a personal desire to confirm his own observations and to 'pay himself wages' while waiting for his bearish view to play out.",
+      "keywords": {
+        "chart": [
+          "new high breakout",
+          "round number breakout",
+          "momentum continuation",
+          "breakout confirmation"
+        ],
+        "news_sentiment": [
+          "stock hits new high",
+          "aggressive buying",
+          "bull run momentum"
+        ]
+      },
+      "content": "The first thing I saw on the quotation board was that Anaconda was on the point of crossing 300. It had been going up by leaps and bounds and there was apparently an aggressive bull party in it. It was an old trading theory of mine that when a stock crosses 100 or 200 or 300 for the first time the price does not stop at the even figure but goes a good deal higher, so that if you buy it as soon as it crosses the line it is almost certain to show you a profit. Timid people don't like to buy a stock at a new high record. But I had the history of such movements to guide me.\n\nAnaconda was only quarter stock—that is, the par of the shares was only twenty-five dollars. It took four hundred shares of it to equal the usual one hundred shares of other stocks, the par value of which was one hundred dollars. I figured that when it crossed 300 it ought to keep on going and probably touch 340 in a jiffy.\n\nI was bearish, remember, but I was also a tape-reading trader. I knew Anaconda, if it went the way I figured, would move very quickly. Whatever moves fast always appeals to me. I have learned patience and how to sit tight, but my personal preference is for fleet movements, and Anaconda certainly was no sluggard. My buying it because it crossed 300 was prompted by the desire, always strong in me, of confirming my observations.\n\nJust then the tape was saying that the buying was stronger than the selling, and therefore the general rally might easily go a bit further. It would be prudent to wait before going short. Still I might as well pay myself wages for waiting. This would be accomplished by taking a quick thirty points out of Anaconda. Bearish on the entire market and bullish on that one stock! So I bought thirty-two thousand shares of Anaconda—that is, eight thousand full shares. It was a nice little flyer but I was sure of my premises and I figured that the profit would help to swell the margin available for bear operations later on."
+    },
+    {
+      "title": "Failed Follow-Through and Exiting at Market, Not at a Limit",
+      "concept": "Failed Breakout / Stop Execution Discipline",
+      "category": "risk",
+      "tags": [
+        "bearish",
+        "failed-breakout",
+        "stop-loss",
+        "market-order",
+        "reversal",
+        "execution"
+      ],
+      "synopsis": "When Anaconda's breakout above 300 faded and slipped back to a predefined level (301), Livingston treated the failure to hold new highs as proof his premise was wrong and sold his entire position immediately at the market rather than at a limit price, then resumed selling the broader list once the exhausted rally was confirmed.",
+      "signals": [
+        "A breakout stock reaching a new high but then fading instead of continuing straight through ('on a legitimate advance the price should have gone... without stopping')",
+        "Price falling back to a specific reference level that invalidates the original premise",
+        "The rest of the market failing to confirm further strength alongside the faltering leader",
+        "Public and crowd turning bullish again right as the rally exhausts itself"
+      ],
+      "psychology": "Believing precedent had failed meant admitting the trade was wrong and acting immediately to correct it ('the only thing to do when a man is wrong is to be right by ceasing to be wrong'); insisting on a market order rather than a limit reflects the conviction that getting out matters more than getting a specific price. Another trader (Ollie Black) confidently bet against this read and even eavesdropped on the order, but Livingston trusted his own tape reading over others' opinions or inside gossip.",
+      "keywords": {
+        "chart": [
+          "failed breakout",
+          "reversal from new high",
+          "fake breakout",
+          "market order exit",
+          "rally exhaustion"
+        ],
+        "news_sentiment": [
+          "breakout fails",
+          "stock reverses from highs",
+          "rally fades",
+          "bear market resumes"
+        ]
+      },
+      "content": "On the next day the telegraph wires were down on account of a storm up North or something of the sort. I was in Harding's office waiting for news. The crowd was chewing the rag and wondering all sorts of things, as stock traders will when they can't trade. Then we got a quotation—the only one that day: Anaconda, 292.\n\nThere was a chap with me, a broker I had met in New York. He knew I was long eight thousand full shares and I suspect that he had some of his own, for when we got that one quotation he certainly had a fit. He couldn't tell whether the stock at that very moment had gone off another ten points or not. The way Anaconda had gone up it wouldn't have been anything unusual for it to break twenty points. But I said to him, \"Don't you worry, John. It will be all right to-morrow.\" That was really the way I felt. But he looked at me and shook his head. He knew better. He was that kind. So I laughed, and I waited in the office in case some quotation trickled through. But no, sir. That one was all we got: Anaconda, 292. It meant a paper loss to me of nearly one hundred thousand dollars. I had wanted quick action. Well, I was getting it.\n\nThe next day the wires were working and we got the quotations as usual. Anaconda opened at 298 and went up to 302%, but pretty soon it began to fade away. Also, the rest of the market was not acting just right for a further rally. I made up my mind that if Anaconda went back to 301 I must consider the whole thing a fake movement. On a legitimate advance the price should have gone to 310 without stopping. If instead it reacted it meant that precedents had failed me and I was wrong; and the only thing to do when a man is wrong is to be right by ceasing to be wrong. I had bought eight thousand full shares in expectation of a thirty or forty point rise. It would not be my first mistake; nor my last.\n\nSure enough. Anaconda fell back to 301. The moment it touched that figure I sneaked over to the telegraph operator—they had a direct wire to the New York office—and I said to him, \"Sell all my Anaconda, eight thousand shares.\" I said it in a low voice. I didn't want anybody else to know what I was doing.\n\nHe looked up at me almost in horror. But I nodded and said, \"All I've got!\"\n\n\"Surely, Mr. Livingston, you don't mean at the market?\" and he looked as if he was going to lose a couple of millions of his own through bum execution by a careless broker. But I just told him, \"Sell it! Don't argue about it!\"\n\nThe two Black boys, Jim and Ollie, were in the office, out of hearing of the operator and myself. They were big traders who had come originally from Chicago, where they had been famous plungers in wheat, and were now heavy traders on the New York Stock Exchange. They were very wealthy and were high rollers for fair.\n\nAs I left the telegraph operator to go back to my seat in front of the quotation board Oliver Black nodded to me and smiled.\n\n\"You'll be sorry, Larry,\" he said.\n\nI stopped and asked him, \"What do you mean?\"\n\n\"To-morrow you'll be buying it back.\"\n\n\"Buying what back?\" I said. I hadn't told a soul except the telegraph operator.\n\n\"Anaconda,\" he said. \"You'll be paying 320 for it. That wasn't a good move of yours, Larry.\" And he smiled again.\n\n\"What wasn't?\" And I looked innocent.\n\n\"Selling your eight thousand Anaconda at the market; in fact, insisting on it,\" said Ollie Black.\n\nI knew that he was supposed to be very clever and always traded on inside news. But how he knew my business so accurately was beyond me. I was sure the office hadn't given me away.\n\n\"Ollie, how do you know that?\" I asked him.\n\nHe laughed and told me: \"I got it from Charlie Kratzer.\" That was the telegraph operator.\n\n\"But he never budged from his place,\" I said.\n\n\"I couldn't hear you and him whispering,\" he chuckled. \"But I heard every word of the message he sent to the New York office for you. I learned telegraphy years ago after I had a big row over a mistake in a message. Since then when I do what you did just now—give an order by word of mouth to an operator—I want to be sure the operator sends the message as I give it to him. I know what he sends in my name. But you will be sorry you sold that Anaconda. It's going to 500.\"\n\n\"Not this trip, Ollie,\" I said.\n\nHe stared at me and said, \"You're pretty cocky about it.\"\n\n\"Not I; the tape,\" I said. There wasn't any ticker there so there wasn't any tape. But he knew what I meant.\n\n\"I've heard of those birds,\" he said, \"who look at the tape and instead of seeing prices they see a railroad timetable of the arrival and departure of stocks. But they were in padded cells where they couldn't hurt themselves.\"\n\nI didn't answer him anything because about that time the boy brought me a memorandum. They had sold five thousand shares at 299%. I knew our quotations were a little behind the market. The price on the board at Palm Beach when I gave the operator the order to sell was 301.\n\nI felt so certain that at that very moment the price at which the stock was actually selling on the Stock Exchange in New York was less, that if anybody had offered to take the stock off my hands at 296 I'd have been tickled to death to accept. What happened shows you that I am right in never trading at limits. Suppose I had limited my selling price to 300? I'd never have got it off. No, sir! When you want to get out, get out.\n\nNow, my stock cost me about 300. They got off five hundred shares—full shares, of course—at 299%. The next thousand they sold at 299%. Then a hundred at %; two hundred at % and two hundred at %. The last of my stock went at 298%. It took Harding's cleverest floor man fifteen minutes to get rid of that last one hundred shares. They didn't want to crack it wide open.\n\nThe moment I got the report of the sale of the last of my long stock I started to do what I had really come ashore to do—that is, to sell stocks. I simply had to. There was the market after its outrageous rally, begging to be sold. Why, people were beginning to talk bullish again. The course of the market, however, told me that the rally had run its course. It was safe to sell them. It did not require reflection."
+    }
+  ]
+}

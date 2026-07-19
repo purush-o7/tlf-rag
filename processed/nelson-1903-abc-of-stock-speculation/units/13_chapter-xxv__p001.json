@@ -1,0 +1,144 @@
+{
+  "book": "nelson-1903-abc-of-stock-speculation",
+  "chapter": "13_chapter-xxv",
+  "passage": 1,
+  "units": [
+    {
+      "title": "Bucket Shops Disguised as Consolidated Exchange Brokers",
+      "concept": "Bucket Shop / Matched Orders",
+      "category": "risk",
+      "tags": [
+        "counterparty-risk",
+        "bucket-shop",
+        "matched-orders",
+        "fraud",
+        "execution-risk",
+        "market-structure",
+        "historical",
+        "consolidated-exchange"
+      ],
+      "synopsis": "Describes how bucket-shop-style firms on the Consolidated Exchange disguise themselves as legitimate brokers by 'matching' or 'bucketing' customer orders instead of executing them on the exchange, taking the opposite side of the trade themselves.",
+      "signals": [
+        "firm refuses or is unable to furnish the names of the executing brokers on a transaction",
+        "customer's margin is taken by the firm on a loss and paid out by the firm on a win, rather than flowing through exchange settlement",
+        "closing prices given to the customer are 'wide of the market' and the broker blames exchange facilities rather than his own firm",
+        "elaborate bookkeeping used to make matched/bucketed orders appear rule-compliant"
+      ],
+      "psychology": "Customers assume legitimacy because the firm formally complies with exchange rules, while the firm exploits this trust and the customer's inability to verify execution; the arrangement injures genuine traders on the exchange by devaluing real trade.",
+      "keywords": {
+        "chart": [],
+        "news_sentiment": [
+          "bucket shop",
+          "matched orders",
+          "broker fraud",
+          "Consolidated Exchange",
+          "counterparty risk",
+          "unauthorized trading"
+        ]
+      },
+      "content": "tion of a bucket shop — it has no liability on the Exchange.\nIf the customer loses, the firm takes his margin ; if the cus-\ntomer wins, the firm pays the loss. Another reason for this\nawkward method of conducting a bucket shop is that a\ncustomer of an Exchange firm can demand the names of\nthe brokers to his transaction, and failing to get them,\ncould complain to the Exchange. If the Exchange de-\nmanded them and they were not furnished, the firm would\nbe liable to expulsion from membership. And again, the\ncustomer might insist upon the return of money lost on\nthe plea that no transaction had been effected. The brok-\ners executing such orders comply with the rules to all\nintents and purposes and the details of the complicated\nbookkeeping involved are worked out with great ingenuity.\nThe business of this character on the Consolidated\nExchange has reached proportions that have been respon-\nsible for much complaint. \"Matched\" or \"bucketed\" or-\nders injure rather than help an exchange. Others, trading\nlegitimately, are placed at a disadvantage and the value of\nsuch trade is best represented by a cipher. The speculator\ntrading through such a firm takes serious chances on its\nfinancial responsibility, although a half dozen of them\nhave weathered many financial storms. In closing out\ntrades through such concerns, the customer frequently has\nto accept prices that are wide of the market, and when\nthis is so, the broker has no hesitation in placing the fault\n— not with himself — but with the facilities of the Ex-\nchange which enables him to carry on his trade."
+    },
+    {
+      "title": "The Low-Cost Exchange Member and the Disciplined Day Trader",
+      "concept": "Day Trading with Strict Loss Limits",
+      "category": "risk",
+      "tags": [
+        "day-trading",
+        "stop-loss",
+        "discipline",
+        "scalping",
+        "tape-reading",
+        "volume",
+        "flat-overnight",
+        "no-opinion-trading"
+      ],
+      "synopsis": "Contrasts low-capital men who buy cheap Consolidated Exchange memberships to trade commission-free with 'the trader,' a disciplined speculator who closes every position by day's end, trades for small profits, and caps losses at roughly 1/8 to 1/4 point, guided by order flow and volume rather than opinions.",
+      "signals": [
+        "closes all positions before the end of each trading day, ending 'neither long nor short'",
+        "targets small, consistent profits and enforces a small, fixed maximum loss (about 1/8, rarely more than 1/4)",
+        "has no fixed market opinion; trades reactively off ticker quotations and the volume of Stock Exchange transactions",
+        "studies broker order flow on the exchange to anticipate the next quotation"
+      ],
+      "psychology": "Prioritizes peace of mind and capital preservation over conviction-driven bets — 'sleeps better' by staying flat overnight; treats trading as a mechanical, opinion-free process driven by observed order flow rather than forecasts, and views both bucket-shop matching and information-advantaged traders as unfairly siphoning money from the same pool he depends on.",
+      "keywords": {
+        "chart": [
+          "intraday volume",
+          "tape reading",
+          "order flow",
+          "flat close"
+        ],
+        "news_sentiment": [
+          "day trader discipline",
+          "stop loss rule",
+          "scalping strategy",
+          "position sizing",
+          "tick trading"
+        ]
+      },
+      "content": "Young men — and older ones — who wish to speculate\nwith the least possible expense buy Consolidated Exchange\n\nmemberships, and trade for their own account. They have\nretired as clerks from Stock Exchange houses, are sons\nof Stock Exchange members or may be men of limited\ncapital. They pay nothing in commissions. If they are\n\"bears\" on a \"bear\" market, they make money on their\ncommitments by \"carrying\" stocks for the interest charges\nwhich they receive. If they care to lend money on stocks\nas collateral, they can average 6 per cent, or better through\nthe year, owing to the demand from brokers with small\ncapital to have their stocks \"taken up\" and \"carried\" by\nsome one else.\n\nThe trader is a speculator of the same type as the one\ndescribed above. He, however, closes up his accounts each\nday. He returns to his home, neither \"long\" nor \"short,\"\nand says that he sleeps better than if he were deep in the\nmarket. He trades for small profits — and small losses.\nHis usual loss is % and he rarely assumes more than a i/4\nloss. He has made a study of the demands arising from\neach group of brokers on his Exchange and he can usually\n\"guess\" the \"next\" quotation\" instinctively. He lives on\nthe money lost through the legitimate commission houses,\nor his fellow traders and is a \"gambler.\" He has no mar-\nket opinions and simply follows the two Stock Exchange\ntickers, guided by the volume of Stock Exchange transac-\ntions and his knowledge of the same. He detests the bucket\nshop firms for the reason that when they match their or-\nders it means that less money will be lost on the Exchange\nby the outside public than if the orders were actually trans-\nacted instead of \"matched.\" He has the same feeling\ntoward the trader who relies upon quick quotations."
+    },
+    {
+      "title": "The Quick-Quotation Trader's Information Edge",
+      "concept": "Front-Running via Private Wire",
+      "category": "general",
+      "tags": [
+        "information-edge",
+        "front-running",
+        "unfair-advantage",
+        "insider-access",
+        "nerves",
+        "historical",
+        "trading-style"
+      ],
+      "synopsis": "Describes a trader type who gains a speed/information edge over the crowd via a private, secret telephone connection to a fast ticker or exchange member, allowing him to buy or sell slightly ahead of the public blackboard and ticker quotations.",
+      "signals": [
+        "trader receives 'finger' signals from a telephone contact ahead of public ticker/blackboard updates",
+        "buying or selling occurs just in advance of visible quotation changes",
+        "operations are sporadic since the private 'wire' can be cut off or restored without warning",
+        "other traders visibly attempt to 'trail behind' this trader's moves"
+      ],
+      "psychology": "Resented by peers as taking an unfair advantage; the edge is unstable and psychologically taxing, described as 'hard on the nerves,' so few practitioners sustain it for long, unlike the steadier discipline of the flat-by-night trader.",
+      "keywords": {
+        "chart": [],
+        "news_sentiment": [
+          "information advantage",
+          "front running",
+          "insider tip",
+          "market fairness",
+          "trading edge"
+        ]
+      },
+      "content": "The trader who relies upon quick quotations gets them\nin one of two ways. He has private and secret telephone\nconnection with a fast Stock Exchange ticker or with a\nmember of the Stock Exchange. There are few of these\n\"wires.\" Such a broker will stand in a crowd and receive\n\"finger\" signals from the telephone boy of the rise and\nfall of prices and will buy or sell on the changes, slightly\nin advance of the blackboard and ticker quotations. At\ntimes traders of this type — who are very unpopular with\nother traders on the ground that they are taking an unfair\nadvantage — have conducted profitable operations. They\noperate spasmodically, for a \"wire\" may be suddenly dis-\ncontinued and as unexpectedly open up. Other traders\nwho have not the advantage of these special facilities try to\ntrail behind them. The work itself is hard on the nerves\nand few men stand it very long."
+    },
+    {
+      "title": "Interexchange Arbitrage Between New York, Boston, and Philadelphia",
+      "concept": "Interexchange Arbitrage",
+      "category": "general",
+      "tags": [
+        "arbitrage",
+        "multi-exchange",
+        "consolidated-exchange",
+        "capital-requirement",
+        "risk",
+        "historical"
+      ],
+      "synopsis": "Notes that some Consolidated Exchange houses claim to run arbitrage business between New York, Philadelphia, and Boston, though volumes are small, and that a proper arbitrage operation requires multiple exchange memberships, large capital, and carries expulsion risk for members caught exploiting superior quotation facilities.",
+      "signals": [
+        "houses advertise arbitrage business between Consolidated, Boston, and Philadelphia exchanges but show little real effort to attract it",
+        "genuine arbitrage requires ownership of several exchange memberships plus comparatively large capital",
+        "Stock Exchange members conducting such cross-exchange arbitrage risk expulsion if discovered"
+      ],
+      "psychology": "Some members are willing to risk their professional standing and reputation for the edge of superior quotation transmission speed between exchanges, despite the severe penalty of expulsion if caught.",
+      "keywords": {
+        "chart": [],
+        "news_sentiment": [
+          "interexchange arbitrage",
+          "cross-market arbitrage",
+          "exchange membership risk",
+          "quotation transmission"
+        ]
+      },
+      "content": "There are Consolidated Exchange houses which affect to\ntransact an arbitrage business between Xew York, Phila-\ndelphia and Boston. They do not, however, appear to\nmake very earnest bids for business in either city. The\narbitrage business between the Consolidated Exchange,\nBoston and Philadelphia is not large at best. There are\nmembers of the Consolidated Exchange who say that they\nwould like no better proposition than to be able to pay for\na Stock Exchange membership, put a representative in that\ninstitution and arbitrage through the possession of supe-\nrior quotation transmission facilities between the Consoli-\ndated and Stock Exchanges. An arbitrage house, such as\nthe one described, must own at least several Exchange\nmemberships and command comparatively large capital.\nThe risk is great, for, if a member of the Stock Exchange\nwere found guilty of conducting such a trade he would\nbe promptly expelled from that institution. It is never-\ntheless true that there are brokers who risk their reputa-\ntions in this way."
+    }
+  ]
+}

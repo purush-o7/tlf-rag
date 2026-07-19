@@ -1,0 +1,121 @@
+{
+  "book": "mackay-1841-extraordinary-popular-delusions",
+  "chapter": "45_relics",
+  "passage": 19,
+  "units": [
+    {
+      "title": "False Signal of Safety Lures Fleeing Crowd to Destruction",
+      "concept": "Bull Trap",
+      "category": "behavioral-bias",
+      "tags": [
+        "bearish",
+        "trap",
+        "false-signal",
+        "deception",
+        "fear",
+        "reversal",
+        "crowd-behavior"
+      ],
+      "synopsis": "Fleeing refugees who had escaped danger were lured back into it by a false signal of safety (an enemy-raised Christian banner), and were destroyed after re-entering the position they had just abandoned.",
+      "signals": [
+        "A crowd retreats from a dangerous/losing position",
+        "A signal appears suggesting the danger has passed or help has arrived",
+        "The signal is unverified and originates from the opposing/adversarial side",
+        "Participants reverse course and re-enter the position based on the signal alone"
+      ],
+      "psychology": "Hope and the desire to reclaim what was lost make a retreating crowd eager to believe any sign that it is safe to return, causing them to abandon a correct defensive decision (fleeing) for an unverified, false one (the enemy's decoy banner), with catastrophic results.",
+      "keywords": {
+        "chart": [
+          "false breakout",
+          "bull trap",
+          "failed breakout retest",
+          "reversal after fake signal",
+          "trapped buyers"
+        ],
+        "news_sentiment": [
+          "rumor-driven reversal",
+          "false rally signal",
+          "misleading headline sparks buying",
+          "retail lured back in"
+        ]
+      },
+      "content": "About seven thousand of the inhabitants of Jerusalem sought safety in retreat; but before they were out of sight, the banner of the cross was hoisted upon the walls by the savage foe to decoy them back. The artifice was but too successful. The poor fugitives imagined that help had arrived from another direction, and turned back to regain their homes. Nearly the whole of them were massacred, and the streets of Jerusalem ran with blood."
+    },
+    {
+      "title": "Rumor of Leader's Death Turns Retreat into Total Rout",
+      "concept": "Capitulation",
+      "category": "psychology",
+      "tags": [
+        "bearish",
+        "panic",
+        "capitulation",
+        "rumor",
+        "fear",
+        "cascade",
+        "collapse"
+      ],
+      "synopsis": "A defended position initially held firm against attack, but an unverified rumor spreading through the ranks turned an orderly resistance into a complete, panicked abandonment of the entire position.",
+      "signals": [
+        "A defensive line or position initially holds against pressure",
+        "An unverified rumor (here, that the leader/sultan had been slain) spreads through the crowd",
+        "Confusion becomes general immediately after the rumor spreads",
+        "The retreat accelerates into a total, disorderly abandonment of ground previously held"
+      ],
+      "psychology": "A group can withstand direct pressure reasonably well, but a single unverified rumor striking at the perceived leadership or stability of the group can trigger a self-reinforcing panic that collapses discipline entirely, producing capitulation far more total than the original threat warranted.",
+      "keywords": {
+        "chart": [
+          "capitulation candle",
+          "panic selling",
+          "support break cascade",
+          "volume spike sell-off",
+          "rumor-driven crash"
+        ],
+        "news_sentiment": [
+          "unconfirmed report triggers selloff",
+          "rumor spreads panic",
+          "leadership crisis rumor",
+          "market flees on unverified news"
+        ]
+      },
+      "content": "Louis then embarked for Egypt with his whole host; but a violent tempest separated his fleet, and he arrived before Damietta with only a few thousand men. They were, however, impetuous and full of hope; and although the Sultan Melick Shah was drawn up on the shore with a force infinitely superior, it was resolved to attempt a landing without waiting the arrival of the rest of the army. Louis himself, in wild impatience, sprang from his boat, and waded on shore; while his army, inspired by his enthusiastic bravery, followed, shouting the old war-cry of the first Crusaders, _Dieu le veut! Dieu le veut!_ A panic seized the Turks. A body of their cavalry attempted to bear down upon the Crusaders, but the knights fixed their large shields deep in the sands of the shore, and rested their lances upon them, so that they projected above, and formed a barrier so imposing, that the Turks, afraid to breast it, turned round and fairly took to flight. At the moment of this panic, a false report was spread in the Saracen host, that the sultan had been slain. The confusion immediately became general--the _deroute_ was complete: Damietta itself was abandoned, and the same night the victorious Crusaders fixed their head-quarters in that city."
+    },
+    {
+      "title": "Collective Fervor Cools as Individual Cost-Bearing Rises",
+      "concept": null,
+      "category": "psychology",
+      "tags": [
+        "bearish",
+        "sentiment-decay",
+        "fatigue",
+        "herd-behavior",
+        "self-interest",
+        "neutral"
+      ],
+      "synopsis": "Even with elite leadership actively promoting participation, mass enthusiasm for a costly collective cause faded once the price of participation (taxation, personal sacrifice) became widely felt, and individual rational self-interest openly overtook prior herd conviction.",
+      "signals": [
+        "Leadership/authority figures actively campaign to sustain participation in a movement",
+        "Repeated taxation or cost extraction has occurred over prior cycles of the same activity",
+        "Public voices begin favoring self-preservation ('keep what we have got') over continued commitment",
+        "It becomes socially acceptable to abstain, where it previously was not",
+        "Large numbers are still nominally mobilized, but genuine sympathy/conviction is absent"
+      ],
+      "psychology": "Repeated costly participation in a crowd-driven cause erodes conviction over time; even strong top-down promotion cannot fully re-ignite enthusiasm once the group has internalized the cumulative cost, and dissenting rational self-interest becomes socially acceptable rather than shameful.",
+      "keywords": {
+        "chart": [
+          "waning momentum",
+          "declining volume on rally",
+          "sentiment exhaustion",
+          "distribution after repeated rallies",
+          "participation decline"
+        ],
+        "news_sentiment": [
+          "investor fatigue",
+          "declining retail participation",
+          "enthusiasm cools after repeated losses",
+          "sentiment survey shows apathy"
+        ]
+      },
+      "content": "But the fanaticism of the people was not to be awakened either in France or England. Great armies were raised, but the masses no longer sympathised. Taxation had been the great cooler of zeal. It was no longer a disgrace even to a knight if he refused to take the cross. Rutebeuf, a French minstrel, who flourished about this time (1250), composed a dialogue between a Crusader and a non-Crusader, which the reader will find translated in Way's _Fabliaux_. The Crusader uses every argument to persuade the non-Crusader to take up arms, and forsake every thing, in the holy cause; but it is evident from the greater force of the arguments used by the non-Crusader, that he was the favourite of the minstrel. To a most urgent solicitation of his friend the Crusader, he replies:\n\n\"I read thee right, thou holdest good\nTo this same land I straight should hie,\nAnd win it back with mickle blood,\nNor gaine one foot of soil thereby;\nWhile here dejected and forlorn\nMy wife and babes are left to mourn;\nMy goodly mansion rudely marred,\nAll trusted to my dogs to guard.\nBut I, fair comrade, well I wot\nAn ancient saw of pregnant wit\nDoth bid us keep what we have got;\nAnd troth I mean to follow it.\""
+    }
+  ]
+}

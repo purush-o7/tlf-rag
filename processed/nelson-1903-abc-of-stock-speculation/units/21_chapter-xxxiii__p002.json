@@ -1,0 +1,196 @@
+{
+  "book": "nelson-1903-abc-of-stock-speculation",
+  "chapter": "21_chapter-xxxiii",
+  "passage": 2,
+  "units": [
+    {
+      "title": "Trading Discipline Rules (The DON'Ts)",
+      "concept": null,
+      "category": "risk",
+      "tags": [
+        "discipline",
+        "risk-management",
+        "psychology",
+        "diversification",
+        "overtrading",
+        "neutral"
+      ],
+      "synopsis": "A list of behavioral don'ts for speculators: avoid relying on tips/gossip and the ticker tape, don't reverse a position out of stubbornness after a campaign has ended, diversify across several stocks, avoid overtrading, and don't chase entries at extremes.",
+      "signals": [
+        "Reliance on financial press gossip or broker tip sheets",
+        "Compulsive ticker-watching without tape-reading skill",
+        "Holding illiquid, thinly-traded stocks",
+        "Reversing bias only after a campaign has already ended",
+        "Concentration in a single stock instead of 5-6 names",
+        "Position size exceeding capital/margin capacity",
+        "Buying into upward bulges or selling into downward breaks"
+      ],
+      "psychology": "Warns against herd-driven behaviors (following tape-watchers, chasing the last fraction, panicking into reversals) and insider manipulation of public information; emphasizes following the trend rather than fighting it out of stubbornness or fear.",
+      "keywords": {
+        "chart": [
+          "overtrading",
+          "diversification",
+          "trend following",
+          "position sizing"
+        ],
+        "news_sentiment": [
+          "insider manipulation of press",
+          "broker tip sheets",
+          "market rumors",
+          "financial press gossip"
+        ]
+      },
+      "content": "read the gossip or \"news\" In financial papers, brokers' letters, etc. Insiders\nmanipulate the press as they do values, and very little goes Into public\nprint that they want to keep out. Don't live over the ticker, unless you are\nan expert at tape reading; It will only mislead you; nor will you learn\nanything from the old \"rounders\" and \"tapeworms\" who study it. DON'T\nhandle stocks not easily traded In; and DON'T try to get the last fraction\nVv'hen you already have good profits. DON'T fight the course of the market,\nrather follow it; but if you have been bearish in a bull campaign, DON'T\nreverse your position and become a bull when the advance is over; If you\nhave been bullish when prices were falling, DON'T become a bear when the\nbull campaign Is about to begin. \"Run quickly or not at all.\" DON'T trade\nin one stock exclusively, as something might happen; divide your trades\nover 5 or 6 sound stocks. DON'T over-trade, or carry a larger number of\nshares than your capital justifies. And DON'T buy on bulges nor sell on\nbreaks."
+    },
+    {
+      "title": "Catching the Fluctuations (Scale Trading in a Traders' Market)",
+      "concept": "Catching the Fluctuations",
+      "category": "trend-framework",
+      "tags": [
+        "neutral",
+        "range-bound",
+        "scale-trading",
+        "traders-market",
+        "pullback",
+        "equity",
+        "short-term"
+      ],
+      "synopsis": "A scale-trading system for a rangebound 'traders' market': buy in fixed increments every half-point move, cap the position, and take one-point net profits repeatedly, only on the side aligned with the general trend.",
+      "signals": [
+        "Market without pronounced trend ('traders' market')",
+        "Active stock oscillating repeatedly over a defined range",
+        "Buy 100 shares initially, add 100 more every half point up or down, cap at 100 per price level and 600 total",
+        "Sell each 100-share lot on a one point net profit, rebuy on a one point reaction",
+        "Must match the system's side (long/short) to the prevailing general trend"
+      ],
+      "psychology": "Cautions against getting frightened by temporary downward moves within the range, since the fluctuations themselves are the profit source; requires discipline to treat each lot as a separate transaction rather than reacting emotionally.",
+      "keywords": {
+        "chart": [
+          "range-bound trading",
+          "scale trading",
+          "traders market",
+          "half-point fluctuations"
+        ],
+        "news_sentiment": [
+          "lack of market trend",
+          "sideways market commentary"
+        ]
+      },
+      "content": "SYSTEMS.\n\nThe two following systems, or rather methods, are as good as any: Use\nthe first toward the end of either a bull or bear campaign, and continue\nuntil an extended movement is indicated; then switch over to the\nsecond.\n\nCatching the Fluctuations. — During a \"traders' market,\" or a market\nwithout any pronounced trend one way or the other, any active stock will\nmove over certain points dozens of times. The plan is to place a not that\nwill catch these daily fluctuations. Buy 100 shares of, say, St. Paul, at the\nmarket price, and 100 more every half point up or down, but don't hold more\nthan 100 at a time at the same figure, and don't accumulate more than 600\nshares altogether. Treat every purchase as a separate transaction, and when-\never a profit of one point net is shown, sell that 100 shares, buying back\non a one point reaction. When a purchase and sale are both indicated at the\nsame figure, do nothing — simply hold that 100 shares, but for convenience\nassume that 100 has been sold and 100 bought. If St. Paul should keep on\ngoing up without a reaction, you would thus always be long of 200 shares.\nDon't get frightened because of a temporary downward tendency. The\nfluctuations are what bring you profit. Great care must, of course, be taken\nnot to work this system on the bull side if the general trend is downward,\nor on the bear side if the trend is upward."
+    },
+    {
+      "title": "Limited Pyramiding Through a Bull Campaign",
+      "concept": "Pyramiding",
+      "category": "risk",
+      "tags": [
+        "bullish",
+        "pyramiding",
+        "trend-following",
+        "position-sizing",
+        "distribution",
+        "second-top",
+        "equity"
+      ],
+      "synopsis": "A pyramiding technique that adds to a winning position on recessions during a confirmed bull campaign, takes partial profits into public buying enthusiasm and heavy volume, and exits fully at the campaign's culmination, with an optional re-entry on a 'second top' three days into the reaction.",
+      "signals": [
+        "Established indications that a pronounced upward movement is imminent",
+        "Initial buy on weak spots, then add small lots on half-point recessions as the campaign develops",
+        "Two or three days of rapidly advancing prices, general enthusiasm, and heavy transaction volume (public rushing in, pools distributing)",
+        "Sell about half holdings on such strength, rebuy on half-point pullbacks after at least a one point reaction",
+        "Full exit on the final 'bulge' when campaign culmination signs appear",
+        "Optional moderate buy on the third day of the reaction for a 'second top', then switch to the Fluctuation System on the short side"
+      ],
+      "psychology": "Ties position additions to confirmed trend strength rather than hope, and uses public rushing-in plus heavy volume as a distribution signal from 'pools' (insiders) that it's time to lighten up rather than get swept up in the enthusiasm.",
+      "keywords": {
+        "chart": [
+          "pyramiding",
+          "bull campaign culmination",
+          "second top",
+          "heavy volume breakout",
+          "distribution top"
+        ],
+        "news_sentiment": [
+          "public buying enthusiasm",
+          "retail rush into rally",
+          "pool distribution"
+        ]
+      },
+      "content": "Limited Pyramiding. — When the rules and indications already given show\nthat a pronounced upward movement is not far off, buy on weak spots such\nquantities as your means justify. Do nothing more until the bull campaign\ngets under way. Then buy small lots with your profits on recessions of\nhalf a point, and as much more every half point down. Such recessions are\ncontinuous, two or three a day, even in the strongest bull market. Continue\nthese tactics until there come two or three days of rapidly advancing prices,\ngeneral enthusiasm, and heavy volume of transactions; In other words,\nwhen the public are rushing in to buy, and the pools are feeding out some\n\nTHE ABC OF STOCK SPECULATION, 205\n\nof their stock. Then sell about half your holdings; wait for a reaction\nof at least a point, and begin buying back every half point down. When\nthe upward movement is resumed follow same plan as before, until the signs\nand principles laid down in preceding pages show the whole bull market\nas about to culminate. Then sell out everything on the \"bulge.\" Wait for\nthe third day of a reaction and buy moderately for the \"second top.\"\nWhen you get out this time, either take a rest, or return to the \"Fluctuation\nSystem,\" playing it on the short side."
+    },
+    {
+      "title": "Volume Climax, Timing, and Public Position as Market Signals",
+      "concept": "Volume Climax",
+      "category": "volume",
+      "tags": [
+        "volume",
+        "distribution",
+        "accumulation",
+        "climax",
+        "timing",
+        "seasonality",
+        "contrarian",
+        "public-sentiment"
+      ],
+      "synopsis": "Both bull and bear campaigns end in unusually heavy volume relative to preceding activity; bull campaigns typically run about four months and never start with the public already long or end with the public short, making the public's net position (inferred via margin/loan rates or brokerage order flow) a contrarian timing clue.",
+      "signals": [
+        "Daily transaction volume large relative to preceding daily volumes signals campaign culmination",
+        "Distinguish true culmination volume from renewed heavy buying after a long dull period (early-stage accumulation)",
+        "Bull campaigns typically last about four months; a minor bear campaign often occurs in mid-winter",
+        "No bull campaign starts with the public already long, and none ends with the public short",
+        "Check stock loan/margin rates or ask bucket shops/brokerages which side customers are positioned on",
+        "If outsiders (the public) are all selling, it favors buying, and vice versa",
+        "Take quick losses on adverse trades; target 5-20 points profit on favorable ones rather than chasing fractions"
+      ],
+      "psychology": "Uses the crowd's positioning as a contrarian indicator: when the public is fully committed to one side, it marks the exhaustion point of a campaign, since insiders (pools) require the public unpositioned or wrong-footed to complete accumulation or distribution.",
+      "keywords": {
+        "chart": [
+          "volume climax",
+          "high volume reversal",
+          "accumulation volume",
+          "distribution volume",
+          "bull campaign duration"
+        ],
+        "news_sentiment": [
+          "public long or short positioning",
+          "margin loan rates",
+          "brokerage customer order flow",
+          "retail sentiment"
+        ]
+      },
+      "content": "FURTHER REMARKS ON HOW TO PLAY THE GAME SUCCESSFULLY.\n\nThough the same general tactics are pursued year after year, insiders\nconstantly scheme out new tricks to deceive their opponents. If you propose,\ntherefore, to win money instead of losing it, you must not only master the\nordinary complications of the game, hut also keep up to date, the same\nas in any other business. Good judgment, both of conditions and men, is\nnecessary. If you keep charts, keep them properly, and learn how to read\nthem. Do you think a farmer who had never seen the ocean before, could\nnavigate a ship by means of charts? I believe in charts only when other\nindications point the same way. Watch the volumes of daily transactions.\nBoth bull and bear campaigns culminate in large volumes. By largo volumes\nI mean largo as compared with the preceding daily volumes. Don't mis-\ntake for this, those times when, after a long period of dullness, certain\nstocks begin to advance on heavy buying. Time and seasons are to be\nconsidered. Four months is the usual length of time for a bull campaign.\nAs a rule, there is also a minor Inill campaign in mid-winter. The position\non the market of the public and small traders is of great importance. No\nbull campaign ever started with the public long of stocks, and no bull cam-\npaign ever yet ended with the public short. Rates at which stocks are car-\nried on the E.icchanges give a clue to the publle's position; but as loaning\nrates on stocks are easily manipulated a better way Is to find out from bucket\nshops or broflerage houses which side their customers are on. If outsiders\nare all selling, it is pretty safe for you to buy, and vice versa.\n\nWhen heavy volumes begin to come out the old trader knows there Is\n\"something doing.\" There are times when it is comparatively easy to\ndiscern whether activity in a stock will be followed by an advance or a\ndecline. Don't try to trade every day, and don't chase fractions. Unless\nplaying some good scale system, take a quick loss if a purchase or sale\ngoes against you, and start over again. If it goes in your favor, try to get\n5 to 20 points, according to what the stock Is. One trade closed at a profit\nof 10 points will more than make up for five losing trades of one point\neach. As to the usual scale system (that Is, buying small lots every point\nor half point down, and taking profits of one point net on any separate lot),\nit is all right; but you must first be sure that the stock you propose buying\nIs worth approximately its current market price; then you must put up\nsuch big margins In order to be absolutely safe, that your percentage of\nprofit on the Investment will usually look very small."
+    },
+    {
+      "title": "Wall Street Aphorisms and Maxims",
+      "concept": null,
+      "category": "psychology",
+      "tags": [
+        "psychology",
+        "risk",
+        "fear",
+        "greed",
+        "discipline",
+        "contrarian",
+        "general",
+        "timing"
+      ],
+      "synopsis": "A collection of traditional Wall Street proverbs and maxims touching on discipline, loss-taking, information, contrarian buying after weakness, diversification, and the emotional traps of speculation.",
+      "signals": [],
+      "psychology": "Encapsulates recurring behavioral themes of speculation: cutting losses quickly, letting profits run, distrusting rumor and 'inside' tips, buying after extreme weakness and selling into rallies/highs, avoiding overconfidence after wins, and guarding against greed, fear, and self-deception ('illusions ruin all those whom they blind').",
+      "keywords": {
+        "chart": [
+          "cut losses let profits run",
+          "buy after extreme weakness",
+          "sell on rallies",
+          "buy on dull weak prices"
+        ],
+        "news_sentiment": [
+          "wall street maxims",
+          "trading proverbs",
+          "speculation psychology",
+          "market aphorisms"
+        ]
+      },
+      "content": "CHAPTEE XXXV.\n\nWall Street Points of View.\n\nA collection of Wall Street aphorisms, maxims, truisms,\nproverbs, opinions and points of view, follows:\nHear-say is half lies.\nTalk little and well.\nControl your temper.\nEnough is great riches.\nNo one is always right.\nThe first loss is the best.\nAll players cannot win.\nPress luck to the finish.\nThere is luck in leisure.\nCheap advice is plentiful.\nA true word needs no oath.\nDone leisurely — done well.\nNegotiate before slaughter.\nWhen in doubt do nothing.\nAfter one loss comes many.\nWall Street easily forgets.\nGreat vaunters, little doers.\nLearn to take a loss quickly.\nInformation makes a market.\nNothing risked, nothing won.\nFor a lost thing care nothing.\nLosses make us more cautious.\n\nTHE ABC OF STOCK SrECULATION. 207\n\nLittle and often fills the purse.\nAll is not lost that is in peril.\nWhen wisdom fails, luck helps.\nPunctual pay gets willing loan.\nLet profits run; limit all losses.\nSome men learn only by failing.\nLosers are always in the wrong.\nCut a loss and let a profit run.\nA thing well bought is half sold.\nA plunger gets but seldom holds.\nInterrogate before you negotiate.\nMoney is most valued when lost.\nEveryone is wise after the event.\nAt a great bargain make a pause.\nDon't buy an egg until it is laid.\nUnder fair words beware of fraud.\nLiberal hands make many friends.\nNovelty always appears handsome.\nBusiness neglected is business lost.\nAfter extreme weakness buy stocks.\nMore sheep than lambs are sheared.\nBetter lose the wool than the sheep.\nIt is fortune, not wisdom that rules.\nFraud is built on misrepresentation.\nDon't put all your eggs in one basket.\nBetter lose the saddle than the horse.\nThe market will be here to-morrow.\nSmall losses often prove great gains.\nMen often seem rich to become rich.\nInspiration often means perspiration.\n\n208 THE ABC OF STOCK SPECULATION.\n\nBy the husk you may guess at the nut.\nHear the other side and believe little.\nBeware of one who has nothing to lose.\nSpeculation begins when certainty ends.\nThe rich buy in a hurry when they buy.\nIn a traders' market buy low — sell high.\nDelay overmuch is oftentimes great risk.\nAn old man's sayings are seldom untrue.\nGet an investment that will let you sleep.\nThey who lose to-day may win to-morrow.\nOpportunity is often lost by deliberating.\nIllusions ruin all those whom they blind.\nThe maxims of men disclose their hearts.\nThe poorer the sheep, the harder it bleats.\nA little loss frightens — a great one tames.\nWhere something is found there look again.\nHe that will have eggs must have cackling.\nThe best is always the cheapest in the end.\nLiberality is not giving largely, but wisely.\nGet information before you invest, not after.\nThrice happy they who have an occupation.\nWisdom adorns riches, and shadows poverty.\nNo lock will hold against the power of gold.\nBegin to buy when prices are dull and weak.\nSatisfy the rich and they will pay your price.\nHe is a wise man who wears poverty decently.\nGreat minds have purposes; others have wishes.\nAn ounce of luck is worth a pound of wisdom.\nGreat undertakings require great preparations.\nOf what use is a 10 per cent, margin in a panic ?\n\nTHE ABC OF STOCK SPECULATION. 209\n\nThe rich man does not know who is his friend.\n\nA man gets no thanks for what he loses at play.\n\nThey who live in a worry invite death in a hurry.\n\nSoft words and hard arguments catch the investor.\n\nPut your eggs in one basket and watch the basket.\n\nEvery time the sheep bleats it loseth a mouthful.\n\nThe rich are meanest when they buy small things.\n\nThe rich man is apt to be m.ore generous than just.\n\nHe swears who is accustomed to his own false words.\n\nMoney easily made, easily goes; easy come, easy go.\n\nIf you do not hear reason, she will rap your knuckles.\n\nHe who prates of his wisdom doth but conceal an ass.''\n\nProvide for the worst; the best will take care of itself.^\n\nIt is an old maxim that accidents usually help the bears.\n\nLend money without bond and you but make an enemy.\n\nThe advice of successful men only is worth application.'\n\nA man with long hair is generally rash and impetuous.\n\nA man must make his opportunity as often as he finds\nit.\n\nThings in motion sooner catch the eye than what not\nstirs.\n\nHe who sells what isn't his'n, must buy it back or go to\npris'n.\n\nSell and borrow only those stocks which have a wide\nmarket.\n\nSome had rather guess at much than take pains to learn\na little.\n\nMen of wit and facts never need be driven to indirect\ncourses.\n\n210 THE ABC OF STOCK SPECULATION\".\n\nTo estimate a man's wealth, divide the gossip estimates\nby four.\n\nTo grasp an opportunity with firm decision marks an\nable man.\n\n**** After advancing markets, and prices waver, lower prices\nwill come.\n\n^ When prices are high, or there is a declining tendency,\nsell on rallies.\n\nMuch money made before twenty is apt to be lost in the\nreign of plenty.\n\nHe is rich enough who has no debts, and young enough\nwho has health.\n\n\"Early information\" and a big bank account will be the\nruin of any man.\n\nModerate riches will carry you; if you have more, you\nmust carry them.\n\nThe success of a manipulated market depends largely on\nsustained activity.\n\nIt is idle to wait for your ship to come in unless you\nhave sent one out.\n\nWhen prices close weak without sujjport, *a rally will be\nin order next morning.\n\nHe who takes no care of little things will not have\nthe care of great ones.\n\n- When prices are low, or there is an advancing tendency,\nbuy on fair concessions.\n\nA lordly taste makes a beggar's purse; a champagne ap-\ntite but a nurse for beer.\n\nTHE ABC OF STOCK SPECULATION. 211"
+    }
+  ]
+}

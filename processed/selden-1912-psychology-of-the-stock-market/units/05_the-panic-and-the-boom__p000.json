@@ -1,0 +1,192 @@
+{
+  "book": "selden-1912-psychology-of-the-stock-market",
+  "chapter": "05_the-panic-and-the-boom",
+  "passage": 0,
+  "units": [
+    {
+      "title": "The Panic: Gradual Accumulation of Fear",
+      "concept": "Panic Psychology",
+      "category": "psychology",
+      "tags": [
+        "bearish",
+        "fear",
+        "panic",
+        "gradual-decline",
+        "sentiment",
+        "equity",
+        "distribution"
+      ],
+      "synopsis": "A panic is a psychological phenomenon in which prices fall further than fundamentals warrant; the underlying fear does not strike suddenly but accumulates gradually from near the market top through a long decline, spreading in ever-larger waves.",
+      "signals": [
+        "cautious investors beginning to sell near a market top on fear the advance has been 'overdone'",
+        "growing public unease over business/financial conditions during a prolonged decline",
+        "recurring references to past panics (e.g. 1907) haunting investor decisions long afterward",
+        "fear/caution intensifying in successive waves rather than a single sharp spasm"
+      ],
+      "psychology": "Fear and caution are self-reinforcing and cumulative: a small group of cautious sellers near the top triggers unease that spreads to more investors over time, growing with each successive wave rather than erupting all at once.",
+      "keywords": {
+        "chart": [
+          "prolonged distribution top",
+          "extended bear decline",
+          "increasing selling pressure",
+          "wave decline"
+        ],
+        "news_sentiment": [
+          "investor fear",
+          "market panic",
+          "1907 panic",
+          "bear market anxiety",
+          "speculative trade volume decline"
+        ]
+      },
+      "content": "Both the panic and the boom are eminently psychological phenomena.\nThis is not saying that fundamental conditions do not at times warrant\nsharp declines in prices and at other times equally sharp advances.\nBut the panic, properly so-called, represents a decline greater than\nis warranted by conditions, usually because of an excited state of the\npublic mind, accompanied by exhaustion of resources; while the term\n“boom” is used to mean an excessive and largely speculative advance.\n\nThere are some special features connected with the panic and the boom\nwhich are worthy of separate consideration.\n\nIt is really astonishing what a hold the fear of a possible panic has\nupon the minds of many investors. The memory of the events of 1907 has\nundoubtedly operated greatly to lessen the volume of speculative trade\nfrom that time to the present (April, 1912). Panics of equal severity\nhave occurred only a few times in the entire history of the country,\nand the possibility of such an outbreak in any one month is smaller\nthan the chance of loss on the average investment through the failure\nof the company. Yet the specter of such a panic rises in the minds of\nthe inexperienced whenever they think of buying stocks.\n\n“Yes,” the investor may say, “Reading seems to be in a very strong\nposition, but look where it sold in 1907—at $70 a share!”\n\nIt is sometimes assumed that the low prices in a panic are due to a\nsudden spasm of fear, which comes quickly and passes away quickly.\nThis is not the case. In a way, the operation of the element of fear\nbegins when prices are near the top. Some cautious investors begin to\nfear that the boom is being overdone and that a disastrous decline\nmust follow the excessive speculation for the rise. They sell under the\ninfluence of this feeling.\n\nDuring the ensuing decline, which may run for years, more and more\npeople begin to feel uneasy over business or financial conditions,\nand they liquidate their holdings. This caution or fearfulness\ngradually spreads, increasing and decreasing in waves, but growing a\nlittle greater at each successive swell. The panic is not a sudden\ndevelopment, but is the result of causes long accumulated."
+    },
+    {
+      "title": "Necessity-Driven Bottoms and the False Bottom",
+      "concept": "Capitulation / Necessity Selling",
+      "category": "psychology",
+      "tags": [
+        "bearish",
+        "capitulation",
+        "false-bottom",
+        "liquidity",
+        "forced-selling",
+        "bottom"
+      ],
+      "synopsis": "True panic bottoms are set by forced sellers who have run out of liquid capital, not by investors acting on fear or opinion, which is why prices often make a 'false bottom' before the real low, catching out investors who bought too soon.",
+      "signals": [
+        "investors who believed they 'loaded up' near a bottom being forced to sell on a further decline (false bottom)",
+        "widespread consensus that stocks are 'low enough' followed by continued decline",
+        "a rapid recovery in the excess of deposits over loans at clearing house banks signaling real liquid capital returning"
+      ],
+      "psychology": "Final panic lows are produced by necessity — exhausted resources and lack of ready money — rather than by fear or considered opinion; investors misjudge bottoms because they assume selling is opinion-driven when it is actually forced.",
+      "keywords": {
+        "chart": [
+          "false bottom",
+          "capitulation low",
+          "double bottom",
+          "liquidity-driven low"
+        ],
+        "news_sentiment": [
+          "forced selling",
+          "margin calls",
+          "clearing house bank deposits",
+          "credit crunch",
+          "liquid capital"
+        ]
+      },
+      "content": "The actual bottom prices of the panic are more likely to result from\nnecessity than from fear. Those investors who could be frightened out\nof their holdings are likely to give up before the bottom is reached.\nThe lowest prices are usually made by sales for those whose immediate\nresources are exhausted. Most of them are taken by surprise and could\nraise the money necessary to carry their stocks if they had a little\ntime; but in the stock market, “time is the essence of the contract,”\nand is the very thing that they cannot have.\n\nThe great cause of loss in times of panic is the failure of the\ninvestor to keep enough of his capital in liquid form. He becomes “tied\nup” in various undertakings so that he cannot realize quickly. He may\nhave abundant property, but no ready money. This condition, in turn,\nresults from trying to do too much—greed, haste, excessive ambition, an\noversupply of easy confidence as to the future.\n\nIt is noticeable in panic times that a period arrives when nearly every\none thinks that stocks are low enough, yet prices continue downward to\na still lower level. The result is that many investors, after thinking\nthat they have “loaded up” near the bottom, find that it was a false\nbottom, and are finally forced to throw over their holdings on a\nfurther decline.\n\nThis is due to the fact mentioned above, that final low prices are the\nresult of necessities, not of opinions. In 1907, for example, every one\nof good sense knew perfectly well that stocks were selling below their\nvalue—the trouble was that investors could not get hold of the money\nwith which to buy.\n\nThe moral is that low prices, after a prolonged bear period, are not\nin themselves a sufficient reason for buying stocks. The key to the\nsituation lies in the _accumulation of liquid capital_, which is\nmost quickly evidenced by a rapid recovery of the excess of deposits\nover loans in the New York clearing house banks (excluding the trust\ncompanies, in which loans are more varied). This subject, however,\ntakes us outside our present field."
+    },
+    {
+      "title": "Fear's Asymmetric Grip: Small Selling, Sharp Declines, Swift Recoveries",
+      "concept": "Fear's Asymmetric Effect on Buying vs Selling",
+      "category": "psychology",
+      "tags": [
+        "bearish",
+        "bullish",
+        "fear",
+        "illiquidity",
+        "reversal",
+        "sentiment",
+        "snapback"
+      ],
+      "synopsis": "Caution deters would-be buyers far more easily than it forces existing holders to sell, so even small selling pressure in a panic can cause a disproportionate decline; once the turn appears, the same pent-up buyers rush in and drive a rapid recovery.",
+      "signals": [
+        "outsized price declines on comparatively light selling volume during a panicky market",
+        "traders arguing stocks 'cannot go up much' despite bearish conditions, right before a rally",
+        "a sharp, fast recovery ('turn') immediately following the point of maximum pessimism"
+      ],
+      "psychology": "Fear/caution suppresses demand (intending buyers hold off) more readily than it forces supply (holders selling outright); once the turn appears, previously sidelined buyers compete aggressively to re-enter, producing rapid recoveries.",
+      "keywords": {
+        "chart": [
+          "v-shaped recovery",
+          "low-volume selloff",
+          "sharp reversal after panic",
+          "sudden turn"
+        ],
+        "news_sentiment": [
+          "panic recovery",
+          "bearish sentiment reversal",
+          "buyers return",
+          "sidelined cash re-entering market"
+        ]
+      },
+      "content": "It is to a great extent because the last part of the decline in a\npanic has been caused not by public opinion, or even by public fear,\nbut by necessity, arising from absolute exhaustion of available funds,\nthat the first part of the ensuing recovery takes place without any\napparent reason.\n\nTraders say, “The panic is over, but stocks cannot go up much under\nsuch bearish conditions as now exist.” Yet stocks can and do go up,\nbecause they are merely regaining the natural level from which they\nwere depressed by “bankrupt sales,” as we would say in discussing dry\ngoods.\n\nPerhaps the word “fear” has been overworked in the discussion of stock\nmarket psychology. It is only the very few who actually sell their\nstocks under the direct influence of the emotion of fear. But a feeling\nof caution strong enough to induce sales, or even a fixed belief that\nprices must decline, constitutes in itself a sort of modification of\nfear, and has the same result so far as prices are concerned.\n\nThe effect of this fear or caution in a panic is not limited to the\nselling of stocks, but is even more important in preventing purchases.\nIt takes far less uneasiness to cause the intending investor to delay\npurchases than to precipitate actual sales by holders. For this reason,\na small quantity of stock pressed for sale in a panicky market may\ncause a decline out of all proportion to its importance. The offerings\nmay be small, but nobody wants them.\n\nIt is this factor which accounts for the rapid recoveries which\nfrequently follow panics. Waiting investors are afraid to step in front\nof a demoralized market, but once the turn appears, they fall over each\nother to buy."
+    },
+    {
+      "title": "The Boom: Reckless Speculators and the Short Squeeze",
+      "concept": "Boom / Speculative Mania",
+      "category": "psychology",
+      "tags": [
+        "bullish",
+        "greed",
+        "boom",
+        "short-squeeze",
+        "margin",
+        "overextension",
+        "mania"
+      ],
+      "synopsis": "The boom mirrors the panic in reverse: confidence and enthusiasm reinforce each other, young and inexperienced 'shoe-string margin' speculators drive prices to unreasonable heights, and even well-judged short sellers are squeezed into covering too early.",
+      "signals": [
+        "swarms of newly wealthy, inexperienced speculators appearing late in a bull market",
+        "heavy use of thin ('shoe-string') margin trading",
+        "growing short interest as prices rise above their natural level",
+        "shorts forced to cover by continued irrational strength, fueling further gains"
+      ],
+      "psychology": "Confidence and enthusiasm are self-reinforcing among crowds; irresponsible, inexperienced speculators profit most from the recklessness of the advance, while rational, well-judged short sellers are punished for being early and are squeezed to cover.",
+      "keywords": {
+        "chart": [
+          "blow-off top",
+          "short squeeze",
+          "parabolic rally",
+          "margin-driven advance"
+        ],
+        "news_sentiment": [
+          "speculative mania",
+          "retail trading frenzy",
+          "short squeeze",
+          "margin debt",
+          "shoe-string margins"
+        ]
+      },
+      "content": "The boom is in many ways the reverse of the panic. Just as fear\nkeeps growing and spreading until the final crash, so confidence and\nenthusiasm keep reproducing each other on a wider and wider scale until\nthe result is a sort of hilarity on the part of thousands of men, many\nof them comparatively young and inexperienced, who have “made big\nmoney” during the long advance in prices.\n\nThese imaginary millionaires appear in a small swarm during every\nprolonged bull market, only to fall with their wings singed as soon\nas prices decline. Such speculators are, to all practical intents and\npurposes, irresponsible. It is their very irresponsibility which has\nenabled them to make money so rapidly on advancing prices. The prudent\nman gets only moderate profits in a bull market—it is the man who\ntrades on “shoe-string margins” who gets the biggest benefit out of the\nrise.\n\nWhen such mushroom fortunes have accumulated, the market may fall\ntemporarily into the hands of these daredevil spirits, so that\nalmost any recklessness is possible for the time. It is this kind of\nbuying which causes prices to go higher after they are already high\nenough—just as they go lower in a panic after they are plainly seen to\nbe low enough.\n\nWhen prices get above the natural level, a well-judged short interest\nbegins to appear. These shorts are right, but right too soon. In a\ngenuine bull market they are nearly always driven to cover by a\nfurther rise, which is, from any common sense standpoint, unreasonable.\nA riot of pyramided margins drives the sane and calculating short\nseller temporarily to shelter."
+    },
+    {
+      "title": "Money Illusion: Rising Prices, False Wealth, and the Market as Barometer",
+      "concept": "Money Illusion",
+      "category": "behavioral-bias",
+      "tags": [
+        "bullish",
+        "greed",
+        "inflation",
+        "money-illusion",
+        "inventory-profits",
+        "feedback-loop",
+        "macro"
+      ],
+      "synopsis": "Rising commodity and stock prices create an illusion of increased wealth — such as inflated inventory values — that spurs extra spending and speculation across the economy in a self-reinforcing loop, until the fictitious basis collapses and the stock market, acting as a barometer, declines ahead of general business.",
+      "signals": [
+        "business inventories revaluing upward purely due to rising commodity price indices, not real gains",
+        "expanded consumer and business spending funded by such paper/apparent profits",
+        "stock prices and general business activity rising together in a reinforcing spiral",
+        "the stock market topping and declining before general business activity turns down (leading indicator)"
+      ],
+      "psychology": "People conflate nominal price gains with real wealth because they treat the money-measure as fixed rather than fluctuating, which breeds extravagance and speculation that ripple outward through the economy until the illusion unwinds and public anger turns on 'Wall Street'.",
+      "keywords": {
+        "chart": [
+          "market as leading indicator",
+          "divergence between stocks and business activity",
+          "commodity price index"
+        ],
+        "news_sentiment": [
+          "inventory profits",
+          "wealth effect",
+          "Bradstreet commodity index",
+          "asset price inflation",
+          "stock market barometer"
+        ]
+      },
+      "content": "A psychological influence of a much wider scope also operates to help\na bull market along to unreasonable heights. Such a market is usually\naccompanied by rising prices in all lines of business and these rising\nprices always create, in the minds of business men, the impression that\ntheir various enterprises are more profitable than is really the case.\n\nOne reason for this false impression is found in stocks of goods on\nhand. Take the wholesale grocer, for example, carrying a stock of goods\nwhich inventories $10,000 in January, 1909. On that date Bradstreet’s\nindex of commodity prices stood at 8.26. In January, 1910, Bradstreet’s\nindex was 9.23. If the prices of the various articles included in\nthis stock of groceries increased in the same ratio as Bradstreet’s\nlist, and if the grocer had on hand exactly the same things, he would\ninventory them at about $11,168 in January, 1910.\n\nHe made an additional profit of $1,168 during the year without any\neffort, and probably without any calculation, on his part. But this\nprofit was only apparent, not real; for he could not buy any more\nwith the $11,168 in January, 1910, than he could have bought with the\n$10,000 in January, 1909. He is deceived into supposing himself richer\nthan he really is, and this false idea leads to a gradual growth of\nextravagance and speculation in every line of business and every walk\nof life.\n\nThe secondary results of this delusion of increased wealth because of\nrising prices, are even more important than the primary results. Our\ngrocer, for example, decides to spend this $1,168 for an automobile.\nThis helps the automobile business. Hundreds of similar orders induce\nthe automobile company to enlarge its plant. This means extensive\npurchases of material and employment of labor. The increased demand\nresulting from a similar condition of things in all departments of\nindustry produces, if other conditions are favorable, a still further\nrise in prices; hence at the end of another year the grocer perhaps has\nanother imaginary profit, which he spends in enlarging his residence or\nbuying new furniture, etc.\n\nThe stock market feels the reflection of all this increased business\nand higher prices. Yet the whole thing is psychological, and sooner or\nlater our grocer must earn and save, by hard work, economical living\nand shrewd calculation, the amount he has paid for his automobile or\nfurniture.\n\nAgain, rising stock prices and rising commodity prices react on each\nother. If the grocer, in addition to his imaginary profit of $1,168\nsees a ten per cent. advance in the prices of various securities\nwhich he holds for investment, he is encouraged to still larger\nexpenditures; and likewise if the capitalist notes a ten per cent.\nadvance in the stock market, he perhaps employs additional servants and\nenlarges his household expenditures so that he buys more groceries.\nThus the feeling of confidence and enthusiasm spreads wider and wider\nlike ripples from a stone dropped into a pond. And all of these\ndevelopments are faithfully reflected by the stock market barometer.\n\nThe result is that, in a year like 1902 or 1906, the high prices\nfor stocks and the feverish activity of general trade are based, to\nan entirely unsuspected extent, on a sort of pyramid of mistaken\nimpressions, most of which may be traced, directly or indirectly, to\nthe fact that we measure everything in money and always think of this\nmoney-measure as fixed and unchangeable, while in reality our money\nfluctuates in value just like iron, potatoes, or “Fruit of the Loom.”\nWe are accustomed to figuring the money-value of wheat, but we get a\nheadache when we try to reckon the wheat-value of money.\n\nWhen a fictitious situation like this begins to go to pieces, the\nstock market, fulfilling its function of barometer, declines first,\nwhile general business continues active. Then the “money sharks of\nWall Street” get themselves roundly cursed by the public and there is\na widespread desire to wipe them off the earth in summary fashion.\nThe stock market never finds itself popular unless it is going up;\nyet its going down undoubtedly does far more to promote the country’s\nwelfare in the long run, for it serves to temper the crash which must\neventually come in general business circles and to forewarn us of\ntrouble ahead so that we may prepare for it."
+    }
+  ]
+}

@@ -1,0 +1,183 @@
+{
+  "book": "mackay-1841-extraordinary-popular-delusions",
+  "chapter": "45_relics",
+  "passage": 36,
+  "units": [
+    {
+      "title": "Folk Ballad as a Mirror of Mob Sentiment",
+      "concept": "Crowd Sentiment as a Leading Indicator",
+      "category": "psychology",
+      "tags": [
+        "crowd-sentiment",
+        "neutral",
+        "folklore",
+        "mania",
+        "narrative",
+        "sentiment-indicator"
+      ],
+      "synopsis": "Mackay notes that a popular ballad mocking a condemned witch's plea for rescue reveals the prevailing public mood of the time better than official records do — cultural artifacts act as a barometer of crowd feeling during a mania.",
+      "signals": [
+        "Popular jokes, songs, or memes mocking the 'losing side' of a prevailing narrative",
+        "Casual cruelty or callousness toward victims of a consensus view, expressed as entertainment",
+        "Widely repeated cultural artifacts that normalize an extreme position"
+      ],
+      "psychology": "Ordinary people express and reinforce the era's dominant belief through entertainment; the ballad's mockery shows the mania had become so normalized that cruelty toward its victims was treated as amusing rather than shocking.",
+      "keywords": {
+        "chart": [],
+        "news_sentiment": [
+          "public mockery of dissent",
+          "viral sentiment artifacts",
+          "cultural barometer of crowd mood",
+          "normalization of extreme consensus"
+        ]
+      },
+      "content": "[36] They sent a hangman's assistant down to her in her prison;\nthey clothed him properly in a bear's skin, as if he were the\ndevil. Him, when the witch saw, she thought he was her\nfamiliar. She said to him quickly, \"Why hast thou left me so\nlong in the magistrate's hands? Help me out of their power,\nas thou hast promised, and I will be thine alone. Help me\nfrom this anguish, O thou dearest devil [or lover] mine!\"\n\nThis rare poet adds, that in making such an appeal to the hangman, the\nwitch never imagined the roast that was to be made of her, and puts in, by\nway of parenthesis, \"was not that fine fun!--_was das war für ein Spiel!_\"\nAs feathers thrown into the air shew how the wind blows, so this trumpery\nballad serves to shew the current of popular feeling at the time of its\ncomposition."
+    },
+    {
+      "title": "Manufactured Accusation Used as Political and Personal Weapon",
+      "concept": "Pretextual Scapegoating",
+      "category": "behavioral-bias",
+      "tags": [
+        "scapegoating",
+        "bearish",
+        "narrative-manipulation",
+        "smear-campaign",
+        "confirmation-bias",
+        "distribution"
+      ],
+      "synopsis": "The witchcraft charges against the Maréchale d'Ancre and against Urbain Grandier were not the real motive for their destruction — both were prosecuted by enemies using a socially available, unfalsifiable accusation to eliminate a rival, and denial only strengthened the case against them.",
+      "signals": [
+        "A dramatic, emotionally-charged accusation surfaces just as a target's rivals stand to benefit from their removal",
+        "The stated charge doesn't match the real underlying motive (influence, competition, grudge)",
+        "Calm, reasoned denial by the accused is reinterpreted by the crowd as further proof of guilt",
+        "'Evidence' consists of hearsay, coincidence, or testimony from people with incentive to convict"
+      ],
+      "psychology": "A mob or interest group weaponizes an already-credible fear narrative to destroy a target for unrelated reasons; because the narrative is emotionally charged and self-sealing, rational rebuttal is powerless against it and can even be twisted into confirmation.",
+      "keywords": {
+        "chart": [
+          "capitulation on unverifiable rumor",
+          "gap down on unsubstantiated allegation",
+          "no relief on denial/clarification"
+        ],
+        "news_sentiment": [
+          "unverified allegation against company/leader",
+          "short-seller smear campaign",
+          "denial fails to move sentiment",
+          "hidden motive behind public accusation",
+          "rival-driven narrative attack"
+        ]
+      },
+      "content": "All readers of history are familiar with the celebrated trial of the\nMaréchale d'Ancre, who was executed in Paris in the year 1617. Although\nwitchcraft was one of the accusations brought against her, the real crime\nfor which she suffered was her ascendency over the mind of Mary of\nMedicis, and the consequent influence she exercised indirectly over the\nunworthy king, Louis XIII. Her coachman gave evidence that she had\nsacrificed a cock at midnight in one of the churches, and others swore\nthey had seen her go secretly into the house of a noted witch named\nIsabella. When asked by what means she had acquired so extraordinary an\ninfluence over the mind of the Queen Mother, she replied boldly that she\nexercised no other power over her than that which a strong mind can always\nexercise over the weak. She died with great firmness.\n\nThe trial of the unhappy Urbain Grandier, the curate of Loudun, for\nbewitching a number of girls in the convent of the Ursulines in that town,\nwas, like that of the Maréchale d'Ancre, an accusation resorted to by his\nenemies to ruin one against whom no other charge could be brought so\nreadily. This noted affair, which kept France in commotion for months, and\nthe true character of which was known even at that time, merits no more\nthan a passing notice in this place. It did not spring from the epidemic\ndread of sorcery then so prevalent, but was carried on by wretched\nintriguers, who had sworn to have the life of their foe. Such a charge\ncould not be refuted in 1634: the accused could not, as Bodinus expresses\nit, \"make the malice of the prosecutors more clear than the sun;\" and his\nown denial, however intelligible, honest, and straightforward, was held as\nnothing in refutation of the testimony of the crazy women who imagined\nthemselves bewitched. The more absurd and contradictory their assertions,\nthe stronger the argument employed by his enemies that the devil was in\nthem. He was burned alive, under circumstances of great cruelty."
+    },
+    {
+      "title": "Mass Trials at Labourt: Confirmation Bias and Self-Reinforcing Collective Delusion",
+      "concept": "Confirmation Bias / Mass Hysteria",
+      "category": "behavioral-bias",
+      "tags": [
+        "mass-hysteria",
+        "confirmation-bias",
+        "bearish",
+        "capitulation",
+        "groupthink",
+        "distribution",
+        "false-positive"
+      ],
+      "synopsis": "A commissioned tribunal at Labourt convicted witches at an almost total rate (over forty tried daily, under 5% acquitted) by treating flimsy correlations (living in a sterile region, smoking tobacco) as proof, while a shared, elaborately detailed collective fantasy (the Domdaniel sabbath, with a talking, comforting devil) was accepted by all defendants as literal truth — showing how an investigative process designed to 'find' a predetermined answer inevitably manufactures overwhelming confirming evidence.",
+      "signals": [
+        "An investigating body is deployed already convinced of the conclusion it will find",
+        "Near-100% 'hit rate' / conviction rate from an investigation — a statistical red flag that the process is confirmation-seeking, not discovery-seeking",
+        "Irrelevant correlations (geography, a habit like tobacco use) are cited as diagnostic evidence",
+        "Independently interrogated subjects converge on a suspiciously uniform, detailed shared story",
+        "The narrative is self-sealing: any inconvenient outcome (executed 'friends' not reappearing) is explained away within the story itself rather than falsifying it"
+      ],
+      "psychology": "Once a panel is mandated to find guilt, base rates invert — the process generates confirming 'evidence' regardless of truth, and prisoners under duress converge on a mutually consistent, elaborated fiction that satisfies both interrogators and each other, deepening everyone's belief in its reality.",
+      "keywords": {
+        "chart": [
+          "near-universal analyst downgrades on flimsy correlation",
+          "consensus narrative with suspiciously uniform rationale across sources",
+          "cascading confirmation with no contrarian dissent"
+        ],
+        "news_sentiment": [
+          "witch hunt narrative in coverage",
+          "unanimous negative consensus despite thin evidence",
+          "self-reinforcing rumor mill",
+          "irrelevant correlation cited as causal proof",
+          "coerced consensus / groupthink in analyst calls"
+        ]
+      },
+      "content": "In two years afterwards, scenes far more horrible than any that had yet\ntaken place in France were enacted at Labourt, at the foot of the\nPyrenees. The parliament of Bourdeaux, scandalised at the number of\nwitches who were said to infest Labourt and its neighbourhood, deputed one\nof its own members, the noted Pierre de l'Ancre, and its president,\nEspaignel, to inquire into the matter, with full powers to punish the\noffenders. They arrived at Labourt in May, 1619. De l'Ancre wrote a book\nsetting forth all his great deeds in this battle against the powers of\nevil. It is full of obscenity and absurdity, but the facts may be relied\non as far as they relate to the number of trials and executions, and the\nstrange confessions which torture forced from the unhappy criminals.\n\nDe l'Ancre states as a reason why so many witches were to be found at\nLabourt, that the country was mountainous and sterile! He discovered many\nof them from their partiality to smoking tobacco. It may be inferred from\nthis that he was of the opinion of King James, that tobacco was the\n\"devil's weed.\" When the commission first sat, the number of persons\nbrought to trial was about forty a day. The acquittals did not average so\nmany as five per cent. All the witches confessed that they had been\npresent at the great Domdaniel, or Sabbath. At these saturnalia the devil\nsat upon a large gilded throne, sometimes in the form of a goat; sometimes\nas a gentleman, dressed all in black, with boots, spurs, and sword; and\nvery often as a shapeless mass, resembling the trunk of a blasted tree,\nseen indistinctly amid the darkness. They generally proceeded to the\nDomdaniel, riding on spits, pitchforks, or broomsticks, and on their\narrival indulged with the fiends in every species of debauchery. Upon one\noccasion they had had the audacity to celebrate this festival in the very\nheart of the city of Bourdeaux. The throne of the arch fiend was placed in\nthe middle of the Place de Gallienne, and the whole space was covered with\nthe multitude of witches and wizards who flocked to it from far and near,\nsome arriving even from distant Scotland.\n\nAfter two hundred poor wretches had been hanged and burned, there seemed\nno diminution in the number of criminals to be tried. Many of the latter\nwere asked upon the rack what Satan had said when he found that the\ncommissioners were proceeding with such severity? The general reply was,\nthat he did not seem to care much about it. Some of them asserted that\nthey had boldly reproached him for suffering the execution of their\nfriends, saying, \"_Out upon thee, false fiend! thy promise was that they\nshould not die! Look, how thou hast kept thy word! They have been burned,\nand are a heap of ashes!_\" Upon these occasions he was never offended: he\nwould give orders that the sports of the Domdaniel should cease, and\nproducing illusory fires that did not burn, he encouraged them to walk\nthrough, assuring them that the fires lighted by the executioner gave no\nmore pain than those. They would then ask him, where their friends were,\nsince they had not suffered; to which the \"Father of Lies\" invariably\nreplied, that they were happy in a far country, and could see and hear all\nthat was then passing; and that, if they called by name those they wished\nto converse with, they might hear their voices in reply. Satan then\nimitated the voices of the defunct witches so successfully that they were\nall deceived. Having answered all objections, the orgies recommenced and\nlasted till the cock crew."
+    },
+    {
+      "title": "Lycanthropy Confessions Extracted Through Repeated Torture",
+      "concept": "Coerced False Confession",
+      "category": "behavioral-bias",
+      "tags": [
+        "capitulation",
+        "coercion",
+        "bearish",
+        "false-confession",
+        "duress",
+        "sunk-cost"
+      ],
+      "synopsis": "Accused 'werewolves' at Labourt confessed under sustained torture (one man was tortured twenty times before an intoxicant finally produced a confession), and learned doctors treated any confession, however extracted, as valid proof — illustrating that repeated pressure will eventually manufacture the 'admission' the pressuring party wants, regardless of truth.",
+      "signals": [
+        "A party under repeated, escalating pressure eventually 'confesses' or capitulates after holding out many times",
+        "The confession is treated as conclusive proof by the pressuring side, with no discount for the duress that produced it",
+        "Authorities pre-commit to an interpretation ('if he confesses it's evidence enough') that makes the outcome inevitable regardless of the truth",
+        "Some subjects volunteer the 'confession' pre-emptively, without any pressure, once the narrative is culturally dominant"
+      ],
+      "psychology": "Sustained duress eventually breaks resistance and produces capitulation that looks like agreement but is actually exhaustion; observers mistake the forced statement for genuine confirmation, reinforcing their original belief.",
+      "keywords": {
+        "chart": [
+          "forced capitulation after repeated failed defense of a level",
+          "surrender candle after many failed retests",
+          "panic selling treated by market as confirmation of the bear thesis"
+        ],
+        "news_sentiment": [
+          "forced admission under pressure",
+          "management capitulates to activist narrative after repeated attacks",
+          "confession treated as validation despite coercive context"
+        ]
+      },
+      "content": "De l'Ancre was also very zealous in the trial of unhappy monomaniacs for\nthe crime of lycanthropy. Several who were arrested confessed, without\nbeing tortured, that they were _weir-wolves_, and that at night they\nrushed out among the flocks and herds killing and devouring. One young man\nat Besançon, with the full consciousness of the awful fate that awaited\nhim, voluntarily gave himself up to the commissioner Espaignel, and\nconfessed that he was the servant of a strong fiend, who was known by the\nname of \"Lord of the Forests:\" by his power he was transformed into the\nlikeness of a wolf. The \"Lord of the Forests\" assumed the same shape; but\nwas much larger, fiercer, and stronger. They prowled about the pastures\ntogether at midnight, strangling the watch-dogs that defended the folds,\nand killing more sheep than they could devour. He felt, he said, a fierce\npleasure in these excursions, and howled in excess of joy as he tore with\nhis fangs the warm flesh of the sheep asunder. This youth was not alone in\nthis horrid confession; many others voluntarily owned that they were\n_weir-wolves_, and many more were forced by torture to make the same\navowal. Such criminals were thought to be too atrocious to be hanged first\nand then burned: they were generally sentenced to be burned alive, and\ntheir ashes to be scattered to the winds. Grave and learned doctors of\ndivinity openly sustained the possibility of these transformations,\nrelying mainly upon the history of Nebuchadnezzar. They could not imagine\nwhy, if he had been an ox, modern men could not become wolves by Divine\npermission and the power of the devil. They also contended that, if men\nshould confess, it was evidence enough, if there had been no other. Delrio\nmentions that one gentleman accused of lycanthropy was put to the torture\nno less than twenty times; but still he would not confess. An intoxicating\ndraught was then given him, and under its influence he confessed that he\nwas a _weir-wolf_. Delrio cites this to shew the extreme equity of the\ncommissioners. They never burned any body till he confessed; and if one\ncourse of torture would not suffice, their patience was not exhausted, and\nthey tried him again and again, even to the twentieth time!"
+    },
+    {
+      "title": "Lille Schoolgirls: Social Contagion Cascading from a Single Suggestible Source",
+      "concept": "Social Contagion / Groupthink Cascade",
+      "category": "behavioral-bias",
+      "tags": [
+        "social-contagion",
+        "groupthink",
+        "bearish",
+        "cascade",
+        "panic",
+        "capitulation",
+        "distribution"
+      ],
+      "synopsis": "A single unreliable authority figure's hallucination at a Lille school triggered a self-reinforcing cascade of imitation among the pupils — one runaway girl's claim to be a witch spread until fifty children had confessed, splitting the town between a skeptical minority and a punitive majority, until the originator fled to avoid becoming a victim of the panic she started.",
+      "signals": [
+        "A single unverified claim from a trusted-but-unreliable source seeds a group narrative",
+        "Members of a closed group begin imitating and one-upping each other's confessions/claims, working 'upon each other's imaginations'",
+        "The group in authority splits: a credible minority calls it an imposture while the majority pushes for the most extreme response",
+        "The original source of the panic becomes its target once scrutiny turns inward",
+        "Rapid escalation in participant count (one girl to fifty) with no new external evidence"
+      ],
+      "psychology": "Within a closed, suggestible group, one person's claim becomes socially rewarded or attention-generating, so others imitate and amplify it; the group polices itself into consensus faster than any outside skeptic can intervene, and the panic ultimately turns on whoever first ignited it.",
+      "keywords": {
+        "chart": [
+          "copycat panic selling spreading across correlated names with no new catalyst",
+          "rumor-driven cascade with accelerating participant/volume count",
+          "reversal once the original rumor source is discredited"
+        ],
+        "news_sentiment": [
+          "one unverified claim triggers a pile-on",
+          "social media pile-on / mimetic panic",
+          "escalating collective claims with no new facts",
+          "originator of a rumor becomes the target once scrutinized",
+          "groupthink split between skeptics and majority consensus"
+        ]
+      },
+      "content": "A singular instance of the epidemic fear of witchcraft occurred at Lille,\nin 1639. A pious but not very sane lady, named Antoinette Bourignon,\nfounded a school, or _hospice_, in that city. One day, on entering the\nschoolroom, she imagined that she saw a great number of little black\nangels flying about the heads of the children. In great alarm she told her\npupils of what she had seen, warning them to beware of the devil whose\nimps were hovering about them. The foolish woman continued daily to repeat\nthe same story, and Satan and his power became the only subject of\nconversation, not only between the girls themselves, but between them and\ntheir instructors. One of them at this time ran away from the school. On\nbeing brought back and interrogated, she said she had not run away, but\nhad been carried away by the devil; she was a witch, and had been one\nsince the age of seven. Some other little girls in the school went into\nfits at this announcement, and, on their recovery, confessed that they\nalso were witches. At last the whole of them, to the number of fifty,\nworked upon each other's imaginations to such a degree that they also\nconfessed that they were witches--that they attended the Domdaniel, or\nmeeting of the fiends--that they could ride through the air on\nbroom-sticks, feast on infants' flesh, or creep through a key-hole.\n\nThe citizens of Lille were astounded at these disclosures. The clergy\nhastened to investigate the matter; many of them, to their credit, openly\nexpressed their opinion that the whole affair was an imposture--not so the\nmajority; they strenuously insisted that the confessions of the children\nwere valid, and that it was necessary to make an example by burning them\nall for witches. The poor parents, alarmed for their offspring, implored\nthe examining Capuchins with tears in their eyes to save their young\nlives, insisting that they were bewitched, and not bewitching. This\nopinion also gained ground in the town. Antoinette Bourignon, who had put\nthese absurd notions into the heads of the children, was accused of\nwitchcraft, and examined before the council. The circumstances of the case\nseemed so unfavourable towards her that she would not stay for a second\nexamination. Disguising herself as she best could, she hastened out of\nLille and escaped pursuit. If she had remained four hours longer, she\nwould have been burned by judicial sentence as a witch and a heretic."
+    }
+  ]
+}

@@ -1,0 +1,187 @@
+{
+  "book": "mackay-1841-extraordinary-popular-delusions",
+  "chapter": "45_relics",
+  "passage": 38,
+  "units": [
+    {
+      "title": "Parliament's Remonstrance: Institutional Confirmation Bias",
+      "concept": "Confirmation Bias / Appeal to Authority",
+      "category": "behavioral-bias",
+      "tags": [
+        "neutral",
+        "confirmation-bias",
+        "appeal-to-authority",
+        "groupthink",
+        "conviction",
+        "institutional-bias",
+        "historical"
+      ],
+      "synopsis": "A legal institution, having already committed to a course of action (death sentences for witchcraft), constructs a self-reinforcing case from vague corroborations, prior precedent, and testimony obtained under duress, dismissing contrary authorities as invalid.",
+      "signals": [
+        "an institution or group defends a prior decision by citing precedent rather than fresh evidence",
+        "vague or unfalsifiable claims (unexplained deaths, disappearing marks) treated as corroborating proof",
+        "counter-evidence is dismissed on technical/procedural grounds rather than engaged on merits",
+        "agreement among many testimonies is used as proof of truth rather than as a sign of a shared coerced script"
+      ],
+      "psychology": "Once a body has publicly committed to a belief and acted on it (sentencing to death), it seeks out and reframes ambiguous evidence to justify the prior commitment rather than to test it — commitment/consistency bias reinforced by institutional face-saving.",
+      "keywords": {
+        "chart": [
+          "consolidation after strong conviction move",
+          "failed breakdown reversal",
+          "institutional accumulation after news denial"
+        ],
+        "news_sentiment": [
+          "regulator doubles down",
+          "institution defends prior ruling",
+          "authority dismisses dissenting experts",
+          "official denial of contrary evidence"
+        ]
+      },
+      "content": "\"These, sire, are the motives upon which your parliament of Normandy has\nacted in decreeing the punishment of death against the persons lately\nbrought before it for this crime. If it has happened that, on any\noccasion, these parliaments, and the parliament of Normandy among the\nrest, have condemned the guilty to a less punishment than that of death,\nit was for the reason that their guilt was not of the deepest dye; your\nmajesty, and the kings your predecessors, having left full liberty to the\nvarious tribunals to whom they delegated the administration of justice, to\ndecree such punishment as was warranted by the evidence brought before\nthem.\n\n\"After so many authorities, and punishments ordained by human and divine\nlaws, we humbly supplicate your majesty to reflect once more upon the\nextraordinary results which proceed from the malevolence of this sort of\npeople; on the deaths from unknown diseases, which are often the\nconsequences of their menaces, on the loss of the goods and chattels of\nyour subjects, on the proofs of guilt continually afforded by the\ninsensibility of the marks upon the accused, on the sudden transportation\nof bodies from one place to another, on the sacrifices and nocturnal\nassemblies, and other facts, corroborated by the testimony of ancient and\nmodern authors, and verified by so many eye-witnesses, composed partly of\naccomplices, and partly of people who had no interest in the trials beyond\nthe love of truth, and confirmed, moreover, by the confessions of the\naccused parties themselves; and that, sire, with so much agreement and\nconformity between the different cases, that the most ignorant persons\nconvicted of this crime have spoken to the same circumstances, and in\nnearly the same words, as the most celebrated authors who have written\nabout it, all of which may be easily proved to your majesty's satisfaction\nby the records of various trials before your parliaments.\n\n\"These, sire, are truths so intimately bound up with the principles of our\nreligion, that, extraordinary although they be, no person has been able to\nthis time to call them in question. If some have cited, in opposition to\nthese truths, the pretended canon of the Council of Ancyre, and a passage\nfrom St. Augustin, in a treatise upon the _Spirit and the Soul_, it has\nbeen without foundation; and it would be easy to convince your majesty\nthat neither the one nor the other ought to be accounted of any authority;\nand, besides that, the canon, in this sense, would be contrary to the\nopinion of all succeeding councils of the Church, Cardinal Baronius, and\nall learned commentators agree that it is not to be found in any old\nedition. In effect, in those editions wherein it is found, it is in\nanother language, and is in direct contradiction to the twenty-third canon\nof the same council, which condemns sorcery, according to all preceding\nconstitutions. Even supposing that this canon was really promulgated by\nthe Council of Ancyre, we must observe that it was issued in the second\ncentury, when the principal attention of the Church was directed to the\ndestruction of paganism. For this reason, it condemns that class of women\nwho said they could pass through the air, and over immense regions, with\nDiana and Herodias, and enjoins all preachers to teach the falsehood of\nsuch an opinion, in order to deter people from the worship of these false\ndivinities; but it does not question the power of the devil over the human\nbody, which is, in fact, proved by the holy Gospel of Jesus Christ\nhimself. And with regard, sire, to the pretended passage of St. Augustin,\neverybody knows that it was not written by him, because the writer,\nwhoever he was, cites Boetius, who died more than eighty years after the\ntime of St. Augustin. Besides, there is still more convincing proof in the\nfact, that the same father establishes the truth of witchcraft in all his\nwritings, and more particularly in his _City of God_; and in his first\nvolume, question the 25th, wherein he states that sorcery is a communion\nbetween man and the devil, which all good Christians ought to look upon\nwith horror.\n\n\"Taking all these things into consideration, sire, the officers of your\nparliament hope, from the justice of your majesty, that you will be\ngraciously pleased to receive the humble remonstrances they have taken the\nliberty to make. They are compelled, for the acquittal of their own\nconsciences and in discharge of their duty, to make known to your majesty,\nthat the decrees they passed against the sorcerers and witches brought\nbefore them, were passed after a mature deliberation on the part of all\nthe judges present, and that nothing has been done therein which is not\nconformable to the universal jurisprudence of the kingdom, and for the\ngeneral welfare of your majesty's subjects, of whom there is not one who\ncan say that he is secure from the malevolence of such criminals. We\ntherefore supplicate your majesty to suffer us to carry into effect the\nsentences we passed, and to proceed with the trial of the other persons\naccused of the same crime; and that the piety of your majesty will not\nsuffer to be introduced during your reign an opinion contrary to the\nprinciples of that holy religion for which you have always employed so\ngloriously both your cares and your arms.\""
+    },
+    {
+      "title": "Decline of the Witchcraft Mania and Its Late Resurgences",
+      "concept": "End of a Mania / Delusion Deflation",
+      "category": "psychology",
+      "tags": [
+        "neutral",
+        "mania",
+        "decline",
+        "reversal",
+        "long-term",
+        "capitulation",
+        "historical"
+      ],
+      "synopsis": "A long-running collective delusion (witchcraft persecution) faded gradually over decades once the highest authority stopped acting on it, only to flare up violently and briefly two more times before finally dying out entirely.",
+      "signals": [
+        "the top decision-maker simply stops enforcing/acting on the prevailing belief, and enforcement quietly lapses",
+        "legislation shifts from punishing the 'crime' itself to punishing fraudulent claims about it (regime softening)",
+        "a gradual, multi-decade fade rather than a sudden collapse",
+        "sporadic violent flare-ups of the old mania long after its broad decline"
+      ],
+      "psychology": "Even after the ruling authority quietly withdraws support from a mass delusion, the underlying belief persists among the credulous and can erupt again with full former intensity before finally being extinguished — decay is uneven, not monotonic.",
+      "keywords": {
+        "chart": [
+          "long-term downtrend after a bubble peak",
+          "bear market with sporadic blow-off rallies",
+          "false breakout after prolonged basing"
+        ],
+        "news_sentiment": [
+          "authorities quietly stop enforcing",
+          "belated legislation targets fraud not the original mania",
+          "the craze fades but flares up again",
+          "old panic resurfaces decades later"
+        ]
+      },
+      "content": "Louis, as we have already mentioned, paid no attention to this appeal. The\nlives of the old women were spared, and prosecutions for mere witchcraft,\nunconnected with other offences, were discontinued throughout France. In\n1680 an act was passed for the punishment, not of witches, but of\npretenders to witchcraft, fortune-tellers, divineresses, and poisoners.\n\nThus the light broke in upon Germany, France, England, and Scotland about\nthe same time, gradually growing clearer and clearer till the middle of\nthe eighteenth century, when witchcraft was finally reckoned amongst\nexploded doctrines, and the belief in it confined to the uttermost vulgar.\nTwice, however, did the madness burst forth again as furious, while it\nlasted, as ever it had been. The first time in Sweden, in 1669, and the\nsecond in Germany so late as 1749. Both these instances merit particular\nmention. The first is one of the most extraordinary upon record, and for\natrocity and absurdity is unsurpassed in the annals of any nation."
+    },
+    {
+      "title": "Mohra Village: Manufactured Mass Hysteria",
+      "concept": "Mass Hysteria / Social Contagion",
+      "category": "psychology",
+      "tags": [
+        "neutral",
+        "mass-hysteria",
+        "fear",
+        "herd-behavior",
+        "crowd-psychology",
+        "panic",
+        "historical"
+      ],
+      "synopsis": "An official commission arrives to investigate a rumored local panic, and through staged ceremony (sermon, public reading of authority, collective prayer) rapidly escalates an entire community into synchronized emotional distress and a mass promise to confess.",
+      "signals": [
+        "an outside authority arrives specifically to validate/investigate a rumor, lending it official legitimacy",
+        "the whole community is assembled together rather than questioned individually",
+        "a ceremonial or authoritative framing (sermon, official reading) primes the emotional state before any evidence is gathered",
+        "a visible cascade of collective emotion (mass weeping) spreads through the crowd and produces uniform promises/behavior"
+      ],
+      "psychology": "Physical assembly of a large crowd combined with an authoritative, emotionally charged framing produces synchronized emotional contagion; individuals conform to the crowd's visible distress and commit to the group's expected response (confessing/divulging) before any facts are examined.",
+      "keywords": {
+        "chart": [
+          "panic selling volume spike",
+          "capitulation candle on heavy volume",
+          "gap down on rumor confirmation by official statement"
+        ],
+        "news_sentiment": [
+          "official commission confirms rumor",
+          "town hall meeting triggers panic",
+          "public gathers amid fear",
+          "collective emotional response to authority announcement"
+        ]
+      },
+      "content": "It having been reported to the king of Sweden that the little village of\nMohra, in the province of Dalecarlia, was troubled exceedingly with\nwitches, he appointed a commission of clergy and laymen to trace the\nrumour to its source, with full powers to punish the guilty. On the 12th\nof August 1669, the commissioners arrived in the bewitched village, to the\ngreat joy of the credulous inhabitants. On the following day the whole\npopulation, amounting to three thousand persons, assembled in the church.\nA sermon was preached, \"declaring the miserable case of those people that\nsuffered themselves to be deluded by the devil,\" and fervent prayer was\noffered up that God would remove the scourge from among them.\n\n[Illustration: LOUIS XIV.]\n\nThe whole assembly then adjourned to the rector's house, filling all the\nstreet before it, when the king's commission was read, charging every\nperson who knew any thing of the witchery, to come forward and declare the\ntruth. A passion of tears seized upon the multitude; men, women, and\nchildren began to weep and sob, and all promised to divulge what they had\nheard or knew. In this frame of mind they were dismissed to their homes."
+    },
+    {
+      "title": "Torture-Induced Confessions Converging on an Identical False Narrative",
+      "concept": "Coerced Confabulation / False Consensus",
+      "category": "behavioral-bias",
+      "tags": [
+        "bearish",
+        "capitulation",
+        "coercion",
+        "groupthink",
+        "false-consensus",
+        "confession",
+        "historical"
+      ],
+      "synopsis": "Under torture, dozens of accused people (including children) independently produce a strikingly consistent, elaborate fictional narrative (the ride to Blockula), which the examiners take as proof of truth rather than proof of a shared coercive script.",
+      "signals": [
+        "confessions extracted under duress/pressure rather than volunteered freely",
+        "large numbers of unrelated individuals report near-identical elaborate details",
+        "the story includes vivid, specific, checkable-sounding details (objects, rituals, sequence of events) that lend false credibility",
+        "consistency across coerced accounts is mistaken for corroboration instead of being recognized as an artifact of leading questions or shared cultural scripts"
+      ],
+      "psychology": "Under sufficient coercive pressure, people converge on whatever narrative they believe their interrogators want to hear, often absorbing suggested details from prior testimony or common lore; the resulting uniformity looks like corroborating evidence but really reflects the coercion process itself, not independent truth.",
+      "keywords": {
+        "chart": [
+          "forced liquidation cascade",
+          "stop-loss cluster triggering uniform selling",
+          "margin-call driven capitulation across correlated assets"
+        ],
+        "news_sentiment": [
+          "coerced testimony",
+          "forced confessions under interrogation",
+          "identical statements across unrelated sources raise suspicion",
+          "leading questions produce uniform accounts"
+        ]
+      },
+      "content": "On the following day they were again called together, when the depositions\nof several persons were taken publicly before them all. The result was\nthat seventy persons, including fifteen children, were taken into custody.\nNumbers also were arrested in the neighbouring district of Elfdale. Being\nput to the torture, they all confessed their guilt. They said they used to\ngo to a gravel-pit, that lay hard by the cross-way, where they put a vest\nupon their heads, and danced \"round and round and round about.\" They then\nwent to the cross-way, and called three times upon the devil; the first\ntime in a low still voice; the second, somewhat louder; and the third,\nvery loudly, with these words, \"Antecessor, come, and carry us to\nBlockula!\" This invocation never failed to bring him to their view. He\ngenerally appeared as a little old man, in a grey coat, with red and blue\nstockings, with exceedingly long garters. He had besides a very\nhigh-crowned hat, with bands of many-coloured linen enfolded about it, and\na long red beard that hung down to his middle.\n\nThe first question he put to them was, whether they would serve him soul\nand body? On their answering in the affirmative, he told them to make\nready for the journey to Blockula. It was necessary to procure, in the\nfirst place, \"some scrapings of altars and filings of church clocks.\"\nAntecessor then gave them a horn with some salve in it, wherewith they\nanointed themselves. These preparations ended, he brought beasts for them\nto ride upon,--horses, asses, goats, and monkeys; and giving them a\nsaddle, a hammer, and a nail, uttered the word of command, and away they\nwent. Nothing stopped them. They flew over churches, high walls, rocks,\nand mountains, until they came to the green meadow where Blockula was\nsituated. Upon these occasions they carried as many children with them as\nthey could; for the devil, they said, \"did plague and whip them if they\ndid not procure him children, insomuch that they had no peace or quiet for\nhim.\""
+    },
+    {
+      "title": "The 'Clencher': Anecdote Mistaken for Proof",
+      "concept": "Motivated Reasoning / Confirmation Bias",
+      "category": "behavioral-bias",
+      "tags": [
+        "bearish",
+        "confirmation-bias",
+        "motivated-reasoning",
+        "anecdote",
+        "conviction",
+        "capitulation",
+        "historical"
+      ],
+      "synopsis": "A single emotionally vivid but physically implausible anecdote (a girl's claimed injury from falling while flying) is treated by judges as decisive proof, sealing their conviction and priming acceptance of the elaborate, colorful details of the alleged witches' sabbath.",
+      "signals": [
+        "a single emotionally compelling anecdote is treated as clinching evidence despite lacking independent verification",
+        "corroboration comes from interested parties (parents confirming their own children's claims) rather than neutral sources",
+        "vivid sensory/circumstantial detail (a lingering pain, specific menu, specific furnishings) substitutes for actual proof",
+        "once one 'clencher' is accepted, subsequent elaborate and colorful claims are absorbed without further scrutiny"
+      ],
+      "psychology": "Decision-makers who already lean toward a conclusion seize on one vivid, emotionally resonant anecdote as if it settles the matter, after which they become more willing to accept increasingly elaborate and fantastical claims uncritically — belief hardens rather than being tested.",
+      "keywords": {
+        "chart": [
+          "single anecdotal data point cited to justify a position",
+          "narrative-driven rally ignoring fundamentals",
+          "story stock detached from verifiable metrics"
+        ],
+        "news_sentiment": [
+          "single anecdote drives market narrative",
+          "unverified story treated as confirmation",
+          "emotional testimony sways sentiment",
+          "narrative momentum builds on unverifiable claims"
+        ]
+      },
+      "content": "Many parents corroborated a part of this evidence, stating that their\nchildren had repeatedly told them that they had been carried away in the\nnight to Blockula, where the devil had beaten them black and blue. They\nhad seen the marks in the morning, but they soon disappeared. One little\ngirl was examined, who swore positively that she was carried through the\nair by the witches, and when at a great height she uttered the holy name\nof Jesus. She immediately fell to the ground, and made a great hole in her\nside. \"The devil, however, picked her up, healed her side, and carried her\naway to Blockula.\" She added (and her mother confirmed her statement),\nthat she had till that day \"an exceeding great pain in her side.\" This was\na clencher, and the nail of conviction was driven home to the hearts of\nthe judges.\n\nThe place called Blockula, whither they were carried, was a large house,\nwith a gate to it, \"in a delicate meadow, whereof they could see no end.\"\nThere was a very long table in it, at which the witches sat down; and in\nother rooms \"there were very lovely and delicate beds for them to sleep\nupon.\"\n\nAfter a number of ceremonies had been performed, by which they bound\nthemselves body and soul to the service of Antecessor, they sat down to a\nfeast composed of broth, made of colworts and bacon, oatmeal, bread and\nbutter, milk and cheese. The devil always took the chair, and sometimes\nplayed to them on the harp or the fiddle while they were eating. After\ndinner they danced in a ring, sometimes naked, and sometimes in their\nclothes, cursing and swearing all the time. Some of the women added\nparticulars too horrible and too obscene for repetition.\n\nOnce the devil pretended to be dead, that he might see whether his people\nregretted him. They instantly set up a loud wail, and wept three tears\neach for him; at which he was so pleased, that he jumped up among them,\nand hugged in his arms those who had been most obstreperous in their\nsorrow."
+    }
+  ]
+}

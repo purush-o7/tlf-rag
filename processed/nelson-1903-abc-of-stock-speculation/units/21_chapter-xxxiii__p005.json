@@ -1,0 +1,191 @@
+{
+  "book": "nelson-1903-abc-of-stock-speculation",
+  "chapter": "21_chapter-xxxiii",
+  "passage": 5,
+  "units": [
+    {
+      "title": "The Business Cycle and the Stock Market as a Discounted Effect",
+      "concept": "Stock Market as Discounted Effect of Business Cycle",
+      "category": "trend-framework",
+      "tags": [
+        "macro",
+        "business-cycle",
+        "neutral",
+        "long-term",
+        "commodities",
+        "anticipation",
+        "bull",
+        "bear"
+      ],
+      "synopsis": "Dow describes the roughly five-year cycle of trade — from depression through expanding confidence and purchasing to over-supply and contraction — and explains that the stock market, being a discounted effect, anticipates changes in business conditions rather than merely reflecting them.",
+      "signals": [
+        "Retailers/jobbers/manufacturers increasing purchases and confidence as prices rise",
+        "Aggregate demand feeding railroads and investment funds into Wall Street",
+        "Reversal: shrinking purchases once goods bought in advance produce losses instead of profits",
+        "A full cycle (bare-to-stocked-to-bare markets) taking roughly five years each way",
+        "Stock prices declining ahead of commodity price declines as short sellers anticipate business conditions"
+      ],
+      "psychology": "Confidence is self-reinforcing on the way up (rising prices breed more buying) and self-destroying on the way down (losses breed loss of confidence and curtailed demand) — a herd-driven feedback loop across the whole chain of trade.",
+      "keywords": {
+        "chart": [
+          "multi-year cycle",
+          "commodity prices",
+          "long-term trend reversal",
+          "leading indicator divergence"
+        ],
+        "news_sentiment": [
+          "business cycle",
+          "inventory levels",
+          "wholesale demand",
+          "manufacturing output",
+          "commodity price trend",
+          "economic contraction expansion"
+        ]
+      },
+      "content": "trade is well known. Beginning with a period of depression, the small dealer finds himself unable to buy the amount of goods required for hand-to-mouth trading quite as cheaply as when the previous purchase was made. He, therefore, buys a little more. The aggregate of this buying increases the business of the jobber and this swells the output of the manufacturer, who is enabled to employ more labor, resulting in larger purchases by labor of manufactured goods and agricultural products, which brings the circle round to the producer. At each step in the proceedings, rising prices bring increased purchases and increased confidence, until the retailer buys without hesitation many times the amount of goods which he would have dared to take at the beginning of the cycle of improving trade. This multiplied by millions makes the demand which at times seems inexhaustible, which supplies the railroads with tonnage, and which in its ramifications creates the investment fund which finally seeks employment in Wall Street. The declining period is accompanied by steady reversal of these varied transactions. When the retailer and the jobber find that goods cost less than before they shrink purchases. When purchases in advance of requirements bring loss and not profit, they bring also loss of confidence and curtailment of demand. As the process of shrinkage goes on, it touches all points of trade. It is a kind of flame which creates the fuel which is burned. Experience has shown that it takes about five years for one of these cycles to complete itself. It takes approximately five years for the country bare of stocks to become the country filled with stocks, and it takes about five years more for the over-stocked markets of the country or of the world to become practically bare. As the stock market is always an effect and never a cause, it must respond to these conditions. As, however, the stock market, while an effect, is also a discounted effect, the decline in prices of stocks usually anticipates decline in commodities, because operators for a fall sell in anticipation of the changes which they foresee in business conditions.\" — Dow."
+    },
+    {
+      "title": "Wishful Thinking and Neglect of Due Diligence in Financial Matters",
+      "concept": "Confirmation Bias / Wishful Thinking",
+      "category": "behavioral-bias",
+      "tags": [
+        "bias",
+        "neutral",
+        "due-diligence",
+        "bonds",
+        "stockholders",
+        "greed",
+        "carelessness"
+      ],
+      "synopsis": "Kellogg argues that investors habitually believe what they want to believe rather than examine facts, and illustrates with the Chicago, Milwaukee & St. Paul Railway bondholders who lost a valuable conversion privilege — and a senior banker in the Northern Pacific corner who fought for shares without having read the certificate terms — through simple failure to read the fine print.",
+      "signals": [
+        "Acting on vague, glittering narratives rather than detailed financial substance",
+        "Not reading bond covenants, conversion privileges, or stock certificate terms before acting",
+        "Failing to scrutinize a company's annual report, dividend policy, or expense/depreciation charges",
+        "Committing capital to a position before fully understanding its legal/contractual terms"
+      ],
+      "psychology": "Weak human nature favors belief shaped by optimism, pessimism, passion or temperament over calm, factual reflection; this affects both untrained investors and seasoned financial professionals alike, leading to costly ignorance of the fine print.",
+      "keywords": {
+        "chart": [],
+        "news_sentiment": [
+          "bond covenant",
+          "conversion privilege",
+          "shareholder due diligence",
+          "annual report scrutiny",
+          "corporate disclosure",
+          "proxy fight"
+        ]
+      },
+      "content": "\"It is true in finance as it is in philosophy or in any subject of mortal thought, that the general tendency of weak human nature is to believe what one wants to believe rather than what is so. The judgments formed by the great mass of people are apt to be those of idiosyncrasy, passion or temperament, rather than of calm and poised reflection. Few men are so constituted that they can look facts and facts alone in the face and form conclusions uncolored by native optimism or pessimism. A corollary proposition is that few people, as a rule, take pains in their investigation of financial matters or go cautiously from general belief to a specific position. In buying or selling securities it is the vague and glittering that is apt to determine their action rather than the detailed and the substantial. And there is no part of human activity, looked at from the mere worldly point of view, in which just these qualities of accurate and balanced thinking are so necessary as in the financial world. If a man has a bond docs he know exactly what is its lien? If he is interested in a company as a stockholder, does he look carefully into the company's annual report and make up his mind accurately as to the wisdom of the dividends paid and the true significance of the various amounts charged for operating expenses and depreciation ? An incident which may fairly be called a part of recent financial history, and which should be adverted to because of the lesson it carries of this need of rigorous scrutiny in financial matters, is the story told of those bondholders of the Chicago, Milwaukee and St. Paul Kailway who allowed a valuable privilege to lapse because of their ignorance concerning the meaning of the obligation possessed by them. Too late they discovered that they must receive payments upon their bonds at par, when a few weeks before they could have converted the bonds into preferred stock worth nearly double the sum received. Nothing could be plainer than the declaration contained in the bond that the privilege of conversion it offered should be exercised only at a certain time and in a certain way. Yet many of the bondholders were wholly in appreciative of it. Nor is carelessness in such matters confined to people who are untrained in finance. It is trustworthily stated thai a great man in one of the banking houses having much to do with the great Northern Pacific fight for control, admitted that not until he had so far engaged in the battle for the possession of the Northern Pacific shares that he could not retreat from it, had he read the certificate of the preferred stock, upon whose disputed construction the question of defeat or victory in the struggle depended. A very much surprised man he was when he found that there were clauses in the certificate of which he was not aware.\" — Daniel Kellogg (Philip T^^ing)."
+    },
+    {
+      "title": "Trailing Stop Orders to Protect a Running Profit",
+      "concept": "Trailing Stop Loss",
+      "category": "risk",
+      "tags": [
+        "risk-management",
+        "stop-order",
+        "bullish",
+        "trailing-stop",
+        "profit-protection",
+        "equities"
+      ],
+      "synopsis": "In answer to a correspondent worried about protecting unrealized gains without watching the market constantly, Nelson recommends a trailing stop roughly two points below the highest price reached, raised as the stock advances, so the position is closed automatically without needing constant judgment calls.",
+      "signals": [
+        "Stock has moved into profit and continues an active advance",
+        "Trader cannot monitor the market continuously (e.g., an out-of-town operator)",
+        "Set initial stop ~2 (or 2.5) points below the current high",
+        "Ratchet the stop upward each time a new high is made, never lowering it",
+        "During a genuine bull campaign, reactions of two points or more often extend into larger declines"
+      ],
+      "psychology": "Removes the emotional temptation to keep holding for more profit or to guess the exact top; a mechanical trailing stop substitutes discipline for judgment and often preserves more gain than an operator's own timing would.",
+      "keywords": {
+        "chart": [
+          "trailing stop",
+          "new high pullback",
+          "two-point reaction",
+          "bull campaign price action"
+        ],
+        "news_sentiment": []
+      },
+      "content": "A correspondent writes: I have several points' profit in Atchison and in Missouri Pacific. I cannot see the market more than once a day and I am afraid that my profit will run away before I know it. At the same time I hope for more profit by holding on. What can I do ? The thing to do in this case is to put a stop order in your stock and keep it about two points below the highest price. Missouri Pacific has sold at 117^. Tell your broker to sell if Missouri Pacific falls back to 115^. If Missouri Pacific goes to 118^ raise your stop order to 116}4. Keep this up until the stop order is executed or until you are satisfied to take the profit which you have. For an out-of-town operator, no method of trading, once a profit has been established, is any more satisfactory than this. When a bull campaign is fairly under way in a stock, the price frequently advances a greater part of the movement without a reaction of two points. Some operators think 2y2 points a little safer, as sometimes a two point stop is just sufficient to spoil a handsome profit. In a large percentage of cases, however, if a stock drops back two points it will drop more than two points."
+    },
+    {
+      "title": "Manipulator's Management of Reactions During a Bull Campaign",
+      "concept": "Manipulation / Distribution During Markup",
+      "category": "price-action",
+      "tags": [
+        "manipulation",
+        "bullish",
+        "distribution",
+        "reaction",
+        "pullback",
+        "accumulation",
+        "public-participation"
+      ],
+      "synopsis": "An operator running a bull campaign wants shallow reactions of about a point to test the market and gauge public following, but not deeper pullbacks that would chill bullish enthusiasm; success depends on sustaining a rising, well-supported tone so the public gradually absorbs the stock he is distributing.",
+      "signals": [
+        "Stock held near the upper level of prices for some time after a sizeable rise",
+        "Buying orders reliably appear after roughly a one-point decline during a live campaign",
+        "Manipulator buying at higher prices himself in order to be able to sell more into the advance (e.g., buying 1,000 to sell 1,200-1,400 shares)",
+        "Growing public interest and volume gradually absorbing the manipulator's supply",
+        "Evidence of 'realizing' (profit-taking/distribution) that alert followers as a hint to sell"
+      ],
+      "psychology": "The manipulator engineers a 'growing public interest' by keeping reactions shallow and the tone strong, exploiting the crowd's tendency to chase a well-sustained, gradually rising market; followers who spot the realizing process, or otherwise rely on a trailing stop, can protect themselves from being left holding the distribution.",
+      "keywords": {
+        "chart": [
+          "shallow pullback in uptrend",
+          "distribution near highs",
+          "one-point reaction",
+          "markup consolidation",
+          "volume climax"
+        ],
+        "news_sentiment": [
+          "stock manipulation",
+          "pool operation",
+          "distribution campaign",
+          "insider selling into strength"
+        ]
+      },
+      "content": "An operator running a bull campaign likes to see reactions of about a point, because they enable him to test the market frequently and to see if the public is following his manipulation. But he does not like to see reactions go much further, because they would have a tendency to chill the bull enthusiasm which he wishes to create. Success, from his standpoint, means a growing public interest which will gradually absorb the stock which he has to sell. This interest can be kept up only by a comparatively large market, a well sustained tone and a gradual rise. Hence, the reason for putting a stop about two points from the highest. The manipulating interest, as long as the campaign lasts, will be certain to have a good volume of buying orders in a stock after it has had about one point decline unless there is some special reason for a change of tactics. Ordinarily a stock which has had a 10 point rise is kept for some time around the upper level of prices. It takes a little time to accumulate stock and a little time to market it, and during the marketing process, the price has to be kept strong and given the appearance of going higher. An operator who wishes to sell 10,000 shares of stock at an advance would usually have to be a large buyer at the higher prices in order to be able to sell. His hope would be that for every thousand shares of stock bought he would be able to sell twelve or fourteen hundred, and that this process would gradually exhaust his line. The follower in a campaign has the advantage that he can sometimes see evidences of this realizing and obtain therefrom a hint as to when it is best for him to sell. If not, the stop order is apt to prove his best friend. He loses two points that he might have made, but by waiting for the stop order to be executed he often makes more than two points which he would not have obtained had he relied upon his judgment as to the best time to sell."
+    },
+    {
+      "title": "Dullness Resolves With the Prevailing Trend, Not by a Fixed Rule",
+      "concept": "Dullness Preceding Trend Continuation",
+      "category": "continuation",
+      "tags": [
+        "dullness",
+        "consolidation",
+        "bull",
+        "bear",
+        "continuation",
+        "manipulation",
+        "low-volume"
+      ],
+      "synopsis": "Nelson debunks the belief that dullness always precedes a decline: in a bull market, dull periods are generally followed by advances because underlying values keep rising while price rests; in a bear market, dullness is followed by declines because values keep falling. Since bear markets last longer, dullness statistically precedes decline more often, but the outcome depends on the prevailing trend, not a fixed rule.",
+      "signals": [
+        "A period of narrow, low-activity trading (dullness) following a prior move",
+        "In a bull market: dullness followed by resumption of the advance, driven by values outpacing price",
+        "In a bear market: dullness followed by resumption of the decline, driven by values falling faster than price",
+        "A breakout from dullness triggered either by a special news event or by manipulators studying trader positioning, margin levels, and specialist order books before acting",
+        "Public following the move initiated after the dull period, for better or worse"
+      ],
+      "psychology": "Traders mistake a coincidental repetition (dullness-then-decline) for a universal law, ignoring that the resolution of a quiet period simply reflects whichever trend (bull or bear) is already in force; manipulators exploit this quiet phase by scouting the positioning and conviction of the public before pushing prices.",
+      "keywords": {
+        "chart": [
+          "low volume consolidation",
+          "range-bound trading",
+          "breakout from dullness",
+          "trend resumption after pause"
+        ],
+        "news_sentiment": [
+          "market inactivity",
+          "low trading volume",
+          "quiet market breakout",
+          "manipulator accumulation"
+        ]
+      },
+      "content": "It is an article of faith with many operators that dullness is always followed by decline. The basis for this belief is that during certain periods this occurs, and the repetitions are regarded as establishing a rule. The fact is, however, that the action of the market after dullness depends chiefly upon whether a bull market or a bear market is in progress. In a bull market, dullness is generally followed by advances; in a bear market, by decline. As bear markets as a rule last longer than bull markets, dullness is followed by decline rather oftener than by advance. There are exceptions, but they do not alter the general rule. The reason why in a bull market, dullness is followed by advance, is that a bull market is the exponent of increasing values. Values go on increasing, while the market rests, and prices start up because it becomes apparent to cliques or individuals that values are above prices, and that there is margin for rise. Exactly the reverse argument applies to declines after dullness in a bear period. Prices fall because values are falling, and dullness merely allows the fall in values to get ahead of the fall in prices. The start after a period of inactivity is generally due either to some special event or to manipulation. In the former case, the reason for acting is obvious. In the latter case, manipulators begin by studying the situation and reach a conclusion that it will pay them to move prices. They then scrutinize the speculative situation, and learn something of the position of traders; whether they are carrying a good many stocks or not; whether they seem disposed to deal; whether margins appear to be large or small; and whether specialists have large scale orders to either buy or sell. This gives a basis on which manipulation begins. The public often follows the lead given, sometimes to its own advantage and sometimes to the advantage of the manipulators."
+    }
+  ]
+}

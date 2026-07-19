@@ -1,0 +1,137 @@
+{
+  "book": "mackay-1841-extraordinary-popular-delusions",
+  "chapter": "41_present-state-of-alchymy",
+  "passage": 3,
+  "units": [
+    {
+      "title": "Retrofitting the 'HEMPE' Prophecy After It Failed to Come True",
+      "concept": "Post-hoc Rationalization of a Failed Prediction",
+      "category": "behavioral-bias",
+      "tags": [
+        "neutral",
+        "psychology",
+        "rationalization",
+        "narrative-fitting",
+        "hindsight",
+        "prophecy"
+      ],
+      "synopsis": "When the literal event predicted by the acrostic 'HEMPE' prophecy did not occur, its promoter simply reinterpreted a loosely related later event (a mortality outbreak) as proof the prophecy had 'come true' after all.",
+      "signals": [
+        "an ambiguous or acrostic-style prediction with no fixed timeframe",
+        "the original predicted outcome fails to occur",
+        "a loosely related, unrelated-in-kind event is substituted after the fact and declared confirmation",
+        "the promoter never admits the original claim was wrong"
+      ],
+      "psychology": "Confirmation bias and motivated reasoning: rather than abandon a discredited forecast, the believer stretches the definition of 'true' to fit whatever actually happened, preserving the illusion of predictive skill.",
+      "keywords": {
+        "chart": [],
+        "news_sentiment": [
+          "analyst walks back forecast",
+          "prediction reinterpreted after failure",
+          "moving the goalposts",
+          "retroactive justification of call"
+        ]
+      },
+      "content": "This prophecy, which, one would think, ought to have put him in mind of\nthe gallows, at that time the not unusual fate of false prophets, he\nexplains thus: \"In this word HEMPE be five letters. Now, by reckoning the\nfive successive princes from Henry VIII., this prophecy is easily\nexplained: H signifieth King Henry before-named; E, Edward, his son, the\nsixth of that name; M, Mary, who succeeded him; P, Philip of Spain, who,\nby marrying Queen Mary, participated with her in the English diadem; and,\nlastly, E signifieth Queen Elizabeth, after whose death there was a great\nfeare that some troubles might have arisen about the crown.\" As this did\nnot happen, Heywood, who was a sly rogue in a small way, gets out of the\nscrape by saying, \"Yet proved this augury true, though not according to\nthe former expectation; for, after the peaceful inauguration of King\nJames, there was great mortality, not in London only, but through the\nwhole kingdom, and from which the nation was not quite clean in seven\nyears after.\""
+    },
+    {
+      "title": "Peter of Pontefract: A Rumor Cascade That Nearly Toppled a King",
+      "concept": "Rumor Cascade and Crowd Credulity",
+      "category": "psychology",
+      "tags": [
+        "rumor",
+        "crowd-psychology",
+        "fear",
+        "panic",
+        "hearsay",
+        "narrative-virality",
+        "distribution"
+      ],
+      "synopsis": "An imprisoned self-styled prophet's vague predictions were embellished with each retelling by 'idle gossips,' snowballing into wild rumors that damaged a king's political standing and even emboldened a foreign invasion, and when the prophecy literally failed, believers reinterpreted it allegorically to claim it had still been fulfilled.",
+      "signals": [
+        "an unverified claim attributed to a fringe or imprisoned figure gains outsized credibility",
+        "each retelling adds new invented detail ('fables were added to fables, and lyes grew upon lyes')",
+        "the story spreads fastest and furthest precisely because the source is inaccessible/imprisoned, adding mystique",
+        "unrelated bad news gets retroactively 'fathered upon' the rumor's source",
+        "when the literal prediction fails, believers reinterpret it symbolically rather than discard it",
+        "authorities eventually move to suppress the source of the rumor after the damage is done"
+      ],
+      "psychology": "Mob psychology and crowd credulity: 'foolishnesse is much regarded of the people, where wisdome is not in place.' Crowds amplify sensational, unverifiable claims through repetition, use them to explain unrelated misfortunes, and rationalize away disconfirmation rather than update their belief.",
+      "keywords": {
+        "chart": [],
+        "news_sentiment": [
+          "unverified rumor spreads",
+          "market rumor mill",
+          "rumor-driven selloff",
+          "social media speculation",
+          "narrative virality",
+          "unconfirmed report cited widely"
+        ]
+      },
+      "content": "This is not unlike the subterfuge of Peter of Pontefract, who had\nprophesied the death and deposition of King John, and who was hanged by\nthat monarch for his pains. A very graphic and amusing account of this\npretended prophet is given by Grafton, in his _Chronicles of\nEngland_.[55] \"In the meanwhile,\" says he, \"the priestes within England\nhad provided them a false and counterfeated prophet, called Peter\nWakefielde, a Yorkshire man, who was an hermite, an idle gadder about, and\na pratlyng marchant. Now, to bring this Peter in credite, and the kyng out\nof all credite with his people, diverse vaine persons bruted dayly among\nthe commons of the realme, that Christe had twice appered unto him in the\nshape of a childe, betwene the prieste's handes, once at Yorke, another\ntyme at Pomfret; and that he had breathed upon him thrice, saying,\n'_Peace, peace, peace_,' and teachyng many things, which he anon declared\nto the bishops, and bid the people amend their naughtie living. Being rapt\nalso in spirite, they sayde he behelde the joyes of heaven and sorrowes of\nhell; for scant were there three in the realme, sayde he, that lived\nchristianly.\n\n[55] _Chronicles of England_, by Richard Grafton; London, 1568,\np. 106.\n\n\"This counterfeated soothsayer prophesied of King John, that he should\nreigne no longer than the Ascension-day next followyng, which was in the\nyere of our Lord 1211, and was the thirteenth yere from his coronation;\nand this, he said, he had by revelation. Then it was of him demanded,\nwhether he should be slaine or be deposed, or should voluntarily give over\nthe crowne? He aunswered, that he could not tell; but of this he was sure\n(he sayd), that neither he nor any of his stock or lineage should reigne\nafter that day.\n\n\"The king, hering of this, laughed much at it, and made but a scoff\nthereat. 'Tush!' saith he, 'it is but an ideot knave, and such an one as\nlacketh his right wittes.' But when this foolish prophet had so escaped\nthe daunger of the kinge's displeasure, and that he made no more of it, he\ngate him abroad, and prated thereof at large, as he was a very idle\nvagabond, and used to trattle and talke more than ynough; so that they\nwhich loved the king caused him anon after to be apprehended as a\nmalefactor, and to be throwen in prison, the king not yet knowing thereof.\n\n\"Anone after the fame of this phantasticall prophet went all the realme\nover, and his name was knowen every where, as foolishnesse is much\nregarded of the people, where wisdome is not in place; specially because\nhe was then imprisoned for the matter, the rumour was the larger, their\nwonderynges were the wantoner, their practises the foolisher, their busye\ntalkes and other idle doinges the greater. Continually from thence, as the\nrude manner of people is, old gossyps tales went abroad, new tales were\ninvented, fables were added to fables, and lyes grew upon lyes. So that\nevery daye newe slanders were laide upon the king, and not one of them\ntrue. Rumors arose, blasphemyes were sprede, the enemyes rejoyced, and\ntreasons by the priestes were mainteyned; and what lykewise was surmised,\nor other subtiltye practised, all was then fathered upon this foolish\nprophet, as 'thus saith Peter Wakefield;' 'thus hath he prophesied;' 'and\nthus it shall come to pass;' yea, many times, when he thought nothing\nlesse. And when the Ascension-day was come, which was prophecyed of\nbefore, King John commanded his royal tent to be spread in the open\nfielde, passing that day with his noble counseyle and men of honour in the\ngreatest solemnitie that ever he did before; solacing himself with\nmusickale instrumentes and songs, most in sight among his trustie\nfriendes. When that day was paste in all prosperitie and myrth, his\nenemyes being confused, turned all into an allegorical understanding to\nmake the prophecie good, and sayde, 'He is no longer king, for the pope\nreigneth, and not he.' [King John was labouring under a sentence of\nexcommunication at the time.]\n\n\"Then was the king by his council perswaded that this false prophet had\ntroubled the realme, perverted the heartes of the people, and raysed the\nCommons against him; for his wordes went over the sea, by the help of his\nprelates, and came to the French king's eare, and gave to him a great\nencouragement to invade the lande. He had not else done it so sodeinely.\nBut he was most fowly deceived, as all they are and shall be that put\ntheir trust in such dark drowsye dreames of hipocrites. The king therefore\ncommended that he should be hanged up, and his sonne also with him, lest\nany more false prophets should arise of that race.\"\n\nHeywood, who was a great stickler for the truth of all sorts of\nprophecies, gives a much more favourable account of this Peter of Pomfret,\nor Pontefract, whose fate he would, in all probability, have shared, if he\nhad had the misfortune to have flourished in the same age. He says, that\nPeter, who was not only a prophet, but a bard, predicted divers of King\nJohn's disasters, which fell out accordingly. On being taxed for a lying\nprophet in having predicted that the king would be deposed before he\nentered into the fifteenth year of his reign, he answered him boldly, that\nall he had said was justifiable and true; for that, having given up his\ncrown to the pope, and paying him an annual tribute, the pope reigned, and\nnot he. Heywood thought this explanation to be perfectly satisfactory, and\nthe prophet's faith for ever established."
+    },
+    {
+      "title": "The Legend of Merlin: A Reputation Inflated by Centuries of Retelling",
+      "concept": "Reputation Mythologizing / Legend Inflation",
+      "category": "psychology",
+      "tags": [
+        "legend",
+        "reputation",
+        "embellishment",
+        "folklore",
+        "storytelling",
+        "neutral"
+      ],
+      "synopsis": "Merlin's fame grew far beyond any verifiable origin, accumulating fantastical embellishments (a devil father, moving Stonehenge, an enchanted cave) as the tale passed through generations and across nations.",
+      "signals": [
+        "a figure's reputation keeps growing long after any original factual basis can be checked",
+        "successive retellings add ever more dramatic, unverifiable detail",
+        "the legend spreads across regions/cultures far from its origin",
+        "physical landmarks get retroactively attributed to the legendary figure's power"
+      ],
+      "psychology": "Cultural embellishment: each retelling of a striking story tends to add color rather than subtract it, so reputations detach from verifiable fact and grow purely through repetition and cultural retransmission.",
+      "keywords": {
+        "chart": [],
+        "news_sentiment": [
+          "guru legend grows",
+          "reputation myth-building",
+          "unverifiable market lore",
+          "trader legend embellished over time"
+        ]
+      },
+      "content": "But to return to Merlin. Of him even to this day it may be said, in the\nwords which Burns has applied to another notorious personage,\n\n\"Great was his power and great his fame;\nFar kenned and noted is his name.\"\n\nHis reputation is by no means confined to the land of his birth, but\nextends through most of the nations of Europe. A very curious volume of\nhis _Life, Prophecies, and Miracles_, written, it is supposed, by Robert\nde Bosron, was printed at Paris in 1498, which states, that the devil\nhimself was his father, and that he spoke the instant he was born, and\nassured his mother, a very virtuous young woman, that she should not die\nin childbed with him, as her ill-natured neighbours had predicted. The\njudge of the district, hearing of so marvellous an occurrence, summoned\nboth mother and child to appear before him; and they went accordingly the\nsame day. To put the wisdom of the young prophet most effectually to the\ntest, the judge asked him if he knew his own father? To which the infant\nMerlin replied, in a clear, sonorous voice, \"Yes, my father is the Devil;\nand I have his power, and know all things, past, present, and to come.\"\nHis worship clapped his hands in astonishment, and took the prudent\nresolution of not molesting so awful a child or its mother either.\n\nEarly tradition attributes the building of Stonehenge to the power of\nMerlin. It was believed that those mighty stones were whirled through the\nair, at his command, from Ireland to Salisbury Plain; and that he arranged\nthem in the form in which they now stand, to commemorate for ever the\nunhappy fate of three hundred British chiefs, who were massacred on that\nspot by the Saxons.\n\nAt Abergwylly, near Carmarthen, is still shewn the cave of the prophet and\nthe scene of his incantations. How beautiful is the description of it\ngiven by Spenser in his _Faerie Queene_! The lines need no apology for\ntheir repetition here, and any sketch of the great prophet of Britain\nwould be incomplete without them:\n\n\"There the wise Merlin, whilom wont (they say,)\nTo make his wonne low underneath the ground,\nIn a deep delve far from the view of day,\nThat of no living wight he mote be found,\nWhenso he counselled with his sprites encompassed round.\n\nAnd if thou ever happen that same way\nTo travel, go to see that dreadful place;\nIt is a hideous, hollow cave, they say,\nUnder a rock that lies, a little space\nFrom the swift Barry, tumbling down apace\nAmongst the woody hills of Dynevoure;\nBut dare thou not, I charge, in any case,\nTo enter into that same baleful bower,\nFor fear the cruel fiendes should thee unwares devour!\n\nBut, standing high aloft, low lay thine eare,\nAnd there such ghastly noise of iron chaines\nAnd brazen caudrons thou shalt rombling heare,\nWhich thousand sprites with long-enduring paines\nDoe tosse, that it will stun thy feeble braines;\nAnd often times great groans and grievous stownds,\nWhen too huge toile and labour them constraines;\nAnd often times loud strokes and ringing sounds\nFrom under that deep rock most horribly rebounds.\n\nThe cause, they say, is this. A little while\nBefore that Merlin died, he did intend\nA brazen wall in compass, to compile\nAbout Cayr Merdin, and did it commend\nUnto these sprites to bring to perfect end;\nDuring which work the Lady of the Lake,\nWhom long he loved, for him in haste did send,\nWho thereby forced his workmen to forsake,\nThem bound till his return their labour not to slake.\n\nIn the mean time, through that false ladie's traine,\nHe was surprised, and buried under biere,\nNe ever to his work returned again;\nNatheless these fiendes may not their work forbeare,\nSo greatly his commandement they fear,\nBut there doe toile and travaile day and night,\nUntil that brazen wall they up doe reare.\"[56]\n\n[56] _Faerie Queene_, b. 3, c. 3, s. 6-13."
+    },
+    {
+      "title": "Robert Nixon and the One Prediction Everyone Remembered",
+      "concept": "Survivorship Bias in a Forecaster's Reputation",
+      "category": "behavioral-bias",
+      "tags": [
+        "survivorship-bias",
+        "selective-memory",
+        "track-record",
+        "hindsight",
+        "forecaster",
+        "neutral"
+      ],
+      "synopsis": "A supposedly simple-minded ploughman's entire prophetic reputation rests on one vivid, real-time exclamation that happened to coincide with a battle's outcome, while the many other utterances that made no impression were simply forgotten.",
+      "signals": [
+        "a forecaster is dismissed as unremarkable ('irretrievably insane') except for one dramatic, timely-sounding utterance",
+        "a single coincidental hit becomes the entire basis of a lasting reputation",
+        "the passage explicitly notes other predictions 'are believed to have been lost' — i.e., unremembered misses",
+        "the confirming event arrives immediately after the utterance, making the coincidence feel like proof of skill"
+      ],
+      "psychology": "Survivorship bias / selective memory: crowds retain and retell the one striking correct-seeming call while the far larger number of ignored or failed utterances vanish from memory, manufacturing an illusion of consistent predictive skill from a single coincidence.",
+      "keywords": {
+        "chart": [],
+        "news_sentiment": [
+          "guru's lucky call remembered",
+          "forecaster track record survivorship bias",
+          "one correct prediction cited repeatedly",
+          "cherry-picked call",
+          "market prophet reputation"
+        ]
+      },
+      "content": "Amongst other English prophets, a belief in whose power has not been\nentirely effaced by the light of advancing knowledge, is Robert Nixon, the\nCheshire idiot, a contemporary of Mother Shipton. The popular accounts of\nthis man say, that he was born of poor parents, not far from Vale Royal,\non the edge of the forest of Delamere. He was brought up to the plough,\nbut was so ignorant and stupid, that nothing could be made of him. Every\nbody thought him irretrievably insane, and paid no attention to the\nstrange, unconnected discourses which he held. Many of his prophecies are\nbelieved to have been lost in this manner. But they were not always\ndestined to be wasted upon dull and inattentive ears. An incident occurred\nwhich brought him into notice, and established his fame as a prophet of\nthe first calibre. He was ploughing in a field when he suddenly stopped\nfrom his labour, and with a wild look and strange gesture, exclaimed,\n\"_Now, Dick! now, Harry! O, ill done, Dick! O, well done, Harry! Harry has\ngained the day!_\" His fellow-labourers in the field did not know what to\nmake of this rhapsody; but the next day cleared up the mystery. News was\nbrought by a messenger, in hot haste, that at the very instant when Nixon\nhad thus ejaculated, Richard III. had been slain at the battle of\nBosworth, and Henry VII. proclaimed king of England."
+    }
+  ]
+}

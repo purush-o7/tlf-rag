@@ -1,0 +1,194 @@
+{
+  "book": "mackay-1841-extraordinary-popular-delusions",
+  "chapter": "05_money-mania-the-mississippi-scheme",
+  "passage": 8,
+  "units": [
+    {
+      "title": "Mob Rage and Mistaken-Identity Violence Toward the Bubble's Architect",
+      "concept": "Scapegoat Mob Violence",
+      "category": "psychology",
+      "tags": [
+        "bearish",
+        "capitulation",
+        "fear",
+        "mob-behavior",
+        "scapegoating",
+        "crowd-panic",
+        "historical"
+      ],
+      "synopsis": "As the Mississippi scheme collapsed, public hatred for John Law became so intense that he had to travel incognito or under armed escort, and a mere false cry of his name triggered a mob to attack an innocent bystander.",
+      "signals": [
+        "Public figure associated with a bubble requires disguise or protection from crowds",
+        "A rumor or false accusation alone is enough to trigger mob violence",
+        "Bystanders become collateral targets once collective rage has no legitimate outlet",
+        "Authorities (e.g. clergy, institutions) intervene to defuse mob action"
+      ],
+      "psychology": "Collective anger from ruined speculators seeks any available target; rational scrutiny of the actual charge is abandoned, and a mere name or rumor is sufficient to unleash violence — a hallmark of late-stage bubble capitulation and blame-seeking.",
+      "keywords": {
+        "chart": [
+          "capitulation spike",
+          "panic selloff",
+          "blow-off top reversal"
+        ],
+        "news_sentiment": [
+          "mob violence",
+          "public backlash",
+          "scapegoat",
+          "investor rage",
+          "collapse anecdote"
+        ]
+      },
+      "content": "While this excitement lasted, Law took good care not to expose himself\nunguarded in the streets. Shut up in the apartments of the regent, he was\nsecure from all attack; and whenever he ventured abroad, it was either\n_incognito_, or in one of the royal carriages, with a powerful escort. An\namusing anecdote is recorded of the detestation in which he was held by\nthe people, and the ill-treatment he would have met had he fallen into\ntheir hands. A gentleman of the name of Boursel was passing in his\ncarriage down the Rue St. Antoine, when his farther progress was stayed by\na hackney-coach that had blocked up the road. M. Boursel's servant called\nimpatiently to the hackney-coachman to get out of the way, and, on his\nrefusal, struck him a blow on the face. A crowd was soon drawn together by\nthe disturbance, and M. Boursel got out of the carriage to restore order.\nThe hackney-coachman, imagining that he had now another assailant,\nbethought him of an expedient to rid himself of both, and called out as\nloudly as he was able, \"Help! help! murder! murder! Here are Law and his\nservant going to kill me! Help! help!\" At this cry the people came out of\ntheir shops, armed with sticks and other weapons, while the mob gathered\nstones to inflict summary vengeance upon the supposed financier. Happily\nfor M. Boursel and his servant, the door of the church of the Jesuits\nstood wide open, and, seeing the fearful odds against them, they rushed\ntowards it with all speed. They reached the altar, pursued by the people,\nand would have been ill-treated even there, if, finding the door open\nleading to the sacristy, they had not sprang through, and closed it after\nthem. The mob were then persuaded to leave the church by the alarmed and\nindignant priests, and finding M. Boursel's carriage still in the streets,\nthey vented their ill-will against it, and did it considerable damage."
+    },
+    {
+      "title": "Government Edicts Forcibly Devalue Notes to Break the Bubble",
+      "concept": "Forced Devaluation / Engineered Distribution",
+      "category": "price-action",
+      "tags": [
+        "bearish",
+        "distribution",
+        "devaluation",
+        "forced-conversion",
+        "capitulation",
+        "policy-intervention",
+        "historical"
+      ],
+      "synopsis": "Authorities used a sequence of escalating edicts — first restricting how notes could be used, then stripping them of value entirely, then stripping the company of its privileges — to force conversion into low-yield municipal debt, delivering the final blow to Law's system.",
+      "signals": [
+        "Regulators or issuers restrict the usability of an instrument in stages rather than all at once",
+        "Low-interest 'safe' conversion offers are unpopular while holders still hope for a rebound",
+        "A company is stripped of special privileges/monopolies it depended on",
+        "Terminal decline follows removal of an asset's legal utility, not just market sentiment"
+      ],
+      "psychology": "Holders cling to falling paper hoping for a reversal, refusing to convert into a lower-yield but safer instrument until forced by policy — a form of hope/anchoring that delays capitulation until authorities remove the choice entirely.",
+      "keywords": {
+        "chart": [
+          "forced liquidation",
+          "gap down",
+          "trend termination",
+          "distribution phase"
+        ],
+        "news_sentiment": [
+          "currency devaluation",
+          "regulatory edict",
+          "asset seizure of privileges",
+          "forced conversion",
+          "monopoly revoked"
+        ]
+      },
+      "content": "The twenty-five millions secured on the municipal revenues of the city of\nParis, bearing so low an interest as two and a half per cent, were not\nvery popular among the large holders of Mississippi stock. The conversion\nof the securities was, therefore, a work of considerable difficulty; for\nmany preferred to retain the falling paper of Law's Company, in the hope\nthat a favourable turn might take place. On the 15th of August, with a\nview to hasten the conversion, an edict was passed, declaring that all\nnotes for sums between one thousand and ten thousand livres, should not\npass current, except for the purchase of annuities and bank accounts, or\nfor the payment of instalments still due on the shares of the company.\n\nIn October following another edict was passed, depriving these notes of\nall value whatever after the month of November next ensuing. The\nmanagement of the mint, the farming of the revenue, and all the other\nadvantages and privileges of the India, or Mississippi Company, were taken\nfrom them, and they were reduced to a mere private company. This was the\ndeath-blow to the whole system, which had now got into the hands of its\nenemies. Law had lost all influence in the Council of Finance, and the\ncompany, being despoiled of its immunities, could no longer hold out the\nshadow of a prospect of being able to fulfil its engagements. All those\nsuspected of illegal profits at the time the public delusion was at its\nheight, were sought out and amerced in heavy fines. It was previously\nordered that a list of the original proprietors should be made out, and\nthat such persons as still retained their shares should place them in\ndeposit with the company, and that those who had neglected to complete the\nshares for which they had put down their names, should now purchase them\nof the company, at the rate of 13,500 livres for each share of 500 livres."
+    },
+    {
+      "title": "Panic Capital Flight and Border Confiscation as the Bubble Bursts",
+      "concept": "Capital Flight Panic",
+      "category": "risk",
+      "tags": [
+        "bearish",
+        "capitulation",
+        "fear",
+        "capital-controls",
+        "confiscation",
+        "panic",
+        "historical"
+      ],
+      "synopsis": "Facing a punitive forced repurchase price on stock trading at a discount, shareholders tried to flee France with their portable wealth, prompting border authorities to detain travelers, search for valuables, and impose death sentences on those who escaped.",
+      "signals": [
+        "Holders face a punitive forced repurchase/settlement price far above current market value",
+        "Wealth attempts to exit the jurisdiction ahead of further losses or penalties",
+        "Authorities respond with border/travel controls to trap capital domestically",
+        "Escalating penalties (up to capital punishment) signal terminal desperation in the unwind"
+      ],
+      "psychology": "Once official coercion (an above-market forced buy-in) removes any hope of a fair exit, panic shifts from selling the asset to physically fleeing with remaining wealth — the final stage of capitulation, met by the state's own panic response of capital controls.",
+      "keywords": {
+        "chart": [
+          "panic capitulation",
+          "liquidity crisis",
+          "forced settlement"
+        ],
+        "news_sentiment": [
+          "capital flight",
+          "capital controls",
+          "asset seizure",
+          "border crackdown",
+          "wealth confiscation"
+        ]
+      },
+      "content": "Rather than submit to pay this enormous sum for stock which was actually\nat a discount, the shareholders packed up all their portable effects, and\nendeavoured to find a refuge in foreign countries. Orders were immediately\nissued to the authorities at the ports and frontiers, to apprehend all\ntravellers who sought to leave the kingdom, and keep them in custody,\nuntil it was ascertained whether they had any plate or jewellery with\nthem, or were concerned in the late stock-jobbing. Against such few as\nescaped, the punishment of death was recorded, while the most arbitrary\nproceedings were instituted against those who remained."
+    },
+    {
+      "title": "The Architect's Own Overcommitment: Law Never Hedged His Belief in the Scheme",
+      "concept": "Believing Your Own Narrative (Overconfidence / Lack of Hedging)",
+      "category": "behavioral-bias",
+      "tags": [
+        "bullish-bias",
+        "overconfidence",
+        "sunk-cost",
+        "no-hedge",
+        "insider-behavior",
+        "historical"
+      ],
+      "synopsis": "Unlike the 'dishonest jobbers' who hoarded plate and jewels or smuggled money abroad, Law invested all his gains in illiquid French land and refused offered money when exiled, proof he genuinely believed in his own system to the point of ruin.",
+      "signals": [
+        "An insider or scheme's creator holds their own paper/asset rather than diversifying or hedging",
+        "Wealth is placed in illiquid, jurisdiction-bound assets instead of portable/foreign stores of value",
+        "The individual publicly reaffirms good intent even after the scheme has visibly failed",
+        "Contrast with peers who quietly de-risked or fled with liquid wealth"
+      ],
+      "psychology": "Deep personal identification with a scheme's success can override self-preservation instincts that even less-invested insiders act on; Law's unwillingness to hoard foreign wealth or accept money reflects genuine conviction rather than calculated fraud, but it is still an unhedged, all-in bias that left him a beggar.",
+      "keywords": {
+        "chart": [
+          "insider concentration",
+          "no diversification",
+          "all-in position"
+        ],
+        "news_sentiment": [
+          "insider held onto stock",
+          "founder confidence",
+          "eating own cooking",
+          "conviction versus fraud",
+          "overexposure"
+        ]
+      },
+      "content": "Law himself, in a moment of despair, determined to leave a country where\nhis life was no longer secure. He at first only demanded permission to\nretire from Paris to one of his country-seats--a permission which the\nregent cheerfully granted. The latter was much affected at the unhappy\nturn affairs had taken, but his faith continued unmoved in the truth and\nefficacy of Law's financial system. His eyes were opened to his own\nerrors; and during the few remaining years of his life he constantly\nlonged for an opportunity of again establishing the system upon a securer\nbasis. At Law's last interview with the prince, he is reported to have\nsaid,--\"I confess that I have committed many faults. I committed them\nbecause I am a man, and all men are liable to error; but I declare to you\nmost solemnly that none of them proceeded from wicked or dishonest\nmotives, and that nothing of the kind will be found in the whole course of\nmy conduct.\"\n\n[Illustration: LAW IN A CAR DRAWN BY COCKS.[14]]\n\n[14] Law in a car drawn by cocks; from _Het groote Tofereel der\nDwaasheid_.\n\nTwo or three days after his departure the regent sent him a very kind\nletter, permitting him to leave the kingdom whenever he pleased, and\nstating that he had ordered his passports to be made ready. He at the same\ntime offered him any sum of money he might require. Law respectfully\ndeclined the money, and set out for Brussels in a post-chaise belonging to\nMadame de Prie, the mistress of the Duke of Bourbon, escorted by six\nhorse-guards. From thence he proceeded to Venice, where he remained for\nsome months, the object of the greatest curiosity to the people, who\nbelieved him to be the possessor of enormous wealth. No opinion, however,\ncould be more erroneous. With more generosity than could have been\nexpected from a man who during the greatest part of his life had been a\nprofessed gambler, he had refused to enrich himself at the expense of a\nruined nation. During the height of the popular frenzy for Mississippi\nstock, he had never doubted of the final success of his projects in making\nFrance the richest and most powerful nation of Europe. He invested all his\ngains in the purchase of landed property in France--a sure proof of his\nown belief in the stability of his schemes. He had hoarded no plate or\njewellery, and sent no money, like the dishonest jobbers, to foreign\ncountries. His all, with the exception of one diamond, worth about five or\nsix thousand pounds sterling, was invested in the French soil; and when he\nleft that country, he left it almost a beggar. This fact alone ought to\nrescue his memory from the charge of knavery, so often and so unjustly\nbrought against him."
+    },
+    {
+      "title": "Post-Collapse Reckoning: Confiscation, Auditing the Damage, and Punishing Scapegoats",
+      "concept": "Post-Bubble Scapegoating and Official Reckoning",
+      "category": "psychology",
+      "tags": [
+        "bearish",
+        "post-mortem",
+        "scapegoating",
+        "audit",
+        "punishment",
+        "public-anger",
+        "historical"
+      ],
+      "synopsis": "After the collapse, Law's estate was confiscated despite legal guarantees, the public raged that he escaped hanging, officials tallied the true scale of over-issued notes and national debt, tribunals punished financial officials, and even after death the disgraced minister D'Argenson's funeral was mobbed.",
+      "signals": [
+        "Legal protections (edicts, guarantees) are overridden once public and political sentiment turns",
+        "Post-collapse audits reveal issuance/debt far exceeding what was officially authorized",
+        "Special tribunals are formed specifically to prosecute bubble-era officials and profiteers",
+        "Public anger persists and targets individuals even after the scheme's formal machinery is dismantled",
+        "Hatred outlives the responsible party, extending to their family or legacy"
+      ],
+      "psychology": "After collective mania collapses, the crowd and the state both need identifiable individuals to blame; audits and tribunals convert diffuse systemic failure into targeted punishment, while unresolved public rage persists even where the architect himself escaped and continues well past any rational endpoint (e.g., attacking a funeral procession).",
+      "keywords": {
+        "chart": [
+          "post-crash audit",
+          "aftermath drawdown",
+          "legacy overhang"
+        ],
+        "news_sentiment": [
+          "asset confiscation",
+          "regulatory tribunal",
+          "public outrage over escape",
+          "debt scale revealed",
+          "official scapegoated",
+          "reputational ruin"
+        ]
+      },
+      "content": "As soon as his departure was known, all his estates and his valuable\nlibrary were confiscated. Among the rest, an annuity of 200,000 livres\n(8000l. sterling) on the lives of his wife and children, which had been\npurchased for five millions of livres, was forfeited, notwithstanding that\na special edict, drawn up for the purpose in the days of his prosperity,\nhad expressly declared that it should never be confiscated for any cause\nwhatever. Great discontent existed among the people that Law had been\nsuffered to escape. The mob and the parliament would have been pleased to\nhave seen him hanged. The few who had not suffered by the commercial\nrevolution rejoiced that the _quack_ had left the country; but all those\n(and they were by far the most numerous class) whose fortunes were\nimplicated regretted that his intimate knowledge of the distress of the\ncountry, and of the causes that had led to it, had not been rendered more\navailable in discovering a remedy.\n\nAt a meeting of the Council of Finance and the General Council of the\nRegency, documents were laid upon the table, from which it appeared that\nthe amount of notes in circulation was 2700 millions. The regent was\ncalled upon to explain how it happened that there was a discrepancy\nbetween the dates at which these issues were made and those of the edicts\nby which they were authorised. He might have safely taken the whole blame\nupon himself, but he preferred that an absent man should bear a share of\nit; and he therefore stated that Law, upon his own authority, had issued\n1200 millions of notes at different times, and that he (the regent),\nseeing that the thing had been irrevocably done, had screened Law by\nantedating the decrees of the council which authorised the augmentation.\nIt would have been more to his credit if he had told the whole truth while\nhe was about it, and acknowledged that it was mainly through his\nextravagance and impatience that Law had been induced to overstep the\nbounds of safe speculation. It was also ascertained that the national\ndebt, on the 1st of January 1721, amounted to upwards of 3100 millions of\nlivres, or more than 124,000,000l. sterling, the interest upon which was\n3,196,000l. A commission, or _visa_, was forthwith appointed to examine\ninto all the securities of the state creditors, who were to be divided\ninto five classes; the first four comprising those who had purchased their\nsecurities with real effects, and, the latter comprising those who could\ngive no proofs that the transactions they had entered into were real and\n_bonâ fide_. The securities of the latter were ordered to be destroyed,\nwhile those of the first four classes were subjected to a most rigid and\njealous scrutiny. The result of the labours of the _visa_, was a report,\nin which they counselled the reduction of the interest upon these\nsecurities to fifty-six millions of livres. They justified, this, advice\nby a statement of the various acts of peculation and extortion which they\nhad discovered; and an edict to that effect was accordingly published and\nduly registered by the parliaments of the kingdom.\n\n[Illustration: D'ARGENSON.]\n\nAnother tribunal was afterwards established, under the title of the\n_Chambre de l'Arsenal_, which took cognisance of all the malversations\ncommitted in the financial departments of the government, during the late\nunhappy period. A Master of Requests, named Falhonet, together with the\nAbbé Clement, and two clerks in their employ, had been concerned in divers\nacts of peculation to the amount of upwards of a million of livres. The\nfirst two were sentenced to be beheaded, and the latter to be hanged; but\ntheir punishment was afterwards commuted into imprisonment for life in the\nBastille. Numerous other acts of dishonesty were discovered, and punished,\nby fine and imprisonment.\n\nD'Argenson shared with Law and the regent the unpopularity which had\nalighted upon all those concerned in the Mississippi madness. He was\ndismissed from his post of Chancellor to make room for D'Aguesseau; but he\nretained the title of Keeper of the Seals, and was allowed to attend the\ncouncils whenever he pleased. He thought it better, however, to withdraw\nfrom Paris, and live for a time a life of seclusion at his country-seat.\nBut he was not formed for retirement; and becoming moody and discontented,\nhe aggravated a disease under which he had long laboured, and died in less\nthan a twelve-month. The populace of Paris so detested him, that they\ncarried their hatred even to his grave. As his funeral procession passed\nto the church of St. Nicholas du Chardonneret, the burying-place of his\nfamily, it was beset by a riotous mob, and his two sons, who were\nfollowing as chief mourners, were obliged to drive as fast as they were\nable down a by-street to escape personal violence."
+    }
+  ]
+}

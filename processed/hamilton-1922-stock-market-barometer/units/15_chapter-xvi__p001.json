@@ -1,0 +1,138 @@
+{
+  "book": "hamilton-1922-stock-market-barometer",
+  "chapter": "15_chapter-xvi",
+  "passage": 1,
+  "units": [
+    {
+      "title": "Wall Street Discounts Anticipated Rate Increases",
+      "concept": "Discounting Mechanism",
+      "category": "price-action",
+      "tags": [
+        "bullish",
+        "discounting",
+        "anticipation",
+        "railroads",
+        "news",
+        "medium-term"
+      ],
+      "synopsis": "Markets price in known future developments long before they formally occur; Wall Street discounted an anticipated railroad rate increase nearly six months before it was actually granted.",
+      "signals": [
+        "price/sentiment moves ahead of a widely foreseeable but not-yet-enacted favorable event",
+        "a clear gap in time between the market's move and the event's formal confirmation",
+        "market participants act on 'must necessarily happen' logic rather than waiting for the announcement"
+      ],
+      "psychology": "Traders act on the expectation of a benefit as soon as it becomes clearly foreseeable, so the market's move anticipates the event rather than reacting to it after the fact.",
+      "keywords": {
+        "chart": [
+          "railroad stocks 1920",
+          "anticipatory rally",
+          "pre-announcement price discount"
+        ],
+        "news_sentiment": [
+          "Esch-Cummins act",
+          "Interstate Commerce Commission rate ruling",
+          "federal control railroads end 1920",
+          "6 percent net return rate making"
+        ]
+      },
+      "content": "Federal control actually ended on February 28, 1920, two days after the signing of the Esch-Cummins act, which, however, extended federal compensation for another six months, created the Labor Board and gave the Interstate Commerce Commission the 6 per cent net return as a rule of rate-making. Rates were not advanced until the following August, but Wall Street knew that they must necessarily be advanced, and, as usual, discounted that advantage as far ahead as it could see it — in this case nearly six months."
+    },
+    {
+      "title": "Post-War Industrial Bull Market: A Difference in Kind, Not Degree",
+      "concept": "Difference in Kind vs Degree",
+      "category": "general",
+      "tags": [
+        "bullish",
+        "industrials",
+        "post-war",
+        "historical-precedent",
+        "unconfirmed-move",
+        "long-term"
+      ],
+      "synopsis": "Hamilton distinguishes changes of degree from changes of kind when comparing post-war conditions across different wars; industrial stocks built a bull market entirely on their own for the first time, marking a genuine structural difference rather than just a bigger version of past cycles.",
+      "signals": [
+        "a sector or average advances independently without the usual corroboration from related groups",
+        "compare current conditions against prior historical cycles to test whether the difference is structural (kind) or just magnitude (degree)"
+      ],
+      "psychology": "Caution against assuming history repeats identically; failing to recognize a genuine structural break causes confusion when the usual cross-confirmation from other indices is absent.",
+      "keywords": {
+        "chart": [
+          "industrial average standalone advance 1919 1920",
+          "unconfirmed industrial rally"
+        ],
+        "news_sentiment": [
+          "post WWI industrial production",
+          "war economy structural change",
+          "industrial stocks bull market without rail confirmation"
+        ]
+      },
+      "content": "In considering the effect of the war upon business and production it is well to assure ourselves as to what extent the conditions it created are different, in kind or only in degree, from those following other wars. This was a difference in kind. Without help from other quarters the industrial stocks made a bull market off their own bat — a thing they had never done before. Stress is laid upon this fundamental difference here, and the causes which created it, because unless it is thoroughly explained and grasped it is inevitable that teachers and students of the future, to whom these discussions are intended to appeal quite as much as to the readers of the present, will become confused and discouraged, in the face of what might well be considered irreconcilable difficulties and discrepancies. Still another instance will be furnished of a like searching test."
+    },
+    {
+      "title": "Avoiding Dogmatism: Keep the Barometer in Proportion",
+      "concept": null,
+      "category": "psychology",
+      "tags": [
+        "neutral",
+        "discipline",
+        "overconfidence",
+        "theory-bias",
+        "confirmation-bias",
+        "general"
+      ],
+      "synopsis": "Hamilton warns against becoming dogmatically attached to a market theory, using the silver-dollar-at-arm's-length analogy and the Spencer-Huxley anecdote to show how standing too close to a theory distorts judgment and can make the theory seem more important than the facts it is meant to explain.",
+      "signals": [
+        "treating an indicator or theory as more important than the market reality it describes",
+        "refusing to update a view despite contradicting facts",
+        "founder-of-a-school attachment to a single explanatory framework"
+      ],
+      "psychology": "A caution about theory-attachment and confirmation bias — the tendency to over-invest emotionally in a framework until an 'ugly little fact' is dismissed rather than accepted, distorting objective judgment.",
+      "keywords": {
+        "chart": [
+          "overfitting an indicator",
+          "theory bias in technical analysis"
+        ],
+        "news_sentiment": [
+          "overreliance on market theory",
+          "confirmation bias trading",
+          "dogmatic technical analysis"
+        ]
+      },
+      "content": "There is no need for us to fall in love with our theory or to regard it in the false perspective of the enthusiast for any fad. If you hold a silver dollar at arm's length you can see it in its correct relation to surrounding objects. If you bring it too close to the eye its relation to those objects will become distorted and exaggerated, and you can hold it so close that you can see nothing else. Heaven forbid that I should attempt to found a school of economists prepared to die for the thesis that the world wabbles along on a theory of averages. There is no cry here for disciples. We can forgive a great deal to the founder of a school, but we can seldom forgive the school. Let us, therefore, hold the stock market barometer at such a readable distance from the eye that we shall not consider the barometer more important than the weather it predicts. We have sound theory to go upon, or this and the preceding chapters have been written in vain. Don't let us overwork it, as so many statisticians do. Scientists, even the greatest, are inclined to worship their hypotheses, with humiliating results. Herbert Spencer, the great synthetic philosopher, once said to the late Professor Huxley: \"You may hardly believe it, but I, myself, wrote the beginning and at least the framework of a tragedy.\" \"I can quite believe it,\" said Huxley. \"I know the plot. It was how a perfectly beautiful theory was murdered by an ugly little fact.\""
+    },
+    {
+      "title": "The Need for Two Averages Correcting and Confirming Each Other",
+      "concept": "Dow Theory Confirmation Principle",
+      "category": "trend-framework",
+      "tags": [
+        "confirmation",
+        "rail-average",
+        "industrial-average",
+        "dual-average",
+        "historical",
+        "long-term"
+      ],
+      "synopsis": "Reviewing the scanty data Dow originally had to work with, Hamilton stresses how vital it is to have two independent averages that correct and confirm each other, since the earliest averages lacked enough active representative stocks to do this reliably.",
+      "signals": [
+        "check whether the rail/transportation average and the industrial average confirm the same trend direction",
+        "be skeptical of a move in one average that is unconfirmed by the other",
+        "watch for periods with too few consistently active stocks to make an average reliable"
+      ],
+      "psychology": "Confirmation across two independent averages guards against acting on a false or premature signal from a single index, since crowd behavior concentrated in one group of stocks may not represent the broader market.",
+      "keywords": {
+        "chart": [
+          "rail average vs industrial average",
+          "dow theory confirmation",
+          "twenty industrial stocks history",
+          "dual average divergence"
+        ],
+        "news_sentiment": [
+          "Charles Dow theory history",
+          "Dow Jones industrial average early history",
+          "rail average confirming industrial average"
+        ]
+      },
+      "content": "Some disappointment has been expressed that Charles H. Dow said so little that was definite upon his own theory of the market movement, or was able to draw so few of the inferences which were implicit in that theory, to say nothing of the practical and useful truths developed from its application. The wonder is that he got so far with the scanty materials then available. In the latter part of 1902, when Dow died, but six of the twenty industrial stocks now in the average were in the average then, and the number of such stocks used was only twelve. Ten years before, it would have been impossible to find a sufficient number of representative and consistently active industrial stocks to make an average at all. The old averages, and I wish I were able to show examples of the market movement back as far as i860, with at least a single average for fifteen stocks, had not the advantage of their present double form. We see how vitally important it is to have two averages correcting and confirming each other. But when McKinley was re-elected it was necessary to include Western Union even in the railroad averages, for lack of a consistent degree of activity in a sufficient number of stocks. We need not belittle the pioneers, or overpraise them. They necessarily had to break ground for themselves and improvise their own tools, while we, with all the benefit of their experience, only too often turn out work which is certainly less creative and often less sincere."
+    }
+  ]
+}

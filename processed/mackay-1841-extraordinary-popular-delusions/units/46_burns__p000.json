@@ -1,0 +1,196 @@
+{
+  "book": "mackay-1841-extraordinary-popular-delusions",
+  "chapter": "46_burns",
+  "passage": 0,
+  "units": [
+    {
+      "title": "Reliquism: Pure Sentiment Degenerating into Superstitious Mania",
+      "concept": null,
+      "category": "psychology",
+      "tags": [
+        "attachment",
+        "sentimentality",
+        "veneration",
+        "escalation",
+        "irrational-value",
+        "crowd-behavior",
+        "affinity-bias",
+        "general"
+      ],
+      "synopsis": "Mackay traces how a natural, sympathetic impulse (treasuring a memento of a loved or admired person) escalates without limit into indiscriminate obsession, where crowds attach extreme value to objects regardless of the moral worth of the person they came from.",
+      "signals": [
+        "an emotionally justified starting point (grief, admiration) that has no natural stopping point",
+        "value assigned to an object rises independent of any intrinsic or fundamental quality",
+        "the same craving applies indiscriminately to 'saints and sinners' alike, i.e. the crowd stops distinguishing the underlying quality of what it is chasing",
+        "a chain of imitation: once one 'relic' (asset/story) is prized, admirers ransack for any comparable token"
+      ],
+      "psychology": "A genuine emotional attachment (love, grief, admiration) is the seed; once detached from its original object, the same impulse generalizes and inflates, driving people to prize an object purely because of its association with fame or notoriety, not because of any quality of their own.",
+      "keywords": {
+        "chart": [
+          "parabolic move from legitimate base",
+          "value detached from fundamentals",
+          "speculative extension of a genuine trend"
+        ],
+        "news_sentiment": [
+          "crowd obsession",
+          "collector mania",
+          "cult following",
+          "narrative-driven demand",
+          "fame-by-association buying"
+        ]
+      },
+      "content": "The love for relics is one which will never be eradicated as long as feeling and affection are denizens of the heart. It is a love which is most easily excited in the best and kindliest natures, and which few are callous enough to scoff at. Who would not treasure the lock of hair that once adorned the brow of the faithful wife now cold in death, or that hung down the neck of a beloved infant now sleeping under the sward? Not one! They are home-relics, whose sacred worth is intelligible to all: spoils rescued from the devouring grave, which to the affectionate are beyond all price. How dear to a forlorn survivor the book over whose pages he has pored with one departed! How much greater its value, if that hand, now cold, had written a thought, an opinion, or a name, upon the leaf! Besides these sweet domestic relics, there are others which no one can condemn: relics sanctified by that admiration of greatness and goodness which is akin to love; such as the copy of Montaigne's _Florio_, with the name of Shakspeare upon the leaf, written by the poet of all time himself; the chair preserved at Antwerp, in which Rubens sat when he painted the immortal Descent from the Cross; or the telescope, preserved in the Museum of Florence, which aided Galileo in his sublime discoveries. Who would not look with veneration upon the undoubted arrow of William Tell--the swords of Wallace or of Hampden--or the Bible whose leaves were turned by some stern old father of the faith?\n\nThus the principle of reliquism is hallowed and enshrined by love. But from this germ of purity how numerous the progeny of errors and superstitions! Men, in their admiration of the great, and of all that appertained to them, have forgotten that goodness is a component part of true greatness, and have made fools of themselves for the jawbone of a saint, the toe-nail of an apostle, the handkerchief a king blew his nose in, or the rope that hanged a criminal. Desiring to rescue some slight token from the graves of their predecessors, they have confounded the famous and the infamous, the renowned and the notorious. Great saints, great sinners; great philosophers, great quacks; great conquerors, great murderers; great ministers, great thieves; each and all have had their admirers, ready to ransack earth, from the equator to either pole, to find a relic of them."
+    },
+    {
+      "title": "The Fabricated Relic Economy: Fraud Supplied to Meet Faith-Driven Demand",
+      "concept": null,
+      "category": "behavioral-bias",
+      "tags": [
+        "fraud",
+        "gullibility",
+        "demand-driven-supply",
+        "counterfeit",
+        "greed",
+        "price-inflation",
+        "faith-over-evidence",
+        "mania"
+      ],
+      "synopsis": "Unlimited devotional demand for relics of the true cross, Christ's tears, saints' nails and thigh-bones created a supply of fabricated goods far exceeding any plausible authentic quantity, sold at extravagant prices with no scrutiny of provenance.",
+      "signals": [
+        "supply of a 'scarce' item mysteriously keeps pace with demand (fragments of the cross 'to be found in almost every church in Europe')",
+        "no one inquires into authenticity or provenance ('by whom and in what manner they were preserved, the pilgrims did not inquire')",
+        "sellers have no other means of subsistence than manufacturing the supply themselves",
+        "price escalates purely on the story attached to the object, not on any verifiable quality ('sold at a diamond's price')",
+        "miraculous/curative claims attach to the object and are accepted on faith alone"
+      ],
+      "psychology": "Once belief in an item's power is established, verification is suspended; the market rewards whoever can produce more of the scarce good, so counterfeit supply expands frictionlessly to meet devotional (speculative) demand, and price is driven by story rather than substance.",
+      "keywords": {
+        "chart": [
+          "unverified float expansion",
+          "supply inflation into rising demand",
+          "price detached from scarce/verifiable supply"
+        ],
+        "news_sentiment": [
+          "counterfeit goods scandal",
+          "unverified provenance",
+          "faith-based buying",
+          "pump on unverifiable claims",
+          "miracle cure claims",
+          "fake scarcity"
+        ]
+      },
+      "content": "The reliquism of modern times dates its origin from the centuries immediately preceding the Crusades. The first pilgrims to the Holy Land brought back to Europe thousands of apocryphal relics, in the purchase of which they had expended all their store. The greatest favourite was the wood of the true cross, which, like the oil of the widow, never diminished. It is generally asserted, in the traditions of the Romish Church, that the Empress Helen, the mother of Constantine the Great, first discovered the veritable \"_true cross_\" in her pilgrimage to Jerusalem. The Emperor Theodosius made a present of the greater part of it to St. Ambrose, Bishop of Milan, by whom it was studded with precious stones, and deposited in the principal church of that city. It was carried away by the Huns, by whom it was burnt, after they had extracted the valuable jewels it contained. Fragments, purporting to have been cut from it, were, in the eleventh and twelfth centuries, to be found in almost every church in Europe, and would, if collected together in one place, have been almost sufficient to have built a cathedral. Happy was the sinner who could get a sight of one of them; happier he who possessed one! To obtain them the greatest dangers were cheerfully braved. They were thought to preserve from all evils, and to cure the most inveterate diseases. Annual pilgrimages were made to the shrines that contained them, and considerable revenues collected from the devotees.\n\nNext in renown were those precious relics, the tears of the Saviour. By whom and in what manner they were preserved, the pilgrims did not inquire. Their genuineness was vouched by the Christians of the Holy Land, and that was sufficient. Tears of the Virgin Mary, and tears of St. Peter, were also to be had, carefully enclosed in little caskets, which the pious might wear in their bosoms. After the tears the next most precious relics were drops of the blood of Jesus and the martyrs, and the milk of the Virgin Mary. Hair and toe-nails were also in great repute, and were sold at extravagant prices. Thousands of pilgrims annually visited Palestine in the eleventh and twelfth centuries, to purchase pretended relics for the home market. The majority of them had no other means of subsistence than the profits thus obtained. Many a nail, cut from the filthy foot of some unscrupulous ecclesiastic, was sold at a diamond's price, within six months after its severance from its parent toe, upon the supposition that it had once belonged to a saint or an apostle. Peter's toes were uncommonly prolific, for there were nails enough in Europe, at the time of the Council of Clermont, to have filled a sack, all of which were devoutly believed to have grown on the sacred feet of that great apostle. Some of them are still shewn in the cathedral of Aix-la-Chapelle. The pious come from a distance of a hundred German miles to feast their eyes upon them.\n\nAt Port Royal, in Paris, is kept with great care a thorn, which the priests of that seminary assert to be one of the identical thorns that bound the holy head of the Son of God. How it came there, and by whom it was preserved, has never been explained. This is the famous thorn, celebrated in the long dissensions of the Jansenists and the Molenists, and which worked the miraculous cure upon Mademoiselle Perrier: by merely kissing it she was cured of a disease of the eyes of long standing.[71]\n\n[71] Voltaire, _Siècle de Louis XIV_.\n\nWhat traveller is unacquainted with the Santa Scala, or Holy Stairs, at Rome? They were brought from Jerusalem along with the true cross, by the Empress Helen, and were taken from the house which, according to popular tradition, was inhabited by Pontius Pilate. They are said to be the steps which Jesus ascended and descended when brought into the presence of the Roman governor. They are held in the greatest veneration at Rome: it is sacrilegious to walk upon them. The knees of the faithful must alone touch them in ascending or descending, and that only after the pilgrims have reverentially kissed them.\n\nEurope still swarms with these religious relics. There is hardly a Roman Catholic church in Spain, Portugal, Italy, France, or Belgium, without one or more of them. Even the poorly endowed churches of the villages boast the possession of miraculous thigh-bones of the innumerable saints of the Romish calendar. Aix-la-Chapelle is proud of the veritable _châsse_, or thigh-bone of Charlemagne, which cures lameness. Halle has a thigh-bone of the Virgin Mary; Spain has seven or eight, all said to be undoubted relics. Brussels at one time preserved, and perhaps does now, the teeth of St. Gudule. The faithful, who suffered from the toothache, had only to pray, look at them, and be cured. Some of these holy bones have been buried in different parts of the Continent. After a certain lapse of time, water is said to ooze from them, which soon forms a spring, and cures all the diseases of the faithful."
+    },
+    {
+      "title": "Masaniello: The Crowd's Overnight Reversal from Rage to Reverence",
+      "concept": "Herd Sentiment Reversal",
+      "category": "behavioral-bias",
+      "tags": [
+        "herd-behavior",
+        "sentiment-reversal",
+        "mob-psychology",
+        "hero-to-villain",
+        "capitulation",
+        "extreme-emotion",
+        "relic-hunting"
+      ],
+      "synopsis": "The same populace that murdered and dragged the body of Masaniello through the streets reversed its verdict within hours, glorifying him with a lavish funeral and turning every object he touched into a prized relic — an extreme, rapid flip of collective sentiment unconnected to any change in the underlying facts, echoed in the smaller precedent of William Longbeard's execution.",
+      "signals": [
+        "a crowd's judgment of a figure swings from violent condemnation to veneration within a single day, with no new information entering",
+        "physical objects associated with the figure suddenly acquire extreme, illogical value once sentiment flips ('the scanty furniture of his poor abode became of more value than the adornments of a palace')",
+        "the reversal is driven purely by 'popular feeling', not by facts about the person's conduct",
+        "the same craving for tokens of a controversial figure recurs 'in all ages, and in all countries', even for outright criminals"
+      ],
+      "psychology": "Mob sentiment is unstable and self-referential: having acted on collective rage, the crowd's mood swings to guilt or renewed admiration, and it seeks to reassert its earlier devotion by inflating the value of anything connected to the person it just destroyed.",
+      "keywords": {
+        "chart": [
+          "V-shaped reversal",
+          "capitulation low followed by euphoric spike",
+          "sentiment whipsaw with no fundamental catalyst"
+        ],
+        "news_sentiment": [
+          "overnight reputation reversal",
+          "mob sentiment flip",
+          "posthumous rehabilitation",
+          "public backlash then public adulation",
+          "collector frenzy after death"
+        ]
+      },
+      "content": "It is curious to remark the avidity manifested in all ages, and in all countries, to obtain possession of some relic of any persons who have been much spoken of, even for their crimes. When William Longbeard, leader of the populace of London in the reign of Richard I., was hanged at Smithfield, the utmost eagerness was shewn to obtain a hair from his head, or a shred from his garments. Women came from Essex, Kent, Suffolk, Sussex, and all the surrounding counties, to collect the mould at the foot of his gallows. A hair of his beard was believed to preserve from evil spirits, and a piece of his clothes from aches and pains.\n\nIn more modern days, a similar avidity was shewn to obtain a relic of the luckless Masaniello, the fisherman of Naples. After he had been raised by mob favour to a height of power more despotic than monarch ever wielded, he was shot by the same populace in the streets, as if he had been a mad dog. His headless trunk was dragged through the mire for several hours, and cast at night-fall into the city ditch. On the morrow the tide of popular feeling turned once more in his favour. His corpse was sought, arrayed in royal robes, and buried magnificently by torch-light in the cathedral, ten thousand armed men, and as many mourners, attending at the ceremony. The fisherman's dress which he had worn was rent into shreds by the crowd, to be preserved as relics; the door of his hut was pulled off its hinges by a mob of women, and eagerly cut up into small pieces, to be made into images, caskets, and other mementos. The scanty furniture of his poor abode became of more value than the adornments of a palace; the ground he had walked upon was considered sacred, and, being collected in small phials, was sold at its weight in gold, and worn in the bosom as an amulet."
+    },
+    {
+      "title": "Brinvilliers: The Halo Effect Overriding the Facts",
+      "concept": "Halo Effect",
+      "category": "behavioral-bias",
+      "tags": [
+        "halo-effect",
+        "narrative-bias",
+        "sympathy",
+        "beauty-bias",
+        "crowd-psychology",
+        "cognitive-dissonance",
+        "bearish-turned-bullish-sentiment"
+      ],
+      "synopsis": "A convicted poisoner, condemned by every fact of her case, was reframed by the crowd as a saint within a single afternoon purely because of her physical grace and beauty at execution — sentiment overriding evidence entirely.",
+      "signals": [
+        "an irrelevant, superficial attribute (appearance, charisma, packaging) triggers a wholesale reassessment of a subject's merit",
+        "sympathy generated in the moment overrides prior, well-established negative facts ('unstained with personal crimes' is explicitly absent here, unlike the Masaniello case)",
+        "the shift from condemnation to admiration happens within hours, with the underlying facts unchanged",
+        "physical remnants associated with the discredited-then-idolized figure are eagerly sought as talismans"
+      ],
+      "psychology": "The halo effect: one salient, favorable trait (beauty, grace) irradiates the crowd's judgment of the whole person, allowing pity and admiration to displace disgust even when the underlying facts (guilt, harm caused) are undisputed.",
+      "keywords": {
+        "chart": [
+          "sentiment repricing unconnected to fundamentals",
+          "rally on optics despite negative catalyst"
+        ],
+        "news_sentiment": [
+          "public sympathy despite guilty verdict",
+          "image rehabilitation via optics",
+          "narrative overriding facts",
+          "crowd forgiveness",
+          "halo effect coverage"
+        ]
+      },
+      "content": "Almost as extraordinary was the frenzy manifested by the populace of Paris on the execution of the atrocious Marchioness de Brinvilliers. There were grounds for the popular wonder in the case of Masaniello, who was unstained with personal crimes. But the career of Madame de Brinvilliers was of a nature to excite no other feelings than disgust and abhorrence. She was convicted of poisoning several persons, and sentenced to be burned in the Place de Grève, and to have her ashes scattered to the winds. On the day of her execution, the populace, struck by her gracefulness and beauty, inveighed against the severity of her sentence. Their pity soon increased to admiration, and, ere evening, she was considered a saint. Her ashes were industriously collected; even the charred wood, which had aided to consume her, was eagerly purchased by the populace. Her ashes were thought to preserve from witchcraft."
+    },
+    {
+      "title": "Modern Crime-Scene Mania: Souvenir-Hunting Around English Murderers",
+      "concept": null,
+      "category": "behavioral-bias",
+      "tags": [
+        "collectibles-mania",
+        "herd-behavior",
+        "notoriety",
+        "crowd-frenzy",
+        "memorabilia",
+        "tourism-mania",
+        "price-per-guinea",
+        "bearish-subject-bullish-demand"
+      ],
+      "synopsis": "Mackay closes with contemporary (19th-century English) examples — hangman's ropes, the Maria Marten murder barn, Greenacre's house — where notoriety itself, detached from any positive quality, generated intense collecting demand and physically destructive crowd behavior.",
+      "signals": [
+        "collectors pay rising per-unit prices (per foot, per guinea) for objects whose only distinguishing feature is proximity to a notorious event",
+        "people travel long distances specifically to acquire a physical token of the event",
+        "crowd demand becomes destructive — physically dismantling the site (barn-door pieces, tiles, furniture, doors) to obtain souvenirs",
+        "authorities must deploy force/police to control the crowd's acquisitive frenzy",
+        "buyers feel 'fortunate' even at high prices, indicating perceived scarcity value rather than objective worth"
+      ],
+      "psychology": "Notoriety alone — independent of any admirable quality — is sufficient to trigger the same acquisitive, herd-driven demand as reverence for the sacred; the crowd's need for a physical token of a widely-discussed event overrides both cost and the destructive means required to obtain it.",
+      "keywords": {
+        "chart": [
+          "demand spike on pure notoriety with no fundamental support",
+          "scarcity-driven price escalation on a commodity of no intrinsic value"
+        ],
+        "news_sentiment": [
+          "true crime tourism",
+          "morbid memorabilia demand",
+          "collector frenzy at notorious sites",
+          "crowd control needed for public frenzy",
+          "notoriety-driven speculation"
+        ]
+      },
+      "content": "In England many persons have a singular love for the relics of thieves and murderers, or other great criminals. The ropes with which they have been hanged are very often bought by collectors at a guinea per foot. Great sums were paid for the rope which hanged Dr. Dodd, and for those more recently which did justice upon Mr. Fauntleroy for forgery, and on Thurtell for the murder of Mr. Weare. The murder of Maria Marten, by Corder, in the year 1828, excited the greatest interest all over the country. People came from Wales and Scotland, and even from Ireland, to visit the barn where the body of the murdered woman was buried. Every one of them was anxious to carry away some memorial of his visit. Pieces of the barn-door, tiles from the roof, and, above all, the clothes of the poor victim, were eagerly sought after. A lock of her hair was sold for two guineas, and the purchaser thought himself fortunate in getting it so cheaply.\n\nSo great was the concourse of people to visit the house in Camberwell Lane, where Greenacre murdered Hannah Brown, in 1837, that it was found necessary to station a strong detachment of police on the spot. The crowd was so eager to obtain a relic of the house of this atrocious criminal, that the police were obliged to employ force to prevent the tables and chairs, and even the doors, from being carried away."
+    }
+  ]
+}

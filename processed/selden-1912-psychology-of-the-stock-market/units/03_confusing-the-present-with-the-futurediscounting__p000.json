@@ -1,0 +1,187 @@
+{
+  "book": "selden-1912-psychology-of-the-stock-market",
+  "chapter": "03_confusing-the-present-with-the-futurediscounting",
+  "passage": 0,
+  "units": [
+    {
+      "title": "Confusing the Present with the Future (Extrapolation Bias)",
+      "concept": "Present-Future Confusion",
+      "category": "behavioral-bias",
+      "tags": [
+        "bullish",
+        "bearish",
+        "extrapolation",
+        "recency-bias",
+        "discounting",
+        "crowd-psychology",
+        "neutral"
+      ],
+      "synopsis": "Traders instinctively assume present conditions (e.g. rising earnings) will keep producing future price gains, when in fact the price has often already moved to reflect known good or bad news; the mind automatically projects the present forward instead of asking 'what next?'.",
+      "signals": [
+        "News or fundamentals described as 'the situation is bullish' rather than 'will become bullish'",
+        "Large reported earnings/dividend increases already publicized before buying",
+        "Trader admits highest prices logically occur at peak bullish news, yet buys on that very news or 'on a reaction'",
+        "Automatic, non-analytical crowd reactions to stimuli (habit-driven rather than reasoned)"
+      ],
+      "psychology": "The human mind automatically assumes present conditions will persist, reacting to stimuli (like an enlarged ganglion) rather than analyzing; this haze increases with the complexity of a subject like stock prices, causing traders to buy already-discounted good news instead of anticipating what comes next.",
+      "keywords": {
+        "chart": [
+          "price already discounted earnings",
+          "rally into known good news",
+          "buy the rumor sell the news setup"
+        ],
+        "news_sentiment": [
+          "earnings beat reaction",
+          "already priced in",
+          "market reaction to expected news",
+          "bullish sentiment confirmation bias"
+        ]
+      },
+      "content": "It is axiomatic that inexperienced traders and investors, and indeed a majority of the more experienced as well, are continually trying to speculate on past events. Suppose, for example, railroad earnings as published are showing constant large increases in net. The novice reasons, \"Increased earnings mean increased amounts applicable to the payment of dividends. Prices should rise. I will buy.\"\n\nNot at all. He should say, \"Prices _have risen_ to the extent represented by these increased earnings, unless this effect has been counterbalanced by other considerations. Now what next?\"\n\nIt is a sort of automatic assumption of the human mind that present conditions will continue, and our whole scheme of life is necessarily based to a great degree on this assumption. When the price of wheat is high farmers increase their acreage because wheat-growing pays better; when it is low they plant less. I remember talking with a potato-raiser who claimed that he had made a good deal of money by simply reversing the above custom. When potatoes were low he had planted liberally; when high he had cut down his acreage—because he reasoned that other farmers would do just the opposite.\n\nThe average man is not blessed—or cursed, however you may look at it—with an analytical mind. We see \"as through a glass darkly.\" Our ideas are always enveloped in a haze and our reasoning powers work in a rut from which we find it painful if not impossible to escape. Many of our emotions and some of our acts are merely automatic responses to external stimuli. Wonderful as is the development of the human brain, it originated as an enlarged ganglion, and its first response is still practically that of the ganglion.\n\nA simple illustration of this is found in the enmity we all feel toward the alarm clock which arouses us in the morning. We have carefully set and wound that alarm and if it failed to go off it would perhaps put us to serious inconvenience; yet we reward the faithful clock with anathemas.\n\nWhen a subway train is delayed nine-tenths of the people waiting on the platforms are anxiously craning their necks to see if it is coming, while many persons on it who are in danger of missing an engagement are holding themselves tense, apparently in the effort to help the train along. As a rule we apply more well-meant, but to a great extent ineffective, energy, physical or nervous, to the accomplishment of an object, than analysis or calculation.\n\nWhen it comes to so complicated a matter as the price of stocks, our haziness increases in proportion to the difficulty of the subject and our ignorance of it. From reading, observation and conversation we imbibe a miscellaneous assortment of ideas from which we conclude that the situation is bullish or bearish. The very form of the expression \"the situation is bullish\"—not \"the situation will soon become bullish\"—shows the extent to which we allow the present to obscure the future in the formation of our judgment.\n\nCatch any trader and pin him down to it and he will readily admit that the logical moment for the highest prices is when the news is most bullish; yet you will find him buying stocks on this news after it comes out—if not at the moment, at any rate \"on a reaction.\""
+    },
+    {
+      "title": "Discounting: What Can and Cannot Be Priced In",
+      "concept": "Discounting",
+      "category": "trend-framework",
+      "tags": [
+        "discounting",
+        "anticipation",
+        "insider-information",
+        "overdiscounted",
+        "unforeseeable-event",
+        "neutral"
+      ],
+      "synopsis": "The market moves ahead of predictable future events ('discounting'), but purely unforeseeable shocks cannot be discounted, and events can even be over-discounted when rumors inflate expectations beyond what actually happens.",
+      "signals": [
+        "Anticipatory price movement ahead of a scheduled or expected event (dividend change, earnings, court ruling)",
+        "Sudden shock events (natural disasters, unforeseeable rulings) with no prior price adjustment",
+        "Rumors inflating expectations (e.g. rumored 6-7% dividend) beyond the actual announced figure, causing a 'sell the news' style decline on a positive but lower-than-rumored result",
+        "Events fully under the control of capitalists/bankers tend to be thoroughly priced in beforehand"
+      ],
+      "psychology": "Markets discount foreseeable events because capital moves ahead of a 'sure thing,' but insiders' knowledge of the future is generally overestimated since crops, public temper, and politics make outcomes genuinely uncertain; overzealous bulls spreading exaggerated rumors can cause the real news to disappoint by comparison.",
+      "keywords": {
+        "chart": [
+          "pre-announcement drift",
+          "rumor-driven rally then reversal",
+          "no discount unforeseeable shock gap"
+        ],
+        "news_sentiment": [
+          "dividend increase rumor",
+          "earnings anticipation",
+          "unexpected court ruling",
+          "insider information overestimated",
+          "disappointing announcement despite good news"
+        ]
+      },
+      "content": "Most coming events cast their shadows before, and it is on this that intelligent speculation must be based. The movement of prices in anticipation of such an event is called \"discounting,\" and this process of discounting is worthy a little careful examination.\n\nThe first point to be borne in mind is that some events cannot be discounted, even by the supposed omniscience of the great banking interests—which is in point of fact, more than half imaginary. The San Francisco earthquake is the standard example of an event which could not be foreseen and therefore could not be discounted; but an event does not have to be purely an \"act of God\" to be undiscountable. There can be no question that our great bankers have been as much in the dark in regard to some recent Supreme Court decisions as the smallest \"piker\" in the customers' room of an odd-lot brokerage house.\n\nIf the effect of an event does not make itself felt before the event takes place, it must come after. In all discussion of discounting we must bear this fact in mind in order that our subject may not run away with us.\n\nOn the other hand an event may sometimes be overdiscounted. If the dividend rate on a stock is to be raised from four to five per cent., earnest bulls, with an eye to their own commitments, may spread rumors of six or seven per cent., so that the actual declaration of five per cent. may be received as disappointing and cause a decline.\n\nGenerally speaking, every event which is under the control of capitalists associated with the property, or any financial condition which is subject to the management of combined banking interests, is likely to be pretty thoroughly discounted before it occurs. There is never any lack of capital to take advantage of a sure thing, even though it may be known in advance to only a few persons.\n\nThe extent to which future business conditions are known to \"insiders\" is, however, usually overestimated. So much depends, especially in America, upon the size of the crops, the temper of the people, and the policies adopted by leading politicians, that the future of business becomes a very complicated problem. No power can drive the American people. Any control over their action has to be exercised by cajolery or by devious and circuitous methods.\n\nMoreover, public opinion is becoming more volatile and changeable year by year, owing to the quicker spread of information and the rapid multiplication of the reading public. One can easily imagine that some of our older financiers must be saying to themselves, \"If I had only had my present capital in 1870, or else had the conditions of 1870 to work on today!\""
+    },
+    {
+      "title": "Buying at the Point of Maximum Bad News",
+      "concept": "Capitulation Bottom / Maximum Pessimism",
+      "category": "psychology",
+      "tags": [
+        "bullish",
+        "capitulation",
+        "bottom",
+        "liquidation",
+        "fear",
+        "reversal",
+        "historical-example"
+      ],
+      "synopsis": "The safest buying point in a decline is often when bad news reaches its most intense and generally-held pessimism, since prices cannot fall further once conditions are already viewed as ruinous — illustrated by the 1907 bank-statement liquidation and Bryan's 1900 nomination.",
+      "signals": [
+        "Market gaps down sharply on a widely-publicized worst-case data point (e.g. steepest reserve decrease in a bank statement)",
+        "Standard/quality issues fail to make new lows afterward despite the bad news",
+        "A political or news event judged 'so bad it can't get worse' triggers a low, followed by a rally as the outcome becomes progressively discounted",
+        "Universal, immediate consensus that an outcome is disastrous ('he can't be elected') marking peak bearishness"
+      ],
+      "psychology": "When conditions become so bad that further deterioration would mean utter ruin, all parties unite to prevent that outcome, making the point of maximum publicized bad news the point of maximum discounting and thus the safest time to buy; the crowd's despair itself signals exhaustion of selling.",
+      "keywords": {
+        "chart": [
+          "capitulation low",
+          "gap down on bad news reversal",
+          "selling climax 1907",
+          "V-bottom after liquidation"
+        ],
+        "news_sentiment": [
+          "worst bank statement decline",
+          "political nomination bearish reaction",
+          "panic selling exhaustion",
+          "bad news fully priced in bottom"
+        ]
+      },
+      "content": "A fair idea of when the discounting process will be completed may usually be formed by studying conditions from every angle. The great question is, when will the buying or selling become most general and urgent? In 1907, for example, the safest and best time to buy the sound dividend-paying stocks was on the Monday following the bank statement which showed the greatest decrease in reserves. The markets opened down several points under pressure of liquidation, and standard issues never sold so low afterward. The simple explanation was that conditions had become so bad that they could not get any worse without utter ruin, which all parties must and did unite to prevent.\n\nLikewise in the Presidential campaign of 1900, the lowest prices were made on Bryan's nomination. Everyone said at once, \"He can't be elected.\" Therefore his nomination was the worst that could happen—the point of time where the political news became most intensely bearish. As the campaign developed his defeat became more and more certain, and prices continued to rise in accordance with the general economic and financial conditions of the period."
+    },
+    {
+      "title": "Uncertainty Itself Is More Bearish Than the Outcome",
+      "concept": "Uncertainty Discount / Resolution Rally",
+      "category": "psychology",
+      "tags": [
+        "uncertainty",
+        "bearish",
+        "resolution",
+        "reversal",
+        "sell-the-news",
+        "historical-example"
+      ],
+      "synopsis": "When a pending decision's uncertainty paralyzes business planning, the uncertainty itself gets discounted as bearish regardless of the eventual ruling; but if a resolved decision only confirms more trouble ahead, the market can still decline afterward until a clearer worst-case is defined.",
+      "signals": [
+        "Pending Supreme Court or major decision leaves business unable to plan (uncertainty priced as bearish regardless of outcome)",
+        "Initial relief rally on the announcement/removal of uncertainty",
+        "Renewed decline afterward if the decision signals further trouble to come (not a genuine resolution)",
+        "Market finds a floor once a specific worst-case scenario is announced and treated as final"
+      ],
+      "psychology": "Uncertainty is harder for market participants to price than a known bad outcome, so its removal alone can trigger a relief rally; but if the resolved event implies further escalation, fear resumes until a definitive worst-case is identified and accepted.",
+      "keynotewords": {},
+      "keywords": {
+        "chart": [
+          "relief rally on ruling",
+          "post-decision decline resumption",
+          "uncertainty removal spike then selloff"
+        ],
+        "news_sentiment": [
+          "Supreme Court decision market reaction",
+          "Northern Securities decision 1904",
+          "Standard Oil American Tobacco antitrust 1911",
+          "government prosecution announcement",
+          "regulatory uncertainty resolved"
+        ]
+      },
+      "content": "It is not the discounting of an event thus known in advance to capitalists, that presents the greatest difficulties, but cases where considerable uncertainty exists, so that even the clearest mind and the most accurate information can result only in a balancing of probabilities, with the scale perhaps inclined to a greater or less degree in one direction or the other.\n\nIn some cases the uncertainty which precedes such an event is more depressing than the worst that can happen afterward. An example is a Supreme Court decision upon a previously undetermined public policy which has kept business men so much in the dark that they feared to go ahead with any important plans. This was the case at the time of the Northern Securities decision in 1904. \"Big business\" could easily enough adjust itself to either result. It was the uncertainty that was bearish. Hence the decision was practically discounted in advance, no matter what it might prove to be.\n\nThis was not true to the same extent of the Standard Oil and American Tobacco decisions of 1911, because those decisions were an earnest of more trouble to come. The decisions were greeted by a temporary spurt of activity, based on the theory that the removal of uncertainty was the important thing; but a sensational decline started soon after and was not checked until the announcement that the Government would prosecute the United States Steel Corporation. This was deemed the worst that could happen for some time to come, and was followed by a considerable advance."
+    },
+    {
+      "title": "Market Price as the Aggregate of Varying Opinions",
+      "concept": "Wisdom/Aggregate of the Crowd",
+      "category": "psychology",
+      "tags": [
+        "aggregate-opinion",
+        "accumulation",
+        "distribution",
+        "position-sizing",
+        "neutral",
+        "crowd-behavior"
+      ],
+      "synopsis": "Prices reflect not the number of buyers or sellers but the weighted dollars behind opposing opinions; individual investors scale their positions up or down with conviction, and it is the diversity of interpretation among traders that keeps the market responsive to new information.",
+      "signals": [
+        "Large capital controlled by a few informed players can outweigh many small traders holding the opposite view",
+        "An individual investor progressively increases position size as conviction in low prices grows, then trims, sells, or 'cleans house' as conviction shifts",
+        "Same piece of news interpreted as bullish by one trader and bearish by another, producing the net average price move",
+        "Near any significant news event, opposing bullish and bearish interpretations both emerge and get reflected in price"
+      ],
+      "psychology": "The market price is a running average of countless individual opinions weighted by capital committed, not by headcount; variation of opinion — rather than consensus — is what makes the market responsive, since almost any news can be construed as either bullish or bearish depending on the interpreter's disposition.",
+      "keywords": {
+        "chart": [
+          "position scaling accumulation distribution",
+          "price as consensus average",
+          "conflicting interpretation of same news"
+        ],
+        "news_sentiment": [
+          "bullish vs bearish interpretation of same headline",
+          "insider capital vs retail sentiment divergence",
+          "index number of investment conditions"
+        ]
+      },
+      "content": "More commonly, when an event is uncertain the market estimates the chances with considerable nicety. Each trader backs his own opinion, strongly if he feels confident, moderately if he still has a few doubts which he cannot down. The result of these opposing views may be stationary prices, or a market fluctuating nervously within a narrow range, or a movement in either direction, greater or smaller in proportion to the more or less emphatic preponderance of the buying or selling.\n\nOf course it must always be remembered that it is the dollars that count, not the number of buyers or sellers. A few great capitalists having advance information which they regard as accurate, may more than counterbalance thousands of small traders who hold an opposite opinion. In fact, this is a condition very frequently seen, as explained in a previous chapter.\n\nEven the operations of an individual investor usually have an effect on prices pretty accurately adjusted to his opinions. When he believes prices are low and everything favors an upward movement, he will strain his resources in order to accumulate as heavy a load of securities as he can carry. After a fair advance, if he sees the development of some factor which _might_ cause a decline—though he doesn't really believe it will—he thinks it wise to lighten his load somewhat and make sure of some of his accumulated profits. Later when he feels that prices are \"high enough,\" he is a liberal seller; and if some danger appears while the level of quoted values continues high, he \"cleans house,\" to be ready for whatever may come. Then if what he considers an unwarranted speculation carries prices still higher, he is very likely to sell a few hundred shares short by way of occupying his capital and his mind.\n\nIt is, however, the variation of opinion among different men that has the largest influence in making the market responsive to changing conditions. A development which causes one trader to lighten his line of stocks may be regarded as harmless or even beneficial by another, so that he maintains his position or perhaps buys more. Out of a world-wide mixture of varying ideas, personalities and information emerges the average level of prices—the true index number of investment conditions.\n\nThe necessary result of the above line of reasoning is that not only probabilities but even rather remote possibilities are reflected in the market. Hardly any event can happen of sufficient importance to attract general attention which some process of reasoning cannot construe as bullish and some other process interpret as bearish. Doubtless even our old friend of the news columns to the effect that \"the necessary activities of a nation of ninety million souls create and maintain a large volume of business,\" may influence some red-blooded optimist to buy 100 Union; but the grouchy pessimist who has eaten too many doughnuts for breakfast will accept the statement as an evidence of the scarcity of real bull news and will likely enough sell 100 Union short on the strength of it."
+    }
+  ]
+}

@@ -1,0 +1,143 @@
+{
+  "book": "lefevre-1923-reminiscences-of-a-stock-operator",
+  "chapter": "05_er-eleven",
+  "passage": 0,
+  "units": [
+    {
+      "title": "Escaping a Corner by Manipulating Trader Psychology",
+      "concept": null,
+      "category": "psychology",
+      "tags": [
+        "bearish",
+        "manipulation",
+        "short-covering",
+        "corner",
+        "sympathy-selling",
+        "commodities",
+        "tape-reading"
+      ],
+      "synopsis": "Trapped short in a cornered corn market, Livermore engineered a fake attack on a related market (oats) to trick other traders into selling corn for him, letting him cover his short position near the prevailing price instead of chasing it up himself.",
+      "signals": [
+        "A dominant operator has cornered a market and controls the visible short interest",
+        "A related/sympathetic market exists that traders associate psychologically with the cornered one",
+        "Rumors of rivalry between large operators that traders will read into unrelated order flow",
+        "Scaled buy orders placed below the market to absorb supply without pushing price up",
+        "A burst of selling in the sympathy market triggers herd selling in the target market"
+      ],
+      "psychology": "Traders act on inference and rumor rather than direct knowledge — seeing coordinated selling in one market, they assumed a rival operator was attacking a related market and rushed to sell ahead of it, creating exactly the supply the trapped short needed.",
+      "keywords": {
+        "chart": [
+          "corner",
+          "short squeeze",
+          "scaled buy orders",
+          "sympathy market breakdown",
+          "sudden volume spike on unrelated selling"
+        ],
+        "news_sentiment": [
+          "market corner",
+          "rival operator rumor",
+          "short interest squeeze",
+          "grain market manipulation",
+          "coordinated selling rumor"
+        ]
+      },
+      "content": "And now I'll get back to October, 1907. I bought a\nyacht and made all preparations to leave New York\nfor a cruise in Southern waters. I am really daffy\nI about fishing and this was the time when I was\ngoing to fish to my heart's content from my own yacht,\ngoing wherever I wished whenever I felt like it. Everything\nwas ready. I had made a killing in stocks, but at the last\nmoment corn held me back.\n\nI must explain that before the money panic which gave\nme my first million I had been trading in grain at Chicago.\n\nI was short ten million bushels of wheat and ten million\nbushels of corn. I had studied the grain markets for a\nlong time and was as bearish on corn and wheat as I had\nbeen on stocks.\n\nWell, they both started down, but while wheat kept on\ndeclining the biggest of all the Chicago operators—I'll\ncall him Stratton—took it into his head to run a corner in\ncorn. After I cleaned up in stocks and was ready to go\nSouth on my yacht I found that wheat showed me a\nhandsome profit, but in corn Stratton had run up the\nprice and I had quite a loss.\n\nI knew there was much more corn in the country than the\nprice indicated. The law of demand and supply worked as\nalways. But the demand came chiefly from Stratton and\n\nthe supply was not coming at all, because there was an\nacute congestion in the movement of corn. I remember\nthat I used to pray for a cold spell that would freeze the\nimpassable roads and enable the farmers to bring their\ncorn into the market. But no such luck.\n\nThere I was, waiting to go on my joyously planned fishing\ntrip and that loss in corn holding me back. I couldn't go\naway with the market as it was. Of course Stratton kept\npretty close tabs on the short interest. He knew he had\nme, and I knew it quite as well as he did. But, as I said, I\nwas hoping I might convince the weather that it ought to\nget busy and help me. Perceiving that neither the\nweather nor any other kindly wonder-worker was paying\nany attention to my needs I studied how I might work out\nof my difficulty by my own efforts.\n\nI closed out my line of wheat at a good profit. But the\nproblem in corn was infinitely more difficult. If I could\nhave covered my ten million bushels at the prevailing\nprices I instantly and gladly would have done so, large\nthough the loss would have been. But, of course, the\nmoment I started to buy in my corn Stratton would be on\nthe job as squeezer in chief, and I no more relished\nrunning up the price on myself by reason of my own\npurchases than cutting my own throat with my own knife.\n\nStrong though corn was, my desire to go fishing was\neven stronger, so it was up to me to find a way out at\nonce. I must conduct a strategic retreat. I must buy back\nthe ten million bushels I was short of and in so doing\nkeep down my loss as much as I possibly could.\n\nIt so happened that Stratton at that time was also running\na deal in oats and had the market pretty well sewed up. I\nhad kept track of all the grain markets in the way of crop\nnews and pit gossip, and I heard that the powerful\nArmour interests were not friendly, marketwise, to\nStratton. Of course I knew that Stratton would not let me\nhave the corn I needed except at his own price, but the\nmoment I heard the rumors about Armour being against\nStratton it occurred to me that I might look to the\nChicago traders for aid. The only way in which they could\npossibly help me was for them to sell me the corn that\nStratton wouldn't. The rest was easy.\n\nFirst, I put in orders to buy five hundred thousand bushels\nof corn every eighth of a cent down. After these orders\nwere in I gave to each of four houses an order to sell\nsimultaneously fifty thousand bushels of oats at the\nmarket. That, I figured, ought to make a quick break in\noats. Knowing how the traders' minds worked, it was a\ncinch that they would instantly think that Armour was\ngunning for Stratton. Seeing the attack opened in oats\nthey would logically conclude that the next break would\nbe in corn and they would start to sell it. If that corner in\ncorn was busted, the pickings would be fabulous.\n\nMy dope on the psychology of the Chicago traders was\nabsolutely correct. When they saw oats breaking on the\nscattered selling they promptly jumped on corn and sold\nit with great enthusiasm. I was able to buy six million\nbushels of corn in the next ten minutes. The moment I\nfound that their selling of corn ceased I simply bought in\nthe other four million bushels at the market. Cf course\nthat made the price go up again, but the net result of my\n\nmanoeuvre was that I covered the entire line of ten million\nbushels within one-half cent of the price prevailing at the\ntime I started to cover on the traders' selling. The two\nhundred thousand bushels of oats that I sold short to\nstart the traders' selling of corn I covered at a loss of only\nthree thousand dollars. That was pretty cheap bear bait.\nThe profits I had made in wheat offset so much of my\ndeficit in corn that my total loss on all my grain trades\nthat time was only twenty-five thousand dollars.\nAfterwards corn went up twenty-five cents a bushel.\nStratton undoubtedly had me at his mercy. If I had set\nabout buying my ten million bushels of corn without\nbothering to think of the price there is no telling what I\nwould have had to pay."
+    },
+    {
+      "title": "The Professional's Mindset: Playing for Position, Not for Money",
+      "concept": "Process Over Profit",
+      "category": "psychology",
+      "tags": [
+        "mindset",
+        "discipline",
+        "professional-vs-amateur",
+        "neutral",
+        "long-term",
+        "general"
+      ],
+      "synopsis": "A trader distinguishes himself from the amateur public by focusing on doing the right thing rather than chasing profit directly, trusting that gains follow correct behavior, much like a billiard player positioning for future shots rather than just the one in front of him.",
+      "signals": [],
+      "psychology": "The public approaches trading with an ego-driven, dilettante's attitude focused on immediate profit; the professional instead detaches from ego and outcome, concentrating on correct process and looking several moves ahead.",
+      "keywords": {
+        "chart": [],
+        "news_sentiment": [
+          "trading discipline",
+          "professional trader mindset",
+          "process over outcome"
+        ]
+      },
+      "content": "A man can't spend years at one thing and not acquire a\nhabitual attitude towards it quite unlike that of the\naverage beginner. The difference distinguishes the\nprofessional from the amateur. It is the way a man looks\nat things that makes or loses money for him in the\nspeculative markets. The public has the dilettante's point\nof view toward his own effort. The ego obtrudes itself\nunduly and the thinking therefore is not deep or\nexhaustive. The professional concerns himself with doing\nthe right thing rather than with making money, knowing\nthat the profit takes care of itself if the other things are\nattended to. A trader gets to play the game as the\nprofessional billiard player does—that is, he looks far\nahead instead of considering the particular shot before\nhim. It gets to be an instinct to play for position."
+    },
+    {
+      "title": "Cammack's Contrarian Buying: Trusting Logic Over a Reliable Tip",
+      "concept": null,
+      "category": "behavioral-bias",
+      "tags": [
+        "contrarian",
+        "insider-selling",
+        "absorption",
+        "tips",
+        "discipline",
+        "equities",
+        "bullish-setup"
+      ],
+      "synopsis": "Despite being personally bearish and receiving apparently reliable insider information that William Rockefeller was selling St. Paul stock, Cammack bought against the selling and waited for the scaled selling to exhaust itself before drawing any conclusion.",
+      "signals": [
+        "A large, credible insider is reportedly distributing stock in fixed increments as price rises (scaled selling)",
+        "Price holds up despite known heavy selling, implying steady absorption by buyers",
+        "The scaled selling eventually stops — signaling the supply has been absorbed"
+      ],
+      "psychology": "The average trader, even a seasoned one, would react emotionally to a 'reliable' bearish tip from an insider and sell; Cammack instead ignored his own bearish bias and the emotional pull of insider gossip, reasoning purely from the mechanics of supply being absorbed without breaking price.",
+      "keywords": {
+        "chart": [
+          "price holding steady under known selling",
+          "scaled selling absorbed",
+          "supply exhaustion",
+          "accumulation despite insider selling"
+        ],
+        "news_sentiment": [
+          "insider selling",
+          "Standard Oil stock sale rumor",
+          "reliable inside tip",
+          "William Rockefeller selling"
+        ]
+      },
+      "content": "I remember hearing a story about Addison Cammack that\nillustrates very nicely what I wish to point out. From all I\n\nhave heard, I am inclined to think that Cammack was one\nof the ablest stock traders the Street ever saw. He was\nnot a chronic bear as many believe, but he felt the\ngreater appeal of trading on the bear side, of utilizing in\nhis behalf the two great human factors of hope and fear.\nHe is credited with coining the warning: \"Don't sell stocks\nwhen the sap is running up the trees!\" and the old-timers\ntell me that his biggest winnings were made on the bull\nside, so that it is plain he did not play prejudices but\nconditions. At all events, he was a consummate trader. It\nseems that once—this was way back at the tag end of a\nbull market—Cammack was bearish, and J. Arthur Joseph,\nthe financial writer and raconteur, knew it. The market,\nhowever, was not only strong but still rising, in response\nto prodding by the bull leaders and optimistic reports by\nthe newspapers. Knowing what use a trader like\nCammack could make of bearish information, Joseph\nrushed to Cammack's office one day with glad tidings.\n\n\"Mr. Cammack, I have a very good friend who is a transfer\nclerk in the St. Paul office and he has just told me\nsomething which I think you ought to know.\"\n\n\"What is it?\" asked Cammack listlessly.\n\n\"You've turned, haven't you? You are bearish now?\" asked\nJoseph, to make sure. If Cammack wasn't interested he\nwasn't going to waste precious ammunition.\n\n\"Yes. What's the wonderful information?\"\n\n\"I went around to the St. Paul office to-day, as I do in my\nnews-gathering rounds two or three times a week, and\n\nmy friend there said to me: The Old Man is selling stock.'\nHe meant William Rockefeller. 'Is he really, Jimmy?' I said\nto him, and he answered, 'Yes; he is selling fifteen\nhundred shares every three-eighths of a point up. I've\nbeen transferring the stock for two or three days now.' I\ndidn't lose any time, but came right over to tell you.\"\n\nCammack was not easily excited, and, moreover, was so\naccustomed to having all manner of people rush madly\ninto his office with all manner of news, gossip, rumors,\ntips and lies that he had grown distrustful of them all. He\nmerely said now, \"Are you sure you heard right, Joseph?\"\n\n\"Am I sure? Certainly I am sure! Do you think I am deaf?\"\nsaid Joseph.\n\n\"Are you sure of your man?\"\n\n\"Absolutely!\" declared Joseph. \"I've known him for years.\nHe has never lied to me. He wouldn't! No object! I know\nhe is absolutely reliable and I'd stake my life on what he\ntells me. I know him as well as I know anybody in this\nworld—a great deal better than you seem to know me,\nafter all these years.\"\n\n\"Sure of him, eh?\" And Cammack again looked at Joseph,\nThen he said, \"Well, you ought to know.\" He called his\nbroker, W. B. Wheeler. Joseph expected to hear him give\nan order to sell at least fifty thousand shares of St. Paul.\nWilliam Rockefeller was disposing of his holdings in St.\nPaul, taking advantage of the strength of the market.\nWhether it was investment stock or speculative holdings\nwas irrelevant. The one important fact was that the best\n\nstock trader of the Standard Oil crowd was getting out of\nSt. Paul. What would the average man have done if he\nhad received the news from a trustworthy source? No\nneed to ask. But Cammack, the ablest bear operator of\nhis day, who was bearish on the market just then, said to\nhis broker, \"Billy, go over to the board and buy fifteen\nhundred St. Paul every three-eighths up.\" The stock was\nthen in the nineties.\n\n\"Don't you mean sell?\" interjected Joseph hastily. He was\nno novice in Wall Street, but he was thinking of the\nmarket from the point of view of the newspaper man and,\nincidentally, of the general public. The price certainly\nought to go down on the news of inside selling. And\nthere was no better inside selling than Mr. William\nRockefeller's. The Standard Oil getting out and Cammack\nbuying! It couldn't be!\n\n\"No,\" said Cammack; \"I mean buy!\"\n\n\"Don't you believe me?\"\n\n\"Yes!\"\n\n\"Don't you believe my information?\"\n\n\"Yes.\"\n\n\"Aren't you bearish?\"\n\n\"Yes.\"\n\nWell, then?\n\n\"That's why I'm buying. Listen to me now: You keep in\ntouch with that reliable friend of yours and the moment\nthe scaled selling stops, let me know. Instantly! Do you\nunderstand?\"\n\n\"Yes,\" said Joseph, and went away, not quite sure he\ncould fathom Cammack's motives in buying William\nRockefeller's stock. It was the knowledge that Cammack\nwas bearish on the entire market that made his\nmanoeuvre so difficult to explain. However, Joseph saw\nhis friend the transfer clerk and told him he wanted to be\ntipped off when the Old Man got through selling.\nRegularly twice a day Joseph called on his friend to\ninquire.\n\nOne day the transfer clerk told him, \"There isn't any more\nstock coming from the Old Man.\" Joseph thanked him\nand ran to Cammack's office with the information.\n\nCammack listened attentively, turned to Wheeler and\nasked, \"Billy, how much St. Paul have we got in the\noffice?\" Wheeler looked it up and reported that they had\naccumulated about sixty thousand shares."
+    },
+    {
+      "title": "Using an Accumulated Long Position as a Lever for a Bear Raid",
+      "concept": "Bear Raid",
+      "category": "price-action",
+      "tags": [
+        "bearish",
+        "distribution",
+        "bear-raid",
+        "leverage",
+        "short-selling",
+        "equities",
+        "breakdown"
+      ],
+      "synopsis": "Once the absorbed stock's supply dried up, Cammack — still net bearish on the broader market — dumped the entire long position he had accumulated to accelerate a decline he had already positioned for via short sales elsewhere.",
+      "signals": [
+        "A large accumulated long position exists that can be sold aggressively into the market",
+        "Trader already holds short positions elsewhere in related stocks that will benefit from a broader decline",
+        "Selling of the accumulated long is used deliberately to pressure the general list downward"
+      ],
+      "psychology": "The operator subordinates the individual position (a profitable long) to the larger strategic goal (a broad bear position), using the long stock purely as ammunition to trigger fear and selling in the wider market rather than holding it for its own gain.",
+      "keywords": {
+        "chart": [
+          "large block selling triggering broader index decline",
+          "distribution into weakness",
+          "sympathetic breakdown across related stocks"
+        ],
+        "news_sentiment": [
+          "bear raid",
+          "large block sale",
+          "market-wide selloff trigger",
+          "coordinated bearish positioning"
+        ]
+      },
+      "content": "Cammack, being bearish, had been putting out short\nlines in the other Grangers as well as in various other\nstocks, even before he began to buy St. Paul. He was now\nheavily short of the market. He promptly ordered Wheeler\nto sell the sixty thousand shares of St. Paul that they were\nlong of, and more besides. He used his long holdings of\nSt. Paul as a lever to depress the general list and greatly\nbenefit his operations for a decline."
+    }
+  ]
+}

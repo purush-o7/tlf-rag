@@ -1,0 +1,111 @@
+{
+  "book": "mackay-1841-extraordinary-popular-delusions",
+  "chapter": "07_fsa",
+  "passage": 0,
+  "units": [
+    {
+      "title": "South-Sea Fraud: Fictitious Stock Used as Bribes",
+      "concept": "Fictitious Stock Allocation Fraud",
+      "category": "risk",
+      "tags": [
+        "fraud",
+        "bribery",
+        "insider-dealing",
+        "manipulation",
+        "distribution",
+        "bearish",
+        "corporate-governance"
+      ],
+      "synopsis": "The Committee of Secrecy found that South-Sea directors created fictitious stock entries with no real buyers or payment, then distributed the resulting price gains as concealed bribes to ministers and officials to secure passage of the South-Sea Act.",
+      "signals": [
+        "false or fictitious entries in company books with blanks left for the stockholder's name",
+        "erasures, alterations, torn-out pages, or destroyed/missing ledgers uncovered on audit",
+        "large recorded stock 'sales' at a time the company had no authority to issue new capital",
+        "no deposit, payment, or delivery terms behind a recorded sale — settlement made purely as a price difference",
+        "sizeable allotments made to politically connected individuals shortly before enabling legislation is passed"
+      ],
+      "psychology": "Directors and officials colluded to manufacture paper profits and quietly funnel them to power-brokers, confident that as long as the stock kept rising no one would look behind the entries.",
+      "keywords": {
+        "chart": [
+          "south sea company stock",
+          "1720 stock manipulation",
+          "insider stock allotment"
+        ],
+        "news_sentiment": [
+          "fraud investigation",
+          "bribery scandal",
+          "corporate corruption inquiry",
+          "committee of secrecy"
+        ]
+      },
+      "content": "On the 16th of February the Committee of Secrecy made their first report to the House. They stated that their inquiry had been attended with numerous difficulties and embarrassments; every one they had examined had endeavoured, as far as in him lay, to defeat the ends of justice. In some of the books produced before them, false and fictitious entries had been made; in others, there were entries of money with blanks for the name of the stockholders. There were frequent erasures and alterations, and in some of the books leaves were torn out. They also found that some books of great importance had been destroyed altogether, and that some had been taken away or secreted. At the very entrance into their inquiry, they had observed that the matters referred to them were of great variety and extent. Many persons had been entrusted with various parts in the execution of the law, and under colour thereof had acted in an unwarrantable manner, in disposing of the properties of many thousands of persons amounting to many millions of money. They discovered that, before the South-Sea Act was passed, there was an entry in the company's books of the sum of 1,259,325l., upon account of stock stated to have been sold to the amount of 574,500l. This stock was all fictitious, and had been disposed of with a view to promote the passing of the bill. It was noted as sold on various days, and at various prices, from 150 to 325 per cent. Being surprised to see so large an account disposed of at a time when the company were not empowered to increase their capital, the Committee determined to investigate most carefully the whole transaction. The governor, sub-governor, and several directors were brought before them, and examined rigidly. They found that, at the time these entries were made, the company was not in possession of such a quantity of stock, having in their own right only a small quantity, not exceeding thirty thousand pounds at the utmost. Pursuing the inquiry, they found that this amount of stock was to be esteemed as taken in or holden by the company for the benefit of the pretended purchasers, although no mutual agreement was made for its delivery or acceptance at any certain time. No money was paid down, nor any deposit or security whatever given to the company by the supposed purchasers; so that if the stock had fallen, as might have been expected had the act not passed, they would have sustained no loss. If, on the contrary, the price of stock advanced (as it actually did by the success of the scheme), the difference by the advanced price was to be made good to them. Accordingly, after the passing of the act, the account of stock was made up and adjusted with Mr. Knight, and the pretended purchasers were paid the difference out of the company's cash. This fictitious stock, which had been chiefly at the disposal of Sir John Blunt, Mr. Gibbon, and Mr. Knight, was distributed among several members of the government and their connexions, by way of bribe, to facilitate the passing of the bill. To the Earl of Sunderland was assigned 50,000l. of this stock; to the Duchess of Kendal, 10,000l.; to the Countess of Platen, 10,000l.; to her two nieces, 10,000l.; to Mr. Secretary Craggs, 30,000l.; to Mr. Charles Stanhope (one of the secretaries of the Treasury), 10,000l.; to the Sword-blade company, 50,000l. It also appeared that Mr. Stanhope had received the enormous sum of 250,000l. as the difference in the price of some stock, through the hands of Turner, Caswall, and Co., but that his name had been partly erased from their books, and altered to Stangape. Aislabie, the Chancellor of the Exchequer, had made profits still more abominable. He had an account with the same firm, who were also South-Sea directors, to the amount of 794,451l. He had, besides, advised the company to make their second subscription one million and a half, instead of a million, by their own authority, and without any warrant. The third subscription had been conducted in a manner as disgraceful. Mr. Aislabie's name was down for 70,000l.; Mr. Craggs, senior, for 659,000l.; the Earl of Sunderland's for 160,000l.; and Mr. Stanhope for 47,000l. This report was succeeded by six others, less important. At the end of the last, the committee declared, that the absence of Knight, who had been principally entrusted, prevented them from carrying on their inquiries.\n\nThe first report was ordered to be printed, and taken into consideration on the next day but one succeeding. After a very angry and animated debate, a series of resolutions were agreed to, condemnatory of the conduct of the directors, of the members of the parliament and of the administration concerned with them; and declaring that they ought, each and all, to make satisfaction out of their own estates for the injury they had done the public. Their practices were declared to be corrupt, infamous, and dangerous; and a bill was ordered to be brought in for the relief of the unhappy sufferers."
+    },
+    {
+      "title": "Public Fury and Mob Reaction to the Verdicts",
+      "concept": "Crowd Vengeance After Bubble Collapse",
+      "category": "psychology",
+      "tags": [
+        "crowd-psychology",
+        "mob-behavior",
+        "scapegoating",
+        "capitulation",
+        "fear",
+        "anger",
+        "bearish-sentiment"
+      ],
+      "synopsis": "As parliament judged the implicated directors and officials, the London public swung between menacing anger at lenient acquittals (Stanhope, Sunderland) and jubilant, bonfire-lit celebration at a severe conviction (Aislabie), showing how a crowd channels its rage after a mania collapses.",
+      "signals": [
+        "menacing mobs assembling in anticipation of, or in reaction to, a high-profile verdict",
+        "a narrow acquittal margin (e.g. by only a handful of votes) provoking public discontent rather than closure",
+        "lobbying/persuasion campaigns working wavering decision-makers to secure leniency for an insider",
+        "spontaneous bonfires and illuminations spreading across a city on news of a severe punishment",
+        "crowds attempting to physically confront (hoot, pelt) a convicted figure being led away"
+      ],
+      "psychology": "Once a mania collapses, the crowd's anger seeks a visible target; narrow or lenient verdicts for the powerful intensify collective outrage and fear of unrest, while a sufficiently severe conviction of a scapegoat discharges that rage as public celebration.",
+      "keywords": {
+        "chart": [],
+        "news_sentiment": [
+          "public outrage",
+          "scandal verdict",
+          "political fallout",
+          "scapegoat",
+          "mob sentiment",
+          "crash aftermath backlash"
+        ]
+      },
+      "content": "[Illustration: BONFIRES ON TOWER HILL]\n\nMr. Charles Stanhope was the first person brought to account for his share in these transactions. He urged in his defence that, for some years past, he had lodged all the money he was possessed of in Mr. Knight's hands, and whatever stock Mr. Knight had taken in for him, he had paid a valuable consideration for it. As for the stock that had been bought for him by Turner, Caswall, and Co., he knew nothing about it. Whatever had been done in that matter was done without his authority, and he could not be responsible for it. Turner and Co. took the latter charge upon themselves; but it was notorious to every unbiassed and unprejudiced person that Mr. Stanhope was a gainer of the 250,000l. which lay in the hands of that firm to his credit. He was, however, acquitted by a majority of three only. The greatest exertions were made to screen him. Lord Stanhope, the son of the Earl of Chesterfield, went round to the wavering members, using all the eloquence he was possessed of to induce them either to vote for the acquittal, or to absent themselves from the House. Many weak-headed country gentlemen were led astray by his persuasions, and the result was as already stated. The acquittal caused the greatest discontent throughout the country. Mobs of a menacing character assembled in different parts of London; fears of riots were generally entertained, especially as the examination of a still greater delinquent was expected by many to have a similar termination. Mr. Aislabie, whose high office and deep responsibilities should have kept him honest, even had native principle been insufficient, was very justly regarded as perhaps the greatest criminal of all. His case was entered into on the day succeeding the acquittal of Mr. Stanhope. Great excitement prevailed, and the lobbies and avenues of the House were beset by crowds, impatient to know the result. The debate lasted the whole day. Mr. Aislabie found few friends: his guilt was so apparent and so heinous that nobody had courage to stand up in his favour. It was finally resolved, without a dissentient voice, that Mr. Aislabie had encouraged and promoted the destructive execution of the South-Sea scheme with a view to his own exorbitant profit, and had combined with the directors in their pernicious practices, to the ruin of the public trade and credit of the kingdom: that he should for his offences be ignominiously expelled from the House of Commons, and committed a close prisoner to the Tower of London; that he should be restrained from going out of the kingdom for a whole year, or till the end of the next session of Parliament; and that he should make out a correct account of all his estate, in order that it might be applied to the relief of those who had suffered by his mal-practices.\n\nThis verdict caused the greatest joy. Though it was delivered at half-past twelve at night, it soon spread over the city. Several persons illuminated their houses in token of their joy. On the following day, when Mr. Aislabie was conveyed to the Tower, the mob assembled on Tower-hill with the intention of hooting and pelting him. Not succeeding in this, they kindled a large bonfire, and danced around it in the exuberance of their delight. Several bonfires were made in other places; London presented the appearance of a holiday, and people congratulated one another as if they had just escaped from some great calamity. The rage upon the acquittal of Mr. Stanhope had grown to such a height that none could tell where it would have ended, had Mr. Aislabie met with the like indulgence.\n\nTo increase the public satisfaction, Sir George Caswall, of the firm of Turner, Caswall, and Co., was expelled from the House on the following day, committed to the Tower, and ordered to refund the sum of 250,000l.\n\n[Illustration: EARL OF SUNDERLAND.]\n\nThat part of the report of the Committee of Secrecy which related to the Earl of Sunderland was next taken into consideration. Every effort was made to clear his lordship from the imputation. As the case against him rested chiefly on the evidence extorted from Sir John Blunt, great pains were taken to make it appear that Sir John's word was not to be believed, especially in a matter affecting the honour of a peer and privy councillor. All the friends of the ministry rallied around the earl, it being generally reported that a verdict of guilty against him would bring a Tory ministry into power. He was eventually acquitted by a majority of 233 against 172; but the country was convinced of his guilt. The greatest indignation was every where expressed, and menacing mobs again assembled in London. Happily no disturbance took place."
+    },
+    {
+      "title": "Aislabie's Ruin and Craggs' Death from Guilt",
+      "concept": "Guilt-Driven Collapse After Fraud Exposure",
+      "category": "psychology",
+      "tags": [
+        "guilt",
+        "individual-psychology",
+        "ruin",
+        "consequence",
+        "bearish",
+        "capitulation"
+      ],
+      "synopsis": "Confiscation of estates followed conviction for insiders who profited illicitly from the scheme, while Mr. Craggs the elder died of an apoplectic fit brought on by grief and the mounting dread of exposure, his ill-gotten fortune later confiscated for victims.",
+      "signals": [
+        "an official's trading profits vastly exceeding what legitimate income could explain",
+        "unauthorized unilateral decisions (e.g., expanding a subscription without warrant) used to inflate the scheme",
+        "estate confiscation ordered as restitution once guilt in a scheme is established",
+        "mental or physical collapse (e.g. apoplexy, sudden death) in an implicated individual as exposure closes in"
+      ],
+      "psychology": "Individuals who had profited dishonestly carried the corrosive weight of impending exposure; the dread of disgrace and loss compounded personal grief into complete physical and mental breakdown even before formal judgment was passed.",
+      "keywords": {
+        "chart": [],
+        "news_sentiment": [
+          "executive downfall",
+          "asset confiscation",
+          "insider profit scandal",
+          "restitution order",
+          "scheme collapse death"
+        ]
+      },
+      "content": "This was the day on which Mr. Craggs the elder expired. The morrow had been appointed for the consideration of his case. It was very generally believed that he had poisoned himself. It appeared, however, that grief for the loss of his son, one of the secretaries of the Treasury, who had died five weeks previously of the small-pox, preyed much on his mind. For this son, dearly beloved, he had been amassing vast heaps of riches: he had been getting money, but not honestly; and he for whose sake he had bartered his honour and sullied his fame was now no more. The dread of further exposure increased his trouble of mind, and ultimately brought on an apoplectic fit, in which he expired. He left a fortune of a million and a half, which was afterwards confiscated for the benefit of the sufferers by the unhappy delusion he had been so mainly instrumental in raising."
+    }
+  ]
+}

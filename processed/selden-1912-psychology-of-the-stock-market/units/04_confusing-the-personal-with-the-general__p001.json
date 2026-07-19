@@ -1,0 +1,118 @@
+{
+  "book": "selden-1912-psychology-of-the-stock-market",
+  "chapter": "04_confusing-the-personal-with-the-general",
+  "passage": 1,
+  "units": [
+    {
+      "title": "Confirmation Bias in Reading Technical Conditions",
+      "concept": "Confirmation Bias in Technical Analysis",
+      "category": "behavioral-bias",
+      "tags": [
+        "confirmation-bias",
+        "neutral",
+        "sentiment",
+        "bullish",
+        "bearish",
+        "position-bias",
+        "self-deception"
+      ],
+      "synopsis": "Traders and investors unconsciously interpret ambiguous technical conditions to confirm whatever position they already hold or wish to hold, so a sold-out bull looking to repurchase becomes the most bearish voice in the market.",
+      "signals": [
+        "Ambiguous or evenly balanced technical indications that permit two opposite interpretations",
+        "A trader who was long before the ambiguous condition arose calling conditions bullish",
+        "A trader who is or remains short calling the same conditions bearish",
+        "Strong personal conviction ('judgment') that coincides suspiciously with one's existing position or desired trade"
+      ],
+      "psychology": "The observer's existing position or desire to re-enter a trade colors the interpretation of neutral evidence; wanting to buy back after selling out makes one see reactions everywhere, and wanting to sell makes one see distribution everywhere. Recognizing oneself as a prejudiced observer is the only real defense, since raw 'judgment' in this state may just be disguised greed.",
+      "keywords": {
+        "chart": [
+          "ambiguous technical setup",
+          "conflicting signals",
+          "double interpretation price action",
+          "sold-out position reversal"
+        ],
+        "news_sentiment": [
+          "confirmation bias trading",
+          "sold out bull bearish",
+          "prejudiced market judgment",
+          "self-serving interpretation of market news"
+        ]
+      },
+      "content": "The same remarks would apply to the detection of accumulation or\ndistribution. If you want to see distribution after a sharp advance,\nyou are very likely to see it. If you have sold out and want to get a\nreaction on which to repurchase, you will see plenty of indications\nof a reaction. Indeed, it is a sort of proverb in Wall Street that\nthere is no bear so bearish as a sold out bull who wants a chance to\nrepurchase.\n\nIn the study of so-called “technical” conditions of the market,\na situation often appears which permits a double construction.\nIndications of various kinds are almost evenly balanced; some things\nmight be interpreted in two different ways; and a trader not already\ninterested in the market would be likely to think it wise to stay out\nuntil he could see his way more clearly.\n\nUnder such circumstances you will find it an almost invariable rule\nthat the man who was long before this condition arose will interpret\ntechnical conditions as bullish, while the man who was and remains\nshort, sees plain indications of technical weakness. Somewhat amusing,\nbut true.\n\nIn this matter of allowing the judgment to be influenced by personal\ncommitments, very little of a constructive or practically helpful\nnature can be written, except the one word “Don’t.” Yet when the\ninvestor or trader has come to realize that he is a prejudiced\nobserver, he has made progress; for this knowledge keeps him from\ntrusting too blindly to something which, at the moment, he calls\njudgment, but which may turn out to be simply an unusually strong\nimpulse of greed."
+    },
+    {
+      "title": "The Public Wrong at Extremes",
+      "concept": "Contrarian Public Sentiment at Market Extremes",
+      "category": "psychology",
+      "tags": [
+        "neutral",
+        "sentiment",
+        "crowd-behavior",
+        "top",
+        "bottom",
+        "contrarian",
+        "public-opinion"
+      ],
+      "synopsis": "The general public is characteristically bearish near market bottoms and bullish near market tops, an inversion so reliable that in theory the public could profit simply by doing the opposite of its own impulses, though this tendency has weakened as small investors have grown more sophisticated.",
+      "signals": [
+        "Widespread public bearishness or pessimism occurring near a price bottom",
+        "Widespread public bullishness or optimism occurring near a price top",
+        "Declining prevalence of pure gambling-driven trading among small investors over time"
+      ],
+      "psychology": "The crowd's emotional state moves with, and lags, the trend: fear and discouragement build up through a decline until they peak near the bottom, while confidence and enthusiasm build up through an advance until they peak near the top. The public is thus a lagging, emotionally-driven mirror of price action rather than a predictive one.",
+      "keywords": {
+        "chart": [
+          "market top public euphoria",
+          "market bottom public despair",
+          "retail sentiment extremes",
+          "crowd psychology price chart"
+        ],
+        "news_sentiment": [
+          "public sentiment bearish bottom bullish top",
+          "retail investor sentiment extremes",
+          "small investor gambling trade decline",
+          "contrarian crowd psychology"
+        ]
+      },
+      "content": "It has often been noted by stock market writers that since the great\npublic is bearish at the bottom and bullish at the top, it could make\nits fortune and beat the multi-millionaires at their own game by\nsimply reversing itself—buying when it feels like selling and selling\nwhen it feels like buying. Tom Lawson, in the heyday of his publicity,\nseems to have had some sort of dream of the public selling back to\nStandard Oil capitalists the stocks which it had bought from them and\nthus bringing everything to smash in a heap—the philanthropic Thomas,\ndoubtless, being first properly short of the market.\n\nThis wrongheadedness of the public no longer exists to the same\nextent as formerly. A great number of small investors buy and sell\nintelligently and there has been a most noticeable falling off in the\ngambling class of trade—much to the satisfaction of everyone, except,\nperhaps, the brokers who formerly handled such business."
+    },
+    {
+      "title": "Practical Rule: Sell into Strength, Buy into Discouragement",
+      "concept": "Sentiment-Based Profit Taking at Extremes",
+      "category": "psychology",
+      "tags": [
+        "neutral",
+        "sell-signal",
+        "buy-signal",
+        "top",
+        "bottom",
+        "risk",
+        "profit-taking",
+        "detachment"
+      ],
+      "synopsis": "Because the market typically looks strongest just before a top and weakest just before a bottom, the practical application is to sell when bullish sentiment is most widely distributed and buy when the public is most discouraged, while striving to study crowd psychology with a detached, unprejudiced mind rather than trying to mechanically 'reverse' oneself.",
+      "signals": [
+        "The market 'looks strongest' — widespread confidence and strength in apparent conditions — signaling proximity to a top",
+        "Prices appearing to be on a straight drop toward zero, signaling proximity to a bottom",
+        "Bull sentiment being 'most widely distributed' as a cue to consider taking profits",
+        "The public being 'most discouraged' as a cue to consider buying"
+      ],
+      "psychology": "An investor's own interests become identified with the current trend once positioned, making it hardest to act against sentiment precisely when it matters most (e.g., taking profits). True advantage comes not from mechanically inverting one's own impulses, but from cultivating a detached, unprejudiced study of the crowd's psychology as reflected in price movement.",
+      "keywords": {
+        "chart": [
+          "blow-off top strong market",
+          "capitulation bottom straight drop",
+          "profit taking at market top",
+          "buying into discouraged market"
+        ],
+        "news_sentiment": [
+          "widely distributed bull sentiment",
+          "public most discouraged buy signal",
+          "sell strength buy weakness psychology",
+          "detached unprejudiced market study"
+        ]
+      },
+      "content": "It remains true, nevertheless, that the very moment when the market\nlooks strongest, is likely to be near the top, and just when prices\nappear to have started on a straight drop to the zero point is usually\nnear the bottom. The practical way for the investor to use this\nprinciple is to be ready to sell at the moment when bull sentiment\nseems to be most widely distributed, and to buy when the public in\ngeneral seem most discouraged. It is especially important for him to\nbear this principle in mind in taking profits on previous commitments,\nas his own interests are then identified with the current trend of\nprices.\n\nIn a word, the trader or investor who has studied the subject enough\nto be reading this book, probably could not make profits by reversing\nhimself, even if such a thing were possible; but he can endeavor to\nhold himself in a detached, unprejudiced frame of mind, and to study\nthe psychology of the crowd, especially as it manifests itself in the\nmovement of prices."
+    }
+  ]
+}

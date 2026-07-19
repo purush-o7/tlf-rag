@@ -1,0 +1,152 @@
+{
+  "book": "mackay-1841-extraordinary-popular-delusions",
+  "chapter": "45_relics",
+  "passage": 60,
+  "units": [
+    {
+      "title": "Public Commitment Overriding Self-Preservation (Du Guesclin's Duel)",
+      "concept": "Commitment and Consistency Bias",
+      "category": "behavioral-bias",
+      "tags": [
+        "neutral",
+        "commitment-bias",
+        "public-commitment",
+        "sunk-cost",
+        "social-proof",
+        "honor",
+        "overexposure"
+      ],
+      "synopsis": "Du Guesclin refuses to postpone a duel he is physically unfit for because the engagement has already been publicly announced to the nobility, and the crowd's approval afterward reinforces the choice.",
+      "signals": [
+        "A commitment made publicly (to peers, an audience, or a record) is defended even after conditions change for the worse",
+        "The party who could reasonably back out instead escalates rhetoric to avoid appearing weak",
+        "A near-disaster early on ('nearly thrown to the ground') does not trigger withdrawal once the public commitment is in force",
+        "Spectator acclaim after the fact rewards and reinforces the refusal to retreat"
+      ],
+      "psychology": "Once a stance is announced before an audience, abandoning it feels like a loss of honor rather than a risk-management decision, so the committed party presses forward despite worsening odds — the underlying position (illness) does not change, only the willingness to admit it does.",
+      "keywords": {
+        "chart": [
+          "holding a losing position",
+          "refusal to exit",
+          "conviction trade",
+          "doubling down"
+        ],
+        "news_sentiment": [
+          "overconfidence despite disadvantage",
+          "public commitment bias",
+          "refusing to back down",
+          "sunk cost fallacy"
+        ]
+      },
+      "content": "The Duke of Lancaster was very angry with his captain, and told him that\nit would be a shame to his knighthood and his nation if he forced on a\ncombat with the brave Du Guesclin at a time when he was enfeebled by\ndisease and stretched on the couch of suffering. Upon these\nrepresentations, Troussel, ashamed of himself, sent notice to Du Guesclin\nthat he was willing to postpone the duel until such time as he should be\nperfectly recovered. Du Guesclin replied, that he could not think of\npostponing the combat after all the nobility had received notice of it;\nthat he had sufficient strength left not only to meet, but to conquer such\nan opponent as he was; and that if he did not make his appearance in the\nlists at the time appointed, he would publish him every where as a man\nunworthy to be called a knight, or to wear an honourable sword by his\nside. Troussel carried this haughty message to the Duke of Lancaster, who\nimmediately gave permission for the battle.\n\nOn the day appointed, the two combatants appeared in the lists, in the\npresence of several thousand spectators. Du Guesclin was attended by the\nflower of the French nobility, including the Marshal de Beaumanoir,\nOlivier de Mauny, Bertrand de Saint Pern, and the Viscount de la Bellière;\nwhile the Englishman appeared with no more than the customary retinue of\ntwo seconds, two squires, two coutilliers or daggermen, and two\ntrumpeters. The first onset was unfavourable to the Constable. He received\nso heavy a blow on his shield-arm, that he fell forward to the left upon\nhis horse's neck; and being weakened by his fever, was nearly thrown to\nthe ground. All his friends thought he could never recover himself, and\nbegan to deplore his ill fortune; but Du Guesclin collected his energies\nfor a decisive effort, and at the second charge aimed a blow at the\nshoulder of his enemy, which felled him to the earth, mortally wounded. He\nthen sprang from his horse, sword in hand, with the intention of cutting\noff the head of his fallen foe, when the Marshal d'Andreghem threw a\ngolden wand into the arena as a signal that hostilities should cease. Du\nGuesclin was proclaimed the victor amid the joyous acclamations of the\ncrowd, and retiring, left the field to the meaner combatants, who were\nafterwards to make sport for the people. Four English and as many French\nsquires fought for some time with pointless lances, when the French\ngaining the advantage, the sports were declared at an end."
+    },
+    {
+      "title": "Contest Outcome Mistaken for Proof of Truth",
+      "concept": "Outcome Bias",
+      "category": "behavioral-bias",
+      "tags": [
+        "neutral",
+        "outcome-bias",
+        "resulting",
+        "process-vs-result",
+        "vindication",
+        "narrative-fallacy"
+      ],
+      "synopsis": "A parliament settles a dispute over guilt not by evidence but by letting the result of a physical contest stand as proof of innocence or guilt.",
+      "signals": [
+        "A claim's validity is judged by whether the party 'won' rather than by the evidence behind it",
+        "Testimony and prior evidence are explicitly set aside ('held to be no evidence') in favor of a single decisive event",
+        "The winner's underlying position is retroactively declared correct by observers because of the win, not because it was independently verified"
+      ],
+      "psychology": "People substitute a clean, decisive outcome for the harder work of evaluating the process or evidence that produced it — the result is treated as self-validating, even though the outcome of a single contest says little about the truth of the underlying claim.",
+      "keywords": {
+        "chart": [
+          "result validates the thesis",
+          "post-hoc rationalization of a winning trade"
+        ],
+        "news_sentiment": [
+          "outcome bias",
+          "resulting fallacy",
+          "confusing luck with skill",
+          "vindicated by result"
+        ]
+      },
+      "content": "In the time of Charles VI., about the beginning of the fifteenth century,\na famous duel was ordered by the parliament of Paris. The Sieur de\nCarrouges being absent in the Holy Land, his lady was violated by the\nSieur Legris. Carrouges, on his return, challenged Legris to mortal combat\nfor the twofold crime of violation and slander, inasmuch as he had denied\nhis guilt by asserting that the lady was a willing party. The lady's\nasseverations of innocence were held to be no evidence by the parliament,\nand the duel was commanded, with all the ceremonies. \"On the day\nappointed,\" says Brantôme, \"the lady came to witness the spectacle in\nher chariot; but the king made her descend, judging her unworthy, because\nshe was criminal in his eyes till her innocence was proved, and caused her\nto stand upon a scaffold to await the mercy of God and this judgment by\nthe battle. After a short struggle, the Sieur de Carrouges overthrew his\nenemy, and made him confess both the rape and the slander. He was then\ntaken to the gallows and hanged in the presence of the multitude; while\nthe innocence of the lady was proclaimed by the heralds, and recognised by\nher husband, the king, and all the spectators.\""
+    },
+    {
+      "title": "Overconfidence Before the Contest is Decided — the 'Coup de Jarnac'",
+      "concept": "Overconfidence Bias",
+      "category": "behavioral-bias",
+      "tags": [
+        "bearish-reversal",
+        "overconfidence",
+        "complacency",
+        "premature-celebration",
+        "underdog",
+        "exposed-weakness",
+        "sudden-reversal"
+      ],
+      "synopsis": "The physically dominant, over-confident La Chataigneraie prepares a victory feast before the duel even happens, while the underdog Jarnac quietly prepares a targeted counter, resulting in a sudden reversal that gives rise to the idiom 'coup de Jarnac' for an unforeseen decisive strike.",
+      "signals": [
+        "The favored party arranges celebrations or commits resources to a win before the outcome is settled",
+        "The favored party leaves an obvious vulnerability exposed because they discount the underdog's ability to exploit it",
+        "The underdog is 'not so confident, though perhaps more desperate' and prepares specifically to exploit that one weakness",
+        "A single well-placed, unexpected strike reverses an apparently secure, dominant position",
+        "The loser's reaction (refusing treatment, tearing off bandages) shows the psychological damage of an overconfidence-driven loss exceeds the physical one"
+      ],
+      "psychology": "Confidence built on apparent strength (physical, positional, reputational) breeds complacency and premature celebration, blinding the favorite to a narrow but real weakness; the underdog, lacking that confidence, prepares precisely to exploit it, producing a reversal that looks sudden only because the favorite never priced in the risk.",
+      "keywords": {
+        "chart": [
+          "overextended leader reversal",
+          "blow-off top",
+          "complacent breakout failure",
+          "surprise reversal candle",
+          "exposed weak point in trend"
+        ],
+        "news_sentiment": [
+          "overconfidence bias",
+          "premature celebration",
+          "market complacency before reversal",
+          "underdog surprise upset",
+          "coup de Jarnac"
+        ]
+      },
+      "content": "Numerous battles of a similar description constantly took place, until the\nunfortunate issue of one encounter of the kind led the French king, Henry\nII., to declare solemnly that he would never again permit any such\nencounter, whether it related to a civil or criminal case, or the honour\nof a gentleman.\n\nThis memorable combat was fought in the year 1547. François de Vivonne,\nlord of La Chataigneraie, and Guy de Chabot, lord of Jarnac, had been\nfriends from their early youth, and were noted at the court of Francis I.\nfor the gallantry of their bearing and the magnificence of their retinue.\nChataigneraie, who knew that his friend's means were not very ample, asked\nhim one day in confidence how it was that he contrived to be so well\nprovided? Jarnac replied, that his father had married a young and\nbeautiful woman, who, loving the son far better than the sire, supplied\nhim with as much money as he desired. La Chataigneraie betrayed the base\nsecret to the dauphin, the dauphin to the king, the king to his courtiers,\nand the courtiers to all their acquaintance. In a short time it reached\nthe ears of the old Lord de Jarnac, who immediately sent for his son, and\ndemanded to know in what manner the report had originated, and whether he\nhad been vile enough not only to carry on such a connexion, but to boast\nof it? De Jarnac indignantly denied that he had ever said so, or given\nreason to the world to say so, and requested his father to accompany him\nto court and confront him with his accuser, that he might see the manner\nin which he would confound him. They went accordingly; and the younger De\nJarnac, entering a room where the dauphin, La Chataigneraie, and several\ncourtiers were present, exclaimed aloud, \"That whoever had asserted that\nhe maintained a criminal connexion with his mother-in-law was a liar and a\ncoward!\" Every eye was turned to the dauphin and La Chataigneraie, when\nthe latter stood forward and asserted, that De Jarnac had himself avowed\nthat such was the fact, and he would extort from his lips another\nconfession of it. A case like this could not be met or rebutted by any\nlegal proof, and the royal council ordered that it should be decided by\nsingle combat. The king, however, set his face against the duel, and\nforbade them both, under pain of his high displeasure, to proceed any\nfurther in the matter. But Francis died in the following year, and the\ndauphin, now Henry II., who was himself compromised, resolved that the\ncombat should take place.\n\nThe lists were prepared in the court-yard of the chateau of St.\nGermain-en-Laye, and the 10th of July, 1547, was appointed for the\nencounter. The preparations were conducted on a scale of the greatest magnificence,\nthe king having intimated his intention of being present. La Chataigneraie\nmade sure of the victory, and invited the king and a hundred and fifty of\nthe principal personages of the court to sup with him in the evening,\nafter the battle, in a splendid tent which he had prepared at the\nextremity of the lists. De Jarnac was not so confident, though perhaps\nmore desperate. At noon, on the day appointed, the combatants met, and\neach took the customary oath that he bore no charms or amulets about him,\nor made use of any magic, to aid him against his antagonist. They then\nattacked each other, sword in hand. La Chataigneraie was a strong robust\nman, and over confident; De Jarnac was nimble, supple, and prepared for\nthe worst. The combat lasted for some time doubtful, until De Jarnac,\noverpowered by the heavy blows of his opponent, covered his head with his\nshield, and, stooping down, endeavoured to make amends by his agility for\nhis deficiency of strength. In this crouching posture he aimed two blows\nat the left thigh of La Chataigneraie, who had left it uncovered, that the\nmotion of his leg might not be impeded. Each blow was successful, and,\namid the astonishment of all the spectators, and to the great regret of\nthe king, La Chataigneraie rolled over upon the sand. He seized his\ndagger, and made a last effort to strike De Jarnac: but he was unable to\nsupport himself, and fell powerless into the arms of the assistants. The\nofficers now interfered, and De Jarnac being declared the victor, fell\ndown upon his knees, uncovered his head, and, clasping his hands together,\nexclaimed: \"O Domine, non sum dignus!\" La Chataigneraie was so mortified\nby the result of the encounter, that he resolutely refused to have his\nwounds dressed. He tore off the bandages which the surgeons applied, and\nexpired two days afterwards. Ever since that time, any sly and unforeseen\nattack has been called by the French a coup de Jarnac. Henry was so\ngrieved at the loss of his favourite, that he made the solemn oath already\nalluded to, that he would never again, so long as he lived, permit a duel.\nSome writers have asserted, and among others, Mezerai, that he issued a\nroyal edict forbidding them. This has been doubted by others, and as there\nappears no registry of the edict in any of the courts, it seems most\nprobable that it was never issued. This opinion is strengthened by the\nfact, that, two years afterwards, the council ordered another duel to be\nfought with similar forms, but with less magnificence, on account of the\ninferior rank of the combatants. It is not anywhere stated that Henry\ninterfered to prevent it, notwithstanding his solemn oath; but that, on\nthe contrary, he encouraged it, and appointed the Marshal de la Marque to\nsee that it was conducted according to the rules of chivalry."
+    },
+    {
+      "title": "Forced Into an Unfavorable Position by Institutional Pressure",
+      "concept": "Social Conformity / Coerced Commitment",
+      "category": "behavioral-bias",
+      "tags": [
+        "bearish",
+        "forced-decision",
+        "peer-pressure",
+        "coercion",
+        "capitulation",
+        "known-disadvantage"
+      ],
+      "synopsis": "A gentleman known to be an inexpert, unwilling fighter is compelled by institutional authority to enter a contest against a far superior opponent, and collapses almost immediately once forced in.",
+      "signals": [
+        "The party recognizes and states their own disadvantage in advance and tries to avoid engagement",
+        "An external authority overrides that self-assessment and mandates participation under threat of penalty (loss of honors/status)",
+        "The mismatch in skill/preparedness is publicly known before the contest begins",
+        "Once forced in, the disadvantaged party capitulates almost immediately rather than mounting a real contest"
+      ],
+      "psychology": "When institutional or social pressure removes an individual's ability to opt out of an unfavorable position, the outcome tends to confirm the very disadvantage the individual had already identified — coerced participation produces a fast, low-resistance capitulation rather than a genuine contest.",
+      "keywords": {
+        "chart": [
+          "forced liquidation",
+          "capitulation candle",
+          "quick collapse after forced entry"
+        ],
+        "news_sentiment": [
+          "forced into a bad position",
+          "peer pressure decision-making",
+          "coerced participation",
+          "capitulation under pressure"
+        ]
+      },
+      "content": "The disputants were Fendille and D'Aguerre, two gentlemen of the household,\nwho, quarrelling in the king's chamber, had proceeded from words to blows.\nThe council, being informed of the matter, decreed that it could only be\ndecided in the lists. Marshal de la Marque, with the king's permission,\nappointed the city of Sedan as the place of combat. Fendille, who was a\nbad swordsman, was anxious to avoid an encounter with D'Aguerre, who was\none of the most expert men of the age; but the council authoritatively\ncommanded that he should fight, or be degraded from all his honours.\nD'Aguerre appeared in the field attended by François de Vendôme, Count de\nChartres, while Fendille was accompanied by the Duke of Nevers. Fendille\nappears to have been not only an inexpert swordsman, but a thorough\ncoward; one who, like Cowley, might have heaped curses on the man,\n\n\"(Death's factor sure), who brought\nDire swords into this peaceful world.\"\n\nOn the very first encounter he was thrown from his horse, and, confessing\non the ground all that his victor required of him, slunk away\nignominiously from the arena."
+    }
+  ]
+}

@@ -1,0 +1,180 @@
+{
+  "book": "mackay-1841-extraordinary-popular-delusions",
+  "chapter": "42_magnetism",
+  "passage": 2,
+  "units": [
+    {
+      "title": "Puysegur's Discovery of Magnetic Somnambulism (\"The Enlarged Soul\")",
+      "concept": "Confirmation Bias / Illusory Insight",
+      "category": "psychology",
+      "tags": [
+        "crowd-psychology",
+        "authority",
+        "suggestion",
+        "credulity",
+        "mania",
+        "historical",
+        "neutral"
+      ],
+      "synopsis": "A chance observation — a magnetized gardener answering questions while asleep — is instantly reinterpreted by Puysegur as proof of a supernatural soul-to-soul communication, showing how an authority figure can inflate an ambiguous anecdote into a sweeping unfounded conviction.",
+      "signals": [
+        "a single ambiguous anecdote is generalized into a grand universal claim",
+        "the discoverer immediately abandons the original method ('all further manipulations were unnecessary') once the new belief forms",
+        "no independent test or control is sought before broadcasting the discovery",
+        "local reputation ('power almost divine') builds on personal charisma rather than verified results"
+      ],
+      "psychology": "Confirmation bias and illusory pattern recognition: an authority figure eager to be the source of an extraordinary discovery over-interprets an ambiguous event as decisive confirmation, then discards prior evidentiary standards entirely.",
+      "keywords": {
+        "chart": [
+          "speculative narrative stock",
+          "story-driven rally",
+          "unverified breakthrough claim"
+        ],
+        "news_sentiment": [
+          "guru claims",
+          "unverified discovery",
+          "cult following",
+          "charismatic leader hype"
+        ]
+      },
+      "content": "The Marquis de Puysegur, the owner of a considerable estate at Busancy, was one of those who had entered into the subscription for Mesmer. After that individual had quitted France, he retired to Busancy, with his brother, to try animal magnetism upon his tenants, and cure the country people of all manner of diseases. He was a man of great simplicity and much benevolence, and not only magnetised but fed the sick that flocked around him. In all the neighbourhood, and indeed within a circumference of twenty miles, he was looked upon as endowed with a power almost divine. His great discovery, as he called it, was made by chance. One day he had magnetised his gardener; and observing him to fall into a deep sleep, it occurred to him that he would address a question to him, as he would have done to a natural somnambulist. He did so, and the man replied with much clearness and precision. M. de Puysegur was agreeably surprised: he continued his experiments, and found that, in this state of magnetic somnambulism, _the soul of the sleeper was enlarged, and brought into more intimate communion with all nature, and more especially with him, M. de Puysegur_. He found that all further manipulations were unnecessary; that, without speaking or making any sign, he could convey his will to the patient; that he could, in fact, converse with him, soul to soul, without the employment of any physical operation whatever!"
+    },
+    {
+      "title": "The Magnetic Elm Tree — A Mass Symbolic Totem",
+      "concept": "Symbolic Totem / Mass Placebo Effect",
+      "category": "behavioral-bias",
+      "tags": [
+        "mass-delusion",
+        "placebo",
+        "totem",
+        "ritual",
+        "contagion",
+        "crowd",
+        "neutral"
+      ],
+      "synopsis": "Unable to personally treat every follower, Puysegur 'magnetised' a village elm tree and had crowds bind themselves to it with cords, letting a shared object and ritual stand in for direct intervention — belief in the symbol substituted for any real causal mechanism.",
+      "signals": [
+        "a single symbolic object (tree, cord, seat arrangement) is substituted for individualized treatment as crowd size outstrips capacity",
+        "ritualized physical contact with the symbol (touching cords, holding thumbs) replaces the original mechanism",
+        "the practice scales precisely because belief, not the object's actual properties, is doing the work"
+      ],
+      "psychology": "Mass placebo and symbolic-transference: once a crowd accepts an object as imbued with power, the object itself becomes a self-sustaining focal point of belief, letting conviction scale independently of any individual verification — analogous to a ticker symbol or meme becoming a totem for a trading crowd.",
+      "keywords": {
+        "chart": [
+          "meme stock",
+          "cult ticker",
+          "symbol-driven rally"
+        ],
+        "news_sentiment": [
+          "viral ticker",
+          "social-media totem",
+          "collective hype object"
+        ]
+      },
+      "content": "Simultaneously with this marvellous discovery he made another, which reflects equal credit upon his understanding. Like Valentine Greatraks, he found it hard work to magnetise all that came--that he had not even time to take the repose and relaxation which were necessary for his health. In this emergency he hit upon a clever expedient. He had heard Mesmer say that he could magnetise bits of wood: why should he not be able to magnetise a whole tree? It was no sooner thought than done. There was a large elm on the village green at Busancy, under which the peasant girls used to dance on festive occasions, and the old men to sit, drinking their _vin du pays_, on the fine summer evenings. M. de Puysegur proceeded to this tree and magnetised it, by first touching it with his hands, and then retiring a few steps from it; all the while directing streams of the magnetic fluid from the branches toward the trunk, and from the trunk toward the root. This done, he caused circular seats to be erected round it, and cords suspended from it in all directions. When the patients had seated themselves, they twisted the cords round the diseased parts of their bodies, and held one another firmly by their thumbs to form a direct channel of communication for the passage of the fluid."
+    },
+    {
+      "title": "Puysegur's Letters — Escalating Self-Reinforcing Conviction",
+      "concept": "Escalation of Commitment / Confirmation Bias",
+      "category": "behavioral-bias",
+      "tags": [
+        "confirmation-bias",
+        "escalation",
+        "self-delusion",
+        "testimonial",
+        "euphoria",
+        "denial",
+        "bullish"
+      ],
+      "synopsis": "In his own letters, Puysegur's conviction deepens with each new success — rising patient counts and emotional euphoria are treated as proof of his powers, and a patient's own denial that anything happened is simply dismissed rather than investigated.",
+      "signals": [
+        "growing follower/participant numbers ('more than one hundred and thirty this morning') cited as validation rather than scrutinized",
+        "disconfirming testimony from the subject himself is waved away as impossible",
+        "the believer reports personal euphoria ('my head turns round with pleasure') as if it were evidence",
+        "the belief becomes self-authenticating: the entranced gardener is used to validate the very system that produced him ('my magnetised man... sets me at ease')"
+      ],
+      "psychology": "Escalation of commitment combined with confirmation bias: each new instance of apparent success is folded into the belief system without independent testing, contradictory evidence is discounted, and rising participation is mistaken for correctness — a pattern common to market manias where a rising crowd is read as proof of a thesis rather than as herding.",
+      "keywords": {
+        "chart": [
+          "self-reinforcing rally",
+          "rising volume mistaken for validation",
+          "euphoric blow-off phase"
+        ],
+        "news_sentiment": [
+          "true believer testimonial",
+          "denial of contrary evidence",
+          "escalating hype"
+        ]
+      },
+      "content": "M. de Puysegur had now two \"hobbies\"--the man with the enlarged soul and the magnetic elm. The infatuation of himself and his patients cannot be better expressed than in his own words. Writing to his brother, on the 17th of May 1784, he says, \"If you do not come, my dear friend, you will not see my extraordinary man, for his health is now almost quite restored. I continue to make use of the happy power for which I am indebted to M. Mesmer. Every day I bless his name; for I am very useful, and produce many salutary effects on all the sick poor in the neighbourhood. They flock around my tree; there were more than one hundred and thirty of them this morning. It is the best _baquet_ possible; _not a leaf of it but communicates health!_ all feel, more or less, the good effects of it. You will be delighted to see the charming picture of humanity which this presents. I have only one regret--it is, that I cannot touch all who come. But my magnetised man--my intelligence--sets me at ease. He teaches me what conduct I should adopt. According to him, it is not at all necessary that I should touch every one; a look, a gesture, even a wish, is sufficient. And it is one of the most ignorant peasants of the country that teaches me this! When he is in a crisis, I know of nothing more profound, more prudent, more clearsighted (_clairvoyant_) than he is.\"\n\nIn another letter, describing his first experiment with the magnetic tree, he says, \"Yesterday evening I brought my first patient to it. As soon as I had put the cord round him he gazed at the tree; and, with an air of astonishment which I cannot describe, exclaimed, 'What is it that I see there?' His head then sunk down, and he fell into a perfect fit of somnambulism. At the end of an hour, I took him home to his house again, when I restored him to his senses. Several men and women came to tell him what he had been doing. He maintained it was not true; that, weak as he was, and scarcely able to walk, it would have been scarcely possible for him to have gone down stairs and walked to the tree. To-day I have repeated the experiment on him, and with the same success. I own to you that my head turns round with pleasure to think of the good I do. Madame de Puysegur, the friends she has with her, my servants, and, in fact, all who are near me, feel an amazement, mingled with admiration, which cannot be described; but they do not experience the half of my sensations. Without my tree, which gives me rest, and which will give me still more, I should be in a state of agitation, inconsistent, I believe, with my health. I exist too much, if I may be allowed to use the expression.\"\n\nIn another letter, he descants still more poetically upon his gardener with the enlarged soul. He says, \"It is from this simple man, this tall and stout rustic, twenty-three years of age, enfeebled by disease, or rather by sorrow, and therefore the more predisposed to be affected by any great natural agent,--it is from this man, I repeat, that I derive instruction and knowledge. When in the magnetic state, he is no longer a peasant who can hardly utter a single sentence; he is a being, to describe whom I cannot find a name. I need not speak; _I have only to think before him, when he instantly understands and answers me_. Should any body come into the room, he sees him, if I desire it (but not else), and addresses him, and says what I wish to say; not indeed exactly as I dictate to him, but as truth requires. When he wants to add more than I deem it prudent strangers should hear, I stop the flow of his ideas, and of his conversation in the middle of a word, and give it quite a different turn!\""
+    },
+    {
+      "title": "Cloquet's Testimony — Unfalsifiable Symptoms of the Trance",
+      "concept": "Unfalsifiability in Mania Claims",
+      "category": "behavioral-bias",
+      "tags": [
+        "unfalsifiable",
+        "pseudo-science",
+        "amnesia",
+        "supernatural-claims",
+        "credentialed-witness",
+        "neutral"
+      ],
+      "synopsis": "An independent witness, the Receiver of Finance M. Cloquet, reports ever more extraordinary and specifically unverifiable powers — diagnosing disease by touch, total amnesia on waking — illustrating how a belief system accumulates claims that are structurally impossible to disprove.",
+      "signals": [
+        "reported powers conveniently leave no checkable trace (patients remember nothing afterward)",
+        "claims escalate in specificity and marvel (diagnosing illness through clothing) without any proposed test",
+        "a credentialed, ostensibly skeptical-minded outside observer ('insatiable appetite for the marvellous') lends borrowed legitimacy simply by attesting",
+        "any external interference (touching patient or chair) is said to cause pain, discouraging outside verification"
+      ],
+      "psychology": "Unfalsifiability and motivated reasoning: the belief system is structured so that the very evidence needed to test it (memory of the event, tolerance of outside interference) is erased or forbidden, immunizing the claim from scrutiny — comparable to how unfalsifiable narratives get attached to inexplicable market moves.",
+      "keywords": {
+        "chart": [
+          "unfalsifiable rally thesis",
+          "narrative unsupported by data"
+        ],
+        "news_sentiment": [
+          "unverifiable claims",
+          "pseudo-scientific testimony",
+          "credentialed endorsement"
+        ]
+      },
+      "content": "Among other persons attracted to Busancy by the report of these extraordinary occurrences was M. Cloquet, the Receiver of Finance. His appetite for the marvellous being somewhat insatiable, he readily believed all that was told him by M. de Puysegur. He also has left a record of what he saw, and what he credited, which throws a still clearer light upon the progress of the delusion.[73] He says that the patients he saw in the magnetic state had an appearance of deep sleep, during which all the physical faculties were suspended, to the advantage of the intellectual faculties. The eyes of the patients were closed, the sense of hearing was abolished; and they awoke only at the voice of their magnetiser. \"If any one touched a patient during a crisis, or even the chair on which he was seated,\" says M. Cloquet, \"it would cause him much pain and suffering, and throw him into convulsions. During the crisis, they possess an extraordinary and supernatural power, by which, on touching a patient presented to them, they can feel what part of his body is diseased, even by merely passing their hand over the clothes.\" Another singularity was, that these sleepers who could thus discover diseases, see into the interior of other men's stomachs, and point out remedies, remembered absolutely nothing after the magnetiser thought proper to disenchant them. The time that elapsed between their entering the crisis and their coming out of it was obliterated. Not only had the magnetiser the power of making himself heard by the somnambulists, but he could make them follow him by merely pointing his finger at them from a distance, though they had their eyes the whole time completely closed.\n\n[73] _Introduction to the Study of Animal Magnetism_, by Baron Dupotet, p. 73."
+    },
+    {
+      "title": "Spread of the Delusion — Rival Schools and Elite Social Proof in England",
+      "concept": "Social Proof / Bandwagon Effect",
+      "category": "behavioral-bias",
+      "tags": [
+        "social-proof",
+        "bandwagon",
+        "elite-endorsement",
+        "contagion",
+        "spread",
+        "herding",
+        "bullish"
+      ],
+      "synopsis": "The practice fragmented into competing schools (Barbarin's 'spiritualists' versus Puysegur's 'experimentalists') and spread across Europe, then gained instant legitimacy in England when a duke, a bishop, MPs, physicians, and other high-status figures flocked to Dr. Mainauduc's lectures, showing how elite participation is used as proof of validity and accelerates a mania's spread.",
+      "signals": [
+        "the core unverified claim survives even as rival sects diverge on mechanism (magnetic fluid vs. pure will)",
+        "rapid geographic diffusion (Lyons, Sweden, Germany, then England) without any change in the strength of underlying evidence",
+        "explicit listing of high-status attendees (duke, duchess, bishop, MPs, physicians) as a credibility signal",
+        "success is measured by attendance and social rank of followers rather than by outcomes"
+      ],
+      "psychology": "Social proof and bandwagon effect: the visible participation of high-status, credentialed individuals is treated by onlookers as independent evidence of legitimacy, which in turn draws further participants — a herding dynamic that requires no additional supporting evidence to accelerate.",
+      "keywords": {
+        "chart": [
+          "institutional buy-in",
+          "herd behavior",
+          "sector-wide contagion"
+        ],
+        "news_sentiment": [
+          "celebrity endorsement",
+          "elite investors piling in",
+          "viral spread across regions"
+        ]
+      },
+      "content": "Such was animal magnetism under the auspices of the Marquis de Puysegur. While he was exhibiting these phenomena around his elm-tree, a magnetiser of another class appeared in Lyons, in the person of the Chevalier de Barbarin. This gentleman thought the effort of the will, without any of the paraphernalia of wands or _baquets_, was sufficient to throw patients into the magnetic sleep. He tried it and succeeded. By sitting at the bedside of his patients, and praying that they might be magnetised, they went off into a state very similar to that of the persons who fell under the notice of M. de Puysegur. In the course of time a very considerable number of magnetisers, acknowledging Barbarin for their model, and called after him Barbarinists, appeared in different parts, and were believed to have effected some remarkable cures. In Sweden and Germany this sect of fanatics increased rapidly, and were called _spiritualists_, to distinguish them from the followers of M. de Puysegur, who were called _experimentalists_. They maintained that all the effects of animal magnetism, which Mesmer believed to be producible by a magnetic fluid dispersed through nature, were produced by the mere effort of one human soul acting upon another; that when a connexion had once been established between a magnetiser and his patient, the former could communicate his influence to the latter from any distance, even hundreds of miles, by the will. One of them thus described the blessed state of a magnetic patient: \"In such a man animal instinct ascends to the highest degree admissible in this world. The _clairvoyant_ is then a pure animal, without any admixture of matter. His observations are those of a spirit. He is similar to God: his eye penetrates all the secrets of nature. When his attention is fixed on any of the objects of this world--on his disease, his death, his well-beloved, his friends, his relations, his enemies--in spirit he sees them acting; he penetrates into the causes and the consequences of their actions; he becomes a physician, a prophet, a divine!\"[74]\n\n[74] See _Foreign Review and Continental Miscellany_, vol. v. p. 113.\n\nLet us now see what progress these mysteries made in England. In the year 1788 Dr. Mainauduc, who had been a pupil, first of Mesmer, and afterwards of D'Eslon, arrived in Bristol, and gave public lectures upon magnetism. His success was quite extraordinary. People of rank and fortune hastened from London to Bristol to be magnetised, or to place themselves under his tuition. Dr. George Winter, in his _History of Animal Magnetism_, gives the following list of them: \"They amounted to one hundred and twenty-seven, among whom there were one duke, one duchess, one marchioness, two countesses, one earl, one baron, three baronesses, one bishop, five right honourable gentlemen and ladies, two baronets, seven members of parliament, one clergyman, two physicians, seven surgeons, besides ninety-two gentlemen and ladies of respectability.\" He afterwards established himself in London, where he performed with equal success."
+    }
+  ]
+}

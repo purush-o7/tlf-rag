@@ -1,0 +1,177 @@
+{
+  "book": "nelson-1903-abc-of-stock-speculation",
+  "chapter": "05_chapter-xi",
+  "passage": 0,
+  "units": [
+    {
+      "title": "Two Methods of Trading: Cutting Losses Short vs. Investment Position",
+      "concept": "Cutting Losses Short",
+      "category": "risk",
+      "tags": [
+        "risk-management",
+        "stop-loss",
+        "trading-method",
+        "tips",
+        "neutral",
+        "speculation"
+      ],
+      "synopsis": "Every operator should pick one of two disciplines — cut losses short or take a genuine investment position — because most buying is actually done on secondhand tips rather than independent knowledge.",
+      "signals": [
+        "Buyer cannot articulate independent, verified reasons for owning the stock",
+        "Purchase decision based on hearsay, a 'point', or belief the stock is undervalued",
+        "Purchase made because 'a bull market is under way' rather than stock-specific analysis"
+      ],
+      "psychology": "Traders rarely know anything definite about the stock they buy; they act on suggestions, tips, or the reputation of a large operator/syndicate, even though such trust is often misplaced.",
+      "keywords": {
+        "chart": [
+          "stop loss placement",
+          "bull market structure",
+          "trend confirmation"
+        ],
+        "news_sentiment": [
+          "stock tips",
+          "insider buying rumor",
+          "syndicate accumulation",
+          "market operator commentary"
+        ]
+      },
+      "content": "We have spoken in previous articles of methods of trad-\ning. Experience proves that every operator should adopt\none of two methods: Either cut losses short, or take an\ninvestment position. \"We propose to point out to-day some\nof the advantages of cutting losses short.\n\nThe buyer of any stock has some reason for his action.\nHe has heard that the stock is going up; he believes that\nit is selling below its value, he sees that a bull market is\nunder way and believes that this stock will go up as much\nas any other. These and similar reasons lead to buying.\n\nIt is obvious that in all but one of these cases the buyer\ndoes not profess to know anything definitely about the\nstock he buys. He acts on the suggestions or advice of\nothers. Points are good when they are good, and under\nsome conditions can very wisely be followed. There is\nnothing better in trading than to know that a great opera-\ntor or a great syndicate intends for good reasons to move\nthe price of a stock from a lower to a higher figure."
+    },
+    {
+      "title": "The Stop Order as Protection Against Overconfidence in Tips",
+      "concept": "Stop Loss Order",
+      "category": "psychology",
+      "tags": [
+        "overconfidence",
+        "stop-loss",
+        "protection",
+        "neutral",
+        "guesswork",
+        "bearish-risk"
+      ],
+      "synopsis": "Because even good operators change their plans and traders acting on tips have only partial assurance of success, the stop order is the trader's true protection when a position is really just an informed guess.",
+      "signals": [
+        "Position was entered on a 'point' from even a reputable source, not independent analysis",
+        "Market participant offers reassurance that 'the market is all right' after price starts declining",
+        "No stop order in place to cap the downside of a tip-based trade"
+      ],
+      "psychology": "Even great operators and syndicates change their minds about moving a stock, so blind trust in tips leads to overconfidence; a stop order removes reliance on hope or reassurance and enforces discipline.",
+      "keywords": {
+        "chart": [
+          "stop order trigger",
+          "price decline after entry",
+          "failed breakout"
+        ],
+        "news_sentiment": [
+          "market reassurance rumors",
+          "operator changes plans",
+          "bull account commentary"
+        ]
+      },
+      "content": "But almost everybody learns by sad experience that the\n\"best laid plans of mice and men gang aft agley.\" Great\noperators change their minds about the expediency of mar-\nket movements and most of them have learned that it is\none thing to will and another to do in stock speculation.\n\nHence the trader who takes a point, even from good\nsources, has only partial assurance of profitable results.\n\nHis true protection in such a case lies in a stop order.\nIf the price advances, well and good, but if it declines his\nstop order cuts his loss short, while those who do not stop\nthe loss, but who listen to assurances that the market is\nall right, often see larger losses in the end."
+    },
+    {
+      "title": "Stop Order Sizing and the Asymmetry of Small vs. Large Losses",
+      "concept": "Stop Loss Order",
+      "category": "risk",
+      "tags": [
+        "stop-loss",
+        "position-sizing",
+        "loss-aversion",
+        "over-confidence",
+        "neutral",
+        "guesswork"
+      ],
+      "synopsis": "A general rule of stopping losses within two or three points keeps individual losses small ($200) and painless, whereas positions held on over-confidence without stops can produce far larger losses ($1,500–$3,500).",
+      "signals": [
+        "Purchase made purely on points, tendencies, or rumors with no fundamental conviction",
+        "Stop set roughly two to three points from purchase price",
+        "Large loss in the account traceable to a position held past reasonable evidence out of over-confidence"
+      ],
+      "psychology": "Traders feel little regret over many small, systematic stop-out losses, but deeply lament the rare large loss caused by over-confidence in an unsound position — illustrating that consistent small losses are psychologically and financially preferable to occasional large ones.",
+      "keywords": {
+        "chart": [
+          "2-3 point stop distance",
+          "purchase price stop reference"
+        ],
+        "news_sentiment": [
+          "rumor-driven trades",
+          "speculative point buying"
+        ]
+      },
+      "content": "The general rule is to stop losses within a range of two\nor three points from the purchase price. All purchases\non points, tendencies and rumors should be regarded as\nguesses and protected by stop orders. Traders, looking\nover their accounts, seldom lament the losses of $200,\nwhich they find scattered through their books as the result\nof stops, but they deeply lament the $1,500 or the $3,500\nlosses which reflect over-confidence in a position which\nproved unsound."
+    },
+    {
+      "title": "Dynamic Stop Placement: Varying Distance With Market Behavior and Pyramiding",
+      "concept": "Trailing Stop",
+      "category": "risk",
+      "tags": [
+        "trailing-stop",
+        "pyramiding",
+        "bull-market",
+        "toppiness",
+        "bullish",
+        "reaction",
+        "swing"
+      ],
+      "synopsis": "Stop distance should not be fixed — it should widen or tighten based on how a reaction unfolds and how far a stock has advanced, and stops matter most at entry and during pyramiding, least once a position is well-established and slowly advancing.",
+      "signals": [
+        "5-point (or similar) reaction within an established bull market after purchase near a prior high",
+        "Further 2-point decline beyond the initial reaction, suggesting a larger down-swing",
+        "Stock recovers and is repurchased near original price — widen stop to ~3 points on re-entry",
+        "Stock advances several points and shows 'toppiness' — tighten stop to ~2 points",
+        "Pyramiding: buying more stock on every point of an advance, relying on the stop to protect accumulated profit",
+        "Stock well-bought and slowly advancing — stop set further away to avoid small setbacks"
+      ],
+      "psychology": "Stops are least reliable in hindsight (often triggered on moves that reverse), but disciplined, context-sensitive placement protects against both premature stop-outs and the risk of turning a profit into a loss during aggressive pyramiding.",
+      "keywords": {
+        "chart": [
+          "5-point reaction",
+          "toppiness pattern",
+          "pyramiding entries",
+          "trailing stop distance",
+          "bull market swing"
+        ],
+        "news_sentiment": [
+          "December 1899 bull market",
+          "Union Pacific price action",
+          "bull account performance"
+        ]
+      },
+      "content": "The difficulty with stop orders is that they are fre-\nquently exercised when the event shows that the loss need\nnot have been taken. There is no help for this, but the\nplacing of a stop order can be wisely varied by the circum-\nstances of a given case. Suppose, for instance, that the\n5-year movement showed a bull market to be in progress;\nthat there has come in this advance a 5-point reaction in a\nstock like Union Pacific and that a purchase had been\nmade 5 points from the previous highest.\n\nIf the price declined 2 points more in such a case, it\nwould probably be wise to exercise the stop order as the\nfall would suggest a down swing of larger proportions than\nhad been anticipated. It might be such a move as occurred\nin December, 1899, when stop orders proved exceedingly\nprofitable in bull accounts. If the price subsequently re-\ncovered the 2 points, and the stock was repurchased at\nabout the original price, it would probably be wise to put\nthe stop order the next time about 3 points away, under a\nbelief that the stock would not go quite so low as it went\nbefore and that the stop order would therefore not be exe-\ncuted.\n\nIf this reasoning proved sound, and the price advanced,\nthe stop order could wisely be kept 3 points below the\nmarket price until the stock had advanced several points,\nand showed signs of what is called \"toppiness.\" Then it\nmight be well to advance the stop order to 2 points and\nawait developments. The stop order is of primary import-\nance when a purchase is first made and when its wisdom\nis in doubt. It is also of primary importance in pyramid-\ning; that is, where stock is being bought on an advancing\nmarket every point up, because in such a case the stop order\nis relied upon to prevent the turning of a profit into a loss.\nIt is of importance when a stock has had its normal swing\nfor the purpose of saving most of the profit if a reaction\ncomes, while leaving a chance open for further advance.\nIt is of least importance when a stock has been well bought\nand is slowly advancing. It should be set further away\nfrom the market at such a time than any other so as to\navoid being caught on the small setbacks which occur in\nan advancing period."
+    },
+    {
+      "title": "Who Should Use Stop Orders, and How They Execute",
+      "concept": "Stop Loss Order",
+      "category": "risk",
+      "tags": [
+        "stop-order",
+        "liquidity",
+        "active-stocks",
+        "small-operator",
+        "execution",
+        "neutral"
+      ],
+      "synopsis": "Stop orders let a speculator trade freely and in larger size in active stocks of uncertain value, and especially benefit small, out-of-town, and timid operators — but they should only be used in liquid, active stocks, since a stop order becomes a market order once triggered and can execute badly in thin markets.",
+      "signals": [
+        "Stock is actively traded with a large, liquid market — suitable for stop orders",
+        "Stock is inactive/thinly traded — stop orders risky due to poor execution ('slaughtered')",
+        "Stop order triggers the moment a transaction occurs at the stop price, then must be filled at best available price even if worse than the stop"
+      ],
+      "psychology": "The stop order suits the active speculator willing to take small losses for a chance at a large profit 'once in four or five attempts,' and gives confidence to the small, out-of-town, or timid operator who lacks the ability to closely monitor the market.",
+      "keywords": {
+        "chart": [
+          "liquidity screen",
+          "average daily volume",
+          "bid-ask spread"
+        ],
+        "news_sentiment": [
+          "thin market warning",
+          "active stock speculation",
+          "small investor trading behavior"
+        ]
+      },
+      "content": "By means of a stop order, an operator can trade freely\nin active stocks of uncertain value, which he would not\nventure to touch as an investment. By it, he can trade\nin much larger amounts than he could otherwise undertake\nto protect. The stop order is the friend of the active specu-\nlator, who wants to make a quick dash for a large profit\nand who is willing to make small losses in the hope of get-\nting a good run once in four or five attempts. It is the\nfriend of the small operator, the out-of-town operator and\nthe timid operator. It should be applied, however, only\nin active stocks where there is a large market. Stop or-\nders should not be given in inactive stocks, as the seller\nmay be slaughtered in their execution.\n\nA stop order to sell 100 shares of Union Pacific at 75\nmeans that the stock must be sold at the best price obtain-\nable as soon as there has been a transaction at 75. If the\nbest price were 74 or 73, it would still be the duty of the\nbroker to sell. Hence the importance of not giving such\norders in stocks where wide differences in quotations may\nbe expected."
+    }
+  ]
+}

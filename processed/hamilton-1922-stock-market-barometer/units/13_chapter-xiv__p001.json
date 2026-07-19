@@ -1,0 +1,43 @@
+{
+  "book": "hamilton-1922-stock-market-barometer",
+  "chapter": "13_chapter-xiv",
+  "passage": 1,
+  "units": [
+    {
+      "title": "The Barometer's Historical Record Is Too Brief to Be Conclusive",
+      "concept": null,
+      "category": "trend-framework",
+      "tags": [
+        "dow-theory",
+        "confirmation",
+        "sample-size",
+        "neutral",
+        "long-term",
+        "railroad-stocks",
+        "industrial-average",
+        "data-limitations"
+      ],
+      "synopsis": "Hamilton cautions that the double-average barometer (industrials and rails) is only backed by a little over a quarter-century of reliable data, and that the requirement for rail and industrial averages to confirm each other implicitly admits that fewer than forty stocks may not give a fully inclusive picture of the market.",
+      "signals": [
+        "Twenty active railroad stocks must confirm the twenty industrial stocks before a signal is considered valid",
+        "Any average record shorter than roughly a quarter century should be treated as of limited teaching value",
+        "Older, sparser records (e.g. a handful of miscellaneous stocks compiled long after the fact) lack the trustworthiness of a contemporaneously kept double average"
+      ],
+      "psychology": "Warns against overconfidence in a short or thin data sample being mistaken for a fully reliable, conclusive barometer — a caution against reading too much certainty into a limited historical record.",
+      "keywords": {
+        "chart": [
+          "dow theory confirmation",
+          "industrial average vs railroad average",
+          "double average barometer",
+          "historical average record length"
+        ],
+        "news_sentiment": [
+          "reliability of stock market averages",
+          "data sample size critique",
+          "Dow Jones historical record limitations"
+        ]
+      },
+      "content": "A Record Too Brief\n\nTo a student of history — and the writer modestly\nclaims to be something of the kind himself — it is\nsource of unceasing regret that there is relatively so\nlittle real history to study. Our table of averages is\nonly truly effective for rather over a quarter of a\ncentury. When we say that the twenty active railroad\nstocks must confirm the twenty industrials it seems to\nme that this implies, at least in part, that less than\nforty stocks do hot give a sufficiently inclusive picture\nof the market. I might, in some subsequent discus-\nsion, offer a partial and incomplete record of the years\nfrom i860 to 1 8 80, with an average high and low,\nmonth by month, of fifteen miscellaneous stocks. I\nmay as well say now that I do not think that it has\nany conclusive teaching value ; or that if it had been\nkept contemporaneously with the events of that time,\nand not compiled years after, it would have given\nbusiness anything like the thoroughly trustworthy indi-\ncations which we can read in the more perfect double-\naverage barometer of to-day."
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "book": "hamilton-1922-stock-market-barometer",
+  "chapter": "19_chapter-xx",
+  "passage": 1,
+  "units": [
+    {
+      "title": "Regulatory Overreach as a True Psychological Condition Behind Market Moves",
+      "concept": null,
+      "category": "psychology",
+      "tags": [
+        "psychology",
+        "confidence",
+        "regulation",
+        "bearish",
+        "sentiment",
+        "macro",
+        "railroads"
+      ],
+      "synopsis": "Hamilton argues that heavy-handed government regulation of a core industry (railroads) has produced a genuine collective psychological condition — a loss of self-trust and fear of relying on free supply-and-demand — and that this psychology is one of the real causes behind significant movements in the market averages.",
+      "signals": [
+        "Widespread government interference or regulation targeting a large, foundational industry",
+        "Public/business rhetoric shifting toward distrust of free-market self-correction",
+        "A dominant sector (e.g., railroads) large enough that pressure on it ripples through all industry and shows up in the averages",
+        "Recognition that this pattern in the averages traces back to a psychological cause, not just isolated business facts"
+      ],
+      "psychology": "Collective loss of trust in the free market's ability to self-regulate, leading to reliance on bureaucratic control out of fear rather than confidence; this societal anxiety is described as a 'true psychological condition' rather than empty jargon.",
+      "keywords": {
+        "chart": [
+          "railroad index decline",
+          "industrials vs rails divergence",
+          "broad average weakness"
+        ],
+        "news_sentiment": [
+          "government regulation business",
+          "railroad regulation confidence",
+          "loss of business confidence",
+          "bureaucracy business investment"
+        ]
+      },
+      "content": "We are not wandering from the point. We are\ntracing one of the causes of the most significant move-\nment shown in our averages. You cannot hit the rail-\nroads without hitting everything else, because the\nmanufacturers of railroad supplies, as represented in\nthe imposing list of the Railway Business Association,\nconstitute a part of our national manufacturing indus-\ntry so large that it swings all industry with it. If\nthere is one word which has grown wearisome, from\nconstant use and misuse in the era of quackery from\nwhich we are only slowly emerging, that word is \"psy-\nchology.** But here is a true psychological condition.\nWe have lost trust in ourselves. We have meddled\nso disastrously with the law of supply and demand\nthat we cannot bring ourselves to the radical step of\nletting it alone.\n\nYou cannot have real freedom in a country where\nyou have no freedom in business. There is no tyranny\nso hard, because none so stupid, as that of bureaucracy."
+    },
+    {
+      "title": "Bull Market Culmination Amid Recurring Loss of Confidence",
+      "concept": "Bull Market Culmination",
+      "category": "trend-framework",
+      "tags": [
+        "bearish",
+        "bull-market",
+        "trend-reversal",
+        "cycle",
+        "confidence",
+        "macro",
+        "historical-parallel"
+      ],
+      "synopsis": "Hamilton closes by warning that the same historical pattern of lost confidence and anti-business sentiment (as in the Populist era) could resurface just as the current bull market tops out and starts flashing bear-side signals.",
+      "signals": [
+        "Bull market reaching a late/culminating stage",
+        "Averages beginning to give early signals on the bear side",
+        "Recurrence of political/business hostility and loss of confidence historically associated with prior depressions"
+      ],
+      "psychology": "Anticipatory fear that a societal lack of confidence and trust, once present during a past era of depression (Populism), could reappear precisely at the turning point of a bull market, amplifying the shift into a bear phase.",
+      "keywords": {
+        "chart": [
+          "bull market top",
+          "trend reversal signal",
+          "bear market onset",
+          "average topping pattern"
+        ],
+        "news_sentiment": [
+          "bull market culmination",
+          "Populism depression confidence",
+          "bear signals business sentiment",
+          "loss of trust economy"
+        ]
+      },
+      "content": "Are we to try again the experiment which was made during\nthe second Cleveland administration? Is that era of\nPopulism and depression, of entire lack of confidence\nor trust in ourselves, what we shall run into when the\npresent bull market culminates and begins to give\nsignals on the bear side?"
+    }
+  ]
+}

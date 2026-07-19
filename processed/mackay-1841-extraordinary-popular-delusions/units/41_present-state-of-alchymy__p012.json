@@ -1,0 +1,85 @@
+{
+  "book": "mackay-1841-extraordinary-popular-delusions",
+  "chapter": "41_present-state-of-alchymy",
+  "passage": 12,
+  "units": [
+    {
+      "title": "The Convulsionaries of St. Médard: Self-Reinforcing Mass Hysteria",
+      "concept": "Mass Hysteria / Crowd Contagion",
+      "category": "psychology",
+      "tags": [
+        "mania",
+        "herd-behavior",
+        "contagion",
+        "extreme-conviction",
+        "self-destructive",
+        "groupthink",
+        "euphoria",
+        "frenzy"
+      ],
+      "synopsis": "A crowd of believers gathered at a shrine reinforced each other into escalating states of frenzy, with individuals seeking ever more extreme suffering to prove or validate their conviction, illustrating how group excitement can spiral into self-destructive extremity.",
+      "signals": [
+        "Large crowds converging around a single unifying belief or figure",
+        "Participants visibly working themselves up into fits or extreme states by observing others do the same",
+        "Individuals seeking increasingly intense stimulus (harder blows, greater pain) to sustain satisfaction, showing rising 'tolerance' to the extreme behavior",
+        "Onlookers/skeptics rationalizing the frenzy with pseudo-scientific explanations (e.g. attributing it to magnetism)",
+        "Behavior spreading and intensifying purely through social proximity and mutual reinforcement rather than individual reasoning"
+      ],
+      "psychology": "Social proof and contagion cause individuals in a crowd to escalate behavior beyond what any one person would do alone; participants crave ever-greater intensity to keep validating their belief, mirroring how market manias require increasingly extreme moves or risk-taking to keep participants convinced, often ending only when the capacity for further escalation is exhausted.",
+      "keywords": {
+        "chart": [
+          "blow-off top",
+          "parabolic move",
+          "capitulation",
+          "euphoria peak",
+          "exhaustion spike"
+        ],
+        "news_sentiment": [
+          "mass hysteria",
+          "crowd frenzy",
+          "irrational exuberance",
+          "extreme sentiment",
+          "speculative mania",
+          "herd behavior"
+        ]
+      },
+      "content": "Early in the eighteenth century the attention of Europe was directed to a very remarkable instance of fanaticism, which has been claimed by the animal magnetists as a proof of their science. The _Convulsionaries of St. Medard_, as they were called, assembled in great numbers round the tomb of their favourite saint, the Jansenist priest Paris, and taught one another how to fall into convulsions. They believed that St. Paris would cure all their infirmities; and the number of hysterical women and weak-minded persons of all descriptions that flocked to the tomb from far and near was so great as daily to block up all the avenues leading to it. Working themselves up to a pitch of excitement, they went off one after the other into fits, while some of them, still in apparent possession of all their faculties, voluntarily exposed themselves to sufferings which on ordinary occasions would have been sufficient to deprive them of life. The scenes that occurred were a scandal to civilisation and to religion--a strange mixture of obscenity, absurdity, and superstition. While some were praying on bended knees at the shrine of St. Paris, others were shrieking and making the most hideous noises. The women especially exerted themselves. On one side of the chapel there might be seen a score of them, all in convulsions; while at another as many more, excited to a sort of frenzy, yielded themselves up to gross indecencies. Some of them took an insane delight in being beaten and trampled upon. One in particular, according to Montégre, whose account we quote,[70] was so enraptured with this ill-usage, that nothing but the hardest blows would satisfy her. While a fellow of Herculean strength was beating her with all his might with a heavy bar of iron, she kept continually urging him to renewed exertion. The harder he struck the better she liked it, exclaiming all the while, \"Well done, brother, well done! Oh, how pleasant it is! what good you are doing me! Courage, my brother, courage; strike harder, strike harder still!\" Another of these fanatics had, if possible, a still greater love for a beating. Carré de Montgeron, who relates the circumstance, was unable to satisfy her with sixty blows of a large sledge-hammer. He afterwards used the same weapon with the same degree of strength, for the sake of experiment, and succeeded in battering a hole in a stone wall at the twenty-fifth stroke. Another woman, named Sonnet, laid herself down on a red-hot brazier without flinching, and acquired for herself the nickname of the _Salamander_; while others, desirous of a more illustrious martyrdom, attempted to crucify themselves. M. Deleuze, in his critical history of _Animal Magnetism_, attempts to prove that this fanatical frenzy was produced by magnetism, and that these mad enthusiasts magnetised each other without being aware of it. As well might he insist that the fanaticism which tempts the Hindoo bigot to keep his arms stretched in a horizontal position till the sinews wither, or his fingers closed upon his palms till the nails grow out of the backs of his hands, is also an effect of magnetism!\n\n[70] _Dictionaire des Sciences Médicales_--Article _Convulsionnaires_, par Montégre."
+    },
+    {
+      "title": "From Academic Curiosity to Charismatic Promoter: The Origin Chain of Animal Magnetism",
+      "concept": null,
+      "category": "psychology",
+      "tags": [
+        "origin-story",
+        "legitimization",
+        "precursor",
+        "credentialism",
+        "fringe-theory",
+        "germany",
+        "history"
+      ],
+      "synopsis": "A fringe theory (magnetism) was kept alive for decades by credentialed academics before being passed to a single individual, Anton Mesmer, who transformed it into the full-blown movement of Animal Magnetism, illustrating how borrowed institutional credibility can incubate an idea before a promoter turns it into a mass phenomenon.",
+      "signals": [
+        "A niche or fringe theory persisting quietly within a credentialed institution (university, clergy) for an extended period before wider spread",
+        "A credentialed figure (professor, priest) lending legitimacy to the theory through practical application (e.g. steel-plate cures)",
+        "Transmission of the idea from the legitimizing figure to a single ambitious individual who then builds an independent theory and following on top of it",
+        "The point of transmission (a specific year/date) marking the shift from obscure academic interest to the founding of a named movement"
+      ],
+      "psychology": "Ideas that later become mass manias often incubate for years under the cover of institutional or expert credibility before a single charismatic figure repackages and popularizes them, borrowing the earlier legitimacy to accelerate adoption once promoted to a broader audience.",
+      "keywords": {
+        "chart": [
+          "early-stage accumulation",
+          "pre-mania base"
+        ],
+        "news_sentiment": [
+          "expert endorsement",
+          "emerging theory",
+          "early adopters",
+          "credibility transfer",
+          "founder narrative"
+        ]
+      },
+      "content": "For a period of sixty or seventy years magnetism was almost wholly confined to Germany. Men of sense and learning devoted their attention to the properties of the loadstone; and one Father Hell, a Jesuit, and professor of astronomy at the University of Vienna, rendered himself famous by his magnetic cures. About the year 1771 or 1772 he invented steel-plates of a peculiar form, which he applied to the naked body as a cure for several diseases. In the year 1774 he communicated his system to Anthony Mesmer. The latter improved upon the ideas of Father Hell, constructed a new theory of his own, and became the founder of ANIMAL"
+    }
+  ]
+}

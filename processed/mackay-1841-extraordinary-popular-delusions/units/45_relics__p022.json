@@ -1,0 +1,153 @@
+{
+  "book": "mackay-1841-extraordinary-popular-delusions",
+  "chapter": "45_relics",
+  "passage": 22,
+  "units": [
+    {
+      "title": "Misapplied Scripture Fueling Witch-Hunt Fury",
+      "concept": "Mass Hysteria",
+      "category": "psychology",
+      "tags": [
+        "mass-hysteria",
+        "misinterpretation",
+        "escalation",
+        "fear",
+        "groupthink",
+        "historical-analogy",
+        "neutral"
+      ],
+      "synopsis": "A misreading of Mosaic law against pretend-diviners was seized upon by already-superstitious minds and used to justify escalating persecution, showing how an ambiguous authoritative text can be twisted to license violence that latent fear was already primed to commit.",
+      "signals": [
+        "an ambiguous authoritative text or rule being reinterpreted to fit a pre-existing belief",
+        "latent fear or superstition present before the triggering justification appears",
+        "sudden escalation from private belief to organized collective action",
+        "appeal to authority (religious, legal, institutional) used to legitimize action already desired"
+      ],
+      "psychology": "Crowds convert dormant fear into destructive action once they find (or manufacture) an authoritative pretext; the misreading did not create the fear, it simply gave existing dread permission to act.",
+      "keywords": {
+        "chart": [
+          "panic selling",
+          "capitulation candle",
+          "blow-off move",
+          "sentiment extreme"
+        ],
+        "news_sentiment": [
+          "mass hysteria",
+          "witch hunt",
+          "moral panic",
+          "scapegoating",
+          "regulatory overreaction"
+        ]
+      },
+      "content": "A misunderstanding of the famous text of the Mosaic law, \"Thou shalt not\nsuffer a witch to live,\" no doubt led many conscientious men astray, whose\nsuperstition, warm enough before, wanted but a little corroboration to\nblaze out with desolating fury. In all ages of the world men have tried to\nhold converse with superior beings, and to pierce by their means the\nsecrets of futurity. In the time of Moses, it is evident that there were\nimpostors who trafficked upon the credulity of mankind, and insulted the\nsupreme majesty of the true God by pretending to the power of divination.\nHence the law which Moses, by Divine command, promulgated against these\ncriminals; but it did not follow, as the superstitious monomaniacs of the\nmiddle ages imagined, that the Bible established the existence of the\npower of divination by its edicts against those who pretended to it. From\nthe best authorities, it appears that the Hebrew word, which has been\nrendered _venefica_ and _witch_, means a poisoner and divineress, a\ndabbler in spells, or fortune-teller. The modern witch was a very\ndifferent character, and joined to her pretended power of foretelling\nfuture events that of working evil upon the life, limbs, and possessions\nof mankind. This power was only to be acquired by an express compact,\nsigned in blood, with the devil himself, by which the wizard or witch\nrenounced baptism, and sold his or her immortal soul to the evil one,\nwithout any saving clause of redemption."
+    },
+    {
+      "title": "Superstition as a Placeholder for Scientific Ignorance",
+      "concept": "Narrative Fallacy",
+      "category": "behavioral-bias",
+      "tags": [
+        "narrative-fallacy",
+        "uncertainty",
+        "pattern-seeking",
+        "superstition",
+        "rationalization",
+        "neutral"
+      ],
+      "synopsis": "Before natural laws were understood, unexplained phenomena were automatically attributed to supernatural agency; once science explained the mechanism, the fear and mystique dissolved entirely.",
+      "signals": [
+        "an anomalous or unexplained event occurring with no immediately obvious cause",
+        "rapid adoption of a dramatic or supernatural-sounding explanation to fill the gap",
+        "the explanation persisting only until a rational, mechanistic account displaces it",
+        "fear or awe around the event fading once its cause is understood, not before"
+      ],
+      "psychology": "The mind cannot tolerate an unexplained gap and will fill it with the most available dramatic narrative rather than wait for evidence; once a rational cause is supplied, the emotional charge collapses.",
+      "keywords": {
+        "chart": [
+          "unexplained gap",
+          "unusual volume spike",
+          "anomalous price move",
+          "no-news rally"
+        ],
+        "news_sentiment": [
+          "speculation",
+          "rumor-driven move",
+          "unconfirmed explanation",
+          "narrative-driven rally"
+        ]
+      },
+      "content": "There are so many wondrous appearances in nature for which science and\nphilosophy cannot even now account, that it is not surprising that, when\nnatural laws were still less understood, men should have attributed to\nsupernatural agency every appearance which they could not otherwise\nexplain. The merest tyro now understands various phenomena which the\nwisest of old could not fathom. The schoolboy knows why, upon high\nmountains, there should on certain occasions appear three or four suns in\nthe firmament at once, and why the figure of a traveller upon one eminence\nshould be reproduced, inverted and of a gigantic stature, upon another. We\nall know the strange pranks which imagination can play in certain\ndiseases; that the hypochondriac can see visions and spectres; and that\nthere have been cases in which men were perfectly persuaded that they were\nteapots. Science has lifted up the veil, and rolled away all the fantastic\nhorrors in which our forefathers shrouded these and similar cases. The man\nwho now imagines himself a wolf is sent to the hospital instead of to the\nstake, as in the days of the witch mania; and earth, air, and sea are\nunpeopled of the grotesque spirits that were once believed to haunt them."
+    },
+    {
+      "title": "Trivialized Evil: Comic Belief Enabling Serious Atrocity",
+      "concept": "Normalization of Deviance",
+      "category": "psychology",
+      "tags": [
+        "normalization",
+        "escalation",
+        "groupthink",
+        "folklore",
+        "trivialization",
+        "neutral"
+      ],
+      "synopsis": "The devil was popularly staged as a clownish, easily-mocked figure for public amusement, yet this same trivialized belief system underlay real persecution and death — a joke and a horror sharing one root belief, depending only on how seriously it was acted upon.",
+      "signals": [
+        "a dangerous belief or narrative being widely treated as entertainment or a joke",
+        "gradual desensitization to the belief's real implications through repeated comic framing",
+        "the same belief later invoked to justify serious, destructive real-world action",
+        "reflection revealing that what seemed merely absurd caused genuine harm once taken seriously"
+      ],
+      "psychology": "Treating a hazardous belief playfully lowers a crowd's resistance to it, so that when the belief is later invoked in earnest, the population has already been primed to accept it without scrutiny.",
+      "keywords": {
+        "chart": [
+          "speculative mania",
+          "meme-driven rally",
+          "euphoric blow-off top"
+        ],
+        "news_sentiment": [
+          "hype cycle",
+          "speculative frenzy",
+          "irrational exuberance",
+          "mania",
+          "meme stock"
+        ]
+      },
+      "content": "Before entering further into the history of Witchcraft, it may be as well\nif we consider the absurd impersonation of the evil principle formed by\nthe monks in their legends. We must make acquaintance with the _primum\nmobile_, and understand what sort of a personage it was who gave the\nwitches, in exchange for their souls, the power to torment their\nfellow-creatures. The popular notion of the devil was, that he was a\nlarge, ill-formed, hairy sprite, with horns, a long tail, cloven feet, and\ndragon's wings. In this shape he was constantly brought on the stage by\nthe monks in their early \"miracles\" and \"mysteries.\" In these\nrepresentations he was an important personage, and answered the purpose of\nthe clown in the modern pantomime. The great fun for the people was to see\nhim well belaboured by the saints with clubs or cudgels, and to hear him\nhowl with pain as he limped off, maimed by the blow of some vigorous\nanchorite. St. Dunstan generally served him the glorious trick for which\nhe is renowned, catching hold of his nose with a pair of red-hot pincers,\ntill\n\n\"Rocks and distant dells resounded with his cries.\"\n\nSome of the saints spat in his face, to his very great annoyance; and\nothers chopped pieces off of his tail, which, however, always grew on\nagain. This was paying him in his own coin, and amused the populace\nmightily, for they all remembered the scurvy tricks he had played them and\ntheir forefathers. It was believed that he endeavoured to trip people up\nby laying his long invisible tail in their way, and giving it a sudden\nwhisk when their legs were over it;--that he used to get drunk, and swear\nlike a trooper, and be so mischievous in his cups as to raise tempests and\nearthquakes, to destroy the fruits of the earth, and the barns and\nhomesteads of true believers;--that he used to run invisible spits into\npeople by way of amusing himself in the long winter evenings, and to\nproceed to taverns and regale himself with the best, offering in payment\npieces of gold which, on the dawn of the following morning, invariably\nturned into slates. Sometimes, disguised as a large drake, he used to lurk\namong the bulrushes, and frighten the weary traveller out of his wits by\nhis awful quack. The reader will remember the lines of Burns in his\naddress to the \"De'il,\" which so well express the popular notion on this\npoint:\n\n\"Ae dreary, windy, winter night,\nThe stars shot down wi' sklentin light,\nWi' you mysel, I got a fright\nAyont the lough;\nYe, like a rash-bush, stood in sight\nWi' waving sough.\n\nThe cudgel in my nieve did shake,\nEach bristled hair stood like a stake,\nWhen wi' an eldritch stour, 'quaick! quaick!'\nAmong the springs\nAwa' ye squattered, like a drake,\nOn whistling wings.\"\n\nIn all the stories circulated and believed about him, he was represented\nas an ugly, petty, mischievous spirit, who rejoiced in playing off all\nmanner of fantastic tricks upon poor humanity. Milton seems to have been\nthe first who succeeded in giving any but a ludicrous description of him.\nThe sublime pride, which is the quintessence of evil, was unconceived\nbefore his time. All other limners made him merely grotesque, but Milton\nmade him awful. In this the monks shewed themselves but miserable\nromancers; for their object undoubtedly was to represent the fiend as\nterrible as possible. But there was nothing grand about their Satan; on\nthe contrary, he was a low, mean devil, whom it was easy to circumvent,\nand fine fun to play tricks with. But, as is well and eloquently remarked\nby a modern writer,[23] the subject has also its serious side. An Indian\ndeity, with its wild distorted shape and grotesque attitude, appears\nmerely ridiculous when separated from its accessories and viewed by\ndaylight in a museum; but restore it to the darkness of its own hideous\ntemple, bring back to our recollection the victims that have bled upon its\naltar or been crushed beneath its car, and our sense of the ridiculous\nsubsides into aversion and horror. So, while the superstitious dreams of\nformer times are regarded as mere speculative insanities, we may be for a\nmoment amused with the wild incoherencies of the patients; but when we\nreflect that out of these hideous misconceptions of the principle of evil\narose the belief in witchcraft--that this was no dead faith, but one\noperating on the whole being of society, urging on the wisest and the\nmildest to deeds of murder, or cruelties scarcely less than murder--that\nthe learned and the beautiful, young and old, male and female, were\ndevoted by its influence to the stake and the scaffold--every feeling\ndisappears, except that of astonishment that such things could be, and\nhumiliation at the thought that the delusion was as lasting as it was\nuniversal.\n\n[23] See article on \"Demonology\" in the sixth volume of the\n_Foreign Quarterly Review_."
+    },
+    {
+      "title": "False Precision in a Fabricated Belief System (Demonology)",
+      "concept": "Illusion of Precision",
+      "category": "behavioral-bias",
+      "tags": [
+        "false-precision",
+        "overconfidence",
+        "pseudo-authority",
+        "fabrication",
+        "credibility",
+        "neutral"
+      ],
+      "synopsis": "Demonologists built an elaborate taxonomy of invented demons, right down to an oddly exact headcount and military-style organization, lending a false air of rigor and authority to an entirely fabricated belief system.",
+      "signals": [
+        "suspiciously exact numbers attached to an unverifiable or invented claim",
+        "elaborate classification or hierarchy imposed on something with no empirical basis",
+        "citation of specific figures or 'expert' compilers used as proof of authenticity",
+        "widespread public/professional acceptance of a claim due to its apparent specificity rather than evidence"
+      ],
+      "psychology": "Precise-sounding figures and formal taxonomies create an illusion of expert knowledge, making a baseless claim feel authoritative and increasing crowd belief in it without any underlying evidence.",
+      "keywords": {
+        "chart": [
+          "precise price target",
+          "curve-fit indicator",
+          "over-optimized backtest",
+          "spurious signal"
+        ],
+        "news_sentiment": [
+          "overconfident forecast",
+          "spurious precision",
+          "pseudo-scientific analysis",
+          "false authority"
+        ]
+      },
+      "content": "Besides this chief personage, there was an infinite number of inferior\ndemons, who played conspicuous parts in the creed of witchcraft. The pages\nof Bekker, Leloyer, Bodin, Delrio, and De Lancre, abound with descriptions\nof the qualities of these imps, and the functions which were assigned\nthem. From these authors,--three of whom were commissioners for the trial\nof witches, and who wrote from the confessions made by the supposed\ncriminals and the evidence delivered against them,--and from the more\nrecent work of M. Jules Garinet, the following summary of the creed has\nbeen, with great pains, extracted. The student who is desirous of knowing\nmore is referred to the works in question; he will find enough in every\nleaf to make his blood curdle with shame and horror: but the purity of\nthese pages shall not be soiled by any thing so ineffably humiliating and\ndisgusting as a complete exposition of them; what is here culled will be a\nsufficient sample of the popular belief, and the reader would but lose\ntime who should seek in the writings of the demonologists for more ample\ndetails. He will gain nothing by lifting the veil which covers their\nunutterable obscenities, unless, like Sterne, he wishes to gather fresh\nevidence of \"what a beast man is.\" In that case, he will find plenty there\nto convince him that the beast would be libelled by the comparison.\n\nIt was thought that the earth swarmed with millions of demons of both\nsexes, many of whom, like the human race, traced their lineage up to Adam,\nwho after the fall was led astray by devils, assuming the forms of\nbeautiful women to deceive him. These demons \"increased and multiplied\"\namong themselves with the most extraordinary rapidity. Their bodies were\nof the thin air, and they could pass through the hardest substances with\nthe greatest ease. They had no fixed residence or abiding place, but were\ntossed to and fro in the immensity of space. When thrown together in great\nmultitudes, they excited whirlwinds in the air and tempests in the waters,\nand took delight in destroying the beauty of nature and the monuments of\nthe industry of man. Although they increased among themselves like\nordinary creatures, their numbers were daily augmented by the souls of\nwicked men, of children still-born, of women who died in childbed, and of\npersons killed in duels. The whole air was supposed to be full of them,\nand many unfortunate men and women drew them by thousands into their\nmouths and nostrils at every inspiration; and the demons, lodging in their\nbowels or other parts of their bodies, tormented them with pains and\ndiseases of every kind, and sent them frightful dreams. St. Gregory of\nNice relates a story of a nun who forgot to say her _benedicite_ and make\nthe sign of the cross before she sat down to supper, and who in\nconsequence swallowed a demon concealed among the leaves of a lettuce.\nMost persons said the number of these demons was so great that they could\nnot be counted, but Wierus asserted that they amounted to no more than\nseven millions four hundred and five thousand nine hundred and twenty-six;\nand that they were divided into seventy-two companies or battalions, to\neach of which there was a prince or captain. They could assume any shape\nthey pleased. When they were male, they were called incubi; and when\nfemale, succubi. They sometimes made themselves hideous; and at other\ntimes they assumed shapes of such transcendent loveliness, that mortal\neyes never saw beauty to compete with theirs."
+    }
+  ]
+}

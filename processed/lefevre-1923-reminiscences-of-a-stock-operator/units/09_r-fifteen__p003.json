@@ -1,0 +1,147 @@
+{
+  "book": "lefevre-1923-reminiscences-of-a-stock-operator",
+  "chapter": "09_r-fifteen",
+  "passage": 3,
+  "units": [
+    {
+      "title": "Trading on Tips, Rumors, and Superstition",
+      "concept": "Tip-Chasing / Hot Tip Trading",
+      "category": "behavioral-bias",
+      "tags": [
+        "neutral",
+        "rumor",
+        "insider-tip",
+        "hope",
+        "greed",
+        "denial",
+        "speculation",
+        "hunches"
+      ],
+      "synopsis": "Two anecdotes show traders substituting superstitious omens (a hat reading 'WAR') and secondhand insider tips for real analysis, and reveal that traders keep courting tip-givers even after losing money because they crave the hope a tip provides.",
+      "signals": [
+        "Decision made from an arbitrary omen or coincidence rather than confirmed news",
+        "Buying/selling based on secondhand claims from an 'insider' director or connected friend",
+        "Stock weakness after a tip rationalized away as 'accumulation by insiders'",
+        "Repeated losses on the same tipster's information without abandoning the source",
+        "Reluctance to confront or alienate a tip-giver even after a costly loss"
+      ],
+      "psychology": "Traders don't chase tips because they are foolish but because tips supply 'hope cocktails' — a comforting certainty in place of the anxiety of not knowing; this need for hope makes people rationalize losses, deny betrayal, and protect the tip source rather than the account.",
+      "keywords": {
+        "chart": [
+          "rumor-driven selloff",
+          "sharp reversal after tip",
+          "gap down after dividend news",
+          "stock decline into insider selling"
+        ],
+        "news_sentiment": [
+          "war rumor market impact",
+          "insider tip stock",
+          "unconfirmed rumor trading",
+          "dividend cut announcement reaction"
+        ]
+      },
+      "content": "The Street at that time was thinking and talking of\nnothing but war with Spain. Was there to be one or not? If\nit was to be war the market would go down; not so much\non our own selling as on pressure from European holders\nof our securities. If peace, it would be a cinch to buy\nstocks, as there had been considerable declines\nprompted by the sensational clamorings of the yellow\npapers. Mr. Rogers told me the rest of the story as\nfollows:\n\n\"My friend, the broker, at whose house I had been the\nnight before, stood in the Exchange the next day\nanxiously debating in his mind which side of the market\nto play. He went over the pros and cons, but it was\nimpossible to distinguish which were rumors and which\nwere facts. There was no authentic news to guide him. At\none moment he thought war was inevitable, and on the\nnext he almost convinced himself that it was utterly\nunlikely. His perplexity must have caused a rise in his\ntemperature, for he took off his derby to wipe his fevered\nbrow. He couldn't tell whether he should buy or sell.\n\n\"He happened to look inside of his hat. There in gold\nletters was the word WAR. That was all the hunch he\nneeded. Was it not a tip from Providence via my hat? So\nhe sold a raft of stock, war was duly declared, he covered\non the break and made a killing.\" And then W. A. Rogers\nfinished, \"I never got back that hat!\"\n\nBut the prize tip story of my collection concerns one of\nthe most popular members of the New York Stock\nExchange, J. T. Hood. One day another floor trader, Bert\nWalker, told him that he had done a good turn to a\nprominent director of the Atlantic & Southern. In return\nthe grateful insider told him to buy all the A. & S. he\ncould carry. The directors were going to do something\nthat would put the stock up at least twenty-five points. All\nthe directors were not in the deal, but the majority would\nbe sure to vote as wanted.\n\nBert Walker concluded that the dividend rate was going\nto be raised. He told his friend Hood and they each\nbought a couple of thousand shares of A. & S. The stock\nwas very weak, before and after they bought, but Hood\nsaid that was obviously intended to facilitate\naccumulation by the inside clique, headed by Bert's\ngrateful friend.\n\nOn the following Thursday, after the market closed, the\ndirectors of the Atlantic & Southern met and passed the\ndividend. The stock broke six points in the first six\nminutes of trading Friday morning.\n\nBert Walker was sore as a pup. He called on the grateful\ndirector, who was broken-hearted about it and very\npenitent. He said that he had forgotten that he had told\nWalker to buy. That was the reason he had neglected to\ncall him up to tell him of a change in the plans of the\ndominant faction in the board. The remorseful director\nwas so anxious to make up that he gave Bert another tip.\nHe kindly explained that a couple of his colleagues\nwanted to get cheap stock and against his judgment\nresorted to coarse work. He had to yield to win their\nvotes. But now that they all had accumulated their full\nlines there was nothing to stop the advance. It was a\ndouble-riveted, lead-pipe cinch to buy A. & S. now.\n\nBert not only forgave him but shook hands warmly with\nthe high financier. Naturally he hastened to find his friend\nand fellow-victim. Hood, to impart the glad tidings to\nhim. They were going to make a killing. The stock had\nbeen tipped for a rise before and they bought. But now it\nwas fifteen points lower. That made it a cinch. So they\nbought five thousand shares, joint account.\n\nAs if they had rung a bell to start it, the stock broke badly\non what quite obviously was inside selling. Two\nspecialists cheerfully confirmed the suspicion. Hood sold\nout their five thousand shares. When he got through Bert\nWalker said to him, \"If that blankety-blank blanker hadn't\ngone to Florida day before yesterday I'd lick the stuffing\nout of him. Yes, I would. But you come with me.\"\n\n\"Where to?\" asked Hood.\n\n\"To the telegraph office. I want to send that skunk a\ntelegram that he'll never forget. Come on.\" Hood went\non. Bert led the way to the telegraph office. There, carried\naway by his feelings—they had taken quite a loss on the\nfive thousand shares—he composed a masterpiece of\nvituperation. He read it to Hood and finished, \"That will\ncome pretty near to showing him what I think of him.\"\n\nHe was about to slide it toward the waiting clerk when\nHood said, \"Hold on, Bert!\"\n\n\"What's the matter?\"\n\n\"I wouldn't send it,\" advised Hood earnestly.\n\n\"Why not?\" snapped Bert.\n\n\"It will make him sore as the dickens.\"\n\n\"That's what we want, isn't it?\" said Bert, looking at Hood\nin surprise.\n\nBut Hood shook his head disapprovingly and said in all\nseriousness, \"We'll never get another tip from him if you\nsend that telegram!\"\n\nA professional trader actually said that. Now what's the\nuse of talking about sucker tip-takers? Men do not take\ntips because they are bally asses but because they like\nthose hope cocktails I spoke of."
+    },
+    {
+      "title": "Rothschild's Rule: Never Buy the Bottom, Always Sell Too Soon",
+      "concept": "Never buy at the bottom and always sell too soon",
+      "category": "risk",
+      "tags": [
+        "neutral",
+        "risk-management",
+        "profit-taking",
+        "discipline",
+        "timing",
+        "greed"
+      ],
+      "synopsis": "Baron Rothschild's paradoxical secret to easy wealth-making in the market: he never tries to buy the exact bottom and always sells before the exact top.",
+      "signals": [
+        "Deliberately entering after the absolute low rather than trying to pick it",
+        "Deliberately exiting before the absolute high rather than trying to catch it",
+        "Consistency of method over attempts at perfect timing"
+      ],
+      "psychology": "Rejects the greedy pursuit of perfect entries and exits; accepting a slightly worse price in exchange for consistency and safety is framed as the actual secret to making speculation 'easy'.",
+      "keywords": {
+        "chart": [
+          "partial exit before top",
+          "buying above absolute low",
+          "scaling out of position early"
+        ],
+        "news_sentiment": [
+          "Rothschild sell too soon quote",
+          "contrarian profit-taking philosophy"
+        ]
+      },
+      "content": "Old Baron Rothschild's recipe for wealth winning applies with greater force than ever\nto speculation. Somebody asked him if making money in the Bourse was not a very difficult matter, and\nhe replied that, on the contrary, he thought it was very\neasy.\n\n\"That is because you are so rich,\" objected the\ninterviewer.\n\n\"Not at all. I have found an easy way and I stick to it. I\nsimply cannot help making money. I will tell you my\nsecret if you wish. It is this: I never buy at the bottom and\nI always sell too soon.\""
+    },
+    {
+      "title": "Judging Management Character Over Official Statistics",
+      "concept": "Qualitative assessment of management quality as an investment signal",
+      "category": "general",
+      "tags": [
+        "neutral",
+        "fundamental-analysis",
+        "management-quality",
+        "due-diligence",
+        "long-term",
+        "investing"
+      ],
+      "synopsis": "A shrewd investor ignored a railroad president's confident figures denying mismanagement and instead judged him extravagant from his wasteful use of expensive stationery, selling that stock and buying a rival railroad whose frugal president reused old envelopes as scratch paper — the frugal company proved the far better investment.",
+      "signals": [
+        "Preferring direct, first-hand investigation over accepting official assurances at face value",
+        "Reading small behavioral tells of management (wastefulness vs. frugality) as proxies for how the whole company is run",
+        "An open-door, accessible executive as a sign of a well-run, transparent company",
+        "Skepticism toward reassuring statistics offered specifically to counter bad rumors"
+      ],
+      "psychology": "Distrust of a management team's own self-serving reassurances; confidence that small, unguarded personal habits reveal true character and operating discipline better than prepared figures do.",
+      "keywords": {
+        "chart": [
+          "railroad stock swap",
+          "long-term outperformance after management-based switch",
+          "stock decline into receivership"
+        ],
+        "news_sentiment": [
+          "management credibility red flag",
+          "executive extravagance",
+          "corporate frugality signal",
+          "company receivership news",
+          "Atchison Topeka Santa Fe history"
+        ]
+      },
+      "content": "Investors are a different breed of cats. Most of them go in\nstrong for inventories and statistics of earnings and all\nsorts of mathematical data, as though that meant facts\nand certainties. The human factor is minimised as a\nrule. Very few people like to buy into a one-man business.\nBut the wisest investor I ever knew was a man who began\nby being a Pennsylvania Dutchman and followed it up by\ncoming to Wall Street and seeing a great deal of Russell\nSage.\n\nHe was a great investigator, an indefatigable Missourian.\nHe believed in asking his own questions and in doing his\nseeing with his own eyes. He had no use for another\nman's spectacles. This was years ago. It seems he held\nquite a little Atchison. Presently he began to hear\ndisquieting reports about the company and its\nmanagement. He was told that Mr. Reinhart, the\npresident, instead of being the marvel he was credited\nwith being, in reality was a most extravagant manager\nwhose recklessness was fast pushing the company into a\nmess. There would be the deuce to pay on the inevitable\nday of reckoning.\n\nThis was precisely the kind of news that was as the breath\nof life to the Pennsylvania Dutchman. He hurried over to\nBoston to interview Mr. Reinhart and ask him a few\nquestions. The questions consisted of repeating the\naccusations he had heard and then asking the president\nof the Atchison, Topeka & Santa Fe Railroad if they were\ntrue.\n\nMr. Reinhart not only denied the allegations emphatically\nbut said even more: He proceeded to prove by figures\nthat the allegators were malicious liars. The Pennsylvania\nDutchman had asked for exact information and the\npresident gave it to him, showing him what the company\nwas doing and how it stood financially, to a cent.\n\nThe Pennsylvania Dutchman thanked President Reinhart,\nreturned to New York and promptly sold all his Atchison\nholdings. A week or so later he used his idle funds to buy\na big lot of Delaware, Lackawanna & Western.\n\nYears afterward we were talking of lucky swaps and he\ncited his own case. He explained what prompted him to\nmake it.\n\n\"You see,\" he said, \"I noticed that President Reinhart,\nwhen he wrote down figures, took sheets of letter paper\nfrom a pigeonhole in his mahogany roll-top desk. It was\nfine heavy linen paper with beautifully engraved\nletterheads in two colors. It was not only very expensive\nbut worse—it was unnecessarily expensive. He would\nwrite a few figures on a sheet to show me exactly what\nthe company was earning on certain divisions or to prove\nhow they were cutting down expenses or reducing\noperating costs, and then he would crumple up the sheet\nof the expensive paper and throw it in the waste-basket.\nPretty soon he would want to impress me with the\neconomies they were introducing and he would reach for\na fresh sheet of the beautiful notepaper with the\nengraved letterheads in two colors. A few figures—and\nbingo, into the waste-basket! More money wasted\nwithout a thought. It struck me that if the president was\nthat kind of a man he would scarcely be likely to insist\nupon having or rewarding economical assistants. I\ntherefore decided to believe the people who had told me\nthe management was extravagant instead of accepting\nthe president's version and I sold what Atchison stock I\nheld.\n\n\"It so happened that I had occasion to go to the offices of\nthe Delaware, Lackawanna & Western a few days later.\n\nOld Sam Sloan was the president. His office was the\nnearest to the entrance and his door was wide open. It\nwas always open. Nobody could walk into the general\noffices of the D.L.&W. in those days and not see the\npresident of the company seated at his desk. Any man\ncould walk in and do business with him right off, if he had\nany business to do. The financial reporters used to tell me\nthat they never had to beat around the bush with old Sam\nSloan, but would ask their questions and get a straight\nyes or no from him, no matter what the stock-market\nexigencies of the other directors might be.\n\n\"When I walked in I saw the old man was busy. I thought\nat first that he was opening his mail, but after I got inside\nclose to the desk I saw what he was doing. I learned\nafterwards that it was his daily custom to do it. After the\nmail was sorted and open, instead of throwing away the\nempty envelopes he had them gathered up and taken to\nhis office. In his leisure moments he would rip the\nenvelope all around. That gave him two bits of paper,\neach with one clean blank side. He would pile these up\nand then he would have them distributed about, to be\nused in lieu of scratch pads for such figuring as Reinhart\nhad done for me on engraved notepaper. No waste of\nempty envelopes and no waste of the president's idle\nmoments. Everything utilised.\n\n\"It struck me that if that was the kind of man the D.L.&W.\nhad for president, the company was managed\neconomically in all departments. The president would see\nto that! Of course I knew the company was paying\nregular dividends and had a good property. I bought all\nthe D.L.&W. stock I could. Since that time the capital\nstock has been doubled and quadrupled. My annual\ndividends amount to as much as my original investment. I\nstill have my D.L.&W. And Atchison went into the hands of\na receiver a few months after I saw the president\nthrowing sheet after sheet of linen paper with engraved\nletterheads in two colors into the waste-basket to prove\nto me with figures that he was not extravagant.\"\n\nAnd the beauty of that story is that it is true and that no\nother stock that the Pennsylvania Dutchman could have\nbought would have proved to be so good an investment\nas D.L.&W."
+    },
+    {
+      "title": "Selling on a 'Hunch': Intuition Framed as Mystery",
+      "concept": "Trading intuition / hunches",
+      "category": "psychology",
+      "tags": [
+        "neutral",
+        "intuition",
+        "hunches",
+        "top",
+        "selling",
+        "distraction"
+      ],
+      "synopsis": "A friend attributes the narrator's well-timed exit at market highs to a mysterious 'hunch' (jokingly traced to a black cat), when the actual sell decision came suddenly while the narrator was distracted in Washington and not focused on the market.",
+      "signals": [
+        "A sudden, unexplained urge or restlessness that resolves into a decision to liquidate a position",
+        "Others retroactively label a well-timed exit as an uncanny 'hunch' or omen",
+        "Decision made while attention was elsewhere, then rationalized afterward"
+      ],
+      "psychology": "Observers prefer a mystical explanation (a hunch, an omen) for good timing over the less exciting reality of accumulated judgment or distraction-driven reassessment; this reflects a broader tendency to romanticize successful trades as magic rather than method.",
+      "keywords": {
+        "chart": [
+          "sudden top before reversal",
+          "abrupt liquidation before decline",
+          "selling near market top"
+        ],
+        "news_sentiment": [
+          "trader intuition market timing",
+          "gut feeling sell decision",
+          "market hunch anecdote"
+        ]
+      },
+      "content": "One of my most intimate friends is very fond of telling\nstories about what he calls my hunches. He is\nforever ascribing to me powers that defy analysis. He\ndeclares I merely follow blindly certain mysterious\nimpulses and thereby get out of the stock market at\nprecisely the right time. His pet yarn is about a black cat\nthat told me, at his breakfast-table, to sell a lot of stock I\nwas carrying, and that after I got the pussy's message I\nwas grouchy and nervous until I sold every share I was\nlong of. I got practically the top prices of the movement,\nwhich of course strengthened the hunch theory of my\nhard-headed friend.\n\nI had gone to Washington to endeavor to convince a few\nCongressmen that there was no wisdom in taxing us to\ndeath and I wasn't paying much attention to the stock\nmarket. My decision to sell out my line came suddenly,\nhence my friend's yarn."
+    }
+  ]
+}

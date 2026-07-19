@@ -1,0 +1,108 @@
+{
+  "book": "mackay-1841-extraordinary-popular-delusions",
+  "chapter": "39_the-count-de-st-germain",
+  "passage": 1,
+  "units": [
+    {
+      "title": "The Adventurer's Unverifiable Wealth and Claimed Connections",
+      "concept": "False Authority via Unverifiable Insider Claims",
+      "category": "psychology",
+      "tags": [
+        "neutral",
+        "authority-bias",
+        "insider-claims",
+        "mystique",
+        "credulity",
+        "unverifiable"
+      ],
+      "synopsis": "St. Germain's fortune and supposed influence with ministers of state were never explained or verified, yet the mere claim of secret access to powerful people (Choiseul, Kaunitz, Pitt) lent him credibility.",
+      "signals": [
+        "Source of wealth or edge is never disclosed or independently verifiable",
+        "Claims of privileged access to powerful/well-connected insiders",
+        "Third parties (e.g. Voltaire) repeat the claims without corroborating evidence",
+        "The stated purpose of the alleged connections doesn't actually make logical sense under scrutiny"
+      ],
+      "psychology": "Vague, grandiose claims of hidden connections and secret knowledge exploit the audience's inability to verify them, and the mystery itself becomes a substitute for proof — people infer competence or power from unfalsifiable claims rather than demand evidence.",
+      "keywords": {
+        "chart": [
+          "unexplained rally with no disclosed catalyst",
+          "price move preceding unverified insider rumor"
+        ],
+        "news_sentiment": [
+          "unverified insider connections",
+          "guru claims secret access",
+          "unsubstantiated credibility claims",
+          "mystery source of returns"
+        ]
+      },
+      "content": "How the adventurer obtained his wealth remains a secret. He could not have\nmade it all by the sale of his _elixir vitæ_ in Germany, though no doubt\nsome portion of it was derived from that source. Voltaire positively says\nhe was in the pay of foreign governments; and in his letter to the King of\nPrussia, dated the 5th of April 1758, says that he was initiated in all\nthe secrets of Choiseul, Kaunitz, and Pitt. Of what use he could be to any\nof those ministers, and to Choiseul especially, is a mystery of mysteries."
+    },
+    {
+      "title": "The Diamond Trick: One Convincing Demonstration Extrapolated into Legend",
+      "concept": "Manufactured Track Record from a Single Demonstration",
+      "category": "psychology",
+      "tags": [
+        "neutral",
+        "confidence-trick",
+        "extrapolation",
+        "authority-bias",
+        "track-record",
+        "royalty"
+      ],
+      "synopsis": "St. Germain performed one plausible, profitable trick (removing a flaw from a diamond, verified only indirectly through a jeweller's higher valuation), and the king immediately extrapolated this single success into a belief that St. Germain could work far grander wonders, such as making diamonds or pearls from nothing.",
+      "signals": [
+        "A single successful demonstration is used to establish broad, unverified competence",
+        "Verification is indirect or delegated (the jeweller's valuation) rather than independently confirmed",
+        "Observers leap from one confirmed small result to unfounded grand claims (making pearls, being 'worth millions')",
+        "Skeptics who voice doubt (M. du Quesnoy calling him a quack) are dismissed or punished rather than heard"
+      ],
+      "psychology": "One real, verifiable win creates a halo effect: the audience's confidence expands far beyond what the evidence supports, and any dissenting voice is socially suppressed because the powerful patron (the king) has already emotionally committed to believing.",
+      "keywords": {
+        "chart": [
+          "single profitable trade used to justify oversized future bets",
+          "one accurate call inflating perceived skill"
+        ],
+        "news_sentiment": [
+          "guru's one correct prediction goes viral",
+          "halo effect after single successful call",
+          "skeptics dismissed by true believers"
+        ]
+      },
+      "content": "There appears no doubt that he possessed the secret of removing spots from\ndiamonds; and in all probability he gained considerable sums by buying at\ninferior prices such as had flaws in them, and afterwards disposing of\nthem at a profit of cent per cent. Madame du Hausset relates the following\nanecdote on this particular: \"The king,\" says she, \"ordered a\nmiddling-sized diamond, which had a flaw in it, to be brought to him.\nAfter having it weighed, his majesty said to the count, 'The value of this\ndiamond as it is, and with the flaw in it, is six thousand livres; without\nthe flaw, it would be worth at least ten thousand. Will you undertake to\nmake me a gainer of four thousand livres?' St. Germain examined it very\nattentively, and said, 'It is possible; it may be done. I will bring it\nyou again in a month.' At the time appointed the count brought back the\ndiamond without a spot, and gave it to the king. It was wrapped in a cloth\nof amianthos, which he took off. The king had it weighed immediately, and\nfound it very little diminished. His majesty then sent it to his jeweller\nby M. de Gontant, without telling him of any thing that had passed. The\njeweller gave nine thousand six hundred livres for it. The king, however,\nsent for the diamond back again, and said he would keep it as a curiosity.\nHe could not overcome his surprise, and said M. de St. Germain must be\nworth millions, especially if he possessed the secret of making large\ndiamonds out of small ones. The count neither said that he could or could\nnot, but positively asserted that he knew how to make pearls grow, and\ngive them the finest water. The king paid him great attention, and so did\nMadame du Pompadour. M. du Quesnoy once said that St. Germain was a quack,\nbut the king reprimanded him. In fact, his majesty appears infatuated by\nhim, and sometimes talks of him as if his descent were illustrious.\""
+    },
+    {
+      "title": "Staged Corroboration and Self-Reinforcing Crowd Credulity",
+      "concept": "Manufactured Social Proof",
+      "category": "psychology",
+      "tags": [
+        "neutral",
+        "social-proof",
+        "credulity",
+        "crowd-psychology",
+        "confirmation",
+        "deception"
+      ],
+      "synopsis": "St. Germain used a planted 'witness' (his servant) to corroborate outlandish claims on cue, and privately admitted he simply confirmed whatever fantastical belief his audience already wanted to hold, showing that a confidence scheme can be sustained less by evidence than by the crowd's own eagerness to believe.",
+      "signals": [
+        "A planted third party 'confirms' claims on demand, lending false independent verification",
+        "The claimant privately admits the deception only to select insiders, while maintaining it publicly",
+        "The scheme persists because the audience wants to believe, not because of new evidence",
+        "The story ends without resolution or verifiable outcome (his fate remains untracked once he leaves the public stage)"
+      ],
+      "psychology": "Manufactured corroborating testimony converts a lone claim into apparently independent confirmation, and once a crowd has already committed emotionally to a flattering or exciting belief, it will supply its own reinforcement — the deceiver need only 'confirm them in their idea' rather than prove anything.",
+      "keywords": {
+        "chart": [
+          "coordinated bullish commentary with no independent source",
+          "hype sustained purely by community belief absent new information"
+        ],
+        "news_sentiment": [
+          "planted testimonials",
+          "coordinated shills confirming a narrative",
+          "crowd wants to believe the story",
+          "unresolved outcome after hype fades"
+        ]
+      },
+      "content": "St. Germain had a most amusing vagabond for a servant, to whom he would\noften appeal for corroboration, when relating some wonderful event that\nhappened centuries before. The fellow, who was not without ability,\ngenerally corroborated him in a most satisfactory manner. Upon one\noccasion, his master was telling a party of ladies and gentlemen, at\ndinner, some conversation he had had in Palestine with King Richard I. of\nEngland, whom he described as a very particular friend of his. Signs of\nastonishment and incredulity were visible on the faces of the company;\nupon which St. Germain very coolly turned to his servant, who stood behind\nhis chair, and asked him if he had not spoken truth? \"I really cannot\nsay,\" replied the man, without moving a muscle; \"you forget, sir, I have\nonly been five hundred years in your service!\" \"Ah! true,\" said his\nmaster; \"I remember now; it was a little before your time!\"\n\nOccasionally, when with men whom he could not so easily dupe, he gave\nutterance to the contempt with which he could scarcely avoid regarding\nsuch gaping credulity. \"These fools of Parisians,\" said he to the Baron de\nGleichen, \"believe me to be more than five hundred years old; and, since\nthey will have it so, I confirm them in their idea. Not but that I really\nam much older than I appear.\"\n\nMany other stories are related of this strange impostor; but enough have\nbeen quoted to shew his character and pretensions. It appears that he\nendeavoured to find the philosopher's stone; but never boasted of\npossessing it. The Prince of Hesse Cassel, whom he had known years before,\nin Germany, wrote urgent letters to him, entreating him to quit Paris, and\nreside with him. St. Germain at last consented. Nothing further is known\nof his career. There were no gossipping memoir-writers at the court of\nHesse Cassel to chronicle his sayings and doings. He died at Sleswig,\nunder the roof of his friend the prince, in the year 1784."
+    }
+  ]
+}

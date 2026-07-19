@@ -1,0 +1,76 @@
+{
+  "book": "lefevre-1923-reminiscences-of-a-stock-operator",
+  "chapter": "04_chaptereight",
+  "passage": 7,
+  "units": [
+    {
+      "title": "Reversing Natural Impulses: Fear vs. Hope",
+      "concept": "Loss Aversion",
+      "category": "psychology",
+      "tags": [
+        "psychology",
+        "fear",
+        "greed",
+        "risk-management",
+        "discipline",
+        "neutral",
+        "bias"
+      ],
+      "synopsis": "Traders instinctively hope when losing and fear when winning, which is backwards; the successful trader must reverse these impulses—fearing a small loss could grow larger, and hoping a profit could grow bigger.",
+      "signals": [
+        "Cutting winning positions early out of fear of giving back profit",
+        "Holding losing positions while hoping they recover",
+        "Exiting profitable trades 'too soon' due to anxiety"
+      ],
+      "psychology": "Untrained traders let fear cut short their gains and let hope prolong their losses—the exact opposite of what protects capital and maximizes profit. Mastery requires consciously inverting these instinctive emotional reactions.",
+      "keywords": {
+        "chart": [
+          "premature profit taking",
+          "letting losses run",
+          "cut losers early",
+          "let winners run"
+        ],
+        "news_sentiment": [
+          "investor fear",
+          "risk aversion",
+          "profit taking sentiment",
+          "trader psychology"
+        ]
+      },
+      "content": "the market goes your way you become fearful that the\nnext day will take away your profit, and you get out—too\nsoon. Fear keeps you from making as much money as you\nought to. The successful trader has to fight these two\ndeep-seated instincts. He has to reverse what you might\ncall his natural impulses. Instead of hoping he must fear;\ninstead of fearing he must hope. He must fear that his\nloss may develop into a much bigger loss, and hope that\nhis profit may become a big profit. It is absolutely wrong\nto gamble in stocks the way the average man does."
+    },
+    {
+      "title": "No Man Can Beat the Market",
+      "concept": "No One Can Beat the Market",
+      "category": "general",
+      "tags": [
+        "market-humility",
+        "speculation",
+        "neutral",
+        "long-term",
+        "risk",
+        "conviction"
+      ],
+      "synopsis": "An individual may profit from a single stock, commodity deal, or race, but no one can consistently beat the market as a whole—the market itself is undefeatable even if individual trades within it can be won.",
+      "signals": [
+        "Distinguishing a winning individual trade from a claim of beating 'the market'",
+        "Overconfidence after a string of successful individual deals"
+      ],
+      "psychology": "Speaks against the hubris of believing one can systematically dominate an entire market; reinforces humility even after decades of experience and large-scale trading success.",
+      "keywords": {
+        "chart": [
+          "market cycles",
+          "individual stock performance vs index",
+          "long-term market trend"
+        ],
+        "news_sentiment": [
+          "market humility",
+          "beating the market",
+          "speculator overconfidence",
+          "market efficiency"
+        ]
+      },
+      "content": "I have been in the speculative game ever since I was\nfourteen. It is all I have ever done. I think I know what I am\ntalking about. And the conclusion that I have reached\nafter nearly thirty years of constant trading, both on a\nshoestring and with millions of dollars back of me, is this:\nA man may beat a stock or a group at a certain time, but\nno man living can beat the stock market! A man may\nmake money out of individual deals in cotton or grain,\nbut no man can beat the cotton market or the grain\nmarket. It's like the track. A man may beat a horse race,\nbut he cannot beat horse racing.\n\nIf I knew how to make these statements stronger or more\nemphatic I certainly would. It does not make any\ndifference what anybody says to the contrary. I know I am\nright in saying these are incontrovertible statements."
+    }
+  ]
+}

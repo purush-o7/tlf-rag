@@ -1,0 +1,164 @@
+{
+  "book": "mackay-1841-extraordinary-popular-delusions",
+  "chapter": "45_relics",
+  "passage": 47,
+  "units": [
+    {
+      "title": "Slow Poisoning Motivated by Burial-Club Fraud",
+      "concept": null,
+      "category": "behavioral-bias",
+      "tags": [
+        "greed",
+        "fraud",
+        "crime",
+        "historical",
+        "incentive",
+        "neutral"
+      ],
+      "synopsis": "A footnote describing a wave of slow-poisoning crimes in England committed purely for financial gain — killers sought the payout from burial-clubs on their victims.",
+      "signals": [],
+      "psychology": "Shows how a perverse financial incentive (an insurance-like payout) can override ordinary moral restraint, producing calculated, profit-motivated destructive behavior when a reward structure is misaligned.",
+      "keywords": {
+        "chart": [],
+        "news_sentiment": [
+          "insurance fraud",
+          "incentive misalignment",
+          "moral hazard"
+        ]
+      },
+      "content": "[40] Slow poisoning is a crime which has unhappily been revived in\nEngland within the last few years, and which has been carried\nto an extent sufficient to cast a stain upon the national\ncharacter. The poisoners have been principally women of the\nlowest class, and their victims have been their husbands or\ntheir children. The motive for the crime has in most\ninstances been the basest that can be imagined,--the desire\nto obtain from burial-clubs to which they subscribed, the\npremium, or burial-money. A recent enactment, restricting the\nsale of arsenic and other poisons, will, it is to be hoped,\ncheck, if it do not extirpate this abominable crime.--1851."
+    },
+    {
+      "title": "Haunted Houses as a Surviving Crowd Superstition",
+      "concept": "Crowd Superstition / Belief Persistence",
+      "category": "psychology",
+      "tags": [
+        "fear",
+        "superstition",
+        "crowd-belief",
+        "neutral",
+        "avoidance",
+        "folklore"
+      ],
+      "synopsis": "Introduces the widespread belief in haunted houses as a comparatively harmless offshoot of witch-belief, where fear alone causes crowds to avoid a property for years without any evidence of real danger.",
+      "signals": [
+        "an unexplained event triggers fear-based avoidance without anyone investigating the cause",
+        "the belief spreads broadly across regions and persists despite a total lack of evidence",
+        "avoidance behavior is transmitted through rumor and reputation rather than direct experience"
+      ],
+      "psychology": "Fear of the unknown, once attached to a place or asset, becomes self-perpetuating through social reinforcement even in the absence of any real threat — a crowd effect that long outlives its (false) original cause.",
+      "keywords": {
+        "chart": [
+          "irrational avoidance pattern",
+          "unexplained persistent sell-off without catalyst"
+        ],
+        "news_sentiment": [
+          "rumor-driven fear",
+          "unfounded avoidance",
+          "superstition",
+          "crowd panic"
+        ]
+      },
+      "content": "HAUNTED HOUSES.\n\nHere's a knocking indeed!... Knock! knock! knock!... Who's there,\ni' the name o' Beelzebub?... Who's there, i' the devil's name?\nKnock! knock! knock!--Never at quiet?--_Macbeth_.\n\nWho has not either seen or heard of some house, shut up and uninhabitable,\nfallen into decay, and looking dusty and dreary, from which, at midnight,\nstrange sounds have been heard to issue--aerial knockings--the rattling of\nchains, and the groaning of perturbed spirits?--a house that people have\nthought it unsafe to pass after dark, and which has remained for years\nwithout a tenant, and which no tenant would occupy, even were he paid to\ndo so? There are hundreds of such houses in England at the present day;\nhundreds in France, Germany, and almost every country of Europe, which are\nmarked with the mark of fear--places for the timid to avoid, and the pious\nto bless themselves at, and ask protection from, as they pass--the abodes\nof ghosts and evil spirits. There are many such houses in London; and if\nany vain boaster of the march of intellect would but take the trouble to\nfind them out and count them, he would be convinced that intellect must\nyet make some enormous strides before such old superstitions can be\neradicated.\n\nThe idea that such houses exist is a remnant of the witch creed, which\nmerits separate notice from its comparative harmlessness, and from its\nbeing not so much a madness as a folly of the people. Unlike other notions\nthat sprang from the belief in witchcraft, and which we have already dwelt\nupon at sufficient length, it has sent no wretches to the stake or the\ngibbet, and but a few to the pillory only."
+    },
+    {
+      "title": "Trivial Causes Escalate Into Persistent Fear (Aix-la-Chapelle & the Rat-Trap)",
+      "concept": "Belief Persistence After Disconfirmation",
+      "category": "behavioral-bias",
+      "tags": [
+        "fear",
+        "rumor-amplification",
+        "anchoring",
+        "confirmation-bias",
+        "neutral",
+        "disconfirmation"
+      ],
+      "synopsis": "Two anecdotes — a broken door latch and a rat caught in a trap — show trivial, mundane causes being amplified by crowd imagination into full haunting narratives that lingered for years even after the true cause was discovered.",
+      "signals": [
+        "a small, unexplained recurring event draws outsized crowd attention",
+        "rumor and imagination embellish the original event far beyond the underlying facts",
+        "even after the true, mundane cause is revealed, the fearful reputation persists for an extended period before fully clearing"
+      ],
+      "psychology": "Demonstrates anchoring and belief perseverance: once a crowd commits to a fearful narrative, rational disconfirming evidence dissipates that belief only slowly rather than instantly — directly analogous to a market narrative or panic outlasting the fact that discredited it.",
+      "signals_note": "",
+      "keywords": {
+        "chart": [
+          "price stays depressed after a bearish rumor is debunked",
+          "slow sentiment recovery following a cleared false alarm"
+        ],
+        "news_sentiment": [
+          "rumor debunked but sentiment slow to recover",
+          "belief perseverance",
+          "anchoring bias",
+          "unfounded panic"
+        ]
+      },
+      "content": "Many houses have been condemned as haunted, and avoided by the weak and\ncredulous, from circumstances the most trifling in themselves, and which\nonly wanted a vigorous mind to clear up, at once, and dissipate all alarm.\nA house in Aix-la-Chapelle, a large desolate-looking building, remained\nuninhabited for five years, on account of the mysterious knockings that\nthere were heard within it at all hours of the day and night. Nobody could\naccount for the noises; and the fear became at last so excessive, that the\npersons who inhabited the houses on either side relinquished their\ntenancy, and went to reside in other quarters of the town, where there was\nless chance of interruption from evil spirits. From being so long without\nan inhabitant, the house at last grew so ruinous, so dingy, and so\nmiserable in its outward appearance, and so like the place that ghosts\nmight be supposed to haunt, that few persons cared to go past it after\nsunset. The knocking that was heard in one of the upper rooms was not very\nloud, but it was very regular. The gossips of the neighbourhood asserted\nthat they often heard groans from the cellars, and saw lights moved about\nfrom one window to another immediately after the midnight bell had tolled.\nSpectres in white habiliments were reported to have gibed and chattered\nfrom the windows; but all these stories could bear no investigation. The\nknocking, however, was a fact which no one could dispute, and several\nineffectual attempts were made by the proprietor to discover the cause.\nThe rooms were sprinkled with holy water; the evil spirits were commanded\nin due form, by a priest, to depart thence to the Red Sea; but the\nknockings still continued, in spite of all that could be done in that way.\nAccident at last discovered the cause, and restored tranquillity to the\nneighbourhood. The proprietor, who suffered not only in his mind but in\nhis pocket, had sold the building at a ruinously small price, to get rid\nof all future annoyance. The new proprietor was standing in a room on the\nfirst floor when he heard the door driven to at the bottom with a\nconsiderable noise, and then fly open immediately, about two inches and no\nmore. He stood still a minute and watched, and the same thing occurred a\nsecond and a third time. He examined the door attentively, and all the\nmystery was unravelled. The latch of the door was broken, so that it could\nnot be fastened, and it swung chiefly upon the bottom hinge. Immediately\nopposite was a window, in which one pane of glass was broken; and when the\nwind was in a certain quarter, the draught of air was so strong that it\nblew the door to with some violence. There being no latch, it swung open\nagain; and when there was a fresh gust, was again blown to. The new\nproprietor lost no time in sending for a glazier, and the mysterious\nnoises ceased for ever. The house was replastered and repainted, and once\nmore regained its lost good name. It was not before two or three years,\nhowever, that it was thoroughly established in popular favour; and many\npersons, even then, would always avoid passing it, if they could reach\ntheir destination by any other street.\n\nA similar story is narrated by Sir Walter Scott, in his _Letters on\nDemonology and Witchcraft_, the hero of which was a gentleman of birth and\ndistinction, well known in the political world. Shortly after he succeeded\nto his title and estates, there was a rumour among the servants concerning\na strange noise that used to be heard at night in the family mansion, and\nthe cause of which no one could ascertain. The gentleman resolved to\ndiscover it himself, and to watch for that purpose with a domestic who had\ngrown old in the family, and who, like the rest, had whispered strange\nthings about the knocking having begun immediately upon the death of his\nold master. These two watched until the noise was heard, and at last\ntraced it to a small store-room, used as a place for keeping provisions of\nvarious kinds for the family, and of which the old butler had the key.\nThey entered this place, and remained for some time without hearing the\nnoises which they had traced thither. At length the sound was heard, but\nmuch lower than it seemed to be while they were farther off, and their\nimaginations were more excited. They then discovered the cause without\ndifficulty. A rat, caught in an old-fashioned trap, had occasioned the\nnoise by its efforts to escape, in which it was able to raise the\ntrap-door of its prison to a certain height, but was then obliged to drop\nit. The noise of the fall resounding through the house had occasioned the\nmysterious rumours, which, but for the investigation of the proprietor,\nwould, in all probability, have acquired so bad a name for the dwelling\nthat no servants would have inhabited it. The circumstance was told to Sir\nWalter Scott by the gentleman to whom it happened."
+    },
+    {
+      "title": "Manufactured Haunting to Acquire Property (The Six Monks of Vauvert)",
+      "concept": "Manufactured Rumor for Self-Interested Gain",
+      "category": "behavioral-bias",
+      "tags": [
+        "manipulation",
+        "rumor",
+        "self-interest",
+        "fear",
+        "fraud",
+        "distribution",
+        "bearish"
+      ],
+      "synopsis": "Monks who coveted a nearby palace but were too 'modest' to ask for it instead let fabricated ghost sightings terrify the public about the building, then offered to 'cleanse' it and were granted ownership.",
+      "signals": [
+        "a party with a vested interest benefits from a sudden wave of negative rumor about a specific asset",
+        "fabricated alarming 'evidence' (lights, sounds, apparitions) appears with no verifiable source",
+        "the same interested party then offers the solution to the manufactured problem and profits from resolving it"
+      ],
+      "psychology": "A case of deliberate crowd manipulation: manufacturing fear or negative sentiment around an asset to lower its perceived value or desirability, then capturing that asset once the manufactured crisis is 'resolved' — analogous to spreading false bearish rumors to induce panic and acquire an asset cheaply.",
+      "keywords": {
+        "chart": [
+          "sudden unexplained negative sentiment ahead of accumulation by an interested party"
+        ],
+        "news_sentiment": [
+          "manufactured rumor",
+          "rumor-driven manipulation",
+          "fear-mongering for gain",
+          "short-and-distort"
+        ]
+      },
+      "content": "But, in general, houses that have acquired this character have been more\nindebted for it to the roguery of living men than to accidents like these.\nSix monks played off a clever trick of the kind upon that worthy king,\nLouis, whose piety has procured him in the annals of his own country the\ndesignation of \"the Saint.\" Having heard his confessor speak in terms of\nwarm eulogy of the goodness and learning of the monks of the order of St.\nBruno, he expressed his wish to establish a community of them near Paris.\nBernard de la Tour, the superior, sent six of the brethren, and the king\ngave them a handsome house to live in in the village of Chantilly. It so\nhappened that from their windows they had a very fine view of the ancient\npalace of Vauvert, which had been built for a royal residence by King\nRobert, but deserted for many years. The worthy monks thought the palace\nwould just suit them; but their modesty was so excessive that they were\nashamed to ask the king for a grant of it in due form. This difficulty was\nnot to be overcome, and the monks set their ingenuity to work to discover\nanother plan. The palace of Vauvert had never laboured under any\nimputation upon its character until they became its neighbours; but,\nsomehow or other, it almost immediately afterwards began to acquire a bad\nname. Frightful shrieks were heard to proceed from it at night; blue, red,\nand green lights were suddenly seen to glimmer from the windows, and as\nsuddenly to disappear; the clanking of chains was heard, and the howling\nas of persons in great pain. These disturbances continued for several\nmonths, to the great terror of all the country round, and even of the\npious King Louis, to whom, at Paris, all the rumours were regularly\ncarried with whole heaps of additions that accumulated on the way. At last\na great spectre, clothed all in pea-green, with a long white beard and a\nserpent's tail, took his station regularly at midnight in the principal\nwindow of the palace, and howled fearfully, and shook his fists at the\npassengers. The six monks at Chantilly, to whom all these things were duly\nnarrated, were exceedingly wrath that the devil should play such antics\nright opposite their dwelling, and hinted to the commissioners sent down\nby Saint Louis to investigate the matter, that if they were allowed to\ninhabit the palace, they would very soon make a clearance of the evil\nspirits. The king was quite charmed with their piety, and expressed to\nthem how grateful he felt for their disinterestedness. A deed was\nforthwith drawn up, the royal sign-manual was affixed to it, and the\npalace of Vauvert became the property of the monks of St. Bruno. The deed\nis dated 1259. The disturbances ceased immediately, the lights\ndisappeared, and the green ghost (so said the monks) was laid at rest for\never under the waves of the Red Sea.[41]\n\n[41] Garinet, _Histoire de la Magie en France_, p. 75."
+    },
+    {
+      "title": "Crowd-Endorsed Rumor Overrides Contractual Facts (Gilles Blacre's Haunted Lease)",
+      "concept": "Institutional Decisions Swayed by Crowd Belief",
+      "category": "behavioral-bias",
+      "tags": [
+        "rumor",
+        "crowd-consensus",
+        "institutional-bias",
+        "legal",
+        "bearish",
+        "neutral"
+      ],
+      "synopsis": "A tenant wanting out of an unfavorable lease claimed his house was haunted; the resulting public rumor and crowds gathering outside lent his claim enough weight that a court annulled the lease, though a higher court later overturned the ruling on a procedural technicality rather than the merits.",
+      "signals": [
+        "a self-interested party's claim gains credibility purely because a crowd publicly repeats and 'confirms' it",
+        "a physical crowd gathering around an event reinforces belief in an unverified narrative",
+        "a decision-making body (court, market, institution) rules based on prevailing sentiment rather than verified fact"
+      ],
+      "psychology": "Shows how widespread crowd attention and repetition can lend false credibility to a self-serving claim, swaying even a formal, supposedly rational institution — a caution against mistaking crowd consensus for verified fact, directly relevant to how market participants or regulators can be swayed by prevailing narrative over fundamentals.",
+      "keywords": {
+        "chart": [
+          "price move justified by an unverified rumor rather than fundamentals"
+        ],
+        "news_sentiment": [
+          "rumor treated as fact",
+          "crowd consensus bias",
+          "narrative-driven ruling",
+          "self-serving claim amplified by crowd"
+        ]
+      },
+      "content": "In the year 1580, one Gilles Blacre had taken the lease of a house in the\nsuburbs of Tours, but repenting him of his bargain with the landlord,\nPeter Piquet, he endeavoured to prevail upon him to cancel the agreement.\nPeter, however, was satisfied with his tenant and his terms, and would\nlisten to no compromise. Very shortly afterwards, the rumour was spread\nall over Tours that the house of Gilles Blacre was haunted. Gilles himself\nasserted that he verily believed his house to be the general rendezvous of\nall the witches and evil spirits of France. The noise they made was awful,\nand quite prevented him from sleeping. They knocked against the wall,\nhowled in the chimneys, broke his window-glass, scattered his pots and\npans all over his kitchen, and set his chairs and tables a dancing the\nwhole night through. Crowds of persons assembled round the house to hear\nthe mysterious noises: and the bricks were observed to detach themselves\nfrom the wall, and fall into the streets upon the heads of those who had\nnot said their paternoster before coming out in the morning. These things\nhaving continued for some time, Gilles Blacre made his complaint to the\nCivil Court of Tours, and Peter Piquet was summoned to shew cause why the\nlease should not be annulled. Poor Peter could make no defence, and the\ncourt unanimously agreed that no lease could hold good under such\ncircumstances, and annulled it accordingly, condemning the unlucky owner\nto all the expenses of the suit. Peter appealed to the parliament of\nParis; and after a long examination, the parliament confirmed the lease.\n\"Not,\" said the judge, \"because it has not been fully and satisfactorily\nproved that the house is troubled by evil spirits, but that there was an\ninformality in the proceedings before the Civil Court of Tours, that\nrendered its decision null and of no effect.\""
+    }
+  ]
+}

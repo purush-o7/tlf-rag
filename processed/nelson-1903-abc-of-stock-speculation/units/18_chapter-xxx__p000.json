@@ -1,0 +1,184 @@
+{
+  "book": "nelson-1903-abc-of-stock-speculation",
+  "chapter": "18_chapter-xxx",
+  "passage": 0,
+  "units": [
+    {
+      "title": "Pool Formation and Quiet Accumulation",
+      "concept": "Pool Accumulation (Stock Manipulation)",
+      "category": "general",
+      "tags": [
+        "accumulation",
+        "bullish-setup",
+        "manipulation",
+        "pool",
+        "matched-orders",
+        "stealth-buying",
+        "equities"
+      ],
+      "synopsis": "Describes how a stock pool secretly ties up large holdings and accumulates shares at low prices using matched orders, artificial selling pressure, and borrowed 'special loan' money before marking the stock up.",
+      "signals": [
+        "Large holders quietly joining forces to control the free float",
+        "Persistent selling pressure or 'attacks' engineered to shake out weak holders",
+        "Matched orders creating volume without any real change of ownership",
+        "Commission houses gradually lowering selling limits amid heavy floor offerings with no takers",
+        "Unusual borrowing of time/call money secured by the stock itself at liberal rates and margins"
+      ],
+      "psychology": "Insiders exploit the public's tendency to recognize value only after it is already marked up and expensive, using engineered weakness to accumulate cheaply from panicked or opportunistic sellers.",
+      "keywords": {
+        "chart": [
+          "low-volatility range accumulation",
+          "heavy floor offerings no uptick",
+          "sideways base before breakout",
+          "high borrow special-loan stock"
+        ],
+        "news_sentiment": [
+          "stock pool",
+          "insider accumulation",
+          "special loan call money",
+          "matched orders manipulation"
+        ]
+      },
+      "content": "\"It is only fair to say that the public rarely sees value\nuntil it is most markedly demonstrated to them, and the\ndemonstration comes generally at a pretty high price. It\nis easier for them, as experience shows, to believe a stock\nis cheap when it is relatively dear, than to believe it is\ncheap when it is more than cheap. A Stock Exchange op-\nerator or group of operators decides, we will say, that a\ncertain stock is selling cheap — that is, below value. Value\nmeans, in Stock Exchange speculation, intrinsic value, plus\nfuture value, plus the additional Stock Exchange value. A\nlarge holder of the stock begins by going around to other\nlarge holders. Ownership is counted, and the outstanding\nstock in public hands fairly estimated.\n\n\"The first necessary detail is to 'tie up' in a pool these\nknown holdings, in order to prevent realizing sales by\nlarger interests. If such large holdings cannot be kept off\nthe market, hands are joined in certain direction, and a\nlong and patiently worked-out plan of accumulating the\nstock at low prices, before tying it up, is devised. This\ntakes the form of manipulation within a certain range of\nprices. It may be assisted by natural stock-market con-\n\nTHE ABC OF STOCK SPECULATION. 175\n\nditions, which encourage sales by outsiders at a sacrifice.\nFrequently persistent attacks on the stock by the people\nwho\" wish to buy it are undertaken, which bring out mis-\ncellaneous public holdings, and which, if carried suffi-\nciently far, dislodge even important inside holdings. To\naccomplish the decline, matched orders are frequently\nused, whereby the pool really sells to itself. Large offerings\nof the stock are also continually placed on the floor with\nno takers, resulting in the gradual lowering of commission-\nhouse selling limits, and the securing of cheap stock\nthereby.\n\n\"The question of borrowing money is important. A pool\ncan rarely do the whole thing with its own capital. It is\nassumed that the money-market outlook favors a stable\ncondition, for it is idle to suppose such operations would\nbe conceived were conditions pointing otherwise. Money\nbrokers have, of course, been employed by the house hand-\nling the pool, to borrow from the banks large amounts of\ntime and short-time call money, termed ^special loans,' on\nwhich the collateral is largely to be the security in ques-\ntion, and on which loans a liberal rate is paid and liberal\nmargins given."
+    },
+    {
+      "title": "The Publicity Department and Controlled News",
+      "concept": "Publicity Department Manipulation",
+      "category": "general",
+      "tags": [
+        "news",
+        "publicity",
+        "insider-information",
+        "manipulation",
+        "information-asymmetry",
+        "neutral"
+      ],
+      "synopsis": "Explains how pool operators run a dedicated 'publicity department' that times the release of news and gossip, giving insiders an information edge to justify advances and excuse declines in manipulated stocks.",
+      "signals": [
+        "A sudden coordinated wave of favorable news or gossip about a stock",
+        "News releases timed suspiciously well with price advances",
+        "Vague or delayed public explanations for price declines",
+        "A single press/publicity contact repeatedly sourcing stories about the stock across many cities"
+      ],
+      "psychology": "Insiders effectively 'own the news' and release it strategically to shape public perception, creating an information asymmetry that lets them discount price-moving news before the public can react to it.",
+      "keywords": {
+        "chart": [
+          "price spike on news release",
+          "gap up on press coverage"
+        ],
+        "news_sentiment": [
+          "coordinated press coverage",
+          "stock promotion campaign",
+          "insider news timing",
+          "pump publicity"
+        ]
+      },
+      "content": "\"The 'publicity department' must also have been cov-\nered. Practically all important pool operators keep on\nhand this appendage to their work. The gossip' affecting\nthe stock must be printed, and this department is system-\natized to a degree few suspect. It is generally in charge of\na man intimately connected with newspaper channels, cov-\nering every important city, if need be, and this person re-\nceives a large compensation for the duty performed of dis-\n\n1T6 THE ABC OP STOCK SPECULATION.\n\ntributing for circulation, when the managers of the pool\nsee fit, items of news and gossip affecting the stock. The\n'insiders' being in the pool, every item of news is care-\nfully bottled up, and distributed only at what is thought\nto be the right time. The need for this will be apparent\nwhen it is observed that explanation must be made for ad-\nvances and excuse for declines in all manipulated stocks.\nThe fact that insiders and the j^ool own the news, so tq\nspeak, and can thus discount its effect ahead of those who\nget it through 'publicity' channels, involves a moral point\nof view which has often been the subject of Wall Street\ndiscussion."
+    },
+    {
+      "title": "Markup, Widespread Opening, and Distribution to the Public",
+      "concept": "Pool Distribution (Markup and Unloading)",
+      "category": "general",
+      "tags": [
+        "distribution",
+        "markup",
+        "bullish",
+        "breakout",
+        "widespread-opening",
+        "matched-orders",
+        "volume-climax"
+      ],
+      "synopsis": "Details the mechanics of spreading pool orders across many brokers, engineering a gap 'widespread' high opening, and shifting from aggressive buying to only 'supporting' orders once public buying takes over and carries the price beyond value.",
+      "signals": [
+        "Orders spread across many different brokers so no single one looks conspicuous",
+        "A gap 'high opening' driven by heavy order flow on both the buy and sell side",
+        "A surge in public/commission-house buying volume following a price advance",
+        "Pool shifting from aggressive buying to only occasional 'supporting' orders as public participation takes over",
+        "Price extended well beyond intrinsic value while public buying still dominates, followed by 'inside' news announcements timed to the close of the operation"
+      ],
+      "psychology": "The pool engineers the appearance of strong demand to draw in commission-house and public buying, then quietly transfers its position into that enthusiasm once the public is fully absorbed and confident.",
+      "keywords": {
+        "chart": [
+          "gap up wide-range opening",
+          "climactic volume spike",
+          "breakout with heavy volume then stalling",
+          "distribution top after markup"
+        ],
+        "news_sentiment": [
+          "stock deal becomes public talk",
+          "heavy public buying reported",
+          "dividend or consolidation announcement timing"
+        ]
+      },
+      "content": "\"The machinery of Stock Exchange work varies little.\nOrders are given to different sets of brokers from time\nto time to buy the stock, sometimes carefully and quietly,\nsometimes by openly and aggressively bidding for it, and\nvice-versa on the selling side. Earely is one broker alone\nallowed to remain conspicuous on either side for any\nconsiderable length of time. All these transactions are\n'cleared' by the brokers filling the orders; that is, instead\nof 'giving up' the names of their principals in the trades,\nthey take in and deliver the stocks themselves, and then\nreceive and deliver them from and to their principals.\n\n\"Market conditions now being favorable to the 'deal,'\nand emission of favorable news facts having resulted in\npublic interest, the commission-house broker, who repre-\nsents the 'public,' begins to be in receipt of many requests\nfor opinion on the stock made active. The commission-\nhouse broker is a pretty good judge of the situation gener-\nally, and has spent his life studying values and watching\n\nTHE ABC OF STOCK SPECULATION. 177\n\nmanipulation. He thus assists in the operations by ad-\nvising purchase. As a general rule, the advice falls flat,\nand few orders come out of it. But the pool continues;\nthey are at present really buying stock and selling little.\nSome of these are actual trades, some are matched orders,\nbut it is impossible, even for the brokers in the crowd, to\ntell which of such orders they may be. The result, how-\never, is a marked stimulation of public interest, and com-\nmission-house buying orders begin. More news is pub-\nlished, and the deal becomes public talk.\n\n\"When this condition is created, the stock is up several\npoints, and the pool begins to figure on selling. The ma-\nchinery of the publicity department is then worked to\nits utmost extent, and the following morning finds a gen-\neral demand for the stock from all commission houses.\nThis is the time when a 'widespread' opening is figured on.\nOrders by the thousands are put in on the selling side,\ndistributed to many brokers, with, of course, some buying\norders also put in to a limited degree to 'take it as of-\nfered' at the opening. The 'high opening' is effected, and\nstock sold by balance sufficient to warrant pool support and\nrenewed buying, after the overnight public orders have\nbeen filled. Then follows bold, aggressive buying by the\npool in large quantities, aided by matched selling orders,\nand the volume of the business done attracts attention\neverywhere, and leads to enormous absorption by the\npublic.\n\n\"Given favorable conditions, the public buying thence-\nforward controls the market, and the pool places only 'sup-\nporting' orders in the stock from time to time, when out-\n\n178 THE ABC OF STOCK SPECULATION.\n\nside interest flags. This public buying will continue until\nit has carried the price so much beyond value that the\npool can afford to liquidate freely. From then on, the\noperation proceeds to its profitable close, the various offi-\ncial, semi-official, and 'inside' announcements of news\nand suggestions covering the outlook in the immediate and\nnear future — affecting the value of the stock, dividends to\nbe paid, bond conversions, new alliances, consolidations —\nare the only necessary machinery.\""
+    },
+    {
+      "title": "Dow on Professional Manipulation vs. Public Trading",
+      "concept": null,
+      "category": "general",
+      "tags": [
+        "professional-trading",
+        "public-trading",
+        "market-structure",
+        "manipulation",
+        "neutral",
+        "equities"
+      ],
+      "synopsis": "Charles Dow distinguishes professional (manipulative) trading from public/investment trading, noting that manipulators depend on the public as the counterparty to absorb what they want to sell or supply what they want to buy.",
+      "signals": [
+        "High professional/broker trading volume relative to genuine investor activity",
+        "A stock's activity driven by large interests rather than by fundamentals",
+        "Professional traders positioning to skim profit from anticipated manipulator-driven moves"
+      ],
+      "psychology": "Manipulators need the public to want to 'invest wisely' on the other side of their trades; professional traders act as middlemen trying to profit from the moves manipulators appear to be trying to make.",
+      "keywords": {
+        "chart": [
+          "unusual volume without news catalyst",
+          "professional-driven price action"
+        ],
+        "news_sentiment": [
+          "Charles Dow manipulation commentary",
+          "professional versus public trading"
+        ]
+      },
+      "content": "Discussing \"manipulation,\" Mr. Charles H. Dow says:\n\n\"In a broad sense, trading on the Stock Exchange rep-\nresents the operation of supply and demand as applied to\nsecurities. Ordinarily, however, a comparatively small\npart of the business is done by investors. The larger part\nis the outcome of professional trading and of the manipu-\nlation that is carried on by large interests to accomplish\ndesired results.\n\n\"Trading in stocks can ordinarily be divided into pro-\nfessional and public dealings. There is a great difference\nbetween the two. Professional trading includes manipula-\ntion and the operations of those who make trading in\nstocks a considerable part of their daily business. Trad-\ning by the public covers investment business and a form of\ndealing which is partly speculative and partly investment.\nThe professional operator trades all the time. Public\ntrading is variable and very uncertain.\n\n\"The two extremes in the market are occupied by man-\nipulators who either wish to buy or to sell in considerable\nquantity, and the public which, in the end, wishes to invest\nwisely. The manipulator, therefore, looks to the public\n\nTHE ABC OF STOCK SPECULATION. 179\n\nto buy the stocks which he wishes to sell, or to sell those\nwhich he wishes to buy. A large proportion of all man-\nipulation is aimed at the public, and professional traders\nare merely the middlemen who try to take profits out\nof the movements which manipulators appear to be trying\nto make."
+    },
+    {
+      "title": "The Manipulation Campaign Lifecycle: Talk, Confidence, and Unloading",
+      "concept": "Manipulation Campaign Distribution Psychology",
+      "category": "psychology",
+      "tags": [
+        "distribution",
+        "psychology",
+        "greed",
+        "confidence",
+        "bullish",
+        "unloading",
+        "behavioral-bias"
+      ],
+      "synopsis": "Describes the lifecycle of a manipulation campaign — getting a stock 'talked about,' sustaining moderate advances since the public buys strength not weakness, building public confidence in stages, then rapidly unloading once confidence peaks.",
+      "signals": [
+        "Word-of-mouth stories of people 'making money' on the stock circulating among friends",
+        "Steady daily trading volume (roughly ten to twenty thousand shares) maintained to keep a liquid exit available",
+        "Moderate, sustained price advances rather than sharp spikes",
+        "Public buying interest building in stages, from small and tentative to fully confident",
+        "Rapid unloading following a peak in public participation, then activity and professional trading dying out",
+        "Attempts to broaden interest by advancing a few leading stocks to draw the wider public into the market"
+      ],
+      "psychology": "The public buys on advancing, not declining, prices and is drawn in by growing confidence and stories of others' profits; manipulators exploit this by building confidence in stages before rapidly unloading their holdings onto that demand.",
+      "keywords": {
+        "chart": [
+          "steady moderate uptrend before a top",
+          "volume climax followed by distribution",
+          "leading stocks advancing to broaden a rally"
+        ],
+        "news_sentiment": [
+          "stock campaign publicity",
+          "word of mouth stock tips",
+          "public confidence peak before decline"
+        ]
+      },
+      "content": "\"Suppose that a syndicate finds itself with a profit in\nthe form of $10,000,000 worth of stock. The way to con-\nvey this profit into cash is to sell the stock. The syndicate,\ntherefore, makes an arrangement with some skilled man-\nipulator, who undertakes to induce the public to buy this\nstock. He begins by seeing that the merits of the case\nare stated as fully and as widely as possible.\n\n\"Whether the stock is intrinsically valuable and the\nenterprise sound or unsound makes a great difference as to\nthe class of men which undertake the manipulation, but\nit makes but little difference as to the methods which are\nemployed to secure public buying. In any event, the first\nthing is to have the property known about and talked\nabout. The way to obtain this result is to have the stock\ndo something which makes brokers and speculators and\nwriters try to find out what is causing 'the movements\nwhich are recorded on the tape.\n\n\"Manipulators in such cases usually tell friends that\nthe stock in question is to be made active and advanced.\nThis brings buying of a professional class, because it is\nunderstood that a deal of the magnitude proposed cannot\nbe accomplished without sustaining the market for the\nstock for a considerable time during which trading in it\nwill be comparatively safe. Manipulators know, further-\n\n180 THE ABC OF STOCK SPECULATION.\n\nmore, that one of the best ways of getting a stock talked\nabout is to have people tell friends that they have made\nmoney by buying it. Accordingly, there is almost always\nmoney to be made with a minimum of risk in the early\nstages of such a campaign.\n\n\"The manipulator must keep the stock active, buying\nand selling from ten to twenty thousand shares a day in\norder to keep traders confident of a market on which\nthey can sell, if at any time they become alarmed. It is\ncharacteristic of the public to buy on advancing prices\nrather than on declining prices. A stock which is to be\nsold is therefore kept strong and advanced moderately if\nthe general market will permit this to be done,\n\n\"The larger the manipulation, the larger will be the\nvolume of professional trading, and the greater the likeli-\nhood of the public taking an interest in the stock. Usu-\nally in such cases the public buying is at first small; then\nit becomes more confident, and finally there is full confi-\ndence and the stock is rapidly unloaded upon the public\nbuying. Then the activity dies out, professional trading\nbecomes less, and the public is satisfied or dissatisfied with\nits bargain, as the case may turn out.\n\n\"This occurs to a greater or less extent in the market\nall the time. There is always some large interest which\nwould like to have the public buy or sell, and manipulation\nis going on with that end in view. Large interests know\nthat if the public can be induced to trade freely in stocks\nwhich are of unquestioned value, they can generally be led\ninto other stocks; therefore, an attempt is often made to\nget the public into the market by advancing three or four\n\nTHE ABC OF STOCK SPECULATION. 181\n\nleading stocks. If the public comes in, the market is\nwidened. If the public does not come in, the manipulators\ndiscontinue their efforts to make a market after a few\ndays and wait for a more opportune time.\""
+    }
+  ]
+}

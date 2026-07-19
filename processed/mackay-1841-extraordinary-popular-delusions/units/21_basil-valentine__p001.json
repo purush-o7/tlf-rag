@@ -1,0 +1,131 @@
+{
+  "book": "mackay-1841-extraordinary-popular-delusions",
+  "chapter": "21_basil-valentine",
+  "passage": 1,
+  "units": [
+    {
+      "title": "Escalating Commitment Despite Mounting Losses",
+      "concept": "Sunk Cost Fallacy / Escalation of Commitment",
+      "category": "behavioral-bias",
+      "tags": [
+        "sunk-cost",
+        "escalation-of-commitment",
+        "obsession",
+        "capital-destruction",
+        "denial",
+        "individual",
+        "long-horizon"
+      ],
+      "synopsis": "Having already ruined himself financially and socially chasing transmutation, Bernard borrows more capital against his last assets and doubles down with even greater intensity rather than cutting his losses.",
+      "signals": [
+        "Trader/investor already impoverished by a losing strategy seeks fresh capital to re-enter the same losing approach",
+        "Pledging remaining collateral (last acres of an estate) to fund another attempt",
+        "Increasing time/effort/obsession with a position or strategy as losses mount, rather than reducing exposure",
+        "Neglect of basic self-care or other priorities in favor of monitoring/working the losing thesis"
+      ],
+      "psychology": "The prior losses (time, money, reputation) make it psychologically harder to walk away — abandoning the pursuit would mean admitting the earlier capital was wasted, so more capital and effort are committed instead, deepening the hole.",
+      "keywords": {
+        "chart": [
+          "averaging down",
+          "position sizing after loss",
+          "capital at risk escalation"
+        ],
+        "news_sentiment": [
+          "sunk cost fallacy",
+          "doubling down on losing trade",
+          "escalation of commitment investing"
+        ]
+      },
+      "content": "On his return to Trèves he found, to his sorrow, that, if not an actual beggar, he was not much better. His relatives looked upon him as a madman, and refused even to see him. Too proud to ask for favours from any one, and still confident that, some day or other, he would be the possessor of unbounded wealth, he made up his mind to retire to the island of Rhodes, where he might, in the mean time, hide his poverty from the eyes of the world. Here he might have lived unknown and happy; but, as ill luck would have it, he fell in with a monk as mad as himself upon the subject of transmutation. They were, however, both so poor that they could not afford to buy the proper materials to work with. They kept up each other's spirits by learned discourses on the hermetic philosophy, and in the reading of all the great authors who had written upon the subject. Thus did they nurse their folly, as the good wife of Tam O'Shanter did her wrath, \"to keep it warm.\" After Bernard had resided about a year in Rhodes, a merchant, who knew his family, advanced him the sum of eight thousand florins, upon the security of the last-remaining acres of his formerly large estate. Once more provided with funds, he recommenced his labours with all the zeal and enthusiasm of a young man. For three years he hardly stepped out of his laboratory: he ate there, and slept there, and did not even give himself time to wash his hands and clean his beard, so intense was his application. It is melancholy to think that such wonderful perseverance should have been wasted in so vain a pursuit, and that energies so unconquerable should have had no worthier field to strive in."
+    },
+    {
+      "title": "Hope That Outlives All Evidence",
+      "concept": "Confirmation Bias / Unfounded Optimism",
+      "category": "behavioral-bias",
+      "tags": [
+        "hopium",
+        "confirmation-bias",
+        "denial",
+        "no-stop-loss",
+        "long-horizon",
+        "individual",
+        "bearish-outcome"
+      ],
+      "synopsis": "Even after burning through every resource with nothing left, Bernard never abandons his conviction, spending his final years re-reading the same body of theory in search of the error rather than questioning the premise itself.",
+      "signals": [
+        "Revisiting the same sources/analysts/thesis after total capital loss instead of questioning the underlying premise",
+        "Belief in eventual vindication persisting with zero remaining resources or evidence of progress",
+        "Reframing repeated failure as a minor procedural error ('misunderstood some process') rather than a flawed thesis"
+      ],
+      "psychology": "Total loss should be the strongest possible falsification signal, yet unwavering hope filters it out — the believer searches only for what was 'missed' within the existing framework, never for whether the framework itself is wrong.",
+      "keywords": {
+        "chart": [
+          "holding a losing position to zero",
+          "no exit despite invalidated thesis"
+        ],
+        "news_sentiment": [
+          "hopium in trading",
+          "refusing to admit a thesis is wrong",
+          "confirmation bias investors"
+        ]
+      },
+      "content": "Even when he had fumed away his last coin, and had nothing left in prospective to keep his old age from starvation, hope never forsook him. He still dreamed of ultimate success, and sat down a grey-headed man of eighty, to read over all the authors on the hermetic mysteries, from Geber to his own day, lest he should have misunderstood some process, which it was not yet too late to recommence. The alchymists say, that he succeeded at last, and discovered the secret of transmutation in his eighty-second year. They add that he lived three years afterwards to enjoy his wealth."
+    },
+    {
+      "title": "The Late Realization: Wealth Was Never the Goal Worth Having",
+      "concept": null,
+      "category": "psychology",
+      "tags": [
+        "regret",
+        "opportunity-cost",
+        "contentment",
+        "individual",
+        "long-horizon",
+        "reflection"
+      ],
+      "synopsis": "Mackay undercuts the legend: Bernard's true 'discovery' was not gold but the recognition, made only at the very end of a ruined life, that contentment with one's lot is the real treasure — a realization that came too late to spare him decades of poverty and exile.",
+      "signals": [
+        "A pursuit of outsized gain that consumes decades and destroys quality of life, independent of whether the goal is ever technically reached",
+        "Realization of the true cost of the chase arriving only after the capital, time, and relationships are already gone"
+      ],
+      "psychology": "The narrative twist reframes 'success' — the pursuit of unbounded wealth blinded him to a cheaper, always-available form of well-being (contentment), and this is recognized only once the opportunity to enjoy it has largely passed.",
+      "keywords": {
+        "chart": [],
+        "news_sentiment": [
+          "chasing wealth versus contentment",
+          "cost of obsessive investing",
+          "regret after financial ruin"
+        ]
+      },
+      "content": "He lived, it is true, to this great age, and made a valuable discovery--more valuable than gold or gems. He learned, as he himself informs us, just before he had attained his eighty-third year, that the great secret of philosophy was contentment with our lot. Happy would it have been for him if he had discovered it sooner, and before he became decrepit, a beggar, and an exile!"
+    },
+    {
+      "title": "The Crowd Preserves the Legend After the Fact",
+      "concept": "Survivorship Bias / Social Proof",
+      "category": "behavioral-bias",
+      "tags": [
+        "social-proof",
+        "survivorship-bias",
+        "narrative",
+        "community",
+        "legend-building",
+        "neutral"
+      ],
+      "synopsis": "After Bernard's death, fellow believers memorialize him with praise and elegies rather than treating his lifelong failure as a cautionary lesson, perpetuating the pursuit's credibility for the next generation.",
+      "signals": [
+        "A community of like-minded believers (a 'guru' cohort) celebrating a failed practitioner's persistence rather than examining the failure",
+        "Published works/treatises by the failed practitioner continuing to circulate as authoritative source material after death"
+      ],
+      "psychology": "Peer groups invested in the same belief system have an incentive to honor and mythologize failed adherents rather than confront the flaw in the shared thesis, which keeps the group's collective conviction — and the pursuit itself — alive for others.",
+      "keywords": {
+        "chart": [],
+        "news_sentiment": [
+          "cult following trading guru",
+          "survivorship bias in investing",
+          "myth-making around failed strategies"
+        ]
+      },
+      "content": "He died at Rhodes, in the year 1490, and all the alchymists of Europe sang elegies over him, and sounded his praise as the \"good Trevisan.\" He wrote several treatises upon his chimera, the chief of which are, the _Book of Chemistry_, the _Verbum dimissum_, and an essay _De Natura Ovi_."
+    }
+  ]
+}

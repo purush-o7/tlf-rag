@@ -1,0 +1,195 @@
+{
+  "book": "nelson-1903-abc-of-stock-speculation",
+  "chapter": "16_chapter-xxviii",
+  "passage": 1,
+  "units": [
+    {
+      "title": "Loss of Nerve Under Prolonged Speculative Strain",
+      "concept": "Loss of Nerve",
+      "category": "psychology",
+      "tags": [
+        "neutral",
+        "fear",
+        "uncertainty",
+        "crowd-psychology",
+        "margin",
+        "sentiment-shift",
+        "general-market"
+      ],
+      "synopsis": "Unlike a quick wager, stock speculation drags suspense over weeks or months, wearing down judgment until even skilled speculators can 'lose their nerve' and liquidate on rumor or a slight decline; this fear spreads contagiously through a trading room.",
+      "signals": [
+        "Prolonged uncertainty/suspense in an open position wearing down a trader's reasoning",
+        "Liquidation triggered by rumor or a loud, irresponsible voice rather than by changed fundamentals",
+        "A trading room's mood flipping from cheerful/talkative to silent/gloomy on a slight decline",
+        "A single vocal bear entering a room and shifting the whole crowd's equanimity",
+        "Customers needlessly sacrificing stock during what may just be a natural reaction"
+      ],
+      "psychology": "Extended exposure to uncertainty, rather than the size of the loss itself, erodes reasoning power and nerve; fear is socially contagious, so a room of speculators panics or celebrates as a unit rather than individually.",
+      "keywords": {
+        "chart": [
+          "sharp intraday reversal",
+          "capitulation candle",
+          "high volume sell-off on minor decline",
+          "panic liquidation spike"
+        ],
+        "news_sentiment": [
+          "market rumor",
+          "unverified report",
+          "trader panic",
+          "sentiment shift bearish",
+          "capitulation selling"
+        ]
+      },
+      "content": "A man may place a wager on a horse or a card. The\ndecision is almost instantaneous or at the most requires\nbut a few minutes. The mental strain and worry incidental\nto the decision that you win or lose is not of long or serious\nduration. In stock speculation the duration of your ven-\nture may be weeks or months. This factor of uncertainty\nand suspense, inducing worry and impairment of reasoning\npowers, increases or decreases in keeping with the tempera-\nment and capital of the speculator. He may be a \"good\nloser\" or a \"bad loser.\" He may be rich and can afford the\nloss when his judgment will not be impaired or he may\nbe relatively poor or unduly extended when his judgment\nbecomes utterly worthless. Here we have the crux of the\nspeculative proposition — a man may embark on his ven-\ntures backed by accurate powers of reasoning ; but on mak-\ning his hazard the suspense is unexpectedly prolonged or\nhis margin is tested to the extreme point of elasticity, or\nthere is some other unlooked for adverse influence when\nhe succumbs to loss of nerve.\n\n\"Loss of nerve\" is an expression often used in Wall\nStreet. A man may be accurately diagnosing the stock\nmarket fluctuations and yet \"lose his nerve\" on the day\nor the week prior to the successful fruition of his commit-\nment. But, having lost his nerve, he retires defeated and\nperhaps a loser. \"Loss of nerve\" is frequent among pro-\nfessional, but more common among amateur speculators,\nand it may bo accompanied by a still worse symptom —\nloss of power to act — leaving the victim irresolute, unde-\ncided and the prey to hundreds of whims and fancies. In\nhis observations the writer has known old and successful\nspeculators to lose their nerve and liquidate their stocks\non the \"twaddle\" of a loud-voiced, irresponsible reporter\nwho talked of possible disasters during a temporary period\nof distress.\n\nAnd again, it has been observed that a room can bo\ncrowded with small, happy, talkative speculators during a\nrising market and be succeeded by the same room crowded\nwith gloomy, discontented, silent speculators during a\nslight decline. Enter the same room, during the decline,\na \"bear,\" vigorously outspoken, and the equanimity of the\nroom and the nerve of the speculators is lost to the point\nthat the manager of the office has difficulty in keeping his\ncustomers from needlessly sacrificing stocks, while the\ninterval may be one of natural reaction."
+    },
+    {
+      "title": "Commission Manager on Taking Small Losses",
+      "concept": "Cutting Losses Short",
+      "category": "risk",
+      "tags": [
+        "risk-management",
+        "discipline",
+        "margin-trading",
+        "gambling",
+        "capitulation",
+        "general",
+        "psychology"
+      ],
+      "synopsis": "A veteran commission-house manager explains that most speculators lose because they never master the single essential rule of taking a small loss, and that his own detachment (not risking his own money) is what lets him stay calm while margin gamblers are ruled by passion.",
+      "signals": [
+        "Trader unable or unwilling to close a small loss promptly",
+        "Emotional, passion-driven margin trading versus disinterested professional judgment",
+        "Broker/firm forced to close out over-margined 'gambler' accounts with a strong hand"
+      ],
+      "psychology": "Detachment from personal risk (not one's own money on the line) preserves cold judgment; the margin speculator, by contrast, is governed by passion and excitement and cannot execute the simple discipline of cutting a loss.",
+      "keywords": {
+        "chart": [
+          "margin call level",
+          "stop-loss trigger",
+          "forced liquidation"
+        ],
+        "news_sentiment": [
+          "broker commentary",
+          "commission house losses",
+          "margin trading risk"
+        ]
+      },
+      "content": "The manager of a large commission office, where many\nhundred thousand dollars are lost annually, says : \"I hate\nto see men lose money ; but if they did not lose it here they\nwould go somewhere else. This is the only business that\nI understand. I have made and lost a fortune in it. Now,\nalthough I am a young man (42), I would willingly sell\nout my chances for an annuity of $5,000 a 'year. Do I\nspeculate ? No. I prefer a good appetite, and sound sleep\nto a poor appetite and broken sleep. My friends think I am\npretty clever, and so I am, but I am no cleverer than the\nlarge majority of speculators, although there are times\nwhen my judgment is much better than theirs. Disinter-\nested advice, under the circumstances, is better than their\nown judgment. Yes, of course the majority are losers.\nMost of them are unable to acquire the most simple and\nessential principle of the game, i. e., taking a small loss.\nIn this contest men are not their normal selves. I refer\nnow to the margin speculator who is gambling and governed\nby passion and excitement. He is far removed from my-\nself, for example. I am cold and impassive, even during\na panic, for I am not risking money. I must see to it that\nthe firm does not lose money and we must sacrifice the\ngamblers with a strong hand — not becaus^e we like to, but\nbecause we have to. The successful speculator in the time\nof stress I take it, should have the same control of himself\nas I have and I know very few speculators who are out-\nwardly and inwardly calm when they are steadily losing\nand perhaps threatened with serious losses or even bank-\nruptcy. I have not that control over myself, and that is\nwhy I lost my money.\""
+    },
+    {
+      "title": "The Strong/Weak Fallacy and Weather-Driven Optimism",
+      "concept": null,
+      "category": "behavioral-bias",
+      "tags": [
+        "contrarian",
+        "insiders",
+        "distribution",
+        "accumulation",
+        "sentiment",
+        "optimism",
+        "bullish"
+      ],
+      "synopsis": "The manager argues that buying stocks because they look 'strong' and selling because they look 'weak' is backwards reasoning, since insiders sell into apparent strength and buy into apparent weakness; separately, external mood (weather, gossip) sways the naturally optimistic average speculator's willingness to trade.",
+      "signals": [
+        "Heavy outside buying interest coinciding with a stock at its 'strongest' — often followed by a decline",
+        "Insiders selling into visible strength rather than chasing it",
+        "Reduced trading confidence during bad weather versus sunny, cheerful days",
+        "Average speculator biased toward the long/constructive side of the market"
+      ],
+      "psychology": "The crowd equates apparent strength with more strength and apparent weakness with more weakness, when insiders do the opposite; mood-driven optimism (weather, gossip) unconsciously shapes willingness to commit capital regardless of underlying fundamentals.",
+      "keywords": {
+        "chart": [
+          "distribution at highs",
+          "accumulation at lows",
+          "climax volume at top",
+          "reversal after strong rally"
+        ],
+        "news_sentiment": [
+          "insider selling",
+          "bullish sentiment extreme",
+          "market optimism",
+          "retail buying surge"
+        ]
+      },
+      "content": "\"Then again, the average speculator buys stocks when\nthey arc 'strong' and sells them when they are 'weak.' This\nis a common principle with them and shows fallacious rea-\nsoning. In stock fluctuations, prices advance and decline,\nor vice versa, as it is a bull or a bear market. Therefore\nwhen a stock is 'strongest,' to the superficial eye, it is really\n'weakest,' fof then it should be sold for a reaction, just as it\nis sold by the so-called insiders. When outside buying\norders are most numerous, a decline usually follows, and\nin the case of a bear market the conditions are precisely\nreversed.\"\n\nDuring normal markets, brokers have observed that the\npsychological factor is so strong that speculators are not\ndisposed to trade as freely and confidently in wet and\nstormy weather as they are during the dry days when the\nsun is shining, and mankind cheerful and optimistic. The\naverage stock speculator is an optimist, and usually an\nenthusiast. He is on the constructive side of the account ;\nhe speculates for the rise. He is easily influenced — it may\nbe Ijy the weather or it may be by idle gossip, and frequent-\nly his cause of failure is due to temperamental shortcom-\nings of his own with which his broker only is acquainted\nand to which he is absolutely blind."
+    },
+    {
+      "title": "Self-Serving Attribution and the Disposition Effect (Small Profits, Large Losses)",
+      "concept": "Disposition Effect",
+      "category": "behavioral-bias",
+      "tags": [
+        "loss-aversion",
+        "egotism",
+        "margin",
+        "risk-management",
+        "bearish",
+        "bullish",
+        "case-study"
+      ],
+      "synopsis": "Speculators credit themselves for wins and blame their broker for losses, and this same conceit drives the classic mistake of taking small profits while letting losses run; a margin example and a real A-vs-B Sugar trade illustrate how holding onto a losing position out of stubborn 'rightness' compounds the damage.",
+      "signals": [
+        "Trader taking only a 1–3% profit but tolerating a 5–10% loss before acting",
+        "Refusal to sell a losing position because 'my judgment can't be wrong'",
+        "Position only closed when the broker demands more margin or a sell-out",
+        "Two opposite-side traders (long vs. short) both losing money because each mismanages exits",
+        "Failure to account for round-turn commission plus interest as a real cost requiring a minimum win rate"
+      ],
+      "psychology": "Egotism makes a speculator credit good outcomes to his own skill and bad outcomes to his broker or bad luck, never his own reasoning; this same vanity produces stubborn 'holding on' in losers ('I know I'm right') while winners are cashed in quickly out of fear of losing the gain.",
+      "keywords": {
+        "chart": [
+          "small profit exit",
+          "large drawdown before stop",
+          "margin call decline",
+          "extended losing position hold"
+        ],
+        "news_sentiment": [
+          "self-attribution bias",
+          "loss aversion",
+          "disposition effect",
+          "amateur trader losses"
+        ]
+      },
+      "content": "The average man prides himself on his judgment. He\nis an egotist, a vain creature and places an exaggerated\nvalue on his own acumen. In the study of several hundred\nspeculators the writer has observed that the amateur spec-\nulator, when he makes a winning on his broker's suggestion\nor advice, calmly and unhesitatingly compliments himself\non his own excellent judgment. Per contra if the venture\nis a losing one he has no hesitation in blaming his broker\nfor the error of judgment. He is always reluctant to\nacknowledge that the loss may have been due to his own\nerror; in fact he places so high a value on his own judgment\nthat in seeking for excuses for the loss the idea of blaming\nhis faulty methods or reasoning capacity is the last idea\nwhich occurs to him. There is no broker of experience who\nis not familiar with this type.\n\nConceit in this form is probably responsible for the in-\nability of the average speculator to accept small losses.\nNow the average speculator will take a 1 to 3 per cent,\nprofit and a 5 or 10 per cent. loss. A speculator who pays\n1/4 commission for the round turn and interest charges —\nsay Yg more — or % net on every hundred shares must\nmake 1 per cent, at least on every four transactions to be\neven with the game. That is his handicap, and it is a\nsevere one. But it is a well-known fact that the penalty is\nnot considered in this light. If, therefore, it is calculated\nalong with the traders' tendency to take small profits and\nlarge losses, it will at once be acknowledged that the ama-\nteur who backs his \"raw\" judgment has a precarious foot-\nhold in the quicksand which has overtaken him.\n\nThe speculator will purchase a stock on, say, a 10 per\ncent, margin. If it advances 1^ points he will likely take\nhis profit. If it declines 1% points he will hang on in\nthe hope that he made no error of judgment, although ho\nis somewhat doubtful. Should the decline be continued ha\nwill become even more doubtful, but as the loss is a sub-\nstantial one, he is determined not to take it but to \"hang\non,\" as he is a fighter. Should the decline become more\nextensive, he, to use his own expression, becomes \"obsti-\nnate.\" He \"knows\" that he is \"right\" and is determined\nto see \"the thing through.\" And finally he probably closes\nthe trade when his broker advises hijn to sell out or deposit\nmore margin.\n\nA successful speculator must make 1 per cent, on every\nfour trades to be even with the game, and he must exactly\nreverse the novices' usual procedure of taking large losses\nand small profits. If he finds on testing his capabilities\nthat he cannot do so, then he should abandon the specula-\ntive field to others, as there is no profit in it for him.\n\nUpon more than one occasion the writer has known of\ntwo persons trading through a commission house in this\nway. One would buy a stock at a price and the other sell it\nshort at the same price and yet both lose money. For ex-\nample, A bought 100 shares of Sugar at 124% and B sold\nshort 100 shares of Sugar at 124:yy, and for the moment\nthis was the high price. Sugar the following day declined\nto 123, at which point A, becoming nervous, sold and lost\n$212.50 plus one day's interest. B, elated over the keenness\nof his Judgment and his beautiful foresight, made his trade\nwith the idea of securing a 1 per cent, profit, but success\nemboldened him and he changed his plan and determined to\nhold on. Two days later Sugar had not only recovered its\nloss but had advanced to 128^^, where the short stock\nwas bought in at a loss of $362.50. So much for the judg-\nment of the amateur speculator."
+    },
+    {
+      "title": "Manipulated Shakeouts and Blind Tip-Trading",
+      "concept": "Shakeout",
+      "category": "psychology",
+      "tags": [
+        "shakeout",
+        "manipulation",
+        "distribution",
+        "capitulation",
+        "bearish",
+        "tip-trading",
+        "self-deception"
+      ],
+      "synopsis": "A manipulated stock can break sharply to force margin traders to sell out near the bottom, letting the manipulators accumulate before resuming the advance; the shaken-out trader later rationalizes the loss without ever seeing that his own forced selling and buying at the top fueled the move — the same lack of independent reasoning shows up in traders who buy purely on secondhand tips.",
+      "signals": [
+        "Sharp, sudden break in a stock that later reverses and resumes its prior trend",
+        "Wave of margin-trader selling clustering near the low of the break",
+        "Trader's post-hoc rationalization ('I knew I was right') after being shaken out before a rally",
+        "Customer buying a large, highly leveraged position (e.g., 10% margin) based solely on a secondhand tip with no independent basis",
+        "Chain of hearsay ('a friend told me,' 'his cousin is a director') as the sole rationale for a trade"
+      ],
+      "psychology": "Manipulators deliberately engineer a decline to trigger the crowd's fear-driven forced liquidation, then profit as the crowd re-buys at the top on the rebound; the shaken-out speculator never recognizes his own selling and buying as part of the mechanism, and the tip-driven trader substitutes secondhand rumor for reasoning entirely.",
+      "keywords": {
+        "chart": [
+          "sharp shakeout break",
+          "stop-loss cascade",
+          "V-shaped reversal",
+          "resumption of prior trend after break",
+          "climactic low volume reversal"
+        ],
+        "news_sentiment": [
+          "stock manipulation",
+          "forced liquidation",
+          "margin call wave",
+          "insider tip",
+          "rumor-driven buying"
+        ]
+      },
+      "content": "Again, it is to be observed that a manipulated stock\nbreaks sharply. The object of the break may be to force\nout margin traders — to dislodge their holdings when the\nadvance will be resumed. The margin trader will grimly\ncontemplate the decline and finally, when a serious loss\nconfronts him, will sell out. He has too much \"com-\npany,\" for other speculators in the same predicament are\ndoing precisely the same thing — selling out at a loss, which\nis exactly what the manipulators playing with known con-\nditions want. The manipulators having secured the desired\nstock and resumed the advance the speculator reasons with\nhimself after this fashion : \"There, I told you so. I knew I\nwas right about that stock. Didn't I say to myself that it\n\nwould sell up to ? Wasn't I convinced by what I\n\nknew that I had the right idea? Just my infernal luck.\nIf I had only held fast and sat through the decline I would\nhave been all right.\" Delusions again. There were many\nothers who bought and sold under the same conditions.\nThe decline would have been continued until all or most of\nthe stock in question had been liquidated. The purchases\nof the margin speculators caused the manipulated decline.\nTheir forced liquidation was necessary before the rise\ncould be resumed. His sale of the stock induced the rally,\nor was at least a prerequisite. His purchase at the \"top\"\nhelped check the rise and furnished fuel for a decline profit-\nable to the manipulators. And yet in his own reasoning he\nhas not considered himself as a factor contributing to the\ndecline and aiding the subsequent recovery. In other\nwords his judgment is wholly at fault; his conclusions were\nin error when the commitment was made and again fol-\nlowing its consummation. He deceives himself so cleverly\nthat the sophism of the manipulator is hardly necessary to\nadd attractiveness and fascination to the struggle for\nmoney.\n\nTo sLand in the office of a commission firm all day and\nhear the market opinions expressed and the reasons for\nmaking commitments is to understand why so much money\nis lost. The man who \"guesses,\" who has a \"fancy for a\nparticular stock,\" \"who wishes to make a bit,\" who has \"a\ntip,\" is in the majority. He has the speculative fever, and\nhaving contracted the disease he has not the time nor the\nmood to adopt the reasoning dictated by ordinary common\nsense.\n\n\"Buy,\" says a customer to his broker, \"100 shares of\nMetropolitan at 1 50.\"\n\nThe stock is bought at a cash cost of $15,000. The cus-\ntomer's equity in the stock is $1,000. The stock is capable\nof wide fluctuations.\n\n\"What did you buy it on?\" the customer is asked.\n\n\"My friend Smith told me that it is going up.\"\n\n\"Who is Smith ?\"\n\n\"Oh, a neighbor of mine. He heard it was a good thing\nfrom Jones, whose cousin is a director in the company.\""
+    }
+  ]
+}

@@ -1,0 +1,156 @@
+{
+  "book": "lefevre-1923-reminiscences-of-a-stock-operator",
+  "chapter": "09_r-fifteen",
+  "passage": 5,
+  "units": [
+    {
+      "title": "Testing the Market with Scaled Selling",
+      "concept": "Testing the Market (Tape Reading)",
+      "category": "price-action",
+      "tags": [
+        "bearish",
+        "tape-reading",
+        "supply-demand",
+        "commodities",
+        "distribution",
+        "conviction",
+        "wheat"
+      ],
+      "synopsis": "Lefèvre sells wheat in successively larger lots to test for real buying power; the market's inability to absorb his selling without disproportionate declines confirms weak demand and justifies increasing his short position.",
+      "signals": [
+        "price declines disproportionately relative to the size of the order sold",
+        "buying absorbed in small 'driblet' lots instead of a few large transactions (a sign of thin demand)",
+        "price continuing to decline on repeated, increasing selling",
+        "acting on the tape's confirmation rather than on tips or hunches"
+      ],
+      "psychology": "Confidence comes from disciplined observation and years of professional experience rather than rumor; conviction to increase the position grows only as the tape confirms the original thesis.",
+      "keywords": {
+        "chart": [
+          "low volume rally",
+          "weak bounce",
+          "failure to absorb selling",
+          "wheat futures breakdown",
+          "increasing supply on decline"
+        ],
+        "news_sentiment": [
+          "weak demand",
+          "commodity oversupply",
+          "no buying interest",
+          "market absorption test"
+        ]
+      },
+      "content": "Now, ordinarily a man ought to be able to buy or sell a\nmillion bushels of wheat within a range of cent. On this\nday when I sold the 250,000 bushels to test the market\nfor timeliness, the price went down cent. Then, since\nthe reaction did not definitely tell me all I wished to know.\n\nI sold another quarter of a million bushels. I noticed that\nit was taken in driblets; that is, the buying was in lots of\n10,000 or 15,000 bushels instead of being taken in two or\nthree transactions which would have been the normal\nway. In addition to the homeopathic buying the price\nwent down VA cents on my selling. Now, I need not waste\nmy time pointing out that the way in which the market\ntook my wheat and the disproportionate decline on my\nselling told me that there was no buying power there.\nSuch being the case, what was the only thing to do? Of\ncourse, to sell a lot more. Following the dictates of\nexperience may possibly fool you, now and then. But not\nfollowing them invariably makes an ass of you. So I sold\n2,000,000 bushels and the price went down some more.\nA few days later the market's behavior practically\ncompelled me to sell an additional 2,000,000 bushels\nand the price declined further still; a few days later wheat\nstarted to break badly and slumped off 6 cents a bushel.\nAnd it didn't stop there. It has been going down, with\nshort-lived rallies.\n\nNow, I didn't follow a hunch. Nobody gave me a tip. It was\nmy habitual or professional mental attitude toward the\ncommodities markets that gave me the profit and that\nattitude came from my years at this business. I study\nbecause my business is to trade. The moment the tape\ntold me that I was on the right track my business duty\nwas to increase my line. I did. That is all there is to it."
+    },
+    {
+      "title": "Group Rotation and the 'Every Dog Has His Day' Tip",
+      "concept": "Sector/Group Rotation (Laggard Catch-Up)",
+      "category": "continuation",
+      "tags": [
+        "bullish",
+        "sector-rotation",
+        "laggard",
+        "group-behavior",
+        "bull-market",
+        "common-tip"
+      ],
+      "synopsis": "Stocks within an industry group tend to move together, so the public commonly buys laggard members of a strong group expecting them to 'catch up' — a self-given tip commission houses readily reinforce.",
+      "signals": [
+        "one stock lagging noticeably behind others in its industry group",
+        "the broader group and market are trending up together",
+        "commission houses or tipsters recommending the laggard on group-catch-up logic"
+      ],
+      "psychology": "The public leans on the comforting, widely-repeated belief that a group's fortunes are shared, treating a lagging stock as an easy, low-risk opportunity to catch up rather than doing independent analysis.",
+      "keywords": {
+        "chart": [
+          "sector rotation",
+          "laggard stock breakout",
+          "relative strength within industry group",
+          "group correlation"
+        ],
+        "news_sentiment": [
+          "sector rally",
+          "peer stocks outperform",
+          "catch-up trade",
+          "industry group momentum"
+        ]
+      },
+      "content": "I have found that experience is apt to be a steady\ndividend payer in this game and that observation gives\nyou the best tips of all. The behavior of a certain stock is\nall you need at times. You observe it. Then experience\n\nshows you how to profit by variations from the usual, that\nis, from the probable. For example, we know that all\nstocks do not move one way together but that all the\nstocks of a group will move up in a bull market and down\nin a bear market. This is a common-place of speculation.\n\nIt is the commonest of all self-given tips and the\ncommission houses are well aware of it and pass it on to\nany customer who has not thought of it himself; I mean,\nthe advice to trade in those stocks which have lagged\nbehind other stocks of the same group. Thus, if U.S. Steel\ngoes up, it is logically assumed that it is only a matter of\ntime when Crucible or Republic or Bethlehem will follow\nsuit. Trade conditions and prospects should work alike\nwith all stocks of a group and the prosperity should be\nshared by all. On the theory, corroborated by experience\ntimes without number, that every dog has his day in the\nmarket, the public will buy A.B. Steel because it has not\nadvanced while C.D. Steel and X.Y. Steel have gone up."
+    },
+    {
+      "title": "Divergence from the Group as a Warning Sign (Chester Motors)",
+      "concept": "Group Divergence / Refusal to Follow the Leader",
+      "category": "reversal",
+      "tags": [
+        "bearish",
+        "divergence",
+        "distribution",
+        "insider-selling",
+        "group-tendency",
+        "short-selling"
+      ],
+      "synopsis": "When a stock fails to rise with its otherwise strong industry group, it signals insiders don't want it — a tell that preceded Chester Motors' collapse despite a bullish auto sector.",
+      "signals": [
+        "a stock lagging or declining despite strength and bullish news in its peer group",
+        "no inside buying even as the public buys the 'cheap' laggard",
+        "evidence of actual inside selling",
+        "inconsistent market behavior relative to the group leader",
+        "the warning (tape behavior) appears before the news/reason for the break is disclosed"
+      ],
+      "psychology": "The public buys the laggard on tipsters' 'catch-up' logic while insiders who know the company's true condition quietly sell; the tape reveals this before the underlying bad news becomes public.",
+      "keywords": {
+        "chart": [
+          "stock diverges from sector",
+          "relative weakness vs peers",
+          "distribution pattern",
+          "breakdown despite bullish sector news"
+        ],
+        "news_sentiment": [
+          "insider selling",
+          "company underperforms peers",
+          "stock breaks down ahead of news",
+          "divergence from industry group"
+        ]
+      },
+      "content": "I never buy a stock even in a bull market, if it doesn't act\nas it ought to act in that kind of market. I have sometimes\nbought a stock during an undoubted bull market and\nfound out that other stocks in the same group were not\nacting bullishly and I have sold out my stock.\n\nWhy? Experience tells me that it is not wise to buck\nagainst what I may call the manifest group-tendency. I\ncannot expect to play certainties only. I must reckon on\nprobabilities—and anticipate them. An old broker once\nsaid to me: \"If I am walking along a railroad track and I\nsee a train coming toward me at sixty miles an hour, do I\nkeep on walking on the ties? Friend, I sidestep. And I\ndon't even pat myself on the back for being so wise and\nprudent.\"\n\nLast year, after the general bull movement was well under\nway, I noticed that one stock in a certain group was not\ngoing with the rest of the group, though the group with\nthat one exception was going with the rest of the market.\n\nI was long a very fair amount of Blackwood Motors.\nEverybody knew that the company was doing a very big\nbusiness. The price was rising from one to three points a\nday and the public was coming in more and more. This\nnaturally centered attention on the group and all the\nvarious motor stocks began to go up. One of them,\nhowever, persistently held back and that was Chester. It\nlagged behind the others so that it was not long before it\nmade people talk. The low price of Chester and its apathy\nwas contrasted with the strength and activity in\nBlackwood and other motor stocks and the public\nlogically enough listened to the touts and tipsters and\nwise-acres and began to buy Chester on the theory that it\nmust presently move up with the rest of the group.\n\nInstead of going on this moderate public buying, Chester\nactually declined. Now, it would have been no job to put\nit up in that bull market, considering that Blackwood, a\nstock of the same group, was one of the sensational\nleaders of the general advance and we were hearing\nnothing but the wonderful improvement in the demand\nfor automobiles of all kinds and the record output.\n\nIt was thus plain that the inside clique in Chester were\nnot doing any of the things that inside cliques invariably\ndo in a bull market. For this failure to do the usual thing\nthere might be two reasons. Perhaps the insiders did not\nput it up because they wished to accumulate more stock\nbefore advancing the price. But this was an untenable\n\ntheory if you analysed the volume and character of the\ntrading in Chester. The other reason was that they did not\nput it up because they were afraid of getting stock if they\ntried to.\n\nWhen the men who ought to want a stock don't want it,\nwhy should I want it? I figured that no matter how\nprosperous other automobile companies might be, it was\na cinch to sell Chester short. Experiences had taught me\nto beware of buying a stock that refuses to follow the\ngroup-leader.\n\nI easily established the fact that not only there was no\ninside buying but that there was actually inside selling.\nThere were other symptomatic warnings against buying\nChester, though all I required was its inconsistent market\nbehavior. It was again the tape that tipped me off and\nthat was why I sold Chester short. One day, not very long\nafterward, the stock broke wide open. Later on we\nlearned—officially, as it were—that insiders had indeed\nbeen selling it, knowing full well that the condition of the\ncompany was not good. The reason, as usual, was\ndisclosed after the break. But the warning came before\nthe break. I don't look out for the breaks; I look out for the\nwarnings. I didn't know what was the trouble with\nChester; neither did I follow a hunch. I merely knew that\nsomething must be wrong."
+    },
+    {
+      "title": "Guiana Gold: Tape Warnings Ahead of Insider Selling News",
+      "concept": "Distribution Detected via Tape Before News (Insider Selling)",
+      "category": "reversal",
+      "tags": [
+        "bearish",
+        "distribution",
+        "insider-selling",
+        "short-selling",
+        "pool-manipulation",
+        "tape-reading",
+        "bull-market"
+      ],
+      "synopsis": "Guiana Gold, heavily promoted and pooled by well-known insiders, began sagging well before news broke that the mine had struck barren rock; Lefèvre sold short purely on the stock's abnormal behavior, later confirmed by the bad news.",
+      "signals": [
+        "a heavily promoted, dividend-paying 'investment' stock sagging despite a strong peer group and bull market",
+        "absence of inside buying during the decline",
+        "public buying the dip because the stock 'looks cheap' or still pays a dividend",
+        "stock's decline behavior mirroring a previously observed case of insider distribution (Chester)",
+        "the tape's warning preceding confirmation by actual news"
+      ],
+      "psychology": "A promotional insider pool sells into public demand created by hype and high-profile sponsorship; uninformed outsiders buy the apparent bargain from other uninformed outsiders, while the trader relies solely on the stock's tape behavior — group-behaviorism — rather than news or tips.",
+      "keywords": {
+        "chart": [
+          "stock sags despite strong sector",
+          "no rebound on dip buying",
+          "distribution before news catalyst",
+          "pool-driven rally failing"
+        ],
+        "news_sentiment": [
+          "mining exploration disappointment",
+          "barren rock discovery",
+          "insider pool selling",
+          "promoted stock decline",
+          "dividend stock breaks down"
+        ]
+      },
+      "content": "Only the other day we had what the newspapers called a\nsensational movement in Guiana Gold. After selling on\nthe Curb at 50 or close to it, it was listed on the Stock\nExchange. It started there at around 35, began to go\ndown and finally broke 20. Now, I'd never have called that\n\nbreak sensational because it was fully to be expected. If\nyou had asked you could have learned the history of the\ncompany. No end of people knew it. It was told to me as\nfollows: A syndicate was formed consisting of a half\ndozen extremely well-known capitalists and a prominent\nbanking house. One of the members was the head of the\nBelle Isle Exploration Company, which advanced Guiana\nover $10,000,000 cash and received in return bonds and\n250,000 shares out of a total of one million shares of the\nGuiana Gold Mining Company. The stock went on a\ndividend basis and it was mighty well advertised. The\nBelle Isle people thought it well to cash in and they gave\na call on their 250,000 shares to the bankers, who\narranged to try to market that stock and some of their\nown holdings as well. They thought of entrusting the\nmarket manipulation to a professional whose fee was to\nbe one third of the profits from the sale of the 250,000\nshares above 36. I understand that the agreement was\ndrawn up and ready to be signed but at the last moment\nthe bankers decided to undertake the marketing\nthemselves and save the fee. So they organized an inside\npool. The bankers had a call on the Belle Isle holdings of\n250,000 at 36. They put this in at 41. That is, insiders paid\ntheir own banking colleagues a 5-point profit to start\nwith. I don't know whether they knew it or not.\n\nIt is perfectly plain that to the bankers the operation had\nevery semblance of a cinch. We had run into a bull\nmarket and the stocks of the group to which Guiana Gold\nbelonged were among the market leaders. The company\nwas making big profits and paying regular dividends. This\ntogether with the high character of the sponsors made\nthe public regard Guiana almost as an investment stock. I\n\nwas told that about 400,000 shares were sold to the\npublic all the way up to 47.\n\nThe gold group was very strong. But presently Guiana\nbegan to sag. It declined ten points. That was all right if\nthe pool was marketing stock. But pretty soon the Street\nbegan to hear that things were not altogether satisfactory\nand the property was not bearing out the high\nexpectations of the promoters. Then, of course, the\nreason for the decline became plain. But before the\nreason was known I had the warning and had taken steps\nto test the market for Guiana. The stock was acting pretty\nmuch as Chester Motors did. I sold Guiana. The price\nwent down. I sold more. The price went still lower. The\nstock was repeating the performance of Chester and of a\ndozen other stocks whose clinical history I remembered.\nThe tape plainly told me that there was something wrong\n—something that kept insiders from buying it—insiders\nwho knew exactly why they should not buy their own\nstock in a bull market. On the other hand, outsiders, who\ndid not know, were now buying because having sold at\n45 and higher the stock looked cheap at 35 and lower.\n\nThe dividend was still being paid. The stock was a\nbargain.\n\nThen the news came. It reached me, as important market\nnews often does, before it reached the public. But the\nconfirmation of the reports of striking barren rock instead\nof rich ore merely gave me the reason for the earlier\ninside selling. I myself didn't sell on the news. I had sold\nlong before, on the stock's behavior. My concern with it\nwas not philosophical. I am a trader and therefore looked\nfor one sign: Inside buying. There wasn't any. I didn't have\n\nto know why the insiders did not think enough of their\nown stock to buy it on the decline. It was enough that\ntheir market plans plainly did not include further\nmanipulation for the rise. That made it a cinch to sell the\nstock short. The public had bought almost a half million\nshares and the only change in ownership possible was\nfrom one set of ignorant outsiders who would sell in the\nhope of stopping losses to another set of ignorant\noutsiders who might buy in the hope of making money.\n\nI am not telling you this to moralise on the public's losses\nthrough their buying of Guiana or on my profit through\nmy selling of it, but to emphasise how important the\nstudy of group-behaviorism is and how its lessons are\ndisregarded by inadequately equipped traders, big and\nlittle. And it is not only in the stock market that the tape\nwarns you. It blows the whistle quite as loudly in\ncommodities."
+    }
+  ]
+}

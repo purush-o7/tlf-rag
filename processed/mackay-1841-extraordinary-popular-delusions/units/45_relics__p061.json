@@ -1,0 +1,176 @@
+{
+  "book": "mackay-1841-extraordinary-popular-delusions",
+  "chapter": "45_relics",
+  "passage": 61,
+  "units": [
+    {
+      "title": "Duelling Mania Escalates Despite Legal Prohibition",
+      "concept": "Social Mania / Crowd Contagion",
+      "category": "psychology",
+      "tags": [
+        "mania",
+        "contagion",
+        "escalation",
+        "regulation-ignored",
+        "crowd-behavior",
+        "historical",
+        "neutral"
+      ],
+      "synopsis": "A destructive social practice (duelling) spread to alarming extremes across successive reigns even as formal legal decrees explicitly banned it, showing that a crowd mania can accelerate independently of prohibitive rules once it has taken hold.",
+      "signals": [
+        "A practice becomes normalized to the point historians name the era after it (\"l'époque de la fureur des duels\")",
+        "Formal prohibition or decree is issued but participation continues to rise regardless",
+        "Ironic or symbolic 'judgment' framing attached to prominent casualties of the mania"
+      ],
+      "psychology": "Once a behavior becomes socially prestigious or normative, top-down bans fail to curb it because the crowd's incentive to participate (honor, reputation) outweighs fear of formal sanction — analogous to speculative manias that persist despite regulatory warnings.",
+      "keywords": {
+        "chart": [
+          "parabolic move despite warnings",
+          "volume surge post-regulation-announcement",
+          "failed breakdown after ban/restriction news"
+        ],
+        "news_sentiment": [
+          "regulatory crackdown ignored by market",
+          "ban fails to curb speculation",
+          "mania persists despite official warning"
+        ]
+      },
+      "content": "One is tempted to look upon the death of Henry II. as a judgment upon him\nfor his perjury in the matter of duelling. In a grand tournament\ninstituted on the occasion of the marriage of his daughter, he broke\nseveral lances in encounters with some of the bravest knights of the time.\nAmbitious of still further renown, he would not rest satisfied until he\nhad also engaged the young Count de Montgommeri. He received a wound in\nthe eye from the lance of his antagonist, and died from its effects\nshortly afterwards, in the forty-first year of his age.\n\nIn the succeeding reigns of Francis II., Charles IX., and Henry III., the\npractice of duelling increased to an alarming extent. Duels were not rare\nin the other countries of Europe at the same period; but in France they\nwere so frequent, that historians, in speaking of that age, designate it\nas \"l'époque de la fureur des duels.\" The parliament of Paris endeavoured,\nas far as in its power lay, to discourage the practice. By a decree dated\nthe 26th of June 1559, it declared all persons who should be present at\nduels, or aiding and abetting in them, to be rebels to the king,\ntransgressors of the law, and disturbers of the public peace."
+    },
+    {
+      "title": "Glory-Seeking as a Driver of Extreme Risk-Taking",
+      "concept": "Status-Seeking / Glory-Chasing Behavior",
+      "category": "behavioral-bias",
+      "tags": [
+        "status-seeking",
+        "overconfidence",
+        "public-reputation",
+        "risk-taking",
+        "historical",
+        "individual-behavior",
+        "neutral"
+      ],
+      "synopsis": "A young man publicly commits to a fatal contest not out of personal grievance but to win glory and social esteem, illustrating how the pursuit of reputation and public acclaim can drive individuals into extreme, poorly-hedged risk.",
+      "signals": [
+        "A participant enters a high-risk position/contest primarily to be seen or praised, not for the underlying grievance/opportunity itself",
+        "Confidence expressed publicly before the outcome is known",
+        "Victory is rewarded with social status rather than material gain"
+      ],
+      "psychology": "The desire for public renown and social validation can override rational risk assessment — an individual takes on outsized, unnecessary risk purely to be admired, a pattern that mirrors traders taking oversized positions to boast or gain status among peers rather than for sound risk/reward.",
+      "keywords": {
+        "chart": [
+          "oversized position relative to account size",
+          "leverage spike around social/media hype events"
+        ],
+        "news_sentiment": [
+          "trader boasts of risky bet before outcome",
+          "social-media bravado around a trade",
+          "reputation-driven speculation"
+        ]
+      },
+      "content": "When Henry III. was assassinated at St. Cloud in 1589, a young gentleman,\nnamed L'Isle-Marivaut, who had been much beloved by him, took his death so\nmuch to heart, that he resolved not to survive him. Not thinking suicide\nan honourable death, and wishing, as he said, to die gloriously in\nrevenging his king and master, he publicly expressed his readiness to\nfight any body to the death, who should assert that Henry's assassination\nwas not a great misfortune to the community. Another youth, of a fiery\ntemper and tried courage, named Marolles, took him at his word, and the\nday and place of the combat were forthwith appointed. When the hour had\ncome, and all were ready, Marolles turned to his second, and asked whether\nhis opponent had a casque or helmet only, or whether he wore a _sallade_,\nor headpiece. Being answered a helmet only, he said gaily, \"So much the\nbetter; for, sir my second, you shall repute me the wickedest man in all\nthe world, if I do not thrust my lance right through the middle of his\nhead and kill him.\" Truth to say, he did so at the very first onset, and\nthe unhappy L'Isle-Marivaut expired without a groan. Brantôme, who relates\nthis story, adds, that the victor might have done as he pleased with the\nbody, cut off the head, dragged it out of the camp, or exposed it upon an\nass; but that being a wise and very courteous gentleman, he left it to the\nrelatives of the deceased to be honourably buried, contenting himself with\nthe glory of his triumph, by which he gained no little renown and honour\namong the ladies of Paris."
+    },
+    {
+      "title": "Leadership Complicity Undermines Its Own Prohibition",
+      "concept": "Authority Complicity / Enforcement Gap",
+      "category": "psychology",
+      "tags": [
+        "enforcement-gap",
+        "complicity",
+        "mania",
+        "authority",
+        "statistics",
+        "historical",
+        "bearish"
+      ],
+      "synopsis": "Henry IV officially opposed duelling yet personally sympathized with and even encouraged it, so his edicts went unheeded and thousands died — showing that a mania persists when the enforcers of restraint are themselves emotionally complicit in it.",
+      "signals": [
+        "The authority figure issues restrictive rules but privately signals approval of the risky behavior",
+        "A concrete casualty/loss statistic is cited (e.g. \"four thousand French gentlemen\" in 18 years) showing the scale of ignored risk",
+        "The behavior becomes so normalized that abstaining from it, not engaging in it, carries social stigma"
+      ],
+      "psychology": "When those responsible for enforcing discipline are themselves emotionally invested in the mania's underlying values, stated rules become symbolic rather than binding, and the mania compounds — comparable to regulators or institutional leaders who publicly caution against speculative excess while personally participating in or tacitly endorsing it.",
+      "keywords": {
+        "chart": [
+          "rising open interest despite official warnings",
+          "leverage climbing after a regulator's soft statement"
+        ],
+        "news_sentiment": [
+          "regulator sympathetic to speculation",
+          "toothless enforcement",
+          "official warns but takes no action",
+          "casualty/loss statistics from speculative mania"
+        ]
+      },
+      "content": "[Illustration: HENRY IV.]\n\nOn the accession of Henry IV. that monarch determined to set his face\nagainst duelling; but such was the influence of early education and the\nprejudices of society upon him, that he never could find it in his heart\nto punish a man for this offence. He thought it tended to foster a warlike\nspirit among his people. When the chivalrous Créqui demanded his\npermission to fight Don Philippe de Savoire, he is reported to have said,\n\"Go, and if I were not a king, I would be your second.\" It is no wonder\nthat when such was known to be the king's disposition, his edicts\nattracted but small attention. A calculation was made by M. de Lomenie, in\nthe year 1607, that since the accession of Henry, in 1589, no less than\nfour thousand French gentlemen had lost their lives in these conflicts;\nwhich, for the eighteen years, would have been at the rate of four or five\nin a week, or eighteen per month! Sully, who reports this fact in his\nMemoirs, does not throw the slightest doubt upon its exactness; and adds,\nthat it was chiefly owing to the facility and ill-advised good-nature of\nhis royal master that the bad example had so empoisoned the court, the\ncity, and the whole country. This wise minister devoted much of his time\nand attention to the subject; for the rage, he says, was such as to cause\nhim a thousand pangs, and the king also. There was hardly a man moving in\nwhat was called good society, who had not been engaged in a duel either as\nprincipal or second; and if there were such a man, his chief desire was to\nfree himself from the imputation of non-duelling, by picking a quarrel\nwith somebody. Sully constantly wrote letters to the king, in which he\nprayed him to renew the edicts against this barbarous custom, to aggravate\nthe punishment against offenders, and never, in any instance, to grant a\npardon, even to a person who had wounded another in a duel, much less to\nany one who had taken away life. He also advised, that some sort of\ntribunal, or court of honour, should be established, to take cognisance of\ninjurious and slanderous language, and of all such matters as usually led\nto duels; and that the justice to be administered by this court should be\nsufficiently prompt and severe to appease the complainant, and make the\noffender repent of his aggression."
+    },
+    {
+      "title": "Institutional Attempt to Channel and Contain the Mania",
+      "concept": "Institutional Containment Mechanism",
+      "category": "risk",
+      "tags": [
+        "governance",
+        "risk-controls",
+        "institutional-response",
+        "court-of-honor",
+        "historical",
+        "neutral"
+      ],
+      "synopsis": "Pressed by his minister, Henry IV convenes a formal council to study duelling's history and issues an edict creating a dedicated court of chivalry with severe penalties, an attempt to build a structural mechanism to absorb and redirect the destructive impulse rather than merely banning it.",
+      "signals": [
+        "A formal body/council is convened specifically to study the scale and mechanics of the risky practice before acting",
+        "A dedicated adjudicating institution is created (here, marshals as judges of a court of chivalry) rather than relying on generic law",
+        "Explicit, severe stated penalties (death, confiscation, loss of rank) are attached to violations"
+      ],
+      "psychology": "Recognizing that blanket prohibition alone had failed, authorities tried to build a structured outlet/adjudication process for the underlying grievances driving the mania — the historical analogue of instituting circuit breakers, margin rules, or dedicated dispute-resolution bodies to contain speculative or conflict-driven excess rather than simply forbidding it.",
+      "keywords": {
+        "chart": [
+          "volatility around new exchange rule announcements",
+          "position unwinds following new margin/circuit-breaker regime"
+        ],
+        "news_sentiment": [
+          "new regulatory body created",
+          "formal court/tribunal established for market disputes",
+          "structured intervention replaces blanket ban"
+        ]
+      },
+      "content": "[Illustration: GALLERY AT FONTAINEBLEAU.]\n\nHenry, being so warmly pressed by his friend and minister, called together\nan extraordinary council in the gallery of the palace of Fontainebleau, to\ntake the matter into consideration. When all the members were assembled,\nhis majesty requested that some person conversant with the subject would\nmake a report to him on the origin, progress, and different forms of the\nduel. Sully complacently remarks, that none of the councillors gave the\nking any great reason to felicitate them on their erudition. In fact, they\nall remained silent. Sully held his peace with the rest; but he looked so\nknowing, that the king turned towards him, and said:--\"Great master! by\nyour face I conjecture that you know more of this matter than you would\nhave us believe. I pray you, and indeed I command, that you tell us what\nyou think and what you know.\" The coy minister refused, as he says, out of\nmere politeness to his more ignorant colleagues; but, being again pressed\nby the king, he entered into a history of duelling both in ancient and\nmodern times. He has not preserved this history in his Memoirs; and, as\nnone of the ministers or councillors present thought proper to do so, the\nworld is deprived of a discourse which was, no doubt, a learned and\nremarkable one. The result was, that a royal edict was issued, which Sully\nlost no time in transmitting to the most distant provinces, with a\ndistinct notification to all parties concerned that the king was in\nearnest, and would exert the full rigour of the law in punishment of the\noffenders. Sully himself does not inform us what were the provisions of\nthe new law; but Father Matthias has been more explicit, and from him we\nlearn, that the marshals of France were created judges of a court of\nchivalry, for the hearing of all causes wherein the honour of a noble or\ngentleman was concerned, and that such as resorted to duelling should be\npunished by death and confiscation of property, and that the seconds and\nassistants should lose their rank, dignity, or offices, and be banished\nfrom the court of their sovereign.[60]\n\n[60] _Le Père Matthias_, tome ii. livre iv."
+    },
+    {
+      "title": "Peer Pressure and Manufactured Conflict Sustain the Mania",
+      "concept": "Herd Conformity / Manufactured Demand",
+      "category": "behavioral-bias",
+      "tags": [
+        "herd-behavior",
+        "peer-pressure",
+        "conformity",
+        "manufactured-demand",
+        "fear-of-missing-out",
+        "historical",
+        "bearish"
+      ],
+      "synopsis": "Even harsher penalties under Louis XIII failed to slow duelling, which became so socially compulsory that friends were dragged into others' quarrels and professional agitators like De Bouteville manufactured fights purely to sustain the practice, showing how conformity pressure and manufactured demand can keep a mania alive independent of genuine cause.",
+      "signals": [
+        "The activity becomes a routine topic of daily conversation/checking (\"do you know who fought yesterday?\")",
+        "Participants are pulled in via social obligation to allies/peers rather than personal stake",
+        "A prominent 'promoter' figure manufactures new instances of the activity purely to keep it going",
+        "Formal amnesty/pardon volume (here, letters of pardon) reveals scale of activity despite stated severe punishment"
+      ],
+      "psychology": "Social conformity and fear of exclusion compel participation even without personal grievance, while opportunistic actors manufacture fresh triggers to keep the mania self-sustaining — the same dynamic seen in markets where FOMO pulls in participants who lack independent conviction, and promoters manufacture hype/catalysts to keep speculative activity alive.",
+      "keywords": {
+        "chart": [
+          "repeated pump-and-dump cycles by the same promoter",
+          "volume clustering around manufactured news catalysts",
+          "elevated activity persisting despite tightened rules"
+        ],
+        "news_sentiment": [
+          "fear of missing out drives retail participation",
+          "promoter manufactures repeated hype cycles",
+          "activity persists despite severe penalties",
+          "peer pressure cited as reason for participation"
+        ]
+      },
+      "content": "But so strong a hold had the education and prejudice of his age upon the\nmind of the king, that though his reason condemned, his sympathies\napproved the duel. Notwithstanding this threatened severity, the number of\nduels did not diminish, and the wise Sully had still to lament the\nprevalence of an evil which menaced society with utter disorganisation. In\nthe succeeding reign the practice prevailed, if possible, to a still\ngreater extent, until the Cardinal de Richelieu, better able to grapple\nwith it than Sully had been, made some severe examples in the very highest\nclasses. Lord Herbert, the English ambassador at the court of Louis XIII.,\nrepeats, in his letters, an observation that had been previously made in\nthe reign of Henry IV., that it was rare to find a Frenchman moving in\ngood society who had not killed his man in a duel. The Abbé Millot says of\nthis period, that the duel madness made the most terrible ravages. Men had\nactually a frenzy for combating. Caprice and vanity, as well as the\nexcitement of passion, imposed the necessity of fighting. Friends were\nobliged to enter into the quarrels of their friends, or be themselves\ncalled out for their refusal, and revenge became hereditary in many\nfamilies. It was reckoned that in twenty years eight thousand letters of\npardon had been issued to persons who had killed others in single\ncombat.[61]\n\n[61] _Elémens de l'Histoire de France_, vol. iii. p. 219.\n\nOther writers confirm this statement. Amelot de Houssaye, in his Memoirs,\nsays, upon this subject, that duels were so common in the first years of\nthe reign of Louis XIII., that the ordinary conversation of persons when\nthey met in the morning was, \"_Do you know who fought yesterday?_\" and\nafter dinner, \"_Do you know who fought this morning?_\" The most infamous\nduellist at that period was De Bouteville. It was not at all necessary to\nquarrel with this assassin, to be forced to fight a duel with him. When he\nheard that any one was very brave, he would go to him, and say, \"_People\ntell me that you are brave; you and I must fight together!_\" Every morning\nthe most notorious bravos and duellists used to assemble at his house, to\ntake a breakfast of bread and wine, and practise fencing. M. de Valençay,\nwho was afterwards elevated to the rank of a cardinal, stood very high in\nthe estimation of De Bouteville and his gang. Hardly a day passed but what\nhe was engaged in some duel or other, either as principal or second; and\nhe once challenged De Bouteville himself, his best friend, because De\nBouteville had fought a duel without inviting him to become his second.\nThis quarrel was only appeased on the promise of De Bouteville that, in\nhis next encounter, he would not fail to avail himself of his services.\nFor that purpose he went out the same day, and picked a quarrel with the\nMarquis des Portes. M. de Valençay, according to agreement, had the\npleasure of serving as his second, and of running through the body M. de\nCavois, the second of the Marquis des Portes, a man who had never done him\nany injury, and whom he afterwards acknowledged he had never seen before."
+    }
+  ]
+}

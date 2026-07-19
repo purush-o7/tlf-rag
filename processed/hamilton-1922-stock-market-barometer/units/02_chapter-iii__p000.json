@@ -1,0 +1,116 @@
+{
+  "book": "hamilton-1922-stock-market-barometer",
+  "chapter": "02_chapter-iii",
+  "passage": 0,
+  "units": [
+    {
+      "title": "Dow's Theory of the Three Market Movements",
+      "concept": "Dow Theory – Three Movements (Daily, Secondary, Primary)",
+      "category": "trend-framework",
+      "tags": [
+        "neutral",
+        "primary-trend",
+        "secondary-reaction",
+        "daily-fluctuation",
+        "timeframe",
+        "trend-nesting"
+      ],
+      "synopsis": "Dow held that the market has three simultaneous, nested movements — daily fluctuations, secondary reactions lasting roughly ten to sixty days, and a great primary swing — though his original estimate of the primary swing's length (four to six years) was later shown to be too long.",
+      "signals": [
+        "daily variation driven by local causes and the immediate buy/sell balance",
+        "secondary movement lasting about ten to sixty days, averaging thirty to forty days",
+        "primary ('third') swing originally claimed as four to six years",
+        "later analysis shows actual major swings were rarely three years and more often under two"
+      ],
+      "psychology": "",
+      "keywords": {
+        "chart": [
+          "primary trend duration",
+          "secondary reaction 10 to 60 days",
+          "daily price fluctuation noise",
+          "nested market swings"
+        ],
+        "news_sentiment": [
+          "Dow Theory three movements",
+          "primary bull bear swing length"
+        ]
+      },
+      "content": "He wrote, mostly in 1901 and the first half of\n1902, a number of editorials dealing with methods of\nstock speculation. His theory must be disinterred\nfrom those editoriab, where it is illustrative and inci-\ndental and never the main subject of discussion. It is\ncurious also that in one of his earliest statements of\nthe price movement he makes an indefensible claim.\nUnder the caption \"Swings Within Swings,\" in the\nReview and Outlook of The Wall Street Journal of\nJanuary 4, 1902, he says:\n\n'^Nothing is more certain than that the market has three well\ndefined movements which fit into each other. The first is the\ndaily variation due to local causes and the balance of buying or\nselling at that particular time. The secondary movement covers\na period ranging from ten days to sixty days, averaging prob-\nably between thirty and forty dajrs. The third swing is the\ngreat move covering from four to six years.\"\n\nWhere Dow Went Wrong\n\nRemember that Dow wrote this twenty years ago,\nand that he had npt the records for analysis of the\nstock market movement which are now available. The\nextent of the primary movement, as given in this quota-\ntion, is proved to be far too long by subsequent experi*\nence; and a careful examination has shown me that\nthe major swing before Dow wrote was never *'from\nfour to six years/* rarely three years and oftener less\nthan two."
+    },
+    {
+      "title": "Dow's Ten-Year Crisis Periodicity Theory",
+      "concept": "Ten-Year Crisis Periodicity Theory",
+      "category": "trend-framework",
+      "tags": [
+        "bullish",
+        "bearish",
+        "cycle",
+        "periodicity",
+        "primary-trend",
+        "historical-pattern",
+        "critique"
+      ],
+      "synopsis": "Dow's overlong estimate of the primary swing stemmed from his belief that financial crises recur at intervals of a little more than ten years, which he split evenly into one primary bull market and one primary bear market — a theory Hamilton treats as more arbitrary than empirical.",
+      "signals": [
+        "recurring financial crises spaced roughly ten-plus years apart in recorded history",
+        "assumption of one primary bull market paired with one primary bear market per ten-year cycle"
+      ],
+      "psychology": "Confidence in a tidy, symmetrical cyclical pattern (a decade evenly split into bull and bear halves) even when the underlying reasoning was more assumed than proven — Hamilton likens it to forcing an answer to fit a preconceived count.",
+      "keywords": {
+        "chart": [
+          "ten year market cycle",
+          "bull market bear market cycle length",
+          "primary swing periodicity"
+        ],
+        "news_sentiment": [
+          "financial crisis periodicity theory",
+          "decade cycle recession pattern"
+        ]
+      },
+      "content": "But Dow always had a reason for what he said, and\nhis intellectual honesty assures those who knew him\nthat it was at least an arguable reason. It was based\nupon his profound belief in the recurrence of financial\ncrises, at periodic intervals (as shown by recorded\nfinancial history), of a little more than ten years.\nDow assumed for that period one primary bull market\nand one primary bear market, and therefore split the\nten-year period in half. It was rather like the little\nboy who, being asked to name ten arctic animals, sub-\nmitted \"five seals and five polar bears 1\""
+    },
+    {
+      "title": "Historical Pattern of Recurring Financial Panics",
+      "concept": "Speculative Boom-Bust Panic Cycle",
+      "category": "psychology",
+      "tags": [
+        "bearish",
+        "panic",
+        "speculation",
+        "credit-contraction",
+        "boom-bust",
+        "capitulation",
+        "fear",
+        "historical"
+      ],
+      "synopsis": "Hamilton reproduces Jevons's list of English crisis dates and Dow's own account of recurring U.S. panics (1814–1893), each preceded by a period of over-expansion, excess speculation, or credit growth and followed by contraction, bank suspensions, and falling prices; a later editorial's cautious prediction of a coming 'flurry' was borne out by the near-panic of 1907.",
+      "signals": [
+        "rapid expansion of bank credit/circulation followed by sharp contraction",
+        "over-expansion of enterprises and railroad building ahead of real demand",
+        "large speculative corners or rampant speculation (e.g., Michigan Southern, 1866) followed by relapse",
+        "bank failures or suspension of payments clustering around the panic date",
+        "external shocks (war, deficient crops, foreign crisis, tariff/currency fears) acting as triggers",
+        "a 'near approach to a crisis' or interruption to progress sometimes preceding the full panic by a year or more",
+        "a cautious prediction of a coming 'flurry' materializing years later during a primary upward swing"
+      ],
+      "psychology": "Recurring cycles of speculative overconfidence and credit expansion during prosperous periods, followed by fear-driven credit collapse, bank runs, and price crashes once confidence breaks — a boom-bust crowd pattern Dow believed followed a roughly decade-long rhythm.",
+      "keywords": {
+        "chart": [
+          "panic of 1907",
+          "panic of 1893",
+          "panic of 1873",
+          "panic of 1857",
+          "bank suspension price collapse",
+          "speculative corner Michigan Southern"
+        ],
+        "news_sentiment": [
+          "financial panic history",
+          "credit contraction crisis",
+          "speculative excess crash",
+          "bank failure panic"
+        ]
+      },
+      "content": "In the opening chapter we spoke of historic panics,\nof Professor Stanley Jevons, and of his theory con-\nnecting such crises with the recurrence of spots on the\nsun and their assumed influence upon the weather and\ncrops. I said that the reasoning was about as good\nas associating presidential elections with leap years.\nBut here arc the dates of commercial crises in Eng-\nland as recorded by Jevons, and it is fair to say that\nthey are suflGiciently impressive. These years are 1701,\n1711, 1712, 1731-32, 1742, 1752, 1763* i772-3>\n17831 1793. i8o4-S» 1815, 1825, 1836, 1847, 1857,\n1866, and 1873.\n\nAs Dow says in an editorial quoting these dates,\npublished in The Wall Street Journal on July 9, 1902 :\n\n**This makes a very good showing for the ten-year theory\nand is supported, to a considerable extent, by what has occurred\nin this country during the past century.\"\n\nDow's account of the successive crises in this country\n(he had personal experience of three of them — 1873,\n1884 J^nd 1893) was so good and interesting that it\nis well worth quoting here. So far as Jevons's dates\nare concerned, it is curious to note that he omitted\none serious crisis near the beginning of his list. That\noccurred in 17 15, and was precipitated by the Scottish\ninvasion of England in that year to restore the Stuarts\nto the English throne. It is rather human of Jevons\nto omit it, if, as I suspect, there were not enough spots\non the sun in that year to fit the parallel.\n\nDow on Our Own Crises\n\nHere is Dow's account of our own crises :\n\"The first crisis in the United States during the nineteenth\ncentury came in 18 14, and was precipitated by the capture of\nWashington by the British on the 24th of August in that year.\nThe Philadelphia and New York banks suspended payments,\nand for a time the crisis was acute. The difficulties leading\nup to this period were the great falling off in foreign trade\ncaused by the embargo and non-intercourse acts of 1808, the\nexcess of public expenditures over public receipts, and the crea-\ntion of a large number of state banks taking the place of the\nold United States Bank. Many of these state banks lacked\ncapital and issued currency without sufficient security.\n\njSiQj 182s, and 1837\n\n'There was a near approach to a crisis in 1819 as the result\nof a tremendous contraction of bank circulation. The previous\nincrease of bank issues had prompted speculation, the contrac-\ntion caused a serious fall in the prices of commodities and real\nestate. This, however, was purely a money panic as far as its\ncauses were concerned.\n\n''The European crisis in 1825 caused a diminished demand\nfor American products and led to lower prices and some money\nstringency in 1826. The situation, however, did not become\nvery serious and was more in the nature of an interruption to\nprogress than a reversal of conditions.\n\n''The year 1837 brought a great commercial panic, for which\nthere was abundant cause. There had been rapid industrial\nand commercial growth, with a multitude of enterprises estab-\nlished ahead of the time. Crops were deficient, and breadstu£Es\nwere imported. The refusal of the government to extend the\ncharter of the United States Bank had caused a radical change\nin the banking business of the country, while the withdrawal\nof public deposits and their lodgment with state banks had\ngiven the foundation for abnormal speculation.\n\n1847 J i8s7^ and 1866\n\n\"The panic in Europe in 1847 exerted but little influence in\nthis country, although there was a serious loss in specie, and the\nMexican war had some e£Eect in checking enterprises. These\ne£Fects, however, were neutralized somewhat by large exports of\nbreadstuffs and later by the discovery of gold in 1848-9*\n\n\"There was a panic of the first magnitude in 1857, following\nthe failure of the Ohio Life Insurance and Trust Company in\nAugust. This panic came unexpectedly, although prices had\nbeen falling for some months. There had been very largo\nrailroad building, and the proportion of specie held by banks\nwas very small in proportion to their loans and deposits. One\nof the features of this period was the great number of failures.\nThe banks generally suspended payments in October.\n\n\"The London panic in 1866, precipitated by the failure of\nOverend, Gumey & Co., was follow^ by heavy fall in prices\nin the Stock Exchange here. In April there had been a comer\nin Michigan Southern and rampant speculation g^erally, from\nwhich the relapse was rather more than normal.\n\n1873, 1884, and 1893\n\n''The panic of September, 1873, was a commercial as well\nas a Stock Exchange panic It was the outcome of an enormous\nconversion of floating into fixed capital. Business had been\nexpanded on an enormous scale, and the supply of money became\ninsufficient for the demands made upon it. Credit collapsed,\nand the depression was extremely serious.\n\n''The year 1884 brought a Stock Exchange smash but not a\ncommercial crisis. The failure of the Marine Bank, Metro-\npolitan Bank and Grant & Ward in May was accompanied\nby a large fall in prices and a general check which was felt\nthroughout the year. The Trunk Line war, which had lasted\nfor several years, was one of the factors in this period.\n\n\"The panic of 1893 was the outcome of a number of causes-\nuncertainty in regard to the currency situation, the withdrawal\nof foreign investments and the fear of radical tariff legisla-\ntion. The anxiety in regard to the maintenance of the gold\nstandard was undoubtedly the chief factor, as it bore upon many\nothers.\"\n\nA Weak Prediction\n\nWith a caution in prediction which is not merely\nNew England but almost Scottish, Dow, in a typical\nfinal paragraph, goes on to say:\n\n''Judging by the past and by the developments of the last\nsix years, it is not unreasonable to suppose that we may get at\nleast a Stock Exchange flurry in the next few years.\"\n\nSo far from being unreasonable, it was not even\na daring guess. It was more than a '^flurryl' in 1907,\nfive years after, when the New York banks resorted\nto clearing-house certificates and the stock market\ngrazed a panic by a bare five minutes. But the pre-\ndiction was made during a primary upward swing which\ncuhninated in September of the year 1902, three\nmonths before Dow died."
+    }
+  ]
+}

@@ -1,0 +1,149 @@
+{
+  "book": "lebon-1895-the-crowd",
+  "chapter": "07_chapter-iii",
+  "passage": 3,
+  "units": [
+    {
+      "title": "De Lesseps: Prestige Built and Destroyed by Success and Failure",
+      "concept": "Outcome-Driven Prestige (Rise and Fall of a Market Hero)",
+      "category": "psychology",
+      "tags": [
+        "bearish",
+        "reversal",
+        "distribution",
+        "capitulation",
+        "fear",
+        "sentiment-shift",
+        "guru-worship",
+        "general"
+      ],
+      "synopsis": "A once-worshipped figure (de Lesseps, celebrated for Suez) applied the same winning formula to a new venture (Panama) and failed catastrophically; the crowd's adulation instantly converted to contempt, showing that prestige is entirely contingent on continued success.",
+      "signals": [
+        "A leader/operator/stock has an extended prior track record of success that the crowd treats as infallible",
+        "The same approach is repeated at greater scale/difficulty ('too lofty a mountain') without adjustment",
+        "First major failure triggers an abrupt, complete reversal of public sentiment rather than gradual reappraisal",
+        "Institutional/official bodies (regulators, courts, analysts) pile on after the fall, amplifying the reversal"
+      ],
+      "psychology": "The crowd's admiration is unconditional while success continues, but failure instantly strips a hero of legitimacy; the same crowd that idolized him treats him as a common criminal, revealing that its judgments track outcomes, not underlying merit.",
+      "keywords": {
+        "chart": [
+          "parabolic rally into blow-off top",
+          "waterfall decline after failed breakout",
+          "fallen star stock reversal",
+          "distribution after prolonged uptrend"
+        ],
+        "news_sentiment": [
+          "fund manager fall from grace",
+          "guru trader losing streak",
+          "hero to zero stock narrative",
+          "analyst reversal after high-profile failure"
+        ]
+      },
+      "content": "\"Having vanquished whatever there is to vanquish, men and things,\nmarshes, rocks, and sandy wastes,\" he had ceased to believe in\nobstacles, and wished to begin Suez over again at Panama. He\nbegan again with the same methods as of old; but he had aged,\nand, besides, the faith that moves mountains does not move them\nif they are too lofty. The mountains resisted, and the\ncatastrophe that ensued destroyed the glittering aureole of glory\nthat enveloped the hero. His life teaches how prestige can grow\nand how it can vanish. After rivalling in greatness the most\nfamous heroes of history, he was lowered by the magistrates of\nhis country to the ranks of the vilest criminals. When he died\nhis coffin, unattended, traversed an indifferent crowd. Foreign\nsovereigns are alone in rendering homage to his memory as to that\nof one of the greatest men that history has known.[20]\n\n[20] An Austrian paper, the Neue Freie Presse, of Vienna, has\nindulged on the subject of the destiny of de Lesseps in\nreflections marked by a most judicious psychological insight. I\ntherefore reproduce them here:--\n\n\"After the condemnation of Ferdinand de Lesseps one has no longer\nthe right to be astonished at the sad end of Christopher\nColumbus. If Ferdinand de Lesseps were a rogue every noble\nillusion is a crime. Antiquity would have crowned the memory of\nde Lesseps with an aureole of glory, and would have made him\ndrink from the bowl of nectar in the midst of Olympus, for he has\naltered the face of the earth and accomplished works which make\nthe creation more perfect. The President of the Court of Appeal\nhas immortalised himself by condemning Ferdinand de Lesseps, for\nthe nations will always demand the name of the man who was not\nafraid to debase his century by investing with the convict's cap\nan aged man, whose life redounded to the glory of his\ncontemporaries.\n\n\"Let there be no more talk in the future of inflexible justice,\nthere where reigns a bureaucratic hatred of audacious feats. The\nnations have need of audacious men who believe in themselves and\novercome every obstacle without concern for their personal\nsafety. Genius cannot be prudent; by dint of prudence it could\nnever enlarge the sphere of human activity.\n\n\". . . Ferdinand de Lesseps has known the intoxication of triumph\nand the bitterness of disappointment--Suez and Panama. At this\npoint the heart revolts at the morality of success. When de\nLesseps had succeeded in joining two seas princes and nations\nrendered him their homage; to-day, when he meets with failure\namong the rocks of the Cordilleras, he is nothing but a vulgar\nrogue. . . . In this result we see a war between the classes of\nsociety, the discontent of bureaucrats and employes, who take\ntheir revenge with the aid of the criminal code on those who\nwould raise themselves above their fellows. . . . Modern\nlegislators are filled with embarrassment when confronted by the\nlofty ideas due to human genius; the public comprehends such\nideas still less, and it is easy for an advocate-general to prove\nthat Stanley is a murderer and de Lesseps a deceiver.\""
+    },
+    {
+      "title": "Prestige Spreads Through Unconscious Imitation (Contagion)",
+      "concept": "Prestige Contagion / Unconscious Herd Imitation",
+      "category": "behavioral-bias",
+      "tags": [
+        "neutral",
+        "herd",
+        "contagion",
+        "imitation",
+        "momentum",
+        "crowd-following",
+        "general"
+      ],
+      "synopsis": "Anything possessing prestige is unconsciously imitated across an entire population, and the imitation is 'perfect' precisely because followers believe their adoption is original and sincere rather than copied.",
+      "signals": [
+        "A style, strategy, or narrative that originated with one prestigious source becomes widely adopted without participants crediting or even recognizing the source",
+        "Widespread convergence on the same trade/behavior across otherwise independent market participants, suggesting contagion rather than independent analysis"
+      ],
+      "psychology": "Imitation of a prestigious figure or idea is largely unconscious; followers sincerely believe their behavior is independently derived, which is what makes the imitation spread so completely through a crowd.",
+      "keywords": {
+        "chart": [
+          "crowded trade convergence",
+          "sector-wide momentum copying a leading stock",
+          "style drift toward a dominant leader's pattern"
+        ],
+        "news_sentiment": [
+          "copycat trading strategies",
+          "everyone piling into the same trade",
+          "market narrative contagion",
+          "consensus trade crowding"
+        ]
+      },
+      "content": "Still, the various examples that have just been cited represent\nextreme cases. To fix in detail the psychology of prestige, it\nwould be necessary to place them at the extremity of a series,\nwhich would range from the founders of religions and empires to\nthe private individual who endeavours to dazzle his neighbours by\na new coat or a decoration.\n\nBetween the extreme limits of this series would find a place all\nthe forms of prestige resulting from the different elements\ncomposing a civilisation--sciences, arts, literature, &c.--and it\nwould be seen that prestige constitutes the fundamental element\nof persuasion. Consciously or not, the being, the idea, or the\nthing possessing prestige is immediately imitated in consequence\nof contagion, and forces an entire generation to adopt certain\nmodes of feeling and of giving expression to its thought. This\nimitation, moreover, is, as a rule, unconscious, which accounts\nfor the fact that it is perfect. The modern painters who copy\nthe pale colouring and the stiff attitudes of some of the\nPrimitives are scarcely alive to the source of their inspiration.\nThey believe in their own sincerity, whereas, if an eminent\nmaster had not revived this form of art, people would have\ncontinued blind to all but its naive and inferior sides. Those\nartists who, after the manner of another illustrious master,\ninundate their canvasses with violet shades do not see in nature\nmore violet than was detected there fifty years ago; but they are\ninfluenced, \"suggestioned,\" by the personal and special\nimpressions of a painter who, in spite of this eccentricity, was\nsuccessful in acquiring great prestige. Similar examples might\nbe brought forward in connection with all the elements of\ncivilisation."
+    },
+    {
+      "title": "Success as Prestige's Foundation and Robespierre's Collapse",
+      "concept": "Outcome Bias and Crowd Vengeance on a Fallen Leader",
+      "category": "psychology",
+      "tags": [
+        "bearish",
+        "reversal",
+        "outcome-bias",
+        "capitulation",
+        "sentiment-reversal",
+        "revenge-selling",
+        "general"
+      ],
+      "synopsis": "Success is the primary source of prestige, and the loss of one almost always brings the loss of the other; Robespierre's instant fall from acclaimed power to guillotine victim shows the crowd punishing a fallen idol as if avenging its own past submission.",
+      "signals": [
+        "A dominant figure/asset is 'beyond question' while performance holds up, with no scrutiny of underlying method",
+        "A single triggering event (e.g., loss of power, a failed vote, a bad print) causes near-instantaneous, complete withdrawal of crowd support",
+        "The size of the backlash scales with how extreme the prior prestige/adulation was",
+        "Crowd behavior resembles revenge against a former superior once it is seen as merely equal"
+      ],
+      "psychology": "The crowd treats success as proof of merit and failure as instant disqualification; once a fallen idol is no longer seen as superior, the crowd takes revenge for having previously deferred to it, breaking its former idols 'with every symptom of fury.'",
+      "keywords": {
+        "chart": [
+          "sharp reversal after loss of momentum leadership",
+          "capitulation selling in a former market leader",
+          "sudden sentiment flip on unexpected bad news"
+        ],
+        "news_sentiment": [
+          "fallen leader backlash",
+          "crowd turns on former favorite",
+          "instant reputation collapse",
+          "revenge selling after downfall"
+        ]
+      },
+      "content": "It is seen from what precedes that a number of factors may be\nconcerned in the genesis of prestige; among them success was\nalways one of the most important. Every successful man, every\nidea that forces itself into recognition, ceases, ipso facto, to\nbe called in question. The proof that success is one of the\nprincipal stepping-stones to prestige is that the disappearance\nof the one is almost always followed by the disappearance of the\nother. The hero whom the crowd acclaimed yesterday is insulted\nto-day should he have been overtaken by failure. The reaction,\nindeed, will be the stronger in proportion as the prestige has\nbeen great. The crowd in this case considers the fallen hero as\nan equal, and takes its revenge for having bowed to a superiority\nwhose existence it no longer admits. While Robespierre was\ncausing the execution of his colleagues and of a great number of\nhis contemporaries, he possessed an immense prestige. When the\ntransposition of a few votes deprived him of power, he\nimmediately lost his prestige, and the crowd followed him to the\nguillotine with the self-same imprecations with which shortly\nbefore it had pursued his victims. Believers always break the\nstatues of their former gods with every symptom of fury."
+    },
+    {
+      "title": "Prestige Cannot Survive Scrutiny — It Must Be Kept at a Distance",
+      "concept": "Mystique Erosion Under Discussion",
+      "category": "psychology",
+      "tags": [
+        "neutral",
+        "distance",
+        "scrutiny",
+        "authority-bias",
+        "mystique",
+        "fading-momentum",
+        "general"
+      ],
+      "synopsis": "Prestige lost through failure vanishes almost instantly, but prestige can also be worn away more slowly through open discussion and questioning; sustained admiration requires the object of prestige to be kept at a distance from scrutiny.",
+      "signals": [
+        "Rapid, total collapse of confidence following an outright failure vs. slow decay of confidence as a leader/asset/narrative becomes subject to open debate",
+        "Increased public discussion, transparency, or questioning of a previously unquestioned figure or narrative is itself a leading indicator of eroding prestige",
+        "Figures/assets that maintain admiration tend to avoid close scrutiny or maintain distance from the crowd"
+      ],
+      "psychology": "The crowd's admiration depends on distance and lack of scrutiny; the moment prestige is subjected to genuine discussion it ceases to function as prestige at all, whereas outright failure destroys it almost instantly.",
+      "keywords": {
+        "chart": [
+          "gradual momentum fade under increased analyst scrutiny",
+          "slow topping process vs. sudden crash"
+        ],
+        "news_sentiment": [
+          "growing scrutiny of a market darling",
+          "narrative under debate",
+          "credibility erosion through media questioning",
+          "loss of mystique"
+        ]
+      },
+      "content": "Prestige lost by want of success disappears in a brief space of\ntime. It can also be worn away, but more slowly by being\nsubjected to discussion. This latter power, however, is\nexceedingly sure. From the moment prestige is called in question\nit ceases to be prestige. The gods and men who have kept their\nprestige for long have never tolerated discussion. For the crowd\nto admire, it must be kept at a distance."
+    }
+  ]
+}

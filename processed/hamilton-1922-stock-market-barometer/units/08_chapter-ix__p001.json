@@ -1,0 +1,144 @@
+{
+  "book": "hamilton-1922-stock-market-barometer",
+  "chapter": "08_chapter-ix",
+  "passage": 1,
+  "units": [
+    {
+      "title": "Contrarian Buying During Panic: Rothschild and Russell Sage",
+      "concept": "Contrarian Buying in Panic",
+      "category": "psychology",
+      "tags": [
+        "bullish",
+        "contrarian",
+        "capitulation",
+        "fear",
+        "forced-selling",
+        "liquidity",
+        "panic"
+      ],
+      "synopsis": "Savvy operators like the Rothschild of Waterloo and Russell Sage profited by keeping cash and liquid assets on hand so they could buy freely from forced sellers during panics, when uncertainty (not fundamentals) drives prices below true value.",
+      "signals": [
+        "widespread selling driven by sellers' need for cash rather than a change in underlying value",
+        "elevated uncertainty causing assets to trade below their true worth",
+        "holding quick, liquid assets (short paper, call loans, deposits) to preserve buying power ahead of a panic",
+        "buying while others who have 'lost sight of values' are selling indiscriminately"
+      ],
+      "psychology": "In a panic, everybody needs cash at the same time, so selling becomes indiscriminate and detached from value; the contrarian recognizes that the very uncertainty causing the panic is what pushes prices below value, and stays liquid specifically to exploit that gap rather than to hoard.",
+      "keywords": {
+        "chart": [
+          "capitulation low",
+          "panic selloff",
+          "high-volume climax bottom",
+          "sharp price decline on heavy volume"
+        ],
+        "news_sentiment": [
+          "market panic",
+          "forced selling",
+          "liquidity crisis",
+          "margin calls",
+          "flight to cash",
+          "distressed selling"
+        ]
+      },
+      "content": "The facts I have stated arc of record, accessible to anybody, perfectly well known to some of the people at least who were selling Steel common in 1921. But they were selling the stock because they needed the money, at a time when most of us needed money. When the Rothschild of the days of Waterloo, a week before the result of that battle was known, was buying British consols at fifty-four, a friend asked him how he could buy with such confidence on an outlook so uncertain. He said that if the outlook were certain consols would not be selling at fifty-four. He knew that with that uncertainty they must necessarily be selling below their value. Everybody needed money at the same time, and he was one of the few people who had any. I suppose no one will ever know how Russell Sage did it, but he could lay his hands upon more real money in a panic than anybody in Wall Street. He believed in quick and liquid assets, short-time paper maturing all the time, call loans and deposits — everything which could be turned into cash, not to hoard but to buy freely when people who had lost sight of values were selling."
+    },
+    {
+      "title": "Russell Sage's Judgment of Values (The Suspenders Anecdote)",
+      "concept": null,
+      "category": "psychology",
+      "tags": [
+        "value",
+        "discipline",
+        "individual-psychology",
+        "frugality",
+        "general"
+      ],
+      "synopsis": "A personal anecdote about Russell Sage's fussing over a ten-cent overpayment on suspenders illustrates that the same rigorous, almost instinctive judgment of value that made him a legendary market operator governed his behavior in trivial everyday matters too.",
+      "signals": [],
+      "psychology": "Sage's identity was bound up in never misjudging value, however small the sum; a minor challenge to his judgment ('you were robbed') genuinely troubled him, showing that disciplined value-consciousness was a constant trait, not something switched on only for big trades.",
+      "keywords": {
+        "chart": [],
+        "news_sentiment": [
+          "value investing discipline",
+          "price discipline",
+          "frugality"
+        ]
+      },
+      "content": "A Story of Russell Sage\n\nAll sorts of stories are told of Russell Sage and his extraordinary frugality. That is not exactly the word I would use; nor would I call it miserliness, for he was anything but a miser. I remember the last time I ever saw him, when I was a young reporter, or at least a younger reporter. I was trying to find out something about a railroad property in which he was dominant with another financier of nation wide notoriety, or reputation. Lying is a word which is seldom used (or needed) in Wall Street, and it would be better to say that the other financier had given me information calculated to let me deceive myself if I was not exceptionally wide-awake. With the idea, therefore, of seeing if Mr. Sage's terminological inexactitude would differ from his comrade's, with enough significance to enable me to deduce something from the points upon which the two fairy tales did not agree, I went over to see Sage, who was always accessible to the newspaper men.\n\nHe greeted me in the most friendly way, as indeed he did anybody whose visit had nothing to do with money. I put my question and he rapidly changed the subject. He said: \"Do you know anything about suspenders?\" I was exasperated, but I replied modestly that I did not know any more about them than any other wearer. \"What do you think of these?\" said Uncle Russell, handing me over a pair certainly inferior to those worn by reporters, who are not, or certainly were not at that time, given to undue extravagance in such an article of attire. \"What about them?\" I asked. \"Well, what do you think of them?\" said Sage; \"I gave thirty-five cents for those.\" Perhaps I was a little vindictive, having failed to secure even the poor information I had come to seek. I said: \"You were robbed. You can get better in Hester Street for a quarter.\" Sage looked at me doubtfully. \"I don't believe it,\" he said. But he was really troubled. It was not the difference of ten cents, and I would not have sworn to the Hester Street quotation. It was the principle of the thing. His judgment of values had been impugned."
+    },
+    {
+      "title": "The Barometer as a Gauge of Value",
+      "concept": "Price vs. Value in the Averages",
+      "category": "trend-framework",
+      "tags": [
+        "value",
+        "averages",
+        "dow-theory",
+        "price-vs-value",
+        "neutral",
+        "general"
+      ],
+      "synopsis": "Hamilton states that the stock market barometer (the price averages) reflects present and prospective values, and that reading it correctly means judging whether a long price movement has carried the averages above or below the underlying value line.",
+      "signals": [
+        "comparing the level of the price averages against the underlying trend of business/earnings value",
+        "assessing whether a sustained move has pushed prices above or below that value line"
+      ],
+      "psychology": "Just as Sage had to know true values when they had 'ceased to be apparent to other people,' reading the barometer requires the same discipline of separating price from underlying value, since markets during long moves tend to lose sight of it.",
+      "keywords": {
+        "chart": [
+          "price vs. earnings divergence",
+          "Dow Jones average long-term trend",
+          "value line deviation"
+        ],
+        "news_sentiment": [
+          "market valuation",
+          "Dow theory",
+          "price-to-value analysis",
+          "Charles Dow"
+        ]
+      },
+      "content": "Values and Averages\n\nAnd there you have it. The things in which Russell Sage dealt had value. He had to know those values, and it was by knowing them when they had ceased to be apparent to other people that he died worth more than $70,000,000. The stock market barometer shows present and prospective values. It is necessary in reading it to judge whether a long movement has carried the average prices below that line or above it. In looking back over the various analyses of the stock market as a guide to general business, published in The Wall Street Journal since Charles H. Dow died, at the end of 1902, I find a typical instance of the application of the averages which may seem remarkable to the reader, although I regard it as the merest common sense. There is no one so unpopular as the man who is always telling you that he \"told you so,\" but the illustration is impersonal."
+    },
+    {
+      "title": "Case Study: The Averages Forecast the 1904 Bull Market",
+      "concept": "Dow Theory Earnings-to-Price Forecast",
+      "category": "indicator",
+      "tags": [
+        "bullish",
+        "bull-market",
+        "reversal",
+        "earnings",
+        "dow-theory",
+        "forecast",
+        "gold-production",
+        "transition"
+      ],
+      "synopsis": "Two Wall Street Journal editorials, from December 1903 and September 1904, used surplus earnings relative to market prices and the Dow averages to correctly call the end of the 1902-03 bear market and the continuation of the resulting bull market, which ran until January 1907.",
+      "signals": [
+        "surplus earnings available for dividends rising faster than market prices (a high earnings-to-price ratio relative to history)",
+        "railroad mileage growth lagging behind surplus earnings growth, implying unrecognized value",
+        "twelve-plus months of moderate but increasing price strength, allowing partial 'discounting' without exhausting the move",
+        "rising gold production increasing money supply, historically a driver of higher prices for non-fixed-yield securities",
+        "the hardest test of the theory being the transition period between a bear and a bull market, where confirmation only comes weeks or months later"
+      ],
+      "psychology": "Rising gold production erodes purchasing power and depresses fixed-income bonds, pushing capital toward speculation in equities; the editorials show that fundamentals (earnings, value) were improving well before the market or bond houses (reluctant to disturb their own business) openly acknowledged it, and the eventual bull market vindicated the earlier value-based reading of the averages.",
+      "keywords": {
+        "chart": [
+          "bear market low 1903",
+          "bull market confirmation 1904",
+          "earnings yield vs. price",
+          "railroad average uptrend",
+          "major trend reversal"
+        ],
+        "news_sentiment": [
+          "surplus earnings",
+          "dividend coverage ratio",
+          "gold production",
+          "railroad earnings 1903 1904",
+          "Wall Street Journal market forecast"
+        ]
+      },
+      "content": "A Cautious but Correct Forecast\n\nNo severer test could be taken than the interpretation of the averages in what might almost be called the transition period between a bear and a bull market. The bear market which developed from September, 1902, saw its low points in the September of the following year, and it is weeks or even months afterwards before the change in the major swing can be definitely asserted. But on December 5, 1903, The Wall Street Journal, after a review of the fundamentally sound tendency of business in then recent years, said:\n\n\"Considering the extraordinary advance in wealth of the United States during that period, considering that railroad mileage has not increased in anything like the ratio of increase in surplus earnings, and finally considering that the ratio of increase in surplus earnings available for dividends has been at all times in excess of the rise in market prices and at the present time shows a larger percentage on market price than at any time since the former boom started, the question may well be asked whether the decline in stocks has not culminated. There is at least some evidence in favor of an affirmative answer to that question.\"\n\nA Bull Market Confirmed\n\nIt would be easy to say that such an opinion could have been given without the help of the averages, but it was given with the price movement clearly in view and at a time when there was an easy possibility that the main bear movement might be resumed. It correctly foresaw the bull market, allowing for the caution necessary in such a prediction and, indeed, for the fact that analysis of the market movement was still in its infancy. The bull market then foreseen ran throughout 1904, and can be said to have terminated only in January, 1907. But some nine months after this editorial analysis of the business situation, judged by the averages, was written, The Wall Street Journal tackled the almost equally difficult question of whether the bull market then getting into full swing might be expected to continue. Remember that the advance had been running with moderate but increasing strength for twelve months, which would allow for at least some discounting in values. On September 17, 1904, The Wall Street Journal said:\n\n\"There is apparently nothing in sight to lead one to believe that railroad values are not on the whole maintaining their high position, and that as time goes on this will bring a further appreciation of prices. Much will depend on the coming winter, which will at all events bring a clear indication of the general trend of values. In the long run values make prices. It is safe to say that if present values are maintained, present prices are not on an average high enough.\n\n\"It must further be remembered that the continued increase in the production of gold is a most powerful factor, which cannot fail to be felt in the future as making for higher prices of securities other than those of fixed yield.\"\n\nA Vindication of the Theory\n\nNote carefully that last line. We have satisfied ourselves that bonds held for fixed income decline when the cost of living rises, and more gold means that the gold dollar will buy less because gold is the world's accepted standard of value. But it stimulates speculation, and the stock market had seen this in 1904, when this was written, even if the houses with bonds to sell thought it rather \"unclubby\" to say anything which would disturb their business. Of course, these quotations are far from dogmatic, because Dow's Theory was only beginning to be understood. We shall see as the years went on that the theory allowed for much more explicit statements of the market's condition and its prospects. It is sufficient to record how soon the stock market barometer proved its usefulness when Dow's sound method of reading it had been set forth."
+    }
+  ]
+}

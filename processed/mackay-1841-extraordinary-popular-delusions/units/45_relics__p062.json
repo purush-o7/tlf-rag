@@ -1,0 +1,173 @@
+{
+  "book": "mackay-1841-extraordinary-popular-delusions",
+  "chapter": "45_relics",
+  "passage": 62,
+  "units": [
+    {
+      "title": "Richelieu's Crackdown on Duelling and the Failure of Deterrence",
+      "concept": "Deterrence Failure Under Social Conformity",
+      "category": "behavioral-bias",
+      "tags": [
+        "crowd-behavior",
+        "social-proof",
+        "fear",
+        "punishment",
+        "honor-culture",
+        "risk",
+        "bearish-on-reform"
+      ],
+      "synopsis": "Richelieu enacted severe capital punishment for duelling (including beheading nobles and publicly hanging corpses), but the crackdown only temporarily suppressed the behavior because participants feared social shame far more than death itself.",
+      "signals": [
+        "Severe punitive deterrents produce only short-term suppression of a socially entrenched behavior",
+        "Enforcement targets the wrong lever (fear of death) when the true driver is fear of loss of social status",
+        "A crowd's dominant fear (shame/reputation) outweighs even existential consequences"
+      ],
+      "psychology": "The nobility's behavior was governed by fear of shame and loss of social standing, not fear of death; harsh punishment could suppress the practice briefly through fear but could not change the underlying belief system driving it, so the old pattern reasserted itself once immediate fear faded.",
+      "keywords": {
+        "chart": [
+          "deterrence failure",
+          "temporary suppression then reversion",
+          "punishment vs behavior gap"
+        ],
+        "news_sentiment": [
+          "regulatory crackdown ineffective",
+          "social norm overrides penalty",
+          "reputational risk dominates fear of loss"
+        ]
+      },
+      "content": "Cardinal Richelieu devoted much attention to this lamentable state of\npublic morals, and seems to have concurred with his great predecessor\nSully, that nothing but the most rigorous severity could put a stop to the\nevil. The subject indeed was painfully forced upon him by his enemies. The\nMarquis de Themines, to whom Richelieu, then Bishop of Luçon, had given\noffence by some representations he had made to Mary of Medicis,\ndetermined, since he could not challenge an ecclesiastic, to challenge his\nbrother. An opportunity was soon found. Themines, accosting the Marquis de\nRichelieu, complained, in an insulting tone, that the Bishop of Luçon had\nbroken his faith. The Marquis resented both the manner and matter of his\nspeech, and readily accepted a challenge. They met in the Rue d'Angoulême,\nand the unfortunate Richelieu was stabbed to the heart, and instantly\nexpired. From that moment the bishop became the steady foe of the practice\nof duelling. Reason and the impulse of brotherly love alike combined to\nmake him detest it, and when his power in France was firmly established,\nhe set vigorously about repressing it. In his _Testament Politique_, he\nhas collected his thoughts upon the subject, in the chapter entitled \"Des\nmoyens d'arrêter les Duels.\" In spite of the edicts that he published, the\nmembers of the nobility persisted in fighting upon the most trivial and\nabsurd pretences. At last Richelieu made a terrible example. The infamous\nDe Bouteville challenged and fought the Marquis de Beuvron; and although\nthe duel itself was not fatal to either, its consequences were fatal to\nboth. High as they were, Richelieu resolved that the law should reach them\nboth, and they were both tried, found guilty, and beheaded. Thus did\nsociety get rid of one of the most bloodthirsty scoundrels that ever\npolluted it.\n\n[Illustration: SULLY.]\n\nIn 1632 two noblemen fought a duel in which they were both killed. The\nofficers of justice had notice of the breach of the law, and arrived at\nthe scene of combat before the friends of the parties had time to remove\nthe bodies. In conformity with the cardinal's severe code upon the\nsubject, the bodies were ignominiously stripped and hanged upon a gallows\nwith their heads downwards, for several hours, within sight of all the\npeople.[62] This severity sobered the frenzy of the nation for a time; but\nit was soon forgotten. Men's minds were too deeply imbued with a false\nnotion of honour to be brought to a right way of thinking: by such\nexamples, however striking, Richelieu was unable to persuade them to walk\nin the right path, though he could punish them for choosing the wrong one.\nHe had with all his acuteness, miscalculated the spirit of duelling. It\nwas not death that a duellist feared; it was shame, and the contempt of\nhis fellows. As Addison remarked more than eighty years afterwards, \"Death\nwas not sufficient to deter men who made it their glory to despise it; but\nif every one who fought a duel were to stand in the pillory, it would\nquickly diminish the number of those imaginary men of honour, and put an\nend to so absurd a practice.\" Richelieu never thought of this.\n\n[62] _Mercure de France_, vol. xiii."
+    },
+    {
+      "title": "German Duelling Customs: Legalized Venues and Social Stigma for Refusal",
+      "concept": "Social Proof",
+      "category": "behavioral-bias",
+      "tags": [
+        "social-proof",
+        "conformity",
+        "stigma",
+        "legalized-venue",
+        "reputation",
+        "neutral"
+      ],
+      "synopsis": "In Germany, duelling was legal in three designated locations, and refusing to fight (even surviving a wound rather than continuing) carried such severe social stigma that it stripped a man of civil privileges, while dying in a duel brought honor.",
+      "signals": [
+        "Institutionalization of a risky behavior via officially sanctioned venues increases participation",
+        "Social stigma for opting out is a stronger behavioral driver than the risk of the activity itself",
+        "Status rewards for participation (honorable burial) reinforce the crowd's continued engagement"
+      ],
+      "psychology": "Refusing to fight was treated as more shameful than the risk of death or injury; the crowd's incentive structure rewarded participation and punished abstention with loss of social and civil standing, driving conformity to the risky norm.",
+      "keywords": {
+        "chart": [
+          "participation incentive structure",
+          "conformity to sanctioned norm",
+          "opt-out penalty"
+        ],
+        "news_sentiment": [
+          "legalized risky practice",
+          "social stigma for non-participation",
+          "institutionalized risk-taking"
+        ]
+      },
+      "content": "Sully says, that in his time the Germans were also much addicted to\nduelling. There were three places where it was legal to fight; Witzburg in\nFranconia, and Uspach and Halle in Swabia. Thither of course, vast numbers\nrepaired, and murdered each other under sanction of the law. At an earlier\nperiod in Germany, it was held highly disgraceful to refuse to fight. Any\none who surrendered to his adversary for a simple wound that did not\ndisable him, was reputed infamous, and could neither cut his beard, bear\narms, mount on horseback, or hold any office in the state. He who fell in\na duel was buried with great pomp and splendour."
+    },
+    {
+      "title": "The Beaufort–Nemours Duel: Escalation Through Seconds and Contagious Honor-Seeking",
+      "concept": "Herd Behavior",
+      "category": "behavioral-bias",
+      "tags": [
+        "escalation",
+        "contagion",
+        "herd-behavior",
+        "status-seeking",
+        "bearish",
+        "cascading-risk"
+      ],
+      "synopsis": "A duel between two dukes escalated as their seconds also fought, and further anecdotes show gentlemen actively seeking to manufacture quarrels just for the prestige of serving as a second, illustrating how a single conflict can trigger a self-reinforcing cascade of participation driven purely by status-seeking.",
+      "signals": [
+        "An initial conflict draws in secondary participants (seconds) who fight even after the principals are resolved",
+        "Individuals manufacture disputes to gain entry into an already-escalating event",
+        "Growing participant count (multiple seconds, unsolicited volunteers) signals cascading, self-reinforcing behavior rather than a contained, isolated event"
+      ],
+      "psychology": "Being chosen as a second was seen as the highest mark of friendship and prestige, so bystanders actively sought to escalate minor disagreements into full quarrels purely to participate; the crowd's desire for status and association with a high-profile event caused voluntary self-amplification of risk-taking.",
+      "keywords": {
+        "chart": [
+          "cascading participation",
+          "self-reinforcing escalation",
+          "volunteer pile-on"
+        ],
+        "news_sentiment": [
+          "contagion effect",
+          "status-driven participation",
+          "bystanders join escalating conflict"
+        ]
+      },
+      "content": "In the year 1652, just after Louis XIV. had attained his majority, a\ndesperate duel was fought between the Dukes de Beaufort and De Nemours,\neach attended by four gentlemen. Although brothers-in-law, they had long\nbeen enemies, and their constant dissensions had introduced much\ndisorganisation among the troops which they severally commanded. Each had\nlong sought an opportunity for combat, which at last arose on a\nmisunderstanding relative to the places they were to occupy at the\ncouncil-board. They fought with pistols, and, at the first discharge, the\nDuke de Nemours was shot through the body, and almost instantly expired.\nUpon this the Marquis de Villars, who seconded Nemours, challenged\nHéricourt, the second of the Duke de Beaufort, a man whom he had never\nbefore seen; and the challenge being accepted, they fought even more\ndesperately than their principals. This combat, being with swords, lasted\nlonger than the first, and was more exciting to the six remaining\ngentlemen who stayed to witness it. The result was fatal to Héricourt, who\nfell pierced to the heart by the sword of De Villars. Any thing more\nsavage than this can hardly be imagined. Voltaire says such duels were\nfrequent, and the compiler of the _Dictionnaire d'Anecdotes_ informs us\nthat the number of seconds was not fixed. As many as ten, or twelve, or\ntwenty, were not unfrequent, and they often fought together after their\nprincipals were disabled. The highest mark of friendship one man could\nmanifest towards another, was to choose him for his second; and many\ngentlemen were so desirous of serving in this capacity, that they\nendeavoured to raise every slight misunderstanding into a quarrel, that\nthey might have the pleasure of being engaged in it. The Count de\nBussy-Rabutin relates an instance of this in his Memoirs. He says, that as\nhe was one evening coming out of the theatre, a gentleman named Bruc, whom\nhe had not before known, stopped him very politely, and, drawing him\naside, asked him if it was true that the Count de Thianges had called him\n(Bruc) a drunkard? Bussy replied that he really did not know, for he saw\nthe count very seldom. \"Oh, he is your uncle!\" replied Bruc; \"and, as I\ncannot have satisfaction from him, because he lives so far off in the\ncountry, I apply to you.\" \"I see what you are at,\" replied Bussy, \"and,\nsince you wish to put me in my uncle's place, I answer, that whoever\nasserted that he called you a drunkard, told a lie!\" \"My brother said so,\"\nreplied Bruc, \"and he is a child.\" \"Horsewhip him, then, for his\nfalsehood,\" returned De Bussy. \"I will not have my brother called, a\nliar,\" returned Bruc, determined to quarrel with him; \"so draw, and defend\nyourself!\" They both drew their swords in the public street, but were\nseparated by the spectators. They agreed, however, to fight on a future\noccasion, and with all the regular forms of the duello. A few days\nafterwards, a gentleman, whom De Bussy had never before seen, and whom he\ndid not know even by name, called upon him and asked if he might have the\nprivilege of serving as his second. He added, that he neither knew him nor\nBruc, except by reputation, but having made up his mind to be second of\none of them, he had decided upon accompanying De Bussy as the braver man\nof the two. De Bussy thanked him very sincerely for his politeness, but\nbegged to be excused, as he had already engaged four seconds to accompany\nhim, and he was afraid that if he took any more the affair would become a\nbattle instead of a duel."
+    },
+    {
+      "title": "Louis XIV's Edict and Court of Honor: A Structural Fix That Partially Worked",
+      "concept": "Incentive Redesign",
+      "category": "risk",
+      "tags": [
+        "policy-reform",
+        "risk-mitigation",
+        "structural-fix",
+        "deterrence",
+        "bullish-on-reform",
+        "institution"
+      ],
+      "synopsis": "Unlike Richelieu's punitive-only approach, Louis XIV's 1679 edict paired severe penalties with a legitimate alternative channel (a court of honor offering redress), and this combination measurably reduced the frequency of duels from twelve-to-one down to a much lower rate.",
+      "signals": [
+        "Providing a legitimate substitute channel alongside punishment (not punishment alone) changes participant behavior",
+        "Graduated penalties targeting all parties in a transaction (challenger, acceptor, intermediary) close loopholes",
+        "A measurable before/after ratio (twelve duels to one) confirms the intervention's effect where prior severity alone had failed"
+      ],
+      "psychology": "By giving the nobility a face-saving, legitimate route to satisfaction (the court of honor) instead of relying solely on fear of punishment, the edict addressed the actual psychological need (avoiding shame while obtaining redress) rather than just suppressing the symptom, resulting in more durable behavioral change than Richelieu's approach.",
+      "keywords": {
+        "chart": [
+          "structural reform effectiveness",
+          "before-after ratio reduction",
+          "substitute channel adoption"
+        ],
+        "news_sentiment": [
+          "policy reform reduces risky behavior",
+          "legitimate alternative channel",
+          "regulatory success measured by rate change"
+        ]
+      },
+      "content": "When such quarrels as these were looked upon as mere matters of course,\nthe state of society must have been indeed awful. Louis XIV. very early\nsaw the evil, and as early determined to remedy it. It was not, however,\ntill the year 1679, when he instituted the \"Chambre Ardente,\" for the\ntrial of the slow poisoners and pretenders to sorcery, that he published\nany edict against duelling. In that year his famous edict was promulgated,\nin which he reiterated and confirmed the severe enactments of his\npredecessors Henry IV. and Louis XIII., and expressed his determination\nnever to pardon any offender. By this celebrated ordinance a supreme court\nof honour was established, composed of the marshals of France. They were\nbound, on taking the office, to give to every one who brought a\nwell-founded complaint before them, such reparation as would satisfy the\njustice of the case. Should any gentleman against whom complaint was made\nrefuse to obey the mandate of the court of honour, he might be punished by\nfine and imprisonment; and when that was not possible, by reason of his\nabsenting himself from the kingdom, his estates might be confiscated till\nhis return.\n\nEvery man who sent a challenge, be the cause of offence what it might, was\ndeprived of all redress from the court of honour--suspended three years\nfrom the exercise of any office in the state--was further imprisoned for\ntwo years, and sentenced to pay a fine of half his yearly income.\n\nHe who accepted a challenge was subject to the same punishment. Any\nservant or other person, who knowingly became the bearer of a challenge,\nwas, if found guilty, sentenced to stand in the pillory and be publicly\nwhipped for the first offence; and for the second, sent for three years to\nthe galleys.\n\nAny person who actually fought, was to be held guilty of murder, even\nthough death did not ensue, and was to be punished accordingly. Persons in\nthe higher ranks of life were to be beheaded, and those of the middle\nclass hanged upon a gallows, and their bodies refused Christian burial.\n\nAt the same time that Louis published this severe edict, he exacted a\npromise from his principal nobility that they would never engage in a duel\non any pretence whatever. He never swerved from his resolution to pursue\nall duellists with the utmost rigour, and many were executed in various\nparts of the country. A slight abatement of the evil was the consequence,\nand in the course of a few years one duel was not fought where twelve had\nbeen fought previously. A medal was struck to commemorate the\ncircumstance, by the express command of the king. So much had he this\nobject at heart, that, in his will, he particularly recommended to his\nsuccessor the care of his edict against duelling, and warned him against\nany ill-judged lenity to those who disobeyed it."
+    },
+    {
+      "title": "Malta's Constrained Legalization: Boundaries That Channel Rather Than Eliminate Risk",
+      "concept": "Risk Containment",
+      "category": "risk",
+      "tags": [
+        "containment",
+        "boundary-condition",
+        "sanctioned-zone",
+        "neutral",
+        "mediation",
+        "risk-channeling"
+      ],
+      "synopsis": "Malta permitted duelling only within one designated street and required combatants to stop if a priest, knight, or woman intervened, but in practice only priests actively used this peacemaking power, showing that formal off-ramps are only effective if the parties empowered to use them actually do.",
+      "signals": [
+        "A risky activity confined to a narrow, bounded venue rather than banned outright",
+        "Multiple parties are formally empowered to halt the activity, but effectiveness depends on which of them actually intervenes",
+        "A physical count of outcomes within the sanctioned zone (crosses marking deaths) serves as a visible record of the risk that persisted despite containment"
+      ],
+      "psychology": "Confining the practice to one location did not reduce the underlying drive to duel; the crowd (ladies, knights) empowered to stop fights often shared in or benefited from the honor culture themselves and declined to intervene, so only the priests, who stood outside that social incentive structure, consistently acted as peacemakers.",
+      "keywords": {
+        "chart": [
+          "risk containment zone",
+          "bounded activity",
+          "partial mitigation effectiveness"
+        ],
+        "news_sentiment": [
+          "restricted legalization",
+          "mediator effectiveness varies by party",
+          "containment without elimination"
+        ]
+      },
+      "content": "A singular law formerly existed in Malta with regard to duelling. By this\nlaw it was permitted, but only upon condition that the parties should\nfight in one particular street. If they presumed to settle their quarrel\nelsewhere, they were held guilty of murder, and punished accordingly. What\nwas also very singular, they were bound, under heavy penalties, to put up\ntheir swords when requested to do so by a priest, a knight, or a woman. It\ndoes not appear, however, that the ladies or the knights exercised this\nmild and beneficent privilege to any great extent; the former were too\noften themselves the cause of duels, and the latter sympathised too much\nin the wounded honour of the combatants to attempt to separate them. The\npriests alone were the great peacemakers. Brydone says, that a cross was\nalways painted on the wall opposite to the spot where a knight had been\nkilled, and that in the \"street of duels\" he counted about twenty of\nthem.[63]\n\n[63] Brydone's _Tour in Malta_, 1772."
+    }
+  ]
+}

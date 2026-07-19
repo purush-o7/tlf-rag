@@ -1,0 +1,179 @@
+{
+  "book": "wyckoff-1910-studies-in-tape-reading",
+  "chapter": "01_iooo",
+  "passage": 2,
+  "units": [
+    {
+      "title": "Inferring Future Trend from Absence of Reaction (Strong vs. Weak Hands)",
+      "concept": "Strong Hands vs. Weak Hands",
+      "category": "price-action",
+      "tags": [
+        "bullish",
+        "accumulation",
+        "reaction",
+        "strong-hands",
+        "absorption",
+        "stock",
+        "wyckoff"
+      ],
+      "synopsis": "If a stock accumulated by large operators at low prices fails to show a proportionate decline after a big advance, it implies the stock is still in strong hands and likely destined for higher prices.",
+      "signals": [
+        "Large advance in a stock followed by only a small reaction rather than a large break",
+        "Compare the size of the reaction to the size of the preceding advance",
+        "Absence of a decline proportionate to the advance suggests stock has not passed from strong to weak hands"
+      ],
+      "psychology": "Large operators (the 'big fellows') who accumulate stock cheaply do not distribute into a decline; the market's failure to punish the stock reveals whose hands are still holding it.",
+      "keywords": {
+        "chart": [
+          "small pullback after large rally",
+          "shallow retracement",
+          "no distribution after advance",
+          "Union Pacific 1910"
+        ],
+        "news_sentiment": [
+          "insider accumulation",
+          "smart money holding",
+          "low float turnover after rally"
+        ]
+      },
+      "content": "what they do as what they do not do at\ncritical points. If the big fellows who\naccumulated Union below 120 had dis-\ntributed it above 180, the stock would\nhave broken something like thirty\nTechnical points, owing to its having passed from\n\nstrong to weak hands. As it did not\nhave any such decline, but only a very\nsmall reaction, compared to its ad-\nvance, the Tape Reader infers that Union\nis destined for much higher prices;\nthat it offers comparative immunity\nfrom declines and a possible large ad-\nvance in the near future."
+    },
+    {
+      "title": "Tape Reading Is Probabilistic, Not Predictive — Allocating Limited Time and Capital",
+      "concept": null,
+      "category": "risk",
+      "tags": [
+        "neutral",
+        "probability",
+        "capital-allocation",
+        "opportunity-cost",
+        "trend-following",
+        "discipline"
+      ],
+      "synopsis": "The Tape Reader should treat conclusions as probabilities rather than firm predictions, and should deploy limited time and capital toward the stocks offering the most favorable trend opportunities.",
+      "signals": [
+        "Avoid treating a favorable read as a guaranteed forecast",
+        "Compare potential opportunities across multiple stocks before committing capital",
+        "Favor the issue most likely to move with the trend and deliver the largest profit relative to alternatives"
+      ],
+      "psychology": "Guards against overconfidence in forecasts; frames trading as continuous opportunity-cost optimization rather than prophecy.",
+      "keywords": {
+        "chart": [
+          "relative strength comparison across leaders",
+          "trend alignment screening"
+        ],
+        "news_sentiment": [
+          "market outlook caveats",
+          "forecast uncertainty disclaimers"
+        ]
+      },
+      "content": "This should not be taken as a pre-\ndiction. Even were Union Pacific\nscheduled for a thirty-point rise in the\nnext two weeks, something might hap-\npen to-morrow to postpone the cam-\npaign for a considerable time. But the\nTape Reader must work with these\nbroader considerations in full view. He\nhas just so much time and capital and\nthis must be employed where it will\nyield the greatest results. If by watch-\ning for the most favorable opportuni-\nties he can operate with the trend in\na stock which will some day or week\nshow him ten points profit over any\nother issue he could have chosen, he is\nincreasing his chances to that extent."
+    },
+    {
+      "title": "Culmination: Long Moves End in a Wide, Quick Movement in the Leaders",
+      "concept": "Climax / Culmination Move",
+      "category": "reversal",
+      "tags": [
+        "climax",
+        "exhaustion",
+        "blowoff",
+        "volatility",
+        "reversal",
+        "leaders",
+        "neutral"
+      ],
+      "synopsis": "A protracted advance or decline typically ends with a sudden, sharp move in the leading stocks (or the market as a whole), signaling exhaustion of the trend.",
+      "signals": [
+        "Wide, fast price swing in a market leader after a long sustained move",
+        "Sharp one-day break or jump following a protracted sag or rise",
+        "Look to leaders (e.g., Reading, Steel, Southern Pacific) for the exhaustion signature ahead of broader market confirmation"
+      ],
+      "psychology": "A prolonged trend builds up pressure that releases violently as the last holders capitulate or chase, marking exhaustion of the move.",
+      "keywords": {
+        "chart": [
+          "climax move",
+          "exhaustion gap",
+          "blow-off top",
+          "capitulation low",
+          "one-day range expansion"
+        ],
+        "news_sentiment": [
+          "panic selling headlines",
+          "buying climax reports",
+          "market culmination coverage"
+        ]
+      },
+      "content": "A long advance or decline usually\nculminates in a wide, quick movement\nin the leaders. Take the break of Feb-\nruary 23d last: Reading declined from\n12894 to 118 and Steel from 46 to 41*4\n\n—98—\n\nMarket Technique\n\nin one day. Southern Pacific, after\ncreeping up last fall from 97 to 112,\nreached a climax in a seven-point jump\nduring one session. Instances are so\nnumerous that they are hardly worth\nciting. The same thing happens in the\nmarket as a whole — an exceptionally Culminations\nviolent movement, after a protracted\nsag or rise, usually indicates its cul-\nmination."
+    },
+    {
+      "title": "Testing a Stock's Reaction to Public News (Steel, February 1909)",
+      "concept": "News Reaction Test",
+      "category": "price-action",
+      "tags": [
+        "news",
+        "test",
+        "strength-weakness",
+        "steel",
+        "reaction",
+        "gap",
+        "neutral"
+      ],
+      "synopsis": "A stock reveals its true intention through how it behaves after digesting known, public news; the Tape Reader watches the immediate price action following an anticipated rally to judge underlying strength or weakness.",
+      "signals": [
+        "Public news already known to everyone (fully discounted) followed by a normal expected reaction (e.g., a rally)",
+        "Compare opening/early price action against the prior close to see if the reaction is 'natural' or muted",
+        "Watch for the price to swing repeatedly within a narrow fractional range without breaking out"
+      ],
+      "psychology": "Once news is public property, the market's response to it — not the news itself — tells the real story; a stock's action under stimulation exposes whether demand or supply is truly in control.",
+      "keywords": {
+        "chart": [
+          "gap down on bullish news",
+          "narrow range consolidation after news",
+          "failure to rally on good news"
+        ],
+        "news_sentiment": [
+          "open market announcement",
+          "US Steel steel products news 1909",
+          "market reaction to public announcement"
+        ]
+      },
+      "content": "A stock generally shows the Tape\nReader what it proposes to do by its\naction under pressure or stimulation.\nFor example: On Friday, February\n19th, 1909, the United States Steel Cor-\nporation announced an open market in\nsteel products. The news was out.\nEverybody in the country knew it by\nthe following morning. The Tape\nReader, in weighing the situation before\nthe next day's opening, would reason:\n\"As the news is public property, the\nnormal thing for Steel and the market\nto do is to rally. Steel closed last night\nat 48%. The market hinges upon this\none stock. Let's see how it acts.\"\n\niS.OPNO TO\npOO, 47? 47$\n\nThis is 24 down from last night's clos-\ning— a perfectly natural occurrence in\n\n—99—\n\nTape Reading\n\nview of yesterday's announcement. The\nreal test of strength or weakness will fol-\nlow. For the first ten minutes Steel\ncomes\n\n200 . 47^4 . 4500 . Y/\\ . 1200 . 7/s . 1500 . y$\n\nwithout otherwise varying.\n\nEighteen times the price swings back\nand forth between the same fractions."
+    },
+    {
+      "title": "Union Pacific Fails to Lift Steel — Reading a Live Contest Between Two Stocks",
+      "concept": "No Rallying Power / Freely Offered Stock",
+      "category": "volume",
+      "tags": [
+        "bearish",
+        "supply",
+        "distribution",
+        "leadership",
+        "tape-reading",
+        "steel",
+        "union-pacific"
+      ],
+      "synopsis": "Even as a strong leader (Union Pacific) rallies and tries to pull the market up, another key stock (Steel) that stays confined to a narrow range and refuses to sell higher reveals it is freely offered and possesses no rallying power.",
+      "signals": [
+        "One leading stock rallies while a market-bellwether stock stays pinned in a narrow fractional range",
+        "No trade prints above the resistance fraction despite reinforcing strength elsewhere",
+        "Repeated failure to sell at the next higher price point despite favorable conditions/leadership elsewhere"
+      ],
+      "psychology": "The Tape Reader watches the tug-of-war between opposing forces like a hawk; a stock's refusal to respond to a rallying peer, despite favorable sponsorship, signals it is being freely sold rather than absorbed, exposing underlying weakness.",
+      "keywords": {
+        "chart": [
+          "divergence between leaders",
+          "stock stuck in tight range",
+          "failed rally attempt",
+          "resistance at fixed price level",
+          "no follow-through despite peer strength"
+        ],
+        "news_sentiment": [
+          "Harriman stocks 1909",
+          "Union Pacific Southern Pacific rally",
+          "US Steel price resistance"
+        ]
+      },
+      "content": "Meantime, Union Pacific, which opened\nat 177/4, shows a tendency to rally and\npull the rest of the market up behind it.\n\nlffiQOil78.gOD,i,«00,i,200,l?8ji70Dir\n\n£n Interest- Can Union lift Steel? That is the\ning on es question. Here are two opposing forces,\n\nand the Tape Reader watches like a\nhawk, for he is going with the market —\nin the direction of the trend. Union is\nup % from the opening and Southern\nPacific is reinforcing it.\n\nah sr\n\nt J\n\n500,. 1 78| 84§ 1 1 81 ,500,\n\nBut Steel does not respond. Not once\ndoes it get out of that J^-% rut — not\neven a single hundred shares sells at 48.\nThis proves that it is freely offered at\n47% and that it possesses no rallying\n\n—100-\n\nMarket Technique\n\n• \" i < •\npower, in spite of the leadership display-\ned by the Harrimans."
+    }
+  ]
+}

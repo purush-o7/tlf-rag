@@ -1,0 +1,115 @@
+{
+  "book": "mackay-1841-extraordinary-popular-delusions",
+  "chapter": "07_fsa",
+  "passage": 3,
+  "units": [
+    {
+      "title": "Tulip Mania Collapse and Failed Legal Remedies",
+      "concept": "Tulip Mania",
+      "category": "psychology",
+      "tags": [
+        "bearish",
+        "capitulation",
+        "mania",
+        "bubble-burst",
+        "contract-default",
+        "panic",
+        "historical"
+      ],
+      "synopsis": "After the tulip market collapsed, tulip-holders and government bodies repeatedly tried and failed to devise a way to enforce contracts or restore value, and courts ultimately refused to enforce what they deemed gambling debts, leaving losses to fall where they landed.",
+      "signals": [
+        "sharp price collapse after a speculative peak (tulips worth 6,000 florins falling to 500)",
+        "public meetings and government deputations convened to 'fix' collapsed prices after the fact",
+        "proposed settlement terms (10% composition) rejected by both buyers and sellers as unfair",
+        "courts refusing to enforce contracts, deeming them unenforceable gambling debts",
+        "prolonged deliberation (months) by authorities without producing an enforceable resolution",
+        "commerce/economy suffering a lasting shock after the mania ends"
+      ],
+      "psychology": "Once the mania broke, participants shifted from euphoria to blame and complaint; both winners and losers felt entitled to relief, but no compromise satisfied anyone, and society ultimately had to absorb the losses with no institutional backstop for speculative excess.",
+      "keywords": {
+        "chart": [
+          "tulip mania 1637",
+          "speculative bubble collapse",
+          "price crash ratio peak to trough"
+        ],
+        "news_sentiment": [
+          "bubble burst",
+          "contract default",
+          "government intervention failure",
+          "courts refuse enforcement",
+          "speculative mania aftermath"
+        ]
+      },
+      "content": "When the first alarm subsided, the tulip-holders in the several towns held\npublic meetings to devise what measures, were best to be taken to restore\npublic credit. It was generally agreed, that deputies should be sent from\nall parts to Amsterdam, to consult with the government upon some remedy\nfor the evil. The government at first refused to interfere, but advised\nthe tulip-holders to agree to some plan among themselves. Several meetings\nwere held for this purpose; but no measure could be devised likely to give\nsatisfaction to the deluded people, or repair even a slight portion of the\nmischief that had been done. The language of complaint and reproach was in\nevery body's mouth, and all the meetings were of the most stormy\ncharacter. At last, however, after much bickering and ill-will, it was\nagreed, at Amsterdam, by the assembled deputies, that all contracts made\nin the height of the mania, or prior to the month of November 1636, should\nbe declared null and void, and that, in those made after that date,\npurchasers should be freed from their engagements, on paying ten per cent\nto the vendor. This decision gave no satisfaction. The vendors who had\ntheir tulips on hand were, of course, discontented, and those who had\npledged themselves to purchase, thought themselves hardly treated. Tulips\nwhich had, at one time, been worth six thousand florins, were now to be\nprocured for five hundred; so that the composition of ten per cent was one\nhundred florins more than the actual value. Actions for breach of contract\nwere threatened in all the courts of the country; but the latter refused\nto take cognisance of gambling transactions.\n\nThe matter was finally referred to the Provincial Council at the Hague,\nand it was confidently expected that the wisdom of this body would invent\nsome measure by which credit should be restored. Expectation was on the\nstretch for its decision, but it never came. The members continued to\ndeliberate week after week, and at last, after thinking about it for three\nmonths, declared that they could offer no final decision until they had\nmore information. They advised, however, that, in the mean time, every\nvendor should, in the presence of witnesses, offer the tulips _in natura_\nto the purchaser for the sums agreed upon. If the latter refused to take\nthem, they might be put up for sale by public auction, and the original\ncontractor held responsible for the difference between the actual and the\nstipulated price. This was exactly the plan recommended by the deputies,\nand which was already shewn to be of no avail. There was no court in\nHolland which would enforce payment. The question was raised in Amsterdam,\nbut the judges unanimously refused to interfere, on the ground that debts\ncontracted in gambling were no debts in law.\n\nThus the matter rested. To find a remedy was beyond the power of the\ngovernment. Those who were unlucky enough to have had stores of tulips on\nhand at the time of the sudden reaction were left to bear their ruin as\nphilosophically as they could; those who had made profits were allowed to\nkeep them; but the commerce of the country suffered a severe shock, from\nwhich it was many years ere it recovered."
+    },
+    {
+      "title": "Spread of Tulip Speculation and Persistent Overvaluation",
+      "concept": null,
+      "category": "behavioral-bias",
+      "tags": [
+        "neutral",
+        "status-symbol",
+        "anchoring",
+        "luxury-good",
+        "long-term",
+        "imitation",
+        "collectibles"
+      ],
+      "synopsis": "The tulip craze partially spread to England and France via imitation, and even centuries later tulips retained a persistently inflated, fashion-driven price far above any practical value, illustrating how speculative fervor can leave a lasting residue of irrational valuation.",
+      "signals": [
+        "jobbers in other markets attempting to import and replicate a speculative craze",
+        "only partial success when a mania is exported to new markets",
+        "a fad-driven asset retaining elevated relative value for generations after the original mania",
+        "escalating recorded prices for the same class of asset over long time spans (10 guineas -> 2-2.5 guineas -> 15 guineas -> 75 pounds -> 200 guineas) reflecting fashion/status cycles rather than utility"
+      ],
+      "psychology": "Prestige and imitation sustain demand long after the original panic: owning a rare or fashionable item becomes a status marker (comparable to prized race-horses or paintings), so pricing stays detached from intrinsic worth.",
+      "keywords": {
+        "chart": [
+          "collectible asset long-term pricing",
+          "status good premium",
+          "fashion-driven valuation"
+        ],
+        "news_sentiment": [
+          "luxury collectible demand",
+          "status signaling purchases",
+          "imitation speculation across markets"
+        ]
+      },
+      "content": "The example of the Dutch was imitated to some extent in England. In the\nyear 1636 tulips were publicly sold in the Exchange of London, and the\njobbers exerted themselves to the utmost to raise them to the fictitious\nvalue they had acquired in Amsterdam. In Paris also the jobbers strove to\ncreate a tulipomania. In both cities they only partially succeeded.\nHowever, the force of example brought the flowers into great favour, and\namongst a certain class of people tulips have ever since been prized more\nhighly than any other flowers of the field. The Dutch are still notorious\nfor their partiality to them, and continue to pay higher prices for them\nthan any other people. As the rich Englishman boasts of his fine\nrace-horses or his old pictures, so does the wealthy Dutchman vaunt him of\nhis tulips.\n\nIn England, in our day, strange as it may appear, a tulip will produce\nmore money than an oak. If one could be found, _rara in terris_, and black\nas the black swan of Juvenal, its price would equal that of a dozen acres\nof standing corn. In Scotland, towards the close of the seventeenth\ncentury, the highest price for tulips, according to the authority of a\nwriter in the supplement to the third edition of the _Encyclopedia\nBritannica_, was ten guineas. Their value appears to have diminished from\nthat time till the year 1769, when the two most valuable species in\nEngland were the _Don Quevedo_ and the _Valentinier_, the former of which\nwas worth two guineas and the latter two guineas and a half. These prices\nappear to have been the minimum. In the year 1800, a common price was\nfifteen guineas for a single bulb. In 1835, a bulb of the species called\nthe Miss Fanny Kemble was sold by public auction in London for\nseventy-five pounds. Still more remarkable was the price of a tulip in the\npossession of a gardener in the King's Road, Chelsea;--in his catalogues\nit was labelled at two hundred guineas."
+    },
+    {
+      "title": "The Psychological Roots of Speculative Folly: Death, Toil, and Uncertainty",
+      "concept": null,
+      "category": "behavioral-bias",
+      "tags": [
+        "fear",
+        "greed",
+        "uncertainty",
+        "crowd-psychology",
+        "general",
+        "cognitive-bias"
+      ],
+      "synopsis": "Mackay frames all human folly and speculative excess as rooted in discontent with three unavoidable conditions—death, toil, and ignorance of the future—which drive people to chase impossible remedies (elixirs, philosopher's stones, fortune-telling) and warns that studying past follies rather than dismissing them is instructive for understanding recurring patterns of credulity.",
+      "signals": [
+        "emergence of false 'solutions' (elixirs, wealth-creation schemes, prediction systems) promising to remove fundamental uncertainty or risk",
+        "practitioners blending multiple roles (financial promise + prediction + remedy) rather than staying within one narrow claim",
+        "recurring historical pattern of credulity toward schemes claiming to conquer mortality, scarcity, or uncertainty about the future"
+      ],
+      "psychology": "Discontent with mortality, labor, and an unknowable future is the deep driver behind both genuine progress and recurring speculative madness; the same craving for certainty and abundance that improves society also makes crowds susceptible to charlatans and false promises, making the study of past manias directly instructive for recognizing present ones.",
+      "keywords": {
+        "chart": [
+          "recurring speculative mania patterns",
+          "historical bubble analogues"
+        ],
+        "news_sentiment": [
+          "crowd psychology",
+          "behavioral finance roots",
+          "fear of uncertainty driving speculation",
+          "credulity and scams",
+          "get-rich-quick schemes"
+        ]
+      },
+      "content": "[Illustration]\n\nTHE ALCHYMISTS;\n\nor\n\nSearchers for the Philosopher's Stone and the Water of Life.\n\n_Mercury_ (_loquitur_). The mischief a secret any of them know,\nabove the consuming of coals and drawing of usquebaugh! howsoever\nthey may pretend, under the specious names of Geber, Arnold,\nLulli, or bombast of Hohenheim, to commit miracles in art, and\ntreason against nature! As if the title of philosopher, that\ncreature of glory, were to be fetched out of a furnace! I am their\ncrude and their sublimate, their precipitate and their unctions;\ntheir male and their female, sometimes their hermaphrodite--what\nthey list to style me! They will calcine you a grave matron, as it\nmight be a mother of the maids, and spring up a young virgin out\nof her ashes, as fresh as a phoenix; lay you an old courtier on\nthe coals, like a sausage or a bloat-herring, and, after they have\nbroiled him enough, blow a soul into him with a pair of bellows!\nSee, they begin to muster again, and draw their forces out against\nme! The genius of the place defend me!--BEN JONSON'S _Masque:\nMercury vindicated from the Alchymists_.\n\nDissatisfaction with his lot seems to be the characteristic of man in all\nages and climates. So far, however, from being an evil, as at first might\nbe supposed, it has been the great civiliser of our race; and has tended,\nmore than any thing else, to raise us above the condition of the brutes.\nBut the same discontent which has been the source of all improvement, has\nbeen the parent of no small progeny of follies and absurdities; to trace\nthese latter is our present object. Vast as the subject appears, it is\neasily reducible within such limits as will make it comprehensive without\nbeing wearisome, and render its study both instructive and amusing.\n\nThree causes especially have excited the discontent of mankind; and, by\nimpelling us to seek for remedies for the irremediable, have bewildered us\nin a maze of madness and error. These are death, toil, and ignorance of\nthe future--the doom of man upon this sphere, and for which he shews his\nantipathy by his love of life, his longing for abundance, and his craving\ncuriosity to pierce the secrets of the days to come. The first has led\nmany to imagine that they might find means to avoid death, or failing in\nthis, that they might, nevertheless, so prolong existence as to reckon it\nby centuries instead of units. From this sprang the search, so long\ncontinued and still pursued, for the _elixir vitæ_, or _water of life_,\nwhich has led thousands to pretend to it and millions to believe in it.\nFrom the second sprang the search for the philosopher's stone, which was\nto create plenty by changing all metals into gold; and from the third, the\nfalse sciences of astrology, divination, and their divisions of\nnecromancy, chiromancy, augury, with all their train of signs, portents,\nand omens.\n\nIn tracing the career of the erring philosophers, or the wilful cheats,\nwho have encouraged or preyed upon the credulity of mankind, it will\nsimplify and elucidate the subject, if we divide it into three classes:\nthe first comprising alchymists, or those in general who have devoted\nthemselves to the discovering of the philosopher's stone and the water of\nlife; the second comprising astrologers, necromancers, sorcerers,\ngeomancers, and all those who pretended to discover futurity; and the\nthird consisting of the dealers in charms, amulets, philters,\nuniversal-panacea mongers, touchers for the evil, seventh sons of a\nseventh son, sympathetic powder compounders, homoeopathists, animal\nmagnetisers, and all the motley tribe of quacks, empirics, and charlatans.\n\nBut in narrating the career of such men, it will be found that many of\nthem united several or all of the functions just mentioned; that the\nalchymist was a fortune-teller, or a necromancer--that he pretended to\ncure all maladies by touch or charm, and to work miracles of every kind.\nIn the dark and early ages of European history this is more especially the\ncase. Even as we advance to more recent periods, we shall find great\ndifficulty in separating the characters. The alchymist seldom confined\nhimself strictly to his pretended science--the sorcerer and necromancer to\ntheirs, or the medical charlatan to his. Beginning with alchymy, some\nconfusion of these classes is unavoidable; but the ground will clear for\nus as we advance.\n\nLet us not, in the pride of our superior knowledge, turn with contempt\nfrom the follies of our predecessors. The study of the errors into which\ngreat minds have fallen in the pursuit of truth can never be\nuninstructive. As the man looks back to the days of his childhood and his\nyouth, and recalls to his mind the strange notions and false opinions that\nswayed his actions at that time, that he may wonder at them; so should\nsociety, for its edification, look back to the opinions which governed the\nages fled. He is but a superficial thinker who would despise and refuse to\nhear of them merely because they are absurd. No man is so wise but that he\nmay learn some wisdom from his past errors, either of thought or action;\nand no society has made such advances as to be capable of no improvement\nfrom the retrospect of its past folly and credulity. And not only is such\na study instructive: he who reads for amusement only will find no chapter\nin the annals of the human mind more amusing than this. It opens out the\nwhole realm of fiction--the wild, the fantastic, and the wonderful, and\nall the immense variety of things \"that are not, and cannot be; but that\nhave been imagined and believed.\""
+    }
+  ]
+}

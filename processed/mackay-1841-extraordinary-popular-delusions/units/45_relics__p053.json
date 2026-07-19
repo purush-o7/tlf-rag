@@ -1,0 +1,195 @@
+{
+  "book": "mackay-1841-extraordinary-popular-delusions",
+  "chapter": "45_relics",
+  "passage": 53,
+  "units": [
+    {
+      "title": "Short-Lived Fad Limited by Narrow Applicability",
+      "concept": null,
+      "category": "behavioral-bias",
+      "tags": [
+        "fad",
+        "narrow-participation",
+        "short-lived",
+        "decline",
+        "crowd-behavior",
+        "low-breadth"
+      ],
+      "synopsis": "A catchphrase that could not be applied across all segments of society faded almost as quickly as it arose, showing that a trend's durability depends on how broadly it can be adopted.",
+      "signals": [
+        "phrase or trend resonates with only a limited subset of the population",
+        "exclusionary applicability — cannot be used across every group",
+        "rapid rise followed by rapid disappearance",
+        "no meaningful successor uptake beyond its narrow base"
+      ],
+      "psychology": "The crowd seizes on novelty enthusiastically, but a fad that cannot cross into every segment of its audience lacks the broad participation needed to sustain momentum, so it sinks into oblivion almost as fast as it appeared.",
+      "keywords": {
+        "chart": [
+          "narrow breadth rally",
+          "low participation move",
+          "thin volume rally fade",
+          "short covering spike"
+        ],
+        "news_sentiment": [
+          "viral trend fading fast",
+          "niche hype",
+          "limited adoption",
+          "fad backlash"
+        ]
+      },
+      "content": "Another very odd phrase came into repute in a brief space afterwards, in the form of the impertinent and not universally apposite query, \"_Has your mother sold her mangle?_\" But its popularity was not of that boisterous and cordial kind which ensures a long continuance of favour. What tended to impede its progress was, that it could not be well applied to the older portions of society. It consequently ran but a brief career, and then sank into oblivion."
+    },
+    {
+      "title": "'Flare Up!' — Universal Adoption of a Mass Catchphrase",
+      "concept": "Herd Contagion / Viral Diffusion",
+      "category": "psychology",
+      "tags": [
+        "viral",
+        "universal-adoption",
+        "herd-behavior",
+        "mania",
+        "peak-popularity",
+        "fomo",
+        "crowd-mimicry"
+      ],
+      "synopsis": "The phrase 'Flare up!' spread explosively through London and became applicable to literally any situation, repeated compulsively across every class, illustrating how a crowd at the height of a craze applies a single idea indiscriminately to everything.",
+      "signals": [
+        "a single word or idea becomes applicable to any and every situation",
+        "repetition for its own sake, independent of actual meaning",
+        "adoption crosses all social classes and contexts simultaneously",
+        "even impaired or irrational actors cling to the popular signal (the drunkard example)",
+        "authority figures (e.g. the policeman) also adopt and validate the popular language"
+      ],
+      "psychology": "At the peak of a craze the crowd loses discrimination — the phrase becomes a universal, almost reflexive response, valued more for the act of repeating it (signaling belonging) than for any real meaning, showing how mania can override individual judgment.",
+      "keywords": {
+        "chart": [
+          "parabolic move",
+          "blow-off top",
+          "everyone piling in",
+          "volume climax",
+          "universal bullish sentiment"
+        ],
+        "news_sentiment": [
+          "viral meme stock",
+          "everyone talking about it",
+          "mainstream media saturation",
+          "peak hype",
+          "fomo buying"
+        ]
+      },
+      "content": "Its successor enjoyed a more extended fame, and laid its foundations so deep, that years and changing fashions have not sufficed to eradicate it. This phrase was \"_Flare up!_\" and it is, even now, a colloquialism in common use. It took its rise in the time of the Reform riots, when Bristol was nearly half burned by the infuriated populace. The flames were said to have _flared up_ in the devoted city. Whether there was any thing peculiarly captivating in the sound, or in the idea of these words, is hard to say; but whatever was the reason, it tickled the mob-fancy mightily, and drove all other slang out of the field before it. Nothing was to be heard all over London but \"_flare up!_\" It answered all questions, settled all disputes, was applied to all persons, all things, and all circumstances, and became suddenly the most comprehensive phrase in the English language. The man who had overstepped the bounds of decorum in his speech was said to have _flared up_; he who had paid visits too repeated to the gin-shop, and got damaged in consequence, had _flared up_. To put one's self into a passion; to stroll out on a nocturnal frolic, and alarm a neighbourhood, or to create a disturbance in any shape, was to _flare up_. A lovers' quarrel was a _flare up_; so was a boxing-match between two blackguards in the streets; and the preachers of sedition and revolution recommended the English nation to _flare up_, like the French. So great a favourite was the word, that people loved to repeat it for its very sound. They delighted apparently in hearing their own organs articulate it; and labouring men, when none who could respond to the call were within hearing, would often startle the aristocratic echoes of the West by the well-known slang phrase of the East. Even in the dead hours of the night, the ears of those who watched late, or who could not sleep, were saluted with the same sound. The drunkard reeling home shewed that he was still a man and a citizen, by calling \"_flare up!_\" in the pauses of his hiccough. Drink had deprived him of the power of arranging all other ideas; his intellect was sunk to the level of the brute's; but he clung to humanity by the one last link of the popular cry. While he could vociferate that sound, he had rights as an Englishman, and would not sleep in a gutter, like a dog! Onwards he went, disturbing quiet streets and comfortable people by his whoop, till exhausted nature could support him no more, and he rolled powerless into the road. When, in due time afterwards, the policeman stumbled upon him as he lay, that guardian of the peace turned the full light of his lantern on his face, and exclaimed, \"Here's a poor devil who has been _flaring up_!\" Then came the stretcher, on which the victim of deep potations was carried to the watch-house, and pitched into a dirty cell, among a score of wretches about as far gone as himself, who saluted their new comrade by a loud, long shout of _flare up_!"
+    },
+    {
+      "title": "Speculator Bets on the Fad's Permanence — The Newspaper That Failed",
+      "concept": "Trend Extrapolation / Recency Bias",
+      "category": "behavioral-bias",
+      "tags": [
+        "trend-extrapolation",
+        "recency-bias",
+        "late-entry",
+        "overconfidence",
+        "decline",
+        "capitulation"
+      ],
+      "synopsis": "A speculator mistook a temporary slang craze for a permanent fixture and built a business — a newspaper — around its name, only to be ruined when the fad's popularity evaporated as quickly as it had risen.",
+      "signals": [
+        "a participant commits capital or resources on the assumption that current popularity will persist indefinitely",
+        "failure to recognize the historically short lifespan of comparable past trends",
+        "a venture or position is named after or entirely tied to the trending theme",
+        "the trend later grows 'monotonous' and is abandoned by its former enthusiastic adopters",
+        "the trend survives only among unsophisticated latecomers before disappearing entirely"
+      ],
+      "psychology": "Mistaking a transient mania for a durable phenomenon is a classic extrapolation error — the speculator ignored the evanescence inherent to all such crazes and built on a foundation ('sand') that could not support permanence, echoing how late entrants to a trend are wiped out once enthusiasm fades and only naive participants remain.",
+      "keywords": {
+        "chart": [
+          "trend reversal after euphoria",
+          "distribution phase",
+          "late buyer trapped",
+          "fade of a hyped stock",
+          "break of parabolic trendline"
+        ],
+        "news_sentiment": [
+          "hype-driven business launch fails",
+          "trend-based company collapses",
+          "fading fad",
+          "interest waning",
+          "late to the trend"
+        ]
+      },
+      "content": "So universal was this phrase, and so enduring seemed its popularity, that a speculator, who knew not the evanescence of slang, established a weekly newspaper under its name. But he was like the man who built his house upon the sand; his foundation gave way under him, and the phrase and the newspaper were washed into the mighty sea of the things that were. The people grew at last weary of the monotony, and \"_flare up_\" became vulgar even among them. Gradually it was left to little boys who did not know the world, and in process of time sank altogether into neglect. It is now heard no more as a piece of popular slang; but the words are still used to signify any sudden outburst either of fire, disturbance, or ill-nature."
+    },
+    {
+      "title": "'Does Your Mother Know You're Out?' — Mockery That Deflates Overconfidence",
+      "concept": null,
+      "category": "psychology",
+      "tags": [
+        "mockery",
+        "overconfidence",
+        "vanity",
+        "social-deflation",
+        "status",
+        "ridicule"
+      ],
+      "synopsis": "This taunting phrase targeted young men putting on airs of sophistication and swagger, using public ridicule to puncture overconfidence and expose inexperience, regardless of the target's actual social rank.",
+      "signals": [
+        "a target displays exaggerated confidence or affected sophistication beyond their actual experience",
+        "the crowd deploys a stock phrase of ridicule to publicly challenge the display",
+        "the mockery is applied indiscriminately, even to figures of genuine high status",
+        "the target's outsized, indignant reaction reveals sensitivity about the very insecurity being mocked"
+      ],
+      "psychology": "The crowd instinctively targets displayed overconfidence and vanity, using a shared taunt to level self-important individuals — a reminder that visible swagger invites public correction regardless of one's actual standing or credentials.",
+      "keywords": {
+        "chart": [
+          "overconfident breakout that fails",
+          "fakeout above resistance",
+          "bull trap",
+          "premature breakout"
+        ],
+        "news_sentiment": [
+          "overhyped guidance",
+          "management overconfidence",
+          "analyst skepticism of guidance",
+          "credibility challenged publicly"
+        ]
+      },
+      "content": "The next phrase that enjoyed the favour of the million was less concise, and seems to have been originally aimed against precocious youths who gave themselves the airs of manhood before their time. \"_Does your mother know you're out?_\" was the provoking query addressed to young men of more than reasonable swagger, who smoked cigars in the streets, and wore false whiskers to look irresistible. We have seen many a conceited fellow who could not suffer a woman to pass him without staring her out of countenance, reduced at once into his natural insignificance by the mere utterance of this phrase. Apprentice lads and shopmen in their Sunday clothes held the words in abhorrence, and looked fierce when they were applied to them. Altogether the phrase had a very salutary effect, and in a thousand instances shewed young Vanity that it was not half so pretty and engaging as it thought itself. What rendered it so provoking was the doubt it implied as to the capability of self-guidance possessed by the individual to whom it was addressed. \"_Does your mother know you're out?_\" was a query of mock concern and solicitude, implying regret and concern that one so young and inexperienced in the ways of a great city should be allowed to wander abroad without the guidance of a parent. Hence the great wrath of those who verged on manhood, but had not reached it, whenever they were made the subject of it. Even older heads did not like it; and the heir of a ducal house, and inheritor of a warrior's name, to whom they were applied by a cabriolet-driver who was ignorant of his rank, was so indignant at the affront, that he summoned the offender before the magisterial bench. The fellow had wished to impose upon his lordship by asking double the fare he was entitled to; and when his lordship resisted the demand, he was insultingly asked \"if his mother knew he was out?\" All the drivers on the stand joined in the query, and his lordship was fain to escape their laughter by walking away with as much haste as his dignity would allow. The man pleaded ignorance that his customer was a lord, but offended justice fined him for his mistake."
+    },
+    {
+      "title": "'Who Are You?' — Trend Revived by High-Profile Catalyst Events",
+      "concept": "Momentum Renewal via Catalyst Event",
+      "category": "psychology",
+      "tags": [
+        "revival",
+        "catalyst",
+        "momentum",
+        "viral",
+        "reinforcement",
+        "narrative"
+      ],
+      "synopsis": "The phrase 'Who are you?' spread virally and, just as it began to fade, was reinvigorated by two widely retold real-world incidents — a pickpocket caught in the act, and a judge using the phrase in open court — extending its popularity for another period.",
+      "signals": [
+        "a fading trend or phrase gets attached to a fresh, highly retellable real-world incident",
+        "the incident is amplified through word-of-mouth as the story is repeated and applauded",
+        "an authority figure (here, a judge) publicly endorsing the trend accelerates re-adoption",
+        "the trend's popularity measurably resets upward ('renewed its lease') after the catalyst"
+      ],
+      "psychology": "A waning craze can be given a new lease of life when a vivid, shareable event re-anchors it in the collective imagination — endorsement or association from a respected or unexpected source legitimizes the trend and drives a fresh wave of adoption.",
+      "keywords": {
+        "chart": [
+          "secondary rally after pullback",
+          "renewed momentum on catalyst",
+          "volume spike on news event",
+          "relief rally"
+        ],
+        "news_sentiment": [
+          "viral news catalyst",
+          "authority endorsement boosts trend",
+          "story reignites interest",
+          "renewed media coverage",
+          "second wave of hype"
+        ]
+      },
+      "content": "When this phrase had numbered its appointed days, it died away like its predecessors, and \"_Who are you?_\" reigned in its stead. This new favourite, like a mushroom, seems to have sprung up in a night, or, like a frog in Cheapside, to have come down in a sudden shower. One day it was unheard, unknown, uninvented; the next it pervaded London. Every alley resounded with it; every highway was musical with it, \"And street to street, and lane to lane flung back The one unvarying cry.\" The phrase was uttered quickly, and with a sharp sound upon the first and last words, leaving the middle one little more than an aspiration. Like all its compeers which had been extensively popular, it was applicable to almost every variety of circumstance. The lovers of a plain answer to a plain question did not like it at all. Insolence made use of it to give offence; ignorance to avoid exposing itself; and waggery to create laughter. Every new comer into an alehouse tap-room was asked unceremoniously, \"_Who are you?_\" and if he looked foolish, scratched his head, and did not know what to reply, shouts of boisterous merriment resounded on every side. An authoritative disputant was not unfrequently put down, and presumption of every kind checked by the same query. When its popularity was at its height, a gentleman, feeling the hand of a thief in his pocket, turned suddenly round and caught him in the act, exclaiming, \"_Who are you?_\" The mob which gathered round applauded to the very echo, and thought it the most capital joke they had ever heard, the very acmé of wit, the very essence of humour. Another circumstance of a similar kind gave an additional fillip to the phrase, and infused new life and vigour into it just as it was dying away. The scene occurred in the chief criminal court of the kingdom. A prisoner stood at the bar; the offence with which he had been charged was clearly proved against him; his counsel had been heard, not in his defence, but in extenuation, insisting upon his previous good life and character as reasons for the lenity of the court. \"And where are your witnesses?\" inquired the learned judge who presided. \"Please you, my lord, I knows the prisoner at the bar, and a more honester feller never breathed,\" said a rough voice in the gallery. The officers of the court looked aghast, and the strangers tittered with ill-suppressed laughter. \"_Who are you?_\" said the judge, looking suddenly up, but with imperturbable gravity. The court was convulsed; the titter broke out into a laugh; and it was several minutes before silence and decorum could be restored. When the ushers recovered their self-possession, they made diligent search for the profane transgressor; but he was not to be found. Nobody knew him; nobody had seen him. After a while the business of the court again proceeded. The next prisoner brought up for trial augured favourably of his prospects when he learned that the solemn lips of the representative of justice had uttered the popular phrase as if he felt and appreciated it. There was no fear that such a judge would use undue severity. His heart was with the people; he understood their language and their manners, and would make allowances for the temptations which drove them into crime. So thought many of the prisoners, if we may infer it from the fact that the learned judge suddenly acquired an immense increase of popularity. The praise of his wit was in every mouth, and \"_Who are you?_\" renewed its lease, and remained in possession of public favour for another term in consequence."
+    }
+  ]
+}

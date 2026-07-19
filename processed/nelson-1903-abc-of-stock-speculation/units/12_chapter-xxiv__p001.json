@@ -1,0 +1,174 @@
+{
+  "book": "nelson-1903-abc-of-stock-speculation",
+  "chapter": "12_chapter-xxiv",
+  "passage": 1,
+  "units": [
+    {
+      "title": "Bucket Shop Business Model and Freezing Out Winners",
+      "concept": "Bucket Shop Operation",
+      "category": "general",
+      "tags": [
+        "bucket-shop",
+        "fraud",
+        "capital",
+        "insolvency",
+        "customer-management",
+        "historical"
+      ],
+      "synopsis": "Bucket shops were undercapitalized betting operations that paid early dividends to backers from incoming customer margins, assessed backers or 'welched' when the scheme failed, and deliberately tried to drive out any customer skilled enough to win consistently.",
+      "signals": [
+        "operation dependent on continuous new margin inflow rather than real capital",
+        "sudden suspension or 'welching' when losses exceed reserves",
+        "customers who win consistently get targeted for freeze-out",
+        "customers return to patronize shops even after they fail and reopen"
+      ],
+      "psychology": "Backers and customers alike display irrational trust in a fraudulent structure — customers return to a shop that has already failed once, showing how the lure of easy speculative gain overrides evidence of prior betrayal.",
+      "keywords": {
+        "chart": [],
+        "news_sentiment": [
+          "bucket shop fraud",
+          "unregulated broker insolvency",
+          "Ponzi-style dividend payout",
+          "broker suspension welching"
+        ]
+      },
+      "content": "\"When a bucket shop secures an undesirable customer —\none who can make money — it will try to freeze him out.\nA few years ago $5,000 was regarded as a fair amount of\ncash with which to embark in this trade. To-day the\namount required is larger. A bucket shop starting with\n$100,000 will pay out to its backers as dividends the first\n$100,000 that comes in the office and trust to luck to con-\ntinue in business on the margins of its customers. Should\nthis plan 'go wrong,' the custom is to assess the backers of\nthe game, and if an assessment plan is rejected by them,\nthe bucket shop suspends or 'welches' as you please to call\nit. One of the singular things about the bucket shop\nspeculators is that as a class they will return and do busi-\nness with a concern which has failed and resumed."
+    },
+    {
+      "title": "The Speculator's Boom-Bust Cycle: Overconfidence to the 'Get Even' Trap",
+      "concept": "Overconfidence Bias and the Break-Even Effect",
+      "category": "behavioral-bias",
+      "tags": [
+        "overconfidence",
+        "overtrading",
+        "loss-chasing",
+        "capitulation",
+        "greed",
+        "gambling-habit",
+        "neutral"
+      ],
+      "synopsis": "A speculator who turns a small early win into a larger sum becomes overconfident, believes he has special skill, overtrades across too many positions, and is wiped out by a modest market setback; he then chases losses trying to 'get even,' loses more, and often becomes a compulsive gambler.",
+      "signals": [
+        "rapid early profit on a single directional bet (e.g., turning $100 into $1,000)",
+        "withdrawal of capital followed by re-investment of a larger stake",
+        "position sizing spreads across too many stocks ('scattered all over the board')",
+        "a modest adverse move (a few points) wiping out an overextended account",
+        "shift in motive from 'making a fortune' to merely 'getting even'"
+      ],
+      "psychology": "Early success breeds conceit and a false sense of unique market-calling ability, leading to overtrading; the subsequent loss triggers loss aversion and the compulsion to recover the exact amount lost ('get even'), a trap that compounds losses and can escalate into a pathological gambling habit as hard to shake as a taste for drink.",
+      "keywords": {
+        "chart": [
+          "overtrading pattern",
+          "margin wipeout",
+          "sharp pullback after extended rally"
+        ],
+        "news_sentiment": [
+          "retail trader overconfidence",
+          "revenge trading",
+          "loss chasing behavior",
+          "gambling addiction speculation"
+        ]
+      },
+      "content": "\"Experience teaches a bucket shop operator that the\naverage speculator will play the game in this way : He is\n\na bull and buys stocks. He is successful and runs $100\ninto $1,000. He then writes for, or demands in person,\nhis principal and profits. The money is promptly paid.\nThe successful speculator then concludes that the firm\nis financially sound. He believes that he is the one man\nin 1,000 who can call the turns of the market. Fortune\nis in his grasp. Success makes him conceited, less careful\nand more daring. He returns the $1,000 and possibly\nmore. He may interest one or two friends to try the same\nrapid road to fortune. He resumes trading on the bull\nside.\n\n\"Giving him the best luck possible, we find that he has\nincreased his $1,009 to $2,000. The chances are that he\nis now overtrading, or scattered all over the board — trad-\ning in too many stocks — and so extended that any sharp\nset back in the market will wipe him out. Along comes\nan unfavorable development. The market breaks 1, 2, 3,\n4 or 5 points and our speculating country customer is\nwiped out.\n\n\"The lesson does not prove to be a valuable one. The\nspeculator trys again. He has abandoned his idea that\nhe is going to make a fortune. He now humbly aspires\nto \"get even,'' or in other words, to recover his lost\nmoney. In the attempt to \"get even,\" he loses more\nmoney, and then sensibly quits gambling in stocks or be-\ncomes a confirmed ^piker' and a victim of the gambling\nhabit. Once acquired by a poor man, it is as hard to shake\noff as a taste for strong drink. It will pauperize him and\nmake it almost impossible for him to take up genuine\nwork and become a useful citizen in the community.\""
+    },
+    {
+      "title": "Bucket Shop Orders Have No Effect on Real Supply and Demand",
+      "concept": "Order Execution and Price Discovery",
+      "category": "price-action",
+      "tags": [
+        "supply-demand",
+        "order-execution",
+        "market-microstructure",
+        "bucket-shop",
+        "neutral",
+        "exchange"
+      ],
+      "synopsis": "Because bucket shop 'orders' are never actually executed on the exchange floor, they carry zero weight in the real supply-and-demand mechanics that move prices, unlike genuine Stock Exchange or Consolidated Exchange transactions which involve actual delivery and can influence price.",
+      "signals": [
+        "an order not routed to or executed on a real exchange floor",
+        "aggregate bucket-shop 'volume' with no corresponding real market transaction",
+        "Consolidated Exchange brokers going to the primary Stock Exchange to balance real delivery obligations"
+      ],
+      "psychology": "The bucket shop speculator unknowingly disarms himself: he wants price movement in his favor but his own capital, trapped in a fake transaction, can never contribute to the demand that would create that movement — a self-defeating structural handicap distinct from any skill or judgment error.",
+      "keywords": {
+        "chart": [],
+        "news_sentiment": [
+          "market impact of order flow",
+          "off-exchange trading price discovery",
+          "phantom orders bucket shop",
+          "exchange delivery obligations"
+        ]
+      },
+      "content": "The bucket shop speculator injures his own chances of\nsuccess the very minute that he gives an order. Supply\nand demand are the basic factors influencing the price of\nstocks. When demand exceeds supply, prices advance and\nopposite conditions result in declines. The bucket shop\npurchase is shorn of power to influence prices, for the\norder has not been executed in the open market. Assum-\ning that 50,000 shares of stocks are bought in the bucket\nshops of the United States in a single day — and the esti-\nmate is conservative — it will be observed that this buying\npower is absolutely a negative factor in influencing en-\nhancement of stock values which would mean profit to the\nspeculative buyers. On the other hand, such a buying de-\nmand, with the orders actually executed on the floor of the\nStock Exchange, would at times stimulate an advance,\ncheck a decline or exert an otherwise important influence.\nIt will therefore be perceived that the bucket shop specu-\nlator is a force arrayed against himself; that he enters the\ngame with many handicaps and penalizes himself by re-\nducing his venture to a wholly negative value as a price\nmaker.\n\nIt has been argued that precisely the same conditions\nprevail with orders executed on the Consolidated Exchange,\nbut this is an erroneous view, for in all such transactions\nthe actual delivery of stock balances is contemplated and\nmade. Where there remains at the expiration of any day\nor week a balance to be received or delivered in stocks,\nand the stocks are not available on the Consolidated Ex-\nchange, then its brokers resort to the primary market —\nthe Stock Exchange — and purchase any stocks that may be\n\nrequired to balance their accounts, or sell if the circum-\nstances call for sales.\n\nThe writer has heard occasionally of individuals who\nhave made winnings in bucket shops. He has never heard\nof any man who became rich as a bucket shop speculator\nor even had the colnmon sense to take down substantial\nwinnings and retire from the contest. While conceding\nthat there are times when the purchase or sale of stocks,\neven in a bucket shop, results in profit to the speculator,\nan examination of bucket shop accounts shows conclusively\nthat in the long run the bucket shop speculator is certain\nto become bankrupt; while they are also suggestive of the\nbelief that the average bucket shop speculator fails to un-\nderstand the first principles of the game."
+    },
+    {
+      "title": "Why Bucket Shops Flourish: The American Speculative Temperament",
+      "concept": "Crowd Psychology of Financial Speculation",
+      "category": "psychology",
+      "tags": [
+        "speculative-mania",
+        "crowd-behavior",
+        "prosperity",
+        "greed",
+        "accessibility",
+        "historical",
+        "neutral"
+      ],
+      "synopsis": "A contemporary writer argues bucket shops thrive not just because of gullible victims, but because Americans as a people have a deep-seated love of financial venture, which surfaces especially during prosperous periods and finds its natural outlet in railway and industrial stocks; bucket shops succeed further because they are cheaper and more accessible to small, unsophisticated speculators than a regular Stock Exchange house.",
+      "signals": [
+        "period of general economic prosperity coinciding with a surge in retail speculation",
+        "low-cost, low-margin, small-lot entry points attracting first-time speculators",
+        "comparisons to historical speculative manias (South Sea Bubble, John Law scheme, tulip mania)",
+        "difficulty of accessing regular Exchange houses (high commissions, minimum lot sizes, need for market reports) pushing small speculators toward bucket shops"
+      ],
+      "psychology": "A national temperament combining love of venture and vivid imagination becomes activated during prosperous times; the bucket shop lowers the barrier to acting on that impulse compared to the costlier, more complex, and riskier (unlimited liability) route of a real brokerage.",
+      "keywords": {
+        "chart": [],
+        "news_sentiment": [
+          "retail speculation boom",
+          "bull market retail participation",
+          "historical speculative manias",
+          "South Sea Bubble",
+          "tulip mania",
+          "prosperity driven speculation"
+        ]
+      },
+      "content": "A contemporary writer says: \"The large number of\ngambling places in the country known as bucket shops,\nwith their frequent failures and resultant disclosure of\ntheir unscrupulous methods, yet with a train of victims\nwhich seemingly is larger after each new exposure, is caus-\ning a great deal of moralizing these days, provoking trou-\nbled inquiry whether the American people are more fool-\nish and ignorant than they are usually thought to be, and\nwhether this folly and ignorance is growing.\n\n\"There is no doubt that among the customers of these\nbucket shops there are many of the gullible sort who spend\ntheir lives and what little cash resources they possess in\nattempting to extract wealth from one visionary project\nafter another. But the fundamental reason why bucket\nshops flourish is that the American people as a people are\nirresistibly fond of financial speculation. While our coun-\n\ntrymen can in no wise be called a nation of gamblers^ and\nwhile great speculative manias, such as the South Sea bub-\nble, the John Law scheme, or the tulip craze have never\npossessed the whole country, as each in turn swept over\nparts of Europe in the last two centuries, there exists\na strong element in our national character wherein the\nlove of venture and the dominance of a lively imagination\nhold full sway. This tendency, of course, is most notice-\nable in a period of great prosperity like that which so hap-\npily exists at present; and the most natural direction of\nthis manifestation is in the shares of the great railway and\nindustrial corporations through which the country's pros-\nperity chiefly pulsates.\n\n\"The bucket shop offers the readiest road of speculation.\nThe man in a country village who would hesitate to put\n$10 upon a roulette wheel would willingly buy ten shares\nof a railway stock in the office of one of the numerous\n'investment companies' or bucket shops of similar high\nnames which are located in his town. Stock speculation\nthrough the regular channels of a Stock Exchange house\nis costly and complicated. The commissions and interest\ncharges are large and most of these houses do not care to\naccept small amounts or to deal in less than one hundred\nshares of stock, save for very well-known customers. It\nis carried on with difficulty by a speculator living in a\nsmall town where he does not have frequent access to mar-\nket reports. And the customer of a Stock Exchange house\nmay, if the market goes heavily against him, lose not only\nthe margin of his investment, but find himself heavily in\ndebt to his broker besides."
+    },
+    {
+      "title": "Bucket Shop Mechanics: Pure Betting and 'Coppering' the Lambs",
+      "concept": "Bucket Shop as a Betting Book",
+      "category": "risk",
+      "tags": [
+        "betting",
+        "margin",
+        "coppering",
+        "lambs",
+        "distribution",
+        "bearish-on-customer",
+        "counterparty-risk"
+      ],
+      "synopsis": "Bucket shops function as bookmakers, not brokers: no real orders are placed, customers are simply betting on published ticker prices with small margins and no interest charge, and the house profits systematically by 'coppering' (taking the opposite side of) customer bets, since most small speculators ('lambs') buy rather than sell and most guesses are wrong — profits for the house are largest, and most dangerous for dishonest operators to keep honest, during bull markets.",
+      "signals": [
+        "no actual stock delivery or exchange execution behind the 'trade'",
+        "small lot sizes and small margins accepted, no interest charged on notional leverage",
+        "account closed automatically the instant margin is exhausted",
+        "house caps how far an accumulated customer profit is allowed to run",
+        "experienced 'ghosts' of Wall Street who suspect the shop is under strain and cash out before a failure",
+        "concentration of customer buying (versus selling) making bull markets the era of greatest house risk and greatest incentive for a dishonest operator to abscond"
+      ],
+      "psychology": "Because most speculators are 'lambs' who instinctively buy rather than sell, and most untrained guesses about market direction are wrong, the house can profit as a simple counterparty by 'coppering' the crowd's bets; sophisticated repeat gamblers ('ghosts') recognize the counterparty risk and exit before a suspected failure, while naive customers do not.",
+      "keywords": {
+        "chart": [],
+        "news_sentiment": [
+          "bucket shop bookmaking",
+          "counterparty risk unregulated broker",
+          "retail buy-side bias",
+          "broker default bull market",
+          "contrarian sentiment indicator"
+        ]
+      },
+      "content": "\"Bucket shops do business on a very different principle.\nThey neither buy nor sell the stocks upon orders given to\nthem by their customers, and in very many instances\nthey make no pretence of assuming to do this, nor do their\ncustomers have any idea that their \"orders\" to buy and sell\nare obeyed. Both parties to the operation look upon it in\nits true light of a simple bet made that a stock quoted upon\nthe New York Exchange will go up or down within certain\nlimits. The commission charged by the bucket shop keeper\nis much less than that of a Stock Exchange firm. The\nbucket shop man is willing to deal in very small lots of\nstock, accepting very small margins. He charges his cus-\ntomer no interest for the money which, if the business\nwas done in the usual way, would have to be borrowed to\npay for the stocks actually purchased. Moreover, the\nbucket shop keeper allows his customer to begin or close\nhis trade at a definitive quotation as it appears upon the\nticker of the Stock Exchange operations, and he closes\nthe customer's account instantly upon the exhaustion of\nthe margin, so that the customer is assured that no fur-\nther claim is to be made upon him in case the market\nstill continues to go against him. The bucket shop keeper\nhowever, for his part, often declines to allow an accumtt-\nlated profil: in certain stocks to run beyond a certain figure,\nand he generally is willing to deal in but small lots of\nstock. His whole system of doing business is one which\npresents very great inducements to the small speculator,\nand if these inducements could be offered by any respon-\nsible house having a membership in the Stock Exchange,\nthat house would very soon have a monopoly of speculative\n\noperations conducted by the outside public in Wall Street.\n\"Where, then, does the bucket shop keeper make his\nmoney? In this simply, that, as his operations are, in\nreality, those of a series of bets with his customers, the\nbets, so far as the customers are concerned, taking the form\nof guesses as to which way the stock market will go, ex-\nperience has demonstrated that such guesses of the general\nrun of people are in the main incorrect and that there is a\nsteady, average profit to be had in miscellaneously accept-\ning, or as the slang of Wall Street has it, 'coppering'\nthem. As most of the outsiders are 'lambs,' as they are\ncalled in Wall Street, they buy stocks, rather than sell\nthem, so that the customers of bucket shops find their\ngreatest profit and the keeper of the concern his greatest\nloss, in periods of prosperity and advancing markets such\nas we have just seen. Then if the bucket shop man is a\ndishonest individual, as he usually is, he finds it convenient\nto fail at the proper time, sweeping into his own pockets\nall the margins and paper profits of his patrons. Many\nof these patrons, indeed, are very far from being inno-\ncent and unsuspecting lambs. They have no illusions on\nthe score of the game they are playing, and they know\nthat the bucket shop keeper is probably a pretty 'crooked'\nperson. They are apt to belong to that unhappy class of\nindividuals known as the 'ghosts' of Wall Street, that is,\nmen who once did business there on a large scale, but\nhave lost the money they won and are forced to gamble, if\nthey gamble at all in a very humble way. The question,\non which these men concentrate most of their attention is\nthe possibility of the bucket shop failing, and after a pro-\n\nlonged 'bulF market when they know that the proprietor\nof the concern is probably losing heavily, they take their\nprofits in cash, if they have any, and beware the shop as a\nvery dangerous locality.\n\n\"It is very clear, therefore, that the business of trying to\nspeculate by means of bucket shops is an extremely hazard-\nous thing. If man feels he must speculate, he ought\nto become a customer of a house having membership in the\nStock or Consolidated Exchanges. And it is still as true\nas it ever was that the best way to make money is not to\nspeculate at all.\""
+    }
+  ]
+}

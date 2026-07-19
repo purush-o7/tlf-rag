@@ -1,0 +1,190 @@
+{
+  "book": "mackay-1841-extraordinary-popular-delusions",
+  "chapter": "05_money-mania-the-mississippi-scheme",
+  "passage": 10,
+  "units": [
+    {
+      "title": "Contrarian Warnings Ignored During a Bull Mania",
+      "concept": "Crowd Psychology in Speculative Manias",
+      "category": "psychology",
+      "tags": [
+        "bullish",
+        "mania",
+        "greed",
+        "contrarian",
+        "denial",
+        "equities",
+        "long-term"
+      ],
+      "synopsis": "As South Sea stock rocketed from 130 to 300 during parliamentary debate, the lone dissenting voice (Walpole) warning of an artificial, unsustainable rise was mocked and shunned rather than heeded, illustrating how mania-stage crowds silence skeptics.",
+      "signals": [
+        "Rapid, accelerating price rise disconnected from any change in underlying business",
+        "Public/legislative debate or media coverage doing little to slow buying",
+        "A prominent skeptic's warnings publicly dismissed or ridiculed",
+        "Previously respected voices losing audience specifically when they turn bearish"
+      ],
+      "psychology": "Crowd infatuation with 'imaginary wealth' makes the group hostile to disconfirming evidence; the dissenter is recast as a false prophet (Cassandra complex) and ignored until the losses are realized.",
+      "keywords": {
+        "chart": [
+          "parabolic price rise",
+          "vertical rally",
+          "blow-off top setup",
+          "no-pullback uptrend"
+        ],
+        "news_sentiment": [
+          "stock mania",
+          "bubble warning ignored",
+          "contrarian analyst dismissed",
+          "speculative frenzy",
+          "stock-jobbing"
+        ]
+      },
+      "content": "Exchange Alley was in a fever of excitement. The company's stock, which had been at a hundred and thirty the previous day, gradually rose to three hundred, and continued to rise with the most astonishing rapidity during the whole time that the bill in its several stages was under discussion. Mr. Walpole was almost the only statesman in the House who spoke out boldly against it. He warned them, in eloquent and solemn language, of the evils that would ensue. It countenanced, he said, \"the dangerous practice of stock-jobbing, and would divert the genius of the nation from trade and industry. It would hold out a dangerous lure to decoy the unwary to their ruin, by making them part with the earnings of their labour for a prospect of imaginary wealth. The great principle of the project was an evil of first-rate magnitude; it was to raise artificially the value of the stock, by exciting and keeping up a general infatuation, and by promising dividends out of funds which could never be adequate to the purpose.\" In a prophetic spirit he added, that if the plan succeeded, the directors would become masters of the government, form a new and absolute aristocracy in the kingdom, and control the resolutions of the legislature. If it failed, which he was convinced it would, the result would bring general discontent and ruin upon the country. Such would be the delusion, that when the evil day came, as come it would, the people would start up, as from a dream, and ask themselves if these things could have been true. All his eloquence was in vain. He was looked upon as a false prophet, or compared to the hoarse raven, croaking omens of evil. His friends, however, compared him to Cassandra, predicting evils which would only be believed when they came home to men's hearths, and stared them in the face at their own boards. Although, in former times, the house had listened with the utmost attention to every word that fell from his lips, the benches became deserted when it was known that he would speak on the South-Sea question.\n\n[Illustration: SIR ROBERT WALPOLE]\n\nThe bill was two months in its progress through the House of Commons. During this time every exertion was made by the directors and their friends, and more especially by the chairman, the noted Sir John Blunt, to raise the price of the stock. The most extravagant rumours were in circulation. Treaties between England and Spain were spoken of, whereby the latter was to grant a free trade to all her colonies; and the rich produce of the mines of Potosi-la-Paz was to be brought to England until silver should become almost as plentiful as iron. For cotton and woollen goods, with which we could supply them in abundance, the dwellers in Mexico were to empty their golden mines. The company of merchants trading to the South Seas would be the richest the world ever saw, and every hundred pounds invested in it would produce hundreds per annum to the stockholder. At last the stock was raised by these means to near four hundred; but, after fluctuating a good deal, settled at three hundred and thirty, at which price it remained when the bill passed the Commons by a majority of 172 against 55."
+    },
+    {
+      "title": "Legislative Rubber-Stamp Amid Speculative Frenzy",
+      "concept": "Institutional Capture by Speculative Sentiment",
+      "category": "psychology",
+      "tags": [
+        "bullish",
+        "mania",
+        "greed",
+        "institutional",
+        "denial",
+        "equities",
+        "long-term"
+      ],
+      "synopsis": "The House of Lords passed the South Sea bill in days despite eloquent warnings, showing how even supposedly sober institutional actors get swept into a speculative frenzy and rubber-stamp risk.",
+      "signals": [
+        "Regulatory or governing bodies fast-tracking approval of a speculative scheme",
+        "Multiple credible objections raised but voted down by a wide margin",
+        "Comparisons to historical cautionary tales (e.g., Trojan horse) dismissed as alarmist"
+      ],
+      "psychology": "A 'speculating frenzy' seizes even elites and lawmakers, not just retail crowds ('plebeians'), showing mania psychology cuts across social and institutional hierarchy.",
+      "keywords": {
+        "chart": [],
+        "news_sentiment": [
+          "regulatory approval speculative scheme",
+          "legislation fast-tracked",
+          "institutional herd behavior",
+          "bubble legislation"
+        ]
+      },
+      "content": "In the House of Lords the bill was hurried through all its stages with unexampled rapidity. On the 4th of April it was read a first time; on the 5th, it was read a second time; on the 6th, it was committed; and on the 7th, was read a third time and passed.\n\nSeveral peers spoke warmly against the scheme; but their warnings fell upon dull, cold ears. A speculating frenzy had seized them as well as the plebeians. Lord North and Grey said the bill was unjust in its nature, and might prove fatal in its consequences, being calculated to enrich the few and impoverish the many. The Duke of Wharton followed; but, as he only retailed at second-hand the arguments so eloquently stated by Walpole in the Lower House, he was not listened to with even the same attention that had been bestowed upon Lord North and Grey. Earl Cowper followed on the same side, and compared the bill to the famous horse of the siege of Troy. Like that, it was ushered in and received with great pomp and acclamations of joy, but bore within it treachery and destruction. The Earl of Sunderland endeavoured to answer all objections; and on the question being put, there appeared only seventeen peers against, and eighty-three in favour of the project. The very same day on which it passed the Lords, it received the royal assent, and became the law of the land."
+    },
+    {
+      "title": "All Ranks of Society Join the Speculative Crowd",
+      "concept": "Mass Participation Signals Mania Peak",
+      "category": "behavioral-bias",
+      "tags": [
+        "bullish",
+        "mania",
+        "greed",
+        "fomo",
+        "crowd-behavior",
+        "equities",
+        "long-term"
+      ],
+      "synopsis": "Once the bill passed, the entire nation—nobility and commoners alike—rushed into Exchange Alley to buy stock, a classic sign that speculative participation has broadened to the point of excess.",
+      "signals": [
+        "Streets/venues physically congested with new, non-professional buyers",
+        "Popular culture (ballads, jokes, nicknames) mocking the frenzy in real time",
+        "Wealthy/elite figures pawning assets or diverting capital solely to speculate",
+        "New, previously uninvolved demographics (e.g. 'greatest ladies') entering the market"
+      ],
+      "psychology": "Universal participation ('every fool aspired to be a knave') reflects FOMO and social proof overriding individual judgment; the popular nickname 'Bubbles' shows the crowd sensed the fragility even as it participated.",
+      "keywords": {
+        "chart": [
+          "volume surge",
+          "retail participation spike",
+          "blow-off volume"
+        ],
+        "news_sentiment": [
+          "retail investors piling in",
+          "everyone buying stocks",
+          "speculative mania",
+          "fomo buying",
+          "market frenzy"
+        ]
+      },
+      "content": "It seemed at that time as if the whole nation had turned stockjobbers. Exchange Alley was every day blocked up by crowds, and Cornhill was impassable for the number of carriages. Every body came to purchase stock. \"Every fool aspired to be a knave.\" In the words of a ballad published at the time, and sung about the streets,[16]\n\n\"Then stars and garters did appear\nAmong the meaner rabble;\nTo buy and sell, to see and hear\nThe Jews and Gentiles squabble.\n\nThe greatest ladies thither came,\nAnd plied in chariots daily,\nOr pawned their jewels for a sum\nTo venture in the Alley.\"\n\n[16] _A South-Sea Ballad; or, Merry Remarks upon Exchange-Alley Bubbles. To a new Tune called \"The Grand Elixir; or, the Philosopher's Stone discovered.\"_\n\nThe inordinate thirst of gain that had afflicted all ranks of society was not to be slaked even in the South Sea. Other schemes, of the most extravagant kind, were started. The share-lists were speedily filled up, and an enormous traffic carried on in shares, while, of course, every means were resorted to to raise them to an artificial value in the market.\n\n[Illustration: CORNHILL, 1720.]"
+    },
+    {
+      "title": "Sell-the-News Drop and Manufactured Rumor to Reignite the Rally",
+      "concept": "Insider-Driven Rumor Pump After a Sell-the-News Dip",
+      "category": "price-action",
+      "tags": [
+        "bullish",
+        "reversal",
+        "rumor",
+        "insider-manipulation",
+        "pullback",
+        "equities",
+        "short-term"
+      ],
+      "synopsis": "Contrary to expectation, the stock fell right after the bill received royal assent (a 'sell the news' move); directors then countered the dip by spreading an unconfirmed rumor (the Gibraltar/Peru exchange) which pushed the stock back up sharply.",
+      "signals": [
+        "Price declines immediately after a widely-anticipated positive catalyst is confirmed",
+        "Insiders/promoters organizing groups ('busy emissaries') to talk up the asset",
+        "A specific, dramatic, unverified rumor coinciding exactly with a price reversal",
+        "Directors acting to defend price because they have a vested stake in it staying elevated"
+      ],
+      "psychology": "Having 'tasted the profits,' insiders won't let the price find its natural level and instead manufacture narrative catalysts; the crowd's imagination ('visions of ingots danced before their eyes') does the rest, showing how narrative/rumor can override price discovery.",
+      "keywords": {
+        "chart": [
+          "sell the news",
+          "post-catalyst drop",
+          "v-shaped reversal",
+          "rumor-driven spike"
+        ],
+        "news_sentiment": [
+          "sell the news reaction",
+          "unconfirmed rumor stock rally",
+          "insider talking up stock",
+          "pump the price",
+          "buyout rumor spike"
+        ]
+      },
+      "content": "Contrary to all expectation, South-Sea stock fell when the bill received the royal assent. On the 7th of April the shares were quoted at three hundred and ten, and on the following day at two hundred and ninety. Already the directors had tasted the profits of their scheme, and it was not likely that they should quietly allow the stock to find its natural level without an effort to raise it. Immediately their busy emissaries were set to work. Every person interested in the success of the project endeavoured to draw a knot of listeners around him, to whom he expatiated on the treasures of the South American seas. Exchange Alley was crowded with attentive groups. One rumour alone, asserted with the utmost confidence, had an immediate effect upon the stock. It was said that Earl Stanhope had received overtures in France from the Spanish government to exchange Gibraltar and Port Mahon for some places on the coast of Peru, for the security and enlargement of the trade in the South Seas. Instead of one annual ship trading to those ports, and allowing the king of Spain twenty-five per cent out of the profits, the company might build and charter as many ships as they pleased, and pay no per centage whatever to any foreign potentate.\n\n\"Visions of ingots danced before their eyes,\"\n\nand stock rose rapidly."
+    },
+    {
+      "title": "Engineered Subscriptions, Dividend Promises, and the Copycat 'Bubble' Boom",
+      "concept": "Directors Pumping Price via Oversubscribed Offerings and Dividend Guarantees",
+      "category": "psychology",
+      "tags": [
+        "bullish",
+        "distribution",
+        "greed",
+        "dilution",
+        "copycat-schemes",
+        "equities",
+        "long-term"
+      ],
+      "synopsis": "Directors repeatedly opened oversubscribed stock offerings at ever-higher premiums and promised inflated dividends to keep the mania going, while the broader market spawned nearly a hundred imitative 'Bubble' companies that mostly collapsed within days or weeks, wiping out speculators as a class.",
+      "signals": [
+        "Company issuing new shares/subscriptions at large premiums that still get oversubscribed within hours",
+        "Management announcing above-market dividends specifically timed to sustain a rally",
+        "A wave of copycat/me-too companies launching in a hot sector with no real substance",
+        "Short-lived speculative vehicles disappearing within days or weeks of launch",
+        "Aggregate wealth transfer from many small losers to a few large insiders"
+      ],
+      "psychology": "Directors deliberately 'improve the infatuation of the monied men' through manufactured scarcity and yield promises; meanwhile broad society—from princes to jobbers—chases the same gain-seeking impulse into imitative schemes, described contemporaneously as promoted by 'crafty knaves' and chased by 'covetous fools,' ending as pure wealth transfer.",
+      "keywords": {
+        "chart": [
+          "secondary offering premium",
+          "oversubscribed issue",
+          "short-lived spike and collapse",
+          "sector-wide copycat rally"
+        ],
+        "news_sentiment": [
+          "stock subscription oversubscribed",
+          "dividend hike to boost stock",
+          "copycat ipo boom",
+          "bubble stocks collapse",
+          "speculative sector froth"
+        ]
+      },
+      "content": "On the 12th of April, five days after the bill had become law, the directors opened their books for a subscription of a million, at the rate of 300l. for every 100l. capital. Such was the concourse of persons of all ranks, that this first subscription was found to amount to above two millions of original stock. It was to be paid at five payments, of 60l. each for every 100l. In a few days the stock advanced to three hundred and forty, and the subscriptions were sold for double the price of the first payment. To raise the stock still higher, it was declared, in a general court of directors, on the 21st of April, that the midsummer dividend should be ten per cent, and that all subscriptions should be entitled to the same. These resolutions answering the end designed, the directors, to improve the infatuation of the monied men, opened their books for a second subscription of a million, at four hundred per cent. Such was the frantic eagerness of people of every class to speculate in these funds, that in the course of a few hours no less than a million and a half was subscribed at that rate.\n\nIn the mean time, innumerable joint-stock companies started up every where. They soon received the name of Bubbles, the most appropriate that imagination could devise. The populace are often most happy in the nicknames they employ. None could be more apt than that of Bubbles. Some of them lasted for a week or a fortnight, and were no more heard of, while others could not even live out that short span of existence. Every evening produced new schemes, and every morning new projects. The highest of the aristocracy were as eager in this hot pursuit of gain as the most plodding jobber in Cornhill. The Prince of Wales became governor of one company, and is said to have cleared 40,000l. by his speculations.[17] The Duke of Bridgewater started a scheme for the improvement of London and Westminster, and the Duke of Chandos another. There were nearly a hundred different projects, each more extravagant and deceptive than the other, To use the words of the _Political State_, they were \"set on foot and promoted by crafty knaves, then pursued by multitudes of covetous fools, and at last appeared to be, in effect, what their vulgar appellation denoted them to be--bubbles and mere cheats.\" It was computed that near one million and a half sterling was won and lost by these unwarrantable practices, to the impoverishment of many a fool, and the enriching of many a rogue.\n\n[17] Coxe's _Walpole_, Correspondence between Mr. Secretary Craggs and Earl Stanhope."
+    }
+  ]
+}

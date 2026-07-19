@@ -1,0 +1,147 @@
+{
+  "book": "lebon-1895-the-crowd",
+  "chapter": "06_chapter-ii",
+  "passage": 2,
+  "units": [
+    {
+      "title": "Reason Is Powerless Against Entrenched Sentiment",
+      "concept": "Belief Perseverance",
+      "category": "psychology",
+      "tags": [
+        "neutral",
+        "sentiment",
+        "conviction",
+        "long-term",
+        "crowd",
+        "denial"
+      ],
+      "synopsis": "Once a sentiment or belief takes hold of a crowd, logical argument cannot dislodge it — Le Bon cites centuries of religious superstition surviving unchallenged by the era's greatest minds as proof that entrenched conviction outlasts reason.",
+      "signals": [
+        "A widely-held market narrative persists despite repeated disconfirming evidence",
+        "Even sophisticated participants fail to publicly question a dominant consensus for long stretches",
+        "Challenges to the consensus view only emerge long after the underlying facts have shifted"
+      ],
+      "psychology": "Crowds anchor to sentiment/tradition rather than logic; even intelligent individuals conform to the prevailing belief rather than risk contradicting it, so consensus views can remain unchallenged far longer than the evidence would justify.",
+      "keywords": {
+        "chart": [
+          "prolonged consensus trend",
+          "unchallenged uptrend",
+          "denial phase",
+          "stubborn support level"
+        ],
+        "news_sentiment": [
+          "market consensus unchanged",
+          "conventional wisdom persists",
+          "contrarian view dismissed",
+          "sentiment entrenched"
+        ]
+      },
+      "content": "It is not even necessary to descend so low as primitive beings to\nobtain an insight into the utter powerlessness of reasoning when\nit has to fight against sentiment. Let us merely call to mind\nhow tenacious, for centuries long, have been religious\nsuperstitions in contradiction with the simplest logic. For\nnearly two thousand years the most luminous geniuses have bowed\nbefore their laws, and modern times have to be reached for their\nveracity to be merely contested. The Middle Ages and the\nRenaissance possessed many enlightened men, but not a single man\nwho attained by reasoning to an appreciation of the childish side\nof his superstitions, or who promulgated even a slight doubt as\nto the misdeeds of the devil or the necessity of burning\nsorcerers."
+    },
+    {
+      "title": "Illusions, Not Reason, Drive Collective Progress",
+      "concept": "Narrative-Driven Herding",
+      "category": "behavioral-bias",
+      "tags": [
+        "neutral",
+        "greed",
+        "conviction",
+        "long-term",
+        "crowd",
+        "momentum"
+      ],
+      "synopsis": "Crowds are propelled not by rational calculation but by shared illusions/narratives, which Le Bon argues supply the energy and conviction that cold reason alone could never generate — comparing this to an inborn, almost deterministic collective impulse.",
+      "signals": [
+        "A compelling story or narrative (not fundamentals) is cited as the reason for sustained participation in a move",
+        "Participants act with conviction disproportionate to the underlying rational case",
+        "The behavior of a group appears to follow a predictable 'destiny' pattern once a narrative takes hold"
+      ],
+      "psychology": "Illusions and unconscious, race/culture-level impulses supply the ardour that pure reason cannot; crowds obey these forces almost as mechanically as natural processes obey physical law, which is why narrative-driven rallies can be more powerful and durable than fundamentals-driven ones.",
+      "keywords": {
+        "chart": [
+          "narrative-driven rally",
+          "momentum without fundamentals",
+          "speculative mania",
+          "self-sustaining trend"
+        ],
+        "news_sentiment": [
+          "market narrative",
+          "story stock",
+          "hype-driven buying",
+          "irrational exuberance",
+          "collective conviction"
+        ]
+      },
+      "content": "Should it be regretted that crowds are never guided by reason?\nWe would not venture to affirm it. Without a doubt human reason\nwould not have availed to spur humanity along the path of\ncivilisation with the ardour and hardihood its illusions have\ndone. These illusions, the offspring of those unconscious forces\nby which we are led, were doubtless necessary. Every race\ncarries in its mental constitution the laws of its destiny, and\nit is, perhaps, these laws that it obeys with a resistless\nimpulse, even in the case of those of its impulses which\napparently are the most unreasoned. It seems at times as if\nnations were submitted to secret forces analogous to those which\ncompel the acorn to transform itself into an oak or a comet to\nfollow its orbit."
+    },
+    {
+      "title": "Major Turning Points Look 'Improbable' in Isolation",
+      "concept": null,
+      "category": "psychology",
+      "tags": [
+        "neutral",
+        "unpredictability",
+        "long-term",
+        "crowd",
+        "regime-change"
+      ],
+      "synopsis": "Le Bon argues that history's biggest shifts (a carpenter becoming a two-thousand-year god, desert tribes conquering an empire, an obscure officer seizing power over Europe) look wildly improbable when judged from isolated facts, but make sense only when viewed as the outcome of a broader, unconscious collective evolution.",
+      "signals": [
+        "A dominant new regime, leader, or trend emerges from what looked like an improbable, low-probability starting point",
+        "Analysts fixate on discrete data points and miss the slower unconscious/collective evolution that actually explains the move",
+        "Retrospective narratives make an outcome look inevitable only after the fact"
+      ],
+      "psychology": "Judging outcomes from isolated, discrete facts makes major regime changes look like a chain of improbable accidents; the real driver is a slow, unconscious collective evolution invisible until it culminates.",
+      "keywords": {
+        "chart": [
+          "regime change",
+          "black swan breakout",
+          "improbable trend reversal",
+          "unprecedented move"
+        ],
+        "news_sentiment": [
+          "nobody saw it coming",
+          "improbable rise",
+          "unexpected regime shift",
+          "hindsight narrative"
+        ]
+      },
+      "content": "What little insight we can get into these forces must be sought\nfor in the general course of the evolution of a people, and not\nin the isolated facts from which this evolution appears at times\nto proceed. Were these facts alone to be taken into\nconsideration, history would seem to be the result of a series of\nimprobable chances. It was improbable that a Galilean carpenter\nshould become for two thousand years an all-powerful God in whose\nname the most important civilisations were founded; improbable,\ntoo, that a few bands of Arabs, emerging from their deserts,\nshould conquer the greater part of the old Graco-Roman world, and\nestablish an empire greater than that of Alexander; improbable,\nagain, that in Europe, at an advanced period of its development,\nand when authority throughout it had been systematically\nhierarchised, an obscure lieutenant of artillery should have\nsucceeded in reigning over a multitude of peoples and kings."
+    },
+    {
+      "title": "Sentiment, Not Reason, Is the Mainspring of Collective Action",
+      "concept": null,
+      "category": "psychology",
+      "tags": [
+        "neutral",
+        "conviction",
+        "greed",
+        "fear",
+        "long-term",
+        "crowd"
+      ],
+      "synopsis": "Le Bon concludes that reason should be left to philosophers, since civilisation's driving sentiments — honour, self-sacrifice, faith, patriotism, love of glory — are created not by reason but in spite of it.",
+      "signals": [
+        "Collective commitment to a cause or trend persists even when it works against the participants' rational self-interest",
+        "Appeals to identity, pride, or loyalty move a crowd more effectively than appeals to logic or data"
+      ],
+      "psychology": "The sentiments that actually mobilize collective action (honour, self-sacrifice, faith, patriotism, love of glory) are generated in spite of reason, not because of it — implying crowd/market behavior should be read through sentiment, not rational models.",
+      "keywords": {
+        "chart": [
+          "sentiment-driven trend",
+          "conviction rally",
+          "loyalty-driven holding",
+          "emotion over fundamentals"
+        ],
+        "news_sentiment": [
+          "investor sentiment",
+          "market emotion",
+          "patriotic buying",
+          "faith in the trend",
+          "sentiment over logic"
+        ]
+      },
+      "content": "Let us leave reason, then, to philosophers, and not insist too\nstrongly on its intervention in the governing of men. It is not\nby reason, but most often in spite of it, that are created those\nsentiments that are the mainsprings of all\ncivilisation--sentiments such as honour, self- sacrifice,\nreligious faith, patriotism, and the love of glory."
+    }
+  ]
+}

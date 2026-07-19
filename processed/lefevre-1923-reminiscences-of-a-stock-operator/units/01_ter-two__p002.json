@@ -1,0 +1,171 @@
+{
+  "book": "lefevre-1923-reminiscences-of-a-stock-operator",
+  "chapter": "01_ter-two",
+  "passage": 2,
+  "units": [
+    {
+      "title": "Using a Proxy Trader to Evade Bucket-Shop Bans",
+      "concept": "Proxy Trading (Beard)",
+      "category": "general",
+      "tags": [
+        "proxy-trading",
+        "anonymity",
+        "bucket-shop",
+        "reputation",
+        "stealth",
+        "circumvention"
+      ],
+      "synopsis": "Barred from trading directly because bucket shops recognized his skill and shut him out, Livingston used an unknown accomplice, McDevitt, to place small trades to build trust and then 'plunge' on signal, letting him keep profiting without being detected.",
+      "signals": [
+        "a trader's reputation/skill precedes them and gets them refused service",
+        "an unknown intermediary is seeded with small trades to establish credibility first",
+        "the real signal is given only when a strong opportunity appears, at which point the proxy trades in size"
+      ],
+      "psychology": "The house fears skilled traders draining its book and bars them on sight; routing orders through a low-profile proxy exploits the house's inability to see past the visible name on the ticket.",
+      "keywords": {
+        "chart": [
+          "proxy account trading",
+          "copy trading pattern"
+        ],
+        "news_sentiment": [
+          "broker bans trader",
+          "bucket shop fraud",
+          "proxy account trading scheme"
+        ]
+      },
+      "content": "\"Yes,\" I said; \"that's why I came.\"\n\n\"Well, don't come any more. Keep away!\" he snarled at me. The private policeman in gray came over, casual-like. St. Louis shook his fist at the manager and yelled: \"You ought to've known better, you poor boob, than to let this guy get into you. He's Livingston. You had your orders.\"\n\n\"Listen, you,\" I said to the St. Louis man. \"This isn't St. Louis. You can't pull off any trick here, like your boss did with Belfast Boy.\"\n\n\"You keep away from this office! You can't trade here!\" he yells.\n\n\"If I can't trade here nobody else is going to,\" I told him. \"You can't get away with that sort of stuff here.\"\n\nWell, St. Louis changed his tune at once.\n\n\"Look here, old boy,\" he said, all fussed up, \"do us a favor. Be reasonable! You know we can't stand this every day. The old man's going to hit the ceiling when he hears who it was. Have a heart, Livingston!\"\n\n\"I'll go easy,\" I promised.\n\n\"Listen to reason, won't you? For the love of Pete, keep away! Give us a chance to get a good start. We're new here. Will you?\"\n\n\"I don't want any of this high-and-mighty business the next time I come,\" I said, and left him talking to the manager at the rate of a million a minute. I'd got some money out of them for the way they treated me in St. Louis. There wasn't any sense in my getting hot or trying to close them up. I went back to Fullerton's office and told McDevitt what had happened. Then I told him that if it was agreeable to him I'd like to have him go to Teller's place and begin trading in twenty or thirty share lots, to get them used to him. Then, the moment I saw a good chance to clean up big. I'd telephone him and he could plunge.\n\nI gave McDevitt a thousand dollars and he went to Hoboken and did as I told him. He got to be one of the regulars. Then one day when I thought I saw a break impending I slipped Mac the word and he sold all they'd let him. I cleared twenty-eight hundred dollars that day, after giving Mac his rake-off and paying expenses, and I suspect Mac put down a little bet of his own besides."
+    },
+    {
+      "title": "Trendless-Pullback Bull Market Bankrupts Bucket Shops",
+      "concept": null,
+      "category": "trend-framework",
+      "tags": [
+        "bullish",
+        "trend",
+        "no-pullback",
+        "pyramiding",
+        "margin",
+        "bucket-shop-collapse"
+      ],
+      "synopsis": "A powerful bull market with reactions too small to trigger even one-point margin closeouts meant customers kept winning and pyramiding, while the bucket shops that depended on stopping out losers went broke across the country.",
+      "signals": [
+        "a sustained uptrend with unusually shallow or absent reactions/pullbacks",
+        "widespread aggressive pyramiding by traders riding the trend",
+        "a margin-dependent counterparty losing its structural edge when one-sided winning flow persists"
+      ],
+      "psychology": "Complacent, one-directional bullish herd behavior (everyone pyramiding wins) coincides with the 'house' losing its edge once volatility and reactions dry up, showing how a business model built on stopping out losers depends on regular pullbacks existing.",
+      "keywords": {
+        "chart": [
+          "low-volatility uptrend",
+          "no-pullback rally",
+          "pyramiding positions"
+        ],
+        "news_sentiment": [
+          "bucket shop closures",
+          "broker insolvency during bull market",
+          "1900s stock market boom"
+        ]
+      },
+      "content": "Less than a month after that. Teller closed his Hoboken branch. The police got busy. And, anyhow, it didn't pay, though I only traded twice. We ran into a crazy bull market when stocks didn't react enough to wipe out even the one-point margins, and, of course, all the customers were bulls and winning and pyramiding. No end of bucket shops busted all over the country."
+    },
+    {
+      "title": "Automatic Margin Closeout as an Enforced Stop-Loss",
+      "concept": "Stop-Loss Order",
+      "category": "risk",
+      "tags": [
+        "risk-management",
+        "stop-loss",
+        "margin",
+        "discipline",
+        "bucket-shop",
+        "capped-loss"
+      ],
+      "synopsis": "The bucket shop's automatic liquidation of a position once margin was exhausted functioned as an unbreakable stop-loss, guaranteeing the trader could never lose more than the margin put up, with no execution risk.",
+      "signals": [
+        "a fixed margin deposit defining maximum possible loss",
+        "forced, automatic liquidation once losses consume the margin",
+        "no discretion left to the trader to override or delay the exit"
+      ],
+      "psychology": "Removing the trader's discretion at the point of loss protects against the natural tendency to hold and hope; an externally enforced exit imposes the discipline many traders cannot enforce on themselves.",
+      "keywords": {
+        "chart": [
+          "stop-loss level",
+          "margin call liquidation"
+        ],
+        "news_sentiment": [
+          "stop-loss discipline",
+          "margin call",
+          "forced liquidation risk management"
+        ]
+      },
+      "content": "Their game has changed. Trading in the old-fashioned bucket shop had some decided advantages over speculating in a reputable broker's office. For one thing the automatic closing out of your trade when the margin reached the exhaustion point was the best kind of stop-loss order. You couldn't get stung for more than you had put up and there was no danger of rotten execution of orders, and so on."
+    },
+    {
+      "title": "House Caps Profit on Volatile Stocks to Limit Payout Asymmetry",
+      "concept": null,
+      "category": "risk",
+      "tags": [
+        "asymmetric-risk",
+        "payout-cap",
+        "volatility",
+        "bucket-shop",
+        "house-edge",
+        "sugar",
+        "tennessee-coal-and-iron"
+      ],
+      "synopsis": "In New York, bucket shops capped maximum profit at two points on volatile 'football' stocks like Sugar and Tennessee Coal and Iron regardless of how far the stock actually moved, so customers could never win more than a small multiple of what they risked.",
+      "signals": [
+        "a stock known for large, fast intraday moves",
+        "a house-imposed profit ceiling per ticket regardless of actual price movement",
+        "customer risking full stake for a capped, disproportionately small reward"
+      ],
+      "psychology": "The house recognizes that letting customers risk a dollar to make ten flips the edge against it, so it structurally curtails the payoff on volatile names to preserve its own advantage — an early example of a counterparty actively managing tail risk.",
+      "keywords": {
+        "chart": [
+          "high volatility stock",
+          "large intraday range",
+          "football stock"
+        ],
+        "news_sentiment": [
+          "bucket shop profit cap",
+          "broker payout limit",
+          "asymmetric risk reward trading"
+        ]
+      },
+      "content": "In New York the shops never were as liberal with their patrons as I've heard they were in the West. Here they used to limit the possible profit on certain stocks of the football order to two points. Sugar and Tennessee Coal and Iron were among these. No matter if they moved ten points in ten minutes you could only make two on one ticket. They figured that otherwise the customer was getting too big odds; he stood to lose one dollar and to make ten."
+    },
+    {
+      "title": "Bucket Shops Refuse Orders on a Sure-Thing Bet",
+      "concept": null,
+      "category": "risk",
+      "tags": [
+        "sure-thing",
+        "edge",
+        "election-arbitrage",
+        "refused-orders",
+        "bucket-shop",
+        "asymmetric-information"
+      ],
+      "synopsis": "Ahead of the 1900 election, with McKinley's win all but certain at 3-to-1 odds, buying stocks was a near-guaranteed profit — so every bucket shop simply refused all orders that day, and being shut out of this easy venue is what ultimately pushed the narrator to learn real speculation beyond trading for small point fluctuations.",
+      "signals": [
+        "a near-certain outcome creates a lopsided, low-risk profit opportunity",
+        "the counterparty refuses to take the other side once the odds are too favorable to the customer",
+        "being locked out of an easy-money venue forces the development of genuine skill"
+      ],
+      "psychology": "When an edge becomes obvious to everyone, the party bearing the risk declines the bet entirely rather than accept negative expectancy — sure things vanish once the counterparty recognizes them, and real growth only comes when the easy avenues close off.",
+      "keywords": {
+        "chart": [
+          "event-driven trade",
+          "election arbitrage setup"
+        ],
+        "news_sentiment": [
+          "election betting odds and stock market",
+          "sure thing trade",
+          "bucket shop refuses orders",
+          "political event stock speculation"
+        ]
+      },
+      "content": "And then there were times when all the shops, including the biggest, refused to take orders on certain stocks. In 1900, on the day before Election Day, when it was foregone conclusion that McKinley would win, not a shop in the land let its customers buy stocks. The election odds were 3 to 1 on McKinley. By buying stocks on Monday you stood to make from three to six points or more. A man could bet on Bryan and buy stocks and make sure money. The bucket shops refused orders all that day.\n\nIf it hadn't been for their refusing to take my business I never would have stopped trading with them. And then I never would have learned that there was much more to the game of stock speculation than to play for fluctuations of a few points."
+    }
+  ]
+}

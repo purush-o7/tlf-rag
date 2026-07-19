@@ -1,0 +1,182 @@
+{
+  "book": "mackay-1841-extraordinary-popular-delusions",
+  "chapter": "30_dr-dee-and-edward-kelly",
+  "passage": 2,
+  "units": [
+    {
+      "title": "Confidence Partnership Fractures Under Ego and Jealousy",
+      "concept": null,
+      "category": "psychology",
+      "tags": [
+        "distrust",
+        "jealousy",
+        "fraud",
+        "partnership",
+        "ego",
+        "greed",
+        "deception"
+      ],
+      "synopsis": "As the fraudulent scheme prospers, jealousy and rivalry between the two partners over status and credit sow internal discord, foreshadowing collapse from within rather than external exposure.",
+      "signals": [
+        "escalating quarrels between partners despite continued external 'success'",
+        "one partner threatening to walk away, destabilizing the other who has become dependent on him",
+        "disputes over who receives greater credit, honour, or authority for shared results"
+      ],
+      "psychology": "Success does not eliminate the tensions of an unequal partnership; envy over recognition and status corrodes cooperation between the very actors who built the enterprise together, seeding failure independent of any external shock.",
+      "keywords": {
+        "chart": [
+          "gap down after leadership dispute news",
+          "volatility spike around management conflict",
+          "insider selling clusters"
+        ],
+        "news_sentiment": [
+          "founder feud",
+          "boardroom conflict",
+          "executive infighting",
+          "key person risk",
+          "partnership dissolution rumors"
+        ]
+      },
+      "content": "But now, while fortune smiled upon them, while they revelled in the rewards of successful villany, retributive justice came upon them in a shape they had not anticipated. Jealousy and mistrust sprang up between the two confederates, and led to such violent and frequent quarrels, that Dee was in constant fear of exposure. Kelly imagined himself a much greater personage than Dee; measuring, most likely, by the standard of impudent roguery; and was displeased that on all occasions, and from all persons, Dee received the greater share of honour and consideration. He often threatened to leave Dee to shift for himself; and the latter, who had degenerated into the mere tool of his more daring associate, was distressed beyond measure at the prospect of his desertion. His mind was so deeply imbued with superstition, that he believed the rhapsodies of Kelly to be, in a great measure, derived from his intercourse with angels; and he knew not where, in the whole world, to look for a man of depth and wisdom enough to succeed him. As their quarrels every day became more and more frequent, Dee wrote letters to Queen Elizabeth to secure a favourable reception on his return to England, whither he intended to proceed if Kelly forsook him. He also sent her a round piece of silver, which he pretended he had made of a portion of brass cut out of a warming-pan. He afterwards sent her the warming-pan also, that she might convince herself that the piece of silver corresponded exactly with the hole which was cut into the brass. While thus preparing for the worst, his chief desire was to remain in Bohemia with Count Rosenberg, who treated him well, and reposed much confidence in him. Neither had Kelly any great objection to remain; but a new passion had taken possession of his breast, and he was laying deep schemes to gratify it."
+    },
+    {
+      "title": "Fabricating Authority to Manipulate a Believer",
+      "concept": "Authority Bias Exploitation",
+      "category": "behavioral-bias",
+      "tags": [
+        "manipulation",
+        "authority-bias",
+        "deception",
+        "credulity",
+        "fraud",
+        "exploitation"
+      ],
+      "synopsis": "Kelly invents messages from a fabricated authoritative source (the 'spirits') to manufacture consent for a self-serving demand, exploiting Dee's willingness to defer to perceived higher authority over his own judgment.",
+      "signals": [
+        "a trusted intermediary relays convenient 'signals' that happen to benefit the intermediary personally",
+        "claims attributed to an unverifiable authority used to push a specific, self-serving action",
+        "the target's more benign interpretation is rejected in favor of a 'literal' reading that suits the manipulator",
+        "feigned reluctance or moral hesitation used to make a fabricated demand seem more credible"
+      ],
+      "psychology": "Deference to a claimed authority, whether mystical spirits, an anonymous insider tip, or a guru's call, short-circuits independent scrutiny; the believer rationalizes an increasingly self-serving demand because it arrives dressed in the language of higher, unquestionable authority.",
+      "keywords": {
+        "chart": [
+          "pump driven by unverified insider tip",
+          "price spike on rumor without confirmation"
+        ],
+        "news_sentiment": [
+          "unverified insider tip",
+          "guru call",
+          "anonymous source rumor",
+          "pump and dump signal"
+        ]
+      },
+      "content": "His own wife was ill-favoured and ill-natured; Dee's was comely and agreeable; and he longed to make an exchange of partners without exciting the jealousy or shocking the morality of Dee. This was a difficult matter; but to a man like Kelly, who was as deficient in rectitude and right feeling as he was full of impudence and ingenuity, the difficulty was not insurmountable. He had also deeply studied the character and the foibles of Dee; and he took his measures accordingly. The next time they consulted the spirits, Kelly pretended to be shocked at their language, and refused to tell Dee what they had said. Dee insisted, and was informed that they were henceforth to have their wives in common. Dee, a little startled, inquired whether the spirits might not mean that they were to live in common harmony and good-will? Kelly tried again, with apparent reluctance, and said the spirits insisted upon the literal interpretation. The poor fanatic Dee resigned himself to their will; but it suited Kelly's purpose to appear coy a little longer. He declared that the spirits must be spirits not of good, but of evil; and refused to consult them any more. He thereupon took his departure, saying that he would never return."
+    },
+    {
+      "title": "Disconfirming Evidence Explained Away to Preserve Belief",
+      "concept": "Motivated Reasoning",
+      "category": "behavioral-bias",
+      "tags": [
+        "motivated-reasoning",
+        "confirmation-bias",
+        "denial",
+        "wishful-thinking",
+        "credulity"
+      ],
+      "synopsis": "When a fresh, unbiased observer (Dee's young son) fails to replicate the promised phenomenon, Dee does not question the underlying scheme; instead he despairs at losing the belief and eagerly re-embraces the deceiver the moment he reappears with a dramatic excuse.",
+      "signals": [
+        "a 'fresh pair of eyes' fails to confirm a previously claimed signal, yet the original belief survives unchanged",
+        "a person substitutes a weaker replacement just to keep a system running, revealing it depended on one specific individual's performance",
+        "a dramatic reappearance or excuse accepted uncritically because it lets the believer resume a comforting narrative",
+        "the believer records the episode as 'miraculous' rather than questioning why only the original operator could produce results"
+      ],
+      "psychology": "Once identity or comfort is bound up in a belief, contrary evidence produced by an impartial party is dismissed or reframed, and the emotional relief of the belief's return outweighs the demonstrated absence of any real underlying signal.",
+      "keywords": {
+        "chart": [
+          "failed signal replication ignored",
+          "analyst backtest fails but thesis unchanged"
+        ],
+        "news_sentiment": [
+          "thesis creep",
+          "cherry-picked confirmation",
+          "ignoring disconfirming data",
+          "narrative over evidence"
+        ]
+      },
+      "content": "Dee, thus left to himself, was in sore trouble and distress of mind. He knew not on whom to fix as the successor to Kelly for consulting the spirits; but at last chose his son Arthur, a boy of eight years of age. He consecrated him to this service with great ceremony, and impressed upon the child's mind the dignified and awful nature of the duties he was called upon to perform; but the poor boy had neither the imagination, the faith, nor the artifice of Kelly. He looked intently upon the crystal as he was told; but could see nothing and hear nothing. At last, when his eyes ached, he said he could see a vague indistinct shadow, but nothing more. Dee was in despair. The deception had been carried on so long, that he was never so happy as when he fancied he was holding converse with superior beings; and he cursed the day that had put estrangement between him and his dear friend Kelly. This was exactly what Kelly had foreseen; and, when he thought the doctor had grieved sufficiently for his absence, he returned unexpectedly, and entered the room where the little Arthur was in vain endeavouring to distinguish something in the crystal. Dee, in entering this circumstance in his journal, ascribes this sudden return to a \"miraculous fortune\" and a \"divine fate;\" and goes on to record that Kelly immediately saw the spirits which had remained invisible to little Arthur. One of these spirits reiterated the previous command, that they should have their wives in common. Kelly bowed his head and submitted; and Dee, in all humility, consented to the arrangement.\n\nThis was the extreme depth of the wretched man's degradation."
+    },
+    {
+      "title": "The Fraudster's Downfall — Escalating Consequences and a Failed Escape",
+      "concept": null,
+      "category": "risk",
+      "tags": [
+        "fraud",
+        "downfall",
+        "imprisonment",
+        "escape-attempt",
+        "consequence",
+        "bearish",
+        "capitulation"
+      ],
+      "synopsis": "After the partnership's final rupture, Kelly's pattern of deception repeats itself elsewhere until it catches up with him: repeated imprisonment and a fatal, desperate escape attempt mark the terminal collapse of a life built on fabrication.",
+      "signals": [
+        "an operator moves to a new venue to repeat the same scheme after being exposed elsewhere",
+        "escalating legal consequences (repeated arrests) as the deception's track record catches up",
+        "a high-risk, poorly-planned attempt to escape consequences that ends in catastrophic loss"
+      ],
+      "psychology": "Deception that succeeds once tends to be repeated rather than abandoned, but each repetition raises the odds of exposure; cornered operators often take a final, desperate, high-risk gamble to escape consequences, which frequently ends in total ruin rather than rescue.",
+      "keywords": {
+        "chart": [
+          "blow-off collapse after fraud exposed",
+          "halted stock after regulatory arrest",
+          "failed rescue attempt into further loss"
+        ],
+        "news_sentiment": [
+          "fraud arrest",
+          "fugitive executive",
+          "escape attempt",
+          "serial scheme repeated in new market",
+          "regulatory crackdown"
+        ]
+      },
+      "content": "In this manner they continued to live for three or four months, when, new quarrels breaking out, they separated once more. This time their separation was final. Kelly, taking the elixir which he had found in Glastonbury Abbey, proceeded to Prague, forgetful of the abrupt mode in which he had previously been expelled from that city. Almost immediately after his arrival, he was seized by order of the Emperor Rudolph, and thrown into prison. He was released after some months' confinement, and continued for five years to lead a vagabond life in Germany, telling fortunes at one place, and pretending to make gold at another. He was a second time thrown into prison, on a charge of heresy and sorcery; and he then resolved, if ever he obtained his liberty, to return to England. He soon discovered that there was no prospect of this, and that his imprisonment was likely to be for life. He twisted his bed-clothes into a rope, one stormy night in February 1595, and let himself down from the window of his dungeon, situated at the top of a very high tower. Being a corpulent man, the rope gave way, and he was precipitated to the ground. He broke two of his ribs and both his legs; and was otherwise so much injured, that he expired a few days afterwards."
+    },
+    {
+      "title": "Escalating Commitment to a Lost Cause Ends in Ruin",
+      "concept": "Sunk Cost Fallacy",
+      "category": "behavioral-bias",
+      "tags": [
+        "sunk-cost",
+        "escalation-of-commitment",
+        "wishful-thinking",
+        "ruin",
+        "bearish",
+        "capitulation"
+      ],
+      "synopsis": "Despite losing his original collaborator and failing with two further replacement 'successors,' Dee keeps pouring resources into the same unproven pursuit, and even after his house and library are destroyed he refuses to abandon the belief system, ending his life in poverty as a common fortune-teller.",
+      "signals": [
+        "repeated recruitment of replacement 'experts' after each one fails to reproduce the original result",
+        "continuing to sink time and money into a system after mounting evidence it does not work",
+        "a major external loss (destroyed assets, ruined reputation) fails to trigger abandonment of the core belief",
+        "gradual decline into poverty while still practicing a discredited version of the original method"
+      ],
+      "psychology": "Heavy prior investment of identity, time, and money in a belief creates escalating commitment; each failed replacement or setback is treated as a reason to try once more rather than evidence to quit, and the pursuit continues even as the person's circumstances visibly deteriorate toward ruin.",
+      "keywords": {
+        "chart": [
+          "holding a losing position through multiple failed rescue signals",
+          "averaging down repeatedly into a declining asset",
+          "capitulation sell after prolonged drawdown"
+        ],
+        "news_sentiment": [
+          "refusal to cut losses",
+          "doubling down after failure",
+          "chasing a discredited strategy",
+          "late-stage capitulation",
+          "investor ruin story"
+        ]
+      },
+      "content": "Dee, for a while, had more prosperous fortune. The warming-pan he had sent to Queen Elizabeth was not without effect. He was rewarded soon after Kelly had left him with an invitation to return to England. His pride, which had been sorely humbled, sprang up again to its pristine dimensions, and he set out from Bohemia with a train of attendants becoming an ambassador. How he procured the money does not appear, unless from the liberality of the rich Bohemian Rosenberg, or perhaps from his plunder. He travelled with three coaches for himself and family, and three wagons to carry his baggage. Each coach had four horses, and the whole train was protected by a guard of four and twenty soldiers. This statement may be doubted; but it is on the authority of Dee himself, who made it on oath before the commissioners appointed by Elizabeth to inquire into his circumstances. On his arrival in England he had an audience of the queen, who received him kindly as far as words went, and gave orders that he should not be molested in his pursuits of chemistry and philosophy. A man who boasted of the power to turn baser metals into gold, could not, thought Elizabeth, be in want of money; and she therefore gave him no more substantial marks of her approbation than her countenance and protection.\n\nThrown thus unexpectedly upon his own resources, Dee began in earnest the search for the philosopher's stone. He worked incessantly among his furnaces, retorts, and crucibles, and almost poisoned himself with deleterious fumes. He also consulted his miraculous crystal; but the spirits appeared not to him. He tried one Bartholomew to supply the place of the invaluable Kelly; but he being a man of some little probity, and of no imagination at all, the spirits would not hold any communication with him. Dee then tried another pretender to philosophy, of the name of Hickman, but had no better fortune. The crystal had lost its power since the departure of its great high priest. From this quarter, then, Dee could get no information on the stone or elixir of the alchymists, and all his efforts to discover them by other means were not only fruitless but expensive. He was soon reduced to great distress, and wrote piteous letters to the queen praying relief. He represented that, after he left England with Count Laski, the mob had pillaged his house at Mortlake, accusing him of being a necromancer and a wizard; and had broken all his furniture, burned his library, consisting of four thousand rare volumes, and destroyed all the philosophical instruments and curiosities in his museum. For this damage he claimed compensation; and furthermore stated, that, as he had come to England by the queen's command, she ought to pay the expenses of his journey. Elizabeth sent him small sums of money at various times; but Dee still continuing his complaints, a commission was appointed to inquire into his circumstances. He finally obtained a small appointment as Chancellor of St. Paul's cathedral, which he exchanged, in 1595, for the wardenship of the college at Manchester. He remained in this capacity till 1602 or 1603, when, his strength and intellect beginning to fail him, he was compelled to resign. He retired to his old dwelling at Mortlake, in a state not far removed from actual want, supporting himself as a common fortune-teller, and being often obliged to sell or pawn his books to procure a dinner. James I. was often applied to on his behalf, but he refused to do any thing for him. It may be said to the discredit of this king, that the only reward he would grant the indefatigable Stowe, in his days of old age and want, was the royal permission to beg; but no one will blame him for neglecting such a quack as John Dee. He died in 1608, in the eighty-first year of his age, and was buried at Mortlake."
+    }
+  ]
+}

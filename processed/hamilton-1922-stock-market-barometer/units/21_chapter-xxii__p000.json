@@ -1,0 +1,179 @@
+{
+  "book": "hamilton-1922-stock-market-barometer",
+  "chapter": "21_chapter-xxii",
+  "passage": 0,
+  "units": [
+    {
+      "title": "Speculation Is Not Inherently Gambling",
+      "concept": null,
+      "category": "psychology",
+      "tags": [
+        "neutral",
+        "discipline",
+        "major-trend",
+        "risk-management",
+        "greed",
+        "stocks",
+        "speculation-vs-gambling"
+      ],
+      "synopsis": "Hamilton distinguishes genuine speculation, grounded in study of the market's major movement, from mere gambling driven by tips and ignorance; understanding the barometer's major swing gives a speculator real protection and better-than-even odds.",
+      "signals": [
+        "amateur trades on an unverified tip about a stock without knowing anything else about it",
+        "trader has not determined whether the general market is in an upward or downward major swing",
+        "trader buys on margin in an untested new flotation with only an artificial, manipulated market",
+        "trader treats every stock as interchangeable rather than judging each on its own market standing"
+      ],
+      "psychology": "The amateur wants quick action and easy gains without study, which turns speculation into pure chance; grasping the market's major movement replaces blind chance-taking with informed, protected risk-taking, while margin trading in unproven Curb issues is merest gambling equivalent to a bet on a horse race.",
+      "keywords": {
+        "chart": [
+          "major trend",
+          "bull market major swing",
+          "bear market major swing",
+          "reaction in a bull market"
+        ],
+        "news_sentiment": [
+          "speculation versus gambling",
+          "stock market tips",
+          "Wall Street speculation ethics",
+          "curb stock promotion"
+        ]
+      },
+      "content": "SOME THOUGHTS FOR SPECULATORS\n\nMANY years ago one of the Southern states, which need not be otherwise identified, had a law which prohibited the playing of games of chance where any stake was involved. It need hardly be said that a law so foolish was \"more honored in the breach than the observance.\" The sheriff of one of the smaller towns, however, determined to enforce the law and captured a party of young men playing euchre in a barn. Courts were not overburdened with formalities in those days. It was not considered out of the way, or a departure from dignity, when counsel for the prisoners, while admitting that his \"unfortunate clients\" had been playing euchre, submitted that it was not a game of chance. As the court and the gentlemen of the jury habitually played the game themselves, the contention was received with incredulity. Nothing daunted, however, the counsel for the defense said: \"If your honor will allow me to demonstrate the game to the jury for a short time I am sure I can convince them that euchre is not a game of chance.\"\n\nNot a Game of Chance\n\nThis seemed eminently fair, and the jury and the lawyer were accordingly locked up together. In a short time various members of the jury sent out to borrow a little change from their friends. After an hour or so of \"demonstration,\" the jury returned to court with the unanimous verdict that euchre was not a game of chance.\n\nThese articles would not be complete if I did not say something about speculation and, incidentally, give some practical counsel to the speculator. Speculation necessarily involves a large element of chance. It is the speculator himself who too often makes it a sheer gamble. I do not know what the Southern lawyer in the story did to convince the jury of the certainties underlying the game of euchre. But certainly, if the amateur is to come into Wall Street and \"speculate\" with the stupidity he so frequently exhibits, the professionals there can show him that his kind of speculation is not a game of chance, and they will not have to cheat to do so.\n\nReal Protection in the Barometer\n\nIt cannot too often be said that Dow's theory of the stock market movement is not a \"system\" for beating the market — a get-rich-quick scheme which converts the Wall Street district into a sort of Tom Tiddler's ground, where any man with a few dollars for margin can pick up gold and silver. But if the intelligent speculator of to-day (who in many cases is the intelligent investor of to-morrow) cannot find means of protecting himself in the stock market by an earnest study of the stock market barometer, then these chapters have, in that respect, failed. He has already gained something tangible if he has correctly understood the major movement. If he comes into Wall Street on a mere tip from somebody he trusts about a stock of which he never heard before, without ascertaining whether the general market is in an upward or a downward major swing, he stands an excellent chance of losing all he brings in the way of margin, without a fair \"run for his money.\" But if he has learned what the market movement means and appreciates the opportunity given to him in the dulness after a typical reaction in a bull market, he stands more than an even chance of making a profit. That profit will depend on a number of considerations which, apparently, do not enter into the minds of many people who come to Wall Street only to lose money, spending the rest of their lives denouncing the Stock Exchange as a gambling hell.\n\nSpeculation and Gambling\n\nTo these people all stocks look alike. But they are not alike. So far as well-protected speculation is concerned, there is all the difference in the world between such a stock as United States Steel common, with a well-established market — a stock well distributed and widely held — and the latest motor or oil proposition floated on the Curb for the purpose of distribution."
+    },
+    {
+      "title": "Selecting a Stock — Prefer Established, Widely Held Issues",
+      "concept": null,
+      "category": "risk",
+      "tags": [
+        "risk-management",
+        "stock-selection",
+        "curb-stock",
+        "widely-held",
+        "margin",
+        "stocks",
+        "neutral"
+      ],
+      "synopsis": "The speculator should favor stocks with a well-established, widely distributed market over untested new flotations, buy untested Curb issues outright rather than on margin, and cap risk when trading closely-held stocks.",
+      "signals": [
+        "stock is a new flotation with no permanent, dependable market yet created",
+        "stock is still notoriously controlled by majority holdings of insiders who dictate corporate policy",
+        "stock is closely held with too much ownership concentrated in few hands even after listing (e.g., Stutz Motor case)",
+        "stock has an established Exchange listing with a dependable market at most times (e.g., United States Steel common)"
+      ],
+      "psychology": "Amateurs seeking quick action neglect to inform themselves about the market character of a stock before risking capital, drawn to new, untested issues without weighing that the market itself, not just the business, is unproven.",
+      "keywords": {
+        "chart": [
+          "stock listing history",
+          "float distribution",
+          "curb market issue",
+          "insider/majority ownership"
+        ],
+        "news_sentiment": [
+          "ipo speculation risk",
+          "curb stock distribution",
+          "concentrated ownership stock manipulation"
+        ]
+      },
+      "content": "It is a sound general rule that the outsider, when he buys a Curb stock, should do so outright. His purchase on margin is largely in the nature of a gamble. I am not laying down any law about the morality of gambling... But margin trading in a security of which the amateur trader knows nothing that he has not had at second hand, in a market which only exists artificially by the manipulation of people who want to sell the stock, is the merest gambling. The man who chooses to speculate in it should regard his venture as on the same level with a bet on a horse race. He should see that his loss is limited to such amount as he could afford to lose on a bet.\n\nSelecting a Stock\n\nLet us suppose, then, that the outsider has considered the character of the major movement and tendency of the stock market. His next business is to select his stock. Here again the amateur, who wants quick action for his money, will not take the trouble to inform himself properly upon the stock in which he purposes to risk his small capital.\n\nIt is a good standing rule that in a stock for which no permanent market has been created — a new flotation or one which is still notoriously, by majority holdings, in control of the people who dictate the policies of the corporation — the small speculator should not trade on margin at all. This is, of course, a counsel of perfection, but at least he should make it a rule to take only a small risk in such a venture and to buy only what he can in some way finance himself if necessary.\n\nBy the time a stock is listed in the Stock Exchange there is generally a dependable market for it at most times although here the danger of too much ownership in few hands, as in the case of Stutz Motor, still exists. Such stocks are good to let alone; and only where the nature of the speculator's own business gives him access to special information should he embark his money in stocks of such a character, and even then his margin should be of the most ample kind."
+    },
+    {
+      "title": "Sufficient Margin — Why Ten Percent Is Not Enough",
+      "concept": null,
+      "category": "risk",
+      "tags": [
+        "risk-management",
+        "margin",
+        "position-sizing",
+        "stop-loss",
+        "stocks",
+        "capital-preservation",
+        "neutral"
+      ],
+      "synopsis": "Citing Dow, Hamilton warns that a broker-recommended 10% margin is dangerously thin — a trader who buys 100 shares on 10% margin and stops out at a 2% loss forfeits nearly a quarter of his capital — and argues smaller lot sizes (e.g., ten-share lots) let a trader withstand a bigger paper loss and average into a profit.",
+      "signals": [
+        "broker recommends margin of roughly ten points (about 10%) as sufficient against fluctuations",
+        "trader stops loss at a small percentage (e.g., 2%) of stock price while margined at 10%",
+        "trader commits all capital to a full round lot (100 shares) rather than smaller lots (e.g., ten shares) relative to capital"
+      ],
+      "psychology": "Brokers, eager for business, understate the margin actually needed for safety, and traders fail to see how quickly commissions plus a modest stop-loss can wipe out a large fraction of thin margin capital.",
+      "keywords": {
+        "chart": [
+          "margin percentage",
+          "stop-loss level",
+          "lot size",
+          "capital at risk"
+        ],
+        "news_sentiment": [
+          "margin trading risk",
+          "broker margin requirements",
+          "over-leveraged speculation"
+        ]
+      },
+      "content": "On the Matter of Margin\n\nThis brings us to the question of margins. A complete misunderstanding of what constitutes a sufficient margin is responsible for many needless losses in Wall Street. Brokers are looking for business, and they tell the tyro that ten points margin is good enough if he can guarantee the firm that amount against fluctuations. This would mean $1000 on one hundred shares of stock at par. That margin is not enough, or nearly enough. Writing twenty-one years ago, Charles H. Dow pointed out that \"the man who buys a hundred shares on a 10 per cent margin, and stops his loss at 2 per cent, has lost (with commissions) nearly one-quarter of his capital.\" Obviously it does not take long to wipe him out. Dow was ultra-cautious, but he was not wide of the mark when he said that if such a man had begun with ten-share lots he would have been able to see a substantial loss and yet have averaged his purchases to yield him an ultimate profit, granting he was correct in his first surmise that the stock was selling much below its value. Certainly a trader with $1000, and no more, has no business to start with a hundred shares of stock unless it be something at a very low price. There was a time when Steel common could have been bought below $10 a share."
+    },
+    {
+      "title": "Buying in Installments vs. Buying at Once",
+      "concept": "Averaging Down",
+      "category": "behavioral-bias",
+      "tags": [
+        "behavioral-bias",
+        "averaging-down",
+        "position-sizing",
+        "risk-management",
+        "bearish",
+        "stocks",
+        "self-contradiction"
+      ],
+      "synopsis": "Hamilton criticizes the small trader's habit of building a planned position in installments on further declines, arguing it contradicts the trader's own original conviction, and contrasts it with informed operators like Jay Gould who accumulated during bear swings using real knowledge of value and their own capital, not margin.",
+      "signals": [
+        "trader plans to buy a target quantity in smaller lots, adding on each point of decline",
+        "trader expects a further decline in the very stock they are accumulating",
+        "trader has no special informational edge or exclusive business focus on the stock, unlike a large operator",
+        "large operator accumulates during a major bear swing using own financing rather than margin"
+      ],
+      "psychology": "Scaling into a position on weakness quietly contradicts the trader's own stated conviction that the stock is already undervalued; unlike Jay Gould, the small speculator lacks the informed judgment that would justify buying more into a decline, and is often just following a tip rather than reasoned analysis.",
+      "keywords": {
+        "chart": [
+          "scaling into a position",
+          "accumulation during decline",
+          "bear market buying"
+        ],
+        "news_sentiment": [
+          "averaging down strategy",
+          "insider accumulation",
+          "operator buying during bear market"
+        ]
+      },
+      "content": "Little Traders and Large\n\nAnother delusion of the small trader is that he should buy part of the quantity he contemplates, adding to his holdings on each point of decline until he completes the amount he thinks he can carry. But why not buy it all at the last price? If he proposes to buy one hundred shares in twenty-share lots, and expects that there will be a decline of five points in the market, he is really contradicting the assumption upon which he originally decided to trade. He has not considered all the facts of the case. If the stock can go down five points the purchase is not so good a one as he supposed. It is quite true that great operators, like Jay Gould, did buy stock in that way. But they were not trading on margin, except in the respect that they financed their stocks mostly through their own banks. And they were buying upon considerations which would seem hopelessly remote to the small speculator who wishes to test his judgment in Wall Street. Such a man as Jay Gould, moreover, could himself give value to the things he purchased. He might well start to buy into a company during the course of a major bear swing, knowing that he could not get all the stock he wanted in a bull market.\n\nThe small speculator cannot afford to take any such view, unless he purposes to devote such exclusive attention to stock trading as he would give to any other business. There are plenty of people who do that, and I have in previous discussions given instances of their success. But we are talking now of the man who speculates on his judgment while interested in some other business. There is no reason why a speculator of this class should not have more than an even-money chance in the market if he would only bring a little common sense to bear. But if he will listen to the first casual friend who tells him to \"buy a hundred shares of A. O. T. and ask no questions,\" and risks his only thousand dollars in doing so, he cannot complain if he loses. He is a gambler and not a speculator. He would have much more fun if he took his dollars to the races. He would have a healthy day in the open air and find the racehorse a much more amusing spectacle than the ticker."
+    },
+    {
+      "title": "Dow's Warning Against Get-Rich-Quick Expectations",
+      "concept": null,
+      "category": "behavioral-bias",
+      "tags": [
+        "behavioral-bias",
+        "greed",
+        "realistic-returns",
+        "discipline",
+        "psychology",
+        "stocks",
+        "long-term"
+      ],
+      "synopsis": "In a quoted 1901 editorial, Charles Dow argues traders should approach stock speculation with the same prudence they apply to any other business, aiming for reasonable annual returns rather than chasing unrealistic weekly gains.",
+      "signals": [
+        "trader expects large short-term (e.g., weekly) percentage gains rather than a modest annual return",
+        "trader applies less prudence and care to stock trading than to their own store, factory, or real estate business"
+      ],
+      "psychology": "The desire for outsized, quick profits leads traders to abandon the same careful, business-like discipline they apply everywhere else in life, mistakenly believing stock trading calls for different rules than any other business.",
+      "keywords": {
+        "chart": [],
+        "news_sentiment": [
+          "get rich quick mentality",
+          "Dow editorial prudent trading",
+          "realistic return expectations in speculation"
+        ]
+      },
+      "content": "A Quotation from Dow\n\nIn an editorial published in The Wall Street Journal on July 11, 1901, Charles H. Dow said:\n\n\"If people with either large or small capital would look upon trading in stocks as an attempt to get 12 per cent per annum on their money instead of 50 per cent weekly, they would come out a good deal better in the long run. Everybody knows this in its application to his private business, but the man who is prudent and careful in carrying on a store, a factory or a real estate business, seems to think that totally different methods should be employed in dealing in stocks. Nothing is further from the truth.\""
+    }
+  ]
+}

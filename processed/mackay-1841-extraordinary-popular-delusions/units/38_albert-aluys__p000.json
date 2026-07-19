@@ -1,0 +1,147 @@
+{
+  "book": "mackay-1841-extraordinary-popular-delusions",
+  "chapter": "38_albert-aluys",
+  "passage": 0,
+  "units": [
+    {
+      "title": "Inheriting the Fraud: Training and Flight from France",
+      "concept": "Confidence Scheme (Alchemical Fraud)",
+      "category": "behavioral-bias",
+      "tags": [
+        "fraud",
+        "credulity",
+        "mentorship",
+        "deception",
+        "con-artist",
+        "greed"
+      ],
+      "synopsis": "Aluys is groomed by his predecessor Delisle to master the persuasive jargon of alchemy, then flees prosecution in France to keep sponging off credulous wealthy patrons across the Continent.",
+      "signals": [
+        "Successor claims to have inherited a predecessor's 'secret' immediately after the predecessor's downfall",
+        "Heavy use of impressive-sounding technical jargon with no verifiable substance",
+        "Operator relocates as soon as legal scrutiny increases in one jurisdiction",
+        "Family or close associates collaborate to reinforce the deception"
+      ],
+      "psychology": "Deception is sustained by mastering persuasive jargon and staged demonstrations, exploiting the credulity of people who want to believe in an effortless path to wealth even after the original schemer has been discredited.",
+      "keywords": {
+        "chart": [
+          "pump and dump setup",
+          "scam stock chart pattern",
+          "unusual volume spike no news"
+        ],
+        "news_sentiment": [
+          "investment fraud",
+          "get-rich-quick scheme",
+          "credulous investors",
+          "unregistered advisor"
+        ]
+      },
+      "content": "This pretender to the philosopher's stone was the son, by a former husband, of the woman Aluys, with whom Delisle became acquainted at the commencement of his career, in the cabaret by the road-side, and whom he afterwards married. Delisle performed the part of a father towards him, and thought he could shew no stronger proof of his regard, than by giving him the necessary instructions to carry on the deception which had raised himself to such a pitch of greatness. The young Aluys was an apt scholar, and soon mastered all the jargon of the alchymists. He discoursed learnedly upon projections, cimentations, sublimations, the elixir of life, and the universal alkahest; and on the death of Delisle gave out that the secret of that great adept had been communicated to him, and to him only. His mother aided in the fraud, with the hope they might both fasten themselves, in the true alchymical fashion, upon some rich dupe, who would entertain them magnificently while the operation was in progress. The fate of Delisle was no inducement for them to stop in France. The Provençals, it is true, entertained as high an opinion as ever of his skill, and were well inclined to believe the tales of the young adept on whom his mantle had fallen; but the dungeons of the Bastille were yawning for their prey, and Aluys and his mother decamped with all convenient expedition. They travelled about the Continent for several years, sponging upon credulous rich men, and now and then performing successful transmutations by the aid of double-bottomed crucibles and the like."
+    },
+    {
+      "title": "The Proof-Then-Extract Pattern: Duke de Richelieu and the Bohemian Noblemen",
+      "concept": "Confidence Scheme (Proof-then-Promise Fraud)",
+      "category": "behavioral-bias",
+      "tags": [
+        "greed",
+        "credulity",
+        "proof-of-concept",
+        "advance-fee",
+        "status-bias",
+        "deception",
+        "wealth-promise"
+      ],
+      "synopsis": "Aluys wins the trust of an ambassador and later of Bohemian noblemen by performing small, convincing 'proofs' of transmutation, then leverages that credibility to extract ongoing money, lodging, and provisions by promising a vastly larger payoff that keeps getting deferred.",
+      "signals": [
+        "A small, seemingly verifiable 'win' (a transmuted nail, a sample of gold) is offered before any large payoff is delivered",
+        "The big promised result is perpetually postponed behind excuses (needing rare ingredients, more time, more leisure)",
+        "Perpetrator demands ongoing support (housing, cash, provisions) in exchange for a future fortune",
+        "High-status or otherwise capable individuals (an ambassador) are deceived despite their position",
+        "Operator relocates from patron to patron once a given mark stops providing material benefit"
+      ],
+      "psychology": "A tangible, verifiable-seeming 'proof' lends legitimacy and disarms skepticism; greed and hope for an outsized future reward then override scrutiny of the disproportionate ongoing support being extracted in the meantime. Status or intelligence offers no immunity to this bias.",
+      "keywords": {
+        "chart": [
+          "small breakout followed by stalled rally",
+          "proof-of-concept rally that fails to follow through",
+          "repeated capital raises without delivery"
+        ],
+        "news_sentiment": [
+          "Ponzi scheme",
+          "advance-fee fraud",
+          "guaranteed returns promise",
+          "insider secret investment",
+          "too good to be true"
+        ]
+      },
+      "content": "In the year 1726, Aluys, without his mother, who appears to have died in the interval, was at Vienna, where he introduced himself to the Duke de Richelieu, at that time ambassador from the court of France. He completely deceived this nobleman; he turned lead into gold (apparently) on several occasions, and even made the ambassador himself turn an iron nail into a silver one. The duke afterwards boasted to Lenglet du Fresnoy of his achievements as an alchymist, and regretted that he had not been able to discover the secret of the precious powder by which he performed them.\n\nAluys soon found that, although he might make a dupe of the Duke de Richelieu, he could not get any money from him. On the contrary, the duke expected all his pokers and fire-shovels to be made silver, and all his pewter utensils gold; and thought the honour of his acquaintance was reward sufficient for a _roturier_, who could not want wealth since he possessed so invaluable a secret. Aluys, seeing that so much was expected of him, bade adieu to his excellency, and proceeded to Bohemia accompanied by a pupil, and by a young girl who had fallen in love with him in Vienna. Some noblemen in Bohemia received him kindly, and entertained him at their houses for months at a time. It was his usual practice to pretend that he possessed only a few grains of his powder, with which he would operate in any house where he intended to fix his quarters for the season. He would make the proprietor the present of a piece of gold thus transmuted, and promise him millions, if he could only be provided with leisure to gather his _lunaria major_ and _minor_ on their mountain-tops, and board, lodging, and loose cash for himself, his wife, and his pupil, in the interval."
+    },
+    {
+      "title": "Arrest and Escape via Betrayed Trust",
+      "concept": null,
+      "category": "psychology",
+      "tags": [
+        "exploitation",
+        "betrayal",
+        "arrest",
+        "escape",
+        "manipulation",
+        "trust"
+      ],
+      "synopsis": "As suspicion catches up with him, Aluys is arrested for fraud, but manipulates the affections of his jailer's daughter to secure his escape, abandoning her once free.",
+      "signals": [
+        "Growing rumours and cooling reception from previously friendly authorities precede a sudden departure",
+        "Operator flees a jurisdiction the moment scrutiny appears rather than facing questioning",
+        "Manipulator redirects the same charm used on wealthy marks toward an emotionally vulnerable individual for personal survival"
+      ],
+      "psychology": "A practiced deceiver extends the same manipulative charm used on wealthy patrons to an emotionally vulnerable individual, exploiting personal trust purely for self-preservation once caught.",
+      "keywords": {
+        "chart": [],
+        "news_sentiment": [
+          "fraud arrest",
+          "escape from custody",
+          "manipulation exposed",
+          "coining charge"
+        ]
+      },
+      "content": "He exhausted in this manner the patience of some dozen of people, when, thinking that there was less danger for him in France under the young king Louis XV. than under his old and morose predecessor, he returned to Provence. On his arrival at Aix, he presented himself before M. le Bret, the president of the province, a gentleman who was much attached to the pursuits of alchymy, and had great hopes of being himself able to find the philosopher's stone. M. le Bret, contrary to his expectation, received him very coolly, in consequence of some rumours that were spread abroad respecting him; and told him to call upon him on the morrow. Aluys did not like the tone of the voice, or the expression of the eye of the learned president, as that functionary looked down upon him. Suspecting that all was not right, he left Aix secretly the same evening, and proceeded to Marseilles. But the police were on the watch for him; and he had not been there four-and-twenty hours, before he was arrested on a charge of coining, and thrown into prison.\n\nAs the proofs against him were too convincing to leave him much hope of an acquittal, he planned an escape from durance. It so happened that the gaoler had a pretty daughter, and Aluys soon discovered that she was tender-hearted. He endeavoured to gain her in his favour, and succeeded. The damsel, unaware that he was a married man, conceived and encouraged a passion for him, and generously provided him with the means of escape. After he had been nearly a year in prison he succeeded in getting free, leaving the poor girl behind to learn that he was already married, and to lament in solitude that she had given her heart to an ungrateful vagabond."
+    },
+    {
+      "title": "Brussels: The Scheme Collapses and the Fraudster Vanishes",
+      "concept": "Fraud Collapse / Scheme Unraveling",
+      "category": "psychology",
+      "tags": [
+        "collapse",
+        "fraud-exposure",
+        "public-outcry",
+        "flight",
+        "distrust",
+        "restitution",
+        "disappearance"
+      ],
+      "synopsis": "A final dupe pays heavily for tutelage, eventually recognizes the fraud and demands repayment; his sudden death sparks rumours of poisoning and public outrage, prompting Aluys to flee and disappear for good.",
+      "signals": [
+        "Victim gains enough real knowledge over time to recognize the scheme is fraudulent",
+        "Demand for restitution triggers open conflict and legal action",
+        "A crisis or scandal (a victim's sudden death) causes a spike in public suspicion",
+        "Perpetrator disappears abruptly rather than face reckoning, leaving the scheme permanently unresolved"
+      ],
+      "psychology": "Once the illusion breaks and a victim seeks accountability, public suspicion and outrage escalate rapidly, and the fraudster's only recourse is flight before consequences catch up — confidence built on false pretenses collapses swiftly once genuinely challenged.",
+      "keywords": {
+        "chart": [
+          "scheme collapse selloff",
+          "distribution before scandal breaks",
+          "capitulation after fraud exposure"
+        ],
+        "news_sentiment": [
+          "Ponzi scheme collapse",
+          "fraud victim demands refund",
+          "investor lawsuit",
+          "scam mastermind disappears",
+          "poisoning rumor scandal"
+        ]
+      },
+      "content": "When he left Marseilles, he had not a shoe to his foot or a decent garment to his back, but was provided with some money and clothes by his wife in a neighbouring town. They then found their way to Brussels, and by dint of excessive impudence, brought themselves into notice. He took a house, fitted up a splendid laboratory, and gave out that he knew the secret of transmutation. In vain did M. Percel, the brother-in-law of Lenglet du Fresnoy, who resided in that city, expose his pretensions, and hold him up to contempt as an ignorant impostor: the world believed him not. They took the alchymist at his word, and besieged his doors to see and wonder at the clever legerdemain by which he turned iron nails into gold and silver. A rich _greffier_ paid him a large sum of money that he might be instructed in the art, and Aluys gave him several lessons on the most common principles of chemistry. The greffier studied hard for a twelvemonth, and then discovered that his master was a quack. He demanded his money back again; but Aluys was not inclined to give it him, and the affair was brought before the civil tribunal of the province. In the mean time, however, the greffier died suddenly; poisoned, according to the popular rumour, by his debtor, to avoid repayment. So great an outcry arose in the city, that Aluys, who may have been innocent of the crime, was nevertheless afraid to remain and brave it. He withdrew secretly in the night, and retired to Paris. Here all trace of him is lost. He was never heard of again; but Lenglet du Fresnoy conjectures that he ended his days in some obscure dungeon, into which he was cast for coining or other malpractices."
+    }
+  ]
+}

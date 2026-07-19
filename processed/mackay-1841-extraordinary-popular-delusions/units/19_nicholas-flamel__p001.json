@@ -1,0 +1,72 @@
+{
+  "book": "mackay-1841-extraordinary-popular-delusions",
+  "chapter": "19_nicholas-flamel",
+  "passage": 1,
+  "units": [
+    {
+      "title": "The Persistent Belief in Flamel's Immortality",
+      "concept": "Legend Perpetuation Bias",
+      "category": "psychology",
+      "tags": [
+        "belief",
+        "legend",
+        "immortality",
+        "unverified-claim",
+        "crowd-psychology",
+        "neutral"
+      ],
+      "synopsis": "Long after Nicholas Flamel's death, many 'adepts' continued to believe he was secretly alive and would live for centuries, showing how a compelling narrative can outlive all evidence against it.",
+      "signals": [
+        "A claim persists for generations despite the original subject being demonstrably gone or disproven",
+        "A specialist or insider community ('adepts') sustains the belief more than the general public",
+        "Exact but unverifiable specifics attached to the claim (e.g., 'live for upwards of six hundred years') lend it false precision and credibility"
+      ],
+      "psychology": "Belief perseverance and wishful thinking within an in-group: once a flattering or magical narrative takes hold, believers reinterpret the absence of disconfirming evidence (no proof of death) as confirmation, and the story self-perpetuates across generations independent of facts.",
+      "keywords": {
+        "chart": [],
+        "news_sentiment": [
+          "unverified rumor",
+          "cult following",
+          "insider belief",
+          "narrative stock",
+          "myth-driven speculation"
+        ]
+      },
+      "content": "Among the works written by Nicholas Flamel on the subject of alchymy is\n_The Philosophic Summary_, a poem, reprinted in 1735, as an appendix to\nthe third volume of the _Roman de la Rose_. He also wrote three treatises\nupon natural philosophy, and an alchymic allegory, entitled _Le Désir\ndésiré_. Specimens of his writing, and a fac-simile of the drawings in his\nbook of Abraham, may be seen in Salmon's _Bibliothèque des Philosophes\nChimiques_. The writer of the article _Flamel_ in the _Biographie\nUniverselle_ says, that for a hundred years after the death of Flamel,\nmany of the adepts believed that he was still alive, and that he would\nlive for upwards of six hundred years."
+    },
+    {
+      "title": "Rumor-Driven Treasure Hunt at Flamel's House",
+      "concept": "Rumor-Driven Speculation",
+      "category": "behavioral-bias",
+      "tags": [
+        "rumor",
+        "greed",
+        "speculation",
+        "unverified-tip",
+        "capital-loss",
+        "fomo",
+        "bearish"
+      ],
+      "synopsis": "A single unverified rumor about jars of mysterious matter found in the cellar led a believer to buy Flamel's old house and destructively search it for hidden gold, ending in financial loss and no reward.",
+      "signals": [
+        "A specific, vivid but unverified rumor (jars of 'dark-coloured ponderous matter') triggers a large capital commitment",
+        "Buyer acts on hearsay and legend rather than any confirmed evidence",
+        "Escalating, destructive action (tearing apart walls and wainscoting) taken in pursuit of an unconfirmed payoff",
+        "Outcome is a sunk cost with a restoration bill and zero return"
+      ],
+      "psychology": "Greed and credulity combine: a plausible-sounding rumor tied to an existing legend overrides due diligence, driving a speculator to commit real capital and effort chasing an imagined reward, only to absorb a real, certain loss when the hoped-for gain fails to materialize.",
+      "keywords": {
+        "chart": [],
+        "news_sentiment": [
+          "buy the rumor",
+          "unverified tip",
+          "speculative mania",
+          "treasure hunt stock",
+          "sunk cost loss",
+          "pump on rumor"
+        ]
+      },
+      "content": "The house he formerly occupied, at\nthe corner of the Rue de Marivaux, has been often taken by credulous\nspeculators, and ransacked from top to bottom, in the hopes that gold\nmight be found. A report was current in Paris, not long previous to the\nyear 1816, that some lodgers had found in the cellars several jars filled\nwith a dark-coloured ponderous matter. Upon the strength of the rumour, a\nbeliever in all the wondrous tales told of Nicholas Flamel bought the\nhouse, and nearly pulled it to pieces in ransacking the walls and\nwainscoting for hidden gold. He got nothing for his pains, however, and\nhad a heavy bill to pay to restore his dilapidations."
+    }
+  ]
+}

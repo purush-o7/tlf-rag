@@ -1,0 +1,123 @@
+{
+  "book": "hamilton-1922-stock-market-barometer",
+  "chapter": "17_chapter-xviii",
+  "passage": 0,
+  "units": [
+    {
+      "title": "Harvard Economic Service Confirms the Barometer: Speculation Leads Business",
+      "concept": "Stock Market as a Leading Indicator (Barometer Principle)",
+      "category": "indicator",
+      "tags": [
+        "leading-indicator",
+        "macro",
+        "forecasting",
+        "neutral",
+        "speculation",
+        "business-cycle",
+        "confirmation"
+      ],
+      "synopsis": "Harvard University's Committee on Economic Research built an independent three-line business chart (speculation, banking, business) whose speculation line consistently led the other two, corroborating Hamilton's thesis that the stock market anticipates business conditions rather than merely recording them.",
+      "signals": [
+        "Compare a broad average of stock prices (the 'speculation' line) against subsequent banking activity and general business activity data",
+        "Look for the speculation line topping or bottoming ahead of the banking and business lines",
+        "Treat war-period readings with caution, since war disrupts the normal barometer relationship (e.g., loss of a free railroad-stock market during government control)",
+        "Check for market moves foreshadowing major events even before they occur (e.g., distribution in the months preceding an outbreak of war)"
+      ],
+      "psychology": "Aggregate speculative capital prices in expected business and economic conditions ahead of their actual occurrence, because informed participants act on anticipated developments rather than reported results.",
+      "keywords": {
+        "chart": [
+          "Harvard Economic Service index chart",
+          "stock price index vs business index lag",
+          "speculation banking business three-line chart",
+          "leading indicator divergence"
+        ],
+        "news_sentiment": [
+          "Harvard Committee on Economic Research",
+          "stock market as business barometer",
+          "market anticipates business cycle",
+          "Wall Street Journal barometer theory"
+        ]
+      },
+      "content": "A SWEEPING assertion requiring no qualification would probably be one of two things. It would be an axiom, self-evident and containing its own proof; as, for instance, \"the sum of the angles of any triangle is equal to two right angles.\" Or it would be a truism not greatly worth stating. I have said in previous necessary criticism that tabulated business records, however presented, are at best records, and only in a minor degree forecasts. But that is a statement which requires at least some qualification, because the youngest but most scientific of our business records embodies a quality of forecast. This is the service of Harvard University's Committee on Economic Research. Its index chart does offer a method of forecasting business, for the good reason that it adapts the idea of the stock market barometer, which has been in successful use by The Wall Street Journal and its allied publications for the past twenty years.\n\nA Chart With a Forecast\n\nThose familiar with the Harvard economic service will recollect that it uses three lines in its business chart — a line of speculation, a line of banking and a line of business. It commits itself to no floundering attempt to show that \"action and reaction are equal.\" Its service dates from after the war; but it publishes a chart from 1903 to 1914 inclusive, which is a most valuable confirmation of what has been here laid down in the discussion of the stock market barometer. Its line of speculation, during those twelve years, uniformly precedes the lines of business and banking. In other words speculation anticipates the developments of business, which is exactly what these chapters have been directed to prove.\n\nThe Harvard Committee on Economic Research takes the average stock market prices for its line of speculation. It recognizes how completely the war threw many such calculations out of gear by breaking up the very foundations upon which they were based. Harvard, therefore, does not publish any chart of the years of the war. I find, in looking back over my records and newspaper comments, that conclusions upon the stock market movement and its prophetic relation to the business of the country were dropped almost entirely for the same reason. We have seen that when the government took over the railroads on a guaranty we had remaining merely the speculative movement of the industrial stocks, without any corresponding movement of the railroads to check and confirm it. We have seen also, in analyzing the war period which the Harvard service not unwisely ignores, that the stock market did, in a most valuable way, act as best it could in holding before the public mind the possibilities of the war itself, notably in the bear market of 1917, and that it also foreshadowed the war in the line of distribution for the three months preceding its outbreak."
+    },
+    {
+      "title": "The Long Secular Trend: Regulation's Multi-Decade Drag on Railroad Stocks",
+      "concept": "Movement Greater Than the Major Swing (Secular Trend)",
+      "category": "trend-framework",
+      "tags": [
+        "bearish",
+        "secular-trend",
+        "long-term",
+        "railroads",
+        "fundamental",
+        "regulation",
+        "structural-decline"
+      ],
+      "synopsis": "Beyond Dow's major swing, secondary reaction, and daily fluctuation, a still larger order of trend can span many years and multiple ordinary cycles; Hamilton illustrates this with the roughly sixteen-year secular decline in railroad stock prices (1906-1921) driven by sustained political and regulatory hostility rather than ordinary speculative forces.",
+      "signals": [
+        "A price trend in a sector that persists across several complete bull/bear cycles without reverting",
+        "A whole industry's stocks trending down even while the broader market experiences normal cyclical bull and bear markets",
+        "An identifiable external structural cause (legislation, regulation, capital starvation) rather than pure speculative sentiment",
+        "Confirming fundamental data outside the price series, such as collapsing capital investment or industry growth (e.g., new railroad mileage far below historical trend)"
+      ],
+      "psychology": "Sustained political hostility toward an industry destroys investor confidence in both its speculative and its permanent value, choking off new capital formation and entrenching a structural bearish trend that ordinary cyclical (major-swing) analysis will not capture or explain.",
+      "keywords": {
+        "chart": [
+          "railroad stock index 1906-1921",
+          "secular downtrend sector chart",
+          "long-term trend versus major swing",
+          "industry mileage growth versus stock price"
+        ],
+        "news_sentiment": [
+          "railroad regulation history",
+          "Interstate Commerce Commission railroad rates",
+          "Roosevelt railroad policy",
+          "railroad capital investment decline",
+          "regulatory risk to industry capital"
+        ]
+      },
+      "content": "A Movement Greater Than the Major Swing\n\nBut there is another indication given by the averages which, while of the greatest importance to-day, has been largely unrecognized. We have seen that the railroad stocks, where there was a free market for them, in the years under private ownership, shared the major swings; and that we had a bull market culminating in 1909, a bear market determined in the following year, a greatly restricted and hesitating bull market, especially in the railroad stocks, carrying into the latter part of 1912, and another bear market culminating immediately after the reopening of the Stock Exchange in December, 1914, following eighteen weeks of war.\n\nThere is a historical significance — a lesson and warning of the very first importance — in the general trend downward of the prices of railroad stocks from 1906 to June, 1921. This is a movement not only wider than the major swings but even more considerable than any of these assumed cycle periods with which a previous discussion dealt. It has extended nearly sixteen years. It is not only likely but as nearly certain as anything merely human can be, that the railroad stocks on the average will improve in the coming year 1922. But there is a radical reason why they will not, in any near period of time, attain the old freedom and buoyancy which they enjoyed in the later lifetime of great railroad builders like James J. Hill and Edward H. Harriman. A condition for railroad enterprise has been established which has not only taken much of the speculative value out of the stocks but much of the permanent value as well. It is a condition which has left the railroads themselves emasculated and weak, with their virile creative power removed.\n\nRoosevelt and the Railroads\n\nIf Theodore Roosevelt could have foreseen the deadly consequences of the agitation against railroad corporations which he inaugurated; if he could have realized that he was not applying temporary checks to temporary evils, that his policies, so called, carried to their logical conclusion, would cripple railroad enterprise for incalculable years to come, and perhaps forever, in order to punish a few who had abused the power which necessarily accrues to successful enterprise — we may be sure he would have acted far otherwise. The public power to reform has been construed, in the past fourteen years, as the power to destroy. Railroad development, which in the past has not only accompanied the increase in population but, on this continent at least, has preceded it, is now moribund or dead. No new capital has been forthcoming for the greatly needed extension of railroad facilities to parts of the country that do not enjoy them, to say nothing of greater terminal facilities. Lines of communication are the very arteries of civilization. But the adaptation of the Roosevelt theories — or rather the misconception of those theories, the ascription to Theodore Roosevelt of ideas he never held — has resulted in a hardening of those arteries, in a weakening of the great central heart which pumps the lifeblood through them.\n\nAn Arrested Development\n\nWe can see the fact for ourselves in the mileage of the United States taken contemporaneously with each ten-year census. If we had two hundred and forty thousand eight hundred and thirty miles of railroad in 1910 — an increase of nearly 25 per cent since 1900 and more than double the railroad mileage in 1880 — we should have had a continuing increase, shown in the census of 1920, of as much as ninety thousand miles. We have not had one-sixth of it. The increase has been less than fifteen thousand miles, the irreducible minimum, just enough to keep the railroads alive. A \"craven fear of being great\" has possessed our politicians. They have paralyzed the growth of our most important industry rather than permit a few conspicuous individuals to grow rich by the turning of great ideas to great needs. Harriman and Hill were rich when they died. I knew them both, and I know that their wealth was almost fortuitous. They were rich because they could have done nothing creative without the necessary financial strength to make them independent. But Harriman never controlled the stock of one of the railroads he directed. He was implicitly and deservedly trusted by the stockholders. He never had a voting majority in Southern Pacific, Union Pacific or even Chicago & Alton. He and Hill, incidentally to their own wealth, brought comfort, competence, affluence, to millions of Americans they never saw. The period of railroad development so clearly set forth in the record and chart of our barometer from 1897, the end of the reconstruction era, to 1907, the beginning of the destruction era, was upon the whole the greatest, most deservedly successful and most creative period in American history."
+    },
+    {
+      "title": "The Cycle of Human Folly: Populism, Fiat-Money Mania, and Panic",
+      "concept": "Cycle of Human Folly",
+      "category": "psychology",
+      "tags": [
+        "bearish",
+        "mania",
+        "panic",
+        "populism",
+        "fiat-money",
+        "boom-bust",
+        "crowd-psychology",
+        "macro"
+      ],
+      "synopsis": "Distinct from Dow's major swing, secondary reaction, and daily fluctuation, Hamilton identifies a slower socio-political cycle in which a democracy periodically embraces unsound monetary or economic doctrines, sowing a speculative inflation that collapses into panic, followed by a sobering reform period and renewed prosperity once the folly is abandoned.",
+      "signals": [
+        "Rising political appetite for monetary debasement or radical inflationary schemes (e.g., free silver, fiat money)",
+        "Widespread grassroots populist agitation and marches promoting easy-money remedies",
+        "A prior legislative 'compromise of principle' that undermines the financial system's foundations",
+        "A subsequent panic accompanied by widespread bankruptcies concentrated in capital-intensive industries (e.g., railroads in receivership)",
+        "Recovery and a sustained prosperous period once the political folly is repudiated and a stable, business-friendly policy environment follows"
+      ],
+      "psychology": "A democratic electorate, entrusted with the power to govern itself, periodically misuses that privilege by rashly embracing radical monetary or economic doctrines out of desperation or ideology; the resulting speculative excess and inflation collapse into panic, and only after suffering the consequences does public sentiment return to sanity, clearing the way for a fresh, sustained period of confidence and growth.",
+      "keywords": {
+        "chart": [
+          "panic of 1893 chart",
+          "railroad bankruptcy 1896",
+          "1897-1907 bull market",
+          "post-panic recovery trend"
+        ],
+        "news_sentiment": [
+          "Sherman Silver Purchase Act",
+          "Coxey's Army",
+          "free silver populism",
+          "fiat money inflation debate",
+          "William Jennings Bryan free silver",
+          "McKinley election 1896 market reaction"
+        ]
+      },
+      "content": "A Cycle of Human Folly\n\nWe have seen and proved the correctness of Dow's theory of the price movement. We know that the stock market has simultaneously a major swing upward or downward, a secondary reaction or rally, and a daily fluctuation. But might we not almost go further and establish a sort of cycle of our own, not related in the least to those cycles which we have previously considered, with their imposing and instructive lists of panic dates? The Harvard University chart ventures as far as is wise and profitable. Its series is \"Depression,\" \"Revival,\" \"Prosperity,\" \"Strain,\" \"Crisis,\" without assuming absolute length for any of these states, and even taking \"Strain\" and \"Crisis,\" or \"Crisis\" and \"Panic,\" or \"Strain\" and \"Panic,\" as in some cases coincident. But there is another cycle which we can deduce from our records of the averages, which could almost be called a cycle of human folly. It could only occur in a democracy such as ours, where a people with the power to govern themselves too rashly assume and misconstrue the greatest privilege of such a democracy — the power to make their own mistakes.\n\nCoxey's Army\n\nIt will not be difficult to show what I mean. In the year 1890, with a Republican President and a Republican Congress, the air was full of uncertainty and sectionalism; and legislation, which is always in some degree a compromise, had become an immoral compromise. A true statesman can compromise successfully on non-essentials with no real sacrifice of vital principles. But the Sherman Silver Purchase Act was a sacrifice of principle which brought about the gravest consequences, because it adulterated the very lifeblood of our financial system. The great and inevitable panic, due to consequent inflation and overspeculation, might well have come in 1892 had it not been that, in that year, we had an extraordinarily large wheat harvest coincidentally with a complete failure of the crop of Russia, our only considerable international competitor. The panic came, therefore, in 1893.\n\nFor four years after the country was full of very much the same kind of Populism which is so rife at present. Coxey's Army started from Massillon, Ohio, to march on Washington in 1894. Coxey's main postulate — that prosperity could be restored with the unlimited issue of fiat money — was marching all over the United States. The Middle West was rotten with it. The turn of the tide was marked by William Allen White's celebrated editorial, \"What's the Matter With Kansas?\" Railroad managers, during those dreadful years, were in the last depths of despair. All but a few strong and sound roads went into bankruptcy. As much as 87 per cent of the country's railroad mileage in 1896 was in receivership. Only with the first election of McKinley did the country emerge into a state of sanity and light.\n\nTen Prosperous Years\n\nIt had tried out the Populist follies — free silver and all the rest of them — and found that they pointed in the direction of national bankruptcy. Politicians were terrified at the results of their rash enactments. For ten years, between 1897 and 1907, the paralyzing hand of politics was removed from the business of the United States. We never had such a period of prosperity, before or since. The railroad development in that time was greater than it had ever been before. It was a decade which saw the broadest and most beneficent industrial amalgamations, of which the United States Steel Corporation is the outstanding example. It was a time when the cost of living was upon the whole low, although it was rising in the latter part of the ten-year period. It was a time when wages were good, not merely in their amount as expressed in dollars and cents, but in their purchasing power."
+    }
+  ]
+}

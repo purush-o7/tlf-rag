@@ -1,0 +1,144 @@
+{
+  "book": "mackay-1841-extraordinary-popular-delusions",
+  "chapter": "21_basil-valentine",
+  "passage": 0,
+  "units": [
+    {
+      "title": "Basil Valentine's Miraculously Discovered Manuscripts",
+      "concept": null,
+      "category": "psychology",
+      "tags": [
+        "credulity",
+        "myth-making",
+        "unverified-claims",
+        "narrative",
+        "confirmation-bias",
+        "alchemy"
+      ],
+      "synopsis": "After Basil Valentine's death, his alchemical writings were said to have been miraculously revealed by a thunderbolt that shattered a pillar and then sealed itself again, illustrating how believers embellish an unproven pursuit with providential legend to sustain its credibility.",
+      "signals": [
+        "claims of miraculous or providential validation attached to a discovery",
+        "convenient timing of a 'lost' work reappearing after the originator's death, beyond verification",
+        "community retelling that adds supernatural detail with each iteration",
+        "absence of independent, checkable evidence behind an origin story"
+      ],
+      "psychology": "A believing community legitimizes an unproven or discredited pursuit by wrapping it in a supernatural origin story, reinforcing faith in the underlying idea without any new evidence — a form of confirmation bias and narrative fallacy.",
+      "keywords": {
+        "chart": [],
+        "news_sentiment": [
+          "unverified claims",
+          "unconfirmed reports",
+          "too-good-to-be-true origin story",
+          "hype narrative"
+        ]
+      },
+      "content": "BASIL VALENTINE.\n\nGermany also produced many famous alchymists in the fifteenth century, the\nchief of whom are Basil Valentine, Bernard of Trèves, and the Abbot\nTrithemius. Basil Valentine was born at Mayence, and was made prior of St.\nPeter's, at Erfurt, about the year 1414. It was known, during his life,\nthat he diligently sought the philosopher's stone, and that he had written\nsome works upon the process of transmutation. They were thought for many\nyears to be lost, but were, after his death, discovered enclosed in the\nstone-work of one of the pillars in the Abbey. They were twenty-one in\nnumber, and are fully set forth in the third volume of Lenglet's _History\nof the Hermetic Philosophy_. The alchymists asserted that heaven itself\nconspired to bring to light these extraordinary works; and that the pillar\nin which they were enclosed was miraculously shattered by a thunderbolt;\nand that as soon as the manuscripts were liberated, the pillar closed up\nagain of its own accord!"
+    },
+    {
+      "title": "Bernard of Trèves: Escalating Commitment Across a Chain of Failed Methods",
+      "concept": "Escalation of Commitment / Sunk Cost Fallacy",
+      "category": "behavioral-bias",
+      "tags": [
+        "sunk-cost",
+        "escalation-of-commitment",
+        "overconfidence",
+        "credulity",
+        "long-timeframe",
+        "capital-depletion"
+      ],
+      "synopsis": "Over decades, Bernard funded one failed transmutation theory after another (Rhazes, Geber, distilled-spirit alkahest, alum and copperas, human excrement, sea-salt, egg-shells), never abandoning the underlying belief and instead switching methods each time a specific approach failed, while a crowd of dependants fed off his spending.",
+      "signals": [
+        "switching tactics/strategy after each failure while keeping the original thesis intact",
+        "escalating capital committed over time despite a running history of losses (800, then 2,000, then 300+ crowns, etc.)",
+        "a growing entourage of 'advisors' or hangers-on who profit from the person's continued participation",
+        "a multi-year, multi-decade time horizon used to justify continuing rather than stopping",
+        "earning a flattering nickname or reputation for generosity that reinforces continued spending"
+      ],
+      "psychology": "Sunk cost fallacy and escalation of commitment: prior losses and time invested make it psychologically harder to walk away, so belief is preserved by blaming the specific method rather than the underlying premise, and each failure simply triggers a pivot to a new variant. Wealth and credulity attract opportunists who have every incentive to keep the pursuit alive.",
+      "keywords": {
+        "chart": [
+          "averaging down after repeated losses",
+          "position size increasing despite drawdown",
+          "strategy switching without stopping the trade thesis"
+        ],
+        "news_sentiment": [
+          "doubling down",
+          "refuses to abandon thesis",
+          "pivots to new approach after failure",
+          "enablers profiting from continued losses"
+        ]
+      },
+      "content": "BERNARD OF TREVES.\n\nThe life of this philosopher is a remarkable instance of talent and\nperseverance misapplied. In the search of his chimera nothing could daunt\nhim. Repeated disappointment never diminished his hopes; and from the age\nof fourteen to that of eighty-five he was incessantly employed among the\ndrugs and furnaces of his laboratory, wasting his life with the view of\nprolonging it, and reducing himself to beggary in the hopes of growing\nrich.\n\nHe was born at either Trèves or Padua in the year 1406. His father is said\nby some to have been a physician in the latter city, and by others to have\nbeen Count of the Marches of Trèves, and one of the most wealthy nobles of\nhis country. At all events, whether noble or physician, he was a rich man,\nand left his son a magnificent estate. At the age of fourteen he first\nbecame enamoured of the science of alchymy, and read the Arabian authors\nin their own language. He himself has left a most interesting record of\nhis labours and wanderings, from which the following particulars are\nchiefly extracted. The first book which fell into his hands was that of\nthe Arabian philosopher Rhazes, from the reading of which he imagined that\nhe had discovered the means of augmenting gold a hundredfold. For four\nyears he worked in his laboratory, with the book of Rhazes continually\nbefore him. At the end of that time, he found that he had spent no less\nthan eight hundred crowns upon his experiment, and had got nothing but\nfire and smoke for his pains. He now began to lose confidence in Rhazes,\nand turned to the works of Geber. He studied him assiduously for two\nyears; and being young, rich, and credulous, was beset by all the\nalchymists of the town, who kindly assisted him in spending his money. He\ndid not lose his faith in Geber, or patience with his hungry assistants,\nuntil he had lost two thousand crowns--a very considerable sum in those\ndays.\n\nAmong all the crowd of pretended men of science who surrounded him, there\nwas but one as enthusiastic and as disinterested as himself. With this\nman, who was a monk of the order of St. Francis, he contracted an intimate\nfriendship, and spent nearly all his time. Some obscure treatises of\nRupecissa and Sacrobosco having fallen into their hands, they were\npersuaded, from reading them, that highly rectified spirits of wine was\nthe universal alkahest, or dissolvent, which would aid them greatly in the\nprocess of transmutation. They rectified the alcohol thirty times, till\nthey made it so strong as to burst the vessels which contained it. After\nthey had worked three years, and spent three hundred crowns in the liquor,\nthey discovered that they were on the wrong track. They next tried alum\nand copperas; but the great secret still escaped them. They afterwards\nimagined that there was a marvellous virtue in all excrement, especially\nthe human, and actually employed more than two years in experimentalising\nupon it with mercury, salt, and molten lead! Again the adepts flocked\naround him from far and near to aid him with their counsels. He received\nthem all hospitably, and divided his wealth among them so generously and\nunhesitatingly, that they gave him the name of the \"Good Trevisan,\" by\nwhich he is still often mentioned in works that treat on alchymy. For\ntwelve years he led this life, making experiments every day upon some new\nsubstance, and praying to God night and morning that he might discover the\nsecret of transmutation.\n\nIn this interval he lost his friend the monk, and was joined by a\nmagistrate of the city of Trèves, as ardent as himself in the search. His\nnew acquaintance imagined that the ocean was the mother of gold, and that\nsea-salt would change lead or iron into the precious metals. Bernard\nresolved to try; and, transporting his laboratory to a house on the shores\nof the Baltic, he worked upon salt for more than a year, melting it,\nsublimating it, crystallising it, and occasionally drinking it, for the\nsake of other experiments. Still the strange enthusiast was not wholly\ndiscouraged, and his failure in one trial only made him the more anxious\nto attempt another.\n\nHe was now approaching the age of fifty, and had as yet seen nothing of\nthe world. He therefore determined to travel through Germany, Italy,\nFrance, and Spain. Wherever he stopped he made inquiries whether there\nwere any alchymists in the neighbourhood. He invariably sought them out;\nand if they were poor, relieved, and if affluent, encouraged them. At\nCiteaux he became acquainted with one Geoffrey Leuvier, a monk of that\nplace, who persuaded him that the essence of egg-shells was a valuable\ningredient. He tried, therefore, what could be done; and was only\nprevented from wasting a year or two on the experiment by the opinions of\nan attorney, at Berghem, in Flanders, who said that the great secret\nresided in vinegar and copperas. He was not convinced of the absurdity of\nthis idea until he had nearly poisoned himself. He resided in France for\nabout five years, when, hearing accidentally that one Master Henry,\nconfessor to the Emperor Frederic III., had discovered the philosopher's\nstone, he set out for Germany to pay him a visit. He had, as usual,\nsurrounded himself with a set of hungry dependants, several of whom\ndetermined to accompany him. He had not heart to refuse them, and he\narrived at Vienna with five of them."
+    },
+    {
+      "title": "The Vienna Gold Experiment and Mackay's Gambler Analogy",
+      "concept": "Loss Chasing (Gambler's Fallacy)",
+      "category": "behavioral-bias",
+      "tags": [
+        "loss-chasing",
+        "gamblers-fallacy",
+        "sunk-cost",
+        "capitulation",
+        "group-delusion",
+        "relapse"
+      ],
+      "synopsis": "A pooled 'gold-making' experiment among a group of alchymists in Vienna fails outright — the crucible yields far less gold than was put in — yet after only two months of resolve, Bernard relapses into the pursuit; Mackay explicitly likens this to a gambler who keeps playing to recoup losses until all resources are exhausted.",
+      "signals": [
+        "a group experiment pooling capital, with the largest contributor risking the most",
+        "a confident short-term promise of outsized returns (fivefold gain in five days) used to justify pooling funds",
+        "a shortfall or loss dismissed with an excuse (equipment blamed) rather than the thesis itself",
+        "a brief 'resolution' to quit followed by a swift relapse into the same behavior",
+        "explicit self-comparison to gambling: continuing to play as long as any capital remains, hoping to recoup prior losses"
+      ],
+      "psychology": "This is loss-chasing / the gambler's fallacy in its purest form: after a concrete, quantified loss, the pursuer cannot walk away while any capital or hope remains, and returns to the same behavior that caused the loss rather than accepting it and stopping. Mackay states the mechanism directly rather than leaving it implicit.",
+      "keywords": {
+        "chart": [
+          "re-entry immediately after a stopped-out loss",
+          "position sizing that escalates after a losing trade",
+          "pooled/crowd trade that fails then reopens"
+        ],
+        "news_sentiment": [
+          "chasing losses",
+          "revenge trading",
+          "vowed to quit then re-entered",
+          "pooled scheme failure",
+          "promised outsized short-term returns"
+        ]
+      },
+      "content": "Bernard sent a polite invitation to\nthe confessor, and gave him a sumptuous entertainment, at which were\npresent nearly all the alchymists of Vienna. Master Henry frankly\nconfessed that he had not discovered the philosopher's stone, but that he\nhad all his life been employed in searching for it, and would so continue\ntill he found it, or died. This was a man after Bernard's own heart, and\nthey vowed with each other an eternal friendship. It was resolved, at\nsupper, that each alchymist present should contribute a certain sum\ntowards raising forty-two marks of gold, which, in five days, it was\nconfidently asserted by Master Henry, would increase, in his furnace,\nfivefold. Bernard, being the richest man, contributed the lion's share,\nten marks of gold, Master Henry five, and the others one or two a-piece,\nexcept the dependants of Bernard, who were obliged to borrow their quota\nfrom their patron. The grand experiment was duly made; the golden marks\nwere put into a crucible, with a quantity of salt, copperas, aquafortis,\negg-shells, mercury, lead, and dung. The alchymists watched this precious\nmess with intense interest, expecting that it would agglomerate into one\nlump of pure gold. At the end of three weeks they gave up the trial, upon\nsome excuse that the crucible was not strong enough, or that some\nnecessary ingredient was wanting. Whether any thief had put his hands into\nthe crucible is not known, but it is alleged that the gold found therein\nat the close of the experiment was worth only sixteen marks, instead of\nthe forty-two, which were put there at the beginning.\n\nBernard, though he made no gold at Vienna, made away with a very\nconsiderable quantity. He felt the loss so acutely, that he vowed to think\nno more of the philosopher's stone. This wise resolution he kept for two\nmonths; but he was miserable. He was in the condition of the gambler, who\ncannot resist the fascination of the game while he has a coin remaining,\nbut plays on with the hope of retrieving former losses, till hope forsakes\nhim, and he can live no longer. He returned once more to his beloved\ncrucibles, and resolved to prosecute his journey in search of a\nphilosopher who had discovered the secret, and would communicate it to so\nzealous and persevering an adept as himself."
+    },
+    {
+      "title": "Bernard's Final Years: Wandering Pursuit Until Near-Ruin",
+      "concept": "Sunk Cost Fallacy",
+      "category": "behavioral-bias",
+      "tags": [
+        "sunk-cost",
+        "capital-depletion",
+        "ruin",
+        "persistence",
+        "opportunists",
+        "long-timeframe"
+      ],
+      "synopsis": "Bernard spends the last decades of his life crossing Europe, the Middle East, and North Africa still chasing the same unproven goal, exhausting his fortune — half consumed directly in failed experiments, half siphoned off by opportunists who attached themselves to him along the way.",
+      "signals": [
+        "continuing to pursue the same unproven thesis across an extended timeframe with no successful outcome ever achieved",
+        "capital depletion tracked in absolute terms (thirteen thousand crowns) split between direct losses and third parties who profit from the pursuer's continued belief",
+        "advancing age/diminishing resources without a corresponding reassessment of the original thesis",
+        "a trail of local 'experts' or hangers-on sought out and funded in every new location"
+      ],
+      "psychology": "The sunk cost fallacy taken to its endpoint: continued belief and continued spending persist until external resources (wealth, time, life) are nearly exhausted, rather than the person ever independently revisiting whether the original premise was flawed. Opportunists persistently exploit a well-resourced believer who cannot disengage.",
+      "keywords": {
+        "chart": [
+          "capital drawdown to near-zero over an extended holding period",
+          "repeated re-allocation to the same losing thesis across venues"
+        ],
+        "news_sentiment": [
+          "life savings lost chasing a scheme",
+          "fortune depleted by advisors/promoters",
+          "never recovered original investment"
+        ]
+      },
+      "content": "From Vienna he travelled to Rome, and from Rome to Madrid. Taking ship at Gibraltar, he proceeded\nto Messina; from Messina to Cyprus; from Cyprus to Greece; from Greece to\nConstantinople; and thence into Egypt, Palestine, and Persia. These\nwanderings occupied him about eight years. From Persia he made his way\nback to Messina, and from thence into France. He afterwards passed over\ninto England, still in search of his great chimera; and this occupied four\nyears more of his life. He was now growing both old and poor; for he was\nsixty-two years of age, and had been obliged to sell a great portion of\nhis patrimony to provide for his expenses. His journey to Persia had cost\nupwards of thirteen thousand crowns, about one-half of which had been\nfairly melted in his all-devouring furnaces; the other half was lavished\nupon the sycophants that he made it his business to search out in every\ntown he stopped at."
+    }
+  ]
+}

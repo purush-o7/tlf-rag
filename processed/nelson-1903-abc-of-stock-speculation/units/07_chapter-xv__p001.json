@@ -1,0 +1,134 @@
+{
+  "book": "nelson-1903-abc-of-stock-speculation",
+  "chapter": "07_chapter-xv",
+  "passage": 1,
+  "units": [
+    {
+      "title": "Trading a Spread Between Correlated Stocks",
+      "concept": "Pairs Trading (Spread Trading)",
+      "category": "price-action",
+      "tags": [
+        "neutral",
+        "spread",
+        "pairs-trading",
+        "relative-value",
+        "stocks",
+        "correlation"
+      ],
+      "synopsis": "Describes a method of trading the price gap between two stocks that move together, entering when they diverge by a certain number of points and closing the position once the gap widens further to lock in the difference as profit.",
+      "signals": [
+        "Two stocks that historically fluctuate together",
+        "An initial point spread between the pair (e.g. 10 points apart)",
+        "Spread widening to a target level (e.g. 15 points) to close the trade"
+      ],
+      "psychology": "",
+      "keywords": {
+        "chart": [
+          "pairs trading",
+          "spread trading",
+          "correlated stocks",
+          "relative value spread"
+        ],
+        "news_sentiment": [
+          "stock correlation",
+          "spread trading strategy"
+        ]
+      },
+      "content": "son. The general method of operating such an account\nis to trade for the difference; that is, supposing a transac-\ntion to have been started with the two stocks 10 points\napart — the account is closed when they are, say, 15 points\napart, assuring 5 points net profit. It is all, however, a\npart of the same general law. Stocks fluctuate together,\nbut prices are controlled by values in the long run."
+    },
+    {
+      "title": "No One Truly Knows What the Market Will Do",
+      "concept": "Illusion of Insider Market Knowledge",
+      "category": "behavioral-bias",
+      "tags": [
+        "neutral",
+        "overconfidence",
+        "uncertainty",
+        "insider-myth",
+        "trust",
+        "discretionary-trading"
+      ],
+      "synopsis": "Warns that outsiders wrongly assume Wall Street insiders know what the market will do; in reality even large operators are the least confident because they understand best how many things can go wrong.",
+      "signals": [
+        "A broker or operator claiming certainty about future market direction",
+        "Increased public trust in an account manager simply for being 'near the center' of large operations",
+        "Requests for discretionary accounts promising large, confident returns"
+      ],
+      "psychology": "Outsiders believe proximity to Wall Street equals predictive certainty, when in fact deeper market knowledge produces more humility and less confidence, not more.",
+      "keywords": {
+        "chart": [],
+        "news_sentiment": [
+          "discretionary trading account",
+          "guaranteed returns broker",
+          "wall street insider knowledge myth",
+          "overconfidence in market forecasting"
+        ]
+      },
+      "content": "CHAPTEE XVII.\n* Concerning Discretionary Accounts.\n\nA correspondent writes: \"I inclose herewith a circular\nin which the sender asks me to give him a discretionary\naccount promising large returns and claiming great suc-\ncess in past operations. A man in the market ought to\nbe able to do better for me than I could do for myself at\na distance. Is this party reliable, and do you consider\nhis scheme safe?\"\n\nWe get this letter in some form very often and have\nanswered it many times, but it is difficult to make people\nsee the truth. Outsiders want to make money and they\nbelieve that people in Wall Street know what the market\nis going to do, hence that the only question involved in\ndiscretionary accounts is the honesty of the men who run\nthem.\n\nThe fact is that people in Wall Street, even those who\nget very near the center of large operations, do not know\nwhat the market is going to do with any regularity or cer-\ntainty. The more they actually know, the less confident\nthey become, and the large operators who try to make\nmarkets are, in most cases, the least confident of anybody\nbecause they know so well the variety and extent of the\ndifficulties which may be encountered."
+    },
+    {
+      "title": "Identifying Fraudulent Brokers and the Exchange's Stance on Discretionary Accounts",
+      "concept": "Discretionary Account Red Flags",
+      "category": "risk",
+      "tags": [
+        "neutral",
+        "fraud-warning",
+        "discretionary-account",
+        "broker-risk",
+        "regulation",
+        "risk-management"
+      ],
+      "synopsis": "Any broker who claims he can reliably make money for clients via discretionary trading is unworthy of trust, since if he truly could, he would trade for himself rather than work for commission; the Stock Exchange itself barred members from advertising for such accounts and legitimate houses accept them only rarely and reluctantly.",
+      "signals": [
+        "A broker claiming he can 'habitually' or 'regularly' make money for customers with certainty",
+        "Advertising for discretionary accounts (banned for Stock Exchange members)",
+        "A broker with little capital or reputation soliciting discretionary funds from strangers"
+      ],
+      "psychology": "A genuine ability to predict the market with certainty would make a person wealthy trading for themselves, so soliciting others' money under such a claim signals either dishonesty or poor judgment.",
+      "keywords": {
+        "chart": [],
+        "news_sentiment": [
+          "stock exchange discretionary account rules",
+          "broker fraud warning",
+          "guaranteed profit broker scam",
+          "sec discretionary trading regulation"
+        ]
+      },
+      "content": "People who trade in stocks can set down as a funda-\nmental proposition the fact that any man who claims to\nknow what the market is going to do any more than to say\nthat he thinks this or that will occur as a result of certain\nspecified conditions is unworthy of trust as a broker. Any\nman who claims that he can take discretionary accounts\nand habitually make money for his customers, is\na fraud; first, because he knows when he makes such\nstatements that he cannot do it regularly or with cer-\ntainty, and, second, because if he could, he would surely\ntrade for himself and would scorn working for i/g commis-\nsion when he could just as well have the whole amount\nmade.\n\nThe governors of the Stock Exchange will not permit\na member of that body to advertise that he will take dis-\ncretionary accounts, and any Stock Exchange member who\nstated that he was endeavoring to build up a business by\ndiscretionary trading for customers would lose caste with\nhis fellow-members. It would be considered that he was\neither lacking in honesty or in judgment.\n\nWe do not say that Stock Exchange houses never take\na discretionary account. They sometimes do, but they\ntake them unwillingly in very limited amounts, only for\npeople with whom they have very confidential relations\nand who understand speculation suffilciently to expect\nlosses and failures quite as frequently as profits. It is\nsafe to say that Stock Exchange houses regard the accept-\nance of a discretionary account as a rather serious demand\nupon personal friendship, and this not because they do\nnot wish to see their friends make money, but because\nthey know too well tHat a discretionary account often\nmeans the loss of both money and friends."
+    },
+    {
+      "title": "Anatomy of a Guaranteed-Profit Discretionary Account Swindle",
+      "concept": "Ponzi-style Discretionary Account Fraud",
+      "category": "risk",
+      "tags": [
+        "bearish",
+        "fraud",
+        "ponzi-scheme",
+        "greed",
+        "capitulation",
+        "discretionary-account",
+        "retail-investors"
+      ],
+      "synopsis": "Details the mechanics of a common swindle: firms with no real capital or exchange membership advertise guaranteed high returns, collect money that is never invested, send fabricated 'profit' notices to induce further deposits, and eventually declare a fabricated loss (sometimes leaving victims believing they owe money) to discourage complaints.",
+      "signals": [
+        "Advertisements (e.g. in Sunday papers) offering guaranteed profits of 25-250% per annum for a small commission",
+        "Solicitation of discretionary accounts from strangers by firms with little capital or reputation",
+        "Notices of quick, suspiciously easy 'pool profits' shortly after an initial deposit",
+        "Requests for additional funds to capture a new 'extraordinary opportunity'",
+        "A final communication citing an unexpected loss, sometimes claiming the victim owes additional money"
+      ],
+      "psychology": "Victims are drawn in by greed for guaranteed high returns and reassured by small early 'profit' payouts, which builds trust and induces them to send more money; the final claim of victim indebtedness exploits shame and a willingness to accept loss as misfortune rather than pursue the fraud.",
+      "keywords": {
+        "chart": [],
+        "news_sentiment": [
+          "ponzi scheme discretionary trading",
+          "guaranteed profit investment scam",
+          "sec fraud discretionary account",
+          "boiler room stock scheme",
+          "investment fraud red flags"
+        ]
+      },
+      "content": "When, therefore, men of little or no capital and little\nor no reputation advertise boldly in the Sunday papers\nthat they desire discretionary accounts from strangers and\nwill, for a commission of % per cent., guarantee profits\nranging from 25 to 250 per cent, per annum, commission\nhouses have but one word with which-to describe the prop-\nosition and people of practical experience in Wall Street\nare amazed at the credulity of those who send their money\nto be placed in such accounts and who subsequently appear\nin the company of those who wail in the outer rooms of\nclosed offices over the rascality which has robbed them of\ntheir hard earnings.\n\nThe head of a discretionary concern which was very\nprominent a year or two ago frequently said that if the\nUnited States Government would let his mails alone and\ndeliver to him the money forwarded by his dupes he would\nask no better occupation and no quicker road to wealth.\nEvidence presented in court has shown repeatedly that\nswindlers who have advertised to make money for the\npublic in speculation have received thousands of letters\ncontaining money; that none of this money was ever in-\nvested in stocks; that the advertisers were not members\nof any exchange and did not even pretend to have any\nbusiness other than receiving and keeping the bulk of the\nmoney entrusted to their care. A small amount of the\nmoney received was usually returned to senders as profits\non alleged transactions.\n\nThis is substantially, we believe, the general practice.\nIf a man sends $100 to one of the concerns^ he is notified,\nafter a little time^ that he has made $10 and, a little\nlater, that his share of a pool profit is $15. At this point\nhe is usually advised to send $100 more on account of some\nextraordinary opportunity which has just arisen. If this\nmoney is sent, he is told that profits have accrued and still\nmore money is called for. Persons who call for some of\ntheir profits are occasionally given money in order that\nthe receiver may induce others to join the list of future\nvictims.\n\nThe end, however, is almost, if not quite invariably,\na communication stating that by some adverse and utterly\nunexpected fatality operations have been unsuccessful and\nthe money invested has been lost. It is usually thought\nwise to make the victims appear somewhat in debt in order\nto induce them by not having to pay the alleged debt to\naccept as a mysterious dispensation of Providence the loss\nof their capital and previous alleged profits.\n\nSpeculation is not at its best a simple and easy road to\nwealth, but speculation through people who advertise\nguaranteed profits and who call for participation in blind\npools is as certain a method of loss as could possibly be\ndiscovered. The mere fact that a man openly asks for such\naccounts is the most ample and exhaustive reason possible\nfor declining to give them."
+    }
+  ]
+}

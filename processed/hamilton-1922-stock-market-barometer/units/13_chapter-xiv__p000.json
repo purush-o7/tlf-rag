@@ -1,0 +1,189 @@
+{
+  "book": "hamilton-1922-stock-market-barometer",
+  "chapter": "13_chapter-xiv",
+  "passage": 0,
+  "units": [
+    {
+      "title": "Dow's Theory: The Three Simultaneous Movements",
+      "concept": "Dow Theory - Three Movements",
+      "category": "trend-framework",
+      "tags": [
+        "dow-theory",
+        "primary-trend",
+        "secondary-trend",
+        "daily-fluctuation",
+        "trend-framework",
+        "neutral",
+        "long-term",
+        "market-structure"
+      ],
+      "synopsis": "Restates Dow's theory that the stock market moves in three simultaneous rhythms — a primary swing of one to three years, secondary reactions lasting days to weeks, and daily fluctuations — likened to an advancing tide with wave recessions.",
+      "signals": [
+        "identify the primary trend direction over a multi-year horizon",
+        "distinguish secondary corrective rallies or reactions (days to weeks) from the primary trend",
+        "treat daily price fluctuations as noise relative to the two larger movements",
+        "use the tide/wave analogy: secondary waves recede but the underlying tide (primary trend) keeps advancing"
+      ],
+      "psychology": "The market's nested cycles mean the crowd can mistake a secondary reaction for a reversal of the primary trend, even though the larger trend remains in force beneath the counter-movement.",
+      "keywords": {
+        "chart": [
+          "primary trend",
+          "secondary reaction",
+          "daily fluctuation",
+          "Dow Jones Industrial Average",
+          "Dow Jones Railroad Average"
+        ],
+        "news_sentiment": [
+          "Dow Theory",
+          "market barometer",
+          "trend forecast"
+        ]
+      },
+      "content": "SINCE we have set the understanding of the stock market barometer as our goal, we are not to be discouraged by the real and fancied obstacles still remaining. We can always hearten ourselves by looking back and seeing how much we have already overcome. Perhaps the reward is in the race we run, not in the prize. This is not to say that the mere reading of this series of studies is any achievement if the reader has not, thereby, added to his mental bank balance. But if we look back we can see that we have not only established Dow's theory of the price movement, but constructed or deduced a workable barometer from it — a barometer with the invaluable quality of long distance forecast. We should know our theory by heart. It is that the stock market has three movements — its broad swing upward or downward, extending from a year to three years; its secondary reactions or rallies, as the case may be, lasting from a few days to many weeks; and the daily fluctuation. These movements are simultaneous, much as the advancing tide shows wave recessions, although each succeeding roller comes further up the beach. Perhaps it might be permissible to say that the secondary movement suspends for a time the great primary swing, although a natural law is still in force even when we counteract it. My pen would fall from my fingers to the ground or the desk, by the attraction of gravitation, and that law continues operative, if not active. In a like way of putting it, the secondary movement can be regarded as simultaneous with the major swing, which still continues to govern."
+    },
+    {
+      "title": "Business Records Are Not Barometers",
+      "concept": null,
+      "category": "behavioral-bias",
+      "tags": [
+        "overconfidence",
+        "historical-data",
+        "forecasting",
+        "dividend-record",
+        "fundamental-analysis",
+        "insufficient-premises",
+        "bearish-risk",
+        "long-term"
+      ],
+      "synopsis": "Business charts and dividend/earnings records only describe the past and are not true barometers; buying a stock solely on its long history of good dividends (as with American Sugar) ignores unforeseen fundamental changes and can cause severe losses.",
+      "signals": [
+        "a stock's purchase is justified mainly by a long run of past earnings or dividends",
+        "no allowance made for possible changes in management or policy",
+        "reliance on averaged historical statistics as if they guaranteed future outcomes",
+        "compare to weather-bureau records: they show probabilities, not forecasts of a specific future day"
+      ],
+      "psychology": "Investors reason from insufficient premises, assuming continued good outcomes purely because good outcomes have persisted for years — analogous to assuming a patient will stay healthy simply because he has been healthy for a decade.",
+      "keywords": {
+        "chart": [
+          "dividend history",
+          "earnings record",
+          "American Sugar common stock 1920"
+        ],
+        "news_sentiment": [
+          "overreliance on historical data",
+          "fundamental change in company policy",
+          "dividend cut risk",
+          "earnings surprise"
+        ]
+      },
+      "content": "That Unbalanced Equation\n\nIt has been necessary to refer in previous articles to business charts and records, and I would be the last to seek a quarrel with the compilers of such useful data. All I contend is that these charts and records are hardly, in a useful sense, barometers. They are hazy about the future, even where they make the assumption that they are based upon a great law of physics — that action and reaction are equal. They have still to show me that they have included all the factors of their equation. Certainly these business charts did not include the possibility of Germany winning the war in 1918. The bear market in stocks in 1917 took count of all that these tabulations ever formulated, and this overwhelming possibility besides. It is true that we can form little conception of what may happen in the future unless we are familiar with what has happened in the past, where like causes have produced like effects. But forecast may be mistaken or premature long enough to ruin any business man, with no other guide than that. One of these business-chart authorities not long ago advocated the purchase of a certain stock, on the basis of the earnings and dividends for a period of ten years past. There was a fundamental change in conditions, aggravated by an ill-judged change in policy, and the people who bought that stock suffered severe losses. How would a present holder of such a stock as American Sugar, for instance, have fared if he had bought the common stock in 1920 on its dividend record?\n\nInsufficient Premises\n\nReasoning of that kind has too narrow a base. It lacks foresight. It is like saying that a patient will recover, irrespective of his symptoms, because he has enjoyed good health for ten years past. This is an example of reasoning from insufficient premises. No doubt the possibilities of changes in management and other things, which sometimes wreck concerns with a previously good dividend record, are averaged in the total of a recording agency's tables. But even when these things are averaged they are a record and not a barometer. The data of the Weather Bureau are of the highest value, but they do not pretend to predict a dry summer or a mild winter. You and I know from personal experience that the weather in New York is likely to be cold in January and hot in July. We could infer that much without assistance from the Weather Bureau. That bureau can give us only an inadequately short view. It cannot tell us that there will be fine weather for our picnic the day after to-morrow. Still less can it tell the farmer that the temperature and humidity of the coming summer will be such that he should plant potatoes instead of corn. It can show the records and probabilities; but the farmer must use his own judgment; while we take chances on the kind of weather that will make or mar our picnic."
+    },
+    {
+      "title": "No Individual Knows as Much as the Market",
+      "concept": null,
+      "category": "psychology",
+      "tags": [
+        "market-efficiency",
+        "crowd-knowledge",
+        "humility",
+        "wall-street",
+        "discounting",
+        "neutral",
+        "collective-information"
+      ],
+      "synopsis": "The stock market barometer discounts far more information than any single participant could ever hold, illustrated by a leading Wall Street financier admitting he possesses only a fraction of the knowledge already reflected in stock prices.",
+      "signals": [
+        "no single insider, however well-connected, can out-know the aggregate market",
+        "price movement already embeds the sum of dispersed knowledge across all participants"
+      ],
+      "psychology": "Even the most powerful and connected financiers underestimate how much collective information is embedded in prices; the popular myth of an all-knowing 'financial octopus' controlling markets is illusory — the market as a whole knows more than any individual within it.",
+      "keywords": {
+        "chart": [
+          "price discounting all known information"
+        ],
+        "news_sentiment": [
+          "Wall Street insider knowledge",
+          "market efficiency",
+          "information already priced in"
+        ]
+      },
+      "content": "How Little the Best Man Knows\n\nWe have seen that the stock market barometer does predict. It shows us what will happen to the general volume of business many months ahead. It even goes further and warns us of the danger of international events which could upset all ordinary calculations based on the course of business as inferred from the records. It cannot be too often repeated that the stock market barometer is acting upon all the knowledge available. I recently asked one of the greatest financiers in Wall Street, often credited, by sensation-loving journals, with the most searching knowledge of financial conditions and their influence upon coming events, what sort of percentage of the available knowledge he supposed he had. He said, \"I have never worked that out. But if I had 50 per cent of all the knowledge which is reflected in the movement of stocks I am confident that I would be far better equipped than any other man in Wall Street.\" This was from a banker who handles the financing of great railroads and industrial corporations, whose foreign connections are of the very highest class. When he could confess this without false modesty to one he would not be foolish enough to deceive, how absurd must be the assumed omniscience of the \"financial octopus\" the politician is so fond of parading!"
+    },
+    {
+      "title": "The Line of Accumulation/Distribution and Confirmation Between the Averages",
+      "concept": "Dow Theory Confirmation",
+      "category": "trend-framework",
+      "tags": [
+        "confirmation",
+        "line",
+        "accumulation",
+        "distribution",
+        "breakout",
+        "dow-theory",
+        "industrial-average",
+        "rail-average"
+      ],
+      "synopsis": "A prolonged 'line' of closely bunched closing prices signals either accumulation or distribution, and a breakout from it indicates a directional change; this signal is only reliable when both the industrial and railroad averages confirm the same direction, even if not on the same day.",
+      "signals": [
+        "many days of narrow-range trading with fair volume forming a 'line'",
+        "price breaking decisively out of that line, up or down",
+        "confirmation: both averages eventually move in the same direction, though timing of highs/lows may differ",
+        "an unconfirmed new high/low in only one average is negligible — the last mutually confirmed turn stands as the true turning point"
+      ],
+      "psychology": "Extended sideways trading reflects informed participants quietly building or unwinding positions before the wider market recognizes the shift; investors who demand exact simultaneous confirmation from both averages misunderstand that the theory only requires directional agreement, not calendar precision.",
+      "keywords": {
+        "chart": [
+          "trading range breakout",
+          "line formation",
+          "Dow Jones Industrial Average confirmation",
+          "Dow Jones Railroad Average confirmation",
+          "June 1921 low"
+        ],
+        "news_sentiment": [
+          "accumulation phase",
+          "distribution phase",
+          "average breakout confirmation"
+        ]
+      },
+      "content": "A Needless Accuracy\n\nWe have come a long way in the reading of the barometer based upon Dow's Theory. We have seen that a \"line\" in the average — a succession of closing prices, over a sufficient number of days for a fair volume of trading within a narrow range — must indicate either accumulation or distribution; and that a movement of the average price out of that line, downward or upward, will confidently indicate a change in the general market direction of at least a secondary and even a primary character, which we can depend upon where either average is confirmed by the other.\n\nWe have also satisfied ourselves that the averages must confirm each other, although they may not break out of their respective lines on the same day or in the same week. It is sufficient if they take the same direction. It is by no means necessary, as experience shows, that the low or the high point of a primary movement should be made in both averages on the same day. All we assume is that the market has turned, with the two averages confirming, even although one of the averages subsequently makes a new low point or a new high point, but is not confirmed by the other. The previous lows or highs made by both averages may best be taken as representing the turn of the market.\n\nThis seems to be a difficulty which is still puzzling a number of people who expect an absolute mathematical accuracy from the averages, such as I would be the last to claim, if only for the reason that it is not needed. One critic believes that I am wrong in assuming that the low point of the last bear movement was in June, 1921, because the industrials made a lower point in the following August. But that lower point was not confirmed by the railroad average. Consequently, it is negligible from our point of view, although if it adds to the sum of that gentleman's certainty he will not go far wrong if he dates his upward movement from August and not from June."
+    },
+    {
+      "title": "The 1909 Double Top and Distribution That Warned the Bulls",
+      "concept": "Double Top",
+      "category": "reversal",
+      "tags": [
+        "double-top",
+        "bearish",
+        "distribution",
+        "reversal",
+        "topping-pattern",
+        "railroad-average",
+        "industrial-average",
+        "1909"
+      ],
+      "synopsis": "The railroad average peaked in August 1909 while the industrial average carved a double top across September, October, and early November before the bear market began; the drawn-out distribution gave bulls repeated chances to take profits near the highs.",
+      "signals": [
+        "two comparable high points separated in time within the same average (double top)",
+        "divergence in timing between the railroad and industrial average tops",
+        "distribution visible in a line preceding the eventual downturn",
+        "repeated failure to sustain new highs across several weeks, offering multiple exit opportunities before the primary decline is confirmed"
+      ],
+      "psychology": "A double top reflects the market's repeated failure to push convincingly to new highs, giving bulls multiple warnings to exit before sentiment turns to distribution and decline; it is not infallible but recurs often enough to be a useful caution.",
+      "keywords": {
+        "chart": [
+          "double top pattern",
+          "1909 bull market top",
+          "railroad average August 1909 high 134.46",
+          "industrial average November 1909 high 100.53"
+        ],
+        "news_sentiment": [
+          "distribution before decline",
+          "bull market top 1909",
+          "profit taking at highs",
+          "malefactors of great wealth Roosevelt"
+        ]
+      },
+      "content": "A Double Top in 1909\n\nIn the present discussion it will be useful to show the turn of the market to the bear side in 1909. This is likely to be confusing to our meticulous critics, because the railroad stocks made their high for the preceding bull movement at 134.46 in August, 1909; while the industrials made a high of 100.12 at the end of the following September, 100.50 early in October, and 100.53, the highest of the year, at the beginning of November. The last high, taken with that preceding, is an example of what is called a double top. It is by no means infallible, but is often useful; and experience has shown that when the market makes a double top or a double bottom in the averages there is strong reason for suspecting that the rise or decline is over. If, however, I say that a bull market saw its top in August, 1909, and that the bear market set in from that date, somebody will tell me that the bear movement cannot be said to have set in until the beginning of November. What does it matter? If we combine the condition exhibited then with what we have learned from a study of the line of distribution or accumulation, we shall see that distribution preceding an important downward turn, possibly secondary but proving to be primary in this case, had been in progress and had established its inevitable consequences, at any rate before the completion of the first week's trading of November, 1909.\n\nBulls of Stocks Well Warned\n\nThat seems to me about as adequate a barometrical indication as we dare expect from a gauge which has to take into consideration all the fallibility of human nature itself. Never was the bull of stocks given such repeated chances as in 1909 to take profits at the top, or a few points below it. In a previous discussion I have said that the bull market which originated in December, 1907, was actually almost unpopular. The previous bear market had predicted an era of corporation baiting, originated by President Roosevelt, who could never have foreseen the absurd lengths to which his animadversions upon 'malefactors of great wealth' would be carried, or the devastating implications which would be drawn by people much more ignorant and far less sincere than himself."
+    }
+  ]
+}

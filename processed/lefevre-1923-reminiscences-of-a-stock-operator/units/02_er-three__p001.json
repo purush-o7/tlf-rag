@@ -1,0 +1,176 @@
+{
+  "book": "lefevre-1923-reminiscences-of-a-stock-operator",
+  "chapter": "02_er-three",
+  "passage": 1,
+  "units": [
+    {
+      "title": "Being Right Yet Wiped Out by the Unusual",
+      "concept": null,
+      "category": "psychology",
+      "tags": [
+        "psychology",
+        "risk",
+        "tail-risk",
+        "uncertainty",
+        "neutral",
+        "unpredictability"
+      ],
+      "synopsis": "Even a correct directional forecast offers no protection against an unforeseen, unusual market event; the narrator argues that this very unpredictability is what makes speculation a test of judgment rather than mere arithmetic.",
+      "signals": [
+        "conviction that one's forecast is correct while price action still produces a total loss",
+        "a market event so unusual it falls outside normal expectations"
+      ],
+      "psychology": "Confidence in being 'dead right' is no shield against tail-risk events; the unpredictable element is what separates skilled speculation from bookkeeping, and it is precisely what develops a trader's judgment.",
+      "keywords": {
+        "chart": [
+          "volatility spike",
+          "black swan move",
+          "gap event",
+          "unprecedented price swing"
+        ],
+        "news_sentiment": [
+          "unexpected market event",
+          "black swan",
+          "market shock",
+          "unprecedented volatility"
+        ]
+      },
+      "content": "Everything happened as I had foreseen. I was dead right\nand—I lost every cent I had! I was wiped out by\nsomething that was unusual. If the unusual never\nhappened there would be no difference in people and\nthen there wouldn't be any fun in life. The game would\nbecome merely a matter of addition and subtraction. It\nwould make of us a race of bookkeepers with plodding\nminds. It's the guessing that develops a man's brain\npower. Just consider what you have to do to guess right."
+    },
+    {
+      "title": "Tape Lag and Catastrophic Slippage in a Fast Market",
+      "concept": "Slippage / Execution Risk",
+      "category": "risk",
+      "tags": [
+        "risk",
+        "slippage",
+        "execution",
+        "bearish",
+        "volatility",
+        "short-covering",
+        "market-order"
+      ],
+      "synopsis": "In an extremely volatile, high-volume market the ticker tape ran far behind actual prices, so market orders filled dozens of points worse than expected, turning a correctly-timed short into a catastrophic loss once the trader covered and flipped long at already-stale prices.",
+      "signals": [
+        "enormous transaction volume with unprecedented price swings",
+        "the tape running far behind real-time execution prices",
+        "market orders filling well away from the last printed quote",
+        "reflexive belief that a violent decline must be near its bottom ('the market was not going to drop right through to China')"
+      ],
+      "psychology": "Overconfidence that a violent decline signals a bottom, combined with reliance on a delayed tape, compounds losses—first on the short, then on the reflexive long entered at a reference price that was no longer real.",
+      "keywords": {
+        "chart": [
+          "tape lag",
+          "slippage",
+          "gap down",
+          "high volume selloff",
+          "short covering rally"
+        ],
+        "news_sentiment": [
+          "market crash",
+          "panic selling",
+          "exchange congestion",
+          "order execution delays"
+        ]
+      },
+      "content": "The market fairly boiled, as I had expected. The\ntransactions were enormous and the fluctuations\nunprecedented in extent. I put in a lot of selling orders at\nthe market. When I saw the opening prices I had a fit, the\nbreaks were so awful. My brokers were on the job. They\nwere as competent and conscientious as any; but by the\ntime they executed my orders the stocks had broken\ntwenty points more. The tape was way behind the market\nand reports were slow in coming in by reason of the\nawful rush of business. When I found out that the stocks I\nhad ordered sold when the tape said the price was, say,\n100 and they got mine off at 80, making a total decline of\nthirty or forty points from the previous night's close, it\nseemed to me that I was putting out shorts at a level that\nmade the stocks I sold the very bargains I had planned to\nbuy. The market was not going to drop right through to\nChina. So I decided instantly to cover my shorts and go\nlong.\n\nMy brokers bought; not at the level that had made me\nturn, but at the prices prevailing in the Stock Exchange\nwhen their floor man got my orders. They paid an\naverage of fifteen points more than I had figured on. A\nloss of thirty-five points in one day was more than\nanybody could stand."
+    },
+    {
+      "title": "Trading at the Market, Not on a Limit — Betting on the Big Move",
+      "concept": "Market Orders vs Limit Orders (Trading Philosophy)",
+      "category": "trend-framework",
+      "tags": [
+        "trading-philosophy",
+        "market-order",
+        "limit-order",
+        "big-picture",
+        "neutral",
+        "discipline"
+      ],
+      "synopsis": "The narrator concludes that tape-reading and exact price limits are not enough; real profit comes from refusing to bet on the next few ticks and instead anticipating major moves, always trading at the market rather than with a limit.",
+      "signals": [
+        "a persistent divergence between the printed tape price and the actual executed price",
+        "chasing small quotation moves instead of the larger trend",
+        "using price limits that cause missed fills as the market runs away without the trader"
+      ],
+      "psychology": "The urge to control the exact fill price is a symptom of small, 'piking' bets; letting go of that need and focusing on the market's big direction is what separates a real speculator from a bucket-shop gambler.",
+      "keywords": {
+        "chart": [
+          "trend following",
+          "market order fill",
+          "breakout continuation",
+          "big move anticipation"
+        ],
+        "news_sentiment": [
+          "trading discipline",
+          "speculation philosophy",
+          "market timing strategy"
+        ]
+      },
+      "content": "The ticker beat me by lagging so far behind the market. I\nwas accustomed to regarding the tape as the best little\nfriend I had because I bet according to what it told me.\nBut this time the tape double-crossed me. The\ndivergence between the printed and the actual prices\nundid me. It was the sublimation of my previous\nunsuccess, the selfsame thing that had beaten me\nbefore. It seems so obvious now that tape reading is not\nenough, irrespective of the brokers' execution, that I\nwonder why I didn't then see both my trouble and the\nremedy for it.\n\nI did worse than not see it; I kept on trading, in and out,\nregardless of the execution. You see, I never could trade\nwith a limit. I must take my chances with the market. That\nis what I am trying to beat—the market, not the particular\nprice. When I think I should sell, I sell. When I think stocks\nwill go up, I buy. My adherence to that general principle\nof speculation saved me. To have traded at limited prices\nsimply would have been my old bucket-shop method\ninefficiently adapted for use in a reputable commission\nbroker's office. I would never have learned to know what\nstock speculation is, but would have kept on betting on\nwhat a limited experience told me was a sure thing.\n\nWhenever I did try to limit the prices in order to minimize\nthe disadvantages of trading at the market when the\nticker lagged, I simply found that the market got away\nfrom me. This happened so often that I stopped trying. I\ncan't tell you how it came to take me so many years to\nlearn that instead of placing piking bets on what the next\nfew quotations were going to be, my game was to\nanticipate what was going to happen in a big way."
+    },
+    {
+      "title": "Drawdown, Stubbornness, and the Drive to Return to Wall Street",
+      "concept": null,
+      "category": "psychology",
+      "tags": [
+        "psychology",
+        "drawdown",
+        "persistence",
+        "reputation",
+        "behavioral-bias",
+        "proxy-trading"
+      ],
+      "synopsis": "Repeated cycles of making and losing large stakes left the narrator wiser but broke; determined to rebuild a stake, he tried sneaking back into the bucket shops through a proxy trader, only to be caught and barred once the shop noticed the friend only traded decisively when he was around.",
+      "signals": [
+        "inability to articulate or solve one's own trading problem despite repeated losses",
+        "escalating lifestyle costs outpacing trading profits",
+        "attempting to disguise one's own orders behind a friend's account",
+        "shop staff noticing a proxy trader only acts when tipped off by a known sharp trader"
+      ],
+      "psychology": "Being 'wrong so consistently' is more painful than the money lost; the drive to prove oneself right again pulls the trader back into the game even without a clear fix, while wary bucket shops police against known traders hiding behind proxies.",
+      "keywords": {
+        "chart": [],
+        "news_sentiment": [
+          "trader comeback",
+          "boom bust cycle",
+          "broker blacklist",
+          "proxy trading detected"
+        ]
+      },
+      "content": "After my May ninth mishap I plugged along, using a\nmodified but still defective method. If I hadn't made\nmoney some of the time I might have acquired market\nwisdom quicker. But I was making enough to enable me\nto live well. I liked friends and a good time. I was living\ndown the Jersey Coast that summer, like hundreds of\nprosperous Wall Street men. My winnings were not quite\nenough to offset both my losses and my living expenses.\n\nI didn't keep on trading the way I did through\nstubbornness. I simply wasn't able to state my own\nproblem to myself, and, of course, it was utterly hopeless\nto try to solve it. I harp on this topic so much to show\nwhat I had to go through before I got to where I could\nreally make money. My old shotgun and BB shot could\nnot do the work of a high-power repeating rifle against\nbig game.\n\nEarly that fall I not only was cleaned out again but I was\nso sick of the game I could no longer beat that I decided\nto leave New York and try something else some other\nplace. I had been trading since my fourteenth year. I had\nmade my first thousand dollars when I was a kid of\nfifteen, and my first ten thousand before I was twenty-\none. I had made and lost a ten-thousand-dollar stake\nmore than once. In New York I had made thousands and\nlost them. I got up to fifty thousand dollars and two days\nlater that went. I had no other business and knew no\nother game. After several years I was back where I began,\nNo—worse, for I had acquired habits and a style of living\nthat required money; though that part didn't bother me\nas much as being wrong so consistently.\n\nWell, I went home. But the moment I was back I\nknew that I had but one mission in life and that\nwas to get a stake and go back to Wall Street. That\nwas the only place in the country where I could\ntrade heavily. Some day, when my game was all right. I'd\nneed such a place. When a man is right he wants to get\nall that is coming to him for being right.\n\nI didn't have much hope, but, of course, I tried to get into\nthe bucket shops again. There were fewer of them and\nsome of them were run by strangers. Those who\nremembered me wouldn't give me a chance to show\nthem whether I had gone back as a trader or not. I told\nthem the truth, that I had lost in New York whatever I had\nmade at home; that I didn't know as much as I used to\nthink I did; and that there was no reason why it should\nnot now be good business for them to let me trade with\nthem. But they wouldn't. And the new places were\nunreliable. Their owners thought twenty shares was as\nmuch as a gentleman ought to buy if he had any reason\nto suspect he was going to guess right.\n\nI needed the money and the bigger shops were taking in\nplenty of it from their regular customers. I got a friend of\nmine to go into a certain office and trade. I just sauntered\nin to look them over. I again tried to coax the order clerk\nto accept a small order, even if it was only fifty shares. Of\ncourse he said no. I had rigged up a code with this friend\nso that he would buy or sell when and what I told him.\n\nBut that only made me chicken feed. Then the office\nbegan to grumble about taking my friend's orders. Finally\none day he tried to sell a hundred St. Paul and they shut\ndown on him.\n\nWe learned afterward that one of the customers saw us\ntalking together outside and went in and told the office,\nand when my friend went up to the order clerk to sell that\nhundred St. Paul the guy said:\n\n\"We're not taking any selling orders in St. Paul, not from\nyou.\"\n\n\"Why, what's the matter, Joe?\" asked my friend.\n\n\"Nothing doing, that's all,\" answered Joe.\n\n\"Isn't that money any good? Look it over. It's all there.\"\n\nAnd my friend passed over the hundred—my hundred—in\ntens. He tried to look indignant and I was looking\nunconcerned; but most of the other customers were\ngetting close to the combatants, as they always did when\nthere was loud talking or the slightest semblance of a\nscrap between the shop and any customer. They wanted\nto get a line on the merits of the case in order to get a\nline on the solvency of the concern.\n\nThe clerk, Joe, who was a sort of assistant manager, came\nout from behind his cage, walked up to my friend, looked\nat him and then looked at me.\n\n\"It's funny,\" he said slowly—\"it's damned funny that you\nnever do a single thing here when your friend Livingston\nisn't around. You just sit and look at the board by the\nhour. Never a peep. But after he comes in you get busy all\nof a sudden. Maybe you are acting for yourself; but not in\nthis office any more. We don't fall for Livingston tipping\nyou off.\""
+    },
+    {
+      "title": "Bucket Shop Touts and the Phony Rebate Scheme",
+      "concept": "Broker Fraud / Commission Rebate Scam",
+      "category": "general",
+      "tags": [
+        "fraud",
+        "bucket-shop",
+        "broker-scam",
+        "commission-rebate",
+        "psychology",
+        "greed"
+      ],
+      "synopsis": "A stranger named Roberts, posing as a friendly fellow trader, tries to lure the narrator into a supposedly well-connected wire house that secretly rebates commissions and charges hidden extra fees—an arrangement the narrator immediately recognizes as touting for a disreputable operation.",
+      "signals": [
+        "unsolicited stranger praising a firm with implausible reach ('branches in seventy-eight cities')",
+        "claims of special, secret rebate or commission-splitting arrangements with legitimate exchange members",
+        "vague reassurances ('there are ways and ways of rebating so nobody can squeal') when pressed for detail",
+        "emphasis on catering warmly to small, out-of-town customers as the hook",
+        "hidden extra charges ('a thirty-second extra') applied selectively to inactive accounts"
+      ],
+      "psychology": "The tout exploits the narrator's urgent need for a new stake and his own complaint about poor execution, offering a too-good-to-be-true fix; spotting the fraud requires knowing that a genuine Stock Exchange firm never splits commissions.",
+      "keywords": {
+        "chart": [],
+        "news_sentiment": [
+          "broker fraud scheme",
+          "bucket shop scam",
+          "commission rebate fraud",
+          "unregistered brokerage"
+        ]
+      },
+      "content": "Well, that stopped my board money. But I had made a few\nhundred more than I had spent and I wondered how I\ncould use them, for the need of making enough money to\ngo back to New York with was more urgent than ever. I\nfelt that I would do better the next time. I had had time to\nthink calmly of some of my foolish plays; and then, one\ncan see the whole better when one sees it from a little\ndistance. The immediate problem was to make the new\nstake.\n\nOne day I was in a hotel lobby, talking to some fellows I\nknew, who were pretty steady traders. Everybody was\ntalking stock market. I made the remark that nobody\ncould beat the game on account of the rotten execution\nhe got from his brokers, especially when he traded at the\nmarket, as I did.\n\nA fellow piped up and asked me what particular brokers I\nmeant.\n\nI said, \"The best in the land,\" and he asked who might\nthey be. I could see he wasn't going to believe I ever\ndealt with first-class houses.\n\nBut I said, \"I mean, any member of the New York Stock\nExchange. It isn't that they are crooked or careless, but\nwhen a man gives an order to buy at the market he never\nknows what that stock is going to cost him until he gets a\nreport from the brokers. There are more moves of one or\ntwo points than of ten and fifteen. But the outside trader\ncan't catch the small rises or drops because of the\nexecution. I'd rather trade in a bucket shop any day in the\nweek, if they'd only let a fellow trade big.\"\n\nThe man who had spoken to me I had never seen before.\nHis name was Roberts. He seemed very friendly\ndisposed. He took me aside and asked me if I had ever\ntraded in any of the other exchanges, and I said no. He\nsaid he knew some houses that were members of the\nCotton Exchange and the Produce Exchange and the\nsmaller stock exchanges. These firms were very careful\nand paid special attention to the execution. He said that\nthey had confidential connections with the biggest and\nsmartest houses on the New York Stock Exchange and\nthrough their personal pull and by guaranteeing a\nbusiness of hundreds of thousands of shares a month\nthey got much better service than an individual customer\ncould get.\n\n\"They really cater to the small customer,\" he said. \"They\nmake a specialty of out-of-town business and they take\njust as much pains with a ten-share order as they do with\none for ten thousand. They are very competent and\nhonest.\"\n\n\"Yes. But if they pay the Stock Exchange house the\nregular eighth commission, where do they come in?\"\n\n\"Well, they are supposed to pay the eighth. But—you\nknow!\" He winked at me.\n\n\"Yes,\" I said. \"But the one thing a Stock Exchange firm will\nnot do is to split commissions. The governors would\nrather a member committed murder, arson and bigamy\nthan to do business for outsiders for less than a kosher\neighth. The very life of the Stock Exchange depends\nupon their not violating that one rule.\"\n\nHe must have seen that I had talked with Stock Exchange\npeople, for he said, \"Listen! Every now and then one of\nthose pious Stock Exchange houses is suspended for a\nyear for violating that rule, isn't it? There are ways and\nways of rebating so nobody can squeal.\" He probably saw\nunbelief in my face, for he went on: \"And besides, on\ncertain kinds of business we—I mean, these wire houses\n—charge a thirty-second extra, in addition to the eighth\ncommission. They are very nice about it. They never\ncharge the extra commission except in unusual cases,\nand then only if the customer has an inactive account. It\nwouldn't pay them, you know, otherwise. They aren't in\nbusiness exclusively for their health.\"\n\nBy that time I knew he was touting for some phony\nbrokers.\n\n\"Do you know any reliable house of that kind?\" I asked\nhim.\n\n\"I know the biggest brokerage firm in the United States,\"\nhe said. \"I trade there myself. They have branches in\nseventy-eight cities in the United States and Canada.\nThey do an enormous business. And they couldn't very\nwell do it year in and year out if they weren't strictly on\nthe level, could they?\""
+    }
+  ]
+}

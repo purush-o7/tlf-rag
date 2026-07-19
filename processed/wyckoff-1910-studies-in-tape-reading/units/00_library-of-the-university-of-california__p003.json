@@ -1,0 +1,186 @@
+{
+  "book": "wyckoff-1910-studies-in-tape-reading",
+  "chapter": "00_library-of-the-university-of-california",
+  "passage": 3,
+  "units": [
+    {
+      "title": "Market Orders vs. Limited Orders in Tape Reading",
+      "concept": null,
+      "category": "risk",
+      "tags": [
+        "order-execution",
+        "market-order",
+        "limit-order",
+        "neutral",
+        "tape-reading",
+        "scale-trading"
+      ],
+      "synopsis": "Wyckoff argues the tape reader should place orders 'at the market' rather than haggling over fractions with limited orders, since trying to save small amounts costs more in missed moves and broken concentration; limited orders are only justified in scale buying/selling.",
+      "signals": [
+        "Bid and asked prices in big active stocks are usually 1/8 apart",
+        "Use 'at the market' orders when opening or closing a trade",
+        "Avoid limited orders when closing out a trade in a fast-moving market",
+        "Limited/scale orders are acceptable specifically for scale buying or selling"
+      ],
+      "psychology": "Refusing to pay a small extra fraction (loss aversion over trivial cost) causes traders to miss the psychological moment to act; haggling over eighths upsets poise and breaks the trader's concentration on the tape, echoed in the analogy of refusing to pay $2 extra train fare and so never making the trip.",
+      "keywords": {
+        "chart": [
+          "bid ask spread",
+          "market order execution",
+          "limit order slippage",
+          "scale trading"
+        ],
+        "news_sentiment": [
+          "order execution psychology",
+          "trading discipline fractions"
+        ]
+      },
+      "content": "To return to the question of giving\norders: Anyone who says, \"This stock\nshould be bought but I will not pay }i\nabove my price for it,\" is like a man\nwho thinks he can make certain money\nif he could but get to Chicago. Arriv-\ning at the ticket office he finds that the\nfare is $2 more than he expected, but\nthough well heeled, he refuses to pay\nthe required amount and abandons the\ntrip.\n\nIf you don't get aboard your train,\nyou'll never arrive.\n\nGiving limited orders loses more good\ndollars than it saves. We refer, of\ncourse, to orders in the big, active stocks,\nwherein the bid and asked prices are\nusually }i apart. Especially is this true\nin closing out a trade. Many foolish\npeople are interminably hung up because\nthey try to save eighths by giving limit-\ned orders in a market that is running\naway from them.\n\nFor the Tape Reader there is a\npsychological moment when he must\nopen or close his trade. His orders\nmust therefore be \"at the market.,,\nHaggling over fractions will make him\nlose the thread of the tape, upset his\npoise and interrupt the workings of his\nmental machinery.\n\nIn scale buying or selling it is obvi-\nous that limited orders must be used.\nThere are certain other times when they\nare of advantage, but as the Tape\nReader generally goes with the trend\nit is a case of \"get on or get left.\"\nBy all means \"get on.\""
+    },
+    {
+      "title": "Selecting Stocks for Active Trading — High-Priced Issues",
+      "concept": null,
+      "category": "general",
+      "tags": [
+        "stock-selection",
+        "volatility",
+        "high-priced-stocks",
+        "point-fluctuation",
+        "tape-reading",
+        "us-equities",
+        "neutral"
+      ],
+      "synopsis": "Wyckoff reasons that high-priced stocks give more daily point movement per fixed commission/tax cost than low-priced stocks, making them the better choice for a tape reader trading fixed share lots, though very high-priced stocks like Great Northern have bid-ask spreads too wide for rapid in-and-out trading.",
+      "signals": [
+        "Compare average daily point fluctuation across price tiers (e.g., ~150-priced stock averages 2.5 points/day vs. ~50-priced stock averaging 1 point/day)",
+        "Commission and tax costs are fixed regardless of share price, so higher-priced stocks yield more movement per dollar of cost",
+        "Check total point range covered over a year or cycle (e.g., Union Pacific ~95 5/8 points vs. Steel common ~28 points)",
+        "Avoid very high-priced/wide-swinging stocks where bid-ask spread is too wide for rapid in-and-out trading (e.g., Great Northern at 300+)"
+      ],
+      "psychology": "",
+      "keywords": {
+        "chart": [
+          "high priced stock volatility",
+          "daily point range comparison",
+          "union pacific range",
+          "steel common range",
+          "great northern"
+        ],
+        "news_sentiment": [
+          "stock selection criteria for active trading"
+        ]
+      },
+      "content": "Selection This is an important matter, and\nof Stocks should be decided in a general way be-\nfore one starts to trade. Let's nose\naround a little and see what we can\nreason out.\n\nIf you are trading in ioo-share lots,\nyour stock must move your way one\npoint to make $100 profit.\n\nWhich class of stocks are most\nlikely to move a point? Answer: The\nhigh-priced issues.\n\nLooking over the records we find that\ni stock selling around 150 will average\n2j4 points fluctuation a day, while one\nselling at 50 wrll -average only one point.\nConsequently, you have 2]/2 times more\naction in the higher priced stock.\n\nThe commission and tax charges are\nthe same in both. Interest charges are\nthree times as large, but this is an in-\nsignificant item to the Tape Reader who\ncloses out his trades each day.\n\nThe higher priced stocks also cover\na greater number of points during the\nyear or cycle than those of lower price\n— Union Pacific from 195% down to\npar (95% points), against Steel common\nfrom 50% down to 21% (28^ points)\nbeing recent striking examples. Stocks\nlike Great Northern, although en-\njoying a much wider range, are not\ndesirable for trading purposes when up\nto 300 or more — fluctuations and bid and\nasked prices are too far apart to per-\nmit rapid in-and-out trading."
+    },
+    {
+      "title": "Characteristics of the Leading Market Stocks",
+      "concept": null,
+      "category": "general",
+      "tags": [
+        "leading-stocks",
+        "union-pacific",
+        "reading-railroad",
+        "steel-common",
+        "st-paul",
+        "amalgamated-copper",
+        "smelters",
+        "market-leadership"
+      ],
+      "synopsis": "Wyckoff profiles the six stocks that drive the general market's trend, ranking Union Pacific first for its floating supply, wide swings, and sensitivity to sentiment, Reading second as the best short-selling medium, and describing why Steel, St. Paul, Amalgamated, and Smelters are less ideal but sometimes useful for tape reading.",
+      "signals": [
+        "Large floating supply, broad market, and popularity with floor traders (Union Pacific)",
+        "Scarcity of floating supply shown by frequent 1/8-point fluctuations between sales (Reading)",
+        "Large shares outstanding causing lumbering, narrow daily swings (Steel common, ~1 point/day)",
+        "Automatic response to market temper with wide daily swings (St. Paul)",
+        "Heavy manipulation producing erratic, sometimes hard-to-follow action (Smelters)",
+        "Compare current price to dividend rate/equities to judge whether a stock is under- or over-valued for trading bias"
+      ],
+      "psychology": "Union Pacific 'responds instantly to every wave of sentiment' because Harriman and associates keep the speculating public on tip-toe; heavily manipulated issues like Smelters become erratic because insiders control supply and timing of moves.",
+      "keywords": {
+        "chart": [
+          "union pacific stock 1907",
+          "reading railroad stock",
+          "steel common stock",
+          "st paul stock",
+          "amalgamated copper stock",
+          "smelters stock"
+        ],
+        "news_sentiment": [
+          "harriman group railroads",
+          "1907 market leadership stocks",
+          "railroad stock manipulation"
+        ]
+      },
+      "content": "The trend of the general market is Important\nlargely made by the following stocks, Stocks\nin the order named:\n\nUnion Pacific\n\nReading\n\nSteel Common\n\nSt. Paul\n\nAmalgamated\n\nSmelters\n\nUnion Pacific is the leader because it\nis the pivotal stock of the Harriman\ngroup, there is a large floating supply,\na broad market and wide swings ; it is\npopular with floor traders, big and little.\nSouthern Pacific is its running mate, but\nowing to the smaller number of shares\nof the latter afloat, it seldom dis-\nputes for the leadership. The speculative\npossibilities in Union Pacific are so\nenormous, and the methods ■ of Harri-\nman and his associates so calculated to\nkeep the public on tip-toe that the stock\nresponds instantly to every wave of sen-\ntiment.\n\nReading from the top to the bottom Reading\nof the last swing (164 to 70l/2) made\n94^2 points, practically the same as\nUnion Pacific. Its daily swings also\nabout correspond. There is only $70,-\n000,000 of it outstanding. The floating\nsupply is small, owing to the large blocks\nthat are held by other roads, or by per-\nmanent investors. Hence, it is easy to\nmanipulate. The comparative scarcity\nof the stock is shown in the fre-\nquency of ]/^ point fluctuations between\nsales.\n\nIt is a very satisfactory stock for Tape\nReading operations.\n\nSteel common is lumbering in its\nmovements, thus reflecting the five mil-\nlion shares outstanding and the conse-\nquent widespread public interest. It is\nuseful as a barometer of the market and\nof public sentiment, but its swings, are\nrarely wide enough for the Tape Reader,\nas they average only about a point a\nday.\n\nSt. Paul is one of the truest stocks\nfor trading purposes. It is manipulat-\ned at times, but generally it responds\nautomatically to the slightest change in\nmarket temper. Its daily movements are\nwide, about equal to Union Pacific and\nReading. Its last big swing was 106\npoints.\n\nAmalgamated is at present only a sec-\nondary leader, and taking the year\nthrough not nearly as satisfactory to\ndeal in as some of the others above men-\ntioned. Its swing in 1907 was about\n80 points.\n\nSmelters is one of the most highly\nmanipulated issues on the list, erratic,\noften difficult to follow, at other times\neasy. Its daily range is usually equal\nto any of the others, and its last big\nswing was about 116 points. One gets\nplenty of action in Smelters, but not\nnearly the steadiness, nor the clearly de-\nfined trend prevailing in the big rail-\nroads.\n\nAs a result of observation and years\nof trading experience, we prefer Union\nPacific to any other, because of the\nqualities to which we have referred. In\nits present range (between 160 and 170)\nit is below the price warranted by its\ndividend rate and equities. This makes\nit especially responsive to bullish news\nand better adapted for trading on the\nlong side.\n\nIf obliged to choose a second stock,\nReading would appeal to us as offering\nthe next greatest advantages. While\nReading contains enormous intrinsic\nvalue it is at present a 4 per cent, stock\nselling in the 130s — a price scarcely war-\nranted if its rate were increased to 5\nper cent. So, for the time being at least,\nReading affords the best medium for\nshort selling.\n\nThese two issues are the chief hinges\non which the door of the market turns\n— Union the upper, Reading the lower\nhinge. It is unnecessary for anyone to\ngo beyond these except in times when\nthe industrials dominate the market; in\nthis case, Amalgamated, Smelters or\nSteel will replace them temporarily."
+    },
+    {
+      "title": "Concentrate on One Stock — Avoid Guesswork Trading",
+      "concept": null,
+      "category": "behavioral-bias",
+      "tags": [
+        "concentration",
+        "discipline",
+        "guesswork",
+        "overtrading",
+        "diversification-risk",
+        "psychology",
+        "neutral"
+      ],
+      "synopsis": "Wyckoff advises trading one stock at a time and studying it exhaustively, because each stock has its own distinct 'habits,' and spreading trades across several stocks on vague hunches rather than reasoned analysis is a chief cause of public losses.",
+      "signals": [
+        "Study one stock's price level, volume, floating supply, investment value, and manipulation pattern in depth",
+        "Concentrate a full position (e.g., 300 shares) in the single stock best understood or most entitled to move, rather than splitting across several",
+        "Watch for trading decisions driven by vague 'thinks' about several stocks at once as a red flag"
+      ],
+      "psychology": "The 'popular' and unsuccessful method is trading on loose impressions ('I think the market's a sale...') rather than reasoned analysis; scattering attention across many stocks at once is compared to chasing a drove of pigs — watching one lets the others escape, reflecting a failure of focus and discipline.",
+      "keywords": {
+        "chart": [
+          "single stock focus trading",
+          "position concentration"
+        ],
+        "news_sentiment": [
+          "trading discipline concentration psychology",
+          "overtrading multiple stocks"
+        ]
+      },
+      "content": "It is better for a Tape Reader to trade\nin one stock than two or more. Stocks\nhave habits and characteristics which\nare as distinct as those of human beings\nor animals. By a close study the trader\nbecomes intimately acquainted with\nthese habits and is able to anticipate the\nstock's action under given circumstances.\nA stock may be stubborn, sensitive, ir-\nresponsive, complaisant, aggressive; it\nmay dominate the tape or trail along be-\nhind the rest; it is whimsical and co-\nquettish; it may whisper, babble like a\nbrook or roar like a cataract. Its moods\nmust be studied if you would know it\nand bend it to your will.\n\nStudy implies concentration. A per-\nson who trades in a dozen stocks at a\ntime cannot concentrate on one.\n\nThe popular method of trading (which\nmeans the unsuccessful way) is to say:\n\n\"I think the market's a sale. Smel-\nters, Copper and St. Paul have had the\nbiggest rise lately; they ought to have\na good reaction; sell a hundred of each\nfor me.\"\n\nTrades based on thinks seldom pan\nout well. The selection of two or three\nstocks by guesswork instead of one by\nreason and analysis explains many of\nthe public's losses. If a trader wishes\nto trade in three hundred shares, let\nhim sell that quantity of the stock\nConcentrate which he knows most about, or which\nis entitled to the greatest decline. Un-\nless he is playing the long swing he in-\njures his chances by trading in a lot of\nstocks at once. It's like chasing a drove\nof pigs — while you're watching this one\nthe others get away.\n\nBetter to concentrate on one or two\nstocks and study them exhaustively. You\nwill find that what applies to one does\nnot always fit the other: each must be\njudged on its own merits. The vary-\ning price levels, volumes, percentage of\nfloating supply, investment values, the\nmanipulation and other factors, all tend\nto produce a different combination in\neach particular case."
+    },
+    {
+      "title": "The Market as a Complete Organism — Sympathetic Movements",
+      "concept": "Sympathetic Movement",
+      "category": "trend-framework",
+      "tags": [
+        "market-breadth",
+        "sympathy-moves",
+        "distribution",
+        "leadership-divergence",
+        "bearish",
+        "union-pacific",
+        "1907"
+      ],
+      "synopsis": "Wyckoff uses the September 1907 Union Pacific top to show that a tape reader must watch the whole market, not just his chosen leading stock, since heavy selling in other stocks beneath a leader's apparent strength signals distribution and an imminent reversal; he likens the market to a human body where weakness in unrelated 'members' sympathetically affects even a strong backbone stock.",
+      "signals": [
+        "Leader stock still advancing while other major stocks show heavy selling underneath the strength = hidden distribution",
+        "Watch for the point where supporting orders in the leader are withdrawn after liquidation elsewhere completes",
+        "A stock breaking down for a purely local/unrelated reason can drag down unrelated issues sympathetically",
+        "After a distribution top, watch for the subsequent accumulation level or support zone for a rally"
+      ],
+      "psychology": "Distribution occurs 'under cover of' apparent strength in the market leader, masking the true turning point from anyone watching only one stock; the body analogy shows how localized weakness or shock (a crushed finger causing a faint) can ripple through the whole system even though the injury itself is unrelated to other parts.",
+      "keywords": {
+        "chart": [
+          "union pacific 1907 top",
+          "pre-election break 1907",
+          "market breadth divergence",
+          "distribution top pattern",
+          "brooklyn rapid transit 1907"
+        ],
+        "news_sentiment": [
+          "1907 panic market top",
+          "union pacific harriman group",
+          "market breadth analysis leaders vs laggards"
+        ]
+      },
+      "content": "III. The Stock List Analyzed\n\nStock Now\n\ni\n\nN the last chapter we referred\nto Union Pacific as the most de-\nsirable stock for active trading.\nThe \"Analyst\" informs us that\nhe once made a composite chart of the\nprincipal active stocks, for the purpose\nof ascertaining which, in its daily fluc-\ntuations, followed the course of the gen-\nThe ^Best eral market most accurately. He found\nUnion Pacific was what might be called\nthe market backbone, while the others,\nespecially Reading, frequently showed\nerratic tendencies, running up or down,\nmore or less contrary to the general\ntrend. Of all the issues under inspec-\ntion, none possessed the all-around\nsteadiness and general desirability for\ntrading purposes displayed by Union Pa-\ncific.\n\nBut the Tape Reader, even if he de-\ncides to operate exclusively in one\nstock, cannot close his eyes to what is\ngoing on in others. Frequent oppor-\ntunities occur elsewhere. In proof of\nthis, take the market in the early fall\nof 1907 : Union Pacific was the leader\nthroughout the rise from below 150 to\n1675H3. For three or four days before\nthis advance culminated, heavy selling\noccurred in Reading, St. Paul, Copper,\nSteel and Smelters, under cover of the\nstrength in Union. This made the turn-\ning point of the market as clear as\ndaylight. One had only to go short p*\nReading and await the break, or he could\nhave played Union with a close stop,\nknowing that the whole market would\ncollapse as soon as Union turned down-\nward. When the liquidation in other\nstocks was completed, Union stopped ad-\nvancing, the supporting orders were\nwithdrawn, and the \"pre-election break\"\ntook place. This amounted to over 20\npoints in Union, with proportionate de-\nclines in the rest of the list.\n\nThe operator who was watching only Market\nUnion would have been surprised at Broadly\nthis; but had he viewed the market as\na complete organism he must have seen\nwhat was coming. Knowing the point of\ndistribution, he would be on the lookout\nfor the accumulation which must follow,\nor at least the level where support\nwould be forthcoming. Had he been ex-\npert enough to detect this, quick money\ncould have been made on the subsequent\nrally.\n\nWhile Union Pacific at present con-\nstitutes the backbone, this important\nmember is only one part of the market\nbody, which after all is very like the\nphysical structure of a human being.\n\nTo get this point clearly in mind, let\nus draw on our imaginations a little:\nUnion is strong and advancing; sudden-\nly New York Central develops an attack\nof gout; Consolidated Gas goes off on a\nspree; American Ice becomes nauseat-\ningly weak; Southern Railway develops\ntyphoid ; Great Western cannot meet ex-\npenses, and is prostrated. There may be\nnothing at all the matter with the back-\nbone, but its strength will be affected\nby sickness or excesses among the other\nmembers.\nSympathetic A bad break may come in Brooklyn\n\nMovements Rapid Transit, occasioned by some po-\nlitical attack, or other purely local in-\nfluence. This cannot possibly affect the\nbusiness of the grangers, transcontinen-\ntal, or coalers, yet St. Paul, Union, and\nReading decline as much as B. R. T. A\nperson whose finger is crushed will\nsometimes faint from the shock to his\nnervous system, although the injured\nmember will in no wise affect the other\nmembers or functions of the body."
+    }
+  ]
+}

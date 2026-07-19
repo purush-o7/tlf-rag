@@ -1,0 +1,122 @@
+{
+  "book": "hamilton-1922-stock-market-barometer",
+  "chapter": "05_chapter-vi",
+  "passage": 0,
+  "units": [
+    {
+      "title": "Manipulation Cannot Create Major Market Movements",
+      "concept": null,
+      "category": "trend-framework",
+      "tags": [
+        "primary-trend",
+        "bull-market",
+        "bear-market",
+        "manipulation",
+        "distribution",
+        "neutral",
+        "long-term",
+        "equities"
+      ],
+      "synopsis": "Hamilton argues that while individual stocks or short-term moves can be manipulated, primary bull and bear markets are always vindicated by genuine business facts and are financially impossible to manufacture, since even the largest historical distribution operations (e.g., Keene in Amalgamated Copper and U.S. Steel) required trading volumes many multiples of the shares actually placed.",
+      "signals": [
+        "Every primary bull and every primary bear market has been vindicated by the facts of general business before its close",
+        "Distributing a block of stock requires trading far more shares than the block itself (Keene traded an estimated ~700,000 shares to distribute 220,000 shares of Amalgamated Copper)",
+        "Manufacturing a genuine primary bull market via manipulation would require financing in the billions of dollars, beyond the capacity of a syndicate of all major banks combined",
+        "Overspeculation or over-liquidation naturally appears in the final stage of a primary swing — this is excess, not manipulation",
+        "Even backing from Standard Oil and Morgan banking interests was insufficient for one operator to move a broad primary trend, only to distribute individual issues"
+      ],
+      "psychology": "The public assumes hidden manipulators secretly control the market's major direction, but manipulators can only ever influence individual stocks or short-term price action; the primary trend is the unmanipulable, aggregated verdict of the entire trading public reacting to real business conditions.",
+      "keywords": {
+        "chart": [
+          "primary bull market",
+          "primary bear market",
+          "Dow Jones Railroad Average",
+          "Dow Jones Industrial Average",
+          "distribution volume"
+        ],
+        "news_sentiment": [
+          "stock market manipulation allegations",
+          "pool operations Wall Street",
+          "syndicate stock distribution",
+          "Federal Reserve market intervention"
+        ]
+      },
+      "content": "Major Movements Are Unmanipulated\n\nOne of the greatest of misconceptions, that which has militated most against the usefulness of the stock market barometer, is the belief that manipulation can falsify stock market movements otherwise authoritative and instructive. The writer claims no more authority than may come from twenty-six years of stark intimacy with Wall Street, preceded by practical acquaintance with the London Stock Exchange, the Paris Bourse and even that wildly speculative market in gold shares, ''Between the Chains,\" in Johannesburg in 1895. But in all that experience, for what it may be worth, it is impossible to recall a single instance of a major market movement which depended for its impetus, or even for its genesis, upon manipulation. These discussions have been made in vain if they have failed to show that all the primary bull markets and every primary bear market have been vindicated, in the course of their development and before their close, by the facts of general business, however much overspeculation or over-liquidation may have tended to excess, as they always do, in the last stage of the primary swing.\n\nA Financial Impossibility\n\nThis is a sweeping statement, but I am convinced of its fundamental truth. When James R. Keene took up the task of marketing two hundred and twenty thousand shares of Amalgamated Copper, for the people who had brought about that amalgamation but had not been able to float the stock, it is estimated that in the course of distribution he must have traded in at least seven hundred thousand shares of that stock. He carried the price to above par to realize a net of ninety to ninety-six for his employers. This was a relatively small stock capitalization; but let us assume that some syndicate, larger than any that the stock market has ever seen, necessarily involving the cooperation of all the great banking institutions, undertook to manufacture the general bull market without which Keene's efforts would have been worse than wasted. Let us concede that this super-syndicate could afford to ignore the large number of active securities outside of the forty active stocks taken in our railroad and industrial averages and defy all trained public opinion. Let us assume that they had accumulated for the rise, against all their previous practice and conviction, without, by some miracle, arousing suspicion, not two hundred and twenty thousand shares of stock, but a hundred times that number.\n\nAnybody who learned in the little red school house that two and two make four must see that we are here leading ourselves into an arithmetical impossibility. This syndicate would presumably not be content with less than a forty-point net profit, and its actual trades, before it had established a broad general market even equivalent to that Keene established for Amalgamated Copper, alone would therefore amount to something like one hundred and twenty million shares, which, taking them at par, would involve financing to the amount of many billions of dollars — so much financing, in fact, that the great banks concerned would presumably relinquish all their other business and confine themselves to the syndicate operations alone. Such a syndicate could not have done this, or a tithe of this, at any time during the existence of our national banking system. Does anybody think it would be possible to undertake such a panic-breeding operation with the assistance of the Federal Reserve system?\n\nWhere Manipulation Was Possible\n\nTo state the terms of a corresponding bear operation, where every wealthy member of the syndicate is necessarily already a large holder in stocks, bonds, real estate and industrial production, would reduce the whole thing to the wildest absurdity. My mind refuses even to grasp it. Keene, in a broad bull market, to distribute a number of shares amounting to one-twenty-fifth of the common stock alone of the United States Steel Corporation, had behind him all the wealth and influence of the powerful Standard Oil group. When he distributed United States Steel common and preferred he had behind him not only the great Morgan banking influences but those of every group that came into that steel combination, with the general approval of a public which correctly recognized a wonderful and even unprecedented expansion in production and trade. But even with that backing could he have multiplied his efforts a hundredfold? The merchant, the banker, the manufacturer who studies the stock market barometer with reference to the major swings, can dismiss from his mind altogether the idea that they are falsified by manipulation."
+    },
+    {
+      "title": "Babson's Manipulation Caveat and Hamilton's Rebuttal",
+      "concept": null,
+      "category": "general",
+      "tags": [
+        "barometer",
+        "manipulation",
+        "business-cycle",
+        "skepticism",
+        "neutral",
+        "forecasting"
+      ],
+      "synopsis": "Roger Babson argued that because manipulation can distort the stock market, merchants and bankers should give it only limited weight as a business barometer; Hamilton disputes this, contending the barometer is not perfect but is not flawed for the reason Babson assumes, and predicts business trends with near-uncanny accuracy.",
+      "signals": [
+        "Babson's claim: a slowly sagging or rising market normally forecasts business depression or prosperity, unless the move is 'artificial' and caused by manipulation",
+        "Babson's conclusion: because artificial and natural movements can't be distinguished, the stock market should be given only 'fair and proportional' weight as a barometer",
+        "Hamilton's rebuttal: the barometer is imperfect only because the science of reading it is still adolescent, not because manipulation corrupts it"
+      ],
+      "psychology": "Reflects the era's widespread distrust of Wall Street among business forecasters, who assumed unseen operators could distort prices at will and therefore treated the market as an unreliable witness to real economic conditions.",
+      "keywords": {
+        "chart": [
+          "Babson business barometer chart",
+          "composite business index"
+        ],
+        "news_sentiment": [
+          "market manipulation controversy 1909",
+          "artificial stock market movement claims",
+          "business barometer reliability debate"
+        ]
+      },
+      "content": "Roger W. Babson's Theory\n\nBut the idea is widely held. There is no intention here to arouse or encourage controversy, and if I take an example from Roger W. Babson and his book on Business Barometers, he will, I am sure, readily understand that it is not intended in criticism or depreciation of his highly sincere work. It is only fair to Mr. Babson to say, also, that the extract I give here was published in 1909 (the italics are Mr. Babson's):\n\n\"A slowly sagging market usually means that the ablest speculators expect in the near future a period of depression in general business; and a slowly rising market usually means that prosperous business conditions may be expected, unless the decline or rise is artificial and caused by manipulation. In fact, if it were not for manipulation, merchants could almost rely on the stock market alone as a barometer, and let these large market operators stand the expense of collecting the data necessary for determining fundamental conditions. Unfortunately, however, it is impossible by studying the stock market alone to distinguish between artificial movements and natural movements; therefore, although bankers and merchants may watch the stock market as one of the barometers, yet they should give to it only a fair and proportional amount of weight.\"\n\n— Business Barometers Used in the Accumulation of Money, by Roger W. Babson; second edition, 1910.\n\nMr. Babson's Chart\n\nWhat sort of barometer should we have if we had to make allowances for a tube of mercury that was too short, or for a general lack of accuracy in the delicate and sensitive mechanism of the aneroid? The stock market barometer is not perfect, or, to put it more correctly, the adolescent science of reading it is far from having attained perfection. But it is not imperfect in the sense Mr. Babson here assumes. It does discharge its function of prediction, when viewed over any reasonable length of time, with almost uncanny accuracy."
+    },
+    {
+      "title": "Stock Market as a Leading Indicator of Business Conditions",
+      "concept": "Stock Market Discounts Future Business Conditions (Leading Indicator)",
+      "concept_note": null,
+      "category": "trend-framework",
+      "tags": [
+        "leading-indicator",
+        "bull-market",
+        "bear-market",
+        "business-cycle",
+        "bullish",
+        "bearish",
+        "long-term",
+        "discounting"
+      ],
+      "synopsis": "Using Babson's own business-conditions chart as a benchmark, Hamilton shows that primary stock market swings between 1902 and 1909 consistently anticipated the corresponding areas of business depression or expansion by months, demonstrating that the market discounts real business conditions well before they become statistically visible.",
+      "signals": [
+        "Primary bear swing began September 1902, well before Babson's depression area became recognizable in late 1903 and through 1904",
+        "Market turned mildly bullish September 1903 and strongly bullish by mid-1904, while Babson's depression area was still in force, not completing until end of 1904",
+        "Babson's chart showed little expansion until 1906, but the stock market's long bull run (continuing to January 1907) foresaw it, foreshadowed as early as September 1905",
+        "Bull and bear markets alike tend to overrun themselves past the point justified by underlying conditions",
+        "A bear stock swing had already set in when Babson's expansion area hit its 1907 high, running eleven months to December 1907 and predicting Babson's subsequent (but shorter) depression area, which lasted to end of 1908",
+        "Bull market with genesis in December 1907 and culmination in August 1909 foretold coming prosperity that didn't show in Babson's data until end of July 1908, then began predicting the next depression period well in advance"
+      ],
+      "psychology": "Informed market participants collectively price in expectations of future business conditions, causing aggregate stock trends to lead — rather than follow — the statistically measured business cycle by months.",
+      "keywords": {
+        "chart": [
+          "Dow Jones Railroad Average 1902-1909",
+          "Dow Jones Industrial Average 1902-1909",
+          "primary bull market 1904-1907",
+          "primary bear market 1907",
+          "primary bull market 1907-1909"
+        ],
+        "news_sentiment": [
+          "business depression 1903 1904",
+          "business expansion 1906 1907",
+          "Panic of 1907",
+          "business recovery 1908 1909",
+          "business barometer forecast accuracy"
+        ]
+      },
+      "content": "How the Stock Market Predicted\n\nLet us take a few examples from Mr. Babson's own picture chart, those composite ''plots'' above and below a consistently rising line representing the steady increase in a growing country's wealth, and we shall see how the stock market predicted each of them before Mr. Babson had the material to draw them in the squares of his instructive and striking chart. To those who are unfamiliar with a publication so interesting it may be said that he divides his chart with columns for each month of the year vertically, and completes his squares horizontally with numbered lines showing the area covered by all the factors of business, above or below a gradually rising middle line across the chart representing the growing wealth of the country.\n\nIt will be observed that where these areas are shallow they tend to become broader in time consumed, and where the time to complete the area is less the depression or expansion is deeper or higher, as the case may be, the black areas above or below being assumed to balance each other, at least approximately. One of these black areas of depression shown in the Babson chart began in 1903, only developing recognizable space in the latter part of that year, and continued throughout 1904, finally emerging above the line of growing wealth in the earlier part of 1905. The stock market anticipated this area of business depression, for a primary bear swing began in September, 1902, and ran until the corresponding month of 1903. Mr. Babson's area of depression was still ruling when the market became mildly bullish, in September, 1903, and strongly bullish before the following June; while the Babson area of depression was not completed till the end of that year — 1904. The Babson chart does not show any great degree of expansion until 1906, although it foreshadows it in September, 1905. But the stock market barometer foresaw all Mr. Babson's expansion, and the long bull market continued up to January, 1907, overrunning itself — a tendency of bull markets and bear markets alike.\n\nA True Barometer\n\nMr. Babson's area of expansion reached its high maximum in 1907, when a bear stock market swing had already set in, continuing for eleven months until early December of that year, predicting that length of time ahead of Mr. Babson's truly calculated area of depression, which was deep, but not long in duration, and lasted till the end of 1908. His subsequent expansion area above the line did not begin to show itself in market strength, until the end of July of 1908; but the stock market barometer once again foretold the coming prosperity in a bull market which had its genesis in December, 1907, and its culmination in August, 1909, beginning from that time to predict with equal accuracy, and well in advance, Mr. Babson's next period of depression.\n\nSurely this shows that the stock market is a barometer, and that the Babson chart is more strictly a record, from which, of course, people as intelligent as its industrious compilers can draw valuable guidance."
+    }
+  ]
+}

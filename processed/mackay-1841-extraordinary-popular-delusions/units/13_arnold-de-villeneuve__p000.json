@@ -1,0 +1,73 @@
+{
+  "book": "mackay-1841-extraordinary-popular-delusions",
+  "chapter": "13_arnold-de-villeneuve",
+  "passage": 0,
+  "units": [
+    {
+      "title": "Arnold de Villeneuve — Authority Surviving a Failed Prediction",
+      "concept": null,
+      "category": "behavioral-bias",
+      "tags": [
+        "authority-bias",
+        "credibility",
+        "failed-forecast",
+        "reputation",
+        "recovery",
+        "neutral"
+      ],
+      "synopsis": "A renowned physician-alchemist's reputation as the era's most trusted expert survived even a discredited, dramatic public prediction (the end of the world), and he later regained the credit he had lost.",
+      "signals": [
+        "an individual holds outsized public trust due to prior demonstrated expertise",
+        "a bold, falsifiable public prediction is made and fails",
+        "short-term loss of credibility followed by gradual rehabilitation",
+        "association with other controversial figures (e.g. accusations of sorcery) without lasting reputational damage"
+      ],
+      "psychology": "Crowds extend continued faith to an established authority figure even after a very public, verifiably wrong forecast, because prior credibility (halo effect) outweighs the failure — a pattern echoed when trusted market forecasters or gurus survive bad calls with their followings intact.",
+      "keywords": {
+        "chart": [],
+        "news_sentiment": [
+          "guru wrong prediction",
+          "analyst credibility",
+          "reputation recovery",
+          "authority bias",
+          "forecaster track record"
+        ]
+      },
+      "content": "This philosopher has left a much greater reputation. He was born in the\nyear 1245, and studied medicine with great success in the university of\nParis. He afterwards travelled for twenty years in Italy and Germany,\nwhere he made acquaintance with Pietro d'Apone, a man of a character akin\nto his own, and addicted to the same pursuits. As a physician, he was\nthought, in his own lifetime, to be the most able the world had ever seen.\nLike all the learned men of that day, he dabbled in astrology and alchymy,\nand was thought to have made immense quantities of gold from lead and\ncopper. When Pietro d'Apone was arrested in Italy, and brought to trial as\na sorcerer, a similar accusation was made against Arnold; but he managed\nto leave the country in time, and escape the fate of his unfortunate\nfriend. He lost some credit by predicting the end of the world, but\nafterwards regained it. The time of his death is not exactly known; but it\nmust have been prior to the year 1311, when Pope Clement V. wrote a\ncircular letter to all the clergy of Europe who lived under his obedience,\npraying them to use their utmost efforts to discover the famous treatise\nof Arnold on _The Practice of Medicine_. The author had promised, during\nhis lifetime, to make a present of the work to the Holy See, but died\nwithout fulfilling it.\n\n[Illustration: ARNOLD DE VILLENEUVE.]"
+    },
+    {
+      "title": "The Longevity Recipe — Elaborate Ritual as False Proof, Attributed to Authority",
+      "concept": null,
+      "category": "behavioral-bias",
+      "tags": [
+        "credulity",
+        "authority-bias",
+        "unverified-claims",
+        "greed",
+        "herd-belief",
+        "false-precision",
+        "neutral"
+      ],
+      "synopsis": "An elaborate, highly specific set of rituals claiming to grant near-immortality was circulated and attributed to a famous name decades later, on thin evidence, showing how procedural complexity and a borrowed reputation lend false credibility to an extraordinary, unverifiable claim.",
+      "signals": [
+        "claim promises an extraordinary, highly desirable outcome (life extension) disproportionate to plausibility",
+        "instructions are elaborate, precise, and ritualistic, lending an illusion of scientific rigor",
+        "the claim is retroactively attributed to a famous, credible name to borrow authority",
+        "the attribution surfaces long after the purported author's death with weak or single-source provenance",
+        "the original body of the authority's genuine work does not contain the claim"
+      ],
+      "psychology": "Desire for an extraordinary outcome (here, prolonged life) combined with the borrowed authority of a famous name and the false rigor of elaborate procedure overrides scrutiny of the claim's actual evidentiary basis — the same mechanism behind followers accepting guaranteed-return schemes or 'secret formulas' attributed to famous traders without verification.",
+      "keywords": {
+        "chart": [],
+        "news_sentiment": [
+          "secret formula scam",
+          "guaranteed returns claim",
+          "unverified guru strategy",
+          "get rich quick scheme",
+          "false authority attribution"
+        ]
+      },
+      "content": "In a very curious work by Monsieur Longeville Harcouet, entitled _The\nHistory of the Persons who have lived several centuries and then grown\nyoung again_, there is a receipt, said to have been given by Arnold de\nVilleneuve, by means of which any one might prolong his life for a few\nhundred years or so. In the first place, say Arnold and Monsieur Harcouet,\n\"the person intending so to prolong his life must rub himself well, two or\nthree times a week, with the juice or marrow of cassia (_moëlle de la\ncasse_). Every night, upon going to bed, he must put upon his heart a\nplaster, composed of a certain quantity of oriental saffron, red\nrose-leaves, sandal-wood, aloes, and amber, liquified in oil of roses and\nthe best white wax. In the morning, he must take it off, and enclose it\ncarefully in a leaden box till the next night, when it must be again\napplied. If he be of a sanguine temperament, he shall take sixteen\nchickens; if phlegmatic, twenty-five; and if melancholy, thirty, which he\nshall put into a yard where the air and the water are pure. Upon these he\nis to feed, eating one a day; but previously the chickens are to be\nfattened by a peculiar method, which will impregnate their flesh with the\nqualities that are to produce longevity in the eater. Being deprived of\nall other nourishment till they are almost dying of hunger, they are to be\nfed upon broth made of serpents and vinegar, which broth is to be\nthickened with wheat and bran.\" Various ceremonies are to be performed in\nthe cooking of this mess, which those may see in the book of M. Harcouet\nwho are at all interested in the matter; and the chickens are to be fed\nupon it for two months. They are then fit for table, and are to be washed\ndown with moderate quantities of good white wine or claret. This regimen\nis to be followed regularly every seven years, and any one may live to be\nas old as Methuselah! It is right to state that M. Harcouet has but little\nauthority for attributing this precious composition to Arnold of\nVilleneuve. It is not found in the collected works of that philosopher;\nbut was first brought to light by a M. Poirier, at the commencement of the\nsixteenth century, who asserted that he had discovered it in MS. in the\nundoubted writing of Arnold."
+    }
+  ]
+}

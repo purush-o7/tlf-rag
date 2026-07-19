@@ -1,0 +1,78 @@
+{
+  "book": "mackay-1841-extraordinary-popular-delusions",
+  "chapter": "10_avicenna",
+  "passage": 0,
+  "units": [
+    {
+      "title": "Avicenna: Genius Undone by Lack of Self-Discipline",
+      "concept": null,
+      "category": "psychology",
+      "tags": [
+        "neutral",
+        "hubris",
+        "overconfidence",
+        "self-destruction",
+        "discipline-failure",
+        "expertise-gap",
+        "individual-psychology"
+      ],
+      "synopsis": "A man of extraordinary intellect and proven competence in medicine, science, and even statecraft proves utterly unable to govern his own appetites, and his descent into indulgence destroys both his career and his health.",
+      "signals": [
+        "a track record of exceptional skill or authority in one domain used to assume competence in an unrelated domain (governance)",
+        "sustained personal indulgence running alongside high-status responsibilities",
+        "productive output (writing, dealmaking) continuing even as underlying discipline erodes",
+        "eventual dismissal from position followed by rapid physical decline"
+      ],
+      "psychology": "Demonstrates that technical or intellectual mastery does not confer self-mastery: a person can be brilliant, trusted, and productive while simultaneously incapable of restraining destructive impulses, and unchecked indulgence eventually overwhelms even proven ability.",
+      "keywords": {
+        "chart": [
+          "overconfidence breakdown",
+          "trader burnout pattern",
+          "performance decline after peak",
+          "discipline failure"
+        ],
+        "news_sentiment": [
+          "expert overconfidence downfall",
+          "loss of self-discipline",
+          "hubris before collapse",
+          "reckless indulgence ruin"
+        ]
+      },
+      "content": "Avicenna, whose real name was Ebn Cinna, another great alchymist, was born\nat Bokhara in 980. His reputation as a physician and a man skilled in all\nsciences was so great, that the Sultan Magdal Douleth resolved to try his\npowers in the great science of government. He was accordingly made Grand\nVizier of that prince, and ruled the state with some advantage; but in a\nscience still more difficult, he failed completely. He could not rule his\nown passions, but gave himself up to wine and women, and led a life of\nshameless debauchery. Amid the multifarious pursuits of business and\npleasure, he nevertheless found time to write seven treatises upon the\nphilosopher's stone, which were for many ages looked upon as of great\nvalue by pretenders to the art. It is rare that an eminent physician as\nAvicenna appears to have been, abandons himself to sensual gratification;\nbut so completely did he become enthralled in the course of a few years,\nthat he was dismissed from his high office, and died shortly afterwards of\npremature old age and a complication of maladies, brought on by\ndebauchery. His death took place in the year 1036."
+    },
+    {
+      "title": "Alchemy's Diffusion into Europe After Avicenna",
+      "concept": null,
+      "category": "general",
+      "tags": [
+        "neutral",
+        "trend-diffusion",
+        "speculative-mania",
+        "geographic-spread",
+        "historical",
+        "alchemy",
+        "belief-contagion"
+      ],
+      "synopsis": "As Arabian interest in alchemy faded, the pursuit of the philosopher's stone migrated to Europe, where learned men in several countries took it up and it reached peak popularity in the twelfth and thirteenth centuries.",
+      "signals": [
+        "a speculative pursuit declining in its original center while gaining new adherents elsewhere",
+        "credentialed or 'learned' figures across multiple regions lending legitimacy to an unproven pursuit",
+        "participation concentrating and peaking within a defined historical window"
+      ],
+      "psychology": "Shows how a speculative belief or scheme can lose favor in one population yet be renewed and amplified as it spreads to new groups, gaining apparent credibility simply from the growing number and status of its adherents rather than from new evidence.",
+      "keywords": {
+        "chart": [
+          "speculative mania diffusion",
+          "belief contagion spread",
+          "historical bubble migration"
+        ],
+        "news_sentiment": [
+          "speculative mania spreading",
+          "widespread belief in unproven scheme",
+          "geographic contagion of trend"
+        ]
+      },
+      "content": "After his time few philosophers of any note in Arabia are heard of as\ndevoting themselves to the study of alchymy; but it began shortly afterwards\nto attract greater attention in Europe. Learned men in France, England, Spain, and Italy,\nexpressed their belief in the science, and many devoted their whole\nenergies to it. In the twelfth and thirteenth centuries especially, it was\nextensively pursued, and some of the brightest names of that age are\nconnected with it. Among the most eminent of them are"
+    }
+  ]
+}

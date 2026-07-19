@@ -1,0 +1,148 @@
+{
+  "book": "mackay-1841-extraordinary-popular-delusions",
+  "chapter": "45_relics",
+  "passage": 29,
+  "units": [
+    {
+      "title": "Fabricated Devil's Sabbath Testimony",
+      "concept": "Coerced Confabulation",
+      "category": "psychology",
+      "tags": [
+        "fear",
+        "coercion",
+        "group-conformity",
+        "storytelling",
+        "folklore",
+        "confession"
+      ],
+      "synopsis": "Accused witches under interrogation produced increasingly elaborate, fantastical testimony about a devil-led sabbath, illustrating how fear and social pressure generate vivid but invented narratives that a group will corroborate collectively.",
+      "signals": [
+        "Testimony grows more theatrical and detailed with each retelling",
+        "Multiple parties independently 'confirm' the same implausible narrative",
+        "Details escalate to satisfy the expectations of an authority figure (the interrogator/king)",
+        "Individuals compete to appear bold or cooperative within the group (e.g. upbraiding the 'devil' for forgetfulness)"
+      ],
+      "psychology": "Fear of punishment and desire to conform to a group narrative push individuals to embellish and corroborate a shared fiction, reinforcing each other's fabrications until the story becomes 'established fact.'",
+      "keywords": {
+        "chart": [
+          "blow-off narrative",
+          "unverified rally story",
+          "rumor-driven spike"
+        ],
+        "news_sentiment": [
+          "coerced confession",
+          "witch trial testimony",
+          "mass fabrication",
+          "social contagion of belief"
+        ]
+      },
+      "content": "Arrived at the kirk, they paced around it _withershins_, that is, in reverse of the apparent motion of the sun. Dr. Fian then blew into the keyhole of the door, which opened immediately, and all the witches entered. As it was pitch dark, Fian blew with his mouth upon the candles, which immediately lighted, and the devil was seen occupying the pulpit. He was attired in a black gown and hat, and the witches saluted him by crying \"All hail, master!\" His body was hard, like iron; his face terrible; his nose, like the beak of an eagle; he had great burning eyes; his hands and legs were hairy; and he had long claws upon his hands and feet, and spake with an exceedingly gruff voice. Before commencing his sermon he called over the names of his congregation, demanding whether they had been good servants, and what success had attended their operations against the life of the king and his bride.\n\nGray Meill, a crazy old warlock, who acted as beadle or door-keeper, was silly enough to answer \"that nothing ailed the king yet, God be thanked;\" upon which the devil, in a rage, stepped down from the pulpit and boxed his ears for him. He then remounted and commenced the preaching, commanding them to be dutiful servants to him and do all the evil they could. Euphemia Macalzean and Agnes Sampson, bolder than the rest, asked him whether he had brought the image or picture of King James, that they might, by pricking it, cause pains and diseases to fall upon him. \"The father of lies\" spoke truth for once, and confessed that he had forgotten it; upon which Euphemia Macalzean upbraided him loudly for his carelessness. The devil, however, took it all in good part, although Agnes Sampson and several other women let loose their tongues at him immediately. When they had done scolding, he invited them all to a grand entertainment. A newly buried corpse was dug up and divided among them, which was all they had in the way of edibles. He was more liberal in the matter of drink, and gave them so much excellent wine that they soon became jolly. Gellie Duncan then played the old tune upon her trump, and the devil himself led off the dance with Euphemia Macalzean. Thus they kept up the sport till the cock crew.\n\nAgnes Sampson, the wise woman of Keith, as she was called, added some other particulars in her confession. She stated, that on a previous occasion, she had raised an awful tempest in the sea by throwing a cat into it, with four joints of men tied to its feet. She said also, that on their grand attempt to drown King James, they did not meet with the devil after cruising about, but that he had accompanied them from the first, and that she had seen him dimly in the distance, rolling himself before them over the great waves, in shape and size not unlike a huge haystack. They met with a foreign ship richly laden with wines and other good things, which they boarded, and sunk after they had drunk all the wine and made themselves quite merry."
+    },
+    {
+      "title": "Selective Belief and Authority-Driven Jury Reversal",
+      "concept": "Confirmation Bias",
+      "category": "behavioral-bias",
+      "tags": [
+        "confirmation-bias",
+        "authority-bias",
+        "selective-belief",
+        "groupthink",
+        "verdict-reversal"
+      ],
+      "synopsis": "King James dismissed the most absurd claims as lies while readily accepting the more mundane, self-serving ones, and a jury reversed an acquittal once the king expressed displeasure — showing how authority pressure and pre-existing belief shape which 'evidence' gets accepted.",
+      "signals": [
+        "Decision-maker rejects extreme claims but accepts moderate ones that still fit the desired conclusion",
+        "A verdict or judgment flips after the authority figure signals displeasure, without new evidence",
+        "Punishment severity correlates with perceived threat to the authority rather than proven guilt",
+        "Group (jury) capitulates and 'reconsiders' to appease power rather than on the facts"
+      ],
+      "psychology": "Motivated reasoning lets a believer discount only the least credible parts of a story while treating the rest as confirmed; subordinates under authority pressure revise their own judgment to align with the powerful figure's expectations rather than risk consequences.",
+      "keywords": {
+        "chart": [
+          "forced reversal after intervention",
+          "sentiment flip on authority statement"
+        ],
+        "news_sentiment": [
+          "confirmation bias",
+          "authority pressure",
+          "jury coercion",
+          "selective credibility",
+          "regulatory intervention"
+        ]
+      },
+      "content": "[Illustration: JAMES THE DEMONOLOGIST.]\n\nSome of these disclosures were too much even for the abundant faith of King James, and he more than once exclaimed, that the witches were like their master, \"extreme lyars.\" But they confessed many other things of a less preposterous nature, and of which they were no doubt really guilty. Agnes Sampson said she was to have taken the king's life by anointing his linen with a strong poison. Gellie Duncan used to threaten her neighbours by saying she would send the devil after them; and many persons of weaker minds than usual were frightened into fits by her, and rendered subject to them for the remainder of their lives. Dr. Fian also made no scruple in aiding and abetting murder, and would rid any person of an enemy by means of poison, who could pay him his fee for it. Euphemia Macalzean also was far from being pure. There is no doubt that she meditated the king's death, and used such means to compass it as the superstition of the age directed. She was a devoted partisan of Bothwell, who was accused by many of the witches as having consulted them on the period of the king's death. They were all found guilty, and sentenced to be hanged and burned. Barbara Napier, though found guilty upon other counts, was acquitted upon the charge of having been present at the great witch meeting in Berwick kirk. The king was highly displeased, and threatened to have the jury indicted for a wilful error upon an assize. They accordingly reconsidered their verdict, and threw themselves upon the king's mercy for the fault they had committed. James was satisfied, and Barbara Napier was hanged along with Gellie Duncan, Agnes Sampson, Dr. Fian, and five-and-twenty others. Euphemia Macalzean met a harder fate. Her connexion with the bold and obnoxious Bothwell, and her share in poisoning one or two individuals who had stood in her way, were thought deserving of the severest punishment the law could inflict. Instead of the ordinary sentence, directing the criminal to be first strangled and then burned, the wretched woman was doomed \"to be bound to a stake, and burned in ashes, _quick_ to the death.\" This cruel sentence was executed on the 25th of June, 1591."
+    },
+    {
+      "title": "Escalating Witch-Hunt Mania Across Scotland",
+      "concept": "Mass Hysteria / Moral Panic",
+      "category": "behavioral-bias",
+      "tags": [
+        "mass-hysteria",
+        "panic",
+        "scapegoating",
+        "contagion",
+        "escalation",
+        "capitulation"
+      ],
+      "synopsis": "A single sensational trial triggered a nationwide surge of summary persecutions, with a quantifiable spike in executions during 1590–1593 as fear and scapegoating spread through local authorities acting on delegated power.",
+      "signals": [
+        "A high-profile initial event triggers copycat action by many independent local actors",
+        "A previously stable base rate of an activity spikes sharply for a defined multi-year window",
+        "A convenient scapegoat group (here, Catholics) absorbs blame disproportionate to evidence",
+        "Delegated authority (local lairds/ministers) enables summary, low-scrutiny action once fear takes hold"
+      ],
+      "psychology": "Fear generated by one dramatic, authority-endorsed event spreads through a population and its local power structures, producing a self-reinforcing wave of persecution that far outpaces the original triggering evidence — a historical parallel to panic-driven overreaction and scapegoating in crowds.",
+      "keywords": {
+        "chart": [
+          "panic spike",
+          "capitulation volume surge",
+          "blow-off escalation phase"
+        ],
+        "news_sentiment": [
+          "mass hysteria",
+          "moral panic",
+          "scapegoating",
+          "witch hunt",
+          "crackdown escalation",
+          "social contagion"
+        ]
+      },
+      "content": "These trials had the most pernicious consequences all over Scotland. The lairds and ministers in their districts, armed with due power from the privy council, tried and condemned old women after the most summary fashion. Those who still clung to the ancient faith of Rome were the severest sufferers, as it was thought, after the disclosures of the fierce enmity borne by the devil towards a Protestant king and his Protestant wife, that all the Catholics were leagued with the powers of evil to work woe on the realm of Scotland. Upon a very moderate calculation, it is presumed that from the passing of the act of Queen Mary till the accession of James to the throne of England, a period of thirty-nine years, the average number of executions for witchcraft in Scotland was two hundred annually, or upwards of seventeen thousand altogether. For the first nine years the number was not one quarter so great; but towards the years 1590 to 1593, the number must have been more than four hundred. The case last cited was one of an extraordinary character. The general aspect of the trials will be better seen from that of Isabel Gowdie, which, as it would be both wearisome and disgusting to go through them all, is given as a fair specimen, although it took place at a date somewhat later than the reign of James."
+    },
+    {
+      "title": "Isabel Gowdie's Elaborate Self-Incriminating Confession",
+      "concept": "Confabulation / Self-Incrimination",
+      "category": "psychology",
+      "tags": [
+        "monomania",
+        "confession",
+        "folklore",
+        "self-destructive",
+        "ritual",
+        "individual-bias"
+      ],
+      "synopsis": "A woman worn down by neighbours' persecution voluntarily confessed to an elaborate, internally consistent fictional world (shapeshifting, imps, secret names, rituals) far beyond any evidence, seeking punishment disproportionate even to her invented crimes.",
+      "signals": [
+        "Voluntary, unprompted confession with no external accuser or evidence",
+        "Confessor requests punishment more severe than the alleged offense warrants",
+        "Invented system is highly detailed, internally consistent, and rule-bound (naming taboos, rituals, hierarchies)",
+        "Confessor incorporates and elaborates on local folklore/rumor as if personally experienced"
+      ],
+      "psychology": "Sustained social persecution can drive an individual to internalize the accusing community's narrative so completely that they generate an elaborate, self-punishing false confession — a monomania where the fabricated story becomes more psychologically real and urgent to the confessor than to anyone else.",
+      "keywords": {
+        "chart": [
+          "capitulation confession",
+          "extreme self-liquidation"
+        ],
+        "news_sentiment": [
+          "false confession",
+          "monomania",
+          "self-incrimination",
+          "folklore ritual",
+          "witch trial confession"
+        ]
+      },
+      "content": "This woman, wearied of her life by the persecutions of her neighbours, voluntarily gave herself up to justice, and made a confession, embodying the whole witch-creed of the period. She was undoubtedly a monomaniac of the most extraordinary kind. She said that she deserved to be stretched upon an iron rack, and that her crimes could never be atoned for, even if she were to be drawn asunder by wild horses. She named a long list of her associates, including nearly fifty women and a few warlocks. They dug up the graves of unchristened infants, whose limbs were serviceable in their enchantments. When they wanted to destroy the crops of an enemy, they yoked toads to his plough, and on the following night Satan himself ploughed the land with his team, and blasted it for the season. The witches had power to assume almost any shape; but they generally chose either that of a cat or a hare, oftenest the latter. Isabel said, that on one occasion, when she was in this disguise, she was sore pressed by a pack of hounds, and had a very narrow escape with her life. She reached her own door at last, feeling the hot breath of the pursuing dogs at her haunches. She managed, however, to hide herself behind a chest, and got time to pronounce the magic words that could alone restore her to her proper shape. They were:\n\n\"Hare! hare!\nGod send thee care!\nI am in a hare's likeness now;\nBut I shall be a woman e'en now!\nHare! hare!\nGod send thee care!\"\n\nIf witches, when in this shape, were bitten by the dogs, they always retained the marks in their human form; but she had never heard that any witch had been bitten to death. When the devil appointed any general meeting of the witches, the custom was that they should proceed through the air mounted on broomsticks, or on corn or bean-straws, pronouncing as they went:\n\n\"Horse and pattock, horse and go,\nHorse and pellats, ho! ho! ho!\"\n\nThey generally left behind them a broom or a three-legged stool, which, when placed in their beds and duly charmed, assumed the human shape till their return. This was done that the neighbours might not know when they were absent.\n\nShe added that the devil furnished his favourite witches with servant imps to attend upon them. These imps were called, \"The Roaring Lion,\" \"Thief of Hell,\" \"Wait-upon-Herself,\" \"Ranting Roarer,\" \"Care-for-Naught,\" &c., and were known by their liveries, which were generally yellow, sad-dun, sea-green, pea-green, or grass-green. Satan never called the witches by the names they had received at baptism; neither were they allowed, in his presence, so to designate each other. Such a breach of the infernal etiquette assuredly drew down his most severe displeasure. But as some designation was necessary, he re-baptised them in their own blood by the names of \"Able-and-Stout,\" \"Over-the-dike-with-it,\" \"Raise-the-wind,\" \"Pickle-nearest-the-wind,\" \"Batter-them-down-Maggy,\" \"Blow-Kale,\" and such like. The devil himself was not very particular what name they called him, so that it was not \"Black John.\" If any witch was unthinking enough to utter these words, he would rush out upon her and beat and buffet her unmercifully, or tear her flesh with a wool-card. Other names he did not care about; and once gave instructions to a noted warlock that whenever he wanted his aid, he was to strike the ground three times and exclaim, \"Rise up, foul thief!\"\n\n[Illustration: SIR G. MACKENZIE.]"
+    }
+  ]
+}

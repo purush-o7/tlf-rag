@@ -1,0 +1,165 @@
+{
+  "book": "mackay-1841-extraordinary-popular-delusions",
+  "chapter": "45_relics",
+  "passage": 63,
+  "units": [
+    {
+      "title": "Institutionalized Trial by Combat Persists Despite Disapproval",
+      "concept": "Institutional Inertia",
+      "category": "behavioral-bias",
+      "tags": [
+        "neutral",
+        "institutional-inertia",
+        "status-quo-bias",
+        "legal-custom",
+        "procedural-rigidity",
+        "historical",
+        "crowd-conformity"
+      ],
+      "synopsis": "A legally sanctioned judicial duel over a Kent land dispute proceeded even though the queen personally disapproved, because the formal legal machinery had no power to stop it once invoked — showing how institutional rules can keep a discredited practice alive after individual judgment has turned against it.",
+      "signals": [
+        "a destructive practice continues purely because 'the rules allow it,' even after key stakeholders voice disapproval",
+        "formal procedure overrides informal sentiment or authority",
+        "a technical absence or procedural default (not the merits) decides the outcome"
+      ],
+      "psychology": "Deference to established procedure and precedent overrides personal judgment, letting an outdated or harmful custom persist unchallenged — a crowd or institution keeps doing something 'because that's the rule' rather than because it is still rational.",
+      "keywords": {
+        "chart": [],
+        "news_sentiment": [
+          "institutional inertia",
+          "outdated legal custom",
+          "procedural default",
+          "rule versus judgment"
+        ]
+      },
+      "content": "In England the private duel was also practised to a scandalous extent, towards the end of the sixteenth and beginning of the seventeenth centuries. The judicial combat now began to be more rare, but several instances of it are mentioned in history. One was instituted in the reign of Elizabeth, and another so late as the time of Charles I. Sir Henry Spelman gives an account of that which took place in Elizabeth's reign, which is curious, perhaps the more so when we consider that it was perfectly legal, and that similar combats remained so till the year 1819. A proceeding having been instituted in the Court of Common Pleas for the recovery of certain manorial rights in the county of Kent, the defendant offered to prove by single combat his right to retain possession. The plaintiff accepted the challenge, and the Court having no power to stay the proceedings, agreed to the champions who were to fight in lieu of the principals. The queen commanded the parties to compromise; but it being represented to her majesty that they were justified by law in the course they were pursuing, she allowed them to proceed. On the day appointed, the justices of the Common Pleas, and all the counsel engaged in the cause, appeared as umpires of the combat, at a place in Tothill-fields, where the lists had been prepared. The champions were ready for the encounter, and the plaintiff and defendant were publicly called to come forward and acknowledge them. The defendant answered to his name, and recognised his champion with the due formalities, but the plaintiff did not appear. Without his presence and authority the combat could not take place; and his absence being considered an abandonment of his claim, he was declared to be non-suited, and barred for ever from renewing his suit before any other tribunal whatever."
+    },
+    {
+      "title": "Bacon's Diagnosis: False Honour as a Social Delusion",
+      "concept": "False Consensus / Honour-Driven Conformity",
+      "category": "psychology",
+      "tags": [
+        "neutral",
+        "social-proof",
+        "false-belief",
+        "ego",
+        "peer-pressure",
+        "historical",
+        "crowd-psychology"
+      ],
+      "synopsis": "Bacon's Star Chamber charge argues duelling is sustained not by genuine courage but by a collectively reinforced 'false and erroneous imagination of honour' nourished by vain talk, showing how a crowd can mistake conformity to a destructive norm for virtue.",
+      "signals": [
+        "costly, irrational action is justified by appeals to 'honour' or reputation rather than sound reasoning",
+        "the behavior is sustained by social discourse and unexamined popular talk",
+        "performative bravado is substituted for genuine risk assessment"
+      ],
+      "psychology": "A crowd-sustained delusion in which reputational fear and unexamined social norms override rational cost-benefit judgment — participants confuse recklessness with courage because everyone around them treats it as honourable.",
+      "keywords": {
+        "chart": [],
+        "news_sentiment": [
+          "reputation-driven risk taking",
+          "false honour narrative",
+          "social conformity",
+          "peer-reinforced belief"
+        ]
+      },
+      "content": "[Illustration: LORD BACON.]\n\nThe queen appears to have disapproved personally of this mode of settling a disputed claim, but her judges and legal advisers made no attempt to alter the barbarous law. The practice of private duelling excited more indignation, from its being of every-day occurrence. In the time of James I. the English were so infected with the French madness, that Bacon, when he was attorney-general, lent the aid of his powerful eloquence to effect a reformation of the evil. Informations were exhibited in the Star Chamber against two persons, named Priest and Wright, for being engaged, as principal and second, in a duel, on which occasion he delivered a charge that was so highly approved of by the Lords of the Council, that they ordered it to be printed and circulated over the country, as a thing \"very meet and worthy to be remembered and made known unto the world.\" He began by considering the nature and greatness of the mischief of duelling. \"It troubleth peace--it disfurnisheth war--it bringeth calamity upon private men, peril upon the state, and contempt upon the law. Touching the cause of it,\" he observed, \"that the first motive of it, no doubt, is a false and erroneous imagination of honour and credit; but then, the seed of this mischief being such, it is nourished by vain discourses and green and unripe conceits. Hereunto may be added, that men have almost lost the true notion and understanding of fortitude and valour. For fortitude distinguisheth of the grounds of quarrel whether they be just; and not only so, but whether they be worthy, and setteth a better price upon men's lives than to bestow them idly. Nay, it is weakness and disesteem of a man's self to put a man's life upon such liedger performances. A man's life is not to be trifled with; it is to be offered up and sacrificed to honourable services, public merits, good causes, and noble adventures. It is in expense of blood as it is in expense of money. It is no liberality to make a profusion of money upon every vain occasion, neither is it fortitude to make effusion of blood, except the cause of it be worth.\"[64]\n\n[64] See _Life and Character of Lord Bacon_, by Thomas Martin, Barrister-at-Law."
+    },
+    {
+      "title": "Lord Sanquir: Wounded Pride and Escalation to Revenge",
+      "concept": "Ego Preservation / Revenge-Driven Escalation",
+      "category": "behavioral-bias",
+      "tags": [
+        "bearish",
+        "ego",
+        "revenge",
+        "escalation",
+        "loss-of-face",
+        "impulsive-decision",
+        "historical"
+      ],
+      "synopsis": "A careless royal remark about an old humiliation reawakens Lord Sanquir's wounded pride, driving him from quiet acceptance of an accident years earlier into a calculated, disproportionate act of revenge that ultimately destroys him.",
+      "signals": [
+        "an old, previously 'resolved' loss or humiliation resurfaces via an offhand comment and reignites strong emotion",
+        "the reaction is disproportionate to the original event, driven by pride/status rather than the facts",
+        "the aggrieved party avoids a fair, direct confrontation and instead acts covertly to protect self-image",
+        "the escalation continues even though the eventual cost (execution) far outweighs the original slight"
+      ],
+      "psychology": "Wounded ego and status anxiety can lie dormant after an apparent resolution, then be reactivated by a trivial trigger and drive escalating, self-destructive action — a reminder that decisions made to 'save face' are rarely proportionate or rational.",
+      "keywords": {
+        "chart": [],
+        "news_sentiment": [
+          "ego-driven decision",
+          "revenge escalation",
+          "loss of face",
+          "disproportionate retaliation"
+        ]
+      },
+      "content": "The most remarkable event connected with duelling in this reign was that between Lord Sanquir, a Scotch nobleman, and one Turner, a fencing-master. In a trial of skill between them, his lordship's eye was accidentally thrust out by the point of Turner's sword. Turner expressed great regret at the circumstance, and Lord Sanquir bore his loss with as much philosophy as he was master of, and forgave his antagonist. Three years afterwards, Lord Sanquir was at Paris, where he was a constant visitor at the court of Henry IV. One day, in the course of conversation, the affable monarch inquired how he had lost his eye. Sanquir, who prided himself on being the most expert swordsman of the age, blushed as he replied that it was inflicted by the sword of a fencing-master. Henry, forgetting his assumed character of an anti-duellist, carelessly, and as a mere matter of course, inquired whether the man lived? Nothing more was said; but the query sank deep into the proud heart of the Scotch baron, who returned shortly afterwards to England, burning for revenge. His first intent was to challenge the fencing-master to single combat; but, on further consideration, he deemed it inconsistent with his dignity to meet him as an equal in fair and open fight. He therefore hired two bravos, who set upon the fencing-master, and murdered him in his own house at Whitefriars. The assassins were taken and executed, and a reward of one thousand pounds offered for the apprehension of their employer. Lord Sanquir concealed himself for several days, and then surrendered to take his trial, in the hope (happily false) that Justice would belie her name, and be lenient to a murderer because he was a nobleman, who on a false point of honour had thought fit to take revenge into his own hands. The most powerful intercessions were employed in his favour, but James, to his credit, was deaf to them all. Bacon, in his character of attorney-general, prosecuted the prisoner to conviction; and he died the felon's death on the 29th of June, 1612, on a gibbet erected in front of the gate of Westminster Hall."
+    },
+    {
+      "title": "Elite Impunity Sustains a Condemned Practice",
+      "concept": "Moral Hazard / Selective Enforcement",
+      "category": "risk",
+      "tags": [
+        "neutral",
+        "moral-hazard",
+        "impunity",
+        "enforcement-gap",
+        "elite-behavior",
+        "historical",
+        "risk-asymmetry"
+      ],
+      "synopsis": "Despite legislation and repeated official condemnation of duelling, powerful figures like the Duke of Buckingham were pardoned while lesser participants were executed, showing how uneven enforcement lets a formally banned, destructive practice persist.",
+      "signals": [
+        "bans or laws exist on paper but enforcement is inconsistent across participants",
+        "well-connected offenders receive leniency or pardons while others bear the full penalty",
+        "repeated proclamations or orders against a practice are issued without sustained follow-through",
+        "a near-miss legal case (Reay v. Ramsay) is halted by confession rather than by the deterrent force of the law itself"
+      ],
+      "psychology": "When consequences are applied unevenly, the crowd learns that the real risk of a destructive behavior is tied to social or political standing rather than to the rule itself — this moral-hazard dynamic keeps a harmful norm alive despite official disapproval and formal bans.",
+      "keywords": {
+        "chart": [],
+        "news_sentiment": [
+          "moral hazard",
+          "selective enforcement",
+          "elite impunity",
+          "weak regulatory deterrence",
+          "pardon for insiders"
+        ]
+      },
+      "content": "With regard to the public duel, or trial by battle, demanded under the sanction of the law, to terminate a quarrel which the ordinary course of justice could with difficulty decide, Bacon was equally opposed to it, and thought that in no case should it be granted. He suggested that there should be declared a constant and settled resolution in the state to abolish it altogether; that care should be taken that the evil be no more cockered, nor the humour of it fed, but that all persons found guilty should be rigorously punished by the Star Chamber, and those of eminent quality banished from the court.\n\nIn the succeeding reign, when Donald Mackay, the first Lord Reay, accused David Ramsay of treason, in being concerned with the Marquis of Hamilton in a design upon the crown of Scotland, he was challenged by the latter to make good his assertion by single combat.[65] It had been at first the intention of the government to try the case by the common law, but Ramsay thought he would stand a better chance of escape by recurring to the old and almost exploded custom, but which was still the right of every man in appeals of treason. Lord Reay readily accepted the challenge, and both were confined in the Tower until they found security that they would appear on a certain day appointed by the court to determine the question. The management of the affair was delegated to the Marischal Court of Westminster, and the Earl of Lindsay was created Lord Constable of England for the purpose. Shortly before the day appointed, Ramsay confessed in substance all that Lord Reay had laid to his charge, upon which Charles I. put a stop to the proceedings.\n\n[65] See _History of the House and Clan of Mackay_.\n\nBut in England, about this period, sterner disputes arose among men than those mere individual matters which generate duels. The men of the Commonwealth encouraged no practice of the kind, and the subdued aristocracy carried their habits and prejudices elsewhere, and fought their duels at foreign courts. Cromwell's parliament, however--although the evil at that time was not so crying--published an order in 1654 for the prevention of duels, and the punishment of all concerned in them. Charles II., on his restoration, also issued a proclamation upon the subject. In his reign an infamous duel was fought--infamous not only from its own circumstances, but from the lenity that was shewn to the principal offenders.\n\nThe worthless Duke of Buckingham, having debauched the Countess of Shrewsbury, was challenged by her husband to mortal combat in January 1668. Charles II. endeavoured to prevent the duel, not from any regard to public morality, but from fear for the life of his favourite. He gave commands to the Duke of Albemarle to confine Buckingham to his house, or take some other measures to prevent him from fighting. Albemarle neglected the order, thinking that the king himself might prevent the combat by some surer means. The meeting took place at Barn Elms; the injured Shrewsbury being attended by Sir John Talbot, his relative, and Lord Bernard Howard, son of the Earl of Arundel. Buckingham was accompanied by two of his dependents, Captain Holmes and Sir John Jenkins. According to the barbarous custom of the age, not only the principals, but the seconds engaged each other. Jenkins was pierced to the heart, and left dead upon the field, and Sir John Talbot severely wounded in both arms. Buckingham himself escaping with slight wounds, ran his unfortunate antagonist through the body, and then left the field with the wretched woman, the cause of all the mischief, who, in the dress of a page, awaited the issue of the conflict in a neighbouring wood, holding her paramour's horse to avoid suspicion. Great influence was exerted to save the guilty parties from punishment, and the master, as base as the favourite, made little difficulty in granting a free pardon to all concerned. In a royal proclamation issued shortly afterwards, Charles II. formally pardoned the murderers, but declared his intention never to extend in future any mercy to such offenders. It would be hard, after this, to say who was the most infamous, the king, the favourite, or the courtesan."
+    },
+    {
+      "title": "Ridicule and Argument as Tools to Reverse Crowd Behavior",
+      "concept": "Narrative/Satire-Driven Sentiment Shift",
+      "category": "psychology",
+      "tags": [
+        "neutral",
+        "satire",
+        "narrative-shift",
+        "sentiment-change",
+        "reputation",
+        "social-pressure",
+        "historical"
+      ],
+      "synopsis": "Writers such as Addison, Swift, and Steele used public argument and ridicule in widely read periodicals to reframe duelling's false 'honour' as absurd and irreligious, illustrating how a sustained public narrative campaign can erode an entrenched crowd delusion.",
+      "signals": [
+        "high-profile commentators repeatedly and publicly attack the flawed reasoning that sustains a widespread practice",
+        "ridicule/satire is deployed alongside formal argument to shift opinion",
+        "the critique directly targets the specific rationalization (misuse of the word 'honour') propping up the behavior"
+      ],
+      "psychology": "Sustained public reframing of the story that legitimizes a destructive behavior can gradually shift crowd sentiment — entrenched delusions are not permanent and can be worn down by a persistent battle over the prevailing narrative.",
+      "keywords": {
+        "chart": [],
+        "news_sentiment": [
+          "public sentiment shift",
+          "narrative reframing",
+          "satire against crowd delusion",
+          "media commentary campaign"
+        ]
+      },
+      "content": "In the reign of Queen Anne, repeated complaints were made of the prevalence of duelling. Addison, Swift, Steele, and other writers employed their powerful pens in reprobation of it. Steele especially, in the _Tatler_ and _Guardian_, exposed its impiety and absurdity, and endeavoured both by argument and by ridicule to bring his countrymen to a right way of thinking.[66] His comedy of _The Conscious Lovers_ contains an admirable exposure of the abuse of the word _honour_, which led men into an error so lamentable. Swift, writing upon the subject, remarked that he could see no harm in rogues and fools shooting each other. Addison and Steele took higher ground; and the latter, in the _Guardian_, summed up nearly all that could be said upon the subject in the following impressive words:--\"A Christian and a gentleman are made inconsistent appellations of the same person. You are not to expect eternal life if you do not forgive injuries, and your mortal life is rendered uncomfortable if you are not ready to commit a murder in resentment of an affront; for good sense, as well as religion, is so utterly banished the world, that men glory in their very passions, and pursue trifles with the utmost vengeance, so little do they know that to forgive is the most arduous pitch human nature can arrive at. A coward has often fought, a coward has often conquered; but a coward never forgave.\" Steele also published a pamphlet, in which he gave a detailed account of the edict of Louis XIV., and the measures taken by that monarch to cure his subjects of their murderous folly."
+    }
+  ]
+}

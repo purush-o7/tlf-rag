@@ -1,0 +1,179 @@
+{
+  "book": "lefevre-1923-reminiscences-of-a-stock-operator",
+  "chapter": "09_r-fifteen",
+  "passage": 9,
+  "units": [
+    {
+      "title": "James R. Keene's Reputation as Wall Street's Master Manipulator",
+      "concept": null,
+      "category": "general",
+      "tags": [
+        "manipulation",
+        "bull-market",
+        "distribution",
+        "historical",
+        "equities",
+        "pool-operation"
+      ],
+      "synopsis": "Introduces James R. Keene as the greatest stock manipulator of his era, describing his hired campaigns for Sugar and U.S. Steel, and noting that the Steel boom he helped create was later followed by a severe crash (the 'undigested-securities panic').",
+      "signals": [
+        "a professional manipulator hired by insiders/underwriters to create marketability for a new or heavily-sold stock",
+        "large blocks of new/untried stock being distributed to the public during a boom",
+        "a stock marked up sharply in a bull market later collapsing far below its high once the boom ends"
+      ],
+      "psychology": "Insiders and the public alike get swept up in boom sentiment and a 'state of mind not likely to be seen again,' driving buying that lets a manipulator's line be absorbed; the later collapse reflects the unwinding of that excess optimism.",
+      "keywords": {
+        "chart": [
+          "blow-off top",
+          "distribution top",
+          "post-boom collapse",
+          "new issue markup and crash"
+        ],
+        "news_sentiment": [
+          "stock pool manipulation",
+          "underwriters syndicate selling",
+          "undigested securities panic",
+          "IPO boom bust"
+        ]
+      },
+      "content": "I myself never spoke to any of the great stock\nmanipulators that the Street still talks about. I don't\nmean leaders; I mean manipulators. They were all\nbefore my time, although when I first came to New\nYork, James R. Keene, greatest of them all, was in his\nprime. But I was a mere youngster then, exclusively\nconcerned with duplicating, in a reputable broker's office,\nthe success I had enjoyed in the bucket shops of my\nnative city. And, then, too, at the time Keene was busy\nwith the U.S. Steel stocks—his manipulative masterpiece\n—I had no experience with manipulation, no real\nknowledge of it or of its value or meaning, and, for that\nmatter, no great need of such knowledge. If I thought\nabout it at all I suppose I must have regarded it as a well-\ndressed form of thimble-rigging, of which the lowbrow\nform was such tricks as had been tried on me in the\nbucket shops. Such talk as I since have heard on the\nsubject has consisted in great part of surmises and\nsuspicions; of guesses rather than intelligent analyses.\n\nMore than one man who knew him well has told me that\nKeene was the boldest and most brilliant operator that\never worked in Wall Street. That is saying a great deal, for\nthere have been some great traders. Their names are now\nall but forgotten, but nevertheless they were kings in\ntheir day—for a day! They were pulled up out of obscurity\ninto the sunlight of financial fame by the ticker tape—and\nthe little paper ribbon didn't prove strong enough to keep\nthem suspended there long enough for them to become\nhistorical fixtures. At all events Keene was by all odds the\nbest manipulator of his day—and it was a long and\nexciting day.\n\nHe capitalized his knowledge of the game, his experience\nas an operator and his talents when he sold his services\nto the Havemeyer brothers, who wanted him to develop a\nmarket for the Sugar stocks. He was broke at the time or\nhe would have continued to trade on his own hook; and\nhe was some plunger! He was successful with Sugar;\nmade the shares trading favorites, and that made them\neasily vendible. After that, he was asked time and again\nto take charge of pools. I am told that in these pool\noperations he never asked nor accepted a fee, but paid\nfor his share like the other members of the pool. The\nmarket conduct of the stock, of course, was exclusively in\nhis charge. Often there was talk of treachery—on both\nsides. His feud with the Whitney-Ryan clique arose from\nsuch accusations. It is not difficult for a manipulator to be\nmisunderstood by his associates. They don't see his\nneeds as he himself does. I know this from my own\nexperience.\n\nIt is a matter of regret that Keene did not leave an\naccurate record of his greatest exploit—the successful\nmanipulation of the U.S. Steel shares in the spring of\n1901. As I understand it, Keene never had an interview\nwith J. P. Morgan about it. Morgan's firm dealt with or\nthrough Talbot J. Taylor & Co., at whose office Keene\nmade his headquarters. Talbot Taylor was Keene's son-in-\nlaw. I am assured that Keene's fee for his work consisted\nof the pleasure he derived from the work. That he made\nmillions trading in the market he helped to put up that\nspring is well known. He told a friend of mine that in the\ncourse of a few weeks he sold in the open market for the\nunderwriters' syndicate more than seven hundred and\nfifty thousand shares. Not bad when you consider two\nthings: That they were new and untried stocks of a\ncorporation whose capitalization was greater than the\nentire debt of the United States at that time; and second,\nthat men like D. G. Reid, W. B. Leeds, the Moore brothers,\nHenry Phipps, H. C. Frick and the other Steel magnates\nalso sold hundreds of thousands of shares to the public\nat the same time in the same market that Keene helped to\ncreate.\n\nOf course, general conditions favored him. Not only\nactual business but sentiment and his unlimited financial\nbacking made possible his success. What we had was not\nmerely a big bull market but a boom and a state of mind\nnot likely to be seen again. The undigested-securities\npanic came later, when Steel common, which Keene had\nmarked up to 55 in 1901, sold at 10 in 1903 and at 8% in\n1904."
+    },
+    {
+      "title": "Amalgamated Copper: Distribution on the Way Down",
+      "concept": "Distribution (Selling Into a Rally After Markup)",
+      "category": "price-action",
+      "tags": [
+        "bearish",
+        "distribution",
+        "markup",
+        "public-buying",
+        "short-covering",
+        "equities",
+        "large-block-selling"
+      ],
+      "synopsis": "Keene's technique for unloading the Rogers-Rockefeller Amalgamated Copper line was to mark the stock up, let the public's eager buying carry it higher, and then do his heavy selling on the way down rather than at the top.",
+      "signals": [
+        "insiders/professional selling a large line after a bull-market markup rather than trying to sell at the very top",
+        "public buying aggressively into a rising stock even after insiders have begun distributing",
+        "alternating days of light supply (buying back) and heavy net selling to test and condition the market",
+        "the market being left alone for stretches to let it 'take care of itself' between selling waves",
+        "reliance on the public's hope for a rally and on short-covering to absorb supply"
+      ],
+      "psychology": "The public keeps buying into strength because it sees a rising price as confirmation, even getting bullish alongside insiders who are quietly selling; traders reflexively look for a rally after a decline, and shorts covering adds buying pressure that a distributor can sell into.",
+      "keywords": {
+        "chart": [
+          "distribution top",
+          "selling into strength",
+          "markup then markdown",
+          "high-volume decline after rally",
+          "short covering rally"
+        ],
+        "news_sentiment": [
+          "insider selling after rally",
+          "pool distribution",
+          "public buying into distribution",
+          "Amalgamated Copper 1899"
+        ]
+      },
+      "content": "We can't analyse Keene's manipulative campaigns. His\nbooks are not available; the adequately detailed record is\nnonexistent. For example, it would be interesting to see\nhow he worked in Amalgamated Copper. H. H. Rogers\nand William Rockefeller had tried to dispose of their\nsurplus stock in the market and had failed. Finally they\nasked Keene to market their line, and he agreed. Bear in\nmind that H. H. Rogers was one of the ablest business\nmen of his day in Wall Street and that William Rockefeller\nwas the boldest speculator of the entire Standard Oil\ncoterie. They had practically unlimited resources and vast\nprestige as well as years of experience in the stock-\nmarket game. And yet they had to go to Keene. I mention\nthis to show you that there are some tasks which it\nrequires a specialist to perform. Here was a widely touted\nstock, sponsored by America's greatest capitalists, that\ncould not be sold except at a great sacrifice of money\nand prestige. Rogers and Rockefeller were intelligent\nenough to decide that Keene alone might help them.\n\nKeene began to work at once. He had a bull market to\nwork in and sold two hundred and twenty thousand\nshares of Amalgamated at around par. After he disposed\nof the insiders' line the public kept on buying and the\nprice went ten points higher. Indeed the insiders got\nbullish on the stock they had sold when they saw how\neagerly the public was taking it. There was a story that\nRogers actually advised Keene to go long of\nAmalgamated. It is scarcely credible that Rogers meant\nto unload on Keene. He was too shrewd a man not to\nknow that Keene was no bleating lamb. Keene worked as\nhe always did—that is, doing his big selling on the way\ndown after the big rise. Of course his tactical moves were\ndirected by his needs and by the minor currents that\nchanged from day to day. In the stock market, as in\nwarfare, it is well to keep in mind the difference between\nstrategy and tactics.\n\nOne of Keene's confidential men—he is the best fly\nfisherman I know—told me only the other day that during\nthe Amalgamated campaign Keene would find himself\nalmost out of stock one day—that is, out of the stock he\nhad been forced to take in marking up the price; and on\nthe next day he would buy back thousands of shares. On\nthe day after that, he would sell on balance. Then he\nwould leave the market absolutely alone, to see how it\nwould take care of itself and also to accustom it to do so.\nWhen it came to the actual marketing of the line he did\nwhat I told you: he sold it on the way down. The trading\npublic is always looking for a rally, and, besides, there is\nthe covering by the shorts.\n\nThe man who was closest to Keene during that deal told\nme that after Keene sold the Rogers-Rockefeller line for\nsomething like twenty or twenty-five million dollars in\ncash Rogers sent him a check for two hundred thousand.\nThis reminds you of the millionaire's wife who gave the\nMetropolitan Opera House scrub-woman fifty cents\nreward for finding the one-hundred-thousand-dollar pearl\nnecklace. Keene sent the check back with a polite note\nsaying he was not a stock broker and that he was glad to\nhave been of some service to them. They kept the check\nand wrote him that they would be glad to work with him\nagain. Shortly after that it was that H. H. Rogers gave\nKeene the friendly tip to buy Amalgamated at around\n130!"
+    },
+    {
+      "title": "Keene's Temperament: Calm in Losses, Sharp in Wins",
+      "concept": null,
+      "category": "psychology",
+      "tags": [
+        "emotional-discipline",
+        "temperament",
+        "neutral",
+        "loss-acceptance",
+        "fearless-not-reckless",
+        "reversing-position"
+      ],
+      "synopsis": "Keene's disposition inverted the common pattern: he was irritable while winning but calm and agreeable while losing, and he combined fearlessness with the discipline to reverse quickly the moment he judged himself wrong.",
+      "signals": [
+        "a trader who stays composed, even pleasant, while taking losses",
+        "irritability or sharpness appearing during winning streaks rather than losing ones",
+        "not arguing with the tape — accepting what price action says regardless of prior opinion",
+        "willingness to reverse a position immediately upon recognizing an error, without hesitation or ego"
+      ],
+      "psychology": "Most traders show the opposite pattern — anxious or defensive in losses, relaxed in wins — but Keene's even temperament in defeat and quickness to reverse reflect discipline over ego: he did not argue with the tape, and was fearless without being reckless.",
+      "keywords": {
+        "chart": [
+          "stop-loss discipline",
+          "quick reversal of position"
+        ],
+        "news_sentiment": [
+          "trader psychology",
+          "emotional discipline in trading",
+          "accepting losses calmly"
+        ]
+      },
+      "content": "A brilliant operator, James R. Keene! His private secretary\ntold me that when the market was going his way Mr.\nKeene was irascible; and those who knew him say his\nirascibility was expressed in sardonic phrases that\nlingered long in the memory of his hearers. But when he\nwas losing he was in the best of humour, a polished man\nof the world, agreeable, epigrammatic, interesting.\n\nHe had in superlative degree the qualities of mind that\nare associated with successful speculators anywhere.\nThat he did not argue with the tape is plain. He was\nutterly fearless but never reckless. He could and did turn\nin a twinkling, if he found he was wrong."
+    },
+    {
+      "title": "Manipulation as Advertising Through the Tape",
+      "concept": "The Tape as an Advertising Medium",
+      "category": "general",
+      "tags": [
+        "manipulation",
+        "tape-reading",
+        "neutral",
+        "sound-trading-principles",
+        "market-conditions",
+        "equities"
+      ],
+      "synopsis": "Despite tighter regulation since Keene's day, the core idea persists: manipulation is the art of advertising a stock through the tape, and it only works if the story the tape tells is true — the stock must actually be made strong, not just look strong.",
+      "signals": [
+        "a manipulator's actions must be grounded in genuinely sound trading principles rather than pure deception",
+        "the tape/price action telling a story convincing enough to be believed because it is substantially true",
+        "regulatory and tax changes narrowing the range of manipulative devices available versus earlier eras"
+      ],
+      "psychology": "Market participants are persuaded by what the tape (price and volume behavior) appears to say; the more genuinely true that implied story is, the more convincingly the advertising works — pure fabrication without underlying strength is less durable.",
+      "keywords": {
+        "chart": [
+          "price action as narrative",
+          "genuine strength vs manufactured strength"
+        ],
+        "news_sentiment": [
+          "tape reading",
+          "stock market manipulation regulation",
+          "sound trading principles"
+        ]
+      },
+      "content": "Since his day there have been so many changes in Stock\nExchange rules and so much more rigorous enforcement\nof old rules, so many new taxes on stock sales and\nprofits, and so on, that the game seems different. Devices\nthat Keene could use with skill and profit can no longer\nbe utilised. Also, we are assured, the business morality of\nWall Street is on a higher plane. Nevertheless it is fair to\nsay that in any period of our financial history Keene\nwould have been a great manipulator because he was a\ngreat stock operator and knew the game of speculation\nfrom the ground up. He achieved what he did because\nconditions at the time permitted him to do so. He would\nhave been as successful in his undertakings in 1922 as he\nwas in 1901 or in 1876, when he first came to New York\nfrom California and made nine million dollars in two\nyears. There are men whose gait is far quicker than the\nmob's. They are bound to lead—no matter how much the\nmob changes.\n\nAs a matter of fact, the change is by no means as radical\nas you'd imagine. The rewards are not so great, for it is no\nlonger pioneer work and therefore it is not pioneer's pay.\nBut in certain respects manipulation is easier than it was;\nin other ways much harder than in Keene's day.\n\nThere is no question that advertising is an art, and\nmanipulation is the art of advertising through the\nmedium of the tape. The tape should tell the story the\nmanipulator wishes its readers to see. The truer the story\nthe more convincing it is bound to be, and the more\nconvincing it is the better the advertising is. A\nmanipulator to-day, for instance, has not only to make a\nstock look strong but also to make it be strong.\nManipulation therefore must be based on sound trading\nprinciples. That is what made Keene such a marvellous\nmanipulator; he was a consummate trader to begin with."
+    },
+    {
+      "title": "Self-Serving Blame and the True Purpose of Manipulation",
+      "concept": "Self-Serving Attribution Bias",
+      "category": "behavioral-bias",
+      "tags": [
+        "blame",
+        "ego",
+        "neutral",
+        "marketability",
+        "orderly-retreat",
+        "loss-rationalization"
+      ],
+      "synopsis": "People who exploit a manipulated market's opportunity for big returns credit themselves as clever when they win but call the manipulator a 'crook' when they lose; legitimately, manipulation's real purpose is developing marketability and enabling an orderly retreat, not cheap accumulation for control.",
+      "signals": [
+        "a market participant claiming credit for skill on winning trades but blaming manipulation or fraud on losing ones",
+        "a pool or professional being engaged specifically to allow orderly distribution of a large position without a disorderly rout",
+        "manipulation aimed at enabling normal-sized blocks to be sold at any time (marketability), as distinct from manipulation aimed at cheap accumulation for control"
+      ],
+      "psychology": "Speculators who seek outsized returns knowingly accept greater risk, yet many rationalize losses by externalizing blame onto the 'manipulator' rather than owning the risk they chose to take when they were winning.",
+      "keywords": {
+        "chart": [
+          "orderly distribution vs disorderly rout",
+          "large block liquidation"
+        ],
+        "news_sentiment": [
+          "blaming market manipulation for losses",
+          "self-serving bias investors",
+          "marketability of a stock",
+          "accumulation for control"
+        ]
+      },
+      "content": "The word \"manipulation\" has come to have an ugly\nsound. It needs an alias. I do not think there is anything\nso very mysterious or crooked about the process itself\nwhen it has for an object the selling of a stock in bulk,\nprovided, of course, that such operations are not\naccompanied by misrepresentation. There is little\nquestion that a manipulator necessarily seeks his buyers\namong speculators. He turns to men who are looking for\nbig returns on their capital and are therefore willing to\nrun a greater than normal business risk. I can't have much\nsympathy for the man who, knowing this, nevertheless\nblames others for his own failure to make easy money. He\nis a devil of a clever fellow when he wins. But when he\nloses money the other fellow was a crook; a manipulator!\nIn such moments and from such lips the word connotes\nthe use of marked cards. But this is not so.\n\nUsually the object of manipulation is to develop\nmarketability—that is, the ability to dispose of fair-sized\nblocks at some price at any time. Of course a pool, by\nreason of a reversal of general market conditions, may\nfind itself unable to sell except at a sacrifice too great to\nbe pleasing. They then may decide to employ a\nprofessional, believing that his skill and experience will\nenable him to conduct an orderly retreat instead of\nsuffering an appalling rout.\n\nYou will notice that I do not speak of manipulation\ndesigned to permit considerable accumulation of a stock\nas cheaply as possible, as, for instance, in buying for\ncontrol, because this does not happen often nowadays."
+    }
+  ]
+}

@@ -1,0 +1,175 @@
+{
+  "book": "mackay-1841-extraordinary-popular-delusions",
+  "chapter": "45_relics",
+  "passage": 28,
+  "units": [
+    {
+      "title": "Rumor and Motivated Belief — The John Knox Tale",
+      "concept": "Motivated Reasoning",
+      "category": "behavioral-bias",
+      "tags": [
+        "neutral",
+        "rumor",
+        "fabrication",
+        "stigma",
+        "unverified-claim",
+        "historical"
+      ],
+      "synopsis": "A sensational, unverified tale about John Knox raising the devil spread readily because it served the interests of a group already hostile to him, showing how stories are accepted for who they discredit rather than for any evidence behind them.",
+      "signals": [
+        "A dramatic claim circulates fastest among those who benefit from it being true",
+        "No verifiable evidence accompanies the story, only 'popular rumour'",
+        "The tale conveniently damages the reputation of a rival or opponent"
+      ],
+      "psychology": "People readily accept and repeat claims that confirm their existing hostility toward an opposing party, without demanding evidence.",
+      "keywords": {
+        "chart": [
+          "unverified rumor spike",
+          "news-driven gap with no confirmation"
+        ],
+        "news_sentiment": [
+          "unconfirmed rumor",
+          "smear narrative",
+          "motivated source",
+          "discredit rival"
+        ]
+      },
+      "content": "The enemies of John Knox invented a similar tale, which found ready\ncredence among the Roman Catholics, glad to attach any stigma to that\ngrand scourge of the vices of their Church. It was reported that he and\nhis secretary went into the churchyard of St. Andrew's with the intent to\nraise \"some sanctes;\" but that, by a mistake in their conjurations, they\nraised the great fiend himself instead of the saints they wished to\nconsult. The popular rumour added, that Knox's secretary was so frightened\nat the great horns, goggle eyes, and long tail of Satan, that he went mad,\nand shortly afterwards died. Knox himself was built of sterner stuff, and\nwas not to be frightened."
+    },
+    {
+      "title": "Institutionalized, Routine Persecution",
+      "concept": "Normalization of Extreme Action",
+      "category": "psychology",
+      "tags": [
+        "neutral",
+        "institutional",
+        "routine",
+        "delegated-authority",
+        "escalation",
+        "systemic"
+      ],
+      "synopsis": "Once witch-hunting was legally sanctioned, local magistrates carried out trials and executions as unremarkable routine business with little record-keeping or oversight, showing how officially sanctioned harsh action becomes normalized once responsibility is delegated downward.",
+      "signals": [
+        "A central authority delegates enforcement power to many local agents",
+        "Repeated, dispersed small actions accumulate with little central review",
+        "Harsh punishment is administered 'with as little compunction' as a routine minor penalty"
+      ],
+      "psychology": "Delegated authority and legal sanction diffuse responsibility, letting participants carry out extreme, harmful actions as unremarkable routine rather than as exceptional events.",
+      "keywords": {
+        "chart": [
+          "broad distributed selling with no single trigger",
+          "grinding decline across many small orders"
+        ],
+        "news_sentiment": [
+          "routine regulatory enforcement",
+          "widespread minor crackdowns",
+          "decentralized sanctioned action"
+        ]
+      },
+      "content": "The first name that occurs in the records of the High Court of Justiciary\nof persons tried or executed for witchcraft, is that of Janet Bowman in\n1572, nine years after the passing of the act of Mary. No particulars of\nher crimes are given, and against her name there only stands the words,\n\"convict and brynt.\" It is not, however, to be inferred, that in this\ninterval no trials or executions took place; for it appears, on the\nauthority of documents of unquestioned authenticity in the Advocates'\nLibrary at Edinburgh,[29] that the Privy Council made a practice of\ngranting commissions to resident gentlemen and ministers in every part of\nScotland to examine, try, and execute witches within their own parishes.\nNo records of those who suffered from the sentence of these tribunals have\nbeen preserved; but if popular tradition may be believed even to the\namount of one-fourth of its assertions, their number was fearful. After\nthe year 1572, the entries of executions for witchcraft in the records of\nthe High Court become more frequent, but do not average more than one per\nannum,--another proof that trials for this offence were in general\nentrusted to the local magistracy. The latter appear to have ordered\nwitches to the stake with as little compunction, and after as summary a\nmode, as modern justices of the peace order a poacher to the stocks.\n\n[29] _Foreign Quarterly Review_, vol. vi. p. 41."
+    },
+    {
+      "title": "Authority's Personal Stake Hardens Belief",
+      "concept": "Confirmation Bias in Authority",
+      "category": "behavioral-bias",
+      "tags": [
+        "confirmation-bias",
+        "authority",
+        "personal-stake",
+        "neutral",
+        "entrenchment"
+      ],
+      "synopsis": "King James VI took a special personal interest in the witch trials once his own life was allegedly threatened, and this stake in the outcome hardened rather than tempered his prior belief in witchcraft.",
+      "signals": [
+        "A decision-maker has a personal or emotional stake in the case they are judging",
+        "Prior conviction strengthens rather than is questioned once the person feels personally targeted",
+        "One case is singled out as the definitive proof of a broader pre-existing belief"
+      ],
+      "psychology": "A personal or emotional stake in an outcome entrenches existing beliefs instead of prompting more objective scrutiny.",
+      "keywords": {
+        "chart": [
+          "leadership-driven narrative reaction",
+          "insider conviction trade"
+        ],
+        "news_sentiment": [
+          "personal vested interest",
+          "conflict of interest driving decision",
+          "entrenched conviction"
+        ]
+      },
+      "content": "As James VI. advanced in manhood, he took great interest in the witch\ntrials. One of them especially--that of Gellie Duncan, Dr. Fian, and their\naccomplices, in the year 1591--engrossed his whole attention, and no doubt\nsuggested in some degree the famous work on Demonology, which he wrote\nshortly afterwards. As these witches had made an attempt upon his own\nlife, it is not surprising, with his habits, that he should have watched\nthe case closely, or become strengthened in his prejudice and superstition\nby its singular details. No other trial that could be selected would give\nso fair an idea of the delusions of the Scottish people as this. Whether\nwe consider the number of victims, the absurdity of the evidence, and the\nreal villany of some of the persons implicated, it is equally\nextraordinary."
+    },
+    {
+      "title": "Coerced Confessions Cascade Into Escalating Accusations",
+      "concept": "Torture-Induced False-Confession Cascade",
+      "category": "psychology",
+      "tags": [
+        "cascade",
+        "capitulation",
+        "coercion",
+        "escalation",
+        "contagion",
+        "bearish-analogy"
+      ],
+      "synopsis": "Under extreme torture, Gellie Duncan, Agnes Sampson, and Dr. Fian each broke down and confessed, and each confession implicated further 'accomplices,' so a single forced admission snowballed into a rapidly widening web of accusations engulfing the whole kingdom.",
+      "signals": [
+        "Initial subject resists under pressure, then breaks once pressure becomes extreme",
+        "A single forced confession names multiple new implicated parties",
+        "Each subsequent coerced confession is treated as corroborating the prior one, expanding the total",
+        "Scale of the affair widens rapidly ('upwards of two hundred') as pressure mounts",
+        "Confessor recants when torture stops, then is forced back under torture until 'compliance' resumes"
+      ],
+      "psychology": "Extreme duress produces compliant, false admissions; each admission is then accepted as validating evidence for further accusations, creating a self-reinforcing cascade that draws in ever more participants — comparable to a forced-liquidation or capitulation cascade where each forced exit triggers further forced exits.",
+      "keywords": {
+        "chart": [
+          "cascading capitulation candles",
+          "panic liquidation chain",
+          "forced-selling contagion"
+        ],
+        "news_sentiment": [
+          "forced confession",
+          "escalating accusations",
+          "contagion of allegations",
+          "witch-hunt cascade",
+          "coerced admission"
+        ]
+      },
+      "content": "Gellie Duncan, the prime witch in these proceedings, was servant to the\ndeputy bailiff of Tranent, a small town in Haddingtonshire, about ten\nmiles from Edinburgh. Though neither old nor ugly (as witches usually\nwere), but young and good-looking, her neighbours, from some suspicious\nparts of her behaviour, had long considered her a witch. She had, it\nappears, some pretensions to the healing art. Some cures which she\neffected were so sudden, that the worthy bailiff, her master, who, like\nhis neighbours, mistrusted her, considered them no less than miraculous.\nIn order to discover the truth, he put her to the torture; but she\nobstinately refused to confess that she had dealings with the devil. It\nwas the popular belief that no witch would confess as long as the mark\nwhich Satan had put upon her remained undiscovered upon her body. Somebody\npresent reminded the torturing bailie of this fact, and on examination,\nthe devil's mark was found upon the throat of poor Gellie. She was put to\nthe torture again, and her fortitude giving way under the extremity of her\nanguish, she confessed that she was indeed a witch--that she had sold her\nsoul to the devil, and effected all her cures by his aid. This was\nsomething new in the witch creed, according to which, the devil delighted\nmore in laying diseases on than in taking them off; but Gellie Duncan\nfared no better on that account. The torture was still applied, until she\nhad named all her accomplices, among whom were one Cunningham, a reputed\nwizard, known by the name of Dr. Fian; a grave and matron-like witch,\nnamed Agnes Sampson; Euphemia Macalzean, the daughter of Lord Cliftonhall,\nalready mentioned, and nearly forty other persons, some of whom were the\nwives of respectable individuals in the city of Edinburgh. Every one of\nthese persons was arrested, and the whole realm of Scotland thrown into\ncommotion by the extraordinary nature of the disclosures which were\nanticipated.\n\nAbout two years previous to this time, James had suddenly left his\nkingdom, and proceeded gallantly to Denmark, to fetch over his bride, the\nPrincess of Denmark, who had been detained by contrary weather in the\nharbour of Upslo. After remaining for some months in Copenhagen, he set\nsail with his young bride, and arrived safely in Leith, on the 1st of May\n1590, having experienced a most boisterous passage, and been nearly\nwrecked. As soon as the arrest of Gellie Duncan and Fian became known in\nScotland, it was reported by every body who pretended to be well-informed,\nthat these witches and their associates had, by the devil's means, raised\nthe storms which had endangered the lives of the king and queen. Gellie,\nin her torture, had confessed that such was the fact, and the whole\nkingdom waited aghast and open-mouthed for the corroboration about to be\nfurnished by the trial.\n\nAgnes Sampson, the \"grave and matron-like\" witch implicated by Gellie\nDuncan, was put to the horrible torture of the _pilliewinkis_. She laid\nbare all the secrets of the sisterhood before she had suffered an hour,\nand confessed that Gellie Duncan, Dr. Fian, Marian Lincup, Euphemia\nMacalzean, herself, and upwards of two hundred witches and warlocks, used\nto assemble at midnight in the kirk of North Berwick, where they met the\ndevil; that they had plotted there to attempt the king's life; that they\nwere incited to this by the old fiend himself, who had asserted with a\nthundering oath that James was the greatest enemy he ever had, and that\nthere would be no peace for the devil's children upon earth until he were\ngot rid of; that the devil upon these occasions always liked to have a\nlittle music, and that Gellie Duncan used to play a reel before him on a\ntrump or Jew's harp, to which all the witches danced.\n\nJames was highly flattered at the idea that the devil should have said\nthat he was the greatest enemy he ever had. He sent for Gellie Duncan to\nthe palace, and made her play before him the same reel which she had\nplayed at the witches' dance in the kirk.\n\n[Illustration: TORTURE OF THE BOOTS.]\n\nDr. Fian, or rather Cunningham, a petty schoolmaster of Tranent, was put\nto the torture among the rest. He was a man who had led an infamous life,\nwas a compounder of and dealer in poisons, and a pretender to magic.\nThough not guilty of the preposterous crimes laid to his charge, there is\nno doubt that he was a sorcerer in will, though not in deed, and that he\ndeserved all the misery he endured. When put on the rack, he would confess\nnothing, and held out so long unmoved, that the severe torture of the\n_boots_ was resolved upon. He endured this till exhausted nature could\nbear no longer, when insensibility kindly stepped in to his aid. When it\nwas seen that he was utterly powerless, and that his tongue cleaved to the\nroof of his mouth, he was released. Restoratives were administered; and\nduring the first faint gleam of returning consciousness, he was prevailed\nupon to sign, ere he well knew what he was about, a full confession, in\nstrict accordance with those of Gellie Duncan and Agnes Sampson. He was\nthen remanded to his prison, from which, after two days, he managed, some\nhow or other, to escape. He was soon recaptured, and brought before the\nCourt of Justiciary, James himself being present. Fian now denied all the\ncircumstances of the written confession which he had signed; whereupon the\nking, enraged at his \"stubborn wilfulness,\" ordered him once more to the\ntorture. His finger nails were riven out with pincers, and long needles\nthrust up to the eye into the quick; but he did not wince. He was then\nconsigned again to the _boots_, in which, to quote a pamphlet published at\nthe time,[30] he continued \"so long, and abode so many blows in them, that\nhis legs were crushed and beaten together as small as might be, and the\nbones and flesh so bruised, that the blood and marrow spouted forth in\ngreat abundance, whereby they were made unserviceable for ever.\"\n\n[30] _News from Scotland, declaring the Damnable Life of Dr.\nFian_."
+    },
+    {
+      "title": "Collective Delusion — The Devil's Plot and the Witches' Sabbath",
+      "concept": "Collective Delusion Narrative Construction",
+      "category": "psychology",
+      "tags": [
+        "mania",
+        "collective-delusion",
+        "narrative",
+        "contagion",
+        "neutral",
+        "storytelling"
+      ],
+      "synopsis": "The forced confessions converged into one elaborate, consistent, and vividly detailed shared narrative — a devil's plot to drown the king via a storm, witches sailing in sieves, and a torchlit procession — showing how a collective delusion gains believability precisely through the richness and mutual corroboration of its embellished details.",
+      "signals": [
+        "Multiple independently 'confessed' accounts show suspiciously close similarity",
+        "A trickster/insider (Fian) supplies staged 'apparitions' that convince genuine believers",
+        "The narrative accumulates vivid, specific, escalating details (numbers, props, songs) that make it feel more credible rather than less",
+        "Poetic or ritual embellishment (chants, verses) reinforces shared belief among participants"
+      ],
+      "psychology": "A fabricated narrative becomes more convincing to a crowd as it accumulates specific, corroborating, and emotionally vivid detail, even though that richness is itself a product of coercion and staged deception rather than evidence.",
+      "keywords": {
+        "chart": [
+          "narrative-driven mania rally",
+          "story stock parabolic move",
+          "coordinated retail narrative surge"
+        ],
+        "news_sentiment": [
+          "viral conspiracy narrative",
+          "coordinated corroborating claims",
+          "mass hysteria story",
+          "self-reinforcing rumor network"
+        ]
+      },
+      "content": "The astonishing similarity of the confessions of all the persons\nimplicated in these proceedings has often been remarked. It would appear\nthat they actually endeavoured to cause the king's death by their spells\nand sorceries. Fian, who was acquainted with all the usual tricks of his\nprofession, deceived them with pretended apparitions, so that many of them\nwere really convinced that they had seen the devil. The sum of their\nconfessions was to the following effect:\n\nSatan, who was, of course, a great foe of the reformed religion, was\nalarmed that King James should marry a Protestant princess. To avert the\nconsequences to the realms of evil, he had determined to put an end to the\nking and his bride by raising a storm on their voyage home. Satan, first\nof all, sent a thick mist over the waters, in the hope that the king's\nvessel might be stranded on the coast amid the darkness. This failing, Dr.\nFian, who, from his superior scholarship, was advanced to the dignity of\nthe devil's secretary, was commanded to summon all the witches to meet\ntheir master, each one sailing on a sieve on the high seas.\n\nOn All Hallowmas Eve, they assembled to the number of upwards of two\nhundred, including Gellie Duncan, Agnes Sampson, Euphemia Macalzean, one\nBarbara Napier, and several warlocks; and each embarking in a riddle or\nsieve, they sailed \"over the ocean very substantially.\" After cruising\nabout for some time, they met with the fiend, bearing in his claws a cat,\nwhich had been previously drawn nine times through the fire. This he\ndelivered to one of the warlocks, telling him to cast it into the sea and\ncry \"Hola!\" This was done with all solemnity, and immediately the ocean\nbecame convulsed, the waters hissed loudly, and the waves rose mountains\nhigh,\n\n\"Twisting their arms to the dun-coloured heaven.\"\n\nThe witches sailed gallantly through the tempest they had raised, and\nlanding on the coast of Scotland, took their sieves in their hands and\nmarched on in procession to the haunted kirk of North Berwick, where the\ndevil had resolved to hold a preaching. Gellie Duncan, the musician of the\nparty, tripped on before, playing on her Jew's harp and singing,\n\n\"Cummer, go ye before, cummer, go ye;\nGif ye will not go before, cummer, let me!\""
+    }
+  ]
+}

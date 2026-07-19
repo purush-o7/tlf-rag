@@ -1,0 +1,194 @@
+{
+  "book": "mackay-1841-extraordinary-popular-delusions",
+  "chapter": "45_relics",
+  "passage": 45,
+  "units": [
+    {
+      "title": "Crowd Sentiment Reversal via a Manufactured Rumor",
+      "concept": "Crowd Sentiment Reversal",
+      "category": "psychology",
+      "tags": [
+        "bearish",
+        "crowd-reversal",
+        "rumor",
+        "panic",
+        "capitulation",
+        "sentiment-flip",
+        "scapegoat"
+      ],
+      "synopsis": "Government agents seed a false rumor and instantly flip the populace's adulation of Tophania into hatred, showing how fast and total a crowd's sentiment can reverse when a compelling new narrative is introduced by an interested party.",
+      "signals": [
+        "Sudden, total reversal of public opinion right after a new rumor/narrative surfaces",
+        "Narrative planted by an interested party (authorities/insiders) to redirect blame or unrest",
+        "Polarized, all-or-nothing crowd feeling (saint vs. devil) rather than gradual reappraisal",
+        "Confessions and punishment follow only after the crowd itself turns"
+      ],
+      "psychology": "The crowd acts as a single emotional unit that swings between extremes rather than reasoning individually; a seeded rumor exploits fear to redirect collective anger, and the mob's need for a scapegoat overrides its prior conviction.",
+      "keywords": {
+        "chart": [
+          "sentiment reversal",
+          "v-shaped reversal",
+          "narrative-driven reversal",
+          "panic selling"
+        ],
+        "news_sentiment": [
+          "rumor-driven sentiment shift",
+          "manufactured narrative",
+          "mob turns against",
+          "sudden reputation reversal",
+          "scapegoating"
+        ]
+      },
+      "content": "Still there was the populace. To quiet their clamour and avert the\nimpending insurrection, the agents of the government adroitly mingled with\nthe people, and spread abroad a report that Tophania had poisoned all the\nwells and fountains of the city. This was enough. The popular feeling was\nturned against her immediately. Those who, but a moment before, had looked\nupon her as a saint, now reviled her as a devil, and were as eager for her\npunishment as they had before been for her escape. Tophania was then put\nto the torture. She confessed the long catalogue of her crimes, and named\nall the persons who had employed her. She was shortly afterwards\nstrangled, and her corpse thrown over the wall into the garden of the\nconvent from whence she had been taken. This appears to have been done to\nconciliate the clergy, by allowing them, at least, the burial of one who\nhad taken refuge within their precincts."
+    },
+    {
+      "title": "A Mania Spreads Through a Population by Imitation",
+      "concept": "Social Contagion of a Mania",
+      "category": "behavioral-bias",
+      "tags": [
+        "neutral",
+        "contagion",
+        "imitation",
+        "mania",
+        "network-spread",
+        "confession",
+        "arrests"
+      ],
+      "synopsis": "Poisoning as a 'crime of fashion' spreads person-to-person across France (via confessions, arrests, and one prisoner teaching another), becoming so entrenched over a decade that contemporaries feared it would define the national character.",
+      "signals": [
+        "A method or behavior passed directly between individuals (teacher-to-student transmission)",
+        "Growing prevalence noted independently by multiple outside observers (clergy, letter-writers)",
+        "A defined multi-year window over which incidence visibly increases",
+        "Early enforcement actions (arrests) fail to stop further spread, instead becoming a vector for it"
+      ],
+      "psychology": "Social learning and imitation normalize a destructive behavior within a subgroup; onlookers extrapolate a rising trend into an inevitable, defining feature of the whole population, reflecting a form of trend-extrapolation bias.",
+      "keywords": {
+        "chart": [
+          "trend contagion",
+          "adoption curve",
+          "viral spread pattern",
+          "network effect"
+        ],
+        "news_sentiment": [
+          "mania spreading",
+          "copycat behavior",
+          "contagion effect",
+          "viral trend",
+          "imitation-driven surge"
+        ]
+      },
+      "content": "After her death the mania for poisoning seems to have abated; but we have\nyet to see what hold it took upon the French people at a somewhat earlier\nperiod. So rooted had it become in France between the years 1670 and 1680,\nthat Madame de Sevigné, in one of her letters, expresses her fear that\nFrenchman and poisoner would become synonymous terms.\n\nAs in Italy, the first notice the government received of the prevalence of\nthis crime was given by the clergy, to whom females of high rank, and some\namong the middle and lower classes, had avowed in the confessional that\nthey had poisoned their husbands. In consequence of these disclosures, two\nItalians, named Exili and Glaser, were arrested, and thrown into the\nBastille, on the charge of compounding and selling the drugs used for\nthese murders. Glaser died in prison, but Exili remained without trial for\nseveral months; and there, shortly afterwards, he made the acquaintance of\nanother prisoner, named Sainte Croix, by whose example the crime was still\nfurther disseminated among the French people."
+    },
+    {
+      "title": "Escalating Commitment Through Incremental Testing",
+      "concept": "Incremental Validation Before Full Commitment",
+      "category": "risk",
+      "tags": [
+        "risk",
+        "incremental-testing",
+        "escalation-of-commitment",
+        "greed",
+        "calculated-execution",
+        "position-scaling"
+      ],
+      "synopsis": "Driven by revenge and avarice, Sainte Croix and Madame de Brinvilliers calibrate their poison on low-stakes subjects (animals, strangers, herself) and confirm an antidote before committing to the irreversible, high-stakes execution of her father and brothers.",
+      "signals": [
+        "Small-scale trials on low-consequence subjects to validate a method before scaling up",
+        "Self-testing (or testing on non-target parties) to confirm safety/reliability before full deployment",
+        "A combined motive (revenge plus financial gain) driving an escalating, deliberate plan",
+        "Execution carried out gradually via repeated small doses/actions rather than one decisive act, to avoid detection",
+        "Outward display of normalcy or affection masking the underlying calculated intent"
+      ],
+      "psychology": "Confidence builds incrementally as each small trial succeeds, emboldening commitment to a larger, irreversible action; greed and resentment override moral restraint once a 'proof of concept' removes doubt.",
+      "keywords": {
+        "chart": [
+          "scaling into a position",
+          "pilot test before full size",
+          "gradual accumulation pattern",
+          "staged entry"
+        ],
+        "news_sentiment": [
+          "calculated escalation",
+          "insider motive",
+          "greed-driven scheme",
+          "incremental risk-taking",
+          "proof of concept before commitment"
+        ]
+      },
+      "content": "The most notorious of the poisoners that derived their pernicious\nknowledge from this man was Madame de Brinvilliers, a young woman\nconnected both by birth and marriage with some of the noblest families of\nFrance. She seems, from her very earliest years, to have been heartless\nand depraved; and, if we may believe her own confession, was steeped in\nwickedness ere she had well entered her teens. She was, however, beautiful\nand accomplished; and, in the eye of the world, seemed exemplary and kind.\nGuyot de Pitaval, in the _Causes Célèbres_, and Madame de Sevigné, in her\nletters, represent her as mild and agreeable in her manners, and offering\nno traces on her countenance of the evil soul within. She was married in\n1651 to the Marquis de Brinvilliers, with whom she lived unhappily for\nsome years. He was a loose, dissipated character, and was the means of\nintroducing Sainte Croix to his wife, a man who cast a blight upon her\nlife, and dragged her on from crime to crime, till her offences became so\ngreat that the mind shudders to dwell upon them. For this man she\nconceived a guilty passion, to gratify which she plunged at once into the\ngulf of sin. She was drawn to its most loathsome depths ere retribution\novertook her.\n\nShe had as yet shewn a fair outside to the world, and found but little\ndifficulty in effecting a legal separation from her husband, who had not\nthe art to conceal his vices. The proceeding gave great offence to her\nfamily. She appears, after this, to have thrown off the mask completely,\nand carried on her intrigues so openly with her lover, Sainte Croix, that\nher father, M. D'Aubray, scandalised at her conduct, procured a _lettre de\ncachet_, and had him imprisoned in the Bastille for a twelvemonth.\n\n[Illustration: THE BASTILLE.]\n\nSainte Croix, who had been in Italy, was a dabbler in poisons. He knew\nsomething of the secrets of the detestable La Spara, and improved himself\nin them from the instructions of Exili, with whom he speedily contracted a\nsort of friendship. By him he was shewn how to prepare, not only the\nliquid poisons employed in Italy, but that known as _succession powder_,\nwhich afterwards became so celebrated in France. Like his mistress, he\nappeared amiable, witty, and intelligent, and shewed no signs to the world\nof the two fierce passions, revenge and avarice, which were gnawing at his\nheart. Both these passions were to be sated on the unfortunate family of\nD'Aubray; his revenge, because they had imprisoned him; and his avarice,\nbecause they were rich. Reckless and extravagant, he was always in want of\nmoney, and he had no one to supply him but Madame de Brinvilliers, whose\nown portion was far from sufficient to satisfy his need. Groaning to think\nthat any impediment should stand between him and wealth, he conceived the\nhorrid idea of poisoning M. D'Aubray her father, and her two brothers,\nthat she might inherit the property. Three murders were nothing to such a\nvillain. He communicated his plan to Madame de Brinvilliers; and she,\nwithout the slightest scruple, agreed to aid him: he undertook to compound\nthe poisons, and she to administer them. The zeal and alacrity with which\nshe set to work seem hardly credible. Sainte Croix found her an apt\nscholar; and she soon became as expert as himself in the manufacture of\npoisons. To try the strength of the first doses, she used to administer\nthem to dogs, rabbits, and pigeons. Afterwards, wishing to be more certain\nof their effects, she went round to the hospitals, and administered them\nto the sick poor in the soups which she brought in apparent charity.[39]\nNone of the poisons were intended to kill at the first dose; so that she\ncould try them once upon an individual without fear of murder. She tried\nthe same atrocious experiment upon the guests at her father's table, by\npoisoning a pigeon-pie! To be more certain still, she next poisoned\nherself! When convinced by this desperate essay of the potency of the\ndraught, she procured an antidote from Sainte Croix, and all doubts being\nremoved, commenced operations upon her grey-headed father. She\nadministered the first dose with her own hands, in his chocolate. The\npoison worked well. The old man was taken ill, and his daughter,\napparently full of tenderness and anxiety, watched by his bedside. The\nnext day she gave him some broth, which she recommended as highly\nnourishing. This also was poisoned. In this manner she gradually wore out\nhis frame, and in less than ten days he was a corpse! His death seemed so\nmuch the result of disease, that no suspicions were excited.\n\n[39] This is denied by Voltaire in his _Age of Louis XIV._; but he\ndoes not state for what reason. His words are, \"Il est faux\nqu'elle eut essayé ses poisons dans les hôpitaux, comme le\ndisait le peuple, et comme il est écrit dans les _Causes\nCélèbres_, ouvrage d'un avocat sans cause et fait pour le\npeuple.\"\n\nWhen the two brothers arrived from the provinces to render the last sad\nduties to their sire, they found their sister as grieved, to all outward\nappearance, as even filial affection could desire: but the young men only\ncame to perish. They stood between Sainte Croix and the already\nhalf-clutched gold, and their doom was sealed. A man, named La Chaussée,\nwas hired by Sainte Croix to aid in administering the poisons; and, in\nless than six weeks time, they had both gone to their long home."
+    },
+    {
+      "title": "Distrust and Diverging Incentives Break the Conspiracy",
+      "concept": "Betrayal Among Co-Conspirators with Diverging Incentives",
+      "category": "psychology",
+      "tags": [
+        "betrayal",
+        "distrust",
+        "conflicting-incentives",
+        "sabotage",
+        "neutral",
+        "self-interest"
+      ],
+      "synopsis": "A wary sister escapes an intended poisoning simply by leaving town, while Sainte Croix secretly sabotages a further murder plot with a counter-antidote once his own interests no longer align with his partner's, showing how coalitions built purely on self-interest fracture as soon as incentives diverge.",
+      "signals": [
+        "A potential target's caution/distrust lets them escape a hidden threat with no special defense beyond wariness",
+        "A partner outwardly agrees to a plan while covertly undermining it once their personal payoff disappears",
+        "Cooperation between accomplices holds only as long as goals align, then quietly breaks down",
+        "One party repeatedly counteracts the other's actions (poison vs. antidote) rather than openly refusing"
+      ],
+      "psychology": "Self-interest and mismatched incentives erode trust even between accomplices in the same scheme; distrust functions as a protective instinct, and secret sabotage emerges once a conspirator no longer benefits from the shared objective.",
+      "keywords": {
+        "chart": [
+          "divergence between counterparties",
+          "hidden counter-position",
+          "stealth hedge"
+        ],
+        "news_sentiment": [
+          "falling out among insiders",
+          "conflicting incentives",
+          "secret sabotage",
+          "partner defection",
+          "distrust prevents loss"
+        ]
+      },
+      "content": "Suspicion was now excited; but so cautiously had all been done, that it\nfound no one upon whom to attach itself. The marquise had a sister, and\nshe was entitled, by the death of her relatives, to half the property.\nLess than the whole would not satisfy Sainte Croix, and he determined that\nshe should die the same death as her father and brothers. She was too\ndistrustful, however; and, by quitting Paris, she escaped the destruction\nthat was lurking for her.\n\nThe marquise had undertaken these murders to please her lover. She was now\nanxious to perpetrate another on her own account. She wished to marry\nSainte Croix; but, though separated from her husband, she was not\ndivorced. She thought it would be easier to poison him than to apply to\nthe tribunals for a divorce, which might, perhaps, be refused. But Sainte\nCroix had no longer any love for his guilty instrument. Bad men do not\nadmire others who are as bad as themselves. Though a villain himself, he\nhad no desire to marry one, and was not at all anxious for the death of\nthe marquis. He seemed, however, to enter into the plot, and supplied her\nwith poison for her husband; but he took care to provide a remedy. La\nBrinvilliers poisoned him one day, and Sainte Croix gave him an antidote\nthe next. In this manner he was buffeted about between them for some time,\nand finally escaped, with a ruined constitution and a broken heart."
+    },
+    {
+      "title": "A Concealed Scheme Unravels via a Chance Event",
+      "concept": "Concealed Risk Exposed by an Unforeseen Event",
+      "category": "risk",
+      "tags": [
+        "risk",
+        "exposure",
+        "hidden-information",
+        "tail-event",
+        "unraveling",
+        "cascade"
+      ],
+      "synopsis": "A long-hidden poisoning scheme is exposed not by investigation but by an accidental death, after which discovered documents and a rapid cascade of confessions dismantle the entire operation and end in arrests and executions.",
+      "signals": [
+        "An unrelated, random accident (not detection effort) is what exposes a long-concealed activity",
+        "Discovery of previously hidden documentation (records, notes, promissory instruments) that implicates multiple parties",
+        "A rapid cascade of confessions and arrests once the initial secrecy is broken",
+        "Attempted flight by the remaining implicated party as soon as exposure begins"
+      ],
+      "psychology": "Long-undetected concealment breeds a false sense of security and overconfidence in secrecy; once a single point of failure triggers exposure, the whole hidden position collapses quickly and irreversibly.",
+      "keywords": {
+        "chart": [
+          "tail risk event",
+          "hidden position unwound",
+          "black swan exposure",
+          "cascading disclosures"
+        ],
+        "news_sentiment": [
+          "scheme uncovered",
+          "hidden documents found",
+          "confession cascade",
+          "scandal unravels",
+          "fraud exposed by accident"
+        ]
+      },
+      "content": "But the day of retribution was at hand, and a terrible mischance brought\nthe murders to light. The nature of the poisons compounded by Sainte Croix\nwas so deadly, that, when working in his laboratory, he was obliged to\nwear a mask, to preserve himself from suffocation. One day, the mask\nslipped off, and the miserable wretch perished in his crimes. His corpse\nwas found, on the following morning, in the obscure lodging where he had\nfitted up his laboratory. As he appeared to be without friends or\nrelatives, the police took possession of his effects. Among other things,\nwas found a small box, to which was affixed the following singular\ndocument:\n\n\"I humbly beg, that those into whose hands this box may fall, will do me\nthe favour to deliver it into the hands only of the Marchioness de\nBrinvilliers, who resides in the Rue Neuve St. Paul, as every thing it\ncontains concerns her, and belongs to her alone; and as, besides, there is\nnothing in it that can be of use to any person but her. In case she shall\nbe dead before me, it is my wish that it be burned, with every thing it\ncontains, without opening or altering any thing. In order that no one may\nplead ignorance, I swear by the God that I adore, and by all that is held\nmost sacred, that I assert nothing but the truth: and if my intentions,\njust and reasonable as they are, be thwarted in this point by any persons,\nI charge their consciences with it, both in this world and that which is\nto come, in order that I may unload mine. I protest that this is my last\nwill. Done at Paris, May 25, 1672. (Signed) SAINTE CROIX.\"\n\nThis earnest solicitation, instead of insuring respect, as was intended,\nexcited curiosity. The box was opened, and found to contain some papers,\nand several vials and powders. The latter were handed to a chemist for\nanalysis, and the documents were retained by the police, and opened. Among\nthem was found a promissory note of the Marchioness de Brinvilliers, for\nthirty thousand francs, to the order of Sainte Croix. The other papers\nwere of greater importance, as they implicated both her and her servant,\nLa Chaussée, in the recent murders. As soon as she was informed of the\ndeath of Sainte Croix, she made an attempt to gain possession of his\npapers and the box; but, being refused, she saw that there was no time to\nbe lost, and immediately quitted. Next morning the police were on her\ntrail; but she succeeded in escaping to England. La Chaussée was not so\nfortunate. Altogether ignorant of the fatal mischance which had brought\nhis villanies to light, he did not dream of danger. He was arrested and\nbrought to trial: being put to the torture, he confessed that he had\nadministered poison to the Messieurs d'Aubray, and that he had received a\nhundred pistoles, and the promise of an annuity for life, from Sainte\nCroix and Madame de Brinvilliers, for the job. He was condemned to be\nbroken alive on the wheel, and the marchioness was, by default, sentenced\nto be beheaded. He was executed accordingly, in March 1673, on the Place\nde Grève, in Paris."
+    }
+  ]
+}

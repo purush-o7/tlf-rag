@@ -1,0 +1,189 @@
+{
+  "book": "mackay-1841-extraordinary-popular-delusions",
+  "chapter": "41_present-state-of-alchymy",
+  "passage": 2,
+  "units": [
+    {
+      "title": "The Failed 1524 Flood Prophecy and the Goalpost-Move",
+      "concept": "Prediction Failure and Goalpost-Moving",
+      "category": "behavioral-bias",
+      "tags": [
+        "bearish",
+        "panic",
+        "capitulation",
+        "herd-behavior",
+        "prediction-failure",
+        "rationalization",
+        "crowd-psychology"
+      ],
+      "synopsis": "Astrologers had convinced Londoners a catastrophic flood would strike on a set date; when nothing happened, the enraged crowd was pacified only by the prophets' claim of a minor 'calculation error' that pushed the disaster a century into the future.",
+      "signals": [
+        "mass evacuation or defensive positioning ahead of a widely-publicized prediction",
+        "prediction fails to materialize on the stated date",
+        "target audience remains fearful/on-edge even after the failure is evident",
+        "forecaster avoids accountability by revising the date/target rather than retracting the call",
+        "crowd re-accepts the revised claim almost immediately, with no lasting loss of credibility for the source"
+      ],
+      "psychology": "Fear-driven herd behavior amplifies an extreme forecast far beyond what evidence supports; when the forecast is falsified, believers don't abandon the belief system but accept a face-saving excuse that pushes failure into an unfalsifiable future — the same mechanism seen when analysts or gurus quietly move a busted price target instead of admitting the thesis was wrong.",
+      "keywords": {
+        "chart": [
+          "failed breakdown",
+          "price target revision",
+          "panic selling",
+          "capitulation candle",
+          "false breakout"
+        ],
+        "news_sentiment": [
+          "doomsday prediction",
+          "analyst price target moved",
+          "market crash forecast failed",
+          "guru forecast revised",
+          "prediction didn't happen"
+        ]
+      },
+      "content": "At last the morn, big with the fate of London, appeared in the east. The\nwondering crowds were astir at an early hour to watch the rising of the\nwaters. The inundation, it was predicted, would be gradual, not sudden; so\nthat they expected to have plenty of time to escape as soon as they saw\nthe bosom of old Thames heave beyond the usual mark. But the majority were\ntoo much alarmed to trust to this, and thought themselves safer ten or\ntwenty miles off. The Thames, unmindful of the foolish crowds upon its\nbanks, flowed on quietly as of yore. The tide ebbed at its usual hour,\nflowed to its usual height, and then ebbed again, just as if twenty\nastrologers had not pledged their words to the contrary. Blank were their\nfaces as evening approached, and as blank grew the faces of the citizens\nto think that they had made such fools of themselves. At last night set\nin, and the obstinate river would not lift its waters to sweep away even\none house out of the ten thousand. Still, however, the people were afraid\nto go to sleep. Many hundreds remained up till dawn of the next day, lest\nthe deluge should come upon them like a thief in the night.\n\nOn the morrow, it was seriously discussed whether it would not be\nadvisable to duck the false prophets in the river. Luckily for them, they\nthought of an expedient which allayed the popular fury. They asserted\nthat, by an error (a very slight one,) of a little figure, they had fixed\nthe date of this awful inundation a whole century too early. The stars\nwere right after all, and they, erring mortals, were wrong. The present\ngeneration of cockneys was safe, and London would be washed away, not in\n1524, but in 1624. At this announcement, Bolton the prior dismantled his\nfortress, and the weary emigrants came back."
+    },
+    {
+      "title": "Great Fire of London: Fatalistic Belief Causes Inaction",
+      "concept": "Fatalistic Paralysis / Self-Fulfilling Prophecy",
+      "category": "psychology",
+      "tags": [
+        "bearish",
+        "fatalism",
+        "inaction",
+        "prophecy",
+        "panic",
+        "paralysis",
+        "opportunism"
+      ],
+      "synopsis": "Believing Mother Shipton's prophecy that London was fated to burn, citizens refused to fight the Great Fire, while others used the passive crowd's fatalism as cover to loot instead of help.",
+      "signals": [
+        "population treats an adverse outcome as already 'written' or predetermined",
+        "people with the means to intervene choose not to act because they believe the outcome is inevitable",
+        "inaction by the majority directly worsens the very outcome feared",
+        "a subset exploits the passive, demoralized crowd for personal gain (looting/predatory selling)"
+      ],
+      "psychology": "Belief that an outcome is predetermined strips people of agency and produces passive compliance that actively worsens the outcome — analogous to traders who refuse to hedge or act because they believe a crash is 'inevitable,' accelerating the very collapse through inaction and panic capitulation, while opportunists profit off the frozen crowd.",
+      "keywords": {
+        "chart": [
+          "no bid",
+          "seller exhaustion",
+          "liquidity vacuum",
+          "distribution into weak hands"
+        ],
+        "news_sentiment": [
+          "market fatalism",
+          "investors give up",
+          "sell everything narrative",
+          "self-fulfilling crash",
+          "panic and looting sentiment"
+        ]
+      },
+      "content": "An eye-witness of the great fire of London, in an account preserved among\nthe Harleian Mss. in the British Museum, and published in the transactions\nof the Royal Society of Antiquaries, relates another instance of the\ncredulity of the Londoners. The writer, who accompanied the Duke of York\nday by day through the district included between the Fleet-bridge and the\nThames, states that, in their efforts to check the progress of the flames,\nthey were much impeded by the superstition of the people. Mother Shipton,\nin one of her prophecies, had said that London would be reduced to ashes,\nand they refused to make any efforts to prevent it.[53] A son of the\nnoted Sir Kenelm Digby, who was also a pretender to the gifts of prophecy,\npersuaded them that no power on earth could prevent the fulfilment of the\nprediction; for it was written in the great book of fate that London was\nto be destroyed. Hundreds of persons, who might have rendered valuable\nassistance, and saved whole parishes from devastation, folded their arms\nand looked on. As many more gave themselves up, with the less compunction,\nto plunder a city which they could not save.[54]\n\n[53] This prophecy seems to have been that set forth at length in\nthe popular _Life of Mother Shipton_:\n\n\"When fate to England shall restore\nA king to reign as heretofore,\nGreat death in London shall be though,\nAnd many houses be laid low.\""
+    },
+    {
+      "title": "The 1842 London Earthquake Panic (Repeat of the Pattern)",
+      "concept": "Prediction Failure and Goalpost-Moving",
+      "category": "behavioral-bias",
+      "tags": [
+        "bearish",
+        "panic",
+        "prediction-failure",
+        "rumor",
+        "uneducated-crowd",
+        "recurrence"
+      ],
+      "synopsis": "Centuries later, a rumor citing ancient 'prophecies' claimed London would be destroyed by earthquake on a specific date in 1842, causing alarm mainly among less-informed classes before it, too, failed to occur and the source prophecy was found not to exist.",
+      "signals": [
+        "an old, hard-to-verify prophecy is revived and dated to a specific near-term event",
+        "rumor spreads primarily among less-informed segments of the public rather than broadly",
+        "the cited source document cannot later be located or verified",
+        "prediction fails and is quietly dropped rather than publicly retracted"
+      ],
+      "psychology": "The same failed-prediction pattern recurs across centuries because unverifiable, doom-laden forecasts exploit fear faster than they can be fact-checked; belief concentrates among the least equipped to scrutinize the source, echoing how unverified rumors move thinly-informed retail sentiment before being debunked after the damage (fear, avoidance) is done.",
+      "keywords": {
+        "chart": [
+          "fear spike",
+          "volatility spike on rumor",
+          "unconfirmed news gap down"
+        ],
+        "news_sentiment": [
+          "unverified rumor",
+          "doomsday date prediction",
+          "market panic on rumor",
+          "rumor debunked",
+          "fear mongering forecast"
+        ]
+      },
+      "content": "[54] The _London Saturday Journal_ of March 12th, 1842, contains\nthe following:--\"An absurd report is gaining ground among the\nweak-minded, that London will be destroyed by an earthquake\non the 17th of March, or St. Patrick's day. This rumour is\nfounded on the following ancient prophecies: one professing\nto be pronounced in the year 1203; the other, by Dr. Dee the\nastrologer, in 1598:\n\n\"In eighteen hundred and forty-two\nFour things the sun shall view;\nLondon's rich and famous town\nHungry earth shall swallow down.\nStorm and rain in France shall be,\nTill every river runs a sea.\nSpain shall be rent in twain,\nAnd famine waste the land again.\nSo say I, the Monk of Dree,\nIn the twelve hundredth year and three.\"\n_Harleian Collection (British Museum)_,\n800 b, fol. 319.\n\n\"The Lord have mercy on you all--\nPrepare yourselves for dreadful fall\nOf house and land and human soul--\nThe measure of your sins is full.\nIn the year one, eight, and forty-two,\nOf the year that is so new;\nIn the third month of that sixteen,\nIt may be a day or two between--\nPerhaps you'll soon be stiff and cold.\nDear Christian, be not stout and bold--\nThe mighty, kingly-proud will see\nThis comes to pass as my name's Dee.\"\n1598. _Ms. in the British Museum_.\n\nThe alarm of the population of London did not on this\noccasion extend beyond the wide circle of the uneducated\nclasses, but among them it equalled that recorded in the\ntext. It was soon afterwards stated that no such prophecy is\nto be found in the Harleian Ms."
+    },
+    {
+      "title": "Mother Shipton: The Enduring Cult of the Folk Prophet",
+      "concept": "Cult of the Popular Prophet",
+      "category": "psychology",
+      "tags": [
+        "neutral",
+        "guru-worship",
+        "confirmation-bias",
+        "folklore",
+        "credulity",
+        "uneducated-crowd"
+      ],
+      "synopsis": "Mother Shipton's reputation as an infallible seer was built and sustained chiefly among the uneducated, who credited her with foretelling major historical events after the fact and still feared her unfulfilled prophecy about London's growth.",
+      "signals": [
+        "a figure's reputation for foresight is affirmed mostly in hindsight, after the events supposedly predicted",
+        "followers are concentrated among less-informed or less-scrutinizing audiences",
+        "prophecies are vague or symbolic enough to be stretched to fit many later events",
+        "believers continue to hold an unfulfilled prediction as still 'pending' indefinitely"
+      ],
+      "psychology": "Retrospective and confirmation bias: vague, flexible prophecies get reinterpreted to fit whatever later occurs, cementing a guru's reputation for prescience; this mirrors investors crediting a pundit or 'market guru' with foresight by cherry-picking the hits and forgetting the misses.",
+      "keywords": {
+        "chart": [],
+        "news_sentiment": [
+          "market guru track record",
+          "pundit called it",
+          "influencer prediction hype",
+          "cherry-picked forecasts",
+          "cult following stock tipster"
+        ]
+      },
+      "content": "The prophecies of Mother Shipton are still believed in many of the rural\ndistricts of England. In cottages and servants' halls her reputation is\ngreat; and she rules, the most popular of British prophets, among all the\nuneducated, or half-educated, portions of the community. She is generally\nsupposed to have been born at Knaresborough, in the reign of Henry VII.,\nand to have sold her soul to the Devil for the power of foretelling future\nevents. Though during her lifetime she was looked upon as a witch, she yet\nescaped the witch's fate, and died peaceably in her bed at an extreme old\nage, near Clifton in Yorkshire. A stone is said to have been erected to\nher memory in the churchyard of that place, with the following epitaph:\n\n\"Here lies she who never lied,\nWhose skill often has been tried:\nHer prophecies shall still survive,\nAnd ever keep her name alive.\"\n\n\"Never a day passed,\" says her traditionary biography, \"wherein, she did\nnot relate something remarkable, and that required the most serious\nconsideration. People flocked to her from far and near, her fame was so\ngreat. They went to her of all sorts, both old and young, rich and poor,\nespecially young maidens, to be resolved of their doubts relating to\nthings to come; and all returned wonderfully satisfied in the explanations\nshe gave to their questions.\" Among the rest, went the Abbot of Beverley,\nto whom she foretold the suppression of the monasteries by Henry VIII.,\nhis marriage with Anne Boleyn, the fires for heretics in Smithfield, and\nthe execution of Mary Queen of Scots. She also foretold the accession of\nJames I., adding that, with him,\n\n\"From the cold North\nEvery evil should come forth.\"\n\nOn a subsequent visit she uttered another prophecy, which, in the opinion\nof her believers, still remains unfulfilled, but may be expected to be\nrealised during the present century:\n\n\"The time shall come when seas of blood\nShall mingle with a greater flood.\nGreat noise there shall be heard--great shouts and cries,\nAnd seas shall thunder louder than the skies;\nThen shall three lions fight with three and bring\nJoy to a people, honour to a king.\nThat fiery year as soon as o'er,\nPeace shall then be as before;\nPlenty shall every where be found,\nAnd men with swords shall plough the ground.\"\n\nBut the most famous of all her prophecies is one relating to London.\nThousands of persons still shudder to think of the woes that are to burst\nover this unhappy realm, when London and Highgate are joined by one\ncontinuous line of houses. This junction, which, if the rage for building\nlasts much longer, in the same proportion as heretofore, bids fair to be\nsoon accomplished, was predicted by her shortly before her death.\nRevolutions--the fall of mighty monarchs, and the shedding of much blood\nare to signalise that event. The very angels, afflicted by our woes, are\nto turn aside their heads, and weep for hapless Britain."
+    },
+    {
+      "title": "Merlin: Prophecies Fabricated After the Fact",
+      "concept": "Post-Hoc Prophecy Fabrication (Hindsight Bias)",
+      "category": "behavioral-bias",
+      "tags": [
+        "neutral",
+        "hindsight-bias",
+        "fabrication",
+        "track-record",
+        "credibility",
+        "retrospective"
+      ],
+      "synopsis": "Many 'prophecies' attributed to the legendary Merlin were shown to have actually been composed after the events they describe, using suspiciously precise detail, yet were accepted by contemporaries as genuine foresight.",
+      "signals": [
+        "predictions contain suspiciously precise detail about events already known to have occurred",
+        "the compiler stops producing 'predictions' exactly at their own lifetime, with no genuine forward-looking forecasts",
+        "authorship or original source of the prophecy cannot be independently verified",
+        "supernatural or legendary origin is used to lend authority to the claimed foresight"
+      ],
+      "psychology": "Hindsight bias and appeal to authority: a fabricated or retrofitted 'track record' is mistaken for genuine predictive skill, boosting unwarranted trust in the source — mirrors how curve-fit backtests or after-the-fact 'calls' get presented as forecasting skill in markets.",
+      "keywords": {
+        "chart": [
+          "curve-fit backtest",
+          "overfit strategy",
+          "hindsight indicator"
+        ],
+        "news_sentiment": [
+          "called the crash after the fact",
+          "backtested track record",
+          "fabricated forecast history",
+          "hindsight bias trading",
+          "retrofitted prediction"
+        ]
+      },
+      "content": "But great as is the fame of Mother Shipton, she ranks but second in the\nlist of British prophets. Merlin, the mighty Merlin, stands alone in his\nhigh pre-eminence--the first and greatest. As old Drayton sings, in his\n_Poly-olbion_:\n\n\"Of Merlin and his skill what region doth not hear?\nThe world shall still be full of Merlin every year.\nA thousand lingering years his prophecies have run,\nAnd scarcely shall have end till time itself be done.\"\n\nSpenser, in his divine poem, has given us a powerful description of this\nrenowned seer--\n\n\"who had in magic more insight\nThan ever him before, or after, living wight.\n\nFor he by words could call out of the sky\nBoth sun and moon, and make them him obey;\nThe land to sea, and sea to mainland dry,\nAnd darksome night he eke could turn to day--\nHuge hosts of men he could, alone, dismay.\nAnd hosts of men and meanest things could frame,\nWhenso him list his enemies to fray,\nThat to this day, for terror of his name,\nThe fiends do quake, when any him to them does name.\n\nAnd soothe men say that he was not the sonne\nOf mortal sire or other living wighte,\nBut wondrously begotten and begoune\nBy false illusion of a guileful sprite\nOn a faire ladye nun.\"\n\nIn these verses the poet has preserved the popular belief with regard to\nMerlin, who is generally supposed to have been a contemporary of\nVortigern. Opinion is divided as to whether he were a real personage, or a\nmere impersonation, formed by the poetic fancy of a credulous people. It\nseems most probable that such a man did exist, and that, possessing\nknowledge as much above the comprehension of his age, as that possessed by\nFriar Bacon was beyond the reach of his, he was endowed by the wondering\ncrowd with the supernatural attributes that Spenser has enumerated.\n\nGeoffrey of Monmouth translated Merlin's poetical odes, or prophecies,\ninto Latin prose; and he was much reverenced not only by Geoffrey, but by\nmost of the old annalists. In a _Life of Merlin, with his Prophecies and\nPredictions interpreted and made good by our English Annals_, by Thomas\nHeywood, published in the reign of Charles I., we find several of these\npretended prophecies. They seem, however, to have been all written by\nHeywood himself. They are in terms too plain and positive to allow any one\nto doubt for a moment of their having been composed _ex post facto_.\nSpeaking of Richard I., he says:\n\n\"The Lion's heart will 'gainst the Saracen rise,\nAnd purchase from him many a glorious prize;\nThe rose and lily shall at first unite,\nBut, parting of the prey prove opposite. * * *\nBut while abroad these great acts shall be done,\nAll things at home shall to disorder run.\nCooped up and caged then shall the Lion be,\nBut, after sufferance, ransomed and set free.\"\n\nThe simple-minded Thomas Heywood gravely goes on to inform us, that all\nthese things actually came to pass. Upon Richard III. he is equally\nluminous. He says:\n\n\"A hunch-backed monster, who with teeth is born,\nThe mockery of art and nature's scorn;\nWho from the womb preposterously is hurled,\nAnd with feet forward thrust into the world,\nShall, from the lower earth on which he stood,\nWade, every step he mounts, knee-deep in blood.\nHe shall to th' height of all his hopes aspire,\nAnd, clothed in state, his ugly shape admire;\nBut, when he thinks himself most safe to stand,\nFrom foreign parts a native whelp shall land.\"\n\nAnother of these prophecies after the event tells us that Henry\nVIII. should take the power from Rome, \"and bring it home unto\nhis British bower;\" that he should \"root out from the land all the\nrazored skulls;\" and that he should neither spare \"man in his rage\nnor woman in his lust;\" and that, in the time of his next successor\nbut one, \"there should come in the fagot and the stake.\" Master\nHeywood closes Merlin's prophecies at his own day, and does not\ngive even a glimpse of what was to befall England after his decease. Many\nother prophecies, besides those quoted by him, were, he says, dispersed\nabroad, in his day, under the name of Merlin; but he gives\nhis readers a taste of one only, and that is the following:\n\n\"When hempe is ripe and ready to pull,\nThen, Englishman, beware thy skull.\""
+    }
+  ]
+}

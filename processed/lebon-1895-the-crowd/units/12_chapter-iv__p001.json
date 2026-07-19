@@ -1,0 +1,178 @@
+{
+  "book": "lebon-1895-the-crowd",
+  "chapter": "12_chapter-iv",
+  "passage": 1,
+  "units": [
+    {
+      "title": "Committees and Leaders: Unaccountable Power Over a Crowd",
+      "concept": null,
+      "category": "psychology",
+      "tags": [
+        "herd-behavior",
+        "leadership",
+        "unaccountability",
+        "crowd-control",
+        "insider-influence",
+        "manipulation"
+      ],
+      "synopsis": "Le Bon argues that anonymous committees and their leaders wield the most oppressive form of power because they act 'in the name of the collectivity' and are thereby freed of personal responsibility, letting them act with impunity far beyond what any individual tyrant would dare.",
+      "signals": [
+        "A small group or leader claims to speak 'for the community/crowd' rather than in their own name",
+        "Decisions or actions escape individual accountability because they are attributed to the collective",
+        "A leader's power evaporates the moment they are seen to act for personal rather than collective interest"
+      ],
+      "psychology": "Diffusion of responsibility: when a leader or committee acts 'in the name of' a crowd, individual accountability dissolves, enabling more extreme and unchecked behavior than any single actor would risk alone — a dynamic mirrored in how anonymous 'smart money' groups, pump organizers, or unaccountable insiders can move a crowd of followers.",
+      "keywords": {
+        "chart": [
+          "coordinated buying clusters",
+          "pump and dump volume spikes",
+          "sudden unexplained rallies led by unnamed groups"
+        ],
+        "news_sentiment": [
+          "insider group influence",
+          "unaccountable leadership",
+          "coordinated manipulation",
+          "committee-driven decisions",
+          "anonymous 'smart money' narrative"
+        ]
+      },
+      "content": "[26] Committees under whatever name, clubs, syndicates, &c.,\nconstitute perhaps the most redoubtable danger resulting from the\npower of crowds. They represent in reality the most impersonal\nand, in consequence, the most oppressive form of tyranny. The\nleaders who direct the committees being supposed to speak and act\nin the name of a collectivity, are freed from all responsibility,\nand are in a position to do just as they choose. The most savage\ntyrant has never ventured even to dream of such proscriptions as\nthose ordained by the committees of the Revolution. Barras has\ndeclared that they decimated the convention, picking off its\nmembers at their pleasure. So long as he was able to speak in\ntheir name, Robespierre wielded absolute power. The moment this\nfrightful dictator separated himself from them, for reasons of\npersonal pride, he was lost. The reign of crowds is the reign of\ncommittees, that is, of the leaders of crowds. A severer\ndespotism cannot be imagined."
+    },
+    {
+      "title": "Money's Influence and the Universal Psychology of Crowds",
+      "concept": null,
+      "category": "psychology",
+      "tags": [
+        "crowd-psychology",
+        "money-influence",
+        "universality",
+        "sentiment",
+        "herd",
+        "neutral"
+      ],
+      "synopsis": "Le Bon notes that a candidate acceptable to a crowd plus sufficient financial resources is enough to sway it, and concludes that the psychology of electoral crowds is identical to that of any other crowd — neither better nor worse.",
+      "signals": [
+        "A well-resourced actor can sway a crowd simply by being 'acceptable' and well-funded",
+        "The same crowd dynamics recur regardless of the setting (electoral, financial, social)"
+      ],
+      "psychology": "Crowd psychology is domain-agnostic: the same susceptibility to influence and capital that sways a voting crowd sways any crowd, including markets — money and acceptability, not superior reasoning, move the collective.",
+      "keywords": {
+        "chart": [
+          "capital-driven rallies",
+          "well-funded promotional campaigns moving price"
+        ],
+        "news_sentiment": [
+          "money influencing sentiment",
+          "crowd psychology is universal",
+          "capital-backed narratives",
+          "sentiment identical across markets"
+        ]
+      },
+      "content": "To exert an influence over them is not difficult, provided the\ncandidate be in himself acceptable and possess adequate financial\nresources. According to the admissions of the donors, three\nmillions of francs sufficed to secure the repeated elections of\nGeneral Boulanger.\n\nSuch is the psychology of electoral crowds. It is identical with\nthat of other crowds: neither better nor worse."
+    },
+    {
+      "title": "The Weak Side of Universal Suffrage: Crowds Level Downward",
+      "concept": "Collective Judgment Inferiority",
+      "category": "behavioral-bias",
+      "tags": [
+        "herd-behavior",
+        "mob-mentality",
+        "numerical-strength",
+        "risk",
+        "bearish-on-crowd-wisdom",
+        "neutral"
+      ],
+      "synopsis": "Civilisation is built by a small minority of superior minds, yet crowd votes are driven by inferior, numerous elements rather than intelligence, and Le Bon states plainly that crowd decisions are often dangerous, citing past costly outcomes.",
+      "signals": [
+        "Decision-making power concentrated in the numerically largest (not most capable) group",
+        "Outcomes driven by 'votes' or majority action rather than by the judgment of superior individual minds",
+        "Historical costliness attributed to mass/majority decisions"
+      ],
+      "psychology": "Numerical strength is mistaken for wisdom; a crowd's collective decision reflects its lowest common denominator rather than the insight of its most capable members, making mass-driven decisions inherently risk-laden.",
+      "keywords": {
+        "chart": [
+          "retail-driven blow-off tops",
+          "majority-crowded trades underperforming",
+          "mob-driven speculative excess"
+        ],
+        "news_sentiment": [
+          "wisdom of crowds failure",
+          "retail majority sentiment extremes",
+          "dumb money vs smart money",
+          "mass participation risk"
+        ]
+      },
+      "content": "In consequence I draw no conclusion against universal suffrage\nfrom what precedes. Had I to settle its fate, I should preserve\nit as it is for practical reasons, which are to be deduced in\npoint of fact from our investigation of the psychology of crowds.\nOn this account I shall proceed to set them forth.\n\nNo doubt the weak side of universal suffrage is too obvious to be\noverlooked. It cannot be gainsaid that civilisation has been the\nwork of a small minority of superior intelligences constituting\nthe culminating point of a pyramid, whose stages, widening in\nproportion to the decrease of mental power, represent the masses\nof a nation. The greatness of a civilisation cannot assuredly\ndepend upon the votes given by inferior elements boasting solely\nnumerical strength. Doubtless, too, the votes recorded by crowds\nare often very dangerous. They have already cost us several\ninvasions, and in view of the triumph of socialism, for which\nthey are preparing the way, it is probable that the vagaries of\npopular sovereignty will cost us still more dearly."
+    },
+    {
+      "title": "Dogmas Are Immune to Reason: Why Crowd Beliefs Can't Be Argued Away",
+      "concept": "Consensus Dogma / Confirmation Bias",
+      "category": "behavioral-bias",
+      "tags": [
+        "consensus",
+        "dogma",
+        "confirmation-bias",
+        "narrative",
+        "conviction",
+        "contrarian",
+        "neutral"
+      ],
+      "synopsis": "Once an idea is transformed into a dogma held by a crowd, it becomes practically unattackable regardless of its philosophical merit — like arguing religious doctrine in the Middle Ages, or 'opposing cyclones with discussion' — and only time can erode it; Tocqueville is quoted noting that in an age of equality people place almost limitless confidence in public judgment.",
+      "signals": [
+        "A belief or narrative has become an unquestioned 'dogma' embraced by the majority",
+        "Attempts at reasoned counter-argument fail to move the collective belief",
+        "The belief persists not because of its logical defensibility but because of the crowd's emotional/social investment in it",
+        "Only the passage of time, not argument, erodes the belief"
+      ],
+      "psychology": "Once a market or crowd narrative hardens into dogma/consensus, it becomes resistant to contradicting evidence or logic — a form of confirmation bias and consensus entrenchment; contrarians arguing against an entrenched consensus are like someone 'opposing cyclones with discussion,' and reversal typically requires time/erosion rather than persuasion.",
+      "keywords": {
+        "chart": [
+          "entrenched trend resisting bearish/bullish evidence",
+          "consensus trade unwinding slowly over time rather than reversing on news"
+        ],
+        "news_sentiment": [
+          "consensus narrative",
+          "market dogma",
+          "confirmation bias",
+          "unshakeable bullish/bearish conviction",
+          "contrarian view dismissed",
+          "narrative immune to counter-evidence"
+        ]
+      },
+      "content": "Excellent, however, as these objections are in theory, in\npractice they lose all force, as will be admitted if the\ninvincible strength be remembered of ideas transformed into\ndogmas. The dogma of the sovereignty of crowds is as little\ndefensible, from the philosophical point of view, as the\nreligious dogmas of the Middle Ages, but it enjoys at present the\nsame absolute power they formerly enjoyed. It is as unattackable\nin consequence as in the past were our religious ideas. Imagine\na modern freethinker miraculously transported into the midst of\nthe Middle Ages. Do you suppose that, after having ascertained\nthe sovereign power of the religious ideas that were then in\nforce, he would have been tempted to attack them? Having fallen\ninto the hands of a judge disposed to send him to the stake,\nunder the imputation of having concluded a pact with the devil,\nor of having been present at the witches sabbath, would it have\noccurred to him to call in question the existence of the devil or\nof the sabbath? It were as wise to oppose cyclones with\ndiscussion as the beliefs of crowds. The dogma of universal\nsuffrage possesses to-day the power the Christian dogmas formerly\npossessed. Orators and writers allude to it with a respect and\nadulation that never fell to the share of Louis XIV. In\nconsequence the same position must be taken up with regard to it\nas with regard to all religious dogmas. Time alone can act upon\nthem.\n\nBesides, it would be the more useless to attempt to undermine\nthis dogma, inasmuch as it has an appearance of reasonableness in\nits favour. \"In an era of equality,\" Tocqueville justly remarks,\n\"men have no faith in each other on account of their being all\nalike; yet this same similitude gives them an almost limitless\nconfidence in the judgment of the public, the reason being that\nit does not appear probable that, all men being equally\nenlightened, truth and numerical superiority should not go hand\nin hand.\""
+    },
+    {
+      "title": "Restricting the Crowd to 'Experts' Doesn't Help — and Underlying Behavior Is Stable",
+      "concept": null,
+      "category": "behavioral-bias",
+      "tags": [
+        "expert-bias",
+        "groupthink",
+        "sentiment-driven",
+        "consistency",
+        "institutional-design",
+        "neutral"
+      ],
+      "synopsis": "Le Bon argues that restricting the electorate to intellectually capable or highly educated people would not improve outcomes, since even trained specialists (academicians, economists) disagree among themselves and are still driven by sentiment and party spirit; he concludes crowd behavior is consistent everywhere and across institutional forms, rooted in the deeper 'genius of the race' rather than the rules governing them.",
+      "signals": [
+        "Experts/specialists in a domain still fail to reach consensus on core questions within that domain",
+        "Collective decisions remain sentiment- and faction-driven even when made by qualified individuals",
+        "The same behavioral pattern recurs regardless of the surrounding institutional or regulatory structure"
+      ],
+      "psychology": "Expertise does not immunize a group from groupthink or sentiment-driven decisions once individuals act collectively; underlying collective behavior tends to be stable and structurally invariant, so changing the composition of participants (e.g. 'smarter' or 'more qualified' crowd) does not change the crowd dynamic itself.",
+      "keywords": {
+        "chart": [
+          "institutional consensus trades that still crowd and reverse like retail ones",
+          "expert forecasts diverging widely on same data"
+        ],
+        "news_sentiment": [
+          "analyst disagreement despite expertise",
+          "groupthink among professionals",
+          "sentiment-driven institutional decisions",
+          "structural consistency of crowd behavior across markets/regimes"
+        ]
+      },
+      "content": "Must it be believed that with a restricted suffrage--a suffrage\nrestricted to those intellectually capable if it be desired--an\nimprovement would be effected in the votes of crowds? I cannot\nadmit for a moment that this would be the case, and that for the\nreasons I have already given touching the mental inferiority of\nall collectivities, whatever their composition. In a crowd men\nalways tend to the same level, and, on general questions, a vote,\nrecorded by forty academicians is no better than that of forty\nwater-carriers. I do not in the least believe that any of the\nvotes for which universal suffrage is blamed--the\nre-establishment of the Empire, for instance-- would have fallen\nout differently had the voters been exclusively recruited among\nlearned and liberally educated men. It does not follow because\nan individual knows Greek or mathematics, is an architect, a\nveterinary surgeon, a doctor, or a barrister, that he is endowed\nwith a special intelligence of social questions. All our\npolitical economists are highly educated, being for the most part\nprofessors or academicians, yet is there a single general\nquestion--protection, bimetallism, &c.--on which they have\nsucceeded in agreeing? The explanation is that their science is\nonly a very attenuated form of our universal ignorance. With\nregard to social problems, owing to the number of unknown\nquantities they offer, men are substantially, equally ignorant.\n\nIn consequence, were the electorate solely composed of persons\nstuffed with sciences their votes would be no better than those\nemitted at present. They would be guided in the main by their\nsentiments and by party spirit. We should be spared none of the\ndifficulties we now have to contend with, and we should certainly\nbe subjected to the oppressive tyranny of castes.\n\nWhether the suffrage of crowds be restricted or general, whether\nit be exercised under a republic or a monarchy, in France, in\nBelgium, in Greece, in Portugal, or in Spain, it is everywhere\nidentical; and, when all is said and done, it is the expression\nof the unconscious aspirations and needs of the race. In each\ncountry the average opinions of those elected represent the\ngenius of the race, and they will be found not to alter sensibly\nfrom one generation to another.\n\nIt is seen, then, that we are confronted once more by the\nfundamental notion of race, which we have come across so often,\nand on this other notion, which is the outcome of the first, that\ninstitutions and governments play but a small part in the life of\na people. Peoples are guided in the main by the genius of their\nrace, that is, by that inherited residue of qualities of which\nthe genius is the sum total. Race and the slavery of our daily\nnecessities are the mysterious master-causes that rule our\ndestiny."
+    }
+  ]
+}

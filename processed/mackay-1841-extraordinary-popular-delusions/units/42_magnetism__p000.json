@@ -1,0 +1,146 @@
+{
+  "book": "mackay-1841-extraordinary-popular-delusions",
+  "chapter": "42_magnetism",
+  "passage": 0,
+  "units": [
+    {
+      "title": "Constructing and Escalating an Unfalsifiable Theory",
+      "concept": "Belief Perseverance / Escalation of Commitment",
+      "category": "behavioral-bias",
+      "tags": [
+        "conviction",
+        "narrative",
+        "escalation",
+        "promoter",
+        "unfalsifiable",
+        "overconfidence",
+        "rejection"
+      ],
+      "synopsis": "Mesmer built an elaborate theory from analogies to planetary influence, and when the one scientific body that responded rejected it, he did not soften his claims but instead broadened them, asserting he could magnetize almost anything.",
+      "signals": [
+        "founder's theory is built on analogy/correlation rather than demonstrated mechanism",
+        "the one authoritative body that evaluates the claim responds unfavorably",
+        "founder is 'not discouraged' and expands rather than narrows the claim after rejection",
+        "claim escalates toward totality (a force said to pervade 'all the universe' and transferable to virtually any object)"
+      ],
+      "psychology": "The promoter's ego investment in the theory turned institutional rejection into fuel for expansion rather than revision — belief perseverance and escalation of commitment, the same mechanism by which a trader widens a losing thesis rather than admit it has been disproven.",
+      "keywords": {
+        "chart": [
+          "failed setup followed by widened thesis",
+          "overextended move after invalidation",
+          "position size increased after being proven wrong"
+        ],
+        "news_sentiment": [
+          "guru doubles down after criticism",
+          "analyst dismisses rejection and widens claims",
+          "founder unfazed by expert scrutiny"
+        ]
+      },
+      "content": "He was born in May 1734, at Mersburg, in Swabia, and studied medicine at the University of Vienna. He took his degrees in 1766, and chose the influence of the planets on the human body as the subject of his inaugural dissertation. Having treated the matter quite in the style of the old astrological physicians, he was exposed to some ridicule both then and afterwards. Even at this early period some faint ideas of his great theory were germinating in his mind. He maintained in his dissertation \"that the sun, moon, and fixed stars mutually affect each other in their orbits; that they cause and direct in our earth a flux and reflux not only in the sea, but in the atmosphere, and affect in a similar manner all organised bodies through the medium of a subtile and mobile fluid, which pervades the universe, and associates all things together in mutual intercourse and harmony.\" This influence, he said, was particularly exercised on the nervous system, and produced two states, which he called _intension_ and _remission_, which seemed to him to account for the different periodical revolutions observable in several maladies. When in after-life he met with Father Hell, he was confirmed by that person's observations in the truth of many of his own ideas. Having caused Hell to make him some magnetic plates, he determined to try experiments with them himself for his further satisfaction.\n\nHe tried accordingly, and was astonished at his success. The faith of their wearers operated wonders with the metallic plates. Mesmer made due reports to Father Hell of all he had done, and the latter published them as the results of his own happy invention, and speaking of Mesmer as a physician whom he had employed to work under him. Mesmer took offence at being thus treated, considering himself a far greater personage than Father Hell. He claimed the invention as his own, accused Hell of a breach of confidence, and stigmatised him as a mean person, anxious to turn the discoveries of others to his own account. Hell replied, and a very pretty quarrel was the result, which afforded small talk for months to the literati of Vienna. Hell ultimately gained the victory. Mesmer, nothing daunted, continued to promulgate his views till he stumbled at last upon the animal theory.\n\nOne of his patients was a young lady, named Oesterline, who suffered under a convulsive malady. Her attacks were periodical, and attended by a rush of blood to the head, followed by delirium and syncope. These symptoms he soon succeeded in reducing under his system of planetary influence, and imagined he could foretell the periods of accession and remission. Having thus accounted satisfactorily to himself for the origin of the disease, the idea struck him that he could operate a certain cure if he could ascertain beyond doubt, what he had long believed, that there existed between the bodies which compose our globe an action equally reciprocal and similar to that of the heavenly bodies, by means of which he could imitate artificially the periodical revolutions of the flux and reflux before mentioned. He soon convinced himself that this action did exist. When trying the metallic plates of Father Hell, he thought their efficacy depended on their form; but he found afterwards that he could produce the same effects without using them at all, merely by passing his hands downwards towards the feet of the patient, even when at a considerable distance.\n\nThis completed the theory of Mesmer. He wrote an account of his discovery to all the learned societies of Europe, soliciting their investigation. The Academy of Sciences at Berlin was the only one that answered him, and their answer was any thing but favourable to his system or flattering to himself. Still he was not discouraged. He maintained to all who would listen to him that the magnetic matter, or fluid, pervaded all the universe--that every human body contained it, and could communicate the superabundance of it to another by an exertion of the will. Writing to a friend from Vienna, he said, \"I have observed that the magnetic is almost the same thing as the electric fluid, and that it may be propagated in the same manner, by means of intermediate bodies. Steel is not the only substance adapted to this purpose. I have rendered paper, bread, wool, silk, stones, leather, glass, wood, men, and dogs--in short, every thing I touched, magnetic to such a degree, that these substances produced the same effects as the loadstone on diseased persons. I have charged jars with magnetic matter in the same way as is done with electricity.\""
+    },
+    {
+      "title": "Confirmation Bias: Claiming Credit, Denying Failure",
+      "concept": "Confirmation Bias",
+      "category": "behavioral-bias",
+      "tags": [
+        "confirmation-bias",
+        "cherry-picking",
+        "denial",
+        "conspiracy-narrative",
+        "motivated-reasoning",
+        "bearish-outcome"
+      ],
+      "synopsis": "Mesmer attributed another healer's independently observed successes to his own theory, and when his own treatment of a blind patient visibly failed to work, he refused to accept the contrary evidence and instead accused her family of conspiring against him.",
+      "signals": [
+        "promoter attributes unrelated third-party successes to his own framework as validating evidence",
+        "an independent expert directly contradicts the claimed result",
+        "founder insists the outcome was achieved despite visible evidence to the contrary",
+        "failure is reframed as sabotage or conspiracy instead of used to revise the claim"
+      ],
+      "psychology": "Motivated reasoning: evidence that fits the theory is absorbed as confirmation, while evidence that contradicts it is explained away rather than allowed to update the belief — the same mechanism behind traders who hold a losing position while blaming manipulation instead of reassessing the thesis.",
+      "keywords": {
+        "chart": [
+          "bagholders denying a confirmed breakdown",
+          "refusal to cut losses after invalidated setup",
+          "denial of a failed pattern"
+        ],
+        "news_sentiment": [
+          "management blames short sellers for weak results",
+          "promoter claims manipulation after a failed forecast",
+          "denial of contrary evidence on an earnings call"
+        ]
+      },
+      "content": "Mesmer did not long find his residence at Vienna as agreeable as he wished. His pretensions were looked upon with contempt or indifference, and the case of Mademoiselle Oesterline brought him less fame than notoriety. He determined to change his sphere of action, and travelled into Swabia and Switzerland. In the latter country he met with the celebrated Father Gassner, who, like Valentine Greatraks, amused himself by casting out devils, and healing the sick by merely laying hands upon them. At his approach, delicate girls fell into convulsions, and hypochondriacs fancied themselves cured. His house was daily besieged by the lame, the blind, and the hysteric. Mesmer at once acknowledged the efficacy of his cures, and declared that they were the obvious result of his own newly-discovered power of magnetism. A few of the father's patients were forthwith subjected to the manipulations of Mesmer, and the same symptoms were induced. He then tried his hand upon some paupers in the hospitals of Berne and Zurich, and succeeded, according to his own account, but no other person's, in curing an opththalmia and a gutta serena. With memorials of these achievements he returned to Vienna, in the hope of silencing his enemies, or at least forcing them to respect his newly-acquired reputation, and to examine his system more attentively.\n\nHis second appearance in that capital was not more auspicious than the first. He undertook to cure a Mademoiselle Paradis, who was quite blind, and subject to convulsions. He magnetised her several times, and then declared that she was cured; at least, if she was not, it was her fault and not his. An eminent oculist of that day, named Barth, went to visit her, and declared that she was as blind as ever; while her family said she was as much subject to convulsions as before. Mesmer persisted that she was cured. Like the French philosopher, he would not allow facts to interfere with his theory.[71] He declared that there was a conspiracy against him; and that Mademoiselle Paradis, at the instigation of her family, feigned blindness in order to injure his reputation!\n\n[71] An enthusiastic philosopher, of whose name we are not informed, had constructed a very satisfactory theory on some subject or other, and was not a little proud of it. \"But the facts, my dear fellow,\" said his friend, \"the facts do not agree with your theory.\"--\"Don't they?\" replied the philosopher, shrugging his shoulders, \"then, _tant pis pour les faits_;\"--so much the worse for the facts!"
+    },
+    {
+      "title": "Fashion-Driven Mania and the Manufactured Allure of Paris",
+      "concept": "Social Proof / Bandwagon Effect",
+      "category": "behavioral-bias",
+      "tags": [
+        "bandwagon",
+        "social-proof",
+        "fomo",
+        "fashion",
+        "hype",
+        "mania",
+        "greed"
+      ],
+      "synopsis": "After failing in Vienna, Mesmer relocated to fashion-conscious Paris, where a respected physician's conversion and a lavishly staged, sensory-rich salon turned mesmerism into a society-wide craze that drew people of every class and disposition simply because it had become the fashion.",
+      "signals": [
+        "a credible early adopter/convert (M. D'Eslon) lends legitimacy to the claim",
+        "an extravagant, sensory-engineered environment is used to heighten perceived value and mystery",
+        "participation is driven by fashion and social excitement rather than evidenced results",
+        "adoption spans skeptics and believers alike once the practice becomes 'the rage'"
+      ],
+      "psychology": "Social proof and fear of missing out: once a critical mass of visible, fashionable participants embraced the practice, others followed regardless of personal conviction, purely to avoid being left out of society's newest excitement — the same crowd mechanism that drives people into a 'hot' trade once it becomes the talk of the room.",
+      "keywords": {
+        "chart": [
+          "parabolic volume spike on hype",
+          "retail fomo breakout",
+          "meme-stock rally on social buzz"
+        ],
+        "news_sentiment": [
+          "stock becomes the talk of the town",
+          "high-profile endorsement drives retail interest",
+          "everyone is buying it, fear of missing out"
+        ]
+      },
+      "content": "The consequences of this pretended cure taught Mesmer that Vienna was not the sphere for him. Paris, the idle, the debauched, the pleasure-hunting, the novelty-loving, was the scene for a philosopher like him, and thither he repaired accordingly. He arrived at Paris in 1778, and began modestly by making himself and his theory known to the principal physicians. At first, his encouragement was but slight; he found people more inclined to laugh at than to patronise him. But he was a man who had great confidence in himself, and of a perseverance which no difficulties could overcome. He hired a sumptuous apartment, which he opened to all comers who chose to make trial of the new power of nature. M. D'Eslon, a physician of great reputation, became a convert; and from that time, animal magnetism, or, as some called it, mesmerism, became the fashion in Paris. The women were quite enthusiastic about it, and their admiring tattle wafted its fame through every grade of society. Mesmer was the rage; and high and low, rich and poor, credulous and unbelieving, all hastened to convince themselves of the power of this mighty magician, who made such magnificent promises. Mesmer, who knew as well as any man living the influence of the imagination, determined that, on that score, nothing should be wanting to heighten the effect of the magnetic charm. In all Paris, there was not a house so charmingly furnished as Monsieur Mesmer's. Richly-stained glass shed a dim religious light on his spacious saloons, which were almost covered with mirrors. Orange-blossoms scented all the air of his corridors; incense of the most expensive kinds burned in antique vases on his chimney-pieces; æolian harps sighed melodious music from distant chambers; while sometimes a sweet female voice, from above or below, stole softly upon the mysterious silence that was kept in the house, and insisted upon from all visitors. \"_Was ever any thing so delightful!_\" cried all the Mrs. Wittitterleys of Paris, as they thronged to his house in search of pleasant excitement; \"_So wonderful!_\" said the pseudo-philosophers, who would believe anything if it were the fashion; \"_So amusing!_\" said the worn-out debauchés, who had drained the cup of sensuality to its dregs, and who longed to see lovely women in convulsions, with the hope that they might gain some new emotions from the sight."
+    },
+    {
+      "title": "The Baquet: A Staged Ritual for Synchronizing Belief",
+      "concept": "Herd Ritual / Manufactured Group Contagion",
+      "category": "psychology",
+      "tags": [
+        "ritual",
+        "herd-behaviour",
+        "contagion",
+        "group-synchronization",
+        "staging",
+        "suggestion",
+        "neutral"
+      ],
+      "synopsis": "Mesmer's treatment sessions centered on the baquet, a shared apparatus of magnetised water and iron rods around which patients sat in a circle, holding hands and pressing knees together, a physical ritual engineered to synchronize the group and amplify each participant's suggestibility.",
+      "signals": [
+        "participants are arranged in physical contact or a circle to synchronize experience",
+        "a shared symbolic apparatus becomes the focal ritual object",
+        "instructions enforce close physical/behavioural conformity across the group",
+        "the environment is engineered to heighten suggestion rather than deliver a demonstrated mechanism"
+      ],
+      "psychology": "Group ritual and physical synchrony (holding hands, close contact around a shared object) amplify suggestibility and shared belief through contagion — participants reinforce each other's expectation of an effect, much as coordinated crowd behaviour in trading floors or chat rooms can synchronize conviction independent of underlying fundamentals.",
+      "keywords": {
+        "chart": [
+          "coordinated buying pattern across correlated tickers",
+          "synchronized volume spike",
+          "cluster of simultaneous panic orders"
+        ],
+        "news_sentiment": [
+          "chat-room coordinated buying",
+          "forum-driven synchronized trading",
+          "group hysteria around an asset"
+        ]
+      },
+      "content": "The following was the mode of operation: In the centre of the saloon was placed an oval vessel, about four feet in its longest diameter, and one foot deep. In this were laid a number of wine-bottles, filled with magnetised water, well corked-up, and disposed in radii, with their necks outwards. Water was then poured into the vessel so as just to cover the bottles, and filings of iron were thrown in occasionally to heighten the magnetic effect. The vessel was then covered with an iron cover, pierced through with many holes, and was called the _baquet_. From each hole issued a long movable rod of iron, which the patients were to apply to such parts of their bodies as were afflicted. Around this _baquet_ the patients were directed to sit, holding each other by the hand, and pressing their knees together as closely as possible, to facilitate the passage of the magnetic fluid from one to the other."
+    }
+  ]
+}

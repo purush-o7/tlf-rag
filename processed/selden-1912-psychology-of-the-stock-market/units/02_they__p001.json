@@ -1,0 +1,143 @@
+{
+  "book": "selden-1912-psychology-of-the-stock-market",
+  "chapter": "02_they",
+  "passage": 1,
+  "units": [
+    {
+      "title": "\"They\" as the Market Itself — The Court of Last Resort",
+      "concept": "The \"They\" Theory of the Market",
+      "category": "psychology",
+      "tags": [
+        "neutral",
+        "crowd-psychology",
+        "supply-demand",
+        "general-market",
+        "investors",
+        "price-formation"
+      ],
+      "synopsis": "In its broadest sense, \"They\" refers to the entire diffuse mass of speculators and investors worldwide whose collective buying and selling ultimately sets prices — the final buyers to whom everyone else hopes to sell.",
+      "signals": [],
+      "psychology": "No individual or clique can force the anonymous mass of ultimate buyers to purchase unless real purchasing power and willingness exist — prices can be pushed up but not sustained without genuine absorptive demand.",
+      "keywords": {
+        "chart": [],
+        "news_sentiment": [
+          "market sentiment",
+          "investor demand",
+          "purchasing power",
+          "ultimate consumers of securities"
+        ]
+      },
+      "content": "Third, “They” may be conceived simply as speculators and investors in\ngeneral—all that miscellaneous and heterogeneous troop of persons,\nscattered over the whole world, each of whom contributes his mite to\nthe fluctuations of prices on the Stock Exchange. In this sense there\nis no doubt about the existence of Them, and They are the court of\nlast resort in the establishment of prices. To put it another way,\nthese are the “They” who are the ultimate consumers of securities. It\nis to Them that everybody else is planning, sooner or later, directly\nor indirectly, to sell his stocks.\n\nYou can lead the horse to water, but you can’t make him drink. You or\nI or any other great millionaire can put up prices, but you can’t make\nThem buy the stocks from you, unless They have the purchasing power\nand the purchasing disposition. So there is no doubt that here, at any\nrate, we have a conception of Them which will stand analysis without\nexploding."
+    },
+    {
+      "title": "The \"They Will Have to Support It\" Narrative as a Manipulation Tale",
+      "concept": "Strong Hands / Distribution Narrative",
+      "category": "behavioral-bias",
+      "tags": [
+        "bullish",
+        "bearish",
+        "distribution",
+        "accumulation",
+        "gullibility",
+        "campaign",
+        "narrative"
+      ],
+      "synopsis": "Near the end of bull campaigns, insiders spread the story that \"stocks are in strong hands and They will have to put them higher to make a market to sell on,\" inducing gullible speculators to keep buying near the top; a mirror version claims a bear smash is coming to shake out weak holders.",
+      "signals": [
+        "Late-stage bull market where fundamentals no longer justify higher prices",
+        "Recurring narrative that 'strong hands' must support the market to distribute",
+        "News of someone 'in trouble' used to justify an expected bear smash",
+        "Retail buying or short-covering driven by rumor rather than analysis"
+      ],
+      "psychology": "The haphazard speculator is gullible enough to buy purely because of what an unnamed 'They' is rumored to be planning, allowing insiders to distribute stock into strength or accumulate into weakness while using fear/greed narratives to control crowd behavior.",
+      "keywords": {
+        "chart": [
+          "distribution top",
+          "climax volume",
+          "blow-off top",
+          "capitulation low"
+        ],
+        "news_sentiment": [
+          "strong hands",
+          "smart money buying",
+          "insiders in trouble",
+          "short covering rumor",
+          "bull campaign",
+          "bear campaign"
+        ]
+      },
+      "content": "In cases where a general campaign is being conducted, the “They” theory\nof values is of considerable help in the accumulation or distribution\nof stocks. In fact, in the late stages of a bull campaign the argument\nmost frequently heard is likely to be something as follows: “Yes,\nprices are high and I can’t see that future prospects are especially\nbullish—but stocks are in strong hands and They will have to put them\nhigher to make a market to sell on.” Some investors make a point of\ndumping over all their stocks as soon as this veteran war-horse of the\nnews brigade is groomed and trotted out. Likewise, after a prolonged\nbear campaign, we hear that somebody is “in trouble” and that They\nare going to break the market until certain concentrated holdings are\nbrought out.\n\nAll this is very likely to be nothing but dust thrown in the eyes of\nthat most gullible of all created beings—the haphazard speculator. When\nprices are so high in comparison with conditions that no sound reason\ncan be advanced why they should go higher, a certain number of people\nare still induced to buy because of what They are going to do. Or,\nat least, if the public can no longer be induced to buy in any large\nvolume, it is prevented from selling short for fear of what They may do."
+    },
+    {
+      "title": "Using the \"They\" Concept to Find Courage Against the Crowd",
+      "concept": "Contrarian Conviction via the \"They\" Framework",
+      "category": "psychology",
+      "tags": [
+        "contrarian",
+        "fear",
+        "bearish-news",
+        "buying-weakness",
+        "selling-strength",
+        "technical-condition",
+        "conviction"
+      ],
+      "synopsis": "The serious technical trader uses a mental picture of 'They' (floor traders, pools, manipulators) as a tool to distract from scary news and gossip, giving him the nerve to buy when the market looks weakest and sell when it looks strongest.",
+      "signals": [
+        "Market conditions look weakest and bearish news is most widespread — classic buy signal",
+        "Trader frames the decline as a deliberate 'final smash' by insiders to cover shorts, not a genuine collapse",
+        "Ability to act against the crowd because of a specific (even if unproven) theory of who is driving the move"
+      ],
+      "psychology": "It is nearly impossible to buy when picturing a genuine flood of panic selling with no buyers; but picturing manipulators engineering a final washout to cover shorts gives the trader courage to buy weakness and sell strength, avoiding buying tops and selling bottoms.",
+      "keywords": {
+        "chart": [
+          "capitulation",
+          "shakeout",
+          "washout low",
+          "short covering rally",
+          "climax bottom"
+        ],
+        "news_sentiment": [
+          "worst news of the cycle",
+          "bearish prognostications",
+          "panic selling",
+          "short covering",
+          "technical condition of the market"
+        ]
+      },
+      "content": "The close student of the technical condition of the market—by which is\nmeant the character of the long and short interests from day to day—is\npretty sure to base his operations to a considerable extent on what\nhe thinks They will do next. He has in mind Them as described in the\nfirst classification above—floor traders, pools and manipulators. He\ngets a good deal of help from this conception, crude as it may appear\nto be—largely, no doubt, because it serves to distract his mind from\ncurrent news and gossip, and to prevent him from being too greatly\ninfluenced by the momentary appearance of the market.\n\nWhen the market looks weakest, when the news is at the worst, when\nbearish prognostications are most general, is the time to buy, as\nevery schoolboy knows; but if a man has in mind a picture of a flood\nof stocks pouring out from the four quarters of the globe, with no\nbuyers, because of some desperately bad news which is just coming over\nthe ticker, it is almost a mental impossibility for him to get up the\ncourage to plunge in and buy. If, on the other hand, he conceives that\nThey are just giving the market a final smash to facilitate covering a\ngigantic line of short stocks, he has courage to buy. His view may be\nright or wrong, but at least he avoids buying at the top and selling at\nthe bottom, and he has nerve to buy a weak market and sell a strong one."
+    },
+    {
+      "title": "Why Vague \"They\" Thinking Must Be Replaced With Definite Analysis",
+      "concept": "The \"They\" Theory of the Market",
+      "category": "behavioral-bias",
+      "tags": [
+        "neutral",
+        "analysis",
+        "vague-thinking",
+        "classification",
+        "long-interest",
+        "short-interest",
+        "discipline"
+      ],
+      "synopsis": "Selden argues that \"They\" is meaningless without a specific antecedent, and that the trader must replace hazy notions of an anonymous manipulating force with a disciplined classification of who is actually buying and selling and why, based on technical conditions.",
+      "signals": [
+        "Trader relies on an offhand, undefined notion of what 'They' will do next",
+        "No attempt made to identify which class of market participant (banks, manipulators, floor traders, public) is actually acting",
+        "Operations based on rough classification of long/short interest and likely motives rather than rumor"
+      ],
+      "psychology": "Average traders feel only a detached curiosity about who 'They' really are, focusing instead on Their market manifestations; but slipshod use of an undefined 'They' reflects slipshod thinking, and genuine edge requires identifying a concrete antecedent for every claim about market-moving forces.",
+      "keywords": {
+        "chart": [],
+        "news_sentiment": [
+          "big banking interests",
+          "individual manipulators",
+          "floor traders",
+          "long interest",
+          "short interest",
+          "technical condition of the market"
+        ]
+      },
+      "content": "The reason for the haziness of the “They” conception in the average\ntrader’s mind is that he is only concerned with Them as They manifest\nThemselves through the stock market. As to who They are he feels a mild\nand detached curiosity; but as to Their manifestations in the market\nhe is vitally and financially interested. It is on the latter point,\ntherefore, that he concentrates his thoughts.\n\nBut inasmuch as definite, painstaking analysis of a situation is always\nbetter than a hazy general notion of it, the trader or investor would\ndo much better to rid his mind of Them. The word “They” means nothing\nuntil it has an antecedent; and to use it continually without having\nany antecedent in mind is slipshod language, which stands for slipshod\nthinking. They, in the sense of the big banking interests, may be\nworking directly against Them in the sense of individual manipulators;\nthe manipulator, again, may be trying to trap Them in the sense of\nfloor traders.\n\nA genuine knowledge of the technical condition of the market cannot\nbe summed up in any offhand declaration about what They are going\nto do. You cannot determine the attitude toward the market of every\nindividual who is interested in it, but you can roughly classify the\nsources from which buying and selling are likely to come, the motives\nwhich are likely to actuate the various classes, and the character of\nthe long interest and short interest. In brief, after enough study and\nobservation, you can always have in mind some kind of an antecedent\nfor Them, and must have it, if you base your operations on technical\nconditions."
+    }
+  ]
+}

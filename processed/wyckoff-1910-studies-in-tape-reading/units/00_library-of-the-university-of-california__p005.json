@@ -1,0 +1,186 @@
+{
+  "book": "wyckoff-1910-studies-in-tape-reading",
+  "chapter": "00_library-of-the-university-of-california",
+  "passage": 5,
+  "units": [
+    {
+      "title": "Stock Groups and Their Market Personalities",
+      "concept": "Pool Manipulation / Insider Group Analysis",
+      "category": "general",
+      "tags": [
+        "neutral",
+        "insider-groups",
+        "pool-manipulation",
+        "stock-personality",
+        "market-structure",
+        "wall-street",
+        "1900s"
+      ],
+      "synopsis": "Different Wall Street financial groups (Harriman/Standard Oil, Morgan, Hill/Pennsylvania, Gould, Vanderbilt, Hawley, Moore, Canadian Pacific, Guggenheim) each move their affiliated stocks with distinct habits, and where formal banker manipulation is absent, small pools of floor/office operators step in to swing the stock instead.",
+      "signals": [
+        "stock is usually neglected/inactive except for occasional large, group-driven swings",
+        "absence of banker-led new-issue activity in a stock leaves room for independent pools to force price in a chosen direction",
+        "a group's activity concentrates in its core holdings (e.g., Gould group mostly moves Missouri Pacific and Colorado Fuel)",
+        "junior/subsidiary shares of a major family (e.g., N.Y., Ch. & St. L.) are poor leaders, useful only as directional 'straws'",
+        "a stock like Smelters offering strong trading opportunities may be followed by a related 'chaser' stock (e.g., Lead) once the leader's run completes"
+      ],
+      "psychology": "Insiders and small pools exploit stocks lacking outside scrutiny or banker involvement to move price for their own benefit; recognizing which 'family' or operator controls a stock lets a tape reader anticipate its probable behavior, much as knowing people well lets you predict their actions.",
+      "keywords": {
+        "chart": [
+          "low float stock volume spike",
+          "group-affiliated stock correlation",
+          "thinly traded subsidiary shares",
+          "sudden large swing after inactivity"
+        ],
+        "news_sentiment": [
+          "insider pool operators",
+          "Wall Street banking house affiliations",
+          "corporate directors overlap",
+          "new stock issue underwriting"
+        ]
+      },
+      "content": "The Harriman and Standard Oil par-\nties work in harmony, their relations\nin the various properties being closely\ninterwoven.\n\nThe Morgan people are comparatively\ninactive, except at times when they turn\nover immense quantities of Steel securi-\nties. We feel safe in asserting that few\nmanipulative orders emanate from the\ncorner of Wall and Broad. This is also\ntrue of the Hill and Pennsylvania\ngroups, except in rare instances, when\nbankers are bringing out new issues.\n\nThe absence of inside manipulation\nin a stock leaves the way open for pools\nto operate, and many of the moves that\nare observed in these groups are pro-\nduced by a handful of floor or office\noperators, who, by joining hands and\nswinging large quantities, are able to\nforce their stock in the desired direc-\ntion.\n\nActivity in the Gould group is large-\nly confined to Missouri Pacific and Colo-\nrado Fuel, but the others are taken in\nhand at times, with the exception of\nWestern Union, which is principally\nheld for investment.\n\n—50—\n\nThe Stock List Analyzed\n\nOf the Vanderbilts, New York Cen-\ntral is the leader; all the others usually\ntake their cue from it. Neglect is the\nprincipal market characteristic of the\nmajority of this group, most of the out-\nstanding shares being locked up in safe\ndeposit boxes. The principal moves are\nmade by those not identified with the\nVanderbilts. (It will be noted that Wm.\nRockefeller, James Stillman, and some\nof the Morgan party are directors.)\nThe \"Junior\" Vanderbilts, such as N.\nY., Ch., & St. L., and Lake Erie &\nWestern are poor leaders, and generally\nunsatisfactory stocks to watch, except\nas straws, showing the direction of the\nwind.\n\nWith the exception of Chesapeake &\nOhio and Colorado & Southern, the Hawley\nstocks cut very little figure —\ntheir movements carry slight significance.\n\nThe Moore party's principal activities\nare confined to Rock Island, the in-\nfluence of which seldom extends beyond\nits own controlled properties.\n\nThe primary market for Canadian\nPacific is in London. The movements\nof its American loop (Minn., St Paul\n& S. S. Marie), are not significant. Du-\nluth, South Shore & Atlantic is given\na run once or twice a year by the Cana-\ndian Pacific following having its head-\nquarters in Montreal.\n\nThe Guggenheims are always active\nin Smelters, and the stock frequently of-\nfers splendid trading opportunities. Lead\n\n—51—\n\nTape Reading\n\nis frequently used as a \"chaser,\" and\nis often made active when Smelters has\ncompleted its run.\n\nNew Haven is mainly held by New\nEnglanders for investment. Ontario &\nWestern is popular with small traders;\nits movements deserve little considera-\ntion."
+    },
+    {
+      "title": "U.S. Steel as Barometer of Public Sentiment",
+      "concept": "Crowd Psychology / Sentiment Barometer Stock",
+      "category": "psychology",
+      "tags": [
+        "bullish",
+        "bearish",
+        "public-sentiment",
+        "margin",
+        "capitulation",
+        "fear",
+        "confidence",
+        "large-cap"
+      ],
+      "synopsis": "U.S. Steel's price behavior reflects the mood and technical position of the broad speculating public more than any other stock, so its reaction to adverse news can be read as a direct gauge of crowd confidence versus fragility.",
+      "signals": [
+        "stock holds firm despite adverse news = public holdings are strongly fortified and confidence is high",
+        "stock shows outsized weakness = the public's position is untenable/over-extended",
+        "heavy public participation (outright owners plus margin traders) tracking weekly trade reports and earnings closely",
+        "watch for margin-driven shakeouts during violent declines"
+      ],
+      "psychology": "The general public rarely shorts its favorite stock; it holds it outright or on margin until a profit is secured, or until it is shaken or scared out in a sharp decline — making the stock's response to bad news a live readout of whether the crowd is confident or fragile.",
+      "keywords": {
+        "chart": [
+          "US Steel price reaction to news",
+          "margin debt levels",
+          "resilience on bad news",
+          "sharp decline shakeout volume"
+        ],
+        "news_sentiment": [
+          "weekly steel trade report",
+          "US Steel earnings and orders",
+          "public margin buying sentiment",
+          "market confidence gauge"
+        ]
+      },
+      "content": "U. S. Steel is swayed by conditions\nin the steel trade, and the speculative\ntemper of the general public, assisted\noccasionally by some of the insiders. No\nother stock on the list is such a true\nindex of the attitude of the public, or\nthe technical position of the market. In-\ncluding those who own the stock out-\nright, and those who carry it on margin,\nprobably a quarter of a million people\nhere and abroad closely follow its move-\nments. Weekly reports of the steel\ntrade are most carefully scrutinized, and\nthe corporation's earnings and orders on\nhand minutely studied by thousands.\n\nThis great public never sells its fa-\nvorite short, but carries it \"paid for,\"\nor on margin until a profit is secured, or\nuntil it is shaken or scared out in a vio-\nlent decline. Hence, if the stock is\nstrong under adverse news, we may\ninfer that public holdings are strong-\nly fortified, and that confidence\nabounds. If Steel displays more than\nits share of weakness, an untenable\nposition of the public is indicated."
+    },
+    {
+      "title": "Junior Steel, Equipment Stocks, and Knowing Market Personalities",
+      "concept": null,
+      "category": "general",
+      "tags": [
+        "bullish",
+        "junior-stocks",
+        "equipment-stocks",
+        "late-stage-rally",
+        "distribution",
+        "business-cycle",
+        "market-structure"
+      ],
+      "synopsis": "Near the top of a long advance, intense public bullishness spills into low-priced junior steel shares, letting insiders distribute holdings there; equipment stocks merely track railroad car/locomotive orders and thus the general business cycle. The chapter closes by urging the tape reader to study the habits and motives of every major stock and operator the way one studies familiar people.",
+      "signals": [
+        "junior steel stocks rarely give useful signals except near the end of a long rise",
+        "surge of intensely bullish sentiment migrating into low-priced speculative shares late in a rally = insiders finding buyers to unload into",
+        "equipment stock (cars, locomotives) moves lag/follow railroad order volume, itself tied to general prosperity or depression",
+        "build detailed familiarity with each major stock's habitual behavior and the operators/groups behind it"
+      ],
+      "psychology": "At the end of a long rise public sentiment becomes intensely bullish and spreads into the cheaper speculative issues, giving insiders in those junior stocks a ready market to sell into; just as knowing people well lets you predict their actions, knowing a stock's and operator's habitual 'personality' lets the tape reader anticipate behavior.",
+      "keywords": {
+        "chart": [
+          "junior steel stock breakout late rally",
+          "low priced speculative share volume surge",
+          "railroad equipment order trend"
+        ],
+        "news_sentiment": [
+          "railroad car and locomotive orders",
+          "general business conditions",
+          "end-of-bull-market speculative fever"
+        ]
+      },
+      "content": "The other steel stocks are dominated\nby the giant corporation, and seldom\nfurnish indications of value to the\n\n—52-\n\nThe Stock List Analyzed\n\nTape Readers, except at the end of a\nlong rise.\n\nAt this point public sentiment be-\ncomes intensely bullish and spreads\nitself in the low-priced speculative\nshares. Insiders in the junior steel\nstocks take advantage of this and are\nable to advance and find a good mar-\nket for their holdings.\n\nThe Equipment Stocks find their\nchief inspiration in the orders for cars,\nlocomotives, etc., placed by the rail-\nroads. These orders are dependent\nupon general business conditions. Con-\nsequently the equipment issues can\nseldom be expected to do more than\nfollow the trend of prosperity or de-\npression.\n\nWe have thus introduced ourselves\nto the principal speculative mediums\nand their families, each of which, upon\ncloser acquaintance, seems to have a\nsort of personality. If we stand in a\nroom with fifty or a hundred people,\nall of whom we know, as regards their\nchief motives and characteristics, we\ncan form definite ideas as to their\nprobable actions under a given set of\ncircumstances. This would be impos-\nsible among strangers.\n\nSo it becomes the Tape Reader to\nacquaint himself with the most minute\ndetails pertaining to these market\nidentities, also with the habits, mo-\ntives and methods of the men who\nmake the principal moves on the\nStock Exchange chess-board.\n\n—53-"
+    },
+    {
+      "title": "Trading Expenses and Fixed Charges",
+      "concept": "Fixed Trading Costs / Break-Even Self-Deception",
+      "category": "risk",
+      "tags": [
+        "neutral",
+        "commissions",
+        "fixed-costs",
+        "break-even",
+        "expenses",
+        "self-deception",
+        "risk-management"
+      ],
+      "synopsis": "Every trade carries unavoidable fixed charges — commission, the 'invisible eighth,' and tax — that must be cleared before any real profit exists; treating these as trivial ('I got out even except commissions') is self-deception that silently turns net results negative and compounds fast over many trades.",
+      "signals": [
+        "tally commission, the invisible eighth, and tax as an immediate, unavoidable cost the instant an order is placed",
+        "add commissions to your purchase price and deduct them from your selling price when judging a trade's real result",
+        "fixed charges compound quickly across multiple trades (e.g., roughly $395 over 10 trades, $790 over 20, in the described cost structure)",
+        "a loss on the first trade doubles the profit needed on the next trade just to break even after expenses"
+      ],
+      "psychology": "People who boast of their profits usually forget to deduct expenses; dismissing commissions as a 'trifling consideration' is a ruinous form of self-deception that quietly erodes trading results.",
+      "keywords": {
+        "chart": [],
+        "news_sentiment": [
+          "brokerage commission structure",
+          "exchange seat cost",
+          "trading tax and fees"
+        ]
+      },
+      "content": "HEN a person contemplates\nan extensive trip, one of\nthe first things taken into\naccount is the expense —\nthat which cannot be avoided. In\nplanning our excursion into the realms\nof Tape Reading we must, therefore,\ncarefully weigh the expenses, or, to\nuse a better term, the fixed charges in\ntrading.\n\nWere there no expenses, profit-ma-\nking would be far easier — profits\nwould merely have to exceed losses.\nBut no matter whether you are a mem-\nber of the New York Stock Exchange\nor not, in actual trading profits must\nexceed losses and expenses. These\nare incurred in every trade, whether it\nshows a gain or a loss. They consist\nof:\n\nCommission on 100 shares $25.00\nInvisible eighth (see Ticker, Vol.\nI, No. 2, p. 17) 12.50\nTax on sale 2.00\n$39.50\n\n—54—\n\nStop Orders, Trading Rules, &c.\n\nin addition to interest if the trade is\ncarried over night.\n\nBy purchasing a New York Stock\nExchange seat, the commission can be\nreduced to $1 per hundred shares,\nbought and sold the same day, or\n$3.12½ if carried over night. This ad-\nvantage is partly offset by interest on\nthe money involved, dues, assessments,\netc., which amount to nearly $5,000\nper annum on a seat costing $75,000.\n\nThe invisible eighth is a factor\nwhich no one — not even a member —\ncan overcome. Nor can the tax be\nlegitimately avoided.\n\nThe Tape Reader who is a non-\nmember must, therefore, realize that\nthe instant he gives an order to go\nlong or short 100 shares, he has lost\n$39.50. In order that he may not fool\nhimself, he should add his commis-\nsions to his purchase price, or\ndeduct them from his selling price im-\nmediately. People who boast of their\nprofits usually forget to deduct ex-\npenses. Yet it is this insidious item\nwhich frequently throws the net re-\nsult over to the debit side.\n\nThe expression is frequently heard,\n\"I got out even, except the commis-\nsions,\" the speaker evidently scorning\nsuch a trifling consideration. This\nsort of self-deception is ruinous, as\nwill be seen by computing the fixed\ncharges on 10 trades — $395 — or on 20\ntrades — $790. Bear in mind that a\n\n—55—\n\nTape Reading\n\nloss of $39.50 on the first trade leaves\ndouble that amount — $79 — to be made\non the second trade before a dollar of\nprofit is secured."
+    },
+    {
+      "title": "Stop Order Placement: Net Cost, Points of Resistance, and Automatic Stops",
+      "concept": "Stop Loss Placement",
+      "category": "risk",
+      "tags": [
+        "stop-loss",
+        "risk-management",
+        "points-of-resistance",
+        "trailing-stop",
+        "trend-change",
+        "reaction",
+        "discretion"
+      ],
+      "synopsis": "Stops exist to protect against sudden reversals, absence from the tape, or ticker failure; good placement means distinguishing a true trend change from a normal reaction, using 'points of resistance' for tighter stops, and optionally trailing the stop automatically as a trade moves favorably — though over-mechanizing this can crowd out sound judgment.",
+      "signals": [
+        "move stop to net cost once a position shows a couple points of profit, but not so tight that ordinary reactions trigger it",
+        "place a stop whenever leaving the tape for more than a moment, when the ticker malfunctions, or when carrying a position overnight",
+        "an expert distinguishes a genuine trend change from a mere reaction and acts immediately rather than waiting for a stop to be hit",
+        "identify a 'point of resistance' — the level where price previously turned after a reaction — and set a closer stop just beyond it (e.g., short at 130, breaks to 128, rallies to 129 and turns down again = 129 is the point of resistance)",
+        "common arbitrary benchmark: roughly two points maximum gross loss on a trade when away from the market",
+        "automatic trailing stop: keep the stop about one point behind the extreme favorable price, adjusting it as the stock moves in your favor, until it covers commissions — then switch to discretionary judgment"
+      ],
+      "psychology": "A rigid automatic stop is useful when the trader can't watch the tape, but leaning on it too heavily can override the trader's own well-formed judgment — like an indecisive companion tugging someone back and forth at a street crossing when they alone would have known exactly what to do.",
+      "keywords": {
+        "chart": [
+          "stop loss placement",
+          "support and resistance turning points",
+          "trailing stop distance",
+          "reaction vs trend reversal"
+        ],
+        "news_sentiment": [
+          "overnight market risk events",
+          "sudden reversal news catalysts"
+        ]
+      },
+      "content": "It therefore appears that the Tape\nReader's problem is not only to elim-\ninate losses, but to cover his ex-\npenses as quickly as may be. If he has\na couple of points profit in a long\ntrade, there is no reason why he should\nlet the stock run back below his net\nbuying price. Here circumstances\nseem to call for a stop order, so that\nno matter what happens, he will not\nbe compelled to pay out money. This\nstop should not be thrust in when net\ncost is too close to the market price.\nReactions must be allowed for.\n\nA Tape Reader is essentially one\nwho follows the immediate trend. An\nexpert can readily distinguish between\na change of trend and a reaction.\nWhen his mental barometer indicates\na change he does not wait for a stop\norder to be caught, but cleans house\nor reverses his position in a twinkling.\nThe stop order at net cost is, there-\nfore, of advantage only in case of a re-\nversal which is sudden, pronounced,\nand with no forewarning.\n\nA stop should also be placed if the\noperator is obliged to leave the tape\nfor more than a moment, or if the tick-\ner gets out of order. While he has his\neye on the tape the market will tell\nhim what to do. The moment this\n\n—56—\n\nStop Orders, Trading Rules, &c.\n\ncondition does not exist he must act as\nhe would if temporarily stricken blind\n— he must protect himself from forces\nwhich may assail him in the dark.\n\nI know a trader who once bought\n500 shares of Sugar and then went out\nto lunch. He paid 25 cents for what\nhe ate, but on returning to the tape\nhe found the total cost of that lunch\nwas $5,000.25. He had left no stop\norder, Sugar was down ten points, and\nhis broker wore a MM (more margin\nbutton) in his lapel.\n\nThe ticker has a habit of becoming\nincoherent at the most critical points.\nCurse it as he may, it will resume\nprinting intelligibly when the trouble\nis overcome — not before. As the loss\nof even a few inches of quotations may\nbe important, a stop should be placed\nat once and left in until the flow of\nprices is resumed.\n\nIf a trade is carried over night, a\nstop should be entered against the\npossibility of accident to the market\nor the trader. An important event\nmay develop before the next day's\nopening by which the stock will be\nviolently affected. The trader may be\ntaken ill, be delayed in arrival, or in\nsome way become incapacitated. A\ncertain allowance must be made for ac-\ncidents of every kind.\n\nAs to where the stop should be\nplaced under such conditions, this de-\npends upon circumstances. The con-\n\n—57—\n\nTape Reading\n\nsensus of shrewd and experienced tra-\nders is in favor of two points maxi-\nmum gross loss on any one trade.\nThis is purely arbitrary, however. The\nTape Reader knows, as a rule, what to\ndo when he is at the tape, but if he\nis separated from the market by any\ncontingency, he will be obliged to fall\nback upon the arbitrary stop.\n\nA closer stop may be obtained by\nnoting the \"points of resistance\" — the\nlevels at which the market turns after\na reaction. For example, if you are\nshort at 130 and the stock breaks to\n128, rallies to 129, and then turns\ndown again, the point of resistance is\n129. In case of temporary absence or\ninterruption to the service, a good\nstop would be 129⅛ or 129¼. These\n\"points of resistance\" will be more\nfully discussed later.\n\nIf the operator wishes to use an au-\ntomatic stop, a very good method is\nthis: Suppose the initial trade is\nmade with a one-point stop. For\nevery ⅛ the stock moves in your favor,\nchange the stop to correspond, so that\nthe stop is never more nor less than\none point away from the extreme mar-\nket price. This gradually and auto-\nmatically reduces the risk, and if the\nTape Reader be at all skilful, his prof-\nits must exceed losses. As soon as\nthe stop is thus raised to cover com-\nmissions, it would seem best not to\nmake it automatic thereafter, but let\n\n—58—\n\nStop Orders, Trading Rules, &c.\n\nthe market develop its own stop or\nsignal to get out.\n\nOne trouble with this kind of a stop\nis that it interferes with the free play\nof judgment. A homely illustration\nwill explain why: A tall woman and\na short man attempt to cross a street.\nAn automobile approaches. The\nwoman sees that there is ample time\nin which to cross, but he has her by\nthe arm and being undecided himself,\nbacks and fills, first pushing, then pull-\ning her by the arm until they finally\nreturn to the curb, after a hairbreadth\nescape. Left to herself, she would\nhave known exactly what to do."
+    }
+  ]
+}

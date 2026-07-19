@@ -1,0 +1,160 @@
+{
+  "book": "nelson-1903-abc-of-stock-speculation",
+  "chapter": "14_chapter-xxvi",
+  "passage": 0,
+  "units": [
+    {
+      "title": "The Tipster Trade — Two Types of Worthless Information Sellers",
+      "concept": "Stock Tipster Fraud",
+      "category": "psychology",
+      "tags": [
+        "neutral",
+        "fraud",
+        "tipster",
+        "credulity",
+        "wall-street",
+        "general-public",
+        "risk"
+      ],
+      "synopsis": "Nelson defines two categories of stock tipsters — advertising tipsters selling fake 'inside information' and subscription tip bureaus — and argues that a novice's belief that paid information can guarantee profitable trades is mistaken.",
+      "signals": [
+        "advertisements for 'information bureaus' or advance market tips sold under fictitious names",
+        "post-office-box-only contact details with no verifiable street address",
+        "promises to 'help you make profitable deals' in exchange for a subscription fee"
+      ],
+      "psychology": "A newly wealthy, speculation-loving, and 'foolishly credulous' public creates demand for shortcuts to market knowledge, which fraudulent operators exploit; victims often sense the scheme is dubious but still pay for the illusion of an edge.",
+      "keywords": {
+        "chart": [],
+        "news_sentiment": [
+          "stock tipster",
+          "information bureau scam",
+          "market letter fraud",
+          "wall street tip sheet"
+        ]
+      },
+      "content": "The novice in stock speculation, among his first inquiries, before making ventures, asks; \"Is there any information that I can buy which will help me to make profitable deals?\" The reply is in the negative, without qualification. There are two types of tipsters before the public.\n\n(1) The advertising tipster, man or woman, who advertises under fictitious names or assumes pretentious \"information bureau\" titles, and offers for sale advance information regarding stock market movements, and,\n\n(2) The tipster news bureau appealing to private subscribers and distinguished from the first group only by the fact that it does not advertise.\n\nThe tipster is a comparatively new figure in Wall Street. Ten years ago he would have been an impossibility. The amazing increase in wealth, the love of speculation peculiar to every people and a foolishly credulous public combined to open a field for the adventurer. His development has been rapid. Reputable newspapers have freely sold him their advertising columns. The United States Government not only fails to prohibit the use of the mails to him but in New York he has no difficulty in renting post-office boxes, and transacting business from a post-office box under an assumed name. Naturally many of these rogues had no wish to see their patrons, and so they were safeguarded by their post-office box connections, which rendered it unnecessary to advertise street and number addresses. This in itself should have been sufficient to warn sensible persons that the tipsters were disreputable thieves, but, strange to say, individuals and so-called \"bureaus\" at times obtained as many as 1,500 subscribers who paid $5 and $10 a month each for illiterate market letters.\n\n... The tipster in group one is a \"guesser\" who has not even the advantages possessed by a first-class brokerage house. He is as far removed from the avenues that lead to desirable information as he is from those which lead to Paradise.\n\nIt is, indeed, a great pity that New York City has not produced a district attorney of force sufficient to break up this trade and bring the offenders within reach of the criminal law."
+    },
+    {
+      "title": "The Franklin Syndicate — A Pyramid Scheme Built on Impossible Returns",
+      "concept": "Ponzi / Pyramid Scheme",
+      "category": "behavioral-bias",
+      "tags": [
+        "neutral",
+        "greed",
+        "ponzi-scheme",
+        "fraud",
+        "capitulation",
+        "retail-investor"
+      ],
+      "synopsis": "Miller's 'Franklin Syndicate' collected over $830,000 from small investors by promising an absurd 520% annual return, illustrating how the promise of implausibly high, guaranteed profit overrides rational skepticism.",
+      "signals": [
+        "promised annual returns far outside plausible market ranges (e.g. hundreds of percent)",
+        "operation run from an obscure, low-cost location with shabby materials to fund a facade of legitimacy",
+        "victims privately admit the scheme looks fraudulent but invest anyway hoping to exit before collapse"
+      ],
+      "psychology": "Even when investors suspect a scheme is fraudulent, the fear of missing an early payout and the hope of recovering capital plus profit before the inevitable crash overrides their doubts — a form of greed-driven denial.",
+      "keywords": {
+        "chart": [],
+        "news_sentiment": [
+          "Franklin Syndicate",
+          "Ponzi scheme",
+          "pyramid investment fraud",
+          "guaranteed return scam"
+        ]
+      },
+      "content": "A Brooklyn youth of the name of Miller, employed as a tool by a group of gamblers, organized on paper, what he called the \"Franklin Syndicate.\" With the aid of shabby stationery and advertising from a 2-story frame house in a remote and poor section of Brooklyn, this young man succeeded in collecting more than $830,000 on his simple promise that he had discovered a successful method of speculating in the stock market and one which would enable him to pay his clients 520 per cent, per annum. He was exposed as a fraud by the daily newspapers, and sentenced to a term of imprisonment in the State penitentiary, while those behind him succeeded in escaping to Europe with the bulk of the money. Men, women and children were among Miller's clients, while, curiously enough, the number of physicians was large. The desire to gamble at this time (1900) was intense. Many persons confessed that they knew Miller to be a fraud and that he could not honestly keep his promise, but they had hoped to be among the early investors who would have received all their original capital back and a profit, too, in weekly installments, before the crash arrived."
+    },
+    {
+      "title": "Overconfident Predictions and the Hedged-Bet Trick",
+      "concept": null,
+      "category": "behavioral-bias",
+      "tags": [
+        "neutral",
+        "overconfidence",
+        "fraud",
+        "short-sale",
+        "election-event",
+        "tipster"
+      ],
+      "synopsis": "Two tipster tactics are shown failing: one issued an overconfident, wrong directional call (a 'short sale' on stocks ahead of McKinley's re-election) that cost subscribers money, while another hedged by telling half his subscribers to buy and half to sell so he could always claim a correct call.",
+      "signals": [
+        "a tipster issuing a single, high-conviction directional call tied to an external event (e.g. an election) without accounting for the opposite outcome",
+        "a tipster splitting subscribers into opposing buy/sell camps so at least one group 'wins' regardless of outcome",
+        "generic 'inside information' pitches from self-titled confidential insiders (stenographers, wire operators, bookkeepers)"
+      ],
+      "psychology": "Confident, specific predictions attract large followings regardless of actual forecasting skill, and operators exploit this by either gambling on a single bold call or gaming the appearance of accuracy through a hedged, no-lose framing.",
+      "keywords": {
+        "chart": [],
+        "news_sentiment": [
+          "market tipster prediction wrong",
+          "election trading call",
+          "short sale advisory",
+          "inside information scam"
+        ]
+      },
+      "content": "Another man who had a commonplace Irish name and was in every respect a most commonplace person, advertised under a high-sounding English name for subscribers to his tips. To each subscriber he sent a wonderful telegraphic code, which he used as a medium in telegraphing his tips. His methods were so original; his advertising so specious, and the gambling fever so prevalent, that on the eve of the second election of McKinley he had 1,500 to 1,600 subscribers to his so-called \"service.\" He notified his subscribers prior to Mr. McKinley's re-election that stocks were a \"short sale,\" as, in his opinion, Bryan would be the victor as the result of a landslide. His subscribers were compelled on the election of the Republican candidate to buy back their commitments at figures which represented losses, and the wail of condemnation was so great that the Irish tipster retired from the field with from $75,000 to $80,000 and later engaged in the then profitable business of selling worthless oil stocks.\n\nStill another representative of this type was the man who having 100 subscribers advised 50 to sell a certain stock short and the remaining 50 to buy the same stock. If 50 lost, his argument was that 50 had to win — an erroneous deduction — but he did not experience long life in the trade.\n\nAnother type included \"confidential stenographers,\" \"private wire telegraph operators,\" and \"bookkeepers,\" who advertised inside information for cash in advance. Some of the tipsters were so crude and fraudulent in their methods that their advertisements became the laughing stock of Wall street and yet many persons were and are to-day deceived by them. All \"information\" disseminated by group one is valueless. It is nothing more nor less than haphazard \"guessing\" by men absolutely lacking in self-respect."
+    },
+    {
+      "title": "A Reformed Tipster's Confession — Appealing to the Small Investor's Cupidity",
+      "concept": "Appeal to Cupidity (Greed Bias)",
+      "category": "behavioral-bias",
+      "tags": [
+        "neutral",
+        "greed",
+        "small-investor",
+        "fraud",
+        "discretionary-brokerage",
+        "confession"
+      ],
+      "synopsis": "A confessed 'discretionary brokerage' tipster explains that a legitimate, modest 6% investment is nearly impossible to sell to small investors by mail, whereas advertising an outsized 40-100% return draws money effortlessly — proof that greed, not soundness, drives small-investor decisions.",
+      "signals": [
+        "mail-order or direct-solicitation investment pitches targeting small-town or rural individual investors",
+        "offered returns (40-100%+) far exceeding what a 'sound, safe' investment could plausibly pay",
+        "discretionary brokerage arrangements where the operator trades on the client's behalf without transparency",
+        "regular early dividend payments used to build trust before an eventual default"
+      ],
+      "psychology": "Investors are drawn not by safety or soundness but by the size of the promised return; appealing to cupidity (greed) is, in the operator's own words, the only way to part a small investor from his money.",
+      "keywords": {
+        "chart": [],
+        "news_sentiment": [
+          "discretionary brokerage fraud",
+          "mail order investment scheme",
+          "guaranteed dividend scam",
+          "small investor fraud confession"
+        ]
+      },
+      "content": "Upon one occasion a Western adventurer, on coming to New York, was exposed in the newspaper with which the writer was identified as a member of its financial staff. He called with a letter of introduction from a broker and a very earnest request that he be allowed to live in peace as he had reformed and had engaged in no illegitimate business since his arrival in Wall Street. He had been one of the most audacious of the Western men who coined money from \"tip\" and \"discretionary brokerage\" operations. He was a fine looking, amiable fellow, and his statements were so ingenuous, and his letter of introduction so strong that there was no hesitancy in informing him that he would get no further publicity if he lived up to his promises. Profuse in his thanks he was about to depart when the writer remarked that if he fancied there was any obligation, it could easily be repaid by imparting some information about his old business.\n\n\"There is very little to tell,\" explained the tipster. \"It is such a simple proposition. You see it is like this: Assume that I offer the public a sound, safe and absolutely reliable 6 per cent, investment in the form of stocks or bonds for sale. I could advertise it through the newspapers or through the mails until I grew gray-headed before I could get rid of it to small investors — the class with which we do business, and always, preferably the man in the small town or the country. But, let me offer the public 40, 50 or 100 per cent., give me a good start and the use of the mails, and I assure you that I would have to hire a wagon in which to cart down Broadway my money-laden mail. Appeal to the cupidity of the small investor and you can get his money and in no other way. And I don't mind telling you that one reason why I have reformed is that I can no longer use the mails, having been shut out by order of the authorities.\"\n\nIn less than nine months a private detective who operates a bureau that is supposed to expose frauds called on the writer and made the statement that he represented the reformed tipster and had a proposition from him. He said: \"Mr. ---- has been engaged in a legitimate brokerage business, not under his own name, but with another man. It is a discretionary business, 'mail order,' and no one has been robbed. Reporters have told him that he is going to be written up in to-morrow's paper. I will pay you $1,030 now if you will agree to stop the story.\"\n\nThe detective was requested to depart and invited not to call again, in which event he was promised that he too would be \"written up.\" The editor of the newspaper interested was informed of the proposition, and the exposure was published the following day. The reformed tipster defaulted with profits estimated to exceed $100,000 and two \"firms\" closed up — (1) the \"discretionary pool\" brokerage house he directed and (2) the exchange brokerage house through which the tipster alleged he transacted his orders. The money was secured from out-of-town speculators on promises of dividends at the rate of 40 per cent. annually and which, in the early stages of the game, are always paid regularly."
+    },
+    {
+      "title": "Tip Bureaus, the Perpetual Bull, and the Follower's Need for a Leader",
+      "concept": "Follow-the-Leader Bias / Blame Asymmetry",
+      "category": "psychology",
+      "tags": [
+        "bullish",
+        "herd-mentality",
+        "confirmation-bias",
+        "subscription-service",
+        "tipster",
+        "retail-investor"
+      ],
+      "synopsis": "A subscription tip-bureau operator candidly describes always being bullish, rarely urging short sales, and staying deliberately overconfident, because his clients want a leader to follow rather than their own judgment — and they forgive losses from advice they chose to follow but never forgive losses from advice that held them back.",
+      "signals": [
+        "an advisor or tip service that is 'almost always a bull' and rarely recommends short sales regardless of conditions",
+        "advice framed as 'take profits' rather than outright 'sell' or 'go short' to keep tone positive",
+        "a service maintaining unwavering, positive-sounding confidence even amid frequent errors",
+        "clients who blame the advisor only when contrarian advice prevented them from acting on their own strong conviction"
+      ],
+      "psychology": "Speculators crave a leader to follow because they distrust their own judgment; they readily forgive losses on advice they wanted to hear, but never forgive an advisor whose caution kept them out of a move that would have profited — driving tipsters toward permanent, uncritical bullishness.",
+      "keywords": {
+        "chart": [],
+        "news_sentiment": [
+          "always bullish advisory service",
+          "market letter tip bureau",
+          "follow the leader investing",
+          "confirmation bias trading advice"
+        ]
+      },
+      "content": "Type two is a somewhat different proposition. Tipster bureaus (called news bureaus) must be differentiated from the two excellent news bureaus* which supply Wall Street with news. The most charitable thing that can be said about them is that they do the best they can; that is to say, if their owners, by diligent work, gain early knowledge of manipulation in stocks they do not fail to make it known to their subscribers. They are also employed at times by manipulators, through the distribution of \"Puts\" and \"Calls\" to \"boom\" certain stocks and freely delude their subscribers to the best of their limited ability. It can be concluded without fear of contradiction that such information — as is all stock market information — must be very dangerous to the buyer.\n\nA successful broker, watching a customer reading the market letters of one of the tipsters, remarked: \"Why do you read that stuff? Don't you know that to follow that fellow regularly a trader would go broke if he had the wealth of the Bank of England behind him?\"\n\nA Hebrew tipster, who has a considerable following, upon one occasion explained his business and his following in this way: \"I occupy the same relation to the stock market that the doctor does to the patient. I diagnose the case, or in other words, with 20 years' experience and some knowledge of speculation, I investigate market conditions and draw conclusions. I try to obtain information whenever I can get it. I examine the fluctuations and volume of trading with care and govern myself accordingly. I am at my office early and late studying the market. It is true that I am almost always a bull. All my subscribers are bulls. I could not exist without them. I never predict declines unless we are on the verge of a panic or a bad break. If I think that a certain stock will decline I advise my clients to 'take profits.' Such advice sounds well. I rarely advise 'short' sales, for experience teaches me that my clients will not make them. I am always positive — more positive when I am in doubt than when I am reasonably certain. No man can succeed in my business unless he is positive. Men who play this game want to follow a leader. They wish to be told to do things. They know that they cannot rely upon their own judgment. In a 'bull' market I can do better for them than many of them can do themselves. Am I often wrong? Yes. But I overlook my errors of judgment, as do my clients in constantly directing their attention and gaze to my successful tips. If a man wants to speculate let him do so. If he wants to buy and has a fancy, advise him as he wishes to be advised. If he buys and loses he will forget and forgive; but, if you advise him not to make the venture on which he had concentrated his mind, and the market movement favors his conception, then he will never forgive you for, in a majority of cases, he will hold you responsible for the loss of so much money. The stock speculative public is constantly changing. Novices to-day and veterans to-morrow. 'Flush' this year and 'broke' the next. The best we can do is to entertain them while they are here and try to give them a run for their money.\""
+    }
+  ]
+}

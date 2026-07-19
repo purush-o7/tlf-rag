@@ -1,0 +1,48 @@
+{
+  "book": "mackay-1841-extraordinary-popular-delusions",
+  "chapter": "26_augurello",
+  "passage": 0,
+  "units": [
+    {
+      "title": "Augurello and the Alchemist's Ruinous Faith in a Guaranteed-Riches Scheme",
+      "concept": "Sunk Cost Fallacy",
+      "category": "behavioral-bias",
+      "tags": [
+        "greed",
+        "wishful-thinking",
+        "sunk-cost",
+        "self-deception",
+        "ruin",
+        "get-rich-quick",
+        "individual",
+        "long-timeframe"
+      ],
+      "synopsis": "A believer in the alchemical promise of turning base metal into gold spent his entire wealth chasing an impossible method, sought external validation (a papal reward) for a worthless system, and died impoverished still convinced of its truth.",
+      "signals": [
+        "individual commits all personal capital to a single unproven 'guaranteed' method",
+        "repeated lack of results does not shake conviction in the system",
+        "practitioner seeks public endorsement or reward from an authority figure to validate the scheme",
+        "resources keep being poured in ('drugs and metals') long after any rational payoff threshold",
+        "outcome is total financial ruin rather than course correction"
+      ],
+      "psychology": "Self-deception and wishful thinking sustain belief in a scheme promising effortless wealth; sunk costs already spent make it psychologically harder to abandon the pursuit, and seeking validation from an authority (the pope) reflects a need to convert private delusion into public legitimacy even as evidence of failure accumulates.",
+      "keywords": {
+        "chart": [
+          "get-rich-quick scheme",
+          "guaranteed return system",
+          "capital depletion over time",
+          "unrealistic profit claims"
+        ],
+        "news_sentiment": [
+          "scam",
+          "ponzi scheme",
+          "guaranteed returns",
+          "too good to be true",
+          "investor ruin",
+          "financial delusion"
+        ]
+      },
+      "content": "Among the alchymists who were born in the fifteenth, and distinguished themselves in the sixteenth century, the first in point of date is John Aurelio Augurello. He was born at Rimini in 1441, and became professor of the belles lettres at Venice and Trevisa. He was early convinced of the truth of the hermetic science, and used to pray to God that he might be happy enough to discover the philosopher's stone. He was continually surrounded by the paraphernalia of chemistry, and expended all his wealth in the purchase of drugs and metals. He was also a poet, but of less merit than pretensions. His Chrysopeia, in which he pretended to teach the art of making gold, he dedicated to Pope Leo X., in the hope that the pontiff would reward him handsomely for the compliment; but the pope was too good a judge of poetry to be pleased with the worse than mediocrity of his poem, and too good a philosopher to approve of the strange doctrines which it inculcated; he was, therefore, far from gratified at the dedication. It is said, that when Augurello applied to him for a reward, the pope, with great ceremony and much apparent kindness and cordiality, drew an empty purse from his pocket, and presented it to the alchymist, saying, that since he was able to make gold, the most appropriate present that could be made him, was a purse to put it in. This scurvy reward was all that the poor alchymist ever got either for his poetry or his alchymy. He died in a state of extreme poverty, in the eighty-third year of his age."
+    }
+  ]
+}

@@ -1,0 +1,120 @@
+{
+  "book": "hamilton-1922-stock-market-barometer",
+  "chapter": "17_chapter-xviii",
+  "passage": 1,
+  "units": [
+    {
+      "title": "Prosperity, Not Depression, Breeds Populist Agitation",
+      "concept": null,
+      "category": "psychology",
+      "tags": [
+        "bullish",
+        "greed",
+        "complacency",
+        "crowd-psychology",
+        "populism",
+        "boom",
+        "behavioral-cycle"
+      ],
+      "synopsis": "Labor and populist agitation reaches its peak not during hard times but during years of prosperity, when unions and pressure groups have more resources than they know how to spend — a counterintuitive crowd-behavior pattern tied to the business cycle.",
+      "signals": [
+        "union or interest-group treasuries flush with surplus funds during a boom",
+        "rising anti-property or populist rhetoric coinciding with high wages and low unemployment",
+        "agitation intensifying after a long stretch of good times rather than during a slump",
+        "wartime or boom-driven economic activity masking the build-up of speculative political sentiment"
+      ],
+      "psychology": "Crowds push hardest for radical change not out of need but out of surplus confidence and resources built up during prosperity; agitation is the 'kicking' that comes from being fat, not from being starved.",
+      "keywords": {
+        "chart": [
+          "labor unrest index",
+          "union membership trend",
+          "business cycle peak"
+        ],
+        "news_sentiment": [
+          "labor strikes",
+          "populism",
+          "anti-capital legislation",
+          "wage agitation",
+          "union funds"
+        ]
+      },
+      "content": "\"And Jesurun Waxed Fat, and Kicked'*\n\nBut \"Jesurun waxed fat, and kicked.\" Can it be that democracies cannot stand prosperity ? Or is there still no need to make so wide an assumption? We have seen that labor agitation reaches its maximum, not in the lean years, when unions are impotent or non-existent, but in the fat years, when labor is at a premium and the leaders have at their disposal more union funds than they can wisely spend. Agitation is not, as so many of us have assumed, the result of trade depression. It is, indeed, the kicking of the national Jesurun when he waxes fat. The dangerous foundation of the Populism which ineffaceably marked the nineties had been laid in the years before. We seem to be running into such an era of Populism once more. The war has, of course, thrown any possible \"cycle\" out of kilter, but the evil fertilization of the impressionable public mind, implanted by the agitation against personal property, is bound to bear its noxious fruit in the years to come."
+    },
+    {
+      "title": "First Impression vs. Second Thought in Public Opinion",
+      "concept": null,
+      "category": "behavioral-bias",
+      "tags": [
+        "neutral",
+        "overreaction",
+        "reversal",
+        "crowd-psychology",
+        "sentiment",
+        "correction"
+      ],
+      "synopsis": "The crowd's immediate reaction to events is driven by its loudest voices and is often wrong, or right for the wrong reason; given time to reflect, the collective 'second thought' usually proves correct, as shown by the near-recall of Lincoln during the despair of 1863 versus his decisive re-election a year later.",
+      "signals": [
+        "widespread pessimism or panic amplified by the loudest, not the wisest, voices",
+        "a swift reversal of sentiment once the initial emotional reaction has time to settle",
+        "a gap between snap public reaction and the more considered judgment that follows months later",
+        "a period of moral depression preceding a later vindication of the original decision or leader"
+      ],
+      "psychology": "Initial mass sentiment reflects emotion and the noisiest opinion rather than considered judgment; genuine collective wisdom only emerges after reflection, making first reactions an unreliable guide.",
+      "keywords": {
+        "chart": [
+          "sentiment reversal",
+          "approval rating swing",
+          "public mood index"
+        ],
+        "news_sentiment": [
+          "public opinion shift",
+          "political sentiment reversal",
+          "voter sentiment",
+          "overreaction correction"
+        ]
+      },
+      "content": "Public Opinion's Second Thoughts\n\nIt would be extending the purpose of the stock market barometer, and the design of these discussions beyond their proper field, if I ventured upon a forecast based upon this cycle of popular folly. We can see how far behind us the golden ten-year period of true prosperity is. We can name the peak of it. We saw its sudden and dramatic collapse in 1907. The feverish productive activity growing out of the war is no fair test, just as it is no sound basis. Before another ten years like those between 1897 and 1907 can be inaugurated, must the country go through a period at the end of which it will ask itself, not \"What's the matter with Kansas?\" but \"What's the matter with America?\" I would be a poor American indeed if I did not believe that the good sense of the American people can find the right answer when that day comes. There is no weaker fallacy of democracy than the one which assumes that public opinion is always right. It depends on what you call \"public opinion.\" Such opinion, as represented by the voice of the noisiest, in its first expression is generally wrong, or right for the wrong reason. But the second thought of the great American people, as history shows, is usually right.\n\nRecalling Lincoln\n\nAnnually we repeat to each other the great words of the Gettysburg Address. Lincoln declared that what was said there — and be it remembered that he was not at the time considered the principal orator of that great occasion — would bear little place in men's memories compared with what was done there. He underrated, with characteristic modesty, the imperishable quality of a great thought greatly expressed. Lincoln's words in 1863 at Gettysburg will be remembered by millions who will hardly know the conditions of that battle or which side won it, except to assume that the imperishable Union was there sustained. But if, at that time, there had been in operation a federal law to \"recall\" officers federally elected, it is well within the bounds of probability that Lincoln might have been recalled and not re-elected. It was not until the following year that his re-election to the presidency was a certainty, and there are readers of these discussions old enough to remember the moral depression of 1863 and its effect upon the public mind."
+    },
+    {
+      "title": "Government Interference and the 16-Year Secular Decline of the Railroad Average",
+      "concept": "Secular Bear Market",
+      "category": "trend-framework",
+      "tags": [
+        "bearish",
+        "secular-decline",
+        "lower-highs",
+        "railroads",
+        "regulation",
+        "long-term",
+        "index"
+      ],
+      "synopsis": "The twenty active railroad stocks made their all-time high in January 1906 and never regained it, forming a sixteen-plus-year series of progressively lower highs; Hamilton attributes this steady value destruction to sustained government regulatory interference with a broadly-owned private enterprise.",
+      "signals": [
+        "an index making an all-time high (138.36, Jan 22 1906) that is never again reached",
+        "successive rally highs falling further below the prior peak each cycle (134.46 in 1909, 124.35 in 1912, 109.43 in 1914, 112.28 in 1916)",
+        "the sector failing to participate in a broader bull market (railroads left out of the 1919 bull market)",
+        "current price sitting near a multi-decade low (within fourteen points of the July 1898 low, over 23 years later)",
+        "a decline persisting far longer than recognized business-cycle lengths, marking it as a record rather than a cyclical dip"
+      ],
+      "psychology": "Sustained political interference with private enterprise erodes confidence and capital value over the long run; because railroad ownership is spread across ordinary savings depositors, insurance policyholders, and bondholders, legislating against the enterprise does not enrich the public — it impoverishes it broadly, as history had already shown in Russia.",
+      "keywords": {
+        "chart": [
+          "railroad average",
+          "20 active railroad stocks",
+          "25-year chart",
+          "secular decline",
+          "lower highs"
+        ],
+        "news_sentiment": [
+          "railroad regulation",
+          "ICC rate rulings",
+          "government ownership of railroads",
+          "Non-Partisan League",
+          "nationalization",
+          "fiat money legislation"
+        ]
+      },
+      "content": "Paying for Government Meddling\n\nIt can be seen, from this instance of many, that the second thought of the American mind was right, where its first impression may well have been wrong. Look at the enthusiasm recently created in the Middle West by the Non-Partisan League, with its half grain of truth and its bushel of quackery or fraud. Dare we assume that we have extruded that poison from our system? Hardly a week passes that a bill for the creation of billions of fiat money, under one pretext or another, is not introduced into the Congress of the United States.\n\nIf there is one lesson which should have been burned in upon the public mind in the past decade, it is that when government interferes with private enterprise, even where that enterprise is directed to the development of a public utility, it can do incalculable harm and very little good. The people who develop the railroads and the natural resources of the country are only ourselves. Railroad ownership is, in a way, more representative than ever Congress can be. It includes every depositor in the savings banks, every holder of an insurance policy, and, indirectly, every holder of a United States bond, so long as the interest on that bond is dependent on taxation largely derived from railroad enterprise.\n\nLegislating Everybody Poor\n\nIt must be admitted that this chapter is less about the averages as a barometer than as a record. But our discussions would be incomplete if the most important lesson of that record were overlooked for the easily understood psychological reason that it is written in such large letters across the sky. Look at the course of the railroad averages on the twenty-five-year chart. More than sixteen years ago the twenty active railroad stocks made the highest point on record, at 138.36, on January 22, 1906. They never saw that figure again, but came within less than four points of it in August, 1909, at 134.46. The next high point was in October, 1912, at 124.35 — more than fourteen points below the record. On the next advance the net recession was still further, while the railroad average reached only 109.43 on January 31, 1914, the top of a half-hearted rally. Even the next recovery, in the first bull market of the war, only carried the railroad stocks to 112.28, on October 4, 1916. They did not share the bull market of 1919, as we know, for we have devoted an earlier chapter to the study of the reason.\n\nTo-day the price is fifty points below the record, and less than fourteen points above the low figure of July 25, 1898 — more than twenty-three years ago. Analyze this steady decline over a period of sixteen years, sufficient to include the simple cycle of the Harvard University Committee on Economic Research at least twice over — more than long enough to exceed the period between two of our greatest panics — those of 1857 and 1873 — covering a time 60 per cent longer than the Jevons ten-year cycle. See how the steadily declining line of values mocks and belittles the assumed medial line of growing national wealth postulated in some of the better-known business charts. Can the richest nation in the world afford to allow its politicians to run its greatest investment and its greatest industry into the ground as steadily and stupidly as this? Are we throwing away the thing our fathers built, or allowing politicians to squander it, from some idea that the ruin of the railroad stockholders will make other people richer and happier? We know, or ought to know, that we cannot legislate everybody rich. But here is one more example added to that of Russia, of how it is possible to legislate everybody poor."
+    }
+  ]
+}

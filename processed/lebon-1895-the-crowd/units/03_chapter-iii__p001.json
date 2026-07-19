@@ -1,0 +1,182 @@
+{
+  "book": "lebon-1895-the-crowd",
+  "chapter": "03_chapter-iii",
+  "passage": 1,
+  "units": [
+    {
+      "title": "Crowd Irrationality and Forced Judgments",
+      "concept": null,
+      "category": "psychology",
+      "tags": [
+        "crowd-psychology",
+        "irrationality",
+        "groupthink",
+        "consensus",
+        "neutral",
+        "sentiment"
+      ],
+      "synopsis": "Crowds cannot reason critically or discern truth from error; the opinions they hold are imposed on them rather than reached through independent discussion or reasoning.",
+      "signals": [
+        "widespread, unquestioned consensus forming rapidly without visible independent reasoning",
+        "absence of dissenting analysis amid a uniform market narrative",
+        "opinions spreading because individuals default to accepting a ready-made view rather than forming their own"
+      ],
+      "psychology": "Individuals who do not rise above the level of the crowd cannot form opinions of their own; most people accept judgments forced upon them rather than adopted after discussion, which is why certain views achieve rapid, near-universal acceptance.",
+      "keywords": {
+        "chart": [
+          "extreme one-sided positioning",
+          "crowded trade",
+          "unanimous analyst consensus"
+        ],
+        "news_sentiment": [
+          "market groupthink",
+          "uniform bullish sentiment",
+          "uniform bearish sentiment",
+          "narrative consensus"
+        ]
+      },
+      "content": "It would be superfluous to add that the powerlessness of crowds\nto reason aright prevents them displaying any trace of the\ncritical spirit, prevents them, that is, from being capable of\ndiscerning truth from error, or of forming a precise judgment on\nany matter. Judgments accepted by crowds are merely judgments\nforced upon them and never judgments adopted after discussion.\nIn regard to this matter the individuals who do not rise above\nthe level of a crowd are numerous. The ease with which certain\nopinions obtain general acceptance results more especially from\nthe impossibility experienced by the majority of men of forming\nan opinion peculiar to themselves and based on reasoning of their\nown."
+    },
+    {
+      "title": "The Imagination of Crowds: Image-Based, Improbability-Blind Thinking",
+      "concept": null,
+      "category": "behavioral-bias",
+      "tags": [
+        "crowd-psychology",
+        "imagination",
+        "improbability",
+        "narrative",
+        "marvellous",
+        "appearances",
+        "neutral"
+      ],
+      "synopsis": "Crowds think in vivid images rather than facts, are indifferent to the probability of what they imagine, and are most gripped by the marvellous and legendary side of events, with appearances mattering more to them than underlying reality.",
+      "signals": [
+        "market narratives built around dramatic or legendary stories rather than fundamentals",
+        "improbable scenarios gaining traction and moving sentiment despite low likelihood",
+        "price action driven by perception and story ('story stocks') rather than by underlying data"
+      ],
+      "psychology": "Crowds resemble a sleeper whose suspended reason lets intensely vivid images arise unchecked by reflection; being incapable of reasoning, they have no sense of improbability, so the most improbable, striking things impress them most, and the unreal (appearances, legend) carries more weight than the real.",
+      "keywords": {
+        "chart": [
+          "meme stock rally",
+          "narrative-driven breakout",
+          "speculative volume spike"
+        ],
+        "news_sentiment": [
+          "viral narrative",
+          "hype cycle",
+          "speculative mania",
+          "legendary/marvellous framing of an event"
+        ]
+      },
+      "content": "3. THE IMAGINATION OF CROWDS\n\nJust as is the case with respect to persons in whom the reasoning\npower is absent, the figurative imagination of crowds is very\npowerful, very active and very susceptible of being keenly\nimpressed. The images evoked in their mind by a personage, an\nevent, an accident, are almost as lifelike as the reality.\nCrowds are to some extent in the position of the sleeper whose\nreason, suspended for the time being, allows the arousing in his\nmind of images of extreme intensity which would quickly be\ndissipated could they be submitted to the action of reflection.\nCrowds, being incapable both of reflection and of reasoning, are\ndevoid of the notion of improbability; and it is to be noted that\nin a general way it is the most improbable things that are the\nmost striking.\n\nThis is why it happens that it is always the marvellous and\nlegendary side of events that more specially strike crowds. When\na civilisation is analysed it is seen that, in reality, it is the\nmarvellous and the legendary that are its true supports.\nAppearances have always played a much more important part than\nreality in history, where the unreal is always of greater moment\nthan the real.\n\nCrowds being only capable of thinking in images are only to be\nimpressed by images. It is only images that terrify or attract\nthem and become motives of action."
+    },
+    {
+      "title": "Power of Spectacle: Blurring the Real and Unreal",
+      "concept": null,
+      "category": "behavioral-bias",
+      "tags": [
+        "crowd-psychology",
+        "spectacle",
+        "contagion",
+        "fear",
+        "greed",
+        "suggestion",
+        "neutral"
+      ],
+      "synopsis": "Vivid theatrical representations produce the same emotion in an entire crowd at once, and when the suggestion behind an image is strong enough, the crowd stops distinguishing the unreal from the real and converts feeling into action.",
+      "signals": [
+        "synchronized emotional reaction across market participants, e.g. simultaneous panic selling or euphoric buying",
+        "price moves driven by a dramatized event (viral clip, sensational headline) rather than substantive data",
+        "collective overreaction to something later shown to be exaggerated or imaginary"
+      ],
+      "psychology": "An entire audience experiences the same emotion simultaneously; ordinarily conscious awareness of illusion prevents action, but sufficiently strong suggestion (as with habitual suggestions) can push a crowd to treat the unreal almost as though it were real, tipping sentiment into action.",
+      "keywords": {
+        "chart": [
+          "panic selling volume",
+          "euphoric buying spike",
+          "flash crash",
+          "short squeeze frenzy"
+        ],
+        "news_sentiment": [
+          "viral sensational headline",
+          "market panic",
+          "collective euphoria",
+          "social-media-driven frenzy"
+        ]
+      },
+      "content": "For this reason theatrical representations, in which the image is\nshown in its most clearly visible shape, always have an enormous\ninfluence on crowds. Bread and spectacular shows constituted for\nthe plebeians of ancient Rome the ideal of happiness, and they\nasked for nothing more. Throughout the successive ages this\nideal has scarcely varied. Nothing has a greater effect on the\nimagination of crowds of every category than theatrical\nrepresentations. The entire audience experiences at the same\ntime the same emotions, and if these emotions are not at once\ntransformed into acts, it is because the most unconscious\nspectator cannot ignore that he is the victim of illusions, and\nthat he has laughed or wept over imaginary adventures.\nSometimes, however, the sentiments suggested by the images are so\nstrong that they tend, like habitual suggestions, to transform\nthemselves into acts. The story has often been told of the\nmanager of a popular theatre who, in consequence of his only\nplaying sombre dramas, was obliged to have the actor who took the\npart of the traitor protected on his leaving the theatre, to\ndefend him against the violence of the spectators, indignant at\nthe crimes, imaginary though they were, which the traitor had\ncommitted. We have here, in my opinion, one of the most\nremarkable indications of the mental state of crowds, and\nespecially of the facility with which they are suggestioned. The\nunreal has almost as much influence on them as the real. They\nhave an evident tendency not to distinguish between the two."
+    },
+    {
+      "title": "Leaders Govern by Striking the Crowd's Imagination",
+      "concept": null,
+      "category": "psychology",
+      "tags": [
+        "crowd-psychology",
+        "leadership",
+        "narrative-control",
+        "persuasion",
+        "symbolism",
+        "neutral"
+      ],
+      "synopsis": "Those who hold power over crowds, from conquerors to statesmen, succeed by working on the popular imagination rather than by reasoning with it, as illustrated by Napoleon's calculated symbolic acts.",
+      "signals": [
+        "influential figures moving sentiment through symbolic statements or gestures rather than data (e.g., a leader's dramatic remark or act)",
+        "market-moving rhetoric that relies on symbolism and image rather than argument"
+      ],
+      "psychology": "The power of conquerors and states rests on the popular imagination; great statesmen and even the most absolute despots never govern in opposition to it, and instead make impressing it their constant preoccupation, as Napoleon did in adapting his religion to whichever population he needed to win over.",
+      "keywords": {
+        "chart": [
+          "influencer-driven price move",
+          "central bank rhetoric reaction",
+          "ceo statement spike"
+        ],
+        "news_sentiment": [
+          "market-moving rhetoric",
+          "symbolic policy statement",
+          "influential figure commentary",
+          "jawboning"
+        ]
+      },
+      "content": "The power of conquerors and the strength of States is based on\nthe popular imagination. It is more particularly by working upon\nthis imagination that crowds are led. All great historical\nfacts, the rise of Buddhism, of Christianity, of Islamism, the\nReformation, the French Revolution, and, in our own time, the\nthreatening invasion of Socialism are the direct or indirect\nconsequences of strong impressions produced on the imagination of\nthe crowd.\n\nMoreover, all the great statesmen of every age and every country,\nincluding the most absolute despots, have regarded the popular\nimagination as the basis of their power, and they have never\nattempted to govern in opposition to it \"It was by becoming a\nCatholic,\" said Napoleon to the Council of State, \"that I\nterminated the Vendeen war. By becoming a Mussulman that I\nobtained a footing in Egypt. By becoming an Ultramontane that I\nwon over the Italian priests, and had I to govern a nation of\nJews I would rebuild Solomon's temple.\" Never perhaps since\nAlexander and Caesar has any great man better understood how the\nimagination of the crowd should be impressed. His constant\npreoccupation was to strike it. He bore it in mind in his\nvictories, in his harangues, in his speeches, in all his acts.\nOn his deathbed it was still in his thoughts."
+    },
+    {
+      "title": "Vivid Single Events Overwhelm Statistical Reality",
+      "concept": "Vividness Bias (Availability Heuristic)",
+      "category": "behavioral-bias",
+      "tags": [
+        "crowd-psychology",
+        "availability-bias",
+        "vividness",
+        "statistics",
+        "risk-perception",
+        "news-driven",
+        "neutral"
+      ],
+      "synopsis": "A single dramatic, visible event impresses a crowd far more than statistics describing a much larger cumulative loss, because it is the vivid, condensed image of an event — not its true scale — that seizes the imagination; this is also why demonstration by image (Antony's speech over Caesar's corpse) succeeds where reasoned argument fails.",
+      "signals": [
+        "market overreacting to one dramatic headline while ignoring larger, slower-moving statistical trends",
+        "a single vivid incident (crash, disaster, scandal) moving prices disproportionately relative to its true statistical significance",
+        "underreaction to periodically released aggregate data (e.g., weekly/monthly statistics) compared to a one-time dramatic event",
+        "persuasion via a striking image or symbolic act succeeding where data-driven argument would not"
+      ],
+      "psychology": "Impressing a crowd is never achieved by working on the reasoning faculty via demonstration, but by presenting a startling, clear image stripped of accessory explanation; facts in themselves do not move the crowd, only the condensed, striking image that fills and besets the mind — which is why a single visible disaster outweighs a far larger toll spread across unseen, gradually reported statistics.",
+      "keywords": {
+        "chart": [
+          "news-driven price gap",
+          "single-event volatility spike",
+          "overreaction to headline",
+          "underreaction to gradual data release"
+        ],
+        "news_sentiment": [
+          "dramatic single event",
+          "market shock headline",
+          "overreaction vs aggregate statistics",
+          "disaster-driven selloff"
+        ]
+      },
+      "content": "How is the imagination of crowds to be impressed? We shall soon\nsee. Let us confine ourselves for the moment to saying that the\nfeat is never to be achieved by attempting to work upon the\nintelligence or reasoning faculty, that is to say, by way of\ndemonstration. It was not by means of cunning rhetoric that\nAntony succeeded in making the populace rise against the\nmurderers of Caesar; it was by reading his will to the multitude\nand pointing to his corpse.\n\nWhatever strikes the imagination of crowds presents itself under\nthe shape of a startling and very clear image, freed from all\naccessory explanation, or merely having as accompaniment a few\nmarvellous or mysterious facts: examples in point are a great\nvictory, a great miracle, a great crime, or a great hope. Things\nmust be laid before the crowd as a whole, and their genesis must\nnever be indicated. A hundred petty crimes or petty accidents\nwill not strike the imagination of crowds in the least, whereas a\nsingle great crime or a single great accident will profoundly\nimpress them, even though the results be infinitely less\ndisastrous than those of the hundred small accidents put\ntogether. The epidemic of influenza, which caused the death but\na few years ago of five thousand persons in Paris alone, made\nvery little impression on the popular imagination. The reason\nwas that this veritable hecatomb was not embodied in any visible\nimage, but was only learnt from statistical information furnished\nweekly. An accident which should have caused the death of only\nfive hundred instead of five thousand persons, but on the same\nday and in public, as the outcome of an accident appealing\nstrongly to the eye, by the fall, for instance, of the Eiffel\nTower, would have produced, on the contrary, an immense\nimpression on the imagination of the crowd. The probable loss of\na transatlantic steamer that was supposed, in the absence of\nnews, to have gone down in mid-ocean profoundly impressed the\nimagination of the crowd for a whole week. Yet official\nstatistics show that 850 sailing vessels and 203 steamers were\nlost in the year 1894 alone. The crowd, however, was never for a\nmoment concerned by these successive losses, much more important\nthough they were as far as regards the destruction of life and\nproperty, than the loss of the Atlantic liner in question could\npossibly have been.\n\nIt is not, then, the facts in themselves that strike the popular\nimagination, but the way in which they take place and are brought\nunder notice. It is necessary that by their condensation, if I\nmay thus express myself, they should produce a startling image\nwhich fills and besets the mind. To know the art of impressing\nthe imagination of crowds is to know at the same time the art of\ngoverning them."
+    }
+  ]
+}

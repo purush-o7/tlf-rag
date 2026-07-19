@@ -1,0 +1,146 @@
+{
+  "book": "lebon-1895-the-crowd",
+  "chapter": "09_chapter-i",
+  "passage": 0,
+  "units": [
+    {
+      "title": "Taxonomy of Crowds: Heterogeneous vs Homogeneous",
+      "concept": "Crowd Classification",
+      "category": "general",
+      "tags": [
+        "crowd-behavior",
+        "taxonomy",
+        "heterogeneous",
+        "homogeneous",
+        "framework",
+        "neutral",
+        "market-structure"
+      ],
+      "synopsis": "Sets out a two-axis framework for classifying crowds — by composition (mixed-race/background heterogeneous crowds vs. single-identity homogeneous crowds) and by organization (anonymous vs. accountable) — as scaffolding for analyzing collective behavior.",
+      "signals": [
+        "composition of participants: mixed backgrounds vs. shared identity",
+        "presence or absence of formal structure/accountability (anonymous crowd vs. jury/assembly)",
+        "nature of the bond: chief's will only, common race, shared belief, shared profession, or shared interest"
+      ],
+      "psychology": "Crowds are not monolithic — their collective psychology varies systematically depending on how members are bonded together (by force, race, belief, profession, or interest), which in turn predicts how organized or erratic the group's behavior will be.",
+      "keywords": {
+        "chart": [
+          "market participant composition",
+          "retail vs institutional flow split",
+          "breadth by segment"
+        ],
+        "news_sentiment": [
+          "crowd composition",
+          "market participant segmentation",
+          "investor base structure"
+        ]
+      },
+      "content": "We have sketched in this work the general characteristics common to psychological crowds. It remains to point out the particular characteristics which accompany those of a general order in the different categories of collectivities, when they are transformed into a crowd under the influences of the proper exciting causes. We will, first of all, set forth in a few words a classification of crowds.\n\nOur starting-point will be the simple multitude. Its most inferior form is met with when the multitude is composed of individuals belonging to different races. In this case its only common bond of union is the will, more or less respected of a chief. The barbarians of very diverse origin who during several centuries invaded the Roman Empire, may be cited as a specimen of multitudes of this kind.\n\nOn a higher level than these multitudes composed of different races are those which under certain influences have acquired common characteristics, and have ended by forming a single race. They present at times characteristics peculiar to crowds, but these characteristics are overruled to a greater or less extent by racial considerations.\n\nThese two kinds of multitudes may, under certain influences investigated in this work, be transformed into organised or psychological crowds. We shall break up these organised crowds into the following divisions:--\n\n1. Anonymous crowds (street\ncrowds, for example).\nA. Heterogeneous 2. Crowds not anonymous\ncrowds. (juries, parliamentary assemblies,\n&c.).\n1. Sects (political sects,\nreligious sects, &c.).\n2. Castes (the military caste,\nB. Homogeneous the priestly caste, the\ncrowds. working caste, &c.).\n3. Classes (the middle classes,\nthe peasant classes, &c.).\n\nWe will point out briefly the distinguishing characteristics of these different categories of crowds."
+    },
+    {
+      "title": "Racial/Cultural Identity as a Limiter of Crowd Irrationality",
+      "concept": "Cultural Identity Influence on Crowd Behavior",
+      "category": "behavioral-bias",
+      "tags": [
+        "crowd-behavior",
+        "culture",
+        "national-identity",
+        "group-psychology",
+        "bias",
+        "market-culture",
+        "neutral"
+      ],
+      "synopsis": "The strength of a group's shared underlying identity (\"race\") inversely limits how far it descends into the irrational, \"inferior\" traits of crowd behavior; distinct cultural groups show systematically different crowd tendencies, such as favoring centralized/state intervention versus private initiative, or equality versus liberty.",
+      "signals": [
+        "compare how different national or cultural investor bases react to the same catalyst",
+        "watch for calls for centralized/state intervention (bailouts, circuit breakers, regulatory rescue) vs. self-reliance/private-initiative narratives",
+        "note persistent, structural divergence in crowd reaction across markets with different underlying participant cultures"
+      ],
+      "psychology": "A strong, well-formed collective/cultural identity acts as an anchor against pure crowd irrationality; the weaker that identity, the more a group's behavior degenerates into unreflecting, \"barbarian\" crowd impulses.",
+      "keywords": {
+        "chart": [
+          "cross-market divergence",
+          "regional index correlation breakdown",
+          "market reaction by region"
+        ],
+        "news_sentiment": [
+          "national sentiment differences",
+          "calls for state intervention",
+          "market culture",
+          "regulatory rescue demand",
+          "private initiative sentiment"
+        ]
+      },
+      "content": "1. HETEROGENEOUS CROWDS\n\nIt is these collectivities whose characteristics have been studied in this volume. They are composed of individuals of any description, of any profession, and any degree of intelligence.\n\nWe are now aware that by the mere fact that men form part of a crowd engaged in action, their collective psychology differs essentially from their individual psychology, and their intelligence is affected by this differentiation. We have seen that intelligence is without influence in collectivities, they being solely under the sway of unconscious sentiments.\n\nA fundamental factor, that of race, allows of a tolerably thorough differentiation of the various heterogeneous crowds.\n\nWe have often referred already to the part played by race, and have shown it to be the most powerful of the factors capable of determining men's actions. Its action is also to be traced in the character of crowds. A crowd composed of individuals assembled at haphazard, but all of them Englishmen or Chinamen, will differ widely from another crowd also composed of individuals of any and every description, but of other races--Russians, Frenchmen, or Spaniards, for example.\n\nThe wide divergencies which their inherited mental constitution creates in men's modes of feeling and thinking at once come into prominence when, which rarely happens, circumstances gather together in the same crowd and in fairly equal proportions individuals of different nationality, and this occurs, however identical in appearance be the interests which provoked the gathering. The efforts made by the socialists to assemble in great congresses the representatives of the working-class populations of different countries, have always ended in the most pronounced discord. A Latin crowd, however revolutionary or however conservative it be supposed, will invariably appeal to the intervention of the State to realise its demands. It is always distinguished by a marked tendency towards centralisation and by a leaning, more or less pronounced, in favour of a dictatorship. An English or an American crowd, on the contrary, sets no store on the State, and only appeals to private initiative. A French crowd lays particular weight on equality and an English crowd on liberty. These differences of race explain how it is that there are almost as many different forms of socialism and democracy as there are nations.\n\nThe genius of the race, then, exerts a paramount influence upon the dispositions of a crowd. It is the powerful underlying force that limits its changes of humour. It should be considered as an essential law that THE INFERIOR CHARACTERISTICS OF CROWDS ARE THE LESS ACCENTUATED IN PROPORTION AS THE SPIRIT OF THE RACE IS STRONG. The crowd state and the domination of crowds is equivalent to the barbarian state, or to a return to it. It is by the acquisition of a solidly constituted collective spirit that the race frees itself to a greater and greater extent from the unreflecting power of crowds, and emerges from the barbarian state."
+    },
+    {
+      "title": "Anonymous Crowds vs. Accountable Bodies",
+      "concept": "Anonymity and Accountability in Crowd Behavior",
+      "category": "behavioral-bias",
+      "tags": [
+        "crowd-behavior",
+        "anonymity",
+        "accountability",
+        "responsibility",
+        "retail",
+        "institutional",
+        "neutral"
+      ],
+      "synopsis": "Anonymous crowds (e.g., street crowds) lack any sense of responsibility, while non-anonymous, accountable bodies (e.g., juries, assemblies) retain it — and this presence or absence of accountability gives the two very different tendencies in action.",
+      "signals": [
+        "dispersed, unidentifiable participation (anonymous social-trading forums, unnamed retail order flow) vs. identifiable, accountable bodies (fund committees, regulatory panels, named institutional desks)",
+        "look for more extreme/erratic moves driven by anonymous crowds vs. more measured, deliberated moves from accountable bodies"
+      ],
+      "psychology": "Removing individual accountability (anonymity) removes a check on behavior, freeing participants to act more impulsively; retained accountability tempers the crowd's tendency toward unreflecting action.",
+      "keywords": {
+        "chart": [
+          "retail order flow surge",
+          "anonymous social-trading volume spike",
+          "institutional committee-driven moves"
+        ],
+        "news_sentiment": [
+          "retail trader sentiment",
+          "anonymous forum chatter",
+          "institutional committee statements",
+          "accountability",
+          "responsibility in decision-making"
+        ]
+      },
+      "content": "The only important classification to be made of heterogeneous crowds, apart from that based on racial considerations, is to separate them into anonymous crowds, such as street crowds, and crowds not anonymous--deliberative assemblies and juries, for example. The sentiment of responsibility absent from crowds of the first description and developed in those of the second often gives a very different tendency to their respective acts."
+    },
+    {
+      "title": "Homogeneous Crowd Sub-types: Sects, Castes, and Classes",
+      "concept": "Homogeneous Crowd Sub-types (Sects, Castes, Classes)",
+      "category": "general",
+      "tags": [
+        "crowd-behavior",
+        "homogeneous",
+        "belief-driven",
+        "profession-driven",
+        "interest-driven",
+        "taxonomy",
+        "neutral"
+      ],
+      "synopsis": "Homogeneous crowds subdivide into sects (bound by shared belief across varied backgrounds), castes (the most organized, bound by shared profession and status), and classes (bound by shared interests, habits, and education rather than belief or profession).",
+      "signals": [
+        "shared belief/ideology across varied members (sect-like, e.g. a cult following of a particular trading philosophy or guru)",
+        "shared professional role and status (caste-like, e.g. market makers, exchange members, a specific trading desk profession)",
+        "shared economic interest, habits, and education without a common belief or profession (class-like, e.g. retail investors of a similar income bracket)"
+      ],
+      "psychology": "The nature of the bond holding a homogeneous group together — belief, profession, or shared interest/habit — determines how tightly organized and predictable its collective behavior will be, with caste representing the highest degree of organization.",
+      "keywords": {
+        "chart": [
+          "sector-specific trader positioning",
+          "professional trader/market-maker flow",
+          "retail cohort behavior by income bracket"
+        ],
+        "news_sentiment": [
+          "ideological investor group sentiment",
+          "professional trading community statements",
+          "class-based investor sentiment"
+        ]
+      },
+      "content": "2. HOMOGENEOUS CROWDS\n\nHomogeneous crowds include: 1. Sects; 2. Castes; 3. Classes.\n\nThe SECT represents the first step in the process of organisation of homogeneous crowds. A sect includes individuals differing greatly as to their education, their professions, and the class of society to which they belong, and with their common beliefs as the connecting link. Examples in point are religious and political sects.\n\nThe CASTE represents the highest degree of organisation of which the crowd is susceptible. While the sect includes individuals of very different professions, degrees of education and social surrounding, who are only linked together by the beliefs they hold in common, the caste is composed of individuals of the same profession, and in consequence similarly educated and of much the same social status. Examples in point are the military and priestly castes.\n\nThe CLASS is formed of individuals of diverse origin, linked together not by a community of beliefs, as are the members of a sect, or by common professional occupations, as are the members of a caste, but by certain interests and certain habits of life and education almost identical. The middle class and the agricultural class are examples.\n\nBeing only concerned in this work with heterogeneous crowds, and reserving the study of homogeneous crowds (sects, castes, and classes) for another volume, I shall not insist here on the characteristics of crowds of this latter kind. I shall conclude this study of heterogeneous crowds by the examination of a few typical and distinct categories of crowds."
+    }
+  ]
+}

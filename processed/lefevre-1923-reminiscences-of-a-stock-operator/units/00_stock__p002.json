@@ -1,0 +1,113 @@
+{
+  "book": "lefevre-1923-reminiscences-of-a-stock-operator",
+  "chapter": "00_stock",
+  "passage": 2,
+  "units": [
+    {
+      "title": "The Bucket-Shop Drive",
+      "concept": "Bucket-Shop Drive",
+      "category": "price-action",
+      "tags": [
+        "bearish-trap",
+        "stop-hunt",
+        "manipulation",
+        "sharp-spike",
+        "reversal",
+        "wipe-out",
+        "short-squeeze",
+        "stocks"
+      ],
+      "synopsis": "A sharp, unexplained price spike followed by an instant recovery to prior levels was a known tactic ('bucket-shop drive') for triggering stop-outs on shorts carried at bucket shops, which operated on thin margin.",
+      "signals": [
+        "unexplained sharp price spike with no corresponding news",
+        "instant reversion back to the prior price level right after the spike",
+        "positions held on thin margin (as at bucket shops) get wiped out on the spike alone"
+      ],
+      "psychology": "Operators exploit the thin margin cushions of short sellers, forcing capitulation through a brief engineered spike rather than any genuine change in trend.",
+      "keywords": {
+        "chart": [
+          "spike and reversal",
+          "false breakout wick",
+          "stop hunt spike",
+          "sharp spike then reversion"
+        ],
+        "news_sentiment": [
+          "bucket shop",
+          "stock manipulation",
+          "short squeeze"
+        ]
+      },
+      "content": "That was what the Cosmopolitan did to get me and Henry Williams and the other Sugar shorts. Their brokers in New York ran up the price to 108. Of course it fell right back, but Henry and a lot of others were wiped out. Whenever there was an unexplained sharp drop which was followed by instant recovery, the newspapers in those days used to call it a bucket-shop drive."
+    },
+    {
+      "title": "Coordinated Agents Plus Exchange Pump to Squeeze Bucket Shops",
+      "concept": "Coordinated Pump for Bucket-Shop Squeeze",
+      "category": "general",
+      "tags": [
+        "manipulation",
+        "pump",
+        "coordinated-buying",
+        "bucket-shops",
+        "greed",
+        "distribution",
+        "exchange-floor",
+        "stocks"
+      ],
+      "synopsis": "An operator planted dozens of agents as ordinary customers across bucket shops to buy a stock, then bid the price up a few points on the real exchange (aided by bull tips to allies and cooperating floor traders) so his agents could exit at a prearranged profit at the bucket shops' expense.",
+      "signals": [
+        "many unrelated 'customers' opening the same position at the same hour across multiple branches/locations",
+        "prearranged, fixed profit targets for exit rather than open-ended holding",
+        "bull tips circulated among insiders just before a floor push",
+        "coordinated bidding on the real exchange timed to the planted buying"
+      ],
+      "psychology": "Exploits the bucket shop's business model of betting against real exchange prices — by manufacturing the real move himself, the operator guarantees his planted bets pay off, effectively defrauding the house with its own game.",
+      "keywords": {
+        "chart": [
+          "coordinated volume spike",
+          "multi-point engineered rally",
+          "insider bid-up on floor"
+        ],
+        "news_sentiment": [
+          "stock pool operation",
+          "market manipulation scheme",
+          "bucket shop fraud"
+        ]
+      },
+      "content": "And the funniest thing was that not later than ten days after the Cosmopolitan people tried to double-cross me a New York operator did them out of over seventy thousand dollars. This man, who was quite a market factor in his day and a member of the New York Stock Exchange, made a great name for himself as a bear during the Bryan panic of '96. He was forever running up against Stock Exchange rules that kept him from carrying out some of his plans at the expense of his fellow members. One day he figured that there would be no complaints from either the Exchange or the police authorities if he took from the bucket shops of the land some of their ill-gotten gains. In the instance I speak of he sent thirty-five men to act as customers. They went to the main office and to the bigger branches. On a certain day at a fixed hour the agents all bought as much of a certain stock as the managers would let them. They had instructions to sneak out at a certain profit. Of course what he did was to distribute bull tips on that stock among his cronies and then he went in to the floor of the Stock Exchange and bid up the price, helped by the room traders, who thought he was a good sport. Being careful to pick out the right stock for that work, there was no trouble in putting up the price three or four points. His agents at the bucket shops cashed in as prearranged.\n\nA fellow told me the originator cleaned up seventy thousand dollars net, and his agents made their expenses and their pay besides. He played that game several times all over the country, punishing the bigger bucket shops of New York, Boston, Philadelphia, Chicago, Cincinnati and St. Louis."
+    },
+    {
+      "title": "Picking a Semi-Active Stock as the Ideal Manipulation Vehicle",
+      "concept": "Selecting a Semi-Active Stock for Manipulation",
+      "category": "price-action",
+      "tags": [
+        "liquidity",
+        "manipulation",
+        "semi-active",
+        "price-impact",
+        "stocks",
+        "tape-reading",
+        "neutral"
+      ],
+      "synopsis": "A moderately traded ('semiactive') stock is easiest to push a few points in either direction, making it the preferred vehicle for engineered price swings over both highly liquid and illiquid names.",
+      "signals": [
+        "stock trades with moderate ('semiactive') rather than very heavy or very light volume",
+        "a few points of movement can be produced without unusual buying/selling pressure",
+        "same name can be pushed up and later reversed short using the same mechanics"
+      ],
+      "psychology": "Semi-active, moderate-float names give an operator outsized price impact per dollar committed, unlike deeply liquid stocks that absorb pressure without moving much.",
+      "keywords": {
+        "chart": [
+          "moderate volume mover",
+          "few-point swing on light volume",
+          "semi-active liquidity profile"
+        ],
+        "news_sentiment": [
+          "thinly traded stock",
+          "semi-active stock manipulation",
+          "Western Union 1896"
+        ]
+      },
+      "content": "One of his favorite stocks was Western Union, because it was so easy to move a semiactive stock like that a few points up or down. His agents bought it at a certain figure, sold at two points profit, went short and took three points more. By the way, I read the other day that that man died, poor and obscure. If he had died in 1896 he would have got at least a column on the first page of every New York paper. As it was he got two lines on the fifth."
+    }
+  ]
+}

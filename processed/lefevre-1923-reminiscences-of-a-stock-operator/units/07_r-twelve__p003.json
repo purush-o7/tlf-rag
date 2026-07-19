@@ -1,0 +1,135 @@
+{
+  "book": "lefevre-1923-reminiscences-of-a-stock-operator",
+  "chapter": "07_r-twelve",
+  "passage": 3,
+  "units": [
+    {
+      "title": "Stillman's Silent Listening Technique",
+      "concept": "Strategic Silence in Negotiation",
+      "category": "psychology",
+      "tags": [
+        "neutral",
+        "negotiation",
+        "listening",
+        "information-gathering",
+        "patience",
+        "discipline"
+      ],
+      "synopsis": "Livingston describes how staying silent and letting the other party talk fully — a practice attributed to banker James Stillman — both reveals more information and can pressure the other side into offering better terms than intended.",
+      "signals": [
+        "Counterparty or tipster is doing most of the talking while you withhold reaction",
+        "Maintaining an impassive face after the other person finishes speaking",
+        "Waiting for the complete proposition before committing to yes or no"
+      ],
+      "psychology": "Silence removes the urge to fill conversational gaps; the other party, uncomfortable with an unfinished-feeling exchange, often volunteers more concessions or information than planned.",
+      "keywords": {
+        "chart": [],
+        "news_sentiment": [
+          "insider negotiation tactics",
+          "information asymmetry",
+          "deal terms disclosure"
+        ]
+      },
+      "content": "I said nothing. I had nothing to say and, besides, I always\nlet the other man have his say in full before I do any\ntalking. Somebody told me that the late James Stillman,\npresident of the National City Bank—who, by the way, was\nan intimate friend of Williamson's—made it his practice to\nlisten in silence, with an impassive face, to anybody who\nbrought a proposition to him. After the man got through\nMr. Stillman continued to look at him, as though the man\nhad not finished. So the man, feeling urged to say\nsomething more, did so. Simply by looking and listening\nStillman often made the man offer terms much more\nadvantageous to the bank than he had meant to offer\nwhen he began to speak.\n\nI don't keep silent just to induce people to offer a better\nbargain, but because I like to know all the facts of the\ncase. By letting a man have his say in full you are able to\ndecide at once. It is a great time-saver. It averts debates\nand prolonged discussions that get nowhere. Nearly\nevery business proposition that is brought to me can be\nsettled, as far as my participation in it is concerned, by\nmy saying yes or no. But I cannot say yes or no right off\nunless I have the complete proposition before me."
+    },
+    {
+      "title": "Using a Known Plunger's Reputation as Cover",
+      "concept": "Reputation as Cover for Insider Trading",
+      "category": "general",
+      "tags": [
+        "neutral",
+        "distribution",
+        "insider-activity",
+        "manipulation",
+        "reputation",
+        "large-orders",
+        "equities"
+      ],
+      "synopsis": "A brokerage bankrolls Livingston's trading not for profit-sharing but to use his famous reputation as a 'plunger' to mask the large buying/selling of the firm's real insider clients, so the Street cannot attribute the order flow to them.",
+      "signals": [
+        "A well-known large trader suddenly trading heavily through one specific broker/office",
+        "Large blocks of stock moving on the tape attributed to a famous trader's reputation rather than confirmed source",
+        "Street gossip blaming a single known operator for broad market declines or advances without direct evidence"
+      ],
+      "psychology": "The crowd (the Street) attaches significance and blame/credit to a famous trader's presumed activity, which insiders can exploit to disguise their own footprints in the tape.",
+      "keywords": {
+        "chart": [
+          "unusual large block volume",
+          "single-broker order flow concentration",
+          "abnormal volume without news"
+        ],
+        "news_sentiment": [
+          "insider trading disguise",
+          "rumor-driven blame for decline",
+          "broker order flow speculation",
+          "market manipulation via reputation"
+        ]
+      },
+      "content": "Dan Williamson did the talking and I did the listening. He\ntold me he had heard a great deal about my operations in\nthe stock market and how he regretted that I had gone\noutside of my bailiwick and come a cropper in cotton.\n\nStill it was to my bad luck that he owed the pleasure of\nthat interview with me. He thought my forte was the\nstock market, that I was born for it and that I should not\nstray from it.\n\n\"And that is the reason, Mr. Livingston,\" he concluded\npleasantly, \"why we wish to do business with you.\"\n\n\"Do business how?\" I asked him.\n\n\"Be your brokers,\" he said. \"My firm would like to do your\nstock business.\"\n\n\"I'd like to give it to you,\" I said, \"but I can't.\"\n\n\"Why not?\" he asked.\n\n\"I haven't any money,\" I answered.\n\n\"That part is all right,\" he said with a friendly smile. \"I'll\nfurnish it.\" He took out a pocket checkbook, wrote out a\ncheck for twenty-five thousand dollars to my order, and\ngave it to me.\n\n\"What's this for?\" I asked.\n\n\"For you to deposit in your own bank. You will draw your\nown checks. I want you to do your trading in our office. I\ndon't care whether you win or lose. If that money goes I\nwill give you another personal check. So you don't have\nto be so very careful with this one. See?\"\n\nI knew that the firm was too rich and prosperous to need\nanybody's business, much less to give a fellow the money\nto put up as margin. And then he was so nice about it!\nInstead of giving me a credit with the house he gave me\nthe actual cash, so that he alone knew where it came\nfrom, the only string being that if I traded I should do so\nthrough his firm. And then the promise that there would\nbe more if that went! Still, there must be a reason.\n\n\"What's the idea?\" I asked him.\n\n\"The idea is simply that we want to have a customer in\nthis office who is known as a big active trader. Everybody\nknows that you swing a big line on the short side, which\nis what I particularly like about you. You are known as a\nplunger.\"\n\n\"I still don't get it,\" I said.\n\n\"I'll be frank with you, Mr. Livingston. We have two or\nthree very wealthy customers who buy and sell stocks in\na big way. I don't want the Street to suspect them of\nselling long stock every time we sell ten or twenty\nthousand shares of any stock. If the Street knows that\nyou are trading in our office it will not know whether it is\nyour short selling or the other customers' long stock that\nis coming on the market.\"\n\nI understood at once. He wanted to cover up his brother-\nin-law's operations with my reputation as a plunger! It so\nhappened that I had made my biggest killing on the bear\nside a year and a half before, and, of course, the Street\ngossips and the stupid rumor-mongers had acquired the\nhabit of blaming me for every decline in prices. To this\nday when the market is very weak they say I am raiding it."
+    },
+    {
+      "title": "Failing to Settle the Debt While Winning",
+      "concept": "Delaying Debt Settlement / Obligation Trap",
+      "category": "behavioral-bias",
+      "tags": [
+        "neutral",
+        "risk",
+        "obligation",
+        "profit-taking",
+        "gratitude",
+        "equities"
+      ],
+      "synopsis": "After quickly turning the borrowed $25,000 into a large profit, Livingston tries to repay it but is waved off by Williamson; not insisting on repayment leaves him feeling unable to withdraw his own profits and creates a lasting moral debt.",
+      "signals": [
+        "Being persuaded to leave winnings/collateral 'in the account' rather than settling a loan or obligation immediately",
+        "A lender or benefactor deflecting repayment with reassurance ('don't worry about it yet')",
+        "Feeling unable to act independently because an obligation has not been formally closed out"
+      ],
+      "psychology": "Gratitude and a reluctance to seem ungracious make it hard to close out a favor with money alone; unresolved non-monetary obligations quietly constrain future decision-making far more than an outstanding cash debt would.",
+      "keywords": {
+        "chart": [],
+        "news_sentiment": [
+          "conflict of interest disclosure",
+          "informal financing arrangements",
+          "broker client obligations"
+        ]
+      },
+      "content": "I didn't have to reflect. I saw at a glance that Dan\nWilliamson was offering me a chance to come back and\ncome back quickly. I took the check, banked it, opened\nan account with his firm and began trading. It was a good\nactive market, broad enough for a man not to have to\nstick to one or two specialties. I had begun to fear, as I\ntold you, that I had lost the knack of hitting it right. But it\nseems I hadn't. In three weeks' time I had made a profit of\none hundred and twelve thousand dollars out of the\ntwenty-five thousand that Dan Williamson lent me.\n\nI went to him and said, \"I've come to pay you back that\ntwenty-five thousand dollars.\"\n\n\"No, no!\" he said and waved me away exactly as if I had\noffered him a castor-oil cocktail. \"No, no, my boy. Wait\nuntil your account amounts to something. Don't think\nabout it yet. You've only got chicken feed there.\"\n\nThere is where I made the mistake that I have regretted\nmore than any other I ever made in my Wall Street career.\nIt was responsible for long and dreary years of suffering. I\nshould have insisted on his taking the money. I was on my\nway to a bigger fortune than I had lost and walking pretty\nfast. For three weeks my average profit was 150 per cent\nper week. From then on my trading would be on a\nsteadily increasing scale. But instead of freeing myself\nfrom all obligation I let him have his way and did not\ncompel him to accept the twenty-five thousand dollars.\n\nOf course, since he didn't draw out the twenty-five\nthousand dollars he had advanced me I felt I could not\nvery well draw out my profit. I was very grateful to him,\nbut I am so constituted that I don't like to owe money or\nfavors. I can pay the money back with money, but the\nfavors and kindnesses I must pay back in kind—and you\nare apt to find these moral obligations mighty high priced\nat times. Moreover there is no statute of limitations."
+    },
+    {
+      "title": "Subordinating Judgment to Tips Out of Gratitude",
+      "concept": "Trading on Tips / Subordination of Judgment",
+      "category": "behavioral-bias",
+      "tags": [
+        "bearish",
+        "tips",
+        "gratitude",
+        "obligation",
+        "short-selling",
+        "conviction",
+        "equities"
+      ],
+      "synopsis": "Despite the tape and his own bearish read telling him to stay short Chesapeake & Atlantic, Livingston lets Williamson (motivated by gratitude and the tipster's insider connections) override his covered short and later force him out of the market entirely, resulting in mounting losses he never fully understood.",
+      "signals": [
+        "Overriding your own read of the tape/market because a benefactor or insider gives contrary 'inside' advice",
+        "Being told to 'lay off the market' and let someone else trade on your behalf",
+        "Accumulating losses on positions you did not personally choose or fully understand",
+        "A pattern of being bailed out through undisclosed, unverifiable trades ('numbered accounts')"
+      ],
+      "psychology": "Gratitude and a sense of personal debt to a generous benefactor override independent market judgment; the trader feels obligated to defer even when his own analysis says otherwise, illustrating how emotional obligation is more binding — and more costly — than financial debt.",
+      "keywords": {
+        "chart": [
+          "short covered against trend",
+          "forced position exit unrelated to price action"
+        ],
+        "news_sentiment": [
+          "insider tip trading",
+          "broker-client conflict of interest",
+          "railroad stock manipulation 1900s",
+          "acting on tips versus own analysis"
+        ]
+      },
+      "content": "I left the money undisturbed and resumed my trading. I\nwas getting on very nicely. I was recovering my poise and\nI was sure it would not be very long before I should get\nback into my 1907 stride. Once I did that, all I'd ask for\nwould be for the market to hold out a little while and I'd\nmore than make up my losses. But making or not making\nthe money was not bothering me much. What made me\nhappy was that I was losing the habit of being wrong, of\nnot being myself. It had played havoc with me for months\nbut I had learned my lesson. Just about that time I turned\nbear and I began to sell short several railroad stocks.\nAmong them was Chesapeake & Atlantic. I think I put out\na short line in it; about eight thousand shares.\n\nOne morning when I got downtown Dan Williamson\ncalled me into his private office before the market\nopened and said to me: \"Larry, don't do anything in\nChesapeake & Atlantic just now. That was a bad play of\nyours, selling eight thousand short. I covered it for you\nthis morning in London and went long.\"\n\nI was sure Chesapeake & Atlantic was going down. The\ntape told it to me quite plainly; and besides I was bearish\non the whole market, not violently or insanely bearish,\nbut enough to feel comfortable with a moderate short\nline out. I said to Williamson, \"What did you do that for? I\nam bearish on the whole market and they are all going\nlower.\"\n\nBut he just shook his head and said, \"I did it because I\nhappen to know something about Chesapeake & Atlantic\nthat you couldn't know. My advice to you is not to sell\nthat stock short until I tell you it is safe to do so.\"\n\nWhat could I do? That wasn't an asinine tip. It was advice\nthat came from the brother-in-law of the chairman of the\nboard of directors. Dan was not only Alvin Marquand's\nclosest friend but he had been kind and generous to me.\nHe had shown his faith in me and confidence in my word.\nI couldn't do less than to thank him. And so my feelings\nagain won over my judgment and I gave in. To\nsubordinate my judgment to his desires was the undoing\nof me. Gratitude is something a decent man can't help\nfeeling, but it is for a fellow to keep it from completely\ntying him up. The first thing I knew I not only had lost all\nmy profit but I owed the firm one hundred and fifty\nthousand dollars besides. I felt pretty badly about it, but\nDan told me not to worry.\n\n\"I'll get you out of this hole,\" he promised. \"I know I will.\nBut I can only do it if you let me. You will have to stop\ndoing business on your own hook. I can't be working for\nyou and then have you completely undo all my work in\nyour behalf. Just lay off the market and give me a chance\nto make some money for you. Won't you, Larry?\"\n\nAgain I ask you: What could I do? I thought of his\nkindliness and I could not do anything that might be\nconstrued as lacking in appreciation. I had grown to like\nhim. He was very pleasant and friendly. I remember that\nall I got from him was encouragement. He kept on\nassuring me that everything would come out O.K. One\nday, perhaps six months later, he came to me with a\npleased smile and gave me some credit slips.\n\n\"I told you I would pull you out of that hole,\" he said, \"and\nI have.\" And then I discovered that not only had he wiped\nout the debt entirely but I had a small credit balance\nbesides.\n\nI think I could have run that up without much trouble, for\nthe market was right, but he said to me, \"I have bought\nyou ten thousand shares of Southern Atlantic.\" That was\nanother road controlled by his brother-in-law, Alvin\nMarquand, who also ruled the market destinies of the\nstock.\n\nWhen a man does for you what Dan Williamson did for me\nyou can't say anything but \"Thank you\"—no matter what\nyour market views may be. You may be sure you're right,\nbut as Pat Hearne used to say: \"You can't tell till you bet!\"\nand Dan Williamson had bet for me—with his money.\n\nWell, Southern Atlantic went down and stayed down and I\nlost, I forget how much, on my ten thousand shares\nbefore Dan sold me out. I owed him more than ever. But\nyou never saw a nicer or less importunate creditor in your\nlife. Never a whimper from him. Instead, encouraging\nwords and admonitions not to worry about it. In the end\nthe loss was made up for me in the same generous but\nmysterious way.\n\nHe gave no details whatever. They were all numbered\naccounts. Dan Williamson would just say to me, \"We\nmade up your Southern Atlantic loss with profits on this\nother deal,\" and he'd tell me how he had sold seventy-five\nhundred shares of some other stock and made a nice\nthing out of it. I can truthfully say that I never knew a\nblessed thing about those trades of mine until I was told\nthat the indebtedness was wiped out."
+    }
+  ]
+}

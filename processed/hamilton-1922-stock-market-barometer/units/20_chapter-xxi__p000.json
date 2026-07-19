@@ -1,0 +1,126 @@
+{
+  "book": "hamilton-1922-stock-market-barometer",
+  "chapter": "20_chapter-xxi",
+  "passage": 0,
+  "units": [
+    {
+      "title": "The 'Line' — Accumulation and Distribution in a Trading Range",
+      "concept": "Line (Accumulation/Distribution)",
+      "category": "price-action",
+      "tags": [
+        "neutral",
+        "accumulation",
+        "distribution",
+        "breakout",
+        "range",
+        "daily-average",
+        "bullish",
+        "bearish"
+      ],
+      "synopsis": "A prolonged sideways 'line' in the daily average (trading confined to a narrow range of a few points over many days) signals either accumulation or distribution; the direction of the eventual breakout above or below that line forecasts the market's next major move.",
+      "signals": [
+        "Many days of trading confined to a range of roughly three points or so",
+        "A move above the line, implying the floating supply of stock has been exhausted and higher prices are needed to draw out new selling",
+        "A move below the line, implying a saturation point has been reached and a marked recession will follow until stocks again attract buyers"
+      ],
+      "psychology": "A line represents a standoff between supply and demand; when one side is exhausted (sellers dried up, or buyers saturated), the balance breaks and price moves decisively in the direction that reveals which side gave way.",
+      "keywords": {
+        "chart": [
+          "tight trading range",
+          "sideways consolidation",
+          "line formation",
+          "breakout above range",
+          "breakdown below range",
+          "narrow range days"
+        ],
+        "news_sentiment": [
+          "accumulation phase",
+          "distribution phase",
+          "stock in a line",
+          "range-bound market",
+          "supply exhausted"
+        ]
+      },
+      "content": "All students of the averages will remember the broad rule that a \"line\" in the daily average indicates distribu-tion or accumulation; and that after either saturation or scarcity has come about the movement of the aver-ages above or below the line gives an important in-dication of the future movement of the market. Ob-viously, their advance above a \"line\" representing many days' trading and all within a range of three points or so indicates that the floating supply of stocks has been exhausted and that it is necessary to bid up in order to tempt a new' volume of selling. Con-versely, a movement below that line indicates the familiar saturation point, where the clouds resolve themselves into rain. There follows a marked reces-sion in the market, tcr a point where stocks once more become attractive to buyers."
+    },
+    {
+      "title": "Secondary Reactions and Ambiguous Primary/Secondary Classification",
+      "concept": "Secondary Reaction",
+      "category": "trend-framework",
+      "tags": [
+        "neutral",
+        "pullback",
+        "primary-trend",
+        "secondary-reaction",
+        "continuation",
+        "bull-market",
+        "bear-market",
+        "dow-theory"
+      ],
+      "synopsis": "Within an ongoing primary bull movement, temporary secondary reactions (counter-trend pullbacks) occur and are notoriously hard to predict in advance or in size; a short, sharp decline can even be mistaken for a new primary bear movement when it may really just be an extended secondary reaction in a still-dominant bull trend.",
+      "signals": [
+        "A multi-point decline (e.g., several points in the industrials and railroads) from recent highs after an extended advance",
+        "Commentary or studies flagging a 'typical secondary reaction' followed by resumption of the prior major trend",
+        "A short-lived downturn that is slow to be conceded as a genuine primary reversal because the preceding primary move had itself been slow and gradual",
+        "Retracement that recovers most, but not quite all, of its lost ground before the primary trend resumes"
+      ],
+      "psychology": "Predicting the timing and depth of secondary reactions is inherently uncertain ('a chancy sort of business'); observers are tempted to over-interpret short counter-moves as trend reversals, when they may only be a pause within the larger, dominant primary trend.",
+      "keywords": {
+        "chart": [
+          "secondary reaction",
+          "pullback in bull trend",
+          "counter-trend decline",
+          "retracement",
+          "short bear move",
+          "resumption of major trend"
+        ],
+        "news_sentiment": [
+          "market correction",
+          "temporary reaction",
+          "bull market pause",
+          "false bear signal",
+          "trend resumption"
+        ]
+      },
+      "content": "It has been said elsewhere in these pages that the prediction of secondary reactions is a chancy sort of business and is not here encouraged although in Sep-tember The Wall Street Journal and Barron's rather looked for a reaction, recognizing it on September 19. This may be called merely a good guess, by the scoffer, especially ii he was wrong on the market, but at any rate on September 30 the industrials had reacted nearly six points from the high of the bull movement and the railroads more than four points. On October 18 the \"Study in the Price Movement*' said: ^'The stock market today, after a typical secondary reaction, is pointing clearly to the resumption of the major upward move-ment which developed in August, 1921/' It would be wearisome to recall all such predictions. I prefer to call them inferences. The bullish infer-ence was again drawn on November 3. As late as Jan. 16, 1923, the \"extended but by no means unpre-cedented secondary reaction'* was discussed, but the primary upward movement was shown still to dominate. For purposes of convenience the short major bear swing may be said to have set in after the top of the industrials was reached in March, 1923. On April 4 the \"Study in the Price Movement\" called attention to a bearish indication from the line of distribution. Taken all through, the bear market did not last long, and it is noteworthy that while the studies in \"the Price Movement\" were bearish they were slow to con-cede the primary reaction, evidently influenced by the fact that the previous bull movement had been de-cidedly slow. The decline continued to look rather like a secondary reaction in a bull market. The total re-cession worked out to 20 points in the industrials^ cul-minating Oct. 27, 1923, as far as the industrials were concerned, while at that date the railroads were down rather more than 17 points, although the actual low had been early in the previous August. Rather for convenience of record this conspicuously short bear movement has been taken as primary, but a plausible case might be put up for dating the present bull market from the turn in 1921, when The Stock Market Barometer was appearing serially and was even charged with being indelicately bullish."
+    },
+    {
+      "title": "Tax-Driven Selling as a Distortion of the Barometer",
+      "concept": "Non-Market Selling Pressure Distorting the Averages",
+      "category": "psychology",
+      "tags": [
+        "bearish",
+        "distribution",
+        "inside-selling",
+        "distortion",
+        "false-signal",
+        "tax-policy",
+        "large-holders"
+      ],
+      "synopsis": "Heavy surtax rates drove wealthy holders of dividend-paying common stocks to sell steadily on any strength, creating persistent selling pressure in the averages that reflected tax policy rather than genuine anticipation of a business downturn — temporarily undermining the barometer's normal predictive link between stock prices and future business conditions.",
+      "signals": [
+        "Steady selling by large holders of dividend-paying common stocks on any development of comparative strength",
+        "Selling concentrated in stocks with high income/surtax exposure for wealthy owners, rather than broad-based liquidation",
+        "A gap between what the averages seem to forecast and actual subsequent business conditions, traceable to a known external cause (e.g., tax law) rather than normal supply/demand economics"
+      ],
+      "psychology": "This is well-informed, deliberate 'inside' selling by rational individual holders responding to after-tax economics of holding a stock (surtax eroding yield and pushing up tax on all other income), not the crowd behavior of anticipating a business slowdown — so it corrupts the barometer's normal signal without the interpretive meaning that pressure on stocks usually carries.",
+      "keywords": {
+        "chart": [
+          "persistent selling pressure without news catalyst",
+          "large holder distribution",
+          "resistance on strength",
+          "divergence between price action and fundamentals"
+        ],
+        "news_sentiment": [
+          "surtax",
+          "income tax on dividends",
+          "large holders selling",
+          "inside selling",
+          "tax policy impact on stocks",
+          "barometer distortion"
+        ]
+      },
+      "content": "\"There is a reason why the barometer in the past few months has been deflected by an influence not felt before in a major bull market. This influence undoubtedly is the cumulative effect of the income surtax. \"Brokers can tell how steadily the dividend-paying ommion stocks, representing thirty out of the forty taken in the two averages, have been sold by large holders on any development of comparative strength. It is correct to call this a new factor, although it has been germinating since the bull market started in the autumn of 1921. The whole theory of the stock market barometer is based upon the assumption that pressure on stocks can only forecast coming liquidation of general business. But here, for the first time in the history of the averages, is a pressure of stock for sale which bears no reference to coming events. ''It is as though a hot coal or a lump of ice had been applied to the bulb of a thermometer. If it is too much to hope that Congress may see a return to sanity in taxation, this is a con-dition which will nevertheless cure itself, but only over a period of time beyond present calculation. That stage will be reached when every one of the twenty active railroad common stocks and the twenty industrials is as widely held as the stock of the Pennsylvania Railroad, where the average holding is round about fifty shares per stockholder. \"A rich man cannot afiFord to hold a common stock returning him six per cent, on its cost. Not only is he liable to see more than half of the return deducted by the taxgatherer; such a holding pulls up the tax he must pay on' all his other income. He, therefore, has been a steady seller for many months past, and this is 'inside' selling with a vengeance. It is well informed selling, in a way, but obviousy it need not predict the general course of business. Congress, in imposing impossible taxes, has not merely laid a handicap on the country's business. It has falsified the very barometer of business.\""
+    }
+  ]
+}

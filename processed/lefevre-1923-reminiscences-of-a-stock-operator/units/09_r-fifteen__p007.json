@@ -1,0 +1,170 @@
+{
+  "book": "lefevre-1923-reminiscences-of-a-stock-operator",
+  "chapter": "09_r-fifteen",
+  "passage": 7,
+  "units": [
+    {
+      "title": "Standing Pat Against a Bear Squeeze and Bull Rumors",
+      "concept": "Short Squeeze / Standing Pat",
+      "category": "psychology",
+      "tags": [
+        "bearish",
+        "short-selling",
+        "conviction",
+        "squeeze",
+        "rumors",
+        "fear",
+        "patience"
+      ],
+      "synopsis": "Livermore refuses to cover his short position despite a manipulated squeeze rally and a flood of bull rumors, because his original bearish reasons for shorting remained valid; true trading courage comes from faith in one's own judgment, not stubbornness.",
+      "signals": [
+        "Price rallying sharply on a reduced floating supply after heavy prior short selling",
+        "Coordinated bull rumors about earnings/dividends timed to coincide with a squeeze attempt",
+        "Judging the character of the advance or decline, not just the price move, to test whether a position is still correct"
+      ],
+      "psychology": "Insiders exploit fear of a short squeeze via engineered rallies and rumor campaigns; the disciplined trader distinguishes noise from genuine change and relies on self-belief rather than being frightened out of a sound position.",
+      "keywords": {
+        "chart": [
+          "short squeeze",
+          "bear raid",
+          "counter-trend rally",
+          "low float squeeze"
+        ],
+        "news_sentiment": [
+          "short interest squeeze rumors",
+          "bull rumor campaign",
+          "earnings surprise rumor",
+          "dividend increase rumor"
+        ]
+      },
+      "content": "The public's purchases reduced the floating supply and\nthe insiders, knowing that a lot of room traders were\nshort, thought the time propitious for a squeezing. The\nprice was duly run up to 150. I daresay there was plenty\nof covering but I stayed pat. Why shouldn't I? The insiders\nmight know that a short line of 30,000 shares had not\nbeen taken in but why should that frighten me? The\nreasons that had impelled me to begin selling at 153 and\nkeep at it on the way down to 133, not only still existed\nbut were stronger than ever. The insiders might desire to\nforce me to cover but they adduced no convincing\narguments. Fundamental conditions were fighting for me.\nIt was not difficult to be both fearless and patient. A\nspeculator must have faith in himself and in his\njudgment. The late Dickson G. Watts, ex-President of the\nNew York Cotton Exchange and famous author of\n\"Speculation as a Fine Art,\" says that courage in a\nspeculator is merely confidence to act on the decision of\nhis mind. With me, I cannot fear to be wrong because I\nnever think I am wrong until I am proven wrong. In fact, I\nam uncomfortable unless I am capitalising my\nexperience. The course of the market at a given time\ndoes not necessarily prove me wrong. It is the character\nof the advance—or of the decline—that determines for\nme the correctness or the fallacy of my market position. I\ncan only rise by knowledge. If I fall it must be by my own\nblunders.\n\nThere was nothing in the character of the rally from 133\nto 150 to frighten me into covering and presently the\nstock, as was to be expected, started down again. It\nbroke 140 before the inside clique began to give it\nsupport. Their buying was coincident with a flood of bull\nrumors about the stock. The company, we heard, was\nmaking perfectly fabulous profits, and the earnings\njustified an increase in the regular dividend rate. Also, the\nshort interest was said to be perfectly huge and the\nsqueeze of the century was about to be inflicted on the\nbear party in general and in particular on a certain\noperator who was more than over-extended. I couldn't\nbegin to tell you all I heard as they ran the price up ten\npoints.\n\nThe manipulation did not seem particularly dangerous to\nme but when the price touched 149 I decided that it was\nnot wise to let the Street accept as true all the bull\nstatements that were floating around. Of course, there\nwas nothing that I or any other rank outsider could say\nthat would carry conviction either to the frightened\nshorts or to those credulous customers of commission\nhouses that trade on hearsay tips. The most effective\nretort courteous is that which the tape alone can print.\nPeople will believe that when they will not believe an\naffidavit from any living man, much less one from a chap\nwho is short 30,000 shares. So I used the same tactics\nthat I did at the time of the Stratton corner in corn, when\nI sold oats to make the traders bearish on corn.\nExperience and memory again."
+    },
+    {
+      "title": "Proxy-Stock Technique to Counter a Manipulated Rally",
+      "concept": "Correlated-Stock Signaling (Tropical Trading / Equatorial Commercial)",
+      "category": "general",
+      "tags": [
+        "bearish",
+        "manipulation",
+        "correlated-stocks",
+        "proxy-hedge",
+        "distribution",
+        "short-selling"
+      ],
+      "synopsis": "Rather than selling directly into a manipulated rally in his core short (Tropical Trading), Livermore sold a related holding company's stock (Equatorial Commercial) to break it visibly, letting the tape convince the market that the rally was manufactured cover for insider liquidation.",
+      "signals": [
+        "Heavy insider buying and a bull rumor campaign in one stock while a related holding-company stock is not similarly supported",
+        "A break in a related/holding-company stock coinciding with unusual strength in the target stock",
+        "Repeating the tactic each time bull rumors resurface: sell the related stock short, cover when the target stock reacts"
+      ],
+      "psychology": "Traders and commission-house customers read a break in a correlated stock as proof that reported strength elsewhere is manipulated insider distribution, so they sell into the 'strong' stock and confirm the operator's narrative without him needing to sell it directly.",
+      "keywords": {
+        "chart": [
+          "correlated stock divergence",
+          "holding company stock break",
+          "proxy short sale",
+          "distribution smoke screen"
+        ],
+        "news_sentiment": [
+          "insider liquidation rumors",
+          "holding company stake sale",
+          "bull rumor vs related stock weakness"
+        ]
+      },
+      "content": "When the insiders jacked up the price of Tropical Trading\nwith a view to frightening the shorts I didn't try to check\n\nthe rise by selling that stock. I was already short 30,000\nshares of it which was as big a percentage of the floating\nsupply as I thought wise to be short of. I did not propose\nto put my head into the noose so obligingly held open for\nme—the second rally was really an urgent invitation.\n\nWhat I did when TT touched 149 was to sell about 10,000\nshares of Equatorial Commercial Corporation. This\ncompany owned a large block of Tropical Trading.\n\nEquatorial Commercial, which was not as active a stock\nas TT, broke badly on my selling, as I had foreseen; and,\nof course, my purpose was achieved. When the traders—\nand the customers of the commission houses who had\nlistened to the uncontradicted bull dope on TT—saw that\nthe rise in Tropical synchronised with heavy selling and a\nsharp break in Equatorial, they naturally concluded that\nthe strength of TT was merely a smoke-screen—a\nmanipulated advance obviously designed to facilitate\ninside liquidation in Equatorial Commercial, which was\nlargest holder of TT stock. It must be both long stock and\ninside stock in Equatorial, because no outsider would\ndream of selling so much short stock at the very moment\nwhen Tropical Trading was so very strong. So they sold\nTropical Trading and checked the rise in that stock, the\ninsiders very properly not wishing to take all the stock\nthat was pressed for sale. The moment the insiders took\naway their support the price of TT declined. The traders\nand principal commission houses now sold some\nEquatorial also and I took in my short line in that at a\nsmall profit. I hadn't sold it to make money out of the\noperation but to check the rise in TT.\n\nTime and again the Tropical Trading insiders and their\nhard-working publicity man flooded the Street with all\nmanner of bull items and tried to put up the price. And\nevery time they did I sold Equatorial Commercial short\nand covered it with TT reacted and carried EC with it. It\ntook the wind out of the manipulators' sails. The price of\nTT finally went down to 125 and the short interest really\ngrew so big that the insiders were enabled to run it up 20\nor 25 points. This time it was a legitimate enough drive\nagainst an over-extended short interest; but while I\nforesaw the rally I did not cover, not wishing to lose my\nposition. Before Equatorial Commercial could advance in\nsympathy with the rise in TT I sold a raft of it short—with\nthe usual results. This gave the lie to the bull talk in TT\nwhich had got quite boisterous after the latest\nsensational rise."
+    },
+    {
+      "title": "Holding a Short Through Rallies Until the Market Confirms the Trend",
+      "concept": "Trend Conviction and Covering on Capitulation",
+      "category": "trend-framework",
+      "tags": [
+        "bearish",
+        "bear-market",
+        "conviction",
+        "capitulation",
+        "covering",
+        "risk"
+      ],
+      "synopsis": "Livermore stayed short Tropical Trading through repeated engineered rallies because the broader market was in a confirmed bear trend, only covering his 30,000-share position near the lows when a demoralized, weak market gave him the liquidity to exit profitably.",
+      "signals": [
+        "Broader market confirmed to be in a bear trend, overriding single-stock rally noise",
+        "Stock breaking successive round-number support levels (120, 110, par, 90) without insiders able to hold it",
+        "Extreme general market weakness with excess of sellers over buyers used as the exit window, not the exact bottom"
+      ],
+      "psychology": "Standing pat under repeated squeeze attempts requires faith in one's own analysis of trend conditions; the exit is timed not to catch the exact low but to convert paper profits into cash while the market offers a demoralized, liquid moment to sell into.",
+      "keywords": {
+        "chart": [
+          "breakdown through round numbers",
+          "bear market capitulation",
+          "toboggan slide",
+          "panic volume spike"
+        ],
+        "news_sentiment": [
+          "bear market confirmation",
+          "stock demoralization",
+          "market-wide weakness"
+        ]
+      },
+      "content": "By this time the general market had grown quite weak. As\nI told you, it was the conviction that we were in a bear\nmarket that started me selling TT short in the fishing-\ncamp in Florida. I was short of quite a few other stocks\nbut TT was my pet. Finally, general conditions proved too\nmuch for the inside clique to defy and TT hit the\ntoboggan slide. It went below 120 for the first time in\nyears; then below 110; below par; and still I did not cover.\nOne day when the entire market was extremely weak\nTropical Trading broke 90 and on the demoralisation I\ncovered. Same old reason! I had the opportunity—the big\nmarket and the weakness and the excess of sellers over\nbuyers. I may tell you, even at the risk of appearing to be\nmonotonously bragging of my cleverness, that I took in\nmy 30,000 shares of TT at practically the lowest prices of\nthe movement. But I wasn't thinking of covering at the\n\nbottom. I was intent on turning my paper profits into cash\nwithout losing much of the profit in the changing.\n\nI stood pat throughout because I knew my position was\nsound. I wasn't bucking the trend of the market or going\nagainst basic conditions but the reverse, and that was\nwhat made me so sure of the failure of an over-confident\ninside clique. What they tried to do others had tried\nbefore and it had always failed. The frequent rallies, even\nwhen I knew as well as anybody that they were due,\ncould not frighten me. I knew I'd do much better in the\nend by staying pat than by trying to cover to put out a\nnew short line at a higher price. By sticking to the\nposition that I felt was right I made over a million dollars. I\nwas not indebted to hunches or to skillful tape reading or\nto stubborn courage. It was a dividend declared by my\nfaith in my judgment and not by my cleverness or by my\nvanity. Knowledge is power and power need not fear lies\n—not even when the tape prints them. The retraction\nfollows pretty quickly."
+    },
+    {
+      "title": "Reversing from Short to Long on a Change in Tape Character",
+      "concept": "Line of Least Resistance / Change in Character of the Tape",
+      "category": "reversal",
+      "tags": [
+        "bullish",
+        "reversal",
+        "tape-reading",
+        "support",
+        "line-of-least-resistance"
+      ],
+      "synopsis": "A year later, when insider buying suddenly and unexpectedly supported Tropical Trading against Livermore's own selling in a weak general market, he recognized the change in character of the buying, covered his short, and reversed to long — trading the specific stock's tape rather than his general bearish market view.",
+      "signals": [
+        "Sudden support appearing under a stock despite active selling by the operator and a weak general market",
+        "Insiders buying against a declining general market with no obvious economic motive to keep the price up",
+        "The tape showing the line of least resistance turning upward even when the broader thesis is bearish"
+      ],
+      "psychology": "A disciplined trader follows what the tape says about a specific stock's supply and demand rather than forcing a general market opinion onto every position; overriding one's own thesis based on observed trading conditions is professional flexibility, though projecting what others 'ought' to do instead of sticking to facts is a discipline lapse.",
+      "keywords": {
+        "chart": [
+          "unexpected support level",
+          "reversal against broader trend",
+          "line of least resistance shift",
+          "short-covering rally"
+        ],
+        "news_sentiment": [
+          "unexplained buying support",
+          "insider accumulation against market trend"
+        ]
+      },
+      "content": "A year later, TT was jacked up\nagain to 150 and hung around there for a couple of\nweeks. The entire market was entitled to a good reaction\nfor it had risen uninterruptedly and it did not bull any\nlonger. I know because I tested it. Now, the group to\nwhich TT belonged had been suffering from very poor\nbusiness and I couldn't see anything to bull those stocks\non anyhow, even if the rest of the market were due for a\nrise, which it wasn't. So I began to sell Tropical Trading. I\nintended to put out 10,000 shares in all. The price broke\non my selling. I couldn't see that there was any support\nwhatever. Then suddenly, the character of the buying\nchanged.\n\nI am not trying to make myself out a wizard when I assure\nyou that I could tell the moment support came in. It\ninstantly struck me that if the insiders in that stock, who\nnever felt a moral obligation to keep the price up, were\nnow buying the stock in the face of a declining general\nmarket there must be a reason. They were not ignorant\nasses nor philanthropists nor yet bankers concerned with\nkeeping the price up to sell more securities over the\ncounter. The price rose notwithstanding my selling and\nthe selling of others. At 153 I covered my 10,000 shares\nand at 156 I actually went long because by that time the\ntape told me the line of least resistance was upward. I\nwas bearish on the general market but I was confronted\nby a trading condition in a certain stock and not by a\nspeculative theory in general. The price went out of sight,\nabove 200. It was the sensation of the year. I was\nflattered by reports spoken and printed that I had been\nsqueezed out of eight or nine millions of dollars. As a\nmatter of fact, instead of being short I was long of TT all\nthe way up. In fact, I held on a little too long and let some\nof my paper profits get away. Do you wish to know why I\ndid? Because I thought the TT insiders would naturally do\nwhat I would have done had I been in their place. But that\nwas something I had no business to think because my\nbusiness is to trade—that is, to stick to the facts before\nme and not to what I think other people ought to do."
+    },
+    {
+      "title": "Manipulation as Ordinary Merchandising of Stock",
+      "concept": "Stock Manipulation (legitimate vs. illegitimate)",
+      "category": "general",
+      "tags": [
+        "manipulation",
+        "distribution",
+        "accumulation",
+        "rigging",
+        "historical"
+      ],
+      "synopsis": "Livermore distinguishes manipulation as routine large-scale merchandising of securities from illegitimate rigging, noting that accumulating a large block without moving the price against oneself is a genuine practical problem, and that historical manipulation tactics from earlier eras are largely obsolete under modern exchange rules.",
+      "signals": [],
+      "psychology": "The public and press conflate all manipulation with wrongdoing, when much of it is simply the practical challenge of executing large orders without adverse price impact.",
+      "keywords": {
+        "chart": [
+          "large block accumulation",
+          "order execution price impact"
+        ],
+        "news_sentiment": [
+          "stock manipulation history",
+          "market rigging definition",
+          "large block trade impact"
+        ]
+      },
+      "content": "il NINETEEN\n\nI do not know when or by whom the word\n\"manipulation\" was first used in connection with what\nreally are no more than common merchandising\nprocesses applied to the sale in bulk of securities on\nthe Stock Exchange. Rigging the market to facilitate\ncheap purchases of a stock which it is desired to\naccumulate is also manipulation. But it is different. It may\nnot be necessary to stoop to illegal practices, but it\nwould be difficult to avoid doing what some would think\nillegitimate. How are you going to buy a big block of a\nstock in a bull market without putting up the price on\nyourself? That would be the problem. How can it be\nsolved? It depends upon so many things that you can't\ngive a general solution unless you say: possibly by means\nof very adroit manipulation. For instance? Well, it would\ndepend upon conditions. You can't give any closer\nanswer than that.\n\nI am profoundly interested in all phases of my business,\nand of course I learn from the experience of others as\nwell as from my own. But it is very difficult to learn how to\nmanipulate stocks to-day from such yarns as are told of\nan afternoon in the brokers' offices after the close. Most\nof the tricks, devices and expedients of bygone days are\nobsolete and futile; or illegal and impracticable. Stock\nExchange rules and conditions have changed, and the\nstory—even the accurately detailed story—of what Daniel\n\nDrew or Jacob Little or Jay Gould could do fifty or\nseventy-five years ago is scarcely worth listening to. The\nmanipulator to-day has no more need to consider what\nthey did and how they did it than a cadet at West Point\nneed study archery as practiced by the ancients in order\nto increase his working knowledge of ballistics."
+    }
+  ]
+}

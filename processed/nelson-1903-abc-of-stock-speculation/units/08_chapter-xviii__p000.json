@@ -1,0 +1,90 @@
+{
+  "book": "nelson-1903-abc-of-stock-speculation",
+  "chapter": "08_chapter-xviii",
+  "passage": 0,
+  "units": [
+    {
+      "title": "Broker Liability for Margin Call Losses",
+      "concept": "Margin Call Liability",
+      "category": "risk",
+      "tags": [
+        "risk",
+        "margin",
+        "leverage",
+        "broker-customer",
+        "legal",
+        "panic",
+        "forced-liquidation"
+      ],
+      "synopsis": "Examines the unsettled legal question of who bears losses exceeding margin when a broker liquidates a customer's position, using the extreme volatility of May 9, 1901 as the defining case study.",
+      "signals": [
+        "Broker calls for more margin on a decline and customer fails to respond within a reasonable time — broker is generally justified selling without an explicit order",
+        "Customer explicitly orders the stock sold rather than post more margin — customer bears the resulting loss",
+        "Sudden decline sweeps away margin before broker can notify customer — liability becomes contested/discretionary",
+        "Formal agreement signed at account opening authorizing broker to sell at discretion when margin nears the danger line removes ambiguity",
+        "Extremely rapid price moves (e.g., 10 points in five minutes) can outpace any margin cushion or notification process"
+      ],
+      "psychology": "In fast panics the normal broker-customer trust relationship (broker as agent, but also as banker holding collateral) breaks down; both sides are forced into discretionary, after-the-fact judgments about fairness because procedural safeguards assume orderly, notifiable price moves rather than sudden collapse.",
+      "keywords": {
+        "chart": [
+          "gap down",
+          "volatility spike",
+          "flash decline",
+          "May 9 1901 panic",
+          "intraday crash"
+        ],
+        "news_sentiment": [
+          "margin call liability",
+          "forced liquidation lawsuit",
+          "broker customer dispute",
+          "leverage risk panic",
+          "margin agreement discretion"
+        ]
+      },
+      "content": "CHAPTER XVIII.\n\n* The Liability foe Loss.\n\nOf a number of inquiries lately the following is a sam-\nple: \"I was long of stocks May 9, 1901, and was sold\nout. The broker now asks me to pay a loss in excess of\nmy margin. Am I liable therefor?\"\n\nThis question has never been definitely settled as a mat-\nter of law. There have been a good many decisions in\ncases of this kind but they have generally been sufficiently\ndissimilar to make each decision rest upon that particular\ncase, and not as establishing a principle of law, bearing\nthereon. The courts have shown a disposition to rule that\nin such cases trade customs must be considered and that\nsuch customs while not making the law, affect the bearing\nof the law thereon.\n\n' Cases of this kind generally fall under one of two gen-\neral divisions. Either the broker notifies his customer\nthat his margin is nearly exhausted, or he does not. It\nis probably good law to assume that where a stock is\nbought on margin and, on a fall in the price, the broker\ncalls on the customer for more margin and there is no\nresponse within a reasonable time, the broker is justified\nin selling the stock without a positive order to do so from\nthe customer. The courts have held in such cases that the\nbroker gave ample notice and the customer should have\n\n* Dow's Theory.\n\nTHE ABC OF STOCK SPECULATION\". 83\n\nresponded in time to protect his interests. The broker\ncould not be expected to wait more than a reasonable time.\n\nIn cases of this class it sometimes happens that the\ncustomer does not think it wise to put up more margin and\norders the stock sold. It may be sold at a loss on account\nof a rapid decline in i^rices. In this case, there seems to\nbe little doubt of the liability of the customer, because\nthe broker is executing an order to sell for the account and\nrisk of that customer. Here, however, might enter special\nquestions as to whether the broker was or was not negli-\ngent in notifying the customer that margin was needed, or\nin the execution of the order when it was received, or in\nsome other respect whereby the interest of the customer\nwas allowed to suffer.\n\nThe other general class of cases is where margin on ac-\ncounts is swept away by a sudden decline and the broker\nfaces the question whether it is better to sell his customer's\nstock without an order or to endeavor to carry the cus-\ntomer through the decline with the expectation that the\nloss, if there is a loss, will be made good by the customer.\n\nThe tendency of decisions in these cases is toward hold-\ning the broker to rather close accountability for his ac-\ntions. The point has been made that the broker in such\na case is acting in a double capacity. First, as a broker exe-\ncuting an order for a customer for a commission. Second,\nas a banker in making a loan to this customer, being pro-\ntected therein by the security of money deposited and the\npossession of the stock purchased. As a broker, the equity\nmight be one way, while as a banker it might be exactly\nopposite.\n\n84 THE ABC OF STOCK SPECULATION.\n\nGenerally speaking, a banker has no right to sell out a\nloan without notifying the borrower, except where there\nhas been a special agreement permitting such action. This\nfact leads banks and institutions in nearly all cases to make\nloans with a formal agreement authorizing them to sell\nthe collateral at their option in case the loan ceases to be\nsatisfactory. As a matter of practice, banks call for more\ncollateral when prices decline. But in cases of panic, or\nthe inability of brokers to furnish more collateral, loans\nare frequently sold out, under the special agreement to\nthat effect.\n\nSome commission houses protect themselves by a formal\nagreement with customers similar to that required by\nbanks. When a customer opens an account, he signs an\nagreement authorizing the broker to sell the stock bought\nat his discretion in case the margin runs down to the\ndanger line.\n\nThis is undoubtedly a wise method^, as it removes all\ndoubt as to the position of each party in the premises.\nSuch agreements are not invariably made because in the\ncompetition for business brokers do not like to impose\nrestrictions which are not universal and which may have\na tendency to drive away custom. Nevertheless, experi-\nences like those of the 9th of May, have a decided ten-\n■ dency toward defining the relations between broker and\ncustomer.\n\nThe action of the market May 9 was so rapid as to make\nit impossible for a broker to notify a customer of the\nneed of more margin and get a response in time to be of\nany use. A 10-point margin was of no use at a time\n\nTHE ABC OF STOCK SPECULATION. 85\n\nwhen stocks were falling 10 points in five minutes. There\nwere many cases that day in which wealthy commission\nhouses saw a large percentage of their capital disappear\nin customers' accounts between 11 and 11.30. The rapid-\nity of the recovery was all that saved multitudes of cus-\ntomers and many commission houses. Loans, small and\nlarge, were unsound and sound again before lenders had\ntime to sell even if they had been disposed to do so.\n\nThere were, however, many cases where stocks were sold\nentailing large losses and the location of these losses is\nin a number of cases still in legal controversy, with the\nprobability that the decision will turn more or less upon\nthe circumstances peculiar to each case. The 9th of May\nwas a very extraordinary day and allowance must be made\nfor its unusual character. Stock Exchange rules based\non the occurrences of the 9th of May would prohibit doing\nbusiness under ordinary conditions, but such days come\nand on this account brokers and customers should make\nprovision for the unexpected by a clear understanding as\nto what shall be done in emergencies.\n\nIt is often difficult to say what shall be done when a\nloss has occurred through unusual conditions and under\ncircumstances which made the action taken largely discre-\ntionary. This fact in its application to the May panic\nhas led brokers and customers in cases to adopt a policy\nof trying to divide the loss equitably and with due refer-\nence to the facts involved in that particular case. A jury\nfamiliar with Stock Exchange business would be very\nlikely to render a decision along somewhat similar lines."
+    },
+    {
+      "title": "Periodicity of Financial Crises",
+      "concept": "Ten-Year Crisis Cycle",
+      "category": "trend-framework",
+      "tags": [
+        "cyclical",
+        "panic",
+        "crisis",
+        "boom-bust",
+        "macro",
+        "long-term",
+        "historical",
+        "sentiment-cycle"
+      ],
+      "synopsis": "Argues that commercial and stock exchange panics recur roughly periodically because collective confidence swings between extremes of hopelessness and over-confidence over five-to-six year legs, illustrating the pattern with English crisis dates and a chronology of major 19th-century US panics.",
+      "signals": [
+        "Public confidence takes roughly five to six years to swing from excessive pessimism to excessive optimism, then a similar span to swing back",
+        "Repeated historical crisis dates cluster at roughly ten-year intervals (e.g., England 1701-1878; US 1814, 1819, 1825, 1837, 1847, 1857, 1866, 1873, 1884, 1893)",
+        "Panics often follow periods of rapid credit/industrial expansion, overbuilding, or speculative excess (e.g., 1837, 1857, 1873)",
+        "Triggers vary (bank failures, war, currency uncertainty, tariff fears, credit contraction) but the underlying cyclical swing in sentiment is the recurring driver"
+      ],
+      "psychology": "The business and investing community as a whole oscillates between contracting activity out of belief prices will fall and expanding activity out of belief prices will rise, moving from too little hope to too much confidence and back again in a recurring collective mood cycle that underlies periodic panics.",
+      "keywords": {
+        "chart": [
+          "boom bust cycle",
+          "ten year cycle",
+          "panic of 1837",
+          "panic of 1857",
+          "panic of 1873",
+          "panic of 1893",
+          "credit expansion contraction"
+        ],
+        "news_sentiment": [
+          "financial panic history",
+          "banking crisis periodicity",
+          "credit cycle theory",
+          "market crash cycle",
+          "sun spot theory economics",
+          "Jevons crisis cycle"
+        ]
+      },
+      "content": "CHAPTEE XIX.\n\n* The Eecurrence of Crises. ,■•\n\nA correspondent writes: \"Is it true that commercial\nor stock exchange panics are approximately periodic in\ntheir occurrence?\"\n\nThe facts point distinctly in that direction, and there\nis reason back of the facts. The reason is that the busi-\nness community has a tendency to go from one extreme to\nthe other. As a whole, it is either contracting business\nunder a belief that prices will be lower or expanding under\na belief that prices will be higher. It appears to take\nordinarily five or six years for public confidence to go from\nthe point of too little hope to the point of too much confi-\ndence and then five or six years more to get back to the\ncondition of hopelessness.\n\nThis ten-year movement in England is given in detail\nby Professor Jevons in his attempt to show that sun spots\nhave some bearing upon commercial affairs. Without go-\ning into the matter of sun spots and their bearing upon\ncrops, commerce, or states of minds, it may be assumed\nthat Professor Jevons has stated correctly the periods of\ndepression as they have occurred in England during the\nlast two centuries.\n\nThe dates given by him as the years in which commer-\ncial crises have occurred follow: 1701, 1711, 1712, 1731-2,\n\n♦Dow's Theory.\n\nTHE ABC OF STOCK SPECULATION. 87\n\n1742, 1753, 1763, 1772-3, 1783, 1793, 1804-5, 1815, 1825,\n1836, 1847, 1857, 1866 and 1878.\n\nThis makes a very good showing for the ten-year theory,\nand it is supported to a considerable extent by what has\noccurred in this country during the past century.\n\nThe first crisis in the United States during the nine-\nteenth century came in 1814, and was precipitated by the\ncapture of Washington by the British on the 24th of Au-\ngust in that year. The Philadelphia and New York banks\nsuspended payments, and for a time the crisis was acute.\nThe difficulties leading up to this period were the great\nfalling off in foreign trade caused by the embargo and non-\nintercourse acts of 1808, the excess of public expenditutes\nover public receipts, and the creation of a large number of\nstate banks taking the place of the old United States bank.\nMany of these state banks lacked capital and issued cur-\nrency without sufficient security.\n\nThere was a near approach to a crisis in 1819 as the\nresult of a tremendous contraction of bank circulation.\nThe previous increases of bank issues had promoted spec-\nulation, the contraction caused a serious fall in the prices\nof commodities and real estate. This, however, was purely\na money panic as far as its causes were concerned.\n\nThe European crisis in 1825 caused a diminished de-\nmand for American products and led to lower prices and\nsome money stringency in 1826. The situation, however,\ndid not become very serious and was more in the nature\nof an interruption to progress than a reversal of condi-\ntions.\n\nThe year 1837 brought a great commercial panic, for\n\n88 THE ABC OF STOCK SPECULATION.\n\nwhich there was abundant cause. There had been rapid\nindustrial and commercial growth, with a multitude of\nenterprises established ahead of the time. Crops were\ndeficient, and breadstuff s were imported. The refusal of\nthe government to extend the charter of the United States\nBank had caused a radical change in the banking business\nof the country, while the withdrawal of public deposits\nand their lodgment with state banks had given the foun-\ndation for abnormal speculation.\n\nThe panic in Europe in 1847 exerted but little influence\nin this country, although there was a serious loss in specie,\nand the Mexican war had some effect in checking enter-\nprises. These effects, however, were neutralized somewhat\nby large exports of breadstuffs and later by the discovery\nof gold in 1848-9.\n\nThere was a panic of the first magnitude in 1857, fol-\nlowing the failure of the Ohio Life Insurance & Trust\nCompany in August. This panic came unexpectedly, al-\nthough prices had been falling for some months. There\nhad been very large railroad building, and the proportion\nof specie held by banks was very small in proportion to\ntheir loans and deposits. One of the features of this\nperiod was the great number of failures. The banks gen-\nerally suspended payments in October.\n\nThe London panic in 1866 precipitated by the failure of\nOverend, Guerney & Co., was followed by heavy fall in\nprices in the Stock Exchange here. In April there had\nbeen a corner in Michigan Southern and rampant specu-\nlation generally, from which the relapse was rather more\nthan normal.\n\nTHE ABC OF STOCK SPECULATION. 89\n\nThe panic of September, 1873, was a commercial as\n-^'ell as a Stock Exchange panic. It was the outcome of an\nenormous conversion of floating into fixed capital. Busi-\nness had been expanded on an enormous scale, and the\nsupply of money became insufficient for the demands made\nupon it. Credit collapsed and the depression was e,x-\ntremely serious.\n\nThe year 1884 brought a Stock Exchange smash but not\na commercial crisis. The failure of the Marine Bank,\nMetropolitan Bank and Grant & Ward in May was accom-\npanied by a large fall in prices and a general check which\nwas felt throughout the year. The Trunk Line war, which\nhad lasted for several years, was one of the factors in this\nperiod.\n\nThe panic of 1893 was the outcome of a number of\ncauses — uncertainty in regard to the currency situation,\nthe withdrawal of foreign investments and the fear of\nradical tariff legislation. The anxiety in regard to the\nmaintenance of the gold standard was undoubtedly the\nchief factor, as it bore upon many others."
+    }
+  ]
+}

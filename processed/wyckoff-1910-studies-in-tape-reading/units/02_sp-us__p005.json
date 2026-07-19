@@ -1,0 +1,183 @@
+{
+  "book": "wyckoff-1910-studies-in-tape-reading",
+  "chapter": "02_sp-us",
+  "passage": 5,
+  "units": [
+    {
+      "title": "The Clean Slate: Daily Trading Discipline Over Big Wins",
+      "concept": "Clean Slate Trading Discipline",
+      "category": "risk",
+      "tags": [
+        "neutral",
+        "risk-management",
+        "discipline",
+        "intraday",
+        "position-sizing",
+        "equities"
+      ],
+      "synopsis": "Wyckoff argues the skilled tape reader closes all commitments daily to keep an unbiased mind, preferring small consistent daily profits over occasional large wins, which compounds trading capital over time.",
+      "signals": [
+        "Ask whether current fluctuation is a small reaction or a full trend reversal before acting",
+        "Check whether the stock has already had its normal rally/reaction from the last swing",
+        "Close all positions by end of day (3 p.m.) to start each session with no bias",
+        "Track average daily profit/loss per 100-share lot to gauge readiness to scale up size"
+      ],
+      "psychology": "Holding simultaneous long and short (or overlapping) positions biases judgment; a trader who is both bullish and bearish at once cannot read the tape objectively, so a nightly clean slate protects impartial decision-making.",
+      "keywords": {
+        "chart": [
+          "intraday reversal",
+          "reaction vs trend change",
+          "position sizing",
+          "stop placement"
+        ],
+        "news_sentiment": [
+          "trader discipline",
+          "day trading strategy",
+          "risk management position sizing"
+        ]
+      },
+      "content": "sell down five points before up five?\nIs this a small reaction or a big shake-\ndown? Are we still in a bull swing?\nHas the stock had its normal rally\nfrom the last decline? These and\nmany other questions will enable him\nto decide whether he should hold this\nhundred shares or clean house.\n\nIt takes an exceptionaly strong will\nand clear head to act in this way with-\nout interfering with one's regular tra-\nding. Anyone can sell two hundred\nand hold one hundred; but will his\njudgment be biased because he is sim^-\nultaneously long and short — bullish\nand bearish? There's the rub!\n\nThe real Tape Reader is apt to pre*\nfer a clean slate at 3 p. m. every day,\nso that he can sit down to his ticker\nat the next morning's opening and say,\n\"I have no commitments and no opin-\nion. I will follow the first strong in-\ndication.\" He would rather average\n$100 a day for ten days than make\n$1,000 on one trade in the same length\nof time. The risk is generally limited\nto a fraction and having arrived at a\npoint where he is showing even small\naverage daily profits, his required cap-\nital per 100 shares need not be over\n$1,500 to $2,000.\n\nSuppose for sixty days on 100-\nshare operations his average profits\nover losses were only a quarter of a\npoint — $25 a day. At the end of that\ntime his capital would have been in-\ncreased by $1,500, enabling him to\ntrade in 200 share lots. Another thir-\nty days with similar results and he\ncould trade in 300-share lots, and so\non. I do not mention these figures for\nany other purpose than to again em-\nphasize that the objective point in\nTape Reading is not large individual\nprofits, but a continuous chipping in\nof small average net profits per day."
+    },
+    {
+      "title": "The Man from the West: A Case Study in Small-Lot Discipline",
+      "concept": null,
+      "category": "psychology",
+      "tags": [
+        "neutral",
+        "discipline",
+        "risk-management",
+        "beginner",
+        "equities",
+        "small-lot"
+      ],
+      "synopsis": "An anecdote about a novice trader who, despite ignoring advice to wait and study before trading, kept losses small via tiny position sizes and ended up modestly profitable, illustrating that cutting losses and limiting size matters more than skill early on.",
+      "signals": [
+        "Trade in very small lots (e.g., ten shares) while still learning",
+        "Study the tape for months before committing real capital",
+        "Keep maximum loss per trade small relative to maximum profit",
+        "Avoid trading environments filled with tips, gossip, and others' opinions"
+      ],
+      "psychology": "Impatience overrides good advice — the trader couldn't abstain from trading despite being told to wait, and his office environment's constant news/gossip/opinions pulled him away from disciplined tape reading; even so, mastering loss-cutting compensated for inexperience.",
+      "keywords": {
+        "chart": [
+          "small position sizing",
+          "stop loss",
+          "beginner trading"
+        ],
+        "news_sentiment": [
+          "novice trader psychology",
+          "cutting losses discipline",
+          "trading environment influence"
+        ]
+      },
+      "content": "About two months ago, I am told, a\nman from the West came into the\noffice of The Ticker, and said that he\nhad been impressed by this series on\nTape Reading, and had come to New\nYork for the sole purpose of trying\nhis hand at it. He had $1,000 which\nhe was willing to lose in demonstra\nting whether he was fitted for the\nwork.\n\nHe was advised not to trade in over\nten-share lots, and was especially\nwarned against operating at all until\nafter he had actually studied the tape\nfor two or three months.\n\nRecently, I am informed, he called\nagain and related some of his experi-\nences. It seems that he could not ab-\nstain from trading, but started with-\nin two or three days after he decided\non a brokerage house. He stated that\nduring the two months he had made\nforty-two trades of ten shares each and\nhad never had on hand over twenty\nfull shares at any one time. He admit-\nted that he had frequently mixed\nguesswork and tips with his Tape\nReading, but as a rule he had followed\nthe tape.\n\nHis losses were seldom over a point\nand his greatest loss was one and a\nhalf points. His maximum profit was\nthree points. He had at times traded\nin other stocks beside the leaders. In\nspite of his inexperience, and his at-\ntempt to mix tips and guesses with\nshrewd judgment, he was actually\nahead of the game, after paying out\nabout $125 in commissions, etc.\n\nThis was especially surprising in\nview of the trader's market through\nwhich he had passed. While the\namount of his net profit was small,\nthe fact that he had shown any profit\nunder the circumstances was reason\nenough for congratulation.\n\nAnother handicap which he did not\nperhaps realize was his environment.\nHe had been trading in an office where\nhe could hear and see what everyone\nelse was doing, and where news, gos-\nsip and opinions were freely and open-\nly expressed by many people. All\nthese things tended to influence him,\nand to switch him from his Tape-Read-\ning.\n\nI have no doubt that having mas-\ntered the art of cutting losses and\nkeeping commitments down, he will\nsoon overcome his other deficiencies.\nGiven a broad, active market, he\nshould show increasing average daily\nprofits.\n\nHe is creeping now. By-and-by he\nwill know how to walk.\n\nSpeculation is a business. It must\nbe learned."
+    },
+    {
+      "title": "Gauging the Extent of a Swing and Riding It with a Trailing Stop",
+      "concept": "Trailing Stop / Swing Trading",
+      "category": "trend-framework",
+      "tags": [
+        "bullish",
+        "bearish",
+        "trend",
+        "trailing-stop",
+        "breakout",
+        "equities"
+      ],
+      "synopsis": "Important market swings cannot be judged by their small initial fluctuations, so the tape reader should aim to catch every major swing in a leading active stock by acting when it breaks out of its established range, while using a trailing stop to avoid being shaken out by normal reactions.",
+      "signals": [
+        "A stock breaking out of a multi-point trading range (e.g., a three-point radius) with renewed activity",
+        "A light-volume drifting decline that later develops into a heavy, slumpy market — a sign a bigger move is forming",
+        "Normal reactions of a point or so on light volume after a rally should not be mistaken for trend change",
+        "Resistance holding at a beaten-down price level signals a new bull swing may be starting",
+        "Push a stop up behind the price to lock in gains as a rally extends, exiting near the high on the first real reaction"
+      ],
+      "psychology": "Traders are tempted to judge a move's importance from its opening ticks, but big swings routinely start unremarkably; the disciplined operator instead reacts to confirmed range breaks and current price behavior rather than guessing scale in advance.",
+      "keywords": {
+        "chart": [
+          "range breakout",
+          "trailing stop",
+          "resistance support",
+          "swing high",
+          "new high breakout"
+        ],
+        "news_sentiment": [
+          "Union Pacific 1909",
+          "Reading railroad stock 1909",
+          "bull swing reversal signs"
+        ]
+      },
+      "content": "ECENT trading observations\nand experiments have con-\nvinced me that it is impracti-\ncable and almost impossible to\ngauge the extent of a movement by\nits initial fluctuations.\n\nMany important swings begin in the\nmost modest way. The top of an im-\nportant decline may present nothing\nmore than a light volume and a drift-\ning tendency toward lower prices, sub-\nsequently developing into a heavy,\nslumpy market, and ending in a vio-\nlent downward plunge.\n\nIn a previous number I suggested\nthat the Tape Reader select only those\nmoves which seem to offer opportuni-\nties for wide swings. My opinion now\nis that the operator should aim to\ncatch every important swing in the\nleading active stock. To do this he\nmust act promptly when a stock goes\ninto a new field or otherwise gives an\nindication, and he must be ready to\nfollow wherever it leads. If it has\nbeen moving within a three-point radi-\nus and suddenly takes on new life and\nactivity, bursting through its former\nbounds, he must go with it.\n\nI do not mean that he should try to\ncatch every wriggle. If the stock rises\nthree points and then reverses one or\none and a half points on light volume,\nhe must look upon it as a perfectly\nnatural reaction and not a change of\ntrend. The expert operator will not\nordinarily let all of three points get\naway from him. He will keep pushing\nhis stop up behind until the first good\nreaction puts him out at close to the\nhigh figure. This leaves him in a po-\nsition to repurchase on the reaction,\nprovided no better opportunity pre-\nsents itself. Having purchased at such\na time, he will sell out again as the\nprice once more approaches the high\nfigure, unless indications point to its\nforging through to a new high level.\n\nEvery movement of the market and\nof each stock passes through stages\ncorresponding to those in the life of\nan individual, aptly described by my\nold college chum, Bill Shakespeare, as\n\"The Seven Ages.,, The Tape Reader\naims to get in during Infancy and out\nat Old Age.\n\nUsually a movement gives signs\nwhen it begins to totter. A recent\nexample was given in the rise in Union\nPacific about June 21st to 23d (1909),\nwhen the stock rose from 187% to\n194H> accompanied by an abnormal\nadvance in the preferred. Each morn-\ning the London price for both issues\ncame higher and there was persistent\nbuying all day in the New York mar-\nket. After touching 194^ the move-\nment completely fizzled out. Buying\npressure ceased. The preferred react-\ned sharply, and the common came back\nto 193%. Thereafter its rallies were\nfeeble, the pressure was all on the\ndown side, and today, June 26th, it is\nstill heavy at 191%.\n\nA new bull movement may have its\nbirth during great weakness or pres-\nsure. Just prior to the above time,\nReading was pounded down to 147^,\nthen to 147/4, and the resistance which\nit offered at this level gave notice that\na new swing was about to be inaugu-\nrated. These were signs that the Tape\nReader had better get bullish. Pur-\nchases could have been made with only\na fractional risk, and subsequent prof-\nits were chiefly on the bull side. Two\nor three days later the price touched\n155^2, then it went above 158."
+    },
+    {
+      "title": "Distinguishing Genuine Moves from Manipulated Volume Spikes",
+      "concept": "Wash Sales / Manipulated Volume",
+      "category": "volume",
+      "tags": [
+        "neutral",
+        "volume",
+        "manipulation",
+        "distribution",
+        "breakout",
+        "equities"
+      ],
+      "synopsis": "A sudden surge from light to heavy volume signals a new move, but abnormally large volume concentrated in a narrow price band often signals a large operator using washed sales to attract outside buyers so they can unload stock or cover shorts before a decline.",
+      "signals": [
+        "A stock trading quietly in a narrow range suddenly starts trading in much larger volume",
+        "Large and increasing volume accompanying a genuine breakout beyond the former range",
+        "Abnormally large volume packed within a very small price radius (a red flag for wash sales/manipulation)",
+        "A sharp price rise that attracts a growing wave of outside buyers, pyramiding on itself",
+        "Example: ~80,000 shares traded within half a point of a top just before a decline"
+      ],
+      "psychology": "A visible sharp rise induces people to buy, their buying attracts more buyers, and the crowd piles in until caution is abandoned — a self-reinforcing herd effect that a large operator can engineer and exploit to distribute stock to eager outsiders.",
+      "keywords": {
+        "chart": [
+          "volume spike",
+          "wash sales",
+          "distribution top",
+          "breakout confirmation",
+          "climax volume"
+        ],
+        "news_sentiment": [
+          "Reading railroad 1909 159",
+          "stock manipulation wash trading",
+          "large operator unloading stock"
+        ]
+      },
+      "content": "The more we study volumes, the\nbetter we appreciate their value in\nTape Reading. It frequently occurs\nthat a stock will work within a three-\npoint range for days at a time without\ngiving one a chance for a respectable-\nsized scalp. Without going out of\nthese boundaries, it suddenly begins\ncoming out on the tape in thousands\ninstead of hundreds. This is evidence\nthat a new movement has started, but\nnot necessarily in the direction which\nis first indicated. The Tape Reader\nmust immediately go with the trend,\nbut until it is clearly defined and the\nstock breaks through its former limits\nwith large and increasing volumes, he\nmust exercise great caution. The rea-\nson is this : If the stock has been sud-\ndenly advanced, it may be for the pur-\npose of facilitating sales by a large\noperator. The Tape is the most sug-\ngestive thing in the world. A sharp\nrise of this kind induces a number of\npeople to buy ; their buying attracts\nothers and as the tide swells it carries\nall before it until everybody throws\ncaution aside and jumps in. Thus we\nsee a cross section of a pyramid\nformed by outsiders working en masse.\n\nA legitimate movement of this kind\nwill frequently run several points. The\nlarge operator who wishes to unload a\nblock of stock or put out a big line\nof shorts, creates an illegitimate move,\ninducing others to buy and making a\nmarket for what he wishes to dispose\nof. The best way to distinguish the\ngenuine from the fictitious move is to\nwatch out for abnormally large vol-\numes within a small radius. This usu-\nally evidences washed sales and other\nmanipulations. The large volume is\nsimply a means of attracting buyers\nand disguising the hand of the opera-\ntor.\n\nA play of this kind took place the\nlast time Reading struck 159^ (June,\n1909). I counted some 80,000 snares\nwithin about half a point of 159 — un-\nmistakable notice of a coming decline.\nThis was a case where the stock was\nput up before being put down, and the\nTape Reader who interpreted the move\ncorrectly and played for a good down\nswing would have made considerable\nmoney."
+    },
+    {
+      "title": "The Public's Double-Edged Role in the Market",
+      "concept": null,
+      "category": "behavioral-bias",
+      "tags": [
+        "neutral",
+        "crowd-behavior",
+        "volatility",
+        "execution-risk",
+        "equities"
+      ],
+      "synopsis": "Wyckoff weighs how the presence of the uninformed public creates larger, more volatile swings that benefit the tape reader, but also causes execution problems — stale quotes, slow fills, and unpredictable stop-order fills — that can hurt them.",
+      "signals": [
+        "Public complaints that 'the public isn't in the market' as a sentiment indicator of low speculative participation",
+        "Wider, more violent price fluctuations when public speculation ('rioting of accumulated margins') is high",
+        "Stale or delayed tape prices and slow executions during high public-driven activity",
+        "Stop orders filled well away from the intended stop price when the public dominates trading"
+      ],
+      "psychology": "Uninformed public speculators, rated as having little market knowledge, indulge in a speculative 'jag' driven by not knowing how to trade and not waiting to learn, producing herd-driven violent fluctuations; ironically each complainer considers the public to be everyone but themselves.",
+      "keywords": {
+        "chart": [
+          "volatility expansion",
+          "execution slippage",
+          "stop order fills"
+        ],
+        "news_sentiment": [
+          "retail public participation market",
+          "speculative crowd behavior",
+          "market volatility public trading"
+        ]
+      },
+      "content": "We frequently hear people complain-\ning that \"the public is not in this mar-\nket,\" as though that were a reason\nwhy stocks should not go up or the\nmarket should be avoided. The speak-\ner is usually one of those who consti-\ntute \"the public,\" but he regards the\nexpression as signifying \"every out-\nsider except myself.\" In the judgment\nof many the market is better off with-\nout the public. To be sure, brokers\ndo not enjoy so large a business, the\nfluctuations are not so riotous, but the\nmarket moves in an orderly way and\nresponds more accurately to prevail-\ning conditions.\n\nA market in which the public pre-\ndominates represents a sort of specula-\ntive \"jag\" indulged in by those whose\nstock market knowledge should be\nrated at y&. Everyone recognizes the\nfact that when the smoke clears away,\nthe Street is full of victims who didn't\nknow how and couldn't wait to learn.\nTheir plungings produce violent fluc-\ntuations, however, and in this' respect\nare of advantage to the Tape Reader\nwho would much rather see ten-point\nthan three-point swings.\n\nTo offset this, there are some disad-\nvantages. First, in a market where\nthere is \"rioting of accumulated mar-\ngins/' the tape is so far behind that it\nis seldom one can secure an execution\nat anywhere near his price. This is\nespecially true when activity breaks\nout in a stock which has been com-\nparatively dull. So many people with\nmoney, watching the tape, are attract-\ned by these apparent opportunities,\nthat the scramble to get in results in\nevery one paying more than he figured ;\nthus the Tape Reader finds it impos-\nsible to know where he is at until he\ngets his report. His tape prices are\nfive minutes stale and his broker is so\nbusy it takes four or five minutes for\nan execution instead of one or two\nminutes.\n\nIn the next place, stop orders are\noften filled at from small fractions to\npoints away from his stop price — there\nis no telling what figure he will get,\nwhile in ordinary markets he can place\nhis stops within % of a resistance point\nand frequently have the price come\nwithin % of his stop without catching\nit.\n\nSo it is a question whether, all things\nconsidered, the presence of the public\nis a help or a detriment to successful\nTape Reading."
+    }
+  ]
+}

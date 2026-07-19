@@ -1,0 +1,185 @@
+{
+  "book": "nelson-1903-abc-of-stock-speculation",
+  "chapter": "06_chapter-xii",
+  "passage": 1,
+  "units": [
+    {
+      "title": "Cut Losses Short, Let Profits Run",
+      "concept": "Cut Losses Short, Let Profits Run",
+      "category": "risk",
+      "tags": [
+        "neutral",
+        "risk-management",
+        "stop-loss",
+        "psychology",
+        "speculation",
+        "equities"
+      ],
+      "synopsis": "Nelson presents the central rule of speculation — cut losses short but let profits run — and explains why, despite sounding simple, it is psychologically difficult to follow because repeated small losses on re-entry attempts wear down an operator's resolve.",
+      "signals": [
+        "Operator unwilling to take a small loss even when experience shows it is warranted",
+        "Repeated buy-loss-rebuy cycles (three or four times) before an advance materializes",
+        "Abandonment of the cut-loss discipline after several burdensome small losses, leading to one large loss"
+      ],
+      "psychology": "Traders resist taking small, repeated losses because the emotional burden of being 'wrong' several times in a row leads them to abandon discipline exactly when it matters most, resulting in a much larger loss.",
+      "keywords": {
+        "chart": [
+          "stop loss placement",
+          "loss cutting",
+          "trailing profit",
+          "re-entry after stop-out"
+        ],
+        "news_sentiment": [
+          "speculation vs investment",
+          "value investing",
+          "trading discipline",
+          "risk management rule"
+        ]
+      },
+      "content": "Length of time will always be toward values. Therefore, the outsider who by studying earning conditions can approach a fairly correct idea of value has a guide for his investments which will, as a whole, be found safe.\n\nMost people, however, when they talk about making money in stocks do not mean the slow road through investments but the short cut by way of speculation. We think here again there is one rule worth all others on this subject. It is a rule which is carried out with greater or less precision by a majority of successful traders. It has been approved by the great masters of speculation and it is indorsed by the practical experience of almost everybody who has dealt at all freely in stocks.\n\nThis rule is to cut losses short but let profits run. It sounds very easy to follow, but is in reality difficult to observe. The difficulty arises from the unwillingness of an operator to take a small loss when experience shows him that in many cases such a loss need not have been taken. Furthermore, the practice of this rule suggests that having, for instance, bought a stock and taken a loss, the stock should be bought again, and this may have to be done three or four times before an advance finally comes. These three or four losses prove very burdensome and lead people oftentimes to decide not to cut the loss short and that is generally when a large loss ensues."
+    },
+    {
+      "title": "The Two-Point Stop Loss Rule",
+      "concept": "Stop Loss Placement",
+      "category": "risk",
+      "tags": [
+        "neutral",
+        "stop-loss",
+        "risk-management",
+        "judgment",
+        "equities",
+        "swing-trading"
+      ],
+      "synopsis": "Nelson recommends a uniform two-point stop loss as the wisest general threshold, illustrated with a hypothetical Union Pacific trade, while noting that judgment can override a mechanical stop when a decline is clearly due to a temporary or external shock rather than a failed thesis.",
+      "signals": [
+        "Stock moves two points against the buyer's entry price",
+        "Price decline attributable to a collapse in an unrelated stock that has since 'spent its force'",
+        "Market showing a tendency to rally shortly after a sharp jam-down"
+      ],
+      "psychology": "A two-point adverse move suggests the anticipated move is delayed or not coming, but Nelson cautions against blind mechanical execution — recognizing when a decline is legitimate market rejection versus incidental spillover requires judgment, not fear-driven reaction.",
+      "keywords": {
+        "chart": [
+          "2-point stop",
+          "stop order placement",
+          "entry price 107",
+          "adverse excursion",
+          "re-entry signal"
+        ],
+        "news_sentiment": [
+          "Union Pacific stock",
+          "stop loss threshold",
+          "trading judgment vs mechanical rules"
+        ]
+      },
+      "content": "The question will of course be asked whether there should be a uniform stop loss, or whether it should vary with varying conditions. Experience indicates that two points is the wisest place to stop a loss. If a stock goes two points against the buyer, it is very liable to go more, and it suggests that the expected move has either been delayed or is not coming.\n\nSuppose, for instance, that an operator believes from information, study of values, experience in markets and the tendency of the period, that Union Pacific ought to be bought at 107. If he buys at that price and the stock falls to 105, theoretically he should cut his loss, buying it again when the indications are again favorable.\n\nExtended records of trading show that this policy, blindly followed, with blind following also of the plan of letting profits run, would give better results than most people are able to obtain by the exercise of judgment. At the same time, judgment can sometimes be wisely employed in cutting a loss.\n\nIt is not, for instance, necessary in all cases to take a loss because the price is suddenly jammed down 2 points. If the market shows a tendency to rally, wait a little. If a decline in the stock bought is obviously due to a collapse in some other stock, and that collapse seems to have spent its force, it would be unnecessary to execute the stop. The idea is to stop the loss when the market has legitimately declined to that extent."
+    },
+    {
+      "title": "Trailing Stop to Let Profits Run",
+      "concept": "Trailing Stop",
+      "category": "risk",
+      "tags": [
+        "bullish",
+        "bearish",
+        "trailing-stop",
+        "manipulation",
+        "shakeout",
+        "equities"
+      ],
+      "synopsis": "Once a trade moves favorably, Nelson describes two exit methods — waiting for a general change in market temper, or trailing a stop about three points behind the highs — and notes the same logic applies symmetrically in reverse during a bear market for short positions.",
+      "signals": [
+        "Stop order trailed roughly 3 points behind the advancing high",
+        "A manipulated advance rarely reacting a full 3 points until the move is complete",
+        "3-point reaction potentially signaling trouble, though sometimes just a shakeout of weak holders",
+        "General market showing a decided change of temper"
+      ],
+      "psychology": "The great danger is being 'in too great a hurry about selling' once a position is profitable; occasional 3-point shakeouts are designed to dislodge nervous holders before the real move continues, so patience is required to avoid being shaken out prematurely.",
+      "keywords": {
+        "chart": [
+          "trailing stop 3 points",
+          "shakeout pattern",
+          "manipulated advance",
+          "bull market trend continuation",
+          "bear market short side"
+        ],
+        "news_sentiment": [
+          "market temper change",
+          "statistical trading record",
+          "steadiness before breakout"
+        ]
+      },
+      "content": "In letting profits run there are two ways of determining when to close. One is to wait until the general market shows a decided change of temper. The other is to keep a stop order about 3 points behind the high prices on the advance and close on that stop. Here, again, experience has shown that when a stock starts on a manipulated advance, it is seldom allowed to react as much as 3 points until the move is completed. If it reacts 3 points, it may mean trouble with the deal, although there are cases where such reactions are allowed for the purpose of shaking out following. Here, again, something can be left to judgment.\n\nBut the great thing is having bought a stock and having got fairly away from the purchase price, not to be in too great a hurry about selling, provided that the general market is bullish. In a bear market, the whole proceeding ought to be reversed, the operator taking the short side instead of the long, but in other respects applying the same rule.\n\nWe do not wish to be understood as saying that there is any sure way of making money in stocks, but the principle of buying after a period of steadiness in prices, stopping losses and letting profits run will, as a matter of statistical record, beat most people's guessing at what is going to occur."
+    },
+    {
+      "title": "The Out-of-Town Trader: Commissions and the Distance Advantage",
+      "concept": null,
+      "category": "psychology",
+      "tags": [
+        "neutral",
+        "commissions",
+        "rumor",
+        "office-trader",
+        "equities",
+        "swing-trading"
+      ],
+      "synopsis": "Chapter XIV addresses whether proximity to Wall Street is an advantage, arguing that fixed commission costs demand traders target larger point moves, and that a trader isolated from live quotes and rumors is actually shielded from the fear-driven mistakes that plague those watching the tape.",
+      "signals": [
+        "Commission of $25 per 100 shares round trip eating into thin one-point profits",
+        "Targeting 4-5+ point moves so gains double expected losses",
+        "Rumor-driven scares causing tape-watchers to exit long positions with little or no profit after a month",
+        "A 5-point rise typically followed by a narrow-fluctuation period, giving time to exit before a real reversal"
+      ],
+      "psychology": "Proximity to the ticker exposes traders to rumors and small relapses that scare them out of otherwise sound positions; distance from the market removes this fear-driven noise, though it requires targeting larger, more deliberate profit objectives to overcome fixed commission costs.",
+      "keywords": {
+        "chart": [
+          "5-point rise consolidation",
+          "narrow fluctuation period",
+          "reversal near turning points"
+        ],
+        "news_sentiment": [
+          "Wall Street rumors",
+          "commission costs",
+          "out-of-town trader",
+          "tape watching fear"
+        ]
+      },
+      "content": "A correspondent asks: \"How can a man living at an interior city, where he sees quotations only once or twice a day, make money by trading in stocks?\"\n\nThis question touches a point which seems to find widespread acceptance, namely, that proximity to Wall Street is a special advantage in trading. It certainly is for some kinds of trading. If a man owns a seat on the Stock Exchange and pays no commissions, he can probably do best by operating for his own account on the floor of the exchange, although not every man with these facilities is able to make his profits exceed his losses.\n\nFor practical purposes, it may be said that most traders in or out of Wall Street are handicapped by the commission of $25 for buying and selling 100 shares of stock. There probably are some evasions of the commission rule, but as far as individual operators are concerned commissions are not much evaded.\n\nA commission of $12.50 for buying and as much more for selling 100 shares of stock is insignificant if there are ten or even five points difference between the buying and selling price. But the commission is serious if the difference between the buying and the selling price is only one point. A man who started in to trade for one point profit and pays commission would inevitably give all his money to his broker in the course of time.\n\nThe ordinary operator must always endeavor to get comparatively large profits. He should not buy unless he feels warranted in believing that the stock which he selects will go up four or five points, so that when he makes he will get double his loss when he loses. In trading for five or ten point turns, the operator at an interior city has one advantage. He does not hear the rumors and see sudden movements in prices which are the bane of the office trader.\n\nWall Street is often full of people to-day who have been long of the market for a month, but who have made little or no money, because they have been scared out by rumors and by small relapses. The man who does not see the market escapes this. The greatest advantage resting upon the out of town operator is the fact that sometimes the market will change its character so rapidly as to convert a profit into a loss or establish a loss larger than he intended to take before he knows it. This, however, does not occur as frequently as most people seem to suppose.\n\nIt is rather exceptional for the market, having run several points in one direction, to reverse the movement suddenly and without considerable fluctuations near the turning points. Such cases do occur, but they are unusual. After a 5-point rise, a stock usually has a period during which fluctuations are narrow and which are maintained long enough to give the out-of-town trader plenty of time to get out if he dislikes the appearance of the trading. Stop orders are the special protection of the out-of-town trader, who, if he will stick to stable stocks, can almost always cut his loss or save his profit at any spot where he deems wise."
+    },
+    {
+      "title": "Value-Based Patient Accumulation Strategy",
+      "concept": "Buying Below Intrinsic Value with Patience",
+      "category": "psychology",
+      "tags": [
+        "bullish",
+        "accumulation",
+        "value",
+        "patience",
+        "manipulation",
+        "equities"
+      ],
+      "synopsis": "Nelson advises the out-of-town trader to buy only a demonstrated undervalued stock after the market's normal setback from a high, then hold through a dull, unmoving period without fear, and to trail a stop once the stock finally begins to advance rather than selling into initial strength.",
+      "signals": [
+        "Purchase timed after a normal setback (e.g., ~4 points following a 10-point advance across active stocks)",
+        "Stock remaining flat/dull while other stocks advance, requiring extended patience",
+        "Stock finally beginning to move after being dull — a sign others have discovered the undervaluation",
+        "Stop order placed about 2 points back from the top once price has advanced 2-3 points, then trailed upward"
+      ],
+      "psychology": "Most holders of a stagnant stock sell out of fear the moment it starts to move, worried dullness will return; Nelson argues this is precisely the wrong instinct — the onset of movement signals other participants recognizing the undervaluation, and the operator must resist herd impatience and rumor-driven distraction to let accumulation and manipulation by others carry the price to fair value.",
+      "keywords": {
+        "chart": [
+          "undervalued stock setup",
+          "post-setback entry",
+          "basing/dull period",
+          "breakout from consolidation",
+          "trailing stop 2 points"
+        ],
+        "news_sentiment": [
+          "value below intrinsic worth",
+          "market manipulation discovery",
+          "patient accumulation",
+          "unbiased trading from a distance"
+        ]
+      },
+      "content": "The out-of-town trader wants to begin his campaign with a conviction that the stock which he buys is selling below its value. This should not only be a conviction, but a demonstrated conviction, which cannot be shaken if, at the outset, the price declines instead of advances. Having determined on his stock from the viewpoint of value, he should, if possible, wait about buying until the general market has had its normal setback from a high point.\n\nIf twenty active stocks have advanced 10 points, a normal setback would be four points, and then, in an extended period of rising prices, would be the time to make the initial purchase. The operator should then take in a great stock of patience. He will see other stocks go up and his stock stand still. He will see and hear daily that something else is making riches for traders, but he must shut his ears to these statements, even if they are right as far as fluctuations go. He must just sit on his stock, which is intrinsically below its value, until the other people observe that it is selling too low and begin to buy it or manipulate it.\n\nThe tendency with most people holding a stock which does not move for a time is to sell the stock about as soon as it begins to move, through fear that it will again become dull. This is just the time not to sell, but, if anything, to buy more on the idea that other people have discovered that the price is below value. After the price has moved up two or three points, it is well to put in a stop order perhaps two points back from the top and follow the rise in the stock with the stop order disregarding current reports and waiting until the price is either up to the value or until market conditions make taking a profit judicious, provided always that a sudden setback does not close out the transaction.\n\nAn out-of-town operator can do all this just as well as an office trader and in some respects better. Some of the large operators like to go away from the market and work from Newport or Saratoga or other distant points in order to look at the trading with an unbiased mind and without being unsettled by the rumors that always grow out of any special move. The outsider who will wisely study values and market conditions and then exercise patience enough for six men will be likely to make money in stocks."
+    }
+  ]
+}

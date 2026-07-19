@@ -1,0 +1,176 @@
+{
+  "book": "lefevre-1923-reminiscences-of-a-stock-operator",
+  "chapter": "10_entvfour",
+  "passage": 0,
+  "units": [
+    {
+      "title": "Public's Craving for Tips and the Broker's Conflict of Interest",
+      "concept": null,
+      "category": "psychology",
+      "tags": [
+        "tip-taking",
+        "broker-conflict-of-interest",
+        "market-letters",
+        "commissions",
+        "forward-looking",
+        "insider-selling"
+      ],
+      "synopsis": "The public's constant desire to be told what to do sustains tip-giving, but brokers' market letters are compromised because they are paid by commissions now while the market itself prices in conditions six to nine months ahead.",
+      "signals": [
+        "market letters justifying purchases mainly by today's earnings rather than the outlook six to nine months out",
+        "a broker urging clients into a stock while insiders or manipulators are quietly selling into that same demand",
+        "advice framed as 'cheap' based on present numbers without addressing whether that earnings rate will hold"
+      ],
+      "psychology": "The public always wants to be told rather than think for itself, which sustains tip-giving; brokers, dependent on commissions, are structurally incentivized to give forward-looking advice a lower priority than getting trades placed now.",
+      "keywords": {
+        "chart": [
+          "market letter recommendation vs price trend",
+          "broker buy rating divergence from insider activity"
+        ],
+        "news_sentiment": [
+          "broker research note bullish",
+          "insider selling while brokerage recommends buy",
+          "tip sheet stock recommendation"
+        ]
+      },
+      "content": "I I he public always wants to be told. That is what\nmakes tip-giving and tip-taking universal practices. It\nis proper that brokers should give their customers\ntrading advice through the medium of their market\nletters as well as by word of mouth. But brokers should\nnot dwell too strongly on actual conditions because the\ncourse of the market is always from six to nine months\nahead of actual conditions. Today's earnings do not\njustify brokers in advising their customers to buy stocks\nunless there is some assurance that six or nine months\nfrom today the business outlook will warrant the belief\nthat the same rate of earnings will be maintained. If on\nlooking that far ahead you can see, reasonably clearly,\nthat conditions are developing which will change the\npresent actual power, the argument about stocks being\ncheap today will disappear. The trader must look far\nahead, but the broker is concerned with getting\ncommissions now; hence the inescapable fallacy of the\naverage market letter. Brokers make their living out of\ncommissions from the public and yet they will try to\ninduce the public through their market letters or by word\nof mouth to buy the same stocks in which they have\nreceived selling orders from insiders or manipulators."
+    },
+    {
+      "title": "Insider Stock-Unloading Schemes Using Brokers",
+      "concept": "Insider Distribution Scheme",
+      "category": "general",
+      "tags": [
+        "distribution",
+        "insider-selling",
+        "manipulation",
+        "pump-and-dump",
+        "broker-conflict-of-interest",
+        "greed",
+        "bearish-supply"
+      ],
+      "synopsis": "Describes two related insider tactics for offloading large stock positions onto the public: arranging a hedged put/call deal with a broker so the broker profits risk-free while pushing the stock to clients, and flattering brokerage headmen with a 'generous' tip showing instant paper profit so they promote the stock themselves.",
+      "signals": [
+        "an insider offering a broker calls at successive higher prices plus a put at the market, guaranteeing the broker a safe, profitable way to move a large block",
+        "a single 'insider' quietly seeding the same tip to headmen across many large brokerage houses simultaneously",
+        "recipients of a tip that already shows a paper profit turning around and pushing it to their own customers"
+      ],
+      "psychology": "Brokers are drawn by easy, low-risk profit (the hedged put) into steering their client base toward a stock they haven't independently vetted; tipped insiders at brokerage firms feel gratitude and self-interest once they see an immediate profit, and unwittingly become the distribution network the original insider needed to sell into.",
+      "keywords": {
+        "chart": [
+          "unusual buying volume ahead of coordinated brokerage push",
+          "distribution near highs across multiple accounts"
+        ],
+        "news_sentiment": [
+          "multiple brokerages recommend same stock simultaneously",
+          "insider stock promotion to brokers",
+          "hot tip circulating trading desks"
+        ]
+      },
+      "content": "It often happens that an insider goes to the head of a\nbrokerage concern and says: \"I wish you'd make a market\nin which to dispose of 50,000 shares of my stock.\"\n\nThe broker asks for further details. Let us say that the\nquoted price of that stock is 50. The insider tells him: \"I\nwill give you calls on 5000 shares at 45 and 5000 shares\nevery point up for the entire fifty thousand shares. I also\nwill give you a put on 50,000 shares at the market.\"\n\nNow, this is pretty easy money for the broker, if he has a\nlarge following and of course this is precisely the kind of\nbroker the insider seeks. A house with direct wires to\nbranches and connections in various parts of the country\ncan usually get a large following in a deal of that kind.\nRemember that in any event the broker is playing\nabsolutely safe by reason of the put. If he can get his\npublic to follow he will be able to dispose of his entire\nline at a big profit in addition to his regular commissions.\n\nI have in mind the exploits of an \"insider\" who is well-\nknown in Wall Street.\n\nHe will call up the head customers' man of a large\nbrokerage house. At times he goes even further and calls\nup one of the junior partners of the firm. He will say\nsomething like this:\n\n\"Say, old man, I want to show you that I appreciate what\nyou have done for me at various times. I am going to give\nyou a chance to make some real money. We are forming a\nnew company to absorb the assets of one of our\ncompanies and we'll take over that stock at a big advance\nover present quotations. I'm going to send in to you 500\nshares of Bantam Shops at $65. The stock is now quoted\nat 72.\"\n\nThe grateful insider tells the thing to a dozen of the\nheadmen in various big brokerage houses. Now since\nthese recipients of the insider's bounty are in Wall Street\nwhat are they going to do when they get that stock that\nalready shows them a profit? Of course, advise every man\nand woman they can reach to buy that stock. The kind\ndonor knew this. They will help to create a market in\nwhich the kind insider can sell his good things at high\nprices to the poor public."
+    },
+    {
+      "title": "Deceptive Promotion: Partial-Payment Listings and Stock Splits",
+      "concept": null,
+      "category": "general",
+      "tags": [
+        "stock-split",
+        "recapitalization",
+        "promotion",
+        "vendibility",
+        "partial-payment",
+        "retail-investor",
+        "supply-increase"
+      ],
+      "synopsis": "Warns against two legal but deceptive promotional devices: allowing partial-payment trading in listed stocks (which lends false legitimacy) and juggling the capital stock through splits to make an expensive stock look cheaper and easier for the public to buy.",
+      "signals": [
+        "a stock offered to the public on a partial-payment plan while also being officially listed and quoted",
+        "capital stock increased purely to issue several new shares for each old one, with no underlying business change",
+        "a per-share price cut (e.g. from $1 to a fraction) marketed as making the stock 'easier' to buy"
+      ],
+      "psychology": "The public treats official listing/quotation and a lower nominal share price as implicit endorsements of value, and rarely stops to ask why a promoter wants the stock made easier to buy — the 'wise trader bewares of the Greeks bearing gifts.'",
+      "keywords": {
+        "chart": [
+          "stock split announcement",
+          "share price near round-number reduction"
+        ],
+        "news_sentiment": [
+          "stock split press release",
+          "capital stock increase announcement",
+          "partial payment plan trading"
+        ]
+      },
+      "content": "There are other devices of stock-selling promoters that\nshould be barred. The Exchanges should not allow\ntrading in listed stocks that are offered outside to the\npublic on the partial payment plan. To have the price\nofficially quoted gives a sort of sanction to any stock.\nMoreover, the official evidence of a free market, and at\ntimes the difference in prices, is all the inducement\nneeded.\n\nAnother common selling device that costs the unthinking\npublic many millions of dollars and sends nobody to jail\nbecause it is perfectly legal, is that of increasing the\ncapital stock exclusively by reason of market exigencies.\nThe process does not really amount to much more than\nchanging the color of the stock certificates.\n\nThe juggling whereby 2 or 4 or even 10 shares of new\nstock are given in exchange for one of the old, is usually\nprompted by a desire to make the old merchandise easily\nvendible. The old price was $1 per pound package and\nhard to move. At 25 cents for a quarter-pound box it\nmight go better; and perhaps at 27 or 30 cents.\n\nWhy does not the public ask why the stock is made easy\nto buy? It is a case of the Wall Street philanthropist\noperating again, but the wise trader bewares of the\nGreeks bearing gifts. It is all the warning needed. The\npublic disregards it and loses millions of dollars annually."
+    },
+    {
+      "title": "Legal Asymmetry Between Bearish and Bullish Rumors",
+      "concept": null,
+      "category": "behavioral-bias",
+      "tags": [
+        "bullish",
+        "bearish",
+        "rumor",
+        "regulation",
+        "asymmetry",
+        "misinformation",
+        "anonymous-tips"
+      ],
+      "synopsis": "The law punishes those who spread bearish rumors that depress a stock's price, but there is no equivalent penalty for those who spread unsigned bullish rumors that inflate a price, even though the public loses more money buying overpriced stock on anonymous optimism than it loses selling on bearish scares.",
+      "signals": [
+        "unsigned or anonymous 'insider' bullish statements circulating with no accountability",
+        "no scrutiny or penalty applied to overly optimistic rumors compared to pessimistic ones",
+        "calls for anyone stating facts or opinions about a stock's prospects to sign their name"
+      ],
+      "psychology": "The public accepts anonymous bullish tips with little skepticism while bearish rumor-spreaders are prosecuted as villains, revealing a systemic and legal bias toward believing and protecting good news over bad, which promoters and manipulators freely exploit.",
+      "keywords": {
+        "chart": [
+          "price spike on unconfirmed rumor",
+          "gap up on unsigned insider claim"
+        ],
+        "news_sentiment": [
+          "unsigned bullish rumor",
+          "anonymous insider tip",
+          "unverified takeover rumor",
+          "unsourced optimistic stock claim"
+        ]
+      },
+      "content": "The law punishes whoever originates or circulates rumors\ncalculated to affect adversely the credit or business of\nindividuals or corporations, that is, that tend to depress\nthe values of securities by influencing the public to sell.\nOriginally, the chief intention may have been to reduce\nthe danger of panic by punishing anyone who doubted\naloud the solvency of banks in times of stress. But of\ncourse, it serves also to protect the public against selling\nstocks below their real value. In other words the law of\nthe land punishes the disseminator of bearish items of\nthat nature.\n\nHow is the public protected against the danger of buying\nstocks above their real value? Who punishes the\ndistributor of unjustified bullish news items? Nobody; and\nyet, the public loses more money buying stocks on\nanonymous inside advice when they are too high than it\ndoes selling out stocks below their value as a\nconsequence of bearish advice during so-called \"raids.\"\n\nIf a law were passed that would punish bull liars as the\nlaw now punishes bear liars, I believe the public would\nsave millions.\n\nNaturally, promoters, manipulators and other\nbeneficiaries of anonymous optimism will tell you that\nanyone who trades on rumors and unsigned statements\n\nhas only himself to blame for his losses. One might as\nwell argue that any one who is silly enough to be a drug\naddict is not entitled to protection.\n\nThe Stock Exchange should help. It is vitally interested in\nprotecting the public against unfair practices. If a man in\nposition to know wishes to make the public accept his\nstatements of fact or even his opinions, let him sign his\nname. Signing bullish items would not necessarily make\nthem true. But it would make the \"insiders\" and\n\"directors\" more careful."
+    },
+    {
+      "title": "Line of Least Resistance and the Futility of Trading on Inside Tips",
+      "concept": "Line of Least Resistance",
+      "category": "trend-framework",
+      "tags": [
+        "trend",
+        "line-of-least-resistance",
+        "price-action",
+        "trend-reversal",
+        "inside-information",
+        "risk",
+        "bullish",
+        "bearish"
+      ],
+      "synopsis": "Price action itself is the best guide: a stock rising on continuous buying with only small natural reactions can safely be trailed without needing explanations, and when it turns down after a long rise with only small rallies, the line of least resistance has shifted downward — insiders will tip when to buy but stay silent on when to sell, and no trader can consistently beat the market on tips alone.",
+      "signals": [
+        "continuous buying keeping a stock rising with only small, natural pullbacks — trend intact, no explanation needed",
+        "after a long steady rise, the stock turns and grinds lower with only occasional small rallies — line of least resistance has flipped to downward",
+        "insiders freely share when to buy but go silent (or mislead) on when to sell, especially once they need public volume to exit",
+        "big professionals let in early by insiders end up in the same trap as the public once a large market is needed to distribute their position"
+      ],
+      "psychology": "The trader should trust observed price behavior over narrative, since those who genuinely know a stock's prospects have every incentive to stay silent or mislead once they themselves need liquidity to sell; leaning on inside tips instead of the tape creates false confidence and breaks traders faster than any real business setback.",
+      "keywords": {
+        "chart": [
+          "trend continuation with small pullbacks",
+          "trend reversal after prolonged advance",
+          "shift in line of least resistance",
+          "distribution at top before decline"
+        ],
+        "news_sentiment": [
+          "insider selling into strength",
+          "no explanation for stock decline",
+          "speculation on cause of trend reversal"
+        ]
+      },
+      "content": "The public ought always to keep in mind the elementals\nof stock trading. When a stock is going up no elaborate\nexplanation is needed as to why it is going up. It takes\ncontinuous buying to make a stock keep on going up. As\nlong as it does so, with only small and natural reactions\nfrom time to time, it is a pretty safe proposition to trail\nalong with it. But if after a long steady rise a stock turns\nand gradually begins to go down, with only occasional\nsmall rallies, it is obvious that the line of least resistance\nhas changed from upward to downward. Such being the\ncase why should any one ask for explanations? There are\nprobably very good reasons why it should go down, but\nthese reasons are known only to a few people who either\nkeep those reasons to themselves, or else actually tell the\npublic that the stock is cheap. The nature of the game as\nit is played is such that the public should realise that the\ntruth cannot be told by the few who know.\n\nMany of the so-called statements attributed to \"insiders\"\nor officials have no basis in fact. Sometimes the insiders\nare not even asked to make a statement, anonymous or\n\nsigned. These stories are invented by somebody or other\nwho has a large interest in the market. At a certain stage\nof an advance in the market-price of a security the big\ninsiders are not averse to getting the help of the\nprofessional element to trade in that stock. But while the\ninsider might tell the big plunger the right time to buy,\nyou can bet he will never tell when is the time to sell. That\nputs the big professional in the same position as the\npublic, only he has to have a market big enough for him\nto get out on. Then is when you get the most misleading\n\"information.\" Of course, there are certain insiders who\ncannot be trusted at any stage of the game. As a rule the\nmen who are the head of big corporations may act in the\nmarket upon their inside knowledge, but they don't\nactually tell lies. They merely say nothing, for they have\ndiscovered that there are times when silence is golden.\n\nI have said many times and cannot say it too often that\nthe experience of years as a stock operator has\nconvinced me that no man can consistently and\ncontinuously beat the stock market though he may make\nmoney in individual stocks on certain occasions. No\nmatter how experienced a trader is the possibility of his\nmaking losing plays is always present because\nspeculation cannot be made 100 per cent safe. Wall\nStreet professionals know that acting on \"inside\" tips will\nbreak a man more quickly than famine, pestilence, crop\nfailures, political readjustments or what might be called\nnormal accidents. There is no asphalt boulevard to\nsuccess in Wall Street or anywhere else. Why additionally\nblock traffic?"
+    }
+  ]
+}

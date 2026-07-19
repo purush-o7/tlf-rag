@@ -1,0 +1,104 @@
+{
+  "book": "mackay-1841-extraordinary-popular-delusions",
+  "chapter": "20_george-ripley",
+  "passage": 0,
+  "units": [
+    {
+      "title": "State Response to the Alchemy Delusion",
+      "concept": null,
+      "category": "behavioral-bias",
+      "tags": [
+        "neutral",
+        "speculative-mania",
+        "regulation",
+        "fear",
+        "greed",
+        "historical",
+        "crowd-psychology"
+      ],
+      "synopsis": "England first banned alchemy as a felony out of fear a tyrant could gain unlimited wealth, then reversed course decades later by licensing alchemists to pay off the crown's debts, showing how a speculative delusion can flip from being suppressed to being officially chased.",
+      "signals": [
+        "Legislation banning a speculative practice out of fear of its destabilizing potential",
+        "Reversal into official sponsorship once financial pressure (e.g. debt) makes the same impossible promise attractive",
+        "Formation of commissions to 'verify' an inherently impossible claim rather than dismiss it outright",
+        "Ambiguous or unreported outcomes from official inquiries into the scheme"
+      ],
+      "psychology": "Fear that unlimited wealth in the wrong hands could destabilize the state gives way to desperate hope that the same magical shortcut could solve real financial problems (crown debt) — suppression turning into complicity when self-interest is strong enough.",
+      "keywords": {
+        "chart": [],
+        "news_sentiment": [
+          "speculative mania regulation",
+          "get rich quick scheme",
+          "government sponsorship of speculation",
+          "sovereign debt desperation"
+        ]
+      },
+      "content": "While alchymy was thus cultivated on the continent of Europe, it was not\nneglected in the isles of Britain. Since the time of Roger Bacon, it had\nfascinated the imagination of many ardent men in England. In the year 1404\nan act of parliament was passed declaring the making of gold and silver to\nbe felony. Great alarm was felt at that time lest any alchymist should\nsucceed in his projects, and perhaps bring ruin upon the state by\nfurnishing boundless wealth to some designing tyrant, who would make use\nof it to enslave his country. This alarm appears to have soon subsided;\nfor, in the year 1455, King Henry VI., by advice of his council and\nparliament, granted four successive patents and commissions to several\nknights, citizens of London, chemists, monks, mass-priests, and others, to\nfind out the philosopher's stone and elixir, \"to the great benefit,\" said\nthe patent, \"of the realm, and the enabling of the king to pay all the\ndebts of the crown in real gold and silver.\" Prinn, in his _Aurum Reginæ_,\nobserves, as a note to this passage, that the king's reason for granting\nthis patent to ecclesiastics was, that \"they were such good artists in\ntransubstantiating bread and wine in the eucharist, and therefore the more\nlikely to be able to effect the transmutation of baser metals into\nbetter.\" No gold, of course, was ever made; and next year the king,\ndoubting very much of the practicability of the thing, took further\nadvice, and appointed a commission of ten learned men and persons of\neminence to judge and certify to him whether the transmutation of metals\nwere a thing practicable or no. It does not appear whether the commission\never made any report upon the subject."
+    },
+    {
+      "title": "George Ripley — The Confident Alchemist-Guru",
+      "concept": null,
+      "category": "psychology",
+      "tags": [
+        "neutral",
+        "charlatan",
+        "credibility",
+        "complex-system",
+        "unproven-claims",
+        "wealth-signal",
+        "historical"
+      ],
+      "synopsis": "George Ripley built decades of scholarly reputation, papal favor, and apparent enormous wealth around an elaborate twelve-stage system for producing the philosopher's stone, despite no gold ever actually being made.",
+      "signals": [
+        "An elaborate, jargon-heavy multi-step 'system' (the twelve gates) lending false legitimacy to an unproven claim",
+        "Conspicuous displays of wealth or generosity used as implicit 'proof' the method works",
+        "Prestigious credentials and institutional favor (papal chaplaincy) substituting for demonstrated results",
+        "Prolific written output reinforcing an image of expertise regardless of actual validity"
+      ],
+      "psychology": "Observers infer validity from confidence, elaborate complexity, and visible wealth rather than verified outcomes — Ripley's twelve-gate jargon and reported riches created an illusion of legitimacy that no actual gold ever supported.",
+      "keywords": {
+        "chart": [],
+        "news_sentiment": [
+          "philosopher's stone",
+          "unproven investment scheme",
+          "guru credibility",
+          "wealth signaling",
+          "complex jargon system"
+        ]
+      },
+      "content": "In the succeeding reign an alchymist appeared who pretended to have\ndiscovered the secret. This was George Ripley, the canon of Bridlington,\nin Yorkshire. He studied for twenty years in the universities of Italy,\nand was a great favourite with Pope Innocent VIII., who made him one of\nhis domestic chaplains, and master of the ceremonies in his household.\nReturning to England in 1477, he dedicated to King Edward IV. his famous\nwork, _The Compound of Alchymy_; or, _the Twelve Gates leading to the\nDiscovery of the Philosopher's Stone_. These gates he described to be\ncalcination, solution, separation, conjunction, putrefaction, congelation,\ncibation, sublimation, fermentation, exaltation, multiplication, and\nprojection; to which he might have added botheration, the most important\nprocess of all. He was very rich, and allowed it to be believed that he\ncould make gold out of iron. Fuller, in his _Worthies of England_, says\nthat an English gentleman of good credit reported, that in his travels\nabroad he saw a record in the island of Malta which declared that Ripley\ngave yearly to the knights of that island, and of Rhodes, the enormous sum\nof one hundred thousand pounds sterling to enable them to carry on the war\nagainst the Turks. In his old age he became an anchorite near Boston, and\nwrote twenty-five volumes upon the subject of alchymy, the most important\nof which is the _Duodecim Portarum_ already mentioned."
+    },
+    {
+      "title": "Ripley's Deathbed Renunciation",
+      "concept": null,
+      "category": "psychology",
+      "tags": [
+        "neutral",
+        "self-deception",
+        "renunciation",
+        "sunk-cost",
+        "false-belief",
+        "capitulation",
+        "historical"
+      ],
+      "synopsis": "Near death, Ripley admitted his life's work was based on opinion rather than proof and had been shown false, asking others to burn his books rather than trust them.",
+      "signals": [
+        "A long-held, publicly confident belief is quietly reversed only at the very end of a career or life",
+        "Explicit admission that prior conviction was never backed by actual proof",
+        "Instruction to destroy or discredit one's own prior work once its falseness becomes clear"
+      ],
+      "psychology": "Even deeply entrenched, decades-long conviction can collapse into full capitulation once trial and reality contradict it — the final admission mirrors how crowd delusions unwind only after prolonged, costly commitment to a false belief.",
+      "keywords": {
+        "chart": [],
+        "news_sentiment": [
+          "deathbed confession",
+          "reversal of belief",
+          "capitulation",
+          "admitting a scheme was false",
+          "sunk cost realization"
+        ]
+      },
+      "content": "Before he died, he seems to have acknowledged that he had mis-spent his life in this vain\nstudy, and requested that all men, when they met with any of his books,\nwould burn them, or afford them no credit, as they had been written merely\nfrom his opinion, and not from proof; and that subsequent trial had made\nmanifest to him that they were false and vain.[37]\n\n[37] Fuller's _Worthies of England_."
+    }
+  ]
+}

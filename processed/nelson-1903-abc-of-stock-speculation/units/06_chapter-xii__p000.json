@@ -1,0 +1,179 @@
+{
+  "book": "nelson-1903-abc-of-stock-speculation",
+  "chapter": "06_chapter-xii",
+  "passage": 0,
+  "units": [
+    {
+      "title": "The Danger of Overtrading on Thin Margins",
+      "concept": "Overtrading",
+      "category": "risk",
+      "tags": [
+        "risk-management",
+        "margin",
+        "position-sizing",
+        "capital-preservation",
+        "neutral",
+        "equities"
+      ],
+      "synopsis": "Trading in large lots relative to one's capital (e.g. 100 shares on a 10% margin) leaves no room to absorb the inevitable losing trades, even though the same capital spread over fewer shares (e.g. 10 shares) would let a trader survive losses and recover.",
+      "signals": [
+        "Position size relative to capital exceeds what a normal string of losses can absorb",
+        "A single stop-out at 2% margin consumes a large fraction of total capital",
+        "Trader is forced to average or add position with little capital cushion left",
+        "Historical trading record shows roughly six profits to four losses, with losses running 50-65% of gross profits"
+      ],
+      "psychology": "Beginners and undercapitalized traders overestimate how much margin justifies a given lot size, ignoring that no one can consistently buy the bottom or sell the top; overtrading strips away the margin of safety needed to trade calmly.",
+      "keywords": {
+        "chart": [
+          "margin call",
+          "stop loss level",
+          "position sizing",
+          "drawdown"
+        ],
+        "news_sentiment": [
+          "overtrading",
+          "margin trading risk",
+          "retail speculator losses",
+          "leverage"
+        ]
+      },
+      "content": "A frequent inquiry is : \"Can I trade in stocks on a capi-\ntal of $100, buying on a scale up and stopping my loss so\nas to protect my original capital ?\"\n\nThere are a great many people in the United States who\nthink about trading in stocks on a capital of $100 or $200.\nMany of them believe that if a thousand dollars is a\nproper 10 per cent, margin for trading in 100 shares, $100\nmust be a fair margin for trading in 10 shares. We re-\ngard this reasoning as sound, but dissent from the con-\nclusion that $1,000 justifies trading in 100 share lots.\n\nThe reason is that nobody can hope to buy at the bottom\nor to sell at the top ; or to be right all the time or to avoid\nlosses. Making money in stocks for most people resolves\nitself into a series of transactions in which we may say\nthere are six profits and four losses, resulting in a net\ngain. The experience of good traders shows that the oper-\nating expenses in trading, that is to say, the ratio of losses\nto profits, run from 50 to 65 per cent, of the total profits.\n' A man who may have made $10,000 gross in trading in\na specified time will be very likely to have lost from $5,000\nto $6,0D0 gross in the same time, leaving a net profit of\nfrom $4,000 to $5,000. Profits and losses run in streaks.\nThere will be times of all profit and no loss, and times of\nall loss and no profit. But the average even for those who\nhave learned to trade in stocks and who have abundant\ncapital for their operations works out less than half of the\ngross profits as net profits.\n\nWhat chance is there for 10 per cent, to carry a specula-\ntor and especially a beginner through the losses which are\nalmost certain to come before he can accumulate any sub-\nstantial profit? It is possible to say that if an operator\nhad done this or that, buying at the right time and selling\nat the right time, 10 per cent, would have been ample. But,\nthere is a great difference between seeing what might have\nbeen done in the past and undertaking to do something for\nthe future.\n\nThe man who wishes to trade in stocks and who has\nonly $100 to lose, should, in our opinion, adopt one of two\ncourses. He should buy outright one share of some stock\nbelow par and below its value and wait until the advance\nin that stock to its value gives him a profit of 5 or 10\nper cent, as the case may be. This is probably the surest\nway.\n\nThe other way is to buy two or three shares on margin,\nprotecting the account by a stop order at about two points\nfrom the purchase price. Brokers generally are not anx-\nious to take such small lots, but if a broker believes that\na customer is trading on right lines, and is likely to make\nmoney, he will go out of his way considerably to serve\nthat customer under a belief that he will be worth some-\nthing in the future. Nine brokers out of ten would say\nthat an attempt to trade in stocks on a capital of $100 was\nabsurd. But, it would not be absurd if the trading basis\nwere made two shares, as that would give the trader time\nin which to recover from his losses as well as some confi-\ndence in acting at the proper time and would be a sort\nof school in which experience could be gained.\n\nWe think exactly the same reasoning holds good with\nregard to trading in 100-share lots on a basis of $1,000.\nBrokers accept such orders readily enough, but it is none\nthe less over-trading, and none the less likely to result in\nthe loss of the trader's capital. The man who buys 100\nshares on a 10 per cent, margin and stops his loss at 2\nper cent, has lost nearly one-quarter of his capital. He\ntries again and perhaps makes 1 per cent. net. His third\nventure results in a loss of 3 per cent, more and in a nearly\ntotal loss of confidence, leading him probably to sell short\njust when he ought to have averaged, thereby completing\nthe sacrifice of his money.\n\nIf the same man with a capital of $1,000 had begun\nwith 10 shares he could have stood his loss; he would\nhave had courage to average or to buy something else at a\nlow point and would very likely come out ahead."
+    },
+    {
+      "title": "Fear Overrides Judgment When Risk Is Too Large",
+      "concept": "Loss Aversion",
+      "category": "behavioral-bias",
+      "tags": [
+        "fear",
+        "loss-aversion",
+        "position-sizing",
+        "discipline",
+        "neutral",
+        "psychology"
+      ],
+      "synopsis": "When capital at risk is disproportionately large relative to a trader's account, decisions shift from clear judgment to fear-driven reactions, causing the trader to act opposite to what sound analysis would dictate.",
+      "signals": [
+        "Paper/theoretical trading shows consistent profits because nothing is truly at risk",
+        "Live trading with oversized risk produces decisions that contradict prior stated judgment",
+        "Trader feels unable to cut losses, double up, or switch positions calmly due to a too-thin safety margin"
+      ],
+      "psychology": "A trader's judgment is clear when risk is small or hypothetical, but as soon as real risk becomes large relative to capital, fear replaces judgment, driving instinctive, often wrong, reactions instead of reasoned decisions — the core mechanism behind loss aversion under pressure.",
+      "keywords": {
+        "chart": [
+          "forced liquidation",
+          "panic exit",
+          "capitulation candle"
+        ],
+        "news_sentiment": [
+          "trader psychology",
+          "fear-driven selling",
+          "risk of ruin",
+          "emotional trading"
+        ]
+      },
+      "content": "Almost any man can show profits in stock by assuming\nthat he would do so and so at various conditions of the\nmarket. He succeeds theoretically in this way because\nthere is nothing at risk and his judgment is clear. The\nmoment, however, that he has a risk which is very large\nin proportion to his capital, he consults his fears instead\nof his judgment, and does in practice exactly opposite what'\nhe would have done had his transactions been purely\nacademic.\n\nThe remedy for this is to keep transactions down to a\npoint, as compared with capital, which leaves the judg-\nment clear and affords ample ability to cut loss after loss\nshort; to double up; to take hold of something else, and\ngenerally to act easily and fearlessly instead of under the\nconstraint which inevitably comes from a knowledge that\nthe margin of safety is so small as to leave no room for\nanything except a few anxious gasps before the account\nis closed."
+    },
+    {
+      "title": "Treat Speculation Like a Business, Not a Gamble for Quick Riches",
+      "concept": null,
+      "category": "psychology",
+      "tags": [
+        "mindset",
+        "expectations",
+        "discipline",
+        "neutral",
+        "long-term",
+        "equities"
+      ],
+      "synopsis": "Traders should aim for modest, realistic annual returns (around 12% per annum) rather than chasing outsized weekly gains, applying the same prudence to stock trading that they would to running a store or factory.",
+      "signals": [
+        "Realistic annualized return targets versus unrealistic weekly profit expectations",
+        "Consistency between how a person manages a conventional business and how they manage a trading account"
+      ],
+      "psychology": "People who are careful and prudent in ordinary business often abandon that discipline when speculating in stocks, seduced by the prospect of rapid, outsized gains rather than steady compounding.",
+      "keywords": {
+        "chart": [],
+        "news_sentiment": [
+          "realistic trading returns",
+          "get-rich-quick trading",
+          "trading discipline",
+          "speculation vs investment"
+        ]
+      },
+      "content": "If people with either large or small capital would look\nupon trading in stocks as an attempt to get 12 per cent,\nper annum on their money instead of 50 per cent, weekly,\nthey would come out a good deal better in the long run.\nEverybody knows this in its application to his private busi-\nness, but the man who is prudent and careful in carrying\non a store, a factory or a real estate business seems to think\nthat totally different methods should be employed in deal-\ning in stocks. Nothing is further from the truth."
+    },
+    {
+      "title": "Trading Approach for the Out-of-Town Speculator",
+      "concept": "Position Trading",
+      "category": "trend-framework",
+      "tags": [
+        "position-trading",
+        "long-term",
+        "broad-market",
+        "patience",
+        "neutral",
+        "equities"
+      ],
+      "synopsis": "Traders who cannot watch the ticker closely should avoid quick turns and instead trade on broad convictions about the general market's probable course and the relative value of specific stocks, holding positions patiently as quasi-investments.",
+      "signals": [
+        "Inability to monitor market fluctuations hourly or via private wire",
+        "Trading decisions based on well-considered convictions about the general market direction rather than short-term ticker activity",
+        "Selecting stocks for price relative to underlying value rather than for current activity or 'points'",
+        "Buying after general market declines and holding through fluctuations until a satisfactory profit appears"
+      ],
+      "psychology": "The ability to turn quickly, available to in-Street operators watching the ticker, is often a disadvantage because it invites turning at the wrong time out of impulse rather than considered judgment.",
+      "keywords": {
+        "chart": [
+          "general market decline",
+          "broad market trend",
+          "railway stocks",
+          "dividend yield"
+        ],
+        "news_sentiment": [
+          "out of town investor",
+          "long-term stock investing",
+          "railway earnings",
+          "market decline buying opportunity"
+        ]
+      },
+      "content": "A correspondent inquires: \"How can a man living at a\ndistance from Wall Street hope to follow the market close-\nly enough to make any money trading in stocks ?\"\n\nThis question comes to us in different forms frequently,\nand shows misapprehensions as to what is involved in suc-\ncessful trading. Many people seem to think that if an\noperator is in Wall Street, he can tell what the market is\ngoing to do. Nothing is further from the fact. The more\na man really knows ahout speculation, the less certain he\nbecomes in regard to any market movement, except as the\nresult of general conditions.\n\nThe distinction to be made between trading in the\nStreet and trading from out of town is clear in one point.\nThe operator who watches the ticker or blackboard can\nturn at very short notice, but the ability to turn quickly\noften proves a great disadvantage, because it leads to many\nturns at the wrong time.\n\nThe out of town speculator should not attempt to make\nquick turns, unless by private wire connections he is able\nto watch the market as a matter of business. The out of\ntown operator should trade on broad lines and from an\ninvestment standpoint. He should deal not in stocks that\nhappen to be active, and not on points but almost wliolly\non well considered convictions as to the probable course\nof the general market and the relative position of price to\nvalue of the special stocks in which he proposes to deal.\n\nThe first question to consider is what constitutes a spec-\nulative investment. We should say it meant in most cases\na railway stock paying regular dividends, publishing earn-\nings gross and net, at regular intervals and giving full\nparticulars of its financial and physical condition as often\nat least as once a year. If of tener, so much the better.\n\nIt is possible to derive fairly accurate knowledge of the\nvalue of such a stock. It should be considered essentially\nwith reference to its ability to maintain or increase its\ndividends. If the stock seems likely to continue a current\nrate of dividend, and the return on the cost is such as to\nmake it fairly satisfactory as an investment, it is a good\nstock to buy when, in sympathy with decline in the general\nmarket, it has fallen below its normal price.\n\nTake, for instance. Union Pacific common. A few\nmonths ago this stock was selling between 50 and 60, It\nwas paying 4 per cent, dividends, and the company was\nknown to be earning over 8 per cent. Here was the case\nof a stock obviously selling below its value. It has since\nrisen more than 30 points. There were other stocks, per-\nhaps not as cheap in point of value, but of which, much\nthat was favorable could be said. Three months ago the\nvalues of railway stocks generally were above their prices.\n\nNow, this can be said of very few stocks, and this fact\nought to make an outsider slow to buy. The chances are\nthat there will come, as there seems to be coming, declines\nwhich will carry prices back to a level where it will again\nbe prudent to buy. Suppose that time to arrive. The wise\ncourse for an outsider will be to buy of a good railroad\nstock, an amount he can easily purchase outright, and\nwhich he would be willing to hold as an investment in case\nthe price should decline. Should it then decline consid-\nerably it would probably be prudent for him to buy more,\nlowering his average, but only after careful revision of the\nfacts bearing upon the value and upon the general market.\n\nThis stock should be held without regard to current\nfluctuations, until it showed a satisfactory profit. Then\nit should- be sold and the operator should wait weeks or\nmonths if necessary for an opportunity to take it or some\nother stock back upon favorable terms.\n\nThe outsider who tries to follow the market from day\nto day, is not likely to have very marked success. The\noperator who selects investment properties carefully and\nbuys after the market has had general declines, and who\nexercises a good deal of patience both in waiting for the\ntime to buy and for the time to sell — who, in short, treats\nhis speculation as an investment, will be likely to make\nmoney in stocks as a rule."
+    },
+    {
+      "title": "Determining Value Through Earnings, Dividends, and Balance Sheet",
+      "concept": "Value Investing",
+      "category": "general",
+      "tags": [
+        "value",
+        "earnings",
+        "dividends",
+        "fundamentals",
+        "neutral",
+        "long-term",
+        "equities"
+      ],
+      "synopsis": "Buying stocks below their intrinsic value and selling once price catches up to value is a sound speculative-investment method, with value determined by the margin of safety over dividends, earnings trends, balance sheet soundness, and yield relative to price.",
+      "signals": [
+        "Stock price below computed value based on dividend margin of safety and earnings",
+        "Rising earnings without a corresponding rise in fixed charges, implying increased underlying value while price lags or declines",
+        "Stock yielding only a low return (e.g. around 3.5%) on investment relative to price, signaling it is 'dear'",
+        "Comparison of current price advances (e.g. 50-103%) against earnings growth to judge if stocks are cheap or dear"
+      ],
+      "psychology": "",
+      "keywords": {
+        "chart": [
+          "price versus earnings",
+          "dividend yield",
+          "valuation gap",
+          "price advance vs earnings growth"
+        ],
+        "news_sentiment": [
+          "stock valuation",
+          "dividend margin of safety",
+          "earnings growth",
+          "overvalued stocks 1902"
+        ]
+      },
+      "content": "A correspondent writes: \"Is there any way by which\nan outsider who cannot watch fluctuations of the market\nhourly can trade in stocks with a fair chance of making\nmoney ?\"\n\nWe think there are two methods by either of which an\noutsider has a fair speculative chance. The first is to buy\nstocks for investment; that is, to pay for tliem outright\nwhen they are selling below value and wait until they are\nup to value, getting the difference for a profit.\n\nValue is determined by the margin of safety over divi-\ndends, the size and tendency of earnings; the soundness\nof the balance sheet and of operating methods, and gen-\neral prospects for the future. This sounds rather compli-\ncated, but is not especially difficult to work out.\n\nFor instance, a year ago we almost daily pointed out\nthat earnings had greatly increased during the year past;\nthat fixed charges had not increased, hence that the actual\nvalue of stocks had advanced while prices had in most\ncases declined. It was obvious that this could not last;\nthat net earnings must decrease or prices advance. There\nwere then many stocks cheap on their earnings and this\nwas easily a matter of demonstration.\n\nIn the sflme sense it can now (1902) be said that most\nstocks are dear on their earnings. It is true that earnings\nhave increased somewhat over last year, but prices of many\nstocks have advanced from 50 to 103 per cent., and in v/hat-\never form the yardstick is applied the result is unfavor-\nable to value as compared with prices in a large number\nof the active stocks.\n\nWhen a stock sells at a price which returns only about\n3^ per cent, on the investment, it is obviously dear, except\nthere be some special reason for the established price. In\nthe long run, the prices of stocks adjust themselves to the\nreturn on the investment and while this is not a safe guide\nat all times it is a guide that should never be laid aside\nor overlooked. The tendency of prices over a considerable"
+    }
+  ]
+}

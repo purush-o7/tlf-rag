@@ -1,0 +1,189 @@
+{
+  "book": "nelson-1903-abc-of-stock-speculation",
+  "chapter": "03_chapter-ix",
+  "passage": 0,
+  "units": [
+    {
+      "title": "The Book Method of Tape Reading",
+      "concept": "Book Method (Tape Reading)",
+      "category": "price-action",
+      "tags": [
+        "neutral",
+        "accumulation",
+        "distribution",
+        "tape-reading",
+        "consolidation",
+        "manipulation",
+        "range-bound"
+      ],
+      "synopsis": "Recording each one-point price change over time produces horizontal lines during periods when a stock trades within a narrow range; a long such line can reveal that a stock is quietly being accumulated or distributed ahead of a larger move.",
+      "signals": [
+        "Stock shows a good degree of trading activity",
+        "Price stays within a narrow range (about 2 points) for an extended time",
+        "A long horizontal line forms in the point-by-point price record",
+        "Other traders begin buying or selling once the pattern is noticed"
+      ],
+      "psychology": "Informed operators or manipulators quietly build or unload a position while the market appears directionless; once the sideways accumulation/distribution becomes visible in the record, other traders pile in alongside them.",
+      "keywords": {
+        "chart": [
+          "horizontal price line",
+          "narrow trading range",
+          "point and figure chart",
+          "consolidation base",
+          "tape reading"
+        ],
+        "news_sentiment": [
+          "accumulation",
+          "distribution",
+          "institutional buying",
+          "insider accumulation",
+          "quiet buying"
+        ]
+      },
+      "content": "A correspondent writes : \"Is there any way of forecast-\ning the course of the market from the tape, from your rec-\nords of transactions or from the summarized movement\nof prices? Transactions must mean something, but how\ncan a trader tell what they mean?\"\n\nThis is an old question. There have been a variety of\nanswers but it is doubtful if any have been or can be\nwholly satisfactory. Several methods, however, are in\npractical use and at times afford suggestions.\n\nThere is what is called the book method. Prices are set\ndown, giving each change of 1 point as it occurs, forming\nthereby lines having a general horizontal direction but\nrunning into diagonals as the market moves up and down.\nThere come times when a stock with a good degree of\nactivity will stay within a narrow range of prices, say 2\npoints, until there has formed quite a long horizontal line\nof these figures. The formation of such a line sometimes\nsuggests that stock has been accumulated or distributed,\nand this leads other people to buy or sell at the same time.\nEecords of this kind kept for the last fifteen years seem\nto support the theory that the manipulation necessary to\nacquire stock is often times detected in this way."
+    },
+    {
+      "title": "The Theory of Double Tops",
+      "concept": "Double Top",
+      "category": "reversal",
+      "tags": [
+        "bearish",
+        "double-top",
+        "reversal",
+        "resistance",
+        "decline",
+        "failed-rally"
+      ],
+      "synopsis": "When a stock tops out, has a moderate decline, and then rallies back near its former high before receding a second time, that second decline is likely to run a significant distance, though the signal is not always reliable.",
+      "signals": [
+        "Price reaches a top and has a moderate decline",
+        "Price rallies back to near the previous highest figures",
+        "Price recedes again after failing near the prior high",
+        "Exceptions and missed signals occur frequently when relying on this pattern alone"
+      ],
+      "psychology": "The failure of price to convincingly exceed its prior high on the second attempt reflects exhausted buying demand at that resistance level.",
+      "keywords": {
+        "chart": [
+          "double top",
+          "twin peaks",
+          "resistance retest",
+          "failed breakout",
+          "lower high"
+        ],
+        "news_sentiment": [
+          "resistance rejection",
+          "stalled rally",
+          "failure to make new highs"
+        ]
+      },
+      "content": "Another method is what is called the theory of double\ntops. Kecords of trading show that in many cases when\na stock reaches top it will have a moderate decline and\nthen go back again to near the highest figures. If after\nsuch a move, the price again recedes, it is liable to decline\nsome distance.\n\nThose, however, who attempt to trade on this theory\nalone find a good many exceptions and a good many tini?c\nwhen signals are not given."
+    },
+    {
+      "title": "The Theory of Averages and Its Flaw",
+      "concept": "Theory of Averages",
+      "category": "behavioral-bias",
+      "tags": [
+        "neutral",
+        "swing-counting",
+        "mean-reversion",
+        "gamblers-fallacy",
+        "critique",
+        "probability"
+      ],
+      "synopsis": "Some traders expect advancing and declining days to balance out over time and trade on the expectation that a run of advances must soon be offset by declines, but this ignores that small swings sit inside larger ones and long uneven runs are common.",
+      "signals": [
+        "A series of consecutive advancing days is used to predict an imminent series of declining days",
+        "Reliance on short-run equality of advance/decline days"
+      ],
+      "psychology": "Reflects a gambler's-fallacy-like belief that outcomes must balance out in the short run, which breaks down because every possible combination of runs is equally liable to occur, including long uneven streaks.",
+      "keywords": {
+        "chart": [
+          "advance-decline streak",
+          "swing count",
+          "mean reversion setup"
+        ],
+        "news_sentiment": [
+          "overbought correction expected",
+          "market due for a pullback",
+          "streak of gains"
+        ]
+      },
+      "content": "There are those who trade on the theory of averages. It\nis true that in a considerable period of time the market\nhas about as many days of advance as it has of decline.\nIf there come a series of days of advance, there will almost\nsurely come the balancing days of decline.\n\nThe trouble with this system is that the small swings\nare always part of the larger swings, and while the ten-\ndency of events equally liable to happen is always toward\nequality, it is also true that every combination possible is\nliable to occur, and there frequently come long swings, or,\nin the case of stock trading, an extraordinary number of\ndays of advance or decline which fit properly into the\ntheory when regarded on a long scale, but which are cal-\nculated to upset any operations based on the expectation\nof a series of short swings."
+    },
+    {
+      "title": "Law of Action and Reaction",
+      "concept": "Law of Action and Reaction (Retracement Theory)",
+      "category": "trend-framework",
+      "tags": [
+        "bullish",
+        "bearish",
+        "retracement",
+        "reaction",
+        "primary-movement",
+        "secondary-movement"
+      ],
+      "synopsis": "A primary market movement is generally followed by a secondary reaction in the opposite direction of at least three-eighths of the primary move, and larger primary moves tend to produce proportionally larger reactions.",
+      "signals": [
+        "Measure the size of the primary advance or decline",
+        "Expect a reaction of at least 3/8 of that primary movement",
+        "A 10-point advance is likely followed by a 4-point-or-more relapse",
+        "A 20-point advance is likely followed by an 8-point-or-more decline",
+        "The further the primary movement extends, the larger the eventual reaction"
+      ],
+      "psychology": "",
+      "keywords": {
+        "chart": [
+          "retracement level",
+          "pullback percentage",
+          "reaction move",
+          "primary trend correction"
+        ],
+        "news_sentiment": [
+          "profit taking",
+          "market correction",
+          "pullback after rally"
+        ]
+      },
+      "content": "A much more practicable theory is that founded on the\nlaw of action and reaction. It seems to be a fact that a\nprimary movement in the market will generally have a sec-\nondary movement in the opposite direction of at least\nthree-eighths of the primary movement. If a stock ad-\nvances 10 points, it is very likely to have a relapse of 4\npoints or more. The law seems to hold good no matter\nhow far the advance goes. A rise of 20 points will not\ninfrequently bring a decline of 8 points or more.\n\nIt is impossible to tell in advance the length of any\nprimary movement, but the further it goes, the greater\nthe reaction when it comes, hence the more certainty of\nbeing able to trade successfully on that reaction."
+    },
+    {
+      "title": "Method of Responses and Reading the Market by Value",
+      "concept": "Method of Responses",
+      "category": "price-action",
+      "tags": [
+        "bullish",
+        "bearish",
+        "leading-stocks",
+        "manipulation",
+        "public-response",
+        "sentiment",
+        "value"
+      ],
+      "synopsis": "Large operators test sentiment by advancing a few leading stocks and watching whether the rest of the market follows (the public response); if it does not follow, the advance attempt is abandoned. The author argues the soundest way to read the market, however, is to judge whether prices are moving toward a stock's expected future value.",
+      "signals": [
+        "A large operator advances two or three leading stocks by buying or manipulation",
+        "Watch whether other stocks rise in response within the same period",
+        "Public response confirms bullish sentiment and predicts a further lift in leading stocks and the general market",
+        "If leading stocks advance but others fail to follow, the public is not buying and the advance attempt is discontinued",
+        "Compare current price to the stock's expected worth three to six months hence"
+      ],
+      "psychology": "The public follows the lead of visible strength in a few bellwether stocks, buying in once they see others rising; sophisticated operators and investors, by contrast, act on a considered judgment of underlying value rather than on price movement alone.",
+      "keywords": {
+        "chart": [
+          "leading stocks",
+          "market breadth",
+          "sector follow-through",
+          "bellwether stocks"
+        ],
+        "news_sentiment": [
+          "market sentiment",
+          "bellwether stock rally",
+          "intrinsic value",
+          "forward valuation",
+          "investor confidence"
+        ]
+      },
+      "content": "A method employed by some operators of large experi-\nence is that of responses. The theory involved is this:\nThe market is always under more or less manipulation.\nA large operator who is seeking to advance the market\ndoes not buy -everything on the list, but puts up two or\nthree leading stocks either by legitimate buying or by\nmanipulation. He then watches the effect on the other\nstocks. If sentiment is bullish, and people are disposed\nto take hold, those who see this rise in two or three stocks\nimmediately begin to buy other stocks and the market\nrises to a higher level. This is the public response, and is\nan indication that the leading stocks will be given an-\n~other lift and that the general market will follow.\n\nIf, however, leading stocks are advanced and others do\nnot follow, it is evidence that the public is not disposed to\nbuy. As soon as this is clear the attempt to advance prices\nIS generally discontinued. This method is employed more\nparticularly by those who watch the tape. But it^an be\nread, at the close of the day in our record of transactions\n'.by §e^ing what stocks were put up within specified hours\nand whether the general market followed or not. The\nbest way of reading the market is to read from the stand-\npoint of values. The market is not like a balloon plunging\n'hitlier and thither in the wind. As a whole, it represents\na serious, well considered effort on the part of far-sighted\nand well-informed men to adjust prices to such values as\nexist or which are expected to exist in the not too remote\nfuture. The thought with great operators is not whether\na price can be advanced, but whether the value of property\nwhich they propose to buy will lead investors and specu-\nlators six months hence to take stock at figures from 10\nto 20 points above present prices.\n\nIn reading the market, therefore, the main point is to\ndiscover what a stock can be expected to be worth three\nmonths hence and then to see whether manipulators or in-\nvestors are advancing the price of that stock toward those\nfigures. It is often possible to read movements in the\nmarket very clearly in this way. To know values is to\ncomprehend the meaning of movements in the market."
+    }
+  ]
+}

@@ -1,0 +1,166 @@
+{
+  "book": "mackay-1841-extraordinary-popular-delusions",
+  "chapter": "06_list-of-bubbles",
+  "passage": 3,
+  "units": [
+    {
+      "title": "Public Fury and Political Scapegoating After the Crash",
+      "concept": "Post-Bubble Scapegoating",
+      "category": "psychology",
+      "tags": [
+        "bearish",
+        "capitulation",
+        "fear",
+        "crowd-behavior",
+        "scapegoating",
+        "panic",
+        "retail"
+      ],
+      "synopsis": "After the South Sea Bubble collapsed, public rage demanded harsh punishment of anyone associated with the scheme, and even moderate voices urging restraint were branded as accomplices and threatened.",
+      "signals": [
+        "Lawmakers publicly competing to appear harshest toward the guilty",
+        "Calls to confiscate all assets of implicated parties regardless of individual guilt",
+        "Waves of petitions and public pressure demanding punishment of an entire class (e.g. 'directors')",
+        "Moderate or dissenting voices being accused of complicity for not joining the punitive frenzy"
+      ],
+      "psychology": "Once a bubble bursts, collective anger seeks visible targets and moral simplicity; the crowd punishes not only the guilty but anyone perceived as insufficiently punitive, converting financial loss into a search for scapegoats.",
+      "keywords": {
+        "chart": [
+          "South Sea Company 1720 stock price collapse",
+          "post-crash price action"
+        ],
+        "news_sentiment": [
+          "South Sea Bubble public outrage",
+          "parliamentary inquiry fraud scandal",
+          "political scapegoating after financial crisis",
+          "calls for confiscation of assets"
+        ]
+      },
+      "content": "The Lords were as zealous and as hasty as the Commons. The Bishop of Rochester said the scheme had been like a pestilence. The Duke of Wharton said the House ought to shew no respect of persons; that, for his part, he would give up the dearest friend he had, if he had been engaged in the project. The nation had been plundered in a most shameful and flagrant manner, and he would go as far as any body in the punishment of the offenders. Lord Stanhope said, that every farthing possessed by the criminals, whether directors or not directors, ought to be confiscated, to make good the public losses.\n\nDuring all this time the public excitement was extreme. We learn from Coxe's _Walpole_, that the very name of a South-Sea director was thought to be synonymous with every species of fraud and villany. Petitions from counties, cities, and boroughs, in all parts of the kingdom, were presented, crying for the justice due to an injured nation and the punishment of the villanous peculators. Those moderate men, who would not go to extreme lengths, even in the punishment of the guilty, were accused of being accomplices, were exposed to repeated insults and virulent invectives, and devoted, both in anonymous letters and public writings, to the speedy vengeance of an injured people."
+    },
+    {
+      "title": "Insider Self-Dealing and Corrupt Stock Allocation Exposed",
+      "concept": "Insider Self-Dealing",
+      "category": "general",
+      "tags": [
+        "bearish",
+        "insider-trading",
+        "corruption",
+        "distribution",
+        "manipulation",
+        "fraud"
+      ],
+      "synopsis": "Parliamentary investigation revealed that South Sea directors had given stock without real payment to government officials and had secretly sold their own shares back to the company, corrupt practices formally identified as a chief cause of the collapse in public credit.",
+      "signals": [
+        "Company insiders allocating stock to officials or lawmakers without genuine payment while legislation favorable to the company is pending",
+        "Directors secretly selling their own holdings back to the company they manage",
+        "Sudden resignation of an implicated official ahead of formal inquiry",
+        "Formal resolutions or committee findings naming specific corrupt practices as the cause of a credit collapse"
+      ],
+      "psychology": "Insiders quietly enriched themselves and secured political protection while the scheme was still being promoted to the public, showing that manipulation and self-dealing, not just naive speculation, can drive both a bubble's construction and its collapse.",
+      "keywords": {
+        "chart": [
+          "South Sea stock 1720 insider allocations"
+        ],
+        "news_sentiment": [
+          "director self-dealing scandal",
+          "stock given without payment to officials",
+          "Chancellor of the Exchequer resigns amid scandal",
+          "corrupt stock allocation investigation"
+        ]
+      },
+      "content": "The accusations against Mr. Aislabie, Chancellor of the Exchequer, and Mr. Craggs, another member of the ministry, were so loud, that the House of Lords resolved to proceed at once into the investigation concerning them. It was ordered, on the 21st of January, that all brokers concerned in the South-Sea scheme should lay before the House an account of the stock or subscriptions bought or sold by them for any of the officers of the Treasury or Exchequer, or in trust for any of them, since Michaelmas 1719. When this account was delivered, it appeared that large quantities of stock had been transferred to the use of Mr. Aislabie. Five of the South-Sea directors, including Mr. Edward Gibbon, the grandfather of the celebrated historian, were ordered into the custody of the black rod. Upon a motion made by Earl Stanhope, it was unanimously resolved, that the taking in or giving credit for stock without a valuable consideration actually paid or sufficiently secured; or the purchasing stock by any director or agent of the South-Sea company, for the use or benefit of any member of the administration, or any member of either House of Parliament, during such time as the South-Sea bill was yet pending in parliament, was a notorious and dangerous corruption. Another resolution was passed a few days afterwards, to the effect that several of the directors and officers of the company having, in a clandestine manner, sold their own stock to the company, had been guilty of a notorious fraud and breach of trust, and had thereby mainly caused the unhappy turn of affairs that had so much affected public credit. Mr. Aislabie resigned his office as Chancellor of the Exchequer, and absented himself from parliament, until the formal inquiry into his individual guilt was brought under the consideration of the legislature."
+    },
+    {
+      "title": "Knight's Escape and the Manhunt for the Company Treasurer",
+      "concept": "Insider Flight Before Reckoning",
+      "category": "behavioral-bias",
+      "tags": [
+        "bearish",
+        "flight",
+        "insider",
+        "panic",
+        "distribution",
+        "cover-up"
+      ],
+      "synopsis": "As parliamentary scrutiny intensified, the South Sea Company's treasurer fled the country with incriminating records, prompting an immediate government manhunt, a bounty, and the expulsion of implicated director-MPs from the House.",
+      "signals": [
+        "A key executive or treasurer disappearing along with company books and records",
+        "Escape via disguise or unconventional route timed just ahead of formal exposure",
+        "Authorities responding with rewards, port closures, or emergency legislative sessions",
+        "Company-affiliated lawmakers being formally summoned and then expelled from office"
+      ],
+      "psychology": "When exposure becomes imminent, the insider holding the most incriminating knowledge often flees first, and the scale of the ensuing manhunt itself deepens public conviction of how deep the wrongdoing runs.",
+      "keywords": {
+        "chart": [],
+        "news_sentiment": [
+          "company treasurer flees country",
+          "executive disappearance fraud investigation",
+          "director-MPs expelled from parliament",
+          "fugitive financial officer reward manhunt"
+        ]
+      },
+      "content": "In the mean time, Knight, the treasurer of the company, and who was entrusted with all the dangerous secrets of the dishonest directors, packed up his books and documents, and made his escape from the country. He embarked in disguise, in a small boat on the river, and proceeding to a vessel hired for the purpose, was safely conveyed to Calais. The Committee of Secrecy informed the House of the circumstance, when it was resolved unanimously that two addresses should be presented to the king; the first praying that he would issue a proclamation offering a reward for the apprehension of Knight; and the second, that he would give immediate orders to stop the ports, and to take effectual care of the coasts, to prevent the said Knight, or any other officers of the South-Sea company, from escaping out of the kingdom. The ink was hardly dry upon these addresses before they were carried to the king by Mr. Methuen, deputed by the House for that purpose. The same evening a royal proclamation was issued, offering a reward of two thousand pounds for the apprehension of Knight. The Commons ordered the doors of the House to be locked, and the keys to be placed on the table. General Ross, one of the members of the Committee of Secrecy, acquainted them that they had already discovered a train of the deepest villany and fraud that hell had ever contrived to ruin a nation, which in due time they would lay before the House. In the mean time, in order to a further discovery, the Committee thought it highly necessary to secure the persons of some of the directors and principal South-Sea officers, and to seize their papers. A motion to this effect having been made, was carried unanimously. Sir Robert Chaplin, Sir Theodore Janssen, Mr. Sawbridge, and Mr. F. Eyles, members of the House, and directors of the South-Sea company, were summoned to appear in their places, and answer for their corrupt practices. Sir Theodore Janssen and Mr. Sawbridge answered to their names, and endeavoured to exculpate themselves. The House heard them patiently, and then ordered them to withdraw. A motion was then made, and carried _nemine contradicente_, that they had been guilty of a notorious breach of trust--had occasioned much loss to great numbers of his majesty's subjects, and had highly prejudiced the public credit. It was then ordered that, for their offence, they should be expelled the House, and taken into the custody of the sergeant-at-arms. Sir Robert Chaplin and Mr. Eyles, attending in their places four days afterwards, were also expelled the House. It was resolved at the same time to address the king to give directions to his ministers at foreign courts to make application for Knight, that he might be delivered up to the English authorities, in case he took refuge in any of their dominions. The king at once agreed, and messengers were despatched to all parts of the continent the same night."
+    },
+    {
+      "title": "The Hypocrisy of Sir John Blunt, the Scheme's Architect",
+      "concept": "Hypocrisy of the Scheme's Architect",
+      "category": "psychology",
+      "tags": [
+        "bearish",
+        "hypocrisy",
+        "moral-facade",
+        "distribution",
+        "greed",
+        "insider"
+      ],
+      "synopsis": "Sir John Blunt, popularly blamed as the scheme's originator, publicly postured as a pious critic of avarice and corruption while having been the company's most active manager; when examined by the Lords he repeatedly refused to answer, and the ensuing confrontation contributed to Earl Stanhope's sudden death.",
+      "signals": [
+        "A key architect publicly moralizing against the very greed or corruption he practices",
+        "Refusal to answer direct questions under formal examination, citing prior testimony as a shield",
+        "Silence or evasiveness under questioning read by observers as tacit admission of guilt",
+        "Severe personal or political fallout arising directly from the confrontation over blame"
+      ],
+      "psychology": "The person most responsible for a scheme's excesses can simultaneously be its loudest moral critic, using a public reputation for piety and anti-corruption rhetoric to deflect suspicion from personal involvement.",
+      "keywords": {
+        "chart": [],
+        "news_sentiment": [
+          "scheme architect refuses to testify",
+          "director pious public image hypocrisy",
+          "parliamentary examination evasive answers",
+          "sudden death after political confrontation"
+        ]
+      },
+      "content": "Among the directors taken into custody was Sir John Blunt, the man whom popular opinion has generally accused of having been the original author and father of the scheme. This man, we are informed by Pope, in his epistle to Allen Lord Bathurst, was a dissenter, of a most religious deportment, and professed to be a great believer.[24] He constantly declaimed against the luxury and corruption of the age, the partiality of parliaments, and the misery of party spirit. He was particularly eloquent against avarice in great and noble persons. He was originally a scrivener, and afterwards became, not only a director, but the most active manager of the South-Sea company. Whether it was during his career in this capacity that he first began to declaim against the avarice of the great, we are not informed. He certainly must have seen enough of it to justify his severest anathema; but if the preacher had himself been free from the vice he condemned, his declamations would have had a better effect. He was brought up in custody to the bar of the House of Lords, and underwent a long examination. He refused to answer several important questions. He said he had been examined already by a committee of the House of Commons, and as he did not remember his answers, and might contradict himself, he refused to answer before another tribunal. This declaration, in itself an indirect proof of guilt, occasioned some commotion in the House. He was again asked peremptorily whether he had ever sold any portion of the stock to any member of the administration, or any member of either House of Parliament, to facilitate the passing of the bill. He again declined to answer. He was anxious, he said, to treat the House with all possible respect, but he thought it hard to be compelled to accuse himself. After several ineffectual attempts to refresh his memory, he was directed to withdraw. A violent discussion ensued between the friends and opponents of the ministry. It was asserted that the administration were no strangers to the convenient taciturnity of Sir John Blunt. The Duke of Wharton made a reflection upon the Earl Stanhope, which the latter warmly resented. He spoke under great excitement, and with such vehemence as to cause a sudden determination of blood to the head. He felt himself so ill that he was obliged to leave the House and retire to his chamber. He was cupped immediately, and also let blood on the following morning, but with slight relief. The fatal result was not anticipated. Towards evening he became drowsy, and turning himself on his face, expired. The sudden death of this statesman caused great grief to the nation. George I. was exceedingly affected, and shut himself up for some hours in his closet, inconsolable for his loss.\n\n[24] \"'God cannot love,' says Blunt, with tearless eyes,\n'The wretch he starves, and piously denies.' . . .\nMuch-injur'd Blunt! why bears he Britain's hate?\nA wizard told him in these words our fate:\n'At length corruption, like a gen'ral flood,\nSo long by watchful ministers withstood,\nShall deluge all; and av'rice, creeping on,\nSpread like a low-born mist, and blot the sun;\nStatesman and patriot ply alike the stocks,\nPeeress and butler share alike the box,\nAnd judges job, and bishops bite the Town,\nAnd mighty dukes pack cards for half-a-crown:\nSee Britain sunk in Lucre's forbid charms,\nAnd France reveng'd of Ann's and Edward's arms!'\n'Twas no court-badge, great Scriv'ner! fir'd thy brain,\nNor lordly luxury, nor city gain:\nNo, 'twas thy righteous end, asham'd to see\nSenates degen'rate, patriots disagree,\nAnd nobly wishing party-rage to cease,\nTo buy both sides, and give thy country peace.\"\n_Pope's Epistle to Allen Lord Bathurst_."
+    },
+    {
+      "title": "Knight's Continued Evasion Abroad",
+      "concept": "Insider Flight Before Reckoning",
+      "category": "behavioral-bias",
+      "tags": [
+        "bearish",
+        "flight",
+        "fugitive",
+        "legal-loophole",
+        "cover-up"
+      ],
+      "synopsis": "The fled treasurer Knight was tracked down and detained abroad but escaped again by invoking a foreign legal privilege that blocked extradition, illustrating how a fugitive from a collapsed scheme can exploit jurisdictional gaps to keep evading accountability.",
+      "signals": [
+        "A fugitive invoking local or foreign legal privileges to block extradition requests",
+        "Repeated escapes despite sustained diplomatic or governmental pressure",
+        "Public satire or caricature suggesting powerful figures quietly aided the fugitive's escape"
+      ],
+      "psychology": "Even after capture, an insider with resources and legal knowledge can continue evading consequences, and public satire reflects lingering suspicion that the powerful quietly protect their own.",
+      "keywords": {
+        "chart": [],
+        "news_sentiment": [
+          "fugitive extradition dispute",
+          "legal privilege blocks extradition",
+          "satirical caricature scandal escape",
+          "financial fugitive evades authorities abroad"
+        ]
+      },
+      "content": "Knight, the treasurer of the company, was apprehended at Tirlemont, near Liege, by one of the secretaries of Mr. Leathes, the British resident at Brussels, and lodged in the citadel of Antwerp. Repeated applications were made to the court of Austria to deliver him up, but in vain. Knight threw himself upon the protection of the states of Brabant, and demanded to be tried in that country. It was a privilege granted to the states of Brabant by one of the articles of the _Joyeuse Entrée_, that every criminal apprehended in that country should be tried in that country. The states insisted on their privilege, and refused to deliver Knight to the British authorities. The latter did not cease their solicitations; but in the mean time, Knight escaped from the citadel.\n\n[Illustration: BRABANT SCREEN.[25]]\n\n[25] The Brabant Screen. This caricature represents the Duchess of Kendal behind the \"Brabant Screen,\" supplying Mr. Knight with money to facilitate his escape; and is copied from a rare print of the time, in the collection of E. Hawkins, Esq."
+    }
+  ]
+}

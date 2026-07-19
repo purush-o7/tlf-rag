@@ -1,0 +1,118 @@
+{
+  "book": "mackay-1841-extraordinary-popular-delusions",
+  "chapter": "06_list-of-bubbles",
+  "passage": 0,
+  "units": [
+    {
+      "title": "The Bubble Companies of 1720",
+      "concept": "Speculative Bubble Mania",
+      "category": "psychology",
+      "tags": [
+        "greed",
+        "fomo",
+        "speculation",
+        "mania",
+        "ipo",
+        "fraud",
+        "capital-raise"
+      ],
+      "synopsis": "A catalogue of dozens of absurd, vague, or outright fraudulent joint-stock schemes—ranging from perpetual-motion wheels to a company whose purpose was secret—that the public nonetheless rushed to subscribe capital to during the South Sea Bubble.",
+      "signals": [
+        "A surge of new stock offerings with vague, implausible, or unverifiable business purposes",
+        "Capital figures announced (millions) wildly disproportionate to the stated business",
+        "Offerings that openly withhold their purpose from subscribers yet still attract money",
+        "Clustering of many unrelated 'hot' new issues in a short period"
+      ],
+      "psychology": "Greed and fear of missing out override due diligence; once speculative fever takes hold, the crowd will fund almost any scheme regardless of merit, assuming price appreciation alone guarantees profit.",
+      "keywords": {
+        "chart": [
+          "ipo mania",
+          "penny stock surge",
+          "new issue frenzy",
+          "speculative capital raise"
+        ],
+        "news_sentiment": [
+          "ipo boom",
+          "stock promotion scheme",
+          "get-rich-quick offering",
+          "bubble company",
+          "unverified business plan"
+        ]
+      },
+      "content": "The following Bubble-Companies were by the same order declared to be\nillegal, and abolished accordingly:\n\n1. For the importation of Swedish iron.\n\n2. For supplying London with sea-coal. Capital, three millions.\n\n3. For building and rebuilding houses throughout all England Capital,\nthree millions.\n\n4. For making of muslin.\n\n5. For carrying on and improving the British alum-works.\n\n6. For effectually settling the island of Blanco and Sal Tartagus.\n\n7. For supplying the town of Deal with fresh water.\n\n8. For the importation of Flanders lace.\n\n9. For improvement of lands in Great Britain. Capital, four millions.\n\n10. For encouraging the breed of horses in England, and improving of glebe\nand church lands, and for repairing and rebuilding parsonage and vicarage\nhouses.\n\n11. For making of iron and steel in Great Britain,\n\n12. For improving the land in the county of Flint. Capital, one million.\n\n13. For purchasing lands to build on. Capital, two millions.\n\n14. For trading in hair.\n\n15. For erecting salt-works in Holy Island. Capital, two millions.\n\n16. For buying and selling estates, and lending money on mortgage.\n\n17. For carrying on an undertaking of great advantage; but nobody to know\nwhat it is.\n\n18. For paving the streets of London. Capital, two millions.\n\n19. For furnishing funerals to any part of Great Britain.\n\n20. For buying and selling lands and lending money at interest. Capital,\nfive millions.\n\n21. For carrying on the royal fishery of Great Britain. Capital, ten\nmillions.\n\n22. For assuring of seamen's wages.\n\n23. For erecting loan-offices for the assistance and encouragement of the\nindustrious. Capital, two millions.\n\n24. For purchasing and improving leaseable lands. Capital, four millions.\n\n25. For importing pitch and tar, and other naval stores, from North\nBritain and America.\n\n26. For the clothing, felt, and pantile trade.\n\n27. For purchasing and improving a manor and royalty in Essex.\n\n28. For insuring of horses. Capital, two millions.\n\n29. For exporting the woollen manufacture, and importing copper, brass,\nand iron. Capital, four millions.\n\n30. For a grand dispensary. Capital, three millions.\n\n31. For erecting mills and purchasing lead-mines. Capital, two millions.\n\n32. For improving the art of making soap.\n\n33. For a settlement on the island of Santa Cruz.\n\n34. For sinking pits and smelting lead ore in Derbyshire.\n\n35. For making glass bottles and other glass.\n\n36. For a wheel for perpetual motion. Capital, one million.\n\n37. For improving of gardens.\n\n38. For insuring and increasing children's fortunes.\n\n39. For entering and loading goods at the Custom-house, and for\nnegotiating business for merchants.\n\n40. For carrying on a woollen manufacture in the North of England.\n\n41. For importing walnut-trees from Virginia, Capital, two millions.\n\n42. For making Manchester stuffs of thread and cotton.\n\n43. For making Joppa and Castile soap.\n\n44. For improving the wrought-iron and steel manufactures of this kingdom.\nCapital four millions.\n\n45. For dealing in lace, hollands, cambrics, lawns, &c. Capital, two\nmillions.\n\n46. For trading in and improving certain commodities of the produce of\nthis kingdom, &c. Capital three millions.\n\n47. For supplying the London markets with cattle.\n\n48. For making looking-glasses, coach-glasses, &c. Capital, two millions.\n\n49. For working the tin and lead mines in Cornwall and Derbyshire.\n\n50. For making rape-oil.\n\n51. For importing beaver fur. Capital, two millions.\n\n52. For making pasteboard and packing-paper.\n\n53. For importing of oils and other materials used in the woollen\nmanufacture.\n\n54. For improving and increasing the silk manufactures.\n\n55. For lending money on stock, annuities, tallies, &c.\n\n56. For paying pensions to widows and others, at a small discount.\nCapital, two millions.\n\n57. For improving malt liquors. Capital, four millions.\n\n58. For a grand American fishery.\n\n59. For purchasing and improving the fenny lands in Lincolnshire. Capital,\ntwo millions.\n\n60. For improving the paper manufacture of Great Britain.\n\n61. The Bottomry Company.\n\n62. For drying malt by hot air.\n\n63. For carrying on a trade in the river Oronooko.\n\n64. For the more effectual making of baize, in Colchester and other parts\nof Great Britain.\n\n65. For buying of naval stores, supplying the victualling, and paying the\nwages of the workmen.\n\n66. For employing poor artificers, and furnishing merchants and others\nwith watches.\n\n67. For improvement of tillage and the breed of cattle.\n\n68. Another for the improvement of our breed in horses.\n\n69. Another for a horse-insurance.\n\n70. For carrying on the corn trade of Great Britain.\n\n71. For insuring to all masters and mistresses the losses they may sustain\nby servants. Capital, three millions.\n\n72. For erecting houses or hospitals for taking in and maintaining\nillegitimate children. Capital, two millions.\n\n73. For bleaching coarse sugars, without the use of fire or loss of\nsubstance.\n\n74. For building turnpikes and wharfs in Great Britain.\n\n75. For insuring from thefts and robberies.\n\n76. For extracting silver from lead.\n\n77. For making china and delft ware. Capital, one million.\n\n78. For importing tobacco, and exporting it again to Sweden and the north\nof Europe. Capital, four millions.\n\n79. For making iron with pit coal.\n\n80. For furnishing the cities of London and Westminster with hay and\nstraw. Capital, three millions.\n\n81. For a sail and packing-cloth manufactory in Ireland.\n\n82. For taking up ballast.\n\n83. For buying and fitting out ships to suppress pirates.\n\n84. For the importation of timber from Wales. Capital, two millions.\n\n85. For rock-salt.\n\n86. For the transmutation of quicksilver into a malleable fine metal.\n\n[Illustration: CHANGE-ALLEY.[18]]\n\n[18] Stock-jobbing Card, or the humours of Change Alley. Copied\nfrom a print called _Bubblers' Medley_, published by\nCarrington Bowles."
+    },
+    {
+      "title": "Satirical Cards and Epigrams Mocking the Bubble",
+      "concept": "Public Ridicule as a Late-Stage Mania Signal",
+      "category": "behavioral-bias",
+      "tags": [
+        "greed",
+        "fomo",
+        "mania",
+        "satire",
+        "public-sentiment",
+        "distribution",
+        "crowd-behavior"
+      ],
+      "synopsis": "Even as caricatures, satirical playing cards, and epigrams openly mocked the bubble companies and the fools who bought into them, speculation continued unabated and proposed capital reached absurd totals—showing that public self-awareness of a mania does not stop the crowd from participating.",
+      "signals": [
+        "Widespread caricatures, jokes, and satirical media specifically targeting a hot speculative trend",
+        "Public commentary openly calling participants 'fools' or 'dupes' while the mania persists",
+        "Aggregate proposed/raised capital reaching sums wildly out of proportion to the real economy"
+      ],
+      "psychology": "The mania becomes self-aware—commentators and even participants recognize the folly in real time—yet greed and herd momentum override shame or rational skepticism, so ridicule fails to slow the buying.",
+      "keywords": {
+        "chart": [],
+        "news_sentiment": [
+          "bubble mockery",
+          "meme stock satire",
+          "market mania jokes",
+          "this time is different",
+          "everyone knows it's a bubble"
+        ]
+      },
+      "content": "Besides these bubbles, many others sprang up daily, in-spite of the\ncondemnation of the government and the ridicule of the still sane portion\nof the public. The print-shops teemed with caricatures, and the newspapers\nwith epigrams and satires, upon the prevalent folly. An ingenious\ncardmaker published a pack of South-Sea playing-cards, which are now\nextremely rare, each card containing, besides the usual figures, of a very\nsmall size, in one corner, a caricature of a bubble-company, with\nappropriate verses underneath. One of the most famous bubbles was\n\"Puckle's Machine Company,\" for discharging round and square cannon-balls\nand bullets, and making a total revolution in the art of war. Its\npretensions to public favour were thus summed up on the eight of spades:\n\n\"A rare invention to destroy the crowd\nOf fools at home instead of fools abroad.\nFear not, my friends, this terrible machine,\nThey're only wounded who have shares therein.\"\n\n[Illustration: TREE CARICATURE[19]]\n\n[19] Tree, surrounded by water; people climbing up the tree. One\nof a series of bubble cards, copied from the _Bubblers'\nMedley_, published by Carrington Bowles.\n\nThe nine of hearts was a caricature of the English Copper and Brass\nCompany, with the following epigram:\n\n\"The headlong-fool that wants to be a swopper\nOf gold and silver coin for English copper,\nMay, in Change Alley, prove himself an ass,\nAnd give rich metal for adultrate brass.\"\n\nThe eight of diamonds celebrated the company for the colonisation of\nAcadia, with this doggrel:\n\n\"He that is rich and wants to fool away\nA good round sum in North America,\nLet him subscribe himself a headlong sharer,\nAnd asses' ears shall honour him or bearer.\"\n\nAnd in a similar style every card of the pack exposed some knavish scheme,\nand ridiculed the persons who were its dupes. It was computed that the\ntotal amount of the sums proposed for carrying on these projects was\nupwards of three hundred millions sterling."
+    },
+    {
+      "title": "South Sea Stock: Parabolic Rise, Blow-off Top, and Reversal",
+      "concept": "Blow-off Top / Distribution Top",
+      "category": "reversal",
+      "tags": [
+        "bearish",
+        "blow-off-top",
+        "distribution",
+        "parabolic",
+        "reversal",
+        "insider-selling",
+        "1720",
+        "stock"
+      ],
+      "synopsis": "South Sea stock rose parabolically from 500 to 890 within days, then reversed sharply on a flood of sellers versus few buyers, was propped back up by directors' buying, and finally peaked at 1000% before insider selling by the chairman triggered distrust and a sustained decline.",
+      "signals": [
+        "A rapid, near-vertical price acceleration over just a few days (550 to 890)",
+        "A sudden imbalance of sellers over buyers producing a sharp reversal off the highs",
+        "Company/insider buying used to defend the price and restore confidence after a sharp drop",
+        "Price stalling in a range after an artificial recovery, then pushing to a final extreme high",
+        "Revelation of insider selling (the chairman and others) undermining confidence and preceding a multi-month decline"
+      ],
+      "psychology": "Euphoria and greed drive the crowd to keep buying into a parabolic move even after most participants believe the top is in; meanwhile insiders and profit-takers quietly sell into strength, and the eventual discovery of that insider selling turns lingering greed into distrust and fear.",
+      "keywords": {
+        "chart": [
+          "parabolic move",
+          "blow-off top",
+          "distribution top",
+          "failed rally",
+          "insider selling reversal"
+        ],
+        "news_sentiment": [
+          "insider selling",
+          "stock price manipulation",
+          "confidence crisis",
+          "bubble burst",
+          "directors selling shares"
+        ]
+      },
+      "content": "[Illustration: MERCHANT'S GATEWAY]\n\nIt is time, however, to return to the great South-Sea gulf, that swallowed\nthe fortunes of so many thousands of the avaricious and the credulous. On\nthe 29th of May, the stock had risen as high as five hundred, and about\ntwo-thirds of the government annuitants had exchanged the securities of\nthe state for those of the South-Sea company. During the whole of the\nmonth of May the stock continued to rise, and on the 28th it was quoted at\nfive hundred and fifty. In four days after this it took a prodigious leap,\nrising suddenly from five hundred and fifty to eight hundred and ninety.\nIt was now the general opinion that the stock could rise no higher, and\nmany persons took that opportunity of selling out, with a view of\nrealising their profits. Many noblemen and persons in the train of the\nking, and about to accompany him to Hanover, were also anxious to sell\nout. So many sellers, and so few buyers, appeared in the Alley on the 3d\nof June, that the stock fell at once from eight hundred and ninety to six\nhundred and forty. The directors were alarmed, and gave their agents\norders to buy. Their efforts succeeded. Towards evening, confidence was\nrestored, and the stock advanced to seven hundred and fifty. It continued\nat this price, with some slight fluctuation, until the company closed\ntheir books on the 22d of June.\n\nIt would be needless and uninteresting to detail the various arts employed\nby the directors to keep up the price of stock. It will be sufficient to\nstate that it finally rose to one thousand per cent. It was quoted at this\nprice in, the commencement of August. The bubble was then full-blown, and\nbegan to quiver and shake preparatory to its bursting.\n\nMany of the government annuitants expressed dissatisfaction against the\ndirectors. They accused them of partiality in making out the lists for\nshares in each subscription. Further uneasiness was occasioned by its\nbeing generally known that Sir John Blunt the chairman, and some others,\nhad sold out. During the whole of the month of August the stock fell, and\non the 2d of September it was quoted at seven hundred only."
+    }
+  ]
+}

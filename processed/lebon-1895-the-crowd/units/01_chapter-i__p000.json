@@ -1,0 +1,191 @@
+{
+  "book": "lebon-1895-the-crowd",
+  "chapter": "01_chapter-i",
+  "passage": 0,
+  "units": [
+    {
+      "title": "Formation of the Psychological Crowd and the Law of Mental Unity",
+      "concept": "Psychological Crowd / Law of Mental Unity",
+      "category": "psychology",
+      "tags": [
+        "neutral",
+        "herd-behavior",
+        "crowd-psychology",
+        "mass-sentiment",
+        "unconscious",
+        "sentiment-shift"
+      ],
+      "synopsis": "A crowd is not merely a large gathering of people but, under certain conditions, a fusion of individuals into a single collective mind in which personal identity dissolves and everyone's thoughts and feelings turn in one direction; this can happen even without physical co-location if a strong shared emotion (e.g., a major national event) links isolated individuals.",
+      "signals": [
+        "Large numbers of participants suddenly acting and reacting in unison",
+        "A shared strong emotional trigger (news, event, shock) uniting geographically dispersed individuals",
+        "Loss of individual differentiation in stated opinions/behavior across a group",
+        "Rapid convergence of sentiment/direction across otherwise dissimilar participants"
+      ],
+      "psychology": "Individuals lose their conscious, differentiated personality and merge into a provisional 'collective mind' that feels, thinks, and acts differently than any of them would alone — the raw material for herd behavior and mass sentiment swings.",
+      "keywords": {
+        "chart": [
+          "mass participation spike",
+          "volume surge with no news trigger",
+          "correlated moves across unrelated instruments",
+          "sentiment convergence"
+        ],
+        "news_sentiment": [
+          "crowd psychology",
+          "herd mentality",
+          "mass hysteria",
+          "collective sentiment shift",
+          "panic buying",
+          "panic selling"
+        ]
+      },
+      "content": "In its ordinary sense the word \"crowd\" means a gathering of\nindividuals of whatever nationality, profession, or sex, and\nwhatever be the chances that have brought them together. From\nthe psychological point of view the expression \"crowd\" assumes\nquite a different signification. Under certain given\ncircumstances, and only under those circumstances, an\nagglomeration of men presents new characteristics very different\nfrom those of the individuals composing it. The sentiments and\nideas of all the persons in the gathering take one and the same\ndirection, and their conscious personality vanishes. A\ncollective mind is formed, doubtless transitory, but presenting\nvery clearly defined characteristics. The gathering has thus\nbecome what, in the absence of a better expression, I will call\nan organised crowd, or, if the term is considered preferable, a\npsychological crowd. It forms a single being, and is subjected\nto the LAW OF THE MENTAL UNITY OF CROWDS.\n\nIt is evident that it is not by the mere fact of a number of\nindividuals finding themselves accidentally side by side that\nthey acquire the character of an organised crowd. A thousand\nindividuals accidentally gathered in a public place without any\ndetermined object in no way constitute a crowd from the\npsychological point of view. To acquire the special\ncharacteristics of such a crowd, the influence is necessary of\ncertain predisposing causes of which we shall have to determine\nthe nature.\n\nThe disappearance of conscious personality and the turning of\nfeelings and thoughts in a definite direction, which are the\nprimary characteristics of a crowd about to become organised, do\nnot always involve the simultaneous presence of a number of\nindividuals on one spot. Thousands of isolated individuals may\nacquire at certain moments, and under the influence of certain\nviolent emotions--such, for example, as a great national\nevent--the characteristics of a psychological crowd. It will be\nsufficient in that case that a mere chance should bring them\ntogether for their acts to at once assume the characteristics\npeculiar to the acts of a crowd. At certain moments half a dozen\nmen might constitute a psychological crowd, which may not happen\nin the case of hundreds of men gathered together by accident. On\nthe other hand, an entire nation, though there may be no visible\nagglomeration, may become a crowd under the action of certain\ninfluences.\n\nA psychological crowd once constituted, it acquires certain\nprovisional but determinable general characteristics. To these\ngeneral characteristics there are adjoined particular\ncharacteristics which vary according to the elements of which the\ncrowd is composed, and may modify its mental constitution.\nPsychological crowds, then, are susceptible of classification;\nand when we come to occupy ourselves with this matter, we shall\nsee that a heterogeneous crowd--that is, a crowd composed of\ndissimilar elements--presents certain characteristics in common\nwith homogeneous crowds--that is, with crowds composed of\nelements more or less akin (sects, castes, and classes)--and side\nby side with these common characteristics particularities which\npermit of the two kinds of crowds being differentiated.\n\nBut before occupying ourselves with the different categories of\ncrowds, we must first of all examine the characteristics common\nto them all. We shall set to work like the naturalist, who\nbegins by describing the general characteristics common to all\nthe members of a family before concerning himself with the\nparticular characteristics which allow the differentiation of the\ngenera and species that the family includes."
+    },
+    {
+      "title": "Variability of Crowd Mind and the Role of Environment on Character",
+      "concept": null,
+      "category": "behavioral-bias",
+      "tags": [
+        "neutral",
+        "regime-dependence",
+        "situational-behavior",
+        "volatility-regime",
+        "environment-driven",
+        "historical-example"
+      ],
+      "synopsis": "The character of a crowd is hard to pin down because it varies by race, composition, and the intensity of the triggering event, much as an individual's behavior is not fixed but shifts dramatically with a change in environment — illustrated by ordinary citizens turning savage during the French Revolution's upheaval and then reverting to normal once conditions calmed.",
+      "signals": [
+        "Behavior of the same participants differing sharply across calm vs. crisis regimes",
+        "Otherwise moderate actors turning extreme under acute stress/uncertainty",
+        "Reversion to normal conduct once the destabilizing event passes"
+      ],
+      "psychology": "Apparent uniformity of character is an illusion created by uniform environments; a sudden change in environment (a crisis, panic, or extreme event) can surface latent, otherwise-suppressed behavioral extremes in both individuals and crowds.",
+      "keywords": {
+        "chart": [
+          "regime change",
+          "volatility spike then mean reversion",
+          "crisis-driven extreme moves",
+          "post-crisis normalization"
+        ],
+        "news_sentiment": [
+          "crisis behavior",
+          "panic-driven overreaction",
+          "regime shift",
+          "extreme sentiment reversal",
+          "return to normalcy"
+        ]
+      },
+      "content": "It is not easy to describe the mind of crowds with exactness,\nbecause its organisation varies not only according to race and\ncomposition, but also according to the nature and intensity of\nthe exciting causes to which crowds are subjected. The same\ndifficulty, however, presents itself in the psychological study\nof an individual. It is only in novels that individuals are\nfound to traverse their whole life with an unvarying character.\nIt is only the uniformity of the environment that creates the\napparent uniformity of characters. I have shown elsewhere that\nall mental constitutions contain possibilities of character which\nmay be manifested in consequence of a sudden change of\nenvironment. This explains how it was that among the most savage\nmembers of the French Convention were to be found inoffensive\ncitizens who, under ordinary circumstances, would have been\npeaceable notaries or virtuous magistrates. The storm past, they\nresumed their normal character of quiet, law-abiding citizens.\nNapoleon found amongst them his most docile servants.\n\nIt being impossible to study here all the successive degrees of\norganisation of crowds, we shall concern ourselves more\nespecially with such crowds as have attained to the phase of\ncomplete organisation. In this way we shall see what crowds may\nbecome, but not what they invariably are. It is only in this\nadvanced phase of organisation that certain new and special\ncharacteristics are superposed on the unvarying and dominant\ncharacter of the race; then takes place that turning already\nalluded to of all the feelings and thoughts of the collectivity\nin an identical direction. It is only under such circumstances,\ntoo, that what I have called above the PSYCHOLOGICAL LAW OF THE\nMENTAL UNITY OF CROWDS comes into play."
+    },
+    {
+      "title": "The Collective Mind as an Emergent Combination, Not an Average",
+      "concept": "Crowd Mind as Emergent Combination",
+      "category": "behavioral-bias",
+      "tags": [
+        "neutral",
+        "emergent-behavior",
+        "non-linear",
+        "combination-not-average",
+        "crowd-psychology",
+        "metaphor"
+      ],
+      "synopsis": "A crowd's collective mind is not the sum or average of its members' individual minds; it is a genuinely new entity formed by their combination, analogous to living cells fusing into an organism or chemical bases and acids combining into a new compound with properties unlike either ingredient.",
+      "signals": [
+        "Group/market outcome diverging sharply from what any weighted average of participants' individual views would predict",
+        "Emergence of behavior (extreme moves, consensus narratives) not traceable to any single participant's rational view",
+        "Situations where 'wisdom of crowds' assumptions break down because the aggregate is qualitatively new, not a blend"
+      ],
+      "psychology": "Individuals possess a collective mind in a crowd that makes them feel, think, and act differently than in isolation — the group is a new, provisional being with its own emergent characteristics, not a statistical composite of its parts.",
+      "keywords": {
+        "chart": [
+          "price action decoupled from fundamentals",
+          "emergent trend not explained by individual order flow",
+          "consensus narrative divergence"
+        ],
+        "news_sentiment": [
+          "wisdom of crowds failure",
+          "emergent market narrative",
+          "collective mood shift",
+          "groupthink",
+          "consensus formation"
+        ]
+      },
+      "content": "Among the psychological characteristics of crowds there are some\nthat they may present in common with isolated individuals, and\nothers, on the contrary, which are absolutely peculiar to them\nand are only to be met with in collectivities. It is these\nspecial characteristics that we shall study, first of all, in\norder to show their importance.\n\nThe most striking peculiarity presented by a psychological crowd\nis the following: Whoever be the individuals that compose it,\nhowever like or unlike be their mode of life, their occupations,\ntheir character, or their intelligence, the fact that they have\nbeen transformed into a crowd puts them in possession of a sort\nof collective mind which makes them feel, think, and act in a\nmanner quite different from that in which each individual of them\nwould feel, think, and act were he in a state of isolation.\nThere are certain ideas and feelings which do not come into\nbeing, or do not transform themselves into acts except in the\ncase of individuals forming a crowd. The psychological crowd is\na provisional being formed of heterogeneous elements, which for a\nmoment are combined, exactly as the cells which constitute a\nliving body form by their reunion a new being which displays\ncharacteristics very different from those possessed by each of\nthe cells singly.\n\nContrary to an opinion which one is astonished to find coming\nfrom the pen of so acute a philosopher as Herbert Spencer, in the\naggregate which constitutes a crowd there is in no sort a\nsumming-up of or an average struck between its elements. What\nreally takes place is a combination followed by the creation of\nnew characteristics, just as in chemistry certain elements, when\nbrought into contact--bases and acids, for example--combine to\nform a new body possessing properties quite different from those\nof the bodies that have served to form it.\n\nIt is easy to prove how much the individual forming part of a\ncrowd differs from the isolated individual, but it is less easy\nto discover the causes of this difference."
+    },
+    {
+      "title": "Unconscious Hereditary Substratum as the True Driver of Crowd Behavior",
+      "concept": "Unconscious Herd Instinct",
+      "category": "behavioral-bias",
+      "tags": [
+        "neutral",
+        "unconscious-bias",
+        "instinct",
+        "irrationality",
+        "herd-behavior",
+        "conviction-vs-instinct"
+      ],
+      "synopsis": "Conscious, rational thought plays a minor role compared to unconscious, hereditary instincts; because people of vastly different intelligence share nearly identical underlying instincts, passions, and sentiments, crowds are driven far more by shared unconscious impulses than by reasoned analysis.",
+      "signals": [
+        "Market participants of wildly different sophistication reacting identically to fear/greed triggers",
+        "Stated rational justifications for a trade that don't match the emotional trigger behind it",
+        "Sentiment-driven moves (fear, hope, panic) that persist despite contrary fundamental analysis"
+      ],
+      "psychology": "Behind every avowed motive lie deeper, unavowed ones, and behind those still more hidden ones; the unconscious hereditary substratum (instincts, passions, feelings) is shared broadly across individuals regardless of intellect, and it is this shared unconscious layer — not reasoning — that crowds act on.",
+      "keywords": {
+        "chart": [
+          "fear-driven selloff",
+          "greed-driven melt-up",
+          "sentiment extremes disconnected from fundamentals",
+          "instinctive panic reaction"
+        ],
+        "news_sentiment": [
+          "fear and greed index",
+          "irrational exuberance",
+          "panic selling",
+          "herd instinct",
+          "unconscious bias",
+          "emotional trading"
+        ]
+      },
+      "content": "To obtain at any rate a glimpse of them it is necessary in the\nfirst place to call to mind the truth established by modern\npsychology, that unconscious phenomena play an altogether\npreponderating part not only in organic life, but also in the\noperations of the intelligence. The conscious life of the mind\nis of small importance in comparison with its unconscious life.\nThe most subtle analyst, the most acute observer, is scarcely\nsuccessful in discovering more than a very small number of the\nunconscious motives that determine his conduct. Our conscious\nacts are the outcome of an unconscious substratum created in the\nmind in the main by hereditary influences. This substratum\nconsists of the innumerable common characteristics handed down\nfrom generation to generation, which constitute the genius of a\nrace. Behind the avowed causes of our acts there undoubtedly lie\nsecret causes that we do not avow, but behind these secret causes\nthere are many others more secret still which we ourselves\nignore. The greater part of our daily actions are the result of\nhidden motives which escape our observation.\n\nIt is more especially with respect to those unconscious elements\nwhich constitute the genius of a race that all the individuals\nbelonging to it resemble each other, while it is principally in\nrespect to the conscious elements of their character--the fruit\nof education, and yet more of exceptional hereditary\nconditions--that they differ from each other. Men the most\nunlike in the matter of their intelligence possess instincts,\npassions, and feelings that are very similar. In the case of\nevery thing that belongs to the realm of sentiment--religion,\npolitics, morality, the affections and antipathies, &c.--the most\neminent men seldom surpass the standard of the most ordinary\nindividuals. From the intellectual point of view an abyss may\nexist between a great mathematician and his boot maker, but from\nthe point of view of character the difference is most often\nslight or non-existent."
+    },
+    {
+      "title": "Leveling Down: Crowds Accumulate Mediocrity and Stupidity, Not Collective Wisdom",
+      "concept": "Herd Mediocrity (Wisdom-of-Crowds Inversion)",
+      "category": "behavioral-bias",
+      "tags": [
+        "bearish",
+        "neutral",
+        "groupthink",
+        "dumb-money",
+        "consensus-risk",
+        "contrarian",
+        "smart-money-vs-crowd"
+      ],
+      "synopsis": "Because crowds only pool the ordinary, unconscious qualities common to all their members, they level participants down to the lowest common denominator — a committee of distinguished specialists decides no better than a gathering of fools; crowds accumulate stupidity, not collective genius, since intelligence and individuality are swamped by shared homogeneous instinct.",
+      "signals": [
+        "Consensus decisions by large, even expert-heavy, groups that fail to outperform naive/simple choices",
+        "Loss of individual analytical edge once a trader's view merges with prevailing crowd sentiment",
+        "Popular/majority positioning underperforming relative to informed contrarian positioning"
+      ],
+      "psychology": "In a crowd, individual intellectual aptitude is submerged; only the mediocre qualities shared by every average member survive, so the crowd is intellectually inferior to its most capable individual members — 'in crowds it is stupidity and not mother-wit that is accumulated,' setting up the crowd's tendency toward homogeneous, non-averaged, newly created (and often extreme) behavior.",
+      "keywords": {
+        "chart": [
+          "crowded consensus trade",
+          "overcrowded positioning unwind",
+          "retail herd chasing a trend",
+          "smart money divergence from popular sentiment"
+        ],
+        "news_sentiment": [
+          "dumb money vs smart money",
+          "consensus trade crowding",
+          "contrarian indicator",
+          "groupthink failure",
+          "popular opinion vs expert opinion",
+          "herd mediocrity"
+        ]
+      },
+      "content": "It is precisely these general qualities of character, governed by\nforces of which we are unconscious, and possessed by the majority\nof the normal individuals of a race in much the same degree--it\nis precisely these qualities, I say, that in crowds become common\nproperty. In the collective mind the intellectual aptitudes of\nthe individuals, and in consequence their individuality, are\nweakened. The heterogeneous is swamped by the homogeneous, and\nthe unconscious qualities obtain the upper hand.\n\nThis very fact that crowds possess in common ordinary qualities\nexplains why they can never accomplish acts demanding a high\ndegree of intelligence. The decisions affecting matters of\ngeneral interest come to by an assembly of men of distinction,\nbut specialists in different walks of life, are not sensibly\nsuperior to the decisions that would be adopted by a gathering of\nimbeciles. The truth is, they can only bring to bear in common\non the work in hand those mediocre qualities which are the\nbirthright of every average individual. In crowds it is\nstupidity and not mother-wit that is accumulated. It is not all\nthe world, as is so often repeated, that has more wit than\nVoltaire, but assuredly Voltaire that has more wit than all the\nworld, if by \"all the world\" crowds are to be understood.\n\nIf the individuals of a crowd confined themselves to putting in\ncommon the ordinary qualities of which each of them has his\nshare, there would merely result the striking of an average, and\nnot, as we have said is actually the case, the creation of new\ncharacteristics. How is it that these new characteristics are\ncreated? This is what we are now to investigate."
+    }
+  ]
+}

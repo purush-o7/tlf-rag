@@ -1,0 +1,103 @@
+{
+  "book": "mackay-1841-extraordinary-popular-delusions",
+  "chapter": "14_pietro-dapone",
+  "passage": 0,
+  "units": [
+    {
+      "title": "Pietro D'Apone's Legendary Reputation as a Sorcerer",
+      "concept": null,
+      "category": "psychology",
+      "tags": [
+        "neutral",
+        "reputation-inflation",
+        "narrative",
+        "guru-worship",
+        "superstition",
+        "historical",
+        "crowd-belief"
+      ],
+      "synopsis": "An eminent physician's genuine skill and success generate wealth and fame, which the crowd amplifies into an outlandish myth (mastery over seven spirits granting infallible expertise in every field).",
+      "signals": [
+        "a figure with real, verifiable expertise begins attracting exaggerated, unverifiable claims about their abilities",
+        "rumor escalates a known expert into a supposedly infallible or supernatural authority",
+        "crowd attributes success in one domain to power over unrelated domains (poetry, painting, philosophy, etc.)"
+      ],
+      "psychology": "Genuine competence and visible wealth trigger a halo effect: the crowd, unable to explain success rationally, invents supernatural or absolute explanations, inflating a skilled individual into a mythic, infallible figure — analogous to markets deifying a successful trader or guru beyond what their actual track record supports.",
+      "keywords": {
+        "chart": [],
+        "news_sentiment": [
+          "guru worship",
+          "reputation inflation",
+          "cult following",
+          "narrative-driven hype",
+          "infallibility myth"
+        ]
+      },
+      "content": "This unlucky sage was born at Apone, near Padua, in the year 1250. Like his friend Arnold de Villeneuve, he was an eminent physician, and a pretender to the arts of astrology and alchymy. He practised for many years in Paris, and made great wealth by killing and curing, and telling fortunes. In an evil day for him, he returned to his own country, with the reputation of being a magician of the first order. It was universally believed that he had drawn seven evil spirits from the infernal regions, whom he kept enclosed in seven crystal vases until he required their services, when he sent them forth to the ends of the earth to execute his pleasure. One spirit excelled in philosophy; a second, in alchymy; a third, in astrology; a fourth, in physic; a fifth, in poetry; a sixth, in music; and the seventh, in painting: and whenever Pietro wished for information or instruction in any of these arts, he had only to go to his crystal vase and liberate the presiding spirit. Immediately all the secrets of the art were revealed to him; and he might, if it pleased him, excel Homer in poetry, Apelles in painting, or Pythagoras himself in philosophy."
+    },
+    {
+      "title": "The Self-Returning Gold: Superstition-Driven Avoidance",
+      "concept": null,
+      "category": "behavioral-bias",
+      "tags": [
+        "fear",
+        "superstition",
+        "avoidance",
+        "distrust",
+        "irrational-belief",
+        "folklore",
+        "counterparty-risk"
+      ],
+      "synopsis": "A belief that Pietro's gold magically returned to him no matter how it was secured led people to avoid transacting with him at all, even though the belief was never actually tested to be true for all forms of wealth (they still assumed it held for silver too).",
+      "signals": [
+        "a widely-held belief that a feared counterparty's assets cannot be permanently kept, regardless of safeguards (locks, guards, burial, concealment)",
+        "market participants refusing transactions with a specific party purely on rumor rather than direct evidence",
+        "belief generalizing from one unverified case (gold) to another (silver) without independent testing"
+      ],
+      "psychology": "Fear and superstition override rational risk assessment: people avoid otherwise-profitable dealings because of an unfounded belief in guaranteed loss, and physical or procedural safeguards (locks, soldiers, burial) are trusted less than the myth itself — mirroring how markets sometimes shun a counterparty or asset based on rumor rather than fundamentals.",
+      "keywords": {
+        "chart": [],
+        "news_sentiment": [
+          "rumor-driven avoidance",
+          "counterparty distrust",
+          "irrational fear",
+          "unfounded belief",
+          "flight from risk"
+        ]
+      },
+      "content": "Although he could make gold out of brass, it was said of him that he was very sparing of his powers in that respect, and kept himself constantly supplied with money by other and less creditable means. Whenever he disbursed gold, he muttered a certain charm, known only to himself, and next morning the gold was safe again in his own possession. The trader to whom he gave it might lock it in his strong box and have it guarded by a troop of soldiers, but the charmed metal flew back to its old master. Even if it were buried in the earth, or thrown into the sea, the dawn of the next morning would behold it in the pockets of Pietro. Few people, in consequence, liked to have dealings with such a personage, especially for gold. Some, bolder than the rest, thought that his power did not extend over silver; but, when they made the experiment, they found themselves mistaken. Bolts and bars could not restrain it, and it sometimes became invisible in their very hands, and was whisked through the air to the purse of the magician."
+    },
+    {
+      "title": "Reputation Reversal: From Revered Sage to Persecuted Heretic",
+      "concept": null,
+      "category": "psychology",
+      "tags": [
+        "bearish",
+        "sentiment-reversal",
+        "capitulation",
+        "scapegoat",
+        "mob-turn",
+        "downfall",
+        "distribution"
+      ],
+      "synopsis": "Once Pietro's reputation turned bad and he voiced unorthodox religious views, the same crowd that had mythologized him turned to persecute him, and the punishment continued symbolically even after his death.",
+      "signals": [
+        "a previously idolized or feared figure's public standing collapses once an unrelated trigger (controversial statements) surfaces",
+        "formal institutions (tribunals/authorities) step in to punish once sentiment turns decisively negative",
+        "punishment persists symbolically beyond the person's actual life or relevance (posthumous conviction, burning of bones, burning in effigy)"
+      ],
+      "psychology": "Crowd sentiment can flip abruptly from awe to condemnation: once a narrative turns hostile, the mob and its institutions seek a scapegoat and continue to vent judgment even after the individual is gone — a pattern echoed in markets when a celebrated figure or asset falls from favor and sentiment overshoots into vilification or forced liquidation.",
+      "keywords": {
+        "chart": [],
+        "news_sentiment": [
+          "sentiment reversal",
+          "public backlash",
+          "scapegoating",
+          "reputation collapse",
+          "forced capitulation"
+        ]
+      },
+      "content": "He necessarily acquired a very bad character; and, having given utterance to some sentiments regarding religion which were the very reverse of orthodox, he was summoned before the tribunals of the Inquisition to answer for his crimes as a heretic and a sorcerer. He loudly protested his innocence, even upon the rack, where he suffered more torture than nature could support. He died in prison ere his trial was concluded, but was afterwards found guilty. His bones were ordered to be dug up and publicly burned. He was also burned in effigy in the streets of Padua."
+    }
+  ]
+}

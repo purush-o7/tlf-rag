@@ -1,0 +1,188 @@
+{
+  "book": "mackay-1841-extraordinary-popular-delusions",
+  "chapter": "41_present-state-of-alchymy",
+  "passage": 11,
+  "units": [
+    {
+      "title": "Institutional Skepticism Fails to Slow a Popular Belief",
+      "concept": "Authority Bias and Social Proof",
+      "category": "behavioral-bias",
+      "tags": [
+        "neutral",
+        "authority-bias",
+        "social-proof",
+        "reputation",
+        "celebrity-endorsement",
+        "mania",
+        "credulity"
+      ],
+      "synopsis": "Official condemnation (the clergy's ban) had no effect on Greatraks' popularity, and endorsement by a high-status patron (Lord Conway) amplified his reputation even though the cure he was summoned for failed outright.",
+      "signals": [
+        "a figure or asset keeps gaining followers despite formal/official warnings against it",
+        "high-status patronage or endorsement is cited as validation independent of actual results",
+        "a documented failure (Lady Conway's headache was not cured) does not dent the reputation or following",
+        "belief in a personal 'gift' or edge is asserted as self-derived and immune to institutional authority"
+      ],
+      "psychology": "Once a figure acquires a reputation for special power, neither institutional censure nor a visible failure is enough to shake the crowd's confidence; elite endorsement acts as a credibility multiplier that overrides evidence.",
+      "keywords": {
+        "chart": [
+          "parabolic move despite warnings",
+          "price ignoring negative news",
+          "no pullback after failed catalyst"
+        ],
+        "news_sentiment": [
+          "celebrity endorsement",
+          "institutional warning ignored",
+          "reputation unaffected by failure",
+          "authority bias",
+          "credulous following"
+        ]
+      },
+      "content": "The clergy of the diocese of Lismore, who seem to have had much clearer notions of Greatraks' pretensions than their parishioners, set their faces against the new prophet and worker of miracles. He was cited to appear in the Dean's Court, and prohibited from laying on his hands for the future: but he cared nothing for the Church. He imagined that he derived his powers direct from heaven, and continued to throw people into fits, and bring them to their senses again, as usual, almost exactly after the fashion of modern magnetisers. His reputation became, at last, so great, that Lord Conway sent to him from London, begging that he would come over immediately to cure a grievous headache which his lady had suffered for several years, and which the principal physicians of England had been unable to relieve.\n\nGreatraks accepted the invitation, and tried his manipulations and prayers upon Lady Conway. He failed, however, in affording any relief. The poor lady's headache was excited by causes too serious to allow her any help, even from faith and a lively imagination. He lived for some months in Lord Conway's house, at Ragley, in Warwickshire, operating cures similar to those he had performed in Ireland. He afterwards removed to London, and took a house in Lincoln's-Inn Fields, which soon became the daily resort of all the nervous and credulous women of the metropolis. A very amusing account of Greatraks at this time (1665) is given in the second volume of the _Miscellanies of St. Evremond_, under the title of the Irish prophet. It is the most graphic sketch ever made of this early magnetiser. Whether his pretensions were more or less absurd than those of some of his successors, who have lately made their appearance among us, would be hard to say."
+    },
+    {
+      "title": "The Crowd's Frenzy and a One-Story-Fits-All Diagnosis",
+      "concept": "Herd Behavior",
+      "category": "psychology",
+      "tags": [
+        "neutral",
+        "mania",
+        "fomo",
+        "herd-behavior",
+        "narrative",
+        "crowding",
+        "impatience"
+      ],
+      "synopsis": "St. Evremond's eyewitness account describes a desperate, impatient crowd pressing to be first, and a single flexible narrative (possession by different 'spirits') stretched to explain every distinct ailment.",
+      "signals": [
+        "a crowd forms and pushes to be first in line, requiring force to maintain order",
+        "one simple explanatory framework is applied uniformly to explain wildly different situations",
+        "a confident, unhurried demeanor by the operator is read by the crowd as proof of legitimacy",
+        "spectators and true believers behave almost identically, both driven by expectation rather than evidence"
+      ],
+      "psychology": "Scarcity of access and visible eagerness among others intensify the crowd's own desire to participate; a single elastic narrative feels satisfying because it offers a ready explanation for any complaint, reducing the need for individual scrutiny.",
+      "keywords": {
+        "chart": [
+          "rush of buying volume on rumor",
+          "queue for IPO allotment",
+          "frenzied order flow"
+        ],
+        "news_sentiment": [
+          "crowd frenzy",
+          "one narrative fits all",
+          "hype rush",
+          "impatient buyers",
+          "explanatory story stretched to fit"
+        ]
+      },
+      "content": "\"When M. de Comminges,\" says St. Evremond, \"was ambassador from his most Christian majesty to the king of Great Britain, there came to London an Irish prophet, who passed himself off as a great worker of miracles. Some persons of quality having begged M. de Comminges to invite him to his house, that they might be witnesses of some of his miracles, the ambassador promised to satisfy them, as much to gratify his own curiosity as from courtesy to his friends; and gave notice to Greatraks that he would be glad to see him.\n\n\"A rumour of the prophet's coming soon spread all over the town, and the hotel of M. de Comminges was crowded by sick persons, who came full of confidence in their speedy cure. The Irishman made them wait a considerable time for him, but came at last, in the midst of their impatience, with a grave and simple countenance, that showed no signs of his being a cheat. Monsieur de Comminges prepared to question him strictly, hoping to discourse with him on the matters that he had read of in Van Helmont and Bodinus; but he was not able to do so, much to his regret, for the crowd became so great, and cripples and others pressed around so impatiently to be the first cured, that the servants were obliged to use threats, and even force, before they could establish order among them, or place them in proper ranks.\n\n\"The prophet affirmed that all diseases were caused by evil spirits. Every infirmity was with him a case of diabolical possession. The first that was presented to him was a man suffering from gout and rheumatism, and so severely that the physicians had been unable to cure him. 'Ah,' said the miracle-worker, 'I have seen a good deal of this sort of spirits when I was in Ireland. They are watery spirits, who bring on cold shivering, and excite an overflow of aqueous humours in our poor bodies.' Then addressing the man, he said, 'Evil spirit, who hast quitted thy dwelling in the waters to come and afflict this miserable body, I command thee to quit thy new abode, and to return to thine ancient habitation!' This said, the sick man was ordered to withdraw, and another was brought forward in his place. This new comer said he was tormented by the melancholy vapours. In fact, he looked like a hypochondriac; one of those persons, diseased in imagination, and who but too often become so in reality. 'Aerial spirit,' said the Irishman, 'return, I command thee, into the air;--exercise thy natural vocation of raising tempests, and do not excite any more wind in this sad unlucky body!' This man was immediately turned away to make room for a third patient, who, in the Irishman's opinion, was only tormented by a little bit of a sprite, who could not withstand his command for an instant. He pretended that he recognised this sprite by some marks which were invisible to the company, to whom he turned with a smile, and said, 'This sort of spirit does not often do much harm, and is always very diverting.' To hear him talk, one would have imagined that he knew all about spirits,--their names, their rank, their numbers, their employment, and all the functions they were destined to; and he boasted of being much better acquainted with the intrigues of demons than he was with the affairs of men. You can hardly imagine what a reputation he gained in a short time. Catholics and Protestants visited him from every part, all believing that power from heaven was in his hands.\""
+    },
+    {
+      "title": "Imagination-Driven 'Cures' and the Silencing of Skeptics",
+      "concept": "Groupthink and Suppressed Dissent",
+      "category": "behavioral-bias",
+      "tags": [
+        "neutral",
+        "confirmation-bias",
+        "groupthink",
+        "placebo",
+        "social-pressure",
+        "conformity",
+        "dissent-suppression"
+      ],
+      "synopsis": "St. Evremond concludes that expectation alone created illusory sensations of cure in the afflicted and onlookers alike, while public opinion became so dominated by belief that doubters chose silence over voicing disagreement.",
+      "signals": [
+        "reported outcomes (feeling cured/healed) track expectation rather than any verifiable underlying change",
+        "belief is reinforced by 'great authorities' rather than independent verification",
+        "the majority narrative goes unchallenged in public even by people who privately doubt it",
+        "skeptics self-censor, judging public disagreement as pointless against a convinced crowd"
+      ],
+      "psychology": "Strong expectation and desire can manufacture the subjective sensation of a result before any real cause exists; once a belief is broadly and visibly held, even unconvinced observers suppress dissent rather than face a crowd 'filled with prejudice and admiration.'",
+      "keywords": {
+        "chart": [
+          "price action detached from fundamentals",
+          "rally sustained purely by sentiment",
+          "no correction despite disconfirming data"
+        ],
+        "news_sentiment": [
+          "confirmation bias",
+          "groupthink",
+          "silenced skeptics",
+          "consensus overriding evidence",
+          "self-censorship among doubters",
+          "placebo effect"
+        ]
+      },
+      "content": "After relating a rather equivocal adventure of a husband and wife, who implored Greatraks to cast out the devil of dissension which had crept in between them, St. Evremond thus sums up the effect he produced on the popular mind: \"So great was the confidence in him, that the blind fancied they saw the light which they did not see--the deaf imagined that they heard--the lame that they walked straight, and the paralytic that they had recovered the use of their limbs. An idea of health made the sick forget for a while their maladies; and imagination, which was not less active in those merely drawn by curiosity than in the sick, gave a false view to the one class, from the desire of seeing, as it operated a false cure on the other from the strong desire of being healed. Such was the power of the Irishman over the mind, and such was the influence of the mind upon the body. Nothing was spoken of in London but his prodigies; and these prodigies were supported by such great authorities, that the bewildered multitude believed them almost without examination, while more enlightened people did not dare to reject them from their own knowledge. The public opinion, timid and enslaved, respected this imperious and, apparently, well-authenticated error. Those who saw through the delusion kept their opinion to themselves, knowing how useless it was to declare their disbelief to a people filled with prejudice and admiration.\""
+    },
+    {
+      "title": "The Same Mania Spreads Independently Across Europe",
+      "concept": "Bandwagon Effect / Mania Contagion",
+      "category": "behavioral-bias",
+      "tags": [
+        "neutral",
+        "contagion",
+        "bandwagon",
+        "pseudo-theory",
+        "cross-market",
+        "narrative-spread",
+        "expert-endorsement"
+      ],
+      "synopsis": "The same belief in a magnetic healing force independently sprang up across Europe (Bagnone in Italy, Van Helmont, Gracian, Porta, Wirdig), each 'learned man' constructing his own grand pseudo-theoretical justification for it.",
+      "signals": [
+        "the same speculative idea appears in multiple, geographically separate places at once, each with local 'experts' endorsing it",
+        "credentialed or learned figures independently supply theoretical justification for a belief that isn't grounded in verified evidence",
+        "the theory keeps expanding in scope ('every thing is under the influence') to explain more and more phenomena",
+        "practitioners face official prohibition (Porta accused of being a magician, barred by the court of Rome) yet the underlying belief persists elsewhere"
+      ],
+      "psychology": "A compelling belief does not need a single source to spread; independent status-seeking figures reinforce and elaborate the same conviction in parallel, lending it an appearance of broad, cross-validated legitimacy.",
+      "keywords": {
+        "chart": [
+          "correlated rallies across unrelated markets",
+          "same theme repeating in multiple regions simultaneously"
+        ],
+        "news_sentiment": [
+          "copycat theory",
+          "independent expert endorsement",
+          "pseudo-scientific justification",
+          "cross-border mania",
+          "theory scope creep"
+        ]
+      },
+      "content": "About the same time that Valentine Greatraks was thus _magnetising_ the people of London, an Italian enthusiast, named Francisco Bagnone, was performing the same tricks in Italy, and with as great success. He had only to touch weak women with his hands, or sometimes (for the sake of working more effectively upon their fanaticism) with a relic, to make them fall into fits, and manifest all the symptoms of magnetism.\n\nBesides these, several learned men, in different parts of Europe, directed their attention to the study of the magnet, believing that it might be rendered efficacious in many diseases. Van Helmont, in particular, published a work on the effects of magnetism on the human frame; and Balthazar Gracian, a Spaniard, rendered himself famous for the boldness of his views on the subject. \"The magnet,\" said the latter, \"attracts iron; iron is found every where; every thing, therefore, is under the influence of magnetism. It is only a modification of the general principle, which establishes harmony or foments divisions among men. It is the same agent that gives rise to sympathy, antipathy, and the passions.\"\n\nBaptista Porta, who, in the whimsical genealogy of the weapon-salve, given by Parson Foster, in his attack upon Dr. à Fluctibus, is mentioned as one of its fathers, had also great faith in the efficacy of the magnet, and operated upon the imagination of his patients in a manner which was then considered so extraordinary that he was accused of being a magician, and prohibited from practising by the court of Rome. Among others who distinguished themselves by their faith in magnetism, Sebastian Wirdig and William Maxwell claim especial notice. Wirdig was professor of medicine at the university of Rostock in Mecklenburg, and wrote a treatise called _The New Medicine of the Spirits_, which he presented to the Royal Society of London. An edition of this work was printed in 1673, in which the author maintained that a magnetic influence took place, not only between the celestial and terrestrial bodies, but between all living things. The whole world, he said, was under the influence of magnetism; life was preserved by magnetism; death was the consequence of magnetism!"
+    },
+    {
+      "title": "Maxwell's Admission: Belief Itself Is the Mechanism",
+      "concept": "Self-Fulfilling Belief",
+      "category": "psychology",
+      "tags": [
+        "neutral",
+        "self-fulfilling-prophecy",
+        "conviction",
+        "narrative-power",
+        "irony",
+        "belief-manipulation"
+      ],
+      "synopsis": "Maxwell's own writing reveals that working on the imagination and inducing blind confidence is the true mechanism behind these 'wonders,' a passage Mackay notes actually undercuts, rather than supports, the animal magnetists' claim of a genuine physical fluid.",
+      "signals": [
+        "a proponent's own words describe manipulating belief/expectation as the real driver of an effect, not any underlying mechanism",
+        "the same evidence cited to prove a theory can, on close reading, disprove it instead",
+        "success is explicitly tied to 'binding the idea' -- i.e., getting participants to commit fully to the belief"
+      ],
+      "psychology": "Conviction and induced confidence can themselves generate the outcomes people attribute to an external force; the outcome tracks how completely belief is instilled, not any independently verifiable cause.",
+      "keywords": {
+        "chart": [
+          "price moves that track sentiment/conviction rather than fundamentals",
+          "self-reinforcing rally on belief alone"
+        ],
+        "news_sentiment": [
+          "self-fulfilling prophecy",
+          "belief-driven outcome",
+          "confidence-induced result",
+          "narrative undermines own claim"
+        ]
+      },
+      "content": "Maxwell, the other enthusiast, was an admiring disciple of Paracelsus, and boasted that he had irradiated the obscurity in which too many of the wonder-working recipes of that great philosopher were enveloped. His works were printed at Frankfort in 1679. It would seem, from the following passage, that he was aware of the great influence of imagination, as well in the production as in the cure of diseases. \"If you wish to work prodigies,\" says he, \"abstract from the materiality of beings--increase the sum of spirituality in bodies--rouse the spirit from its slumbers. Unless you do one or other of these things--unless you can bind the idea, you can never perform any thing good or great.\" Here, in fact, lies the whole secret of magnetism, and all delusions of a similar kind: increase the spirituality--rouse the spirit from its slumbers, or, in other words, work upon the imagination--induce belief and blind confidence, and you may do any thing. This passage, which is quoted with approbation by M. Dupotet in a work, as strongly corroborative of the theory now advanced by the animal magnetists, is just the reverse. If they believe they can work all their wonders by the means so dimly shadowed forth by Maxwell, what becomes of the universal fluid pervading all nature, and which they pretend to pour into weak and diseased bodies from the tips of their fingers?"
+    }
+  ]
+}

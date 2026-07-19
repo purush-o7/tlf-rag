@@ -1,0 +1,179 @@
+{
+  "book": "mackay-1841-extraordinary-popular-delusions",
+  "chapter": "05_money-mania-the-mississippi-scheme",
+  "passage": 9,
+  "units": [
+    {
+      "title": "The Ruin and Death of John Law",
+      "concept": null,
+      "category": "psychology",
+      "tags": [
+        "bearish",
+        "ruin",
+        "capitulation",
+        "gambling",
+        "fear",
+        "aftermath",
+        "mississippi-bubble"
+      ],
+      "synopsis": "After the collapse of his Mississippi scheme, John Law returned to a life of gambling, repeatedly pawning his last remaining asset to survive, and died in poverty and obscurity — showing how even a bubble's architect can end up ruined by the same speculative compulsions he unleashed in others.",
+      "signals": [
+        "a former promoter/architect of a burst bubble continues gambling or speculating afterward",
+        "reliance on pawning or liquidating one last valuable asset to fund further speculation",
+        "flight from creditors and exile following a bubble's collapse",
+        "public attention and fear around the figure fades quickly once the mania itself has passed"
+      ],
+      "psychology": "The compulsion to keep gambling to recover lost status and wealth, even after living through and causing a catastrophic bubble collapse; the public debate over his return being dropped shows how quickly collective fear about a bubble's cause dissipates once the mania itself is over.",
+      "keywords": {
+        "chart": [
+          "post-bubble price collapse",
+          "mississippi bubble aftermath"
+        ],
+        "news_sentiment": [
+          "bubble architect ruin",
+          "promoter bankruptcy after collapse",
+          "speculator dies in poverty"
+        ]
+      },
+      "content": "As regards Law, he for some time entertained a hope that he should be\nrecalled to France, to aid in establishing its credit upon a firmer basis.\nThe death of the regent in 1723, who expired suddenly as he was sitting by\nthe fireside conversing with his mistress, the Duchess de Phalaris,\ndeprived him of that hope, and he was reduced to lead his former life of\ngambling. He was more than once obliged to pawn his diamond, the sole\nremnant of his vast wealth, but successful play generally enabled him to\nredeem it. Being persecuted by his creditors at Rome, he proceeded to\nCopenhagen, where he received permission from the English ministry to\nreside in his native country, his pardon for the murder of Mr. Wilson\nhaving been sent over to him in 1719. He was brought over in the admiral's\nship--a circumstance which gave occasion for a short debate in the House\nof Lords. Earl Coningsby complained that a man who had renounced both his\ncountry and his religion, should have been treated with such honour, and\nexpressed his belief that his presence in England, at a time when the\npeople were so bewildered by the nefarious practices of the South-Sea\ndirectors, would be attended with no little danger. He gave notice of a\nmotion on the subject; but it was allowed to drop, no other member of the\nHouse having the slightest participation in his lordship's fears. Law\nremained for about four years in England, and then proceeded to Venice,\nwhere he died in 1729, in very embarrassed circumstances. The following\nepitaph was written at the time:\n\n\"Ci gît cet Ecossais célébre,\nCe calculateur sans égal,\nQui, par les régles de l'algébre,\nA mis la France à l'hôpital.\"\n\nHis brother, William Law, who had been concerned with him in the\nadministration both of the bank and the Louisiana Company, was imprisoned\nin the Bastille for alleged malversation, but no guilt was ever proved\nagainst him. He was liberated after fifteen months, and became the founder\nof a family, which is still known in France under the title of Marquises\nof Lauriston."
+    },
+    {
+      "title": "South-Sea Company Formation and Rumor-Driven Stock Demand",
+      "concept": "Story Stock Speculation",
+      "category": "price-action",
+      "tags": [
+        "bullish",
+        "rumor",
+        "speculation",
+        "story-stock",
+        "greed",
+        "monopoly",
+        "stock"
+      ],
+      "synopsis": "The South-Sea Company was set up to restructure government debt, but its stock became highly sought after mainly on unverified rumors of vast gold and silver riches from South American trade, rather than on any actual earnings.",
+      "signals": [
+        "stock demand rising on unconfirmed rumors of a lucrative deal or hidden resource",
+        "public belief in 'inexhaustible' riches despite no proven revenue stream",
+        "an exclusive monopoly or access narrative driving speculative buying",
+        "widely repeated but unverified reports (e.g. a foreign power 'willing to concede' access) sustaining elevated demand for a stock over years"
+      ],
+      "psychology": "Collective imagination and hope substitute for verified fact — a plausible, exciting story about hidden riches is enough to keep a stock in high favour for years even without any supporting revenue.",
+      "keywords": {
+        "chart": [
+          "story stock rally",
+          "speculative stock sustained high demand",
+          "monopoly grant stock"
+        ],
+        "news_sentiment": [
+          "unverified riches rumor",
+          "monopoly grant speculation",
+          "gold and silver mine rumor",
+          "debt restructuring scheme"
+        ]
+      },
+      "content": "THE SOUTH-SEA BUBBLE.\n\nAt length corruption, like a general flood,\nDid deluge all; and avarice creeping on,\nSpread, like a low-born mist, and hid the sun.\nStatesmen and patriots plied alike the stocks,\nPeeress and butler shared alike the box;\nAnd judges jobbed, and bishops bit the town,\nAnd mighty dukes packed cards for half-a-crown:\nBritain was sunk in lucre's sordid charms.--_Pope_.\n\nThe South-Sea Company was originated by the celebrated Harley Earl of\nOxford, in the year 1711, with the view of restoring public credit, which\nhad suffered by the dismissal of the Whig ministry, and of providing for\nthe discharge of the army and navy debentures, and other parts of the\nfloating debt, amounting to nearly ten millions sterling. A company of\nmerchants, at that time without a name, took this debt upon themselves,\nand the government agreed to secure them for a certain period the interest\nof six per cent. To provide for this interest, amounting to 600,000l. per\nannum, the duties upon wines, vinegar, India goods, wrought silks,\ntobacco, whale-fins, and some other articles, were rendered permanent. The\nmonopoly of the trade to the South Seas was granted, and the company,\nbeing incorporated by act of parliament, assumed the title by which it has\never since been known. The minister took great credit to himself for his\nshare in this transaction, and the scheme was always called by his\nflatterers \"the Earl of Oxford's masterpiece.\"\n\nEven at this early period of its history the most visionary ideas were\nformed by the company and the public of the immense riches of the eastern\ncoast of South America. Every body had heard of the gold and silver mines\nof Peru and Mexico; every one believed them to be inexhaustible, and that\nit was only necessary to send the manufactures of England to the coast to\nbe repaid a hundred fold in gold and silver ingots by the natives. A\nreport, industriously spread, that Spain was willing to concede four ports\non the coasts of Chili and Peru for the purposes of traffic, increased the\ngeneral confidence, and for many years the South-Sea Company's stock was\nin high favour."
+    },
+    {
+      "title": "Public Confidence Unshaken by Disappointing News",
+      "concept": null,
+      "category": "behavioral-bias",
+      "tags": [
+        "bullish",
+        "denial",
+        "disconfirming-news",
+        "optimism-bias",
+        "rumor",
+        "stock"
+      ],
+      "synopsis": "When the actual Spanish concession (the limited assiento contract) fell far short of the rumored riches that had driven up demand, public confidence in South-Sea stock remained unshaken, and fresh optimistic claims kept the bullish narrative alive.",
+      "signals": [
+        "the actual terms of a deal are far weaker than the rumors that had driven up demand",
+        "market/public confidence fails to fall despite clearly disappointing news",
+        "new optimistic claims or announcements are published to paper over a disappointment",
+        "a grand expectation produces a trivial result ('the mountains labor, a ridiculous mouse is born')"
+      ],
+      "psychology": "Confirmation bias and sunk enthusiasm — once a crowd has committed emotionally and financially to a bullish story, disconfirming facts are rationalized away or replaced with new hopeful claims rather than triggering reassessment.",
+      "keywords": {
+        "chart": [
+          "stock holds price despite bad news",
+          "denial rally",
+          "price ignores negative catalyst"
+        ],
+        "news_sentiment": [
+          "disappointing contract terms",
+          "underwhelming deal outcome",
+          "confidence unshaken despite bad news"
+        ]
+      },
+      "content": "Philip V. of Spain, however, never had any intention of admitting the\nEnglish to a free trade in the ports of Spanish America. Negotiations were\nset on foot, but their only result was the _assiento_ contract, or the\nprivilege of supplying the colonies with negroes for thirty years, and of\nsending once a year a vessel, limited both as to tonnage and value of\ncargo, to trade with Mexico, Peru, or Chili. The latter permission was\nonly granted upon the hard condition, that the King of Spain should enjoy\none-fourth of the profits, and a tax of five per cent on the remainder.\nThis was a great disappointment to the Earl of Oxford and his party, who\nwere reminded much oftener than they found agreeable of the\n\n\"_Parturiunt montes, nascitur ridiculus mus_.\"\n\nBut the public confidence in the South-Sea Company was not shaken. The\nEarl of Oxford declared that Spain would permit two ships, in addition to\nthe annual ship, to carry out merchandise during the first year; and a\nlist was published, in which all the ports and harbours of these coasts\nwere pompously set forth as open to the trade of Great Britain. The first\nvoyage of the annual ship was not made till the year 1717, and in the\nfollowing year the trade was suppressed by the rupture with Spain."
+    },
+    {
+      "title": "Competitive Bidding War Between South-Sea Company and Bank of England",
+      "concept": null,
+      "category": "general",
+      "tags": [
+        "neutral",
+        "competition",
+        "escalation",
+        "national-debt",
+        "bidding-war",
+        "institutions"
+      ],
+      "synopsis": "In 1717, the South-Sea Company and the Bank of England repeatedly out-bid one another with increasingly favorable proposals to take on government debt, an escalating rivalry that kept raising the South-Sea Company's public profile.",
+      "signals": [
+        "two rival entities repeatedly revise and improve their offers to win a contract or public favor",
+        "escalating concessions (lower interest rates, larger committed sums) offered by each side in response to the other",
+        "a government or regulatory body benefits from, and implicitly encourages, the competitive escalation"
+      ],
+      "psychology": "Institutional rivalry and the fear of being outbid drives each party to keep sweetening its terms, which in turn amplifies public attention and the perceived legitimacy of whichever entity is winning.",
+      "keywords": {
+        "chart": [],
+        "news_sentiment": [
+          "bidding war between institutions",
+          "competing debt-restructuring proposals",
+          "rival company escalating offers",
+          "national debt refinancing"
+        ]
+      },
+      "content": "The king's speech, at the opening of the session of 1717, made pointed\nallusion to the state of public credit, and recommended that proper\nmeasures should be taken to reduce the national debt. The two great\nmonetary corporations, the South-Sea Company and the Bank of England, made\nproposals to parliament on the 20th of May ensuing. The South-Sea Company\nprayed that their capital stock of ten millions might be increased to\ntwelve, by subscription or otherwise, and offered to accept five per cent\ninstead of six upon the whole amount. The bank made proposals equally\nadvantageous. The house debated for some time, and finally three acts were\npassed, called the South-Sea Act, the Bank Act, and the General Fund Act.\nBy the first, the proposals of the South-Sea Company were accepted, and\nthat body held itself ready to advance the sum of two millions towards\ndischarging the principal and interest of the debt due by the state for\nthe four lottery funds, of the ninth and tenth years of Queen Anne. By the\nsecond act, the bank received a lower rate of interest for the sum of\n1,775,027l. 15s. due to it by the state, and agreed to deliver up to be\ncancelled as many exchequer bills as amounted to two millions sterling,\nand to accept of an annuity of one hundred thousand pounds, being after\nthe rate of five per cent, the whole redeemable at one year's notice. They\nwere further required to be ready to advance, in case of need, a sum not\nexceeding 2,500,000l. upon the same terms of five per cent interest,\nredeemable by parliament. The General Fund Act recited the various\ndeficiencies, which were to be made good by the aids derived from the\nforegoing sources."
+    },
+    {
+      "title": "Contagion and Overconfidence: Imitating the Mississippi Scheme",
+      "concept": "Bubble Contagion / Overconfidence Bias",
+      "category": "behavioral-bias",
+      "tags": [
+        "bullish",
+        "overconfidence",
+        "contagion",
+        "herd",
+        "mania",
+        "delirium",
+        "mississippi-scheme"
+      ],
+      "synopsis": "Inspired by the runaway success of Law's Mississippi scheme in France, South-Sea directors overconfidently believed they could replicate and even improve on it in England; public 'delirium' and extravagant speculation spread across the Channel much as it had in France, culminating in Parliament formally accepting the South-Sea Company's debt-restructuring proposal over the Bank of England's.",
+      "signals": [
+        "a company or market copies a wildly successful speculative scheme seen in another market or country",
+        "promoters believe they can avoid the mistakes that doomed a prior, similar bubble ('wise in their own conceit')",
+        "public extravagance and speculative 'delirium' spreads from one market/country to another with a lag",
+        "a formal institutional or government decision (e.g. a parliamentary vote) greenlights the scheme and acts as an official catalyst",
+        "rival proposals are progressively sweetened until one is formally accepted"
+      ],
+      "psychology": "Overconfidence bias — believing 'we can avoid others' mistakes' — combined with herd behavior and cross-border contagion, as people rush to imitate a mania once they see others apparently profiting from it, amplified by fear of being outdone or left behind.",
+      "keywords": {
+        "chart": [
+          "cross-market bubble contagion",
+          "mania spreading between markets",
+          "parliament approves debt scheme",
+          "south sea bubble launch"
+        ],
+        "news_sentiment": [
+          "overconfidence in replicating prior scheme",
+          "speculative mania spreading across countries",
+          "delirium of extravagance",
+          "parliament accepts south sea proposal"
+        ]
+      },
+      "content": "The name of the South-Sea Company was thus continually before the public.\nThough their trade with the South American States produced little or no\naugmentation of their revenues, they continued to flourish as a monetary\ncorporation. Their stock was in high request, and the directors, buoyed up\nwith success, began to think of new means for extending their influence.\nThe Mississippi scheme of John Law, which so dazzled and captivated the\nFrench people, inspired them with an idea that they could carry on the\nsame game in England. The anticipated failure of his plans did not divert\nthem from their intention. Wise in their own conceit, they imagined they\ncould avoid his faults, carry on their schemes for ever, and stretch the\ncord of credit to its extremest tension, without causing it to snap\nasunder.\n\nIt was while Law's plan was at its greatest height of popularity, while\npeople were crowding in thousands to the Rue Quincampoix, and ruining\nthemselves with frantic eagerness, that the South-Sea directors laid\nbefore parliament their famous plan for paying off the national debt.\nVisions of boundless wealth floated before the fascinated eyes of the\npeople in the two most celebrated countries of Europe. The English\ncommenced their career of extravagance somewhat later than the French; but\nas soon as the delirium seized them, they were determined not to be\noutdone. Upon the 22d of January, 1720, the House of Commons resolved\nitself into a committee of the whole house, to take into consideration\nthat part of the king's speech at the opening of the session which related\nto the public debts, and the proposal of the South-Sea Company towards the\nredemption and sinking of the same. The proposal set forth at great\nlength, and under several heads, the debts of the state, amounting to\n30,981,712l., which the company were anxious to take upon themselves, upon\nconsideration of five per cent per annum, secured to them until Midsummer\n1727; after which time, the whole was to become redeemable at the pleasure\nof the legislature, and the interest to be reduced to four per cent. The\nproposal was received with great favour; but the Bank of England had many\nfriends in the House of Commons, who were desirous that that body should\nshare in the advantages that were likely to accrue. On behalf of this\ncorporation it was represented, that they had performed great and eminent\nservices to the state in the most difficult times, and deserved, at least,\nthat if any advantage was to be made by public bargains of this nature,\nthey should be preferred before a company that had never done any thing\nfor the nation. The further consideration of the matter was accordingly\npostponed for five days. In the mean time, a plan was drawn up by the\ngovernors of the bank. The South-Sea Company, afraid that the bank might\noffer still more advantageous terms to the government than themselves,\nreconsidered their former proposal, and made some alterations in it, which\nthey hoped would render it more acceptable. The principal change was a\nstipulation that the government might redeem these debts at the expiration\nof four years, instead of seven, as at first suggested. The bank resolved\nnot to be outbidden in this singular auction, and the governors also\nreconsidered their first proposal, and sent in a new one.\n\nThus, each corporation having made two proposals, the house began to\ndeliberate. Mr. Robert Walpole was the chief speaker in favour of the\nbank, and Mr. Aislabie, the Chancellor of the Exchequer, the principal\nadvocate on behalf of the South-Sea Company. It was resolved, on the 2d of\nFebruary, that the proposals of the latter were most advantageous to the\ncountry. They were accordingly received, and leave was given to bring in a\nbill to that effect."
+    }
+  ]
+}

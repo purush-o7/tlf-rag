@@ -1,0 +1,192 @@
+{
+  "book": "selden-1912-psychology-of-the-stock-market",
+  "chapter": "01_inverted-reasoning-and-its-consequences",
+  "passage": 0,
+  "units": [
+    {
+      "title": "Dollar-Weighted Opinion and Crowd Sentiment at Extremes",
+      "concept": "Smart Money vs. Crowd Sentiment",
+      "category": "psychology",
+      "tags": [
+        "bullish",
+        "bearish",
+        "crowd-sentiment",
+        "smart-money",
+        "extremes",
+        "top",
+        "bottom",
+        "general"
+      ],
+      "synopsis": "Public opinion in the market is weighted by dollars, not headcount, so the small-trader crowd is structurally bullish at tops (having been sold stock by large holders) and bearish at bottoms, while the silent large capitalists let their money speak instead of talking.",
+      "signals": [
+        "Widespread bullish commentary and chatter concentrated after a large advance",
+        "Widespread bearish commentary concentrated after a large decline",
+        "Large, previously silent capitalists distributing stock into public enthusiasm at highs"
+      ],
+      "psychology": "The multitude of small traders, who are numerous but individually hold little capital, are necessarily long at tops and short/out at bottoms; they are also the most vocal (writers, gossip, brokerage commentary), so public commentary skews wrong at precisely the extremes because it reflects the crowd rather than the dollar-weighted few.",
+      "keywords": {
+        "chart": [
+          "price extremes",
+          "market top",
+          "market bottom",
+          "distribution top",
+          "accumulation bottom"
+        ],
+        "news_sentiment": [
+          "bullish consensus",
+          "bearish consensus",
+          "retail sentiment extreme",
+          "media bullishness",
+          "crowd sentiment top"
+        ]
+      },
+      "content": "It is hard for the average man to oppose what appears to be the general\ndrift of public opinion. In the stock market this is perhaps harder\nthan elsewhere; for we all realize that the prices of stocks must, in\nthe long run, be controlled by public opinion. The point we fail to\nremember is that public opinion in a speculative market is measured in\ndollars, not in population. One man controlling one million dollars has\ndouble the weight of five hundred men with one thousand dollars each.\nDollars are the horse-power of the markets—the mere number of men does\nnot signify.\n\nThis is why the great body of opinion appears to be bullish at the top\nand bearish at the bottom. The multitude of small traders must be, as a\nplain necessity, long when prices are at the top, and short or out of\nthe market at the bottom. The very fact that they _are_ long at the top\nshows that they have been supplied with stocks from some source.\n\nAgain, the man with one million dollars is a silent individual. The\ntime when it was necessary for him to talk is past—his money now does\nthe talking. But the one thousand men who have one thousand dollars\neach are conversational, fluent, verbose to the last degree; and among\nthese smaller traders are the writers—the newspaper and news bureau\nmen, and the manufacturers of gossip for brokerage houses.\n\nIt will be observed that the above course of reasoning leads us to the\nconclusion that most of those who write and talk about the market are\nmore likely to be wrong than right, at least so far as speculative\nfluctuations are concerned. This is not complimentary to the “moulders\nof public opinion,” but most seasoned newspaper readers will agree\nthat it is true. The press reflects, in a general way, the thoughts of\nthe multitude, and in the stock market the multitude is necessarily, as\na logical deduction from the facts of the case, likely to be bullish at\nhigh prices and bearish at low."
+    },
+    {
+      "title": "Inverted Reasoning: Professional Skepticism Toward News",
+      "concept": "Inverted Reasoning",
+      "category": "psychology",
+      "tags": [
+        "contrarian",
+        "skepticism",
+        "news-reaction",
+        "bullish-news",
+        "bearish-news",
+        "manipulation",
+        "distribution"
+      ],
+      "synopsis": "Professional traders habitually distrust obvious/consensus interpretations and 'invert' their reasoning about news, often selling into good news on the theory it was released to allow insiders to distribute, which can itself cause a temporary decline that outsiders mistake for manipulation.",
+      "signals": [
+        "Market declines or fails to rally on genuinely strong bullish news after an advance",
+        "Market rallies or fails to decline on genuinely bad news after a decline",
+        "Widespread trader talk attributing news releases to insider selling/buying motives"
+      ],
+      "psychology": "Traders are optimistic about their own judgment but skeptical of others'; having learned that the vocal crowd is usually wrong at extremes, professionals extend this into a general distrust of obvious explanations, assuming good news is released to facilitate distribution and bad news to facilitate accumulation, with the effect stronger the less the trader actually understands underlying fundamentals.",
+      "keywords": {
+        "chart": [
+          "failure to rally on good news",
+          "failure to decline on bad news",
+          "news-driven reversal",
+          "sell the news"
+        ],
+        "news_sentiment": [
+          "bullish news ignored",
+          "bearish news ignored",
+          "insider distribution narrative",
+          "accumulation narrative",
+          "contrarian news reaction",
+          "sell the news pattern"
+        ]
+      },
+      "content": "It has often been remarked that the average man is an optimist\nregarding his own enterprises and a pessimist regarding those of\nothers. Certainly this is true of the professional trader in stocks.\nAs a result of the reasoning outlined above, he comes habitually to\nexpect that nearly every one else will be wrong, but is, as a rule,\nconfident that his own analysis of the situation will prove correct. He\nvalues the opinions of a few persons whom he believes to be generally\nsuccessful; but aside from these few, the greater the number of the\nbullish opinions he hears, the more doubtful he becomes about the\nwisdom of following the bull side.\n\nThis apparent contrariness of the market, although easily understood\nwhen its causes are analyzed, breeds in professional traders a peculiar\nsort of skepticism—leads them always to distrust the obvious and to\napply a kind of inverted reasoning to almost all stock market problems.\nOften, in the minds of traders who are not naturally logical, this\ninverted reasoning assumes the most erratic and grotesque forms, and it\naccounts for many apparently absurd fluctuations in prices which are\ncommonly charged to manipulation.\n\nFor example, a trader starts with this assumption: The market has had\na good advance; all the small traders are bullish; somebody must have\nsold them the stock which they are carrying; hence the big capitalists\nare probably sold out or short and ready for a reaction or perhaps for\na bear market. Then if a strong item of bullish news comes out—one,\nlet us say, that really makes an important change in the situation—he\nsays, “Ah, so this is what they have been bulling the market on! It has\nbeen discounted by the previous rise.” Or he may say, “They are putting\nout this bull news to sell stocks on.” He proceeds to sell out any long\nstocks he may have or perhaps to sell short.\n\nHis reasoning may be correct or it may not; but at any rate his selling\nand that of others who reason in a similar way, is likely to produce\nat least a temporary decline on the announcement of the good news.\nThis decline looks absurd to the outsider and he falls back on the old\nexplanation, “All manipulation.”\n\nThe same principle is often carried further. You will find professional\ntraders reasoning that favorable figures on the steel industry, for\nexample, have been concocted to enable insiders to sell their Steel; or\nthat gloomy reports are put in circulation to facilitate accumulation.\nHence they may act in direct opposition to the news and carry the\nmarket with them, for the time at least.\n\nThe less the trader knows about the fundamentals of the financial\nsituation the more likely he is to be led astray in conclusions of this\ncharacter. If he has confidence in the general strength of conditions\nhe may be ready to accept as genuine and natural, a piece of news which\nhe would otherwise receive with cynical skepticism and use as a basis\nfor short sales. If he knows that fundamental conditions are unsound,\nhe will not be so likely to interpret bad news as issued to assist in\naccumulation of stocks."
+    },
+    {
+      "title": "Reading Open vs. Concealed Buying Through Brokers",
+      "concept": "Broker Identity as an Order-Flow Tell",
+      "category": "price-action",
+      "tags": [
+        "order-flow",
+        "accumulation",
+        "distribution",
+        "concealment",
+        "large-trades",
+        "in-and-out-trading",
+        "neutral"
+      ],
+      "synopsis": "Large purchases made openly through brokers known to be tied to big capitalists get read three different ways by traders of increasing sophistication (a 'double inversion'), while big in-and-out professional traders are sometimes used deliberately as cover so capitalists can execute size without arousing suspicion.",
+      "signals": [
+        "Large block buying/selling executed openly through a broker known to represent a big capitalist",
+        "Large orders (e.g. 50,000 shares) executed through a professional known for quick in-and-out trading, which the market shrugs off",
+        "Capitalists routing orders through such professionals to disguise the true buyer/seller"
+      ],
+      "psychology": "The rank outsider takes visible buying at face value as bullish; a more experienced trader assumes real accumulators would conceal their buying and so distrusts it; a still more suspicious professional inverts a second time, assuming the openness itself is a deliberate decoy, arriving back at the outsider's original bullish conclusion by a different path.",
+      "keywords": {
+        "chart": [
+          "large block trade",
+          "broker identification",
+          "in-and-out trading",
+          "50000 share order"
+        ],
+        "news_sentiment": [
+          "known capitalist buying",
+          "broker-linked purchase",
+          "insider order flow speculation"
+        ]
+      },
+      "content": "The same reasoning is applied to large purchases through brokers known\nto be associated with capitalists. In fact, in this case we often hear\na double inversion, as it were. Such buying may impress the observer in\nthree ways:\n\n1. The “rank outsider” takes it at face value, as bullish.\n\n2. A more experienced trader may say, “If they really wished to get\nthe stocks they would not buy through their own brokers, but would\nendeavor to conceal their buying by scattering it among other houses.”\n\n3. A still more suspicious professional may turn another mental\nsomersault and say, “They are buying through their own brokers so as to\nthrow us off the scent and make us think someone else is using their\nbrokers as a blind.” By this double somersault such a trader arrives at\nthe same conclusion as the outsider.\n\nThe reasoning of traders becomes even more complicated when large\nbuying or selling is done openly by a big professional who is known\nto trade in-and-out for small profits. If he buys 50,000 shares,\nother traders are quite willing to sell to him and their opinion of\nthe market is little influenced, simply because they know he may sell\n50,000 the next day or even the next hour. For this reason great\ncapitalists sometimes buy or sell through such big professional\ntraders in order to execute their orders easily and without arousing\nsuspicion. Hence the play of subtle intellects around big trading of\nthis kind often becomes very elaborate."
+    },
+    {
+      "title": "\"Full of Stocks\" and \"Bare of Stocks\": Failure to React to News",
+      "concept": "Full of Stocks / Bare of Stocks (Distribution and Accumulation Tell)",
+      "category": "price-action",
+      "tags": [
+        "distribution",
+        "accumulation",
+        "top",
+        "bottom",
+        "news-reaction",
+        "bearish",
+        "bullish"
+      ],
+      "synopsis": "A market that repeatedly fails to rise on good news after a big advance is likely 'full of stocks' (in distribution), while one that fails to fall on bad news after a decline is likely 'bare of stocks' (in accumulation); inverted reasoning is most useful specifically at these turning points.",
+      "signals": [
+        "Repeated bullish news after a considerable advance fails to move price higher",
+        "Repeated bearish news after a considerable decline fails to move price lower"
+      ],
+      "psychology": "Large holders who are still distributing or accumulating a large line will absorb or supply stock quietly, so the market's insensitivity to fresh news reveals the presence of a large hidden buyer or seller working against the crowd's expected reaction.",
+      "keywords": {
+        "chart": [
+          "failure to rally on news",
+          "failure to decline on news",
+          "stalling at top",
+          "stalling at bottom",
+          "supply and demand exhaustion"
+        ],
+        "news_sentiment": [
+          "good news ignored by market",
+          "bad news ignored by market",
+          "market not responding to news",
+          "distribution top signal",
+          "accumulation bottom signal"
+        ]
+      },
+      "content": "It is to be noticed that this inverted reasoning is useful chiefly at\nthe top or bottom of a movement, when distribution or accumulation is\ntaking place on a large scale. A market which repeatedly refuses to\nrespond to good news after a considerable advance is likely to be “full\nof stocks.” Likewise a market which will not go down on bad news is\nusually “bare of stocks.”"
+    },
+    {
+      "title": "Open Positioning Between Extremes, the Lamb's Advantage, and the Danger of Overusing Inverted Reasoning",
+      "concept": null,
+      "category": "psychology",
+      "tags": [
+        "trend-following",
+        "overconfidence",
+        "cynicism",
+        "lamb",
+        "professional-trader",
+        "bullish",
+        "continuation"
+      ],
+      "synopsis": "Away from the extremes, capitalists have no need to hide accumulated or distributed positions and trade openly, which is why the unsophisticated 'lamb' profits during sustained trends by simply accepting facts at face value while over-cynical professionals fight the trend; inverted reasoning is a dangerous tool in untrained hands since it can justify either interpretation of any event.",
+      "signals": [
+        "Long, sustained upward or downward moves with capitalists trading openly rather than concealing position",
+        "Professional traders persistently fighting an established trend and losing money"
+      ],
+      "psychology": "Once large holders have finished accumulating (or distributing), they have no further reason to hide their activity and become open leaders of the move; the naive 'lamb' who simply accepts news and price action at face value profits during these long trending stretches, while the professional's ingrained suspicion and habit of inverting obvious interpretations leads to costly fighting of the trend, and in an untrained trader this same habit becomes a rationalization tool that can justify betting either direction on the same piece of news.",
+      "keywords": {
+        "chart": [
+          "sustained trend",
+          "open accumulation",
+          "open distribution",
+          "trend continuation",
+          "trader fighting the trend"
+        ],
+        "news_sentiment": [
+          "capitalists trading openly",
+          "trend acceptance",
+          "contrarian overreach",
+          "misapplied contrarian reasoning"
+        ]
+      },
+      "content": "Between the extremes will be found long stretches in which capitalists\nhave very little cause to conceal their position. Having accumulated\ntheir lines as low as possible, they are then willing to be known\nas the leaders of the upward movement and have every reason to be\nperfectly open in their buying. This condition continues until they are\nready to sell. Likewise, having sold as much as they desire, they have\nno reason to conceal their position further, even though a subsequent\ndecline may run for months or a year.\n\nIt is during a long upward movement that the “lamb” makes money,\nbecause he accepts facts as facts, while the professional trader is\noften found fighting the advance and losing heavily because of his\nover-development of cynicism and suspicion.\n\nThe successful trader eventually learns when to invert his natural\nmental processes and when to leave them in their usual position.\nOften he develops a sort of instinct which could scarcely be reduced\nto cold print. But in the hands of the tyro this form of reasoning\nis exceedingly dangerous, because it permits of putting an alternate\nconstruction on any event. Bull news either (1) is significant of a\nrising trend of prices, or (2) indicates that"
+    }
+  ]
+}

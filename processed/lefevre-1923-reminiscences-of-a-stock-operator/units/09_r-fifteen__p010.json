@@ -1,0 +1,199 @@
+{
+  "book": "lefevre-1923-reminiscences-of-a-stock-operator",
+  "chapter": "09_r-fifteen",
+  "passage": 10,
+  "units": [
+    {
+      "title": "The True Purpose of Manipulation: Distribution to the Public",
+      "concept": "Distribution",
+      "category": "trend-framework",
+      "tags": [
+        "distribution",
+        "bearish",
+        "manipulation",
+        "public",
+        "top",
+        "large-cap",
+        "insider"
+      ],
+      "synopsis": "Manipulation is not merely about pushing a price up but about distributing a large block of stock into many public hands at the best achievable price; the classic rule is that stocks are marked up as high as possible and then sold to the public on the way down.",
+      "signals": [
+        "A large holder or syndicate seeking to sell a big block without crashing the price",
+        "Price marked up to a high level followed by heavy selling into strength and weakness",
+        "Failed crude attempts to fake demand (e.g. a known operator's agent bidding openly) that traders refuse to fall for"
+      ],
+      "psychology": "The public assumes all selling happens 'at the top,' making them easy sources of demand on the way down; insiders exploit the crowd's belief that rising activity signals genuine, sustainable demand.",
+      "keywords": {
+        "chart": [
+          "distribution top",
+          "high volume at highs",
+          "climax top",
+          "markup then breakdown",
+          "false breakout"
+        ],
+        "news_sentiment": [
+          "insider selling",
+          "block trade distribution",
+          "pool manipulation",
+          "stock promotion",
+          "syndicate unwind"
+        ]
+      },
+      "content": "When Jay Gould wished to cinch his control of Western\nUnion and decided to buy a big block of the stock,\nWashington E. Connor, who had not been seen on the\nfloor of the Stock Exchange for years, suddenly showed\nup in person at the Western Union Post. He began to bid\nfor Western Union. The traders to a man laughed—at his\nstupidity in thinking them so simple—and they cheerfully\nsold him all the stock he wanted to buy. It was too raw a\ntrick, to think he could put up the price by acting as\nthough Mr. Gould wanted to buy Western Union. Was that\nmanipulation? I think I can only answer that by saying\n\"No; and yes!\"\n\nIn the majority of cases the object of manipulation is, as I\nsaid, to sell stock to the public at the best possible price.\nIt is not alone a question of selling but of distributing. It is\nobviously better in every way for a stock to be held by a\nthousand people than by one man—better for the market\nin it. So it is not alone the sale at a good price but the\ncharacter of the distribution that a manipulator must\nconsider.\n\nThere is no sense in marking up the price to a very high\nlevel if you cannot induce the public to take it off your\nhands later. Whenever inexperienced manipulators try to\nunload at the top and fail, old-timers look mighty wise\nand tell you that you can lead a horse to water but you\ncannot make him drink. Original devils! As a matter of\nfact, it is well to remember a rule of manipulation, a rule\nthat Keene and his able predecessors well knew. It is\nthis: Stocks are manipulated to the highest point possible\nand then sold to the public on the way down."
+    },
+    {
+      "title": "Engaging a Manipulator and the Graduated Call Structure",
+      "concept": "Graduated Calls",
+      "category": "options",
+      "tags": [
+        "calls",
+        "underwriting",
+        "syndicate",
+        "fee-structure",
+        "options",
+        "large-holder",
+        "bullish"
+      ],
+      "synopsis": "A seller of a large stock block hires a professional manipulator who is compensated through graduated call options struck at successively higher prices above the current market, aligning the manipulator's incentive with driving the price up before distributing it.",
+      "signals": [
+        "An underwriting syndicate, pool, or individual unable to sell a large block directly on the exchange",
+        "Engagement of a professional operator known for handling similar distribution deals",
+        "Calls granted at a ladder of prices from just below market up to well above it (e.g. from 35 up to 75-80 on a stock quoted at 40)"
+      ],
+      "psychology": "The manipulator's compensation is tied directly to how high he can lift the stock, so his personal profit motive is structurally aligned with the client's need to unload without crashing the price.",
+      "keywords": {
+        "chart": [
+          "price ladder",
+          "strike price levels",
+          "markup phase",
+          "call option overlay"
+        ],
+        "news_sentiment": [
+          "block placement",
+          "underwriting syndicate",
+          "pool operator",
+          "call option grant",
+          "stock promotion deal"
+        ]
+      },
+      "content": "In the majority of cases the object of manipulation is, as I\nsaid, to sell stock to the public at the best possible price.\n\nLet me begin at the beginning. Assume that there is\nsome one—an underwriting syndicate or a pool or an\nindividual—that has a block of stock which it is desired to\nsell at the best price possible. It is a stock duly listed on\nthe New York Stock Exchange. The best place for selling\nit ought to be the open market, and the best buyer ought\nto be the general public. The negotiations for the sale are\nin charge of a man. He—or some present or former\nassociate—has tried to sell the stock on the Stock\nExchange and has not succeeded. He is—or soon\nbecomes—sufficiently familiar with stock-market\noperations to realise that more experience and greater\naptitude for the work are needed than he possesses. He\nknows personally or by hearsay several men who have\nbeen successful in their handling of similar deals, and he\ndecides to avail himself of their professional skill. He\nseeks one of them as he would seek a physician if he\nwere ill or an engineer if he needed that kind of expert.\n\nSuppose he has heard of me as a man who knows the\ngame. Well, I take it that he tries to find out all he can\nabout me. He then arranges for an interview, and in due\ntime calls at my office.\n\nOf course, the chances are that I know about the stock\nand what it represents. It is my business to know. That is\nhow I make my living. My visitor tells me what he and his\nassociates wish to do, and asks me to undertake the deal.\n\nIt is then my turn to talk. I ask for whatever information I\ndeem necessary to give me a clear understanding of\nwhat I am asked to undertake. I determine the value and\nestimate the market possibilities of that stock. That and\nmy reading of current conditions in turn help me to\ngauge the likelihood of success for the proposed\noperation.\n\nIf my information inclines me to a favorable view I accept\nthe proposition and tell him then and there what my\nterms will be for my services. If he in turn accepts my\nterms—the honorarium and the conditions—I begin my\nwork at once.\n\nI generally ask and receive calls on a block of stock. I\ninsist upon graduated calls as the fairest to all concerned.\nThe price of the call begins at a little below the prevailing\nmarket price and goes up; say, for example, that I get\ncalls on one hundred thousand shares and the stock is\nquoted at 40. I begin with a call for some thousands of\nshares at 35, another at 37, another at 40, and at 45 and\n50, and so on up to 75 or 80.\n\nIf as the result of my professional work—my manipulation\n—the price goes up, and if at the highest level there is a\ngood demand for the stock so that I can sell fair-sized\nblocks of it I of course call the stock. I am making money;\nbut so are my clients making money. This is as it should\nbe. If my skill is what they are paying for they ought to\nget value. Of course, there are times when a pool may be\nwound up at a loss, but that is seldom, for I do not\nundertake the work unless I see my way clear to a profit.\nThis year I was not so fortunate in one or two deals, and I\ndid not make a profit. There are reasons, but that is\nanother story, to be told later—perhaps."
+    },
+    {
+      "title": "Manufacturing Activity as Advertising to Draw Floor Traders and the Public",
+      "concept": "Activity as Advertising",
+      "category": "volume",
+      "tags": [
+        "volume",
+        "activity",
+        "bullish",
+        "tape",
+        "floor-traders",
+        "following",
+        "accumulation"
+      ],
+      "synopsis": "The first step in a manipulated bull move is simply making the stock active, since rising activity itself acts as free advertising via the tape and draws floor traders—and through them the public—in as an initial wave of buyers who spread rumors and follow the move up.",
+      "signals": [
+        "Sudden increase in trading activity/turnover in a previously quiet stock",
+        "Floor traders and speculators piling in wherever there is a free, active market, regardless of price level",
+        "Rising activity generating spontaneous public demand for 'explanations' (news, rumors) about why the stock is moving",
+        "Manipulator buying and selling into strength while traders follow suit, buying pressure prevailing over selling"
+      ],
+      "psychology": "Activity itself is read by traders and the public as evidence of informed buying and genuine intent, so the crowd supplies its own bullish narrative once volume picks up—no direct promotion is needed.",
+      "keywords": {
+        "chart": [
+          "volume spike",
+          "breakout on volume",
+          "unusual activity",
+          "accumulation range",
+          "increasing turnover"
+        ],
+        "news_sentiment": [
+          "unusual trading volume",
+          "stock surges on no news",
+          "speculative buying frenzy",
+          "tape reading",
+          "rumor-driven rally"
+        ]
+      },
+      "content": "The first step in a bull movement in a stock is to advertise\nthe fact that there is a bull movement on. Sounds silly,\ndoesn't it? Well, think a moment. It isn't as silly as it\nsounded, is it? The most effective way to advertise what,\nin effect, are your honorable intentions is to make the\nstock active and strong. After all is said and done, the\ngreatest publicity agent in the wide world is the ticker,\nand by far the best advertising medium is the tape. I do\nnot need to put out any literature for my clients. I do not\nhave to inform the daily press as to the value of the stock\nor to work the financial reviews for notices about the\ncompany's prospects. Neither do I have to get a\nfollowing. I accomplish all these highly desirable things\nby merely making the stock active. When there is activity\nthere is a synchronous demand for explanations; and that\nmeans, of course, that the necessary reasons—for\npublication—supply themselves without the slightest aid\nfrom me.\n\nActivity is all that the floor traders ask. They will buy or\nsell any stock at any level if only there is a free market for\nit. They will deal in thousands of shares wherever they\nsee activity, and their aggregate capacity is considerable.\nIt necessarily happens that they constitute the\nmanipulator's first crop of buyers. They will follow you all\n\nthe way up and they thus are a great help at all the stages\nof the operation. I understand that James R. Keene used\nhabitually to employ the most active of the room traders,\nboth to conceal the source of the manipulation and also\nbecause he knew that they were by far the best business-\nspreaders and tip-distributors. He often gave calls to\nthem—verbal calls—above the market, so that they might\ndo some helpful work before they could cash in. He made\nthem earn their profit. To get a professional following I\nmyself have never had to do more than to make a stock\nactive. Traders don't ask for more. It is well, of course, to\nremember that these professionals on the floor of the\nExchange buy stocks with the intention of selling them at\na profit. They do not insist on its being a big profit; but it\nmust be a quick profit.\n\nI make the stock active in order to draw the attention of\nspeculators to it, for the reasons I have given. I buy it and\nI sell it and the traders follow suit. The selling pressure is\nnot apt to be strong where a man has as much\nspeculatively held stock sewed up—in calls—as I insist on\nhaving. The buying, therefore, prevails over the selling,\nand the public follows the lead not so much of the\nmanipulator as of the room traders. It comes in as a\nbuyer. This highly desirable demand I fill—that is, I sell\nstock on balance. If the demand is what it ought to be it\nwill absorb more than the amount of stock I was\ncompelled to accumulate in the earlier stages of the\nmanipulation; and when this happens I sell the stock\nshort—that is, technically. In other words, I sell more\nstock than I actually hold. It is perfectly safe for me to do\nso since I am really selling against my calls."
+    },
+    {
+      "title": "The Stabilizing Process: Faking Support on Weak Days While Covering Shorts",
+      "concept": "Stabilizing Process",
+      "category": "price-action",
+      "tags": [
+        "support",
+        "bearish-tell",
+        "short-covering",
+        "manipulation",
+        "pullback",
+        "liquidation",
+        "fear"
+      ],
+      "synopsis": "When public demand slackens and the stock weakens, the manipulator buys to create the appearance of support, which is actually just covering shares sold short at higher prices; this prevents panic liquidation and reckless short-selling by making the decline look defended, while stock is sold again into subsequent rallies without ever choking off the advance.",
+      "signals": [
+        "Stock stalls after an advance ('ceases to advance') then starts drifting down on a weak market day or sharp-eyed selling",
+        "Visible buying support appearing on the decline that doesn't require fresh accumulation (i.e. short covering)",
+        "Continued selling into subsequent up-days, but never enough to choke off the rally",
+        "Alternating supported dips and capped rallies that create an orderly, non-panicky price pattern"
+      ],
+      "psychology": "Visible buying on weakness reassures the public and discourages panic selling and aggressive short-selling, because both groups infer the stock is 'in good odour with its own sponsors'—even though the buying is defensive short-covering, not fresh conviction.",
+      "keywords": {
+        "chart": [
+          "support level defended",
+          "short covering rally",
+          "stair-step decline",
+          "orderly correction",
+          "capped rally"
+        ],
+        "news_sentiment": [
+          "stock finds support",
+          "short covering",
+          "buyers step in on weakness",
+          "stabilization",
+          "panic selling averted"
+        ]
+      },
+      "content": "Of course.\n\nwhen the demand from the public slackens, the stock\nceases to advance. Then I wait.\n\nSay, then, that the stock has ceased to advance. There\ncomes a weak day. The entire market may develop a\nreactionary tendency or some sharp-eyed trader may\nperceive that there are no buying orders to speak of in\nmy stock, and he sells it, and his fellows follow. Whatever\nthe reason may be, my stock starts to go down. Well, I\nbegin to buy it. I give it the support that a stock ought to\nhave if it is in good odour with its own sponsors. And\nmore: I am able to support it without accumulating it—\nthat is, without increasing the amount I shall have to sell\nlater on. Observe that I do this without decreasing my\nfinancial resources. Of course what I am really doing is\ncovering stock I sold short at higher prices when the\ndemand from the public or from the traders or from both\nenabled me to do it. It is always well to make it plain to\nthe traders—and to the public, also—that there is a\ndemand for the stock on the way down. That tends to\ncheck both reckless short selling by the professionals and\nliquidation by frightened holders—which is the selling\nyou usually see when a stock gets weaker and weaker,\nwhich in turn is what a stock does when it is not\nsupported. These covering purchases of mine constitute\nwhat I call the stabilising process.\n\nAs the market broadens I of course sell stock on the way\nup, but never enough to check the rise. This is in strict\naccordance with my stabilising plans. It is obvious that\nthe more stock I sell on a reasonable and orderly advance\nthe more I encourage the conservative speculators, who\nare more numerous than the reckless room traders; and\n\nin addition the more support I shall be able to give to the\nstock on the inevitable weak days. By always being short I\nalways am in a position to support the stock without\ndanger to myself. As a rule I begin my selling at a price\nthat will show me a profit. But I often sell without having\na profit, simply to create or to increase what I may call my\nriskless buying power. My business is not alone to put up\nthe price or to sell a big block of stock for a client but to\nmake money for myself. That is why I do not ask my\nclients to finance my operations. My fee is contingent\nupon my success.\n\nOf course what I have described is not my invariable\npractice. I neither have nor adhere to an inflexible\nsystem. I modify my terms and conditions according to\ncircumstances."
+    },
+    {
+      "title": "The Line of Least Resistance and Quitting When the Stock Stops Obeying",
+      "concept": "Line of Least Resistance",
+      "category": "risk",
+      "tags": [
+        "line-of-least-resistance",
+        "discipline",
+        "risk-management",
+        "trend-following",
+        "capitulation",
+        "bearish",
+        "bullish"
+      ],
+      "synopsis": "Whether manipulating or simply trading, the operator follows the stock's line of least resistance—buying with confidence when buying moves it up, selling it down when buying no longer works—and the discipline is to quit immediately, without arguing with the tape, the moment the stock stops behaving as expected.",
+      "signals": [
+        "Stock continuing to rise in response to buying confirms the trend/line of least resistance is intact",
+        "Stock 'getting waterlogged'—stalling and not responding to buying—signals it's time to sell instead",
+        "Failure of a stock to do what the operator wants is the universal signal that manipulation (or a trade thesis) has ended",
+        "Bulk of real distribution happens on the decline, not at the top, since a large amount of stock can be unloaded on the way down"
+      ],
+      "psychology": "The discipline required is to trust price action over ego or hope—refusing to 'argue with the tape' or try to 'lure the profit back'—and to exit decisively once the market no longer confirms the operator's actions, rather than fighting the trend out of stubbornness.",
+      "keywords": {
+        "chart": [
+          "line of least resistance",
+          "trend confirmation failure",
+          "stalling price action",
+          "distribution on decline",
+          "loss of momentum"
+        ],
+        "news_sentiment": [
+          "stock fails to respond to buying",
+          "trend reversal signal",
+          "cut losses discipline",
+          "don't fight the tape",
+          "distribution into decline"
+        ]
+      },
+      "content": "A stock which it is desired to distribute should be\nmanipulated to the highest possible point and then sold. I\nrepeat this both because it is fundamental and because\nthe public apparently believes that the selling is all done\nat the top. Sometimes a stock gets waterlogged, as it\nwere; it doesn't go up. That is the time to sell. The price\nnaturally will go down on your selling rather further than\nyou wish, but you can generally nurse it back. As long as\na stock that I am manipulating goes up on my buying I\nknow I am hunky, and if need be I buy it with confidence\nand use my own money without fear—precisely as I\nwould any other stock that acts the same way. It is the\nline of least resistance. You remember my trading\ntheories about that line, don't you? Well, when the price\nline of least resistance is established I follow it, not\nbecause I am manipulating that particular stock at that\n\nparticular moment but because I am a stock operator at\nall times.\n\nWhen my buying does not put the stock up I stop buying\nand then proceed to sell it down; and that also is exactly\nwhat I would do with that same stock if I did not happen\nto be manipulating it. The principal marketing of the\nstock, as you know, is done on the way down. It is\nperfectly astonishing how much stock a man can get rid\nof on a decline.\n\nI repeat that at no time during the manipulation do I\nforget to be a stock trader. My problems as a\nmanipulator, after all, are the same that confront me as\nan operator. All manipulation comes to an end when the\nmanipulator cannot make a stock do what he wants it to\ndo. When the stock you are manipulating doesn't act as it\nshould, quit. Don't argue with the tape. Do not seek to\nlure the profit back. Quit while the quitting is good—and\ncheap."
+    }
+  ]
+}

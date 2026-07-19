@@ -1,0 +1,166 @@
+{
+  "book": "nelson-1903-abc-of-stock-speculation",
+  "chapter": "08_chapter-xviii",
+  "passage": 1,
+  "units": [
+    {
+      "title": "Cyclical Nature of Stock Market Crises",
+      "concept": null,
+      "category": "general",
+      "tags": [
+        "cycle",
+        "crisis",
+        "historical",
+        "macro",
+        "neutral",
+        "panic"
+      ],
+      "synopsis": "Nelson observes that market crises recur in a rough historical rhythm and predicts the current decade will produce a minor 'flurry' rather than a major panic on the scale of 1837, 1873, or 1893.",
+      "signals": [
+        "Recurring historical intervals between financial crises",
+        "Alternating pattern of small ('1884-type') and large panics across decades"
+      ],
+      "psychology": "",
+      "keywords": {
+        "chart": [
+          "market crash cycle",
+          "panic years 1837 1873 1893 1884"
+        ],
+        "news_sentiment": [
+          "financial crisis history",
+          "stock market panic cycle"
+        ]
+      },
+      "content": "Judging by the past and by the developments of the last six years, it is not unreasonable to suppose that we may get at least a stock exchange flurry in the next few years. This decade seems to be the one for the small crisis instead of the large one — a type of 1884 rather than a recurrence of 1837, 1873 or 1893."
+    },
+    {
+      "title": "Newspaper Market Criticism: Bias and Reliability",
+      "concept": null,
+      "category": "psychology",
+      "tags": [
+        "bullish",
+        "bias",
+        "credibility",
+        "media",
+        "psychology",
+        "neutral"
+      ],
+      "synopsis": "Financial critics naturally lean bullish because it flatters readers and aligns with their own 'constructive' position, though the reliable critic avoids prophecy and will still sound a warning when justified; corrupt or unverified reviews should be discounted.",
+      "signals": [
+        "Critic avoids making outright, positive price predictions",
+        "Review is reasonable, accurate, and not radically departing from established facts",
+        "Writer occasionally issues a warning despite a generally bullish tilt",
+        "Unverified facts or visible press-agent influence signal an unreliable source"
+      ],
+      "psychology": "Critics are naturally biased toward bullish commentary because it flatters readers and aligns with the 'constructive' pro-ownership stance that wins approval; genuine skill and honesty show in the rare willingness to warn of a coming decline despite this pressure.",
+      "keywords": {
+        "chart": [
+          "financial media sentiment",
+          "market commentary bias"
+        ],
+        "news_sentiment": [
+          "bullish news bias",
+          "financial journalist credibility",
+          "market review accuracy"
+        ]
+      },
+      "content": "The stock market and its relation to newspapers is a much misunderstood subject. With the great increase in speculation and public interest, the newspapers have responded to a demand which, all things considered, is filled most creditably. It is only a few years ago that opening, high, and low quotations were considered sufficient to satisfy those interested in the stock market and for forty years there had been no improvement. This primitive method was superseded by a careful compilation of the day's trading, printed in tabulated form and including every sale made or transacted from the ticker, reproduced in an afternoon paper and sold on the street for a penny twenty minutes after the closing of the Stock Exchange. This remarkable development in the way of newspaper enterprise was made possible by the present owner of The Sun and The Evening Sun of New York, who was quick to realize the value to the public of such a service at the astonishing cost of the country's smallest coin. And so accurate has that service been that it has been accepted in courts of law as official in lieu of any better or as good service from the Stock Exchange itself.\n\nEach newspaper supports a staff in Wall Street and the Street itself is represented by two reputable news bureaus, a number of daily financial newspapers and several weeklies.\n\nStock market criticism is dependent largely upon the individual point of view of the writer and the policy of the newspaper itself. An afternoon newspaper market review may be an academic study of the money market, with the Stock Exchange subordinated to its relative position in the perspective, or it may be a simple review of the influential news factors that caused market fluctuations, and explanations reduced to common sense. Or it may pursue a middle course, indulging in economic speculations and at the same time not losing sight of the important fact that the reader wishes to know why particular stocks advanced or declined. A writer may be ultra-conservative and pessimistic as distinguished from the majority who are given to prophecy and inclined to optimism. And again he may be honest or corrupt, moral conditions that are governed by the individual and his environment.\n\nThe reliable critic usually endeavors to avoid the field of prophecy. It is almost invariably the fact that in reviewing the factors governing the situation he will endeavor to make bullish deductions; that is to say, he is prejudiced in favor of advancing security prices and the prosperity of those who own them. This is a natural position and one which meets with the approval of the reader. He is from necessity committed to the constructive side.\n\nThere are times, though, when his judgment enables him to detect the approaching financial storm and sound a note of warning. There are writers who see so many dangers in stock speculation and in the tendency to human excesses that scarcely a day passes that they do not justifiably condemn the market in one phase or another. And there are others, corrupted by their own speculations or the gratuities of stock manipulators, who pen grossly inaccurate and deceptive articles for pecuniary gain.\n\nA market review is entitled to consideration to the extent that it is reasonable and accurate. If it is unreasonable, inaccurate and perhaps too radical in departing from established rules and customs it should be ignored. Per contra the opposite qualities should make it worthy of consideration.\n\nCorrupt and inspired articles are readily detected. Should the alleged facts not be verified; should the prophet prove to be a false prophet; should the hand of the press-agent be in plain view, know then that you are following an unreliable and dishonest guide."
+    },
+    {
+      "title": "The 'Call' Scheme for Bribing Financial Writers",
+      "concept": "Stock Tip Bribery ('Call' Scheme)",
+      "category": "general",
+      "tags": [
+        "manipulation",
+        "bribery",
+        "pool",
+        "tip",
+        "fraud",
+        "stock",
+        "distribution"
+      ],
+      "synopsis": "Stock manipulators corrupt financial writers by granting them a 'Call' option on shares of the stock being promoted, incentivizing the writer to print misleading, bullish articles that help the pool distribute stock to the public.",
+      "signals": [
+        "Writer receives an option ('Call') to buy shares from a manipulator at a set price",
+        "Sudden coordinated bullish coverage of a stock across multiple writers",
+        "Promotional 'hot air' language lacking substantiated facts"
+      ],
+      "psychology": "Manipulators exploit writers' appetite for easy speculative profit, turning ostensibly independent commentary into paid promotion; the arrangement is deniable and repudiable at will, leaving the deceived public with no recourse.",
+      "keywords": {
+        "chart": [
+          "pump and dump",
+          "stock promotion pool"
+        ],
+        "news_sentiment": [
+          "paid stock promotion",
+          "financial writer bribery",
+          "pump and dump scheme"
+        ]
+      },
+      "content": "The usual method employed in corrupting the financial critic is for a stock manipulator to offer the disseminator of news, views and tips, a \"Call\" on a specified number of shares. Should a pool have a deal in view intending to advance a particular stock it will endeavor to obtain the support of those newspaper writers who will lend their columns and their newspapers to the legitimate or illegitimate movement, as the case may be, for a speculative opportunity to participate in a small way in the profits.\n\nThe representative of the pool proceeds in one of two ways. He will send (1) for the individual writer and offer him a \"Call\" on the stock under manipulation at a price. This price is usually above the market. In return the writer agrees to \"boom\" or \"apply the hot air method\" as it is required; or in simpler terms print misleading statements to facilitate the sale of stocks to its readers. A \"Call\" in such a proposition would mean that the writer received the privilege of calling upon the manipulator for a specified number of shares of stock at a certain price. If the stock declined the privilege would have no monetary value. If the stock advanced the writer could sell the stock against the \"Call\" and receive the difference between the price written on the \"Call\" and the price at which the stock was sold, or the transaction would be closed in the manner most acceptable to the man who had paid the bribe.\n\nOr (2) the manipulator may send for one newspaper writer who in turn represents a combination of writers and give the newspaper man complete charge of the transaction and the power to distribute the \"Calls\" as in his judgment he considers that the best results can be obtained. Some of these \"Calls\" are very profitable and others quite worthless. They may be repudiated at any time and their holders have no redress or claim. Their owners are powerless to antagonize the interest which deceived them, for publicity means exposure, and exposure ruin.\n\nIt must be conceded, however, that where this form of corruption exists it is readily detected and that all things considered the newspaper protects the public better than the public are at times willing to acknowledge. The majority of the Wall Street financial writers are honest men and will freely sacrifice the \"main chance\" in order to state the facts."
+    },
+    {
+      "title": "Public Preference for Bullish (Even Wrong) News",
+      "concept": "Confirmation Bias / Optimism Bias",
+      "category": "behavioral-bias",
+      "tags": [
+        "bullish",
+        "bearish",
+        "confirmation-bias",
+        "optimism",
+        "crowd-psychology",
+        "greed"
+      ],
+      "synopsis": "Readers overwhelmingly favor bullish commentary even when it proves wrong, and desert a bearish writer even when correct, which explains the pervasive bullish skew of financial newspapers and their habit of hedging predictions both ways.",
+      "signals": [
+        "Subscriber losses correlate with accurate but bearish commentary",
+        "Writer hedges forecasts by stating both an 'up' and a 'down' outcome",
+        "Non-speculating writers or brokers tend to give more objective advice than those holding personal positions"
+      ],
+      "psychology": "The public wants to be told prices will rise regardless of accuracy, because it validates their own bullish holdings and hopes; a correct bearish call is punished with desertion while a wrong bullish call is rewarded with continued readership, so most financial media drifts bullish to survive commercially.",
+      "keywords": {
+        "chart": [
+          "market sentiment bullish crowd"
+        ],
+        "news_sentiment": [
+          "bullish media bias",
+          "confirmation bias investors",
+          "optimism bias stock market"
+        ]
+      },
+      "content": "Stock market critics endeavor to find a reason or explanation for the day's fluctuations. The price movement may be uniform — up or down — or it may be irregular, one stock or group of stocks advancing, others declining and others remaining dull and passive. He must search the field for the primary cause. At times this cause may be plain to everyone, again it may be concealed from the outsider's view and yet again the superficial factors may be written down as the cause when the true facts are completely hidden. The speculator can form his own conclusions regarding the merits of each critic by a study of the latter's work.\n\nThe criticism has been frequently made by speculators that nine out of ten newspapers are bullish at all times and through all markets. This is true, and the following story will partially explain why: The editor of a financial journal was a bear on the market. He believed in lower prices. He was committed to short contracts in the market and from day to day he gave his readers the benefit of his convictions, honestly and with enthusiasm. The market declined. Day by day, however, he lost subscribers, until finally the losses became too serious to be ignored. An important commission house among others notified him to discontinue its subscription of three copies. He first sent his business manager to the house in question for an explanation. A member of the firm said: \"Your paper is bearish on the market. All our customers are bulls. Your paper is on file in our offices and our customers find a great deal of fault with it. It makes some of them very angry.\"\n\n\"But we have been right on the market?\"\n\n\"I can't help that; we can no longer ignore the complaints, for they are too numerous.\"\n\n\"If you continue to run a bear paper,\" reported the business manager to his editor, \"you will ruin yourself.\"\n\nThe conclusion appears to be that the public will buy a newspaper that is bullish and wrong in its judgment, and desert a paper that is bearish and correct in its judgment.\n\nThe value of a newspaper writer's market views may depend to some extent on whether he is a speculator or an onlooker. Most newspaper writers speculate, although a minority do not. Undoubtedly the one who does not speculate is in a better position to advise than one who is prejudiced in favor of his own ventures just as the advice of the non-speculating broker is to be preferred to that of the speculator.\n\nThe field of prophecy is invaded to a greater or less extent by all financial critics. The more experienced the writer the less positive he will be in making predictions regarding price movements. It will also be observed by the speculator that the newspaper critic will carefully state two sides of a proposition and leave the reader in complete and illuminating possession of the fact that if \"the market (or a special stock) does not go up it will go down.\" This is the easiest way out of a complicated situation and the reader can hardly dispute the accuracy of the conclusion."
+    },
+    {
+      "title": "Grading the Reliability of News Bureau Statements",
+      "concept": "Source Credibility Weighting",
+      "category": "general",
+      "tags": [
+        "news",
+        "credibility",
+        "rumor",
+        "fundamental",
+        "neutral",
+        "source-evaluation"
+      ],
+      "synopsis": "Speculators should weigh news-bureau statements by the credibility of their source—named, authoritative officials carry more weight than anonymous figures—while treating crop reports and statistical claims with skepticism since they trend toward exaggeration.",
+      "signals": [
+        "Statement is attributed to a named, verifiable authority versus an anonymous 'leading' figure",
+        "Report concerns the speaker's own area of expertise or industry",
+        "Recurring crop reports or statistical claims that trend toward exaggeration"
+      ],
+      "psychology": "",
+      "keywords": {
+        "chart": [
+          "news source reliability",
+          "market rumor vs fact"
+        ],
+        "news_sentiment": [
+          "financial news bureau accuracy",
+          "named source vs anonymous source credibility",
+          "crop report reliability"
+        ]
+      },
+      "content": "Wall Street is served by two news bureaus with great energy. They print and distribute daily a mass of facts, figures, comment, prophecy and rumor. There are traders who find the compilation at times so confusing and contradictory that they ignore everything except definite news statements. Nevertheless, Wall Street would find it exceedingly difficult to get along without its news service, and it is a fact that each bureau strives with energy and intelligence to be accurate. At the conclusion of each day each bureau has a method of so analyzing the day's work that mis-statements are accounted for by the reporters responsible.\n\nThe speculating student of the news bureau service should learn to differentiate between the varying statements. It is the desire of the bureau to print all rumor and gossip that it can gather and the relative values as market factors are very wide apart. For example, a statement made by the president of a bank of acknowledged authority is entitled to more consideration than an interview with \"a leading banker.\" Then again a review of business conditions by a railroad officer under his name is more to be relied upon than the prophecies of a speculator along the same line. And to judge of the value of a statement regarding the copper, iron, or any other industry one must know something about the man, his reputation and his associates. Crop reports and opinions are notoriously misleading. Financial statements and statistical tables must be accepted with conservatism. The tendency is always to exaggeration rather than the opposite direction. The news bureaus do their work well and in this respect Wall Street ranks ahead of Lombard Street. If the speculator is to derive value from their service he must learn to classify the various items in the same spirit in which they are printed."
+    }
+  ]
+}

@@ -1,0 +1,119 @@
+{
+  "book": "mackay-1841-extraordinary-popular-delusions",
+  "chapter": "41_present-state-of-alchymy",
+  "passage": 10,
+  "units": [
+    {
+      "title": "Sir Kenelm Digby's \"Powder of Sympathy\" — Authority Endorsement and Placebo Belief",
+      "concept": "Authority Bias / Placebo Effect",
+      "category": "behavioral-bias",
+      "tags": [
+        "authority-bias",
+        "placebo",
+        "credulity",
+        "social-proof",
+        "anecdote",
+        "confirmation-bias",
+        "endorsement"
+      ],
+      "synopsis": "A vivid personal testimony, combined with endorsement from high-status figures (the King, the Duke of Buckingham), caused a physically impossible remedy — treating a wound by dosing the weapon's blood-stained garter rather than the wound itself — to be widely believed effective.",
+      "signals": [
+        "dramatic first-person testimony presented as proof of efficacy",
+        "endorsement by high-status/authority figures cited to validate the claim",
+        "treatment applied to a remote, unrelated object yet perceived to relieve the actual ailment",
+        "symptom changes (pain returning when the garter was dried near fire, easing when re-wetted) mistaken for causal proof",
+        "skeptic pre-empts doubt by invoking the patient's desperate willingness to believe (\"let the miracle be done\")"
+      ],
+      "psychology": "Belief in a trusted authority's claim and a compelling narrative overrides skepticism; the mind attributes coincidental symptom changes to the \"treatment\" (confirmation/placebo bias) even when the mechanism is impossible — echoing how markets attach price moves to an unrelated catalyst once a trusted guru or institution endorses the story.",
+      "keywords": {
+        "chart": [
+          "guru-endorsed rally",
+          "unverified catalyst spike",
+          "news-driven gap up",
+          "coincidental price reversal"
+        ],
+        "news_sentiment": [
+          "insider endorsement",
+          "celebrity/authority endorsement",
+          "unverified cure hype",
+          "anecdotal proof claims"
+        ]
+      },
+      "content": "Shortly after this dispute a more distinguished believer in the\nweapon-salve made his appearance in the person of Sir Kenelm Digby, the\nson of Sir Everard Digby, who was executed for his participation in the\nGunpowder Plot. This gentleman, who, in other respects, was an\naccomplished scholar and an able man, was imbued with all the extravagant\nnotions of the alchymists. He believed in the philosopher's stone, and\nwished to engage Descartes to devote his energies to the discovery\nof the elixir of life, or some other means by which the existence of man\nmight be prolonged to an indefinite period. He gave his wife, the\nbeautiful Venetia Anastasia Stanley, a dish of capons fed upon vipers,\naccording to the plan supposed to have been laid down by Arnold of\nVilleneuve, in the hope that she might thereby preserve her loveliness for\na century. If such a man once took up the idea of the weapon-salve, it was\nto be expected that he would make the most of it. In his hands, however,\nit was changed from an unguent into a powder, and was called the _powder\nof sympathy_. He pretended that he had acquired the knowledge of it from a\nCarmelite friar, who had learned it in Persia or Armenia, from an oriental\nphilosopher of great renown. King James, the Prince of Wales, the Duke of\nBuchingham, and many other noble personages, believed in its efficacy. The\nfollowing remarkable instance of his mode of cure was read by Sir Kenelm\nto a society of learned men at Montpellier. Mr. James Howell, the\nwell-known author of the _Dendrologia_, and of various letters, coming by\nchance as two of his best friends were fighting a duel, rushed between\nthem and endeavoured to part them. He seized the sword of one of the\ncombatants by the hilt, while, at the same time, he grasped the other by\nthe blade. Being transported with fury one against the other, they\nstruggled to rid themselves of the hindrance caused by their friend; and\nin so doing, the one whose sword was held by the blade by Mr. Howell, drew\nit away roughly, and nearly cut his hand off, severing the nerves and\nmuscles, and penetrating to the bone. The other, almost at the same\ninstant, disengaged his sword, and aimed a blow at the head of his\nantagonist, which Mr. Howell observing, raised his wounded hand with the\nrapidity of thought to prevent the blow. The sword fell on the back of his\nalready wounded hand, and cut it severely. \"It seemed,\" said Sir Kenelm\nDigby, \"as if some unlucky star raged over them, that they should have\nboth shed the blood of that dear friend for whose life they would have\ngiven their own, if they had been in their proper mind at the time.\"\nSeeing Mr. Howell's face all besmeared with blood from his wounded hand,\nthey both threw down their swords and embraced him, and bound up his hand\nwith a garter, to close the veins which were cut and bled profusely. They\nthen conveyed him home, and sent for a surgeon. King James, who was much\nattached to Mr. Howell, afterwards sent his own surgeon to attend him. We\nmust continue the narrative in the words of Sir Kenelm Digby: \"It was my\nchance,\" says he, \"to be lodged hard by him; and four or five days after,\nas I was making myself ready, he came to my house, and prayed me to view\nhis wounds. 'For I understand,' said he, 'that you have extraordinary\nremedies on such occasions; and my surgeons apprehend some fear\nthat it may grow to a gangrene, and so the hand must be cut off.' In\neffect, his countenance discovered that he was in much pain, which, he\nsaid, was insupportable in regard of the extreme inflammation. I told him\nI would willingly serve him; but if, haply, he knew the manner how I could\ncure him, without touching or seeing him, it might be that he would not\nexpose himself to my manner of curing; because he would think it,\nperadventure, either ineffectual or superstitious. He replied, 'The many\nwonderful things which people have related unto me of your way of\nmedicinement makes me nothing doubt at all of its efficacy; and all that I\nhave to say unto you is comprehended in the Spanish proverb, _Hagase el\nmilagro y hagalo Mahoma_--Let the miracle be done, though Mahomet do it.'\n\n\"I asked him then for any thing that had the blood upon it: so he\npresently sent for his garter, wherewith his hand was first bound; and as\nI called for a basin of water, as if I would wash my hands, I took a\nhandful of powder of vitriol, which I had in my study, and presently\ndissolved it. As soon as the bloody garter was brought me, I put it in the\nbasin, observing, in the interim, what Mr. Howell did, who stood talking\nwith a gentleman in a corner of my chamber, not regarding at all what I\nwas doing. He started suddenly, as if he had found some strange alteration\nin himself. I asked him what he ailed? 'I know not what ails me, but I\nfind that I feel no more pain. Methinks that a pleasing kind of freshness,\nas it were a wet cold napkin, did spread over my hand, which hath taken\naway the inflammation that tormented me before.' I replied, 'Since, then,\nyou feel already so much good of my medicament, I advise you to cast away\nall your plasters; only keep the wound clean, and in a moderate temper\nbetwixt heat and cold.' This was presently reported to the Duke of\nBuckingham, and, a little after, to the king, who were both very curious\nto know the circumstances of the business; which was, that after dinner I\ntook the garter out of the water, and put it to dry before a great fire.\nIt was scarce dry before Mr. Howell's servant came running, and saying\nthat his master felt as much burning as ever he had done, if not more; for\nthe heat was such as if his hand were betwixt coals of fire. I answered\nthat, although that had happened at present, yet he should find ease in a\nshort time; for I knew the reason of this new accident, and would provide\naccordingly; for his master should be free from that inflammation, it\nmight be before he could possibly return to him. But, in case he found no\nease, I wished him to come presently back again; if not, he might forbear\ncoming. Thereupon he went, and, at the instant I did put the\ngarter again into the water; thereupon he found his master without any\npain at all. To be brief, there was no cense of pain afterwards; but\nwithin five or six days the wounds were sicatrised and entirely healed.\"\n\nSuch is the marvellous story of Sir Kenelm Digby. Other practitioners of\nthat age were not behind him in their pretensions. It was not always\nthought necessary to use either the powder of sympathy, or the\nweapon-salve, to effect a cure. It was sufficient to magnetise the sword\nwith the hand (the first faint dawn of the _animal_ theory), to relieve\nany pain the same weapon had caused. They asserted, that if they stroked\nthe sword _upwards_ with their fingers, the wounded person would feel\nimmediate relief; but if they stroked it _downwards_, he would feel\nintolerable pain.[66]\n\n[66] Reginald Scott, quoted by Sir Walter Scott, in the notes to\nthe _Lay of the last Minstrel_, c. iii. v. xxiii."
+    },
+    {
+      "title": "The Sympathetic Alphabet — Escalation of an Accepted Belief into Fantastical Claims",
+      "concept": "Belief Escalation / Narrative Extension",
+      "category": "behavioral-bias",
+      "tags": [
+        "escalation",
+        "extrapolation",
+        "mania",
+        "narrative-extension",
+        "unfalsifiable",
+        "overconfidence"
+      ],
+      "synopsis": "Once the premise of sympathetic magnetism was accepted, believers extended it to an even more implausible claim — a tattooed \"alphabet\" of transplanted flesh allowing instant long-distance telepathic-style communication — showing how an unchallenged initial belief snowballs into progressively more extreme extrapolations.",
+      "signals": [
+        "an initial unproven premise is accepted without demand for evidence",
+        "the premise is stretched into a far more extreme claim with no new supporting proof",
+        "the extended claim requires an even more implausible mechanism (mutually transplanted living flesh) yet is described matter-of-factly",
+        "no pushback or skepticism recorded at any stage of the extension"
+      ],
+      "psychology": "Once an audience concedes an initial supernatural premise, it stops demanding proof for its extensions — the first accepted claim removes the threshold for scrutinizing bigger ones, mirroring how a market that accepts one speculative narrative begins pricing in ever more extreme, unfalsifiable extrapolations of that same story.",
+      "keywords": {
+        "chart": [
+          "parabolic extension after initial rally",
+          "narrative expansion stock",
+          "unfalsifiable story stock"
+        ],
+        "news_sentiment": [
+          "speculative narrative escalation",
+          "story stock hype",
+          "unfalsifiable claims",
+          "hype cycle extension"
+        ]
+      },
+      "content": "Another very singular notion of the power and capabilities of magnetism\nwas entertained at the same time. It was believed that a _sympathetic\nalphabet_ could be made on the flesh, by means of which persons could\ncorrespond with each other, and communicate all their ideas with the\nrapidity of volition, although thousands of miles apart. From the arms of\ntwo persons a piece of flesh was cut, and mutually transplanted, while\nstill warm and bleeding. The piece so severed grew to the new arm on which\nit was placed; but still retained so close a sympathy with its native\nlimb, that its old possessor was always sensible of any injury done to it.\nUpon these transplanted pieces were tatooed the letters of the alphabet;\nso that, when a communication was to be made, either of the persons,\nthough the wide Atlantic rolled between them, had only to prick his arm\nwith a magnetic needle, and straightway his friend received intimation\nthat the telegraph was at work. Whatever letter he pricked on his own arm\npained the same letter on the arm of his correspondent."
+    },
+    {
+      "title": "Valentine Greatraks — Self-Reinforcing Belief and the Crowd Mania of the Afflicted",
+      "concept": "Crowd Mania / Self-Reinforcing Belief",
+      "category": "psychology",
+      "tags": [
+        "crowd-psychology",
+        "mania",
+        "hysteria",
+        "herd-behavior",
+        "fomo",
+        "capitulation",
+        "self-belief-escalation"
+      ],
+      "synopsis": "A man's private conviction that he had divine healing power, seemingly confirmed by one early cure, escalated into claims of curing an ever-widening range of ailments, drawing crowds so large that towns were overwhelmed — illustrating how an initial \"win\" plus social contagion produces runaway mass participation.",
+      "signals": [
+        "a private conviction is tested and appears validated by one early success",
+        "the claimed scope of the \"edge\" expands repeatedly after each apparent success (king's evil, then ague, then epilepsy, ulcers, aches, lameness)",
+        "word-of-mouth draws exponentially growing crowds from ever wider geography",
+        "authorities become alarmed at overcrowding as the phenomenon outgrows its origin",
+        "reported cures cluster in psychologically-rooted conditions (hypochondria, hysteria) consistent with suggestion/placebo response"
+      ],
+      "psychology": "Confirmation from one early \"win\" fuels expanding self-belief and ever-bolder claims; social proof and the desperation of afflicted people seeking any relief create a self-reinforcing crowd stampede toward a single figure — directly analogous to a market mania, where an early successful call convinces more participants to pile in, each new entrant reinforcing the crowd's conviction regardless of underlying evidence.",
+      "keywords": {
+        "chart": [
+          "parabolic volume surge",
+          "crowd fomo rally",
+          "blow-off top",
+          "self-reinforcing uptrend"
+        ],
+        "news_sentiment": [
+          "viral hype",
+          "mania crowd behavior",
+          "faith-based rally",
+          "fomo herd buying",
+          "guru track record hype"
+        ]
+      },
+      "content": "Contemporary with Sir Kenelm Digby was the no less famous Mr. Valentine\nGreatraks, who, without mentioning magnetism, or laying claim to any\ntheory, practised upon himself and others a deception much more akin to\nthe animal magnetism of the present day than the mineral magnetism it was\nthen so much the fashion to study. He was the son of an Irish gentleman,\nof good education and property, in the county of Cork. He fell, at an\nearly age, into a sort of melancholy derangement. After some time he had\nan impulse, or strange persuasion in his mind, which continued to present\nitself, whether he were sleeping or waking, that God had given him the\npower of curing the king's evil. He mentioned this persuasion to his wife,\nwho very candidly told him that he was a fool. He was not quite sure of\nthis, notwithstanding the high authority from which it came, and\ndetermined to make trial of the power that was in him. A few days\nafterwards, he went to one William Maher, of Saltersbridge, in the parish\nof Lismore, who was grievously afflicted with the king's evil in his eyes,\ncheek, and throat. Upon this man, who was of abundant faith, he laid his\nhands, stroked him, and prayed fervently. He had the satisfaction to see\nhim heal considerably in the course of a few days; and finally, with the\naid of other remedies, to be quite cured. This success encouraged him in\nthe belief that he had a divine mission. Day after day he had further\nimpulses from on high that he was called upon to cure the ague also. In\nthe course of time he extended his powers to the curing of epilepsy,\nulcers, aches, and lameness. All the county of Cork was in a commotion to\nsee this extraordinary physician, who certainly operated some very great\nbenefit in cases where the disease was heightened by hypochondria and\ndepression of spirits. According to his own account,[67] such great\nmultitudes resorted to him from divers places, that he had no time to\nfollow his own business, or enjoy the company of his family and friends.\nHe was obliged to set aside three days in the week, from six in the\nmorning till six at night, during which time only he laid hands upon all\nthat came. Still the crowds which thronged around him were so great, that\nthe neighbouring towns were not able to accommodate them. He thereupon\nleft his house in the country, and went to Youghal, where the resort of\nsick people, not only from all parts of Ireland, but from England,\ncontinued so great, that the magistrates were afraid they would infect the\nplace by their diseases. Several of these poor credulous people no sooner\nsaw him than they fell into fits, and he restored them by waving his hand\nin their faces, and praying over them. Nay, he affirmed that the touch of\nhis glove had driven pains away, and, on one occasion, cast out from a\nwoman several devils, or evil spirits, who tormented her day and night.\n\"Every one of these devils,\" says Greatraks, \"was like to choke her when\nit came up into her throat.\" It is evident from this that the woman's\ncomplaint was nothing but hysteria.\n\n[67] Greatraks' Account of himself, in a letter to the Honourable\nRobert Boyle."
+    }
+  ]
+}

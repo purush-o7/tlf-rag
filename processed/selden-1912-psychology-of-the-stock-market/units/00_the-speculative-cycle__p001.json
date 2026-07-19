@@ -1,0 +1,182 @@
+{
+  "book": "selden-1912-psychology-of-the-stock-market",
+  "chapter": "00_the-speculative-cycle",
+  "passage": 1,
+  "units": [
+    {
+      "title": "Distribution at the Top by Bull Leaders",
+      "concept": "Distribution (Topping Process)",
+      "category": "reversal",
+      "tags": [
+        "bearish",
+        "distribution",
+        "topping",
+        "short-interest",
+        "smart-money",
+        "equities"
+      ],
+      "synopsis": "Large bull operators unload holdings gradually near the top — sometimes over days, sometimes over months — while shrewd professionals detect the selling and add short positions near the highs, a process the author notes even great speculative leaders often mistime.",
+      "signals": [
+        "Prices stall and hover near top figures for an extended period despite public interest",
+        "Large holdings fed out in small lots (a few hundred shares at a time) in narrow/inactive markets",
+        "Sprinkling of short sales appearing within a few points of the top as professionals detect distribution",
+        "Long swings proportionally smaller in active stocks than in inactive specialties, contrary to common belief",
+        "Rare short interest in inactive stocks even near tops"
+      ],
+      "psychology": "Bull leaders act on their own position rather than pure judgment of conditions, and are far from infallible — some sell too soon and watch the market run higher, others hold too long and take severe losses. Watchful professionals and chart students detect concealed selling and pile on with shorts, unconsciously aiding the top-heavy distribution.",
+      "keywords": {
+        "chart": [
+          "distribution top",
+          "topping pattern",
+          "sideways top",
+          "churning at highs",
+          "short interest buildup"
+        ],
+        "news_sentiment": [
+          "insider selling",
+          "large holder distribution",
+          "smart money exit",
+          "short interest report"
+        ]
+      },
+      "content": "When there is a general public interest in the stock market, an immense\namount of realizing will often be absorbed within three or four days or\na week, after which the deluge; but if speculation is narrow, prices\nmay remain around top figures for weeks or months, while big holdings\nare fed out, a few hundred shares here and a few hundred there, and\neven then a balance may be left to be thrown over on the ensuing\ndecline at whatever prices can be obtained. Great speculative leaders\nare far from infallible. They have often sold out too soon and later\nhave seen the market run away to unexpected heights, or have held on\ntoo long and have suffered severe losses before they could get out.\n\nIn this selling the bull leaders get a good deal of undesired help from\nthe bears. However wary the bulls may be in concealing their sales,\ntheir machinations will be discovered by watchful professionals and\nshrewd chart students, and a considerable sprinkling of short sales\nwill be put out within a few points of the top. This is one of the\nreasons why the long swings in active speculative stocks are smaller\nin proportion to price than in inactive specialties of a similar\ncharacter—contrary to the generally received impression. It is rare\nthat any considerable short interest exists in the inactive stocks."
+    },
+    {
+      "title": "The Decline: Floating Supply and Growing Short Interest",
+      "concept": "Markdown Phase / Short Interest Accumulation",
+      "category": "trend-framework",
+      "tags": [
+        "bearish",
+        "decline",
+        "short-interest",
+        "floating-supply",
+        "sharp-upturn",
+        "equities"
+      ],
+      "synopsis": "Once the top-heavy load of stock is overturned, the decline typically moves faster than the preceding advance, punctuated by sharp short-covering rallies, while both floating supply and short interest keep growing until new investor buying appears.",
+      "signals": [
+        "Decline pace exceeds the pace of the preceding advance once distribution completes",
+        "Stock temporarily 'lodged in stubborn hands' causing shorts to cover and produce sharp upturns mid-decline",
+        "Continually increasing floating supply of certificates with no absorption by investors",
+        "Gradual, steady increase in short interest as the decline progresses",
+        "Short interest generally largest near low prices, though sometimes larger mid-decline than at the final bottom"
+      ],
+      "psychology": "Fear and opportunism intertwine: shorts periodically get frightened into covering (fueling rallies), then re-establish short positions as opportunity offers, while genuine bottom-fishing short covering near the lows can help avert panic.",
+      "keywords": {
+        "chart": [
+          "markdown phase",
+          "short covering rally",
+          "dead cat bounce",
+          "accelerating decline",
+          "short interest trend"
+        ],
+        "news_sentiment": [
+          "short interest rising",
+          "stock decline accelerates",
+          "bear market rally",
+          "short squeeze"
+        ]
+      },
+      "content": "Once the top-heavy load is overturned, the decline is usually more\nrapid than the previous advance. The floating supply, now greatly\nincreased, is tossed about from one speculator to another at lower\nand lower prices. From time to time stocks become temporarily lodged\nin stubborn hands, so that part of the shorts take fright and cover,\ncausing a sharp upturn; but so long as the load of stocks is still on\nthe market the general course of prices must be downward.\n\nUntil investors or big speculative capitalists again come into the\nmarket, the load of stocks to be carried by ordinary speculative bulls\nincreases almost continually. There is no lessening of the floating\nsupply of stock certificates in the Street, and there is a gradual\nincrease in the short interest; and of course the bulls have to carry\nthese short sales as well as the actual certificates, since for every\nseller there must be a buyer, whether the sale be made by a short or\na long. Shorts cover again and again on the sharp breaks, but in most\ncases they put out their lines again, either higher or lower, as\nopportunity offers. On the average, the short interest is largest at\nlow prices, though there are likely to be periods during the decline\nwhen it will be larger than at the final bottom, where buying by shorts\noften helps to avert panicky conditions."
+    },
+    {
+      "title": "Bargain Day: Capitulation and the Bottom",
+      "concept": "Capitulation / Selling Climax (\"Bargain Day\")",
+      "category": "reversal",
+      "tags": [
+        "bullish",
+        "capitulation",
+        "climax",
+        "stop-loss",
+        "accumulation",
+        "equities"
+      ],
+      "synopsis": "The decline persists until a 'bargain day' arrives — a break through a zone thick with stop-loss orders that floor traders exploit to trigger a final collapse — after which shrewd (often large) operators step in to buy cheap stock, marking a bottom before a quick relief rally.",
+      "signals": [
+        "Prices reach an area 'honeycombed with stop loss orders'",
+        "Floor traders deliberately put out short lines to trigger stops and force a general collapse",
+        "Sudden appearance of large/shrewd buyers picking up stock cheaply after the collapse",
+        "Small investors' fixed buy limits get triggered and they exit the market until the next bull turn",
+        "Quick rally follows as the more urgent shorts get relief, then prices sag again"
+      ],
+      "psychology": "The decline's length depends on fundamentals and money-market conditions, but the turn itself is triggered mechanically — stop-loss cascades and floor-trader opportunism — rather than pure sentiment; shrewd, well-capitalized operators recognize the bargain while smaller investors are shaken out and retreat, and after relief buying prices lapse back into the lethargy that starts the cycle anew.",
+      "keywords": {
+        "chart": [
+          "selling climax",
+          "capitulation bottom",
+          "stop loss cascade",
+          "climax volume spike",
+          "relief rally"
+        ],
+        "news_sentiment": [
+          "stocks hit multi-year lows",
+          "bargain hunters buying",
+          "market capitulation",
+          "panic selling bottom"
+        ]
+      },
+      "content": "The length of this decline, like the extent of the preceding advance,\ndepends on fundamental conditions; for both investors and speculative\ncapitalists will come into the market sooner if all conditions are\nfavorable than they will in a stringent money market or when the future\nprospects of business are unsatisfactory. As a rule, buyers do not\nappear in force until a “bargain day” appears. This is when, in its\ndownward course, the heavy load of stocks strikes an area honeycombed\nwith stop loss orders. Floor traders seize the opportunity to put out\nshort lines and a general collapse results.\n\nHere are plenty of stocks to be had cheap, and shrewd operators—large\nand small, but mostly large or on the way to become so—are busy\npicking them up. The fixed limits of many investors are also reached\nby the sharp break, and their purchases disappear, to be seen in the\nStreet no more until the next bull turn.\n\nMany shorts cover on such a break, but not all. The sequel to the\n“bargain day” is a big short interest which has overstayed its market,\nand a quick rally follows; but when the more urgent shorts get relief,\nprices sag again and fall into that condition of lethargy from which\nthis consideration of the speculative cycle started."
+    },
+    {
+      "title": "Fractal Nature of the Speculative Cycle",
+      "concept": "Fractal Market Cycle",
+      "category": "trend-framework",
+      "tags": [
+        "neutral",
+        "fractal",
+        "cycle",
+        "multi-timeframe",
+        "swing",
+        "equities"
+      ],
+      "synopsis": "The distribution-decline-bargain day cycle repeats at every scale — weekly, monthly, or yearly — and small swings are driven by the same forces as large ones, though investors (as opposed to speculators) mostly sit out the smaller swings.",
+      "signals": [
+        "Same cyclical pattern (top, decline, bargain day) recognizable whether the cycle spans a week, month, or year",
+        "Big cycles are composed of nested intermediate movements, which themselves contain smaller swings",
+        "Investors largely absent from small swings but active in bigger cyclical turns",
+        "Forces driving a small point-range turn are substantially the same as those driving a much larger cycle, just harder to identify"
+      ],
+      "psychology": "The same crowd mechanics (distribution, short covering, capitulation) operate regardless of scale, but they become harder to visually identify as the timeframe shrinks and investor participation drops out of the smaller swings.",
+      "keywords": {
+        "chart": [
+          "fractal pattern",
+          "nested cycles",
+          "multi-timeframe analysis",
+          "swing within swing"
+        ],
+        "news_sentiment": [
+          "market cycle repeats",
+          "self-similar price pattern"
+        ]
+      },
+      "content": "The movements described are substantially uniform, whether the cycle be\none covering a week, a month, or a year. The big cycle includes many\nintermediate movements, and these movements in turn contain smaller\nswings. Investors do not participate to any extent in the small swings,\nbut otherwise the forces involved in a three-point turn up and down are\nsubstantially the same as those which appear in a thirty-point cycle,\nthough not so easy to identify."
+    },
+    {
+      "title": "The Cycle as a Story of Crowd Psychology",
+      "concept": "Crowd Psychology in Speculation",
+      "category": "psychology",
+      "tags": [
+        "neutral",
+        "crowd-psychology",
+        "hope-and-fear",
+        "projection-bias",
+        "sentiment",
+        "equities"
+      ],
+      "synopsis": "The whole speculative cycle described is fundamentally a narrative of collective hopes and fears, where market participants' mental attitudes stem from their own market position rather than deliberate analysis, and they unconsciously project the present into an uncertain future.",
+      "signals": [],
+      "psychology": "Market behavior reflects human hopes and fears rooted in traders' own positions rather than objective judgment of conditions; the public imagination unwarrantedly projects the perceived present onto an unknown (though not entirely unknowable) future — the author frames this as the psychological element to be studied apart from fundamental conditions.",
+      "keywords": {
+        "chart": [],
+        "news_sentiment": [
+          "investor sentiment",
+          "market psychology",
+          "crowd behavior",
+          "fear and greed",
+          "extrapolation bias"
+        ]
+      },
+      "content": "The fact will at once be recognized that the above description is, in\nessence, a story of human hopes and fears; of a mental attitude, on\nthe part of those interested, resulting from their own position in the\nmarket, rather than from any deliberate judgment of conditions; of an\nunwarranted projection by the public imagination of a perceived present\ninto an unknown though not wholly unknowable future.\n\nLaying aside for the present the influence of fundamental conditions on\nprices, it is our task to trace out both the causes and the effects of\nthese psychological elements in speculation."
+    }
+  ]
+}

@@ -1,0 +1,111 @@
+{
+  "book": "lefevre-1923-reminiscences-of-a-stock-operator",
+  "chapter": "06_july-cotton-cornered-by-larry-livingston",
+  "passage": 0,
+  "units": [
+    {
+      "title": "Unloading a Cornered Position on a Lucky News Catalyst",
+      "concept": "Liquidity-Driven Opportunistic Exit",
+      "category": "risk",
+      "tags": [
+        "bearish-unwind",
+        "distribution",
+        "news-catalyst",
+        "large-position",
+        "commodities",
+        "greed",
+        "opportunism"
+      ],
+      "synopsis": "Livingston used an unexpected, market-moving newspaper article to sell his entire 140,000-bale cotton position near the day's highs, solving a problem he could not have engineered himself: dumping a huge line without crashing the price.",
+      "signals": [
+        "a sudden external news event sharply increases market activity and volatility",
+        "resulting volume/interest is large enough to absorb a position that would normally be too big to exit quietly",
+        "price prints near the day's top right as the news breaks, offering a brief window to sell into strength"
+      ],
+      "psychology": "The trader recognizes an accidental, unearned opportunity and acts on it instantly and without hesitation, understanding that windfalls in the market must be seized the moment they appear rather than deliberated over.",
+      "keywords": {
+        "chart": [
+          "volume spike on news",
+          "blow-off top",
+          "distribution into strength",
+          "gap up on headline",
+          "climax volume"
+        ],
+        "news_sentiment": [
+          "cotton market news 1923",
+          "short squeeze commodity news",
+          "market-moving news article",
+          "unexpected press leak trading"
+        ]
+      },
+      "content": "Of course I knew at once that the article would play the\ndickens with the market. If I had deliberately studied\nways and means of disposing of my one hundred and\nforty thousand bales to the best advantage I couldn't\nhave hit upon a better plan. It would not have been\npossible to find one. That article at that very moment was\nbeing read all over the country either in the World or in\nother papers quoting it. It had been cabled to Europe.\nThat was plain from the Liverpool prices. That market was\nsimply wild. No wonder, with such news.\n\nOf course I knew what New York would do, and what I\nought to do. The market here opened at ten o'clock. At\n\nten minutes after ten I did not own any cotton. I let them\nhave every one of my one hundred and forty thousand\nbales. For most of my line I received what proved to be\nthe top prices of the day. The traders made the market\nfor me. All I really did was to see a heaven-sent\nopportunity to get rid of my cotton. I grasped it because I\ncouldn't help it. What else could I do?\n\nThe problem that I knew would take a great deal of hard\nthinking to solve was thus solved for me by an accident.\n\nIf the World had not published that article I never would\nhave been able to dispose of my line without sacrificing\nthe greater portion of my paper profits. Selling one\nhundred and forty thousand bales of cotton without\nsending the price down was a trick beyond my powers.\nBut the World story turned it for me very nicely.\n\nWhy the World published it I cannot tell you. I never\nknew. I suppose the writer was tipped off by some friend\nin the cotton market and he thought he was printing a\nscoop. I didn't see him or anybody from the World. I\ndidn't know it was printed that morning until after nine\no'clock; and if it had not been for my friend calling my\nattention to it I would not have know it then."
+    },
+    {
+      "title": "Liquidity Constraints When Exiting a Large Position",
+      "concept": "Position Size and Market Absorption Capacity",
+      "category": "risk",
+      "tags": [
+        "liquidity",
+        "large-position",
+        "exit-timing",
+        "risk-management",
+        "neutral",
+        "commodities",
+        "illiquidity"
+      ],
+      "synopsis": "Large positions cannot be exited quietly or on demand the way small ones can; a trader must sell when the market has the depth to absorb the line, not whenever they wish, and must act decisively the instant that window opens.",
+      "signals": [
+        "position size is large relative to typical market depth/volume",
+        "attempting to force an exit via aggressive buying/selling risks reducing the market's capacity to absorb the trade",
+        "a rare window of unusually high absorbing capacity appears (news event, volume surge) and must be used immediately"
+      ],
+      "psychology": "Recognizes that failure to seize a fleeting liquidity window can be catastrophically costly, and that patience and alertness — not force — are required to exit size without damaging one's own price.",
+      "keywords": {
+        "chart": [
+          "thin liquidity",
+          "large block trade",
+          "volume absorption",
+          "market depth",
+          "slippage on exit"
+        ],
+        "news_sentiment": [
+          "large position unwind news",
+          "market liquidity commodity",
+          "big trader exit market impact"
+        ]
+      },
+      "content": "Without it I wouldn't have had a market big enough to\nunload in. That is one trouble about trading on a large\nscale. You cannot sneak out as you can when you pike\nalong. You cannot always sell out when you wish or when\nyou think it wise. You have to get out when you can;\nwhen you have a market that will absorb your entire line.\nFailure to grasp the opportunity to get out may cost you\nmillions. You cannot hesitate. If you do you are lost.\n\nNeither can you try stunts like running up the price on the\nbears by means of competitive buying, for you may\nthereby reduce the absorbing capacity. And I want to tell\nyou that perceiving your opportunity is not as easy as it\nsounds. A man must be on the lookout so alertly that\nwhen his chance sticks in its head at his door he must\ngrab it."
+    },
+    {
+      "title": "Crowd Attribution Bias: Luck Read as Genius or Villainy",
+      "concept": "Outcome Bias / Self-Serving Attribution",
+      "category": "behavioral-bias",
+      "tags": [
+        "hindsight-bias",
+        "outcome-bias",
+        "crowd-psychology",
+        "reputation",
+        "neutral",
+        "narrative-fallacy"
+      ],
+      "synopsis": "Wall Street judges traders' accidents purely by outcome: an unprofitable accident is blamed on recklessness, while a profitable one is assumed to be a deliberately engineered, unscrupulous scheme — giving Livingston an unearned reputation as the 'Cotton King.'",
+      "signals": [
+        "a trader profits from an unplanned, external event",
+        "onlookers construct a narrative of deliberate scheming to explain the profit after the fact",
+        "the same type of accident, if it had produced a loss, would be attributed to poor judgment rather than bad luck"
+      ],
+      "psychology": "The crowd cannot accept randomness or luck as an explanation for large gains; it retroactively imposes intent and skill onto profitable outcomes while blaming character flaws for losing ones, inflating reputations disconnected from actual cause.",
+      "keywords": {
+        "chart": [],
+        "news_sentiment": [
+          "trader reputation news",
+          "market manipulation accusation",
+          "cotton king Livingston",
+          "unearned reputation trader",
+          "outcome bias attribution finance"
+        ]
+      },
+      "content": "Of course not everybody knew about my fortunate\naccident. In Wall Street, and, for that matter, everywhere\nelse, any accident that makes big money for a man is\nregarded with suspicion. When the accident is\nunprofitable it is never considered an accident but the\nlogical outcome of your hoggishness or of the swelled\nhead. But when there is a profit they call it loot and talk\nabout how well unscrupulousness fares, and how ill\nconservatism and decency.\n\nIt was not only the evil-minded shorts smarting under\npunishment brought about by their own recklessness\nwho accused me of having deliberately planned the\ncoup. Other people thought the same thing.\n\nOne of the biggest men in cotton in the entire world met\nme a day or two later and said, \"That was certainly the\nslickest deal you ever put over, Livingston. I was\nwondering how much you were going to lose when you\ncame to market that line of yours. You knew this market\nwas not big enough to take more than fifty or sixty\nthousand bales without selling off, and how you were\ngoing to work off the rest and not lose all your paper\nprofits was beginning to interest me. I didn't think of your\nscheme. It certainly was slick.\"\n\n\"I had nothing to do with it,\" I assured him as earnestly as\nI could.\n\nBut all he did was to repeat: \"Mighty slick, my boy. Mighty\nslick! Don't be so modest!\"\n\nIt was after that deal that some of the papers referred to\nme as the Cotton King. But, as I said, I really was not\nentitled to that crown. It is not necessary to tell you that\nthere is not enough money in the United States to buy\nthe columns of the New York World or enough personal\npull to secure the publication of a story like that. It gave\nme an utterly unearned reputation that time.\n\nBut I have not told this story to moralize on the crowns\nthat are sometimes pressed down upon the brows of\nundeserving traders or to emphasize the need of seizing\nthe opportunity, no matter where or how it comes. My\nobject merely was to account for the vast amount of\nnewspaper notoriety that came to me as a result of my\ndeal in July cotton. If it hadn't been for the newspapers I\nnever would have met that remarkable man, Percy\nThomas."
+    }
+  ]
+}

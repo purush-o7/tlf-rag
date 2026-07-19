@@ -1,0 +1,188 @@
+{
+  "book": "mackay-1841-extraordinary-popular-delusions",
+  "chapter": "45_relics",
+  "passage": 49,
+  "units": [
+    {
+      "title": "Confirmation Bias Driving the Tedworth Haunting Narrative",
+      "concept": "Confirmation Bias",
+      "category": "behavioral-bias",
+      "tags": [
+        "confirmation-bias",
+        "motivated-reasoning",
+        "narrative-formation",
+        "witness-testimony",
+        "escalation",
+        "fear",
+        "neutral"
+      ],
+      "synopsis": "Once Mompesson decided the noises were revenge from a wronged drummer/wizard, every subsequent random event (drumming sounds, moving boards, smells, noises) was interpreted as confirming that belief, and retellings grew more vivid with each witness.",
+      "signals": [
+        "an initial causal story is adopted early and never revisited",
+        "ambiguous or random events get reinterpreted to fit the existing narrative",
+        "each retelling of an event adds more specific, dramatic detail than the last",
+        "authority figures (Mompesson, Rev. Glanvil) repeat and formalize the story, lending it false credibility",
+        "physical props (a board, a bed-staff) are used as 'evidence' that a skeptical audience is meant to find convincing"
+      ],
+      "psychology": "Once a person commits to an explanation, ambiguous evidence is unconsciously filtered and shaped to reinforce that explanation rather than tested against it; social retelling amplifies the distortion.",
+      "keywords": {
+        "chart": [
+          "narrative-driven rally",
+          "unverified catalyst",
+          "story stock pattern",
+          "escalating volume on rumor"
+        ],
+        "news_sentiment": [
+          "unconfirmed rumor spreads",
+          "narrative reinforced by repeated retelling",
+          "anecdotal evidence cited as proof",
+          "sensational witness accounts"
+        ]
+      },
+      "content": "These things continued for several nights, when it came to the\nrecollection of Mr. Mompesson that some time before he had given orders\nfor the arrest and imprisonment of a wandering drummer, who went about the\ncountry with a large drum, disturbing quiet people and soliciting alms,\nand that he had detained the man's drum, and that probably the drummer was\na wizard, and had sent evil spirits to haunt his house to be revenged of\nhim. He became strengthened in his opinion every day, especially when the\nnoises assumed, to his fancy, a resemblance to the beating of a drum,\n\"like that at the breaking up of a guard.\" Mrs. Mompesson being brought to\nbed, the devil, or the drummer, very kindly and considerately refrained\nfrom making the usual riot; but, as soon as she recovered strength, began\nagain \"in a ruder manner than before, following and vexing the young\nchildren, and beating their bedsteads with so much violence that every one\nexpected they would fall in pieces.\" For an hour together, as the worthy\nMr. Mompesson repeated to his wondering neighbours, this infernal drummer\n\"would beat 'Roundheads and Cuckolds,' the 'Tat-too,' and several other\npoints of war, as cleverly as any soldier.\" When this had lasted long\nenough, he changed his tactics, and scratched with his iron talons under\nthe children's bed. \"On the 5th of November,\" says the Rev. Joseph\nGlanvil, \"it made a mighty noise; and a servant observing two boards in\nthe children's room seeming to move, he bid it give him one of them. Upon\nwhich the board came (nothing moving it that he saw) within a yard of him.\nThe man added, 'Nay, let me have it in my hand;' upon which the spirit,\ndevil, or drummer pushed it towards him so close that he might touch it.\"\n\"This,\" continues Glanvil, \"was in the day-time, and was seen by a whole\nroom full of people. That morning it left a sulphureous smell behind it,\nwhich was very offensive. At night the minister, one Mr. Cragg, and\nseveral of the neighbours came to the house on a visit. Mr. Cragg went to\nprayers with them, kneeling at the children's bedside, where it then\nbecame very troublesome and loud. During prayer-time, the spirit withdrew\ninto the cock-loft, but returned as soon as prayers were done; and then,\nin sight of the company, the chairs walked about the room of themselves,\nthe children's shoes were hurled over their heads, and every loose thing\nmoved about the chamber. At the same time, a bed-staff was thrown at the\nminister, which hit him on the leg, but so favourably, that a lock of wool\ncould not have fallen more softly.\" On another occasion, the blacksmith of\nthe village, a fellow who cared neither for ghost nor devil, slept with\nJohn the footman, that he also might hear the disturbances and be cured of\nhis incredulity, when there \"came a noise in the room as if one had been\nshoeing a horse, and somewhat came, as it were, with a pair of pincers,\"\nsnipping and snapping at the poor blacksmith's nose the greater part of\nthe night. Next day it came panting like a dog out of breath; upon which\nsome woman present took a bed-staff to knock at it, \"which was caught\nsuddenly out of her hand and thrown away; and company coming up, the room\nwas presently filled with a _bloomy noisome smell_, and was very hot,\nthough without fire, in a very sharp and severe winter. It continued in\nthe bed, panting and scratching for an hour and a half, and then went into\nthe next room, where it knocked a little, and seemed to rattle a chain.\""
+    },
+    {
+      "title": "Rumor Contagion and Phenomena Ceasing Under Official Scrutiny",
+      "concept": "Herd Behavior and Rumor Contagion",
+      "category": "behavioral-bias",
+      "tags": [
+        "herd-behavior",
+        "rumor",
+        "crowd-curiosity",
+        "scrutiny-suppression",
+        "fear",
+        "neutral",
+        "regulatory-attention"
+      ],
+      "synopsis": "Word of the haunting spread until crowds flocked to witness it and it reached royal attention; tellingly, the phenomena stopped entirely while royal commissioners were on site, and Glanvil rationalized the silence rather than treat it as disconfirming evidence.",
+      "signals": [
+        "a rumor propagates outward from a small group to 'hundreds' faster than it can be verified",
+        "activity or 'noise' conspicuously stops the moment credible, powerful investigators arrive to check it",
+        "believers explain away the suspicious silence with an ad hoc rationalization instead of updating their view",
+        "curiosity itself (not belief) is enough to draw large crowds and sustain the story"
+      ],
+      "psychology": "Crowds are drawn to sensational unverified claims and amplify them through repetition; when the phenomenon conveniently disappears under scrutiny, motivated believers protect the belief by inventing a reason for the absence of evidence rather than treating it as disproof.",
+      "keywords": {
+        "chart": [
+          "volume spike on rumor",
+          "activity dries up under audit",
+          "quiet period during investigation",
+          "suspicious halt in price action"
+        ],
+        "news_sentiment": [
+          "rumor reaches wide audience",
+          "official investigation announced",
+          "activity ceases during regulatory review",
+          "explanation invented for lack of evidence"
+        ]
+      },
+      "content": "The rumour of these wonderful occurrences soon spread all over the\ncountry, and people from far and near flocked to the haunted house of\nTedworth, to believe or doubt as their natures led them, but all filled\nwith intense curiosity. It appears, too, that the fame of these events\nreached the royal ear, and that some gentlemen were sent by the king to\ninvestigate the circumstances, and draw up a report of what they saw or\nheard. Whether the royal commissioners were more sensible men than the\nneighbours of Mr. Mompesson, and required more clear and positive evidence\nthan they, or whether the powers with which they were armed to punish any\nbody who might be found carrying on this deception frightened the\nevil-doers, is not certain; but Glanvil himself reluctantly confesses that\nall the time they were in the house the noises ceased, and nothing was\nheard or seen. \"However,\" says he, \"as to the quiet of the house when the\ncourtiers were there, the intermission may have been accidental, or\nperhaps the demon was not willing to give so public a testimony of those\ntransactions which might possibly convince those who he had rather should\ncontinue in unbelief of his existence.\""
+    },
+    {
+      "title": "Escalating Claims Once Skeptical Observers Leave",
+      "concept": "Belief Escalation Absent Scrutiny",
+      "category": "behavioral-bias",
+      "tags": [
+        "escalation",
+        "crowd-curiosity",
+        "post-scrutiny-rebound",
+        "anecdote-inflation",
+        "fear",
+        "neutral"
+      ],
+      "synopsis": "As soon as the royal investigators departed, the phenomena resumed and grew more elaborate and implausible, drawing even larger crowds, while the one piece of hard physical evidence (men fleeing at the sound of a gunshot) was dismissed by the believer instead of taken as proof of a mundane cause.",
+      "signals": [
+        "suspicious activity resumes and intensifies right after independent oversight is withdrawn",
+        "claims become progressively more elaborate and less plausible over time",
+        "a piece of evidence pointing to a mundane, human explanation is available but ignored by invested believers",
+        "growing crowd size is treated as validation of the story rather than a sign of rumor contagion"
+      ],
+      "psychology": "Removal of scrutiny lets a narrative reassert and escalate unchecked; a committed believer will discount even direct disconfirming evidence ('worse than blind, who shut their eyes and refuse to see') to preserve the story.",
+      "keywords": {
+        "chart": [
+          "price resumes rally after regulator exits",
+          "renewed momentum post-scrutiny",
+          "claims of catalyst grow more extreme"
+        ],
+        "news_sentiment": [
+          "activity resumes after investigation ends",
+          "story grows more dramatic over time",
+          "clear counter-evidence dismissed by believers"
+        ]
+      },
+      "content": "As soon as the royal commissioners took their departure, the infernal\ndrummer recommenced his antics, and hundreds of persons were daily present\nto hear and wonder. Mr. Mompesson's servant was so fortunate as not only\nto hear, but to see this pertinacious demon, for it came and stood at the\nfoot of his bed. \"The exact shape and proportion of it he could not\ndiscover; but he saw a great body, with two red and glaring eyes, which,\nfor some time, were fixed steadily on him, and at length disappeared.\"\nInnumerable were the antics it played. Once it purred like a cat; beat the\nchildren's legs black and blue; put a long spike into Mr. Mompesson's bed,\nand a knife into his mother's; filled the porringers with ashes; hid a\nBible under the grate; and turned the money black in people's pockets.\n\"One night,\" said Mr. Mompesson, in a letter to Mr. Glanvil, \"there were\nseven or eight of these devils in the shape of men, who, as soon as a gun\nwas fired, would shuffle away into an arbour;\" a circumstance which might\nhave convinced Mr. Mompesson of the mortal nature of his persecutors, if\nhe had not been of the number of those worse than blind, who shut their\neyes and refuse to see."
+    },
+    {
+      "title": "Confession of Fraud and Belief Perseverance Despite Disproof",
+      "concept": "Belief Perseverance",
+      "category": "behavioral-bias",
+      "tags": [
+        "belief-perseverance",
+        "denial",
+        "revenge-motive",
+        "disconfirming-evidence",
+        "fraud",
+        "neutral"
+      ],
+      "synopsis": "The jailed drummer openly confessed the disturbances were his revenge scheme, and he was convicted of the deception, yet many observers still refused to accept the mundane explanation, preferring alternative theories over the plain confession.",
+      "signals": [
+        "the true instigator openly admits a grudge/personal motive behind the manufactured event",
+        "legal or official proceedings confirm the mundane, human explanation",
+        "despite confession and conviction, a portion of the public still entertains supernatural or alternative explanations",
+        "the perpetrator resumes the deception later, and belief in the 'mysterious' cause is renewed rather than extinguished"
+      ],
+      "psychology": "Even direct, explicit confession of deceit does not fully dislodge an entrenched belief in credulous observers; people find or invent alternative theories (e.g., blaming the victim himself) rather than accept the simplest explanation.",
+      "keywords": {
+        "chart": [
+          "insider admits manipulation",
+          "conviction for fraud fails to end speculation",
+          "scheme resumes after enforcement action"
+        ],
+        "news_sentiment": [
+          "perpetrator confesses motive",
+          "guilty verdict for deception",
+          "public disbelief persists after confession",
+          "revenge as stated motive"
+        ]
+      },
+      "content": "In the mean time the drummer, the supposed cause of all the mischief,\npassed his time in Gloucester gaol, whither he had been committed as a\nrogue and a vagabond. Being visited one day by some person from the\nneighbourhood of Tedworth, he asked what was the news in Wiltshire, and\nwhether people did not talk a great deal about a drumming in a gentleman's\nhouse there? The visitor replied that he heard of nothing else; upon which\nthe drummer observed, \"I have done it; I have thus plagued him; and he\nshall never be quiet until he hath made me satisfaction for taking away my\ndrum.\" No doubt the fellow, who seems to have been a gipsy, spoke the\ntruth, and that the gang of which he was a member knew more about the\nnoises at Mr. Mompesson's house than any body else. Upon these words,\nhowever, he was brought to trial at Salisbury for witchcraft; and, being\nfound guilty, was sentenced to transportation; a sentence which, for its\nleniency, excited no little wonder in that age, when such an accusation,\nwhether proved or not, generally insured the stake or the gibbet. Glanvil\nsays that the noises ceased immediately the drummer was sent beyond the\nseas; but that, somehow or other, he managed to return from\ntransportation; \"by raising storms and affrighting the seamen, it was\nsaid;\" when the disturbances were forthwith renewed, and continued at\nintervals for several years. Certainly, if the confederates of this roving\ngipsy were so pertinacious in tormenting poor weak Mr. Mompesson, their\npertinacity is a most extraordinary instance of what revenge is capable\nof. It was believed by many, at the time, that Mr. Mompesson himself was\nprivy to the whole matter, and permitted and encouraged these tricks in\nhis house for the sake of notoriety; but it seems more probable that the\ngipsies were the real delinquents, and that Mr. Mompesson was as much\nalarmed and bewildered as his credulous neighbours, whose excited\nimaginations conjured up no small portion of these stories,\n\n\"Which rolled, and as they rolled grew larger visibly.\""
+    },
+    {
+      "title": "The Cock-Lane Ghost: A Fabricated Rumor Engineered for Revenge",
+      "concept": "Manufactured Narrative for Personal Gain",
+      "category": "behavioral-bias",
+      "tags": [
+        "fabricated-narrative",
+        "revenge-motive",
+        "credulity",
+        "rumor-engineering",
+        "false-accusation",
+        "bearish",
+        "fear"
+      ],
+      "synopsis": "Parsons, nursing a financial and personal grudge against his former lodger Kent, engineered a fake haunting using his young daughter as the sole witness/medium to spread a poisoning accusation, deliberately priming credulous neighbors before inviting a higher-status witness to lend the story credibility.",
+      "signals": [
+        "an instigator with a known prior grievance (money dispute, lawsuit) originates a sensational claim against the other party",
+        "a single, easily-influenced witness (here, a child) is the sole conduit for the 'evidence'",
+        "the instigator pre-primes low-credibility observers (neighbors) before escalating to a higher-credibility observer, using the first group's belief as social proof",
+        "the underlying accusation (poisoning) directly serves the instigator's financial/reputational interest",
+        "a visitor of higher status leaves 'afraid to doubt and ashamed to believe' — social pressure suppresses skepticism"
+      ],
+      "psychology": "A person with a suppressed grudge and a motive (avarice, wounded pride) can manufacture a sensational, self-serving rumor and successfully launder it into public belief by first seeding it among credulous parties and then leveraging their conviction to co-opt more prominent, ostensibly rational observers.",
+      "keywords": {
+        "chart": [
+          "engineered narrative behind a stock move",
+          "pump-and-dump origin story",
+          "coordinated rumor campaign"
+        ],
+        "news_sentiment": [
+          "unverified accusation against a company/individual",
+          "whistleblower with undisclosed grudge",
+          "rumor gains credibility via staged witnesses",
+          "prior legal dispute precedes allegation"
+        ]
+      },
+      "content": "Many instances of a similar kind, during the seventeenth century, might be\ngleaned from Glanvil and other writers of that period; but they do not\ndiffer sufficiently from these to justify a detail of them. The most\nfamous of all haunted houses acquired its notoriety much nearer our own\ntime; and the circumstances connected with it are so curious, and afford\nso fair a specimen of the easy credulity even of well-informed and\nsensible people, as to merit a little notice in this chapter. The\nCock-Lane Ghost, as it was called, kept London in commotion for a\nconsiderable time, and was the theme of conversation among the learned and\nthe illiterate, and in every circle, from that of the prince to that of\nthe peasant.\n\n[Illustration: THE HAUNTED HOUSE IN COCK LANE.]\n\nAt the commencement of the year 1760, there resided in Cock Lane, near\nWest Smithfield, in the house of one Parsons, the parish clerk of St.\nSepulchre's, a stockbroker, named Kent. The wife of this gentleman had\ndied in child-bed during the previous year, and his sister-in-law, Miss\nFanny, had arrived from Norfolk to keep his house for him. They soon\nconceived a mutual affection, and each of them made a will in the other's\nfavour. They lived some months in the house of Parsons, who, being a needy\nman, borrowed money of his lodger. Some difference arose betwixt them, and\nMr. Kent left the house, and instituted legal proceedings against the\nparish-clerk for the recovery of his money.\n\nWhile this matter was yet pending, Miss Fanny was suddenly taken ill of\nthe small-pox; and, notwithstanding every care and attention, she died in\na few days, and was buried in a vault under Clerkenwell church. Parsons\nnow began to hint that the poor lady had come unfairly by her death, and\nthat Mr. Kent was accessory to it, from his too great eagerness to enter\ninto possession of the property she had bequeathed him. Nothing further\nwas said for nearly two years; but it would appear that Parsons was of so\nrevengeful a character, that he had never forgotten or forgiven his\ndifferences with Mr. Kent, and the indignity of having been sued for the\nborrowed money. The strong passions of pride and avarice were silently at\nwork during all that interval, hatching schemes of revenge, but dismissing\nthem one after the other as impracticable, until, at last, a notable one\nsuggested itself. About the beginning of the year 1762, the alarm was\nspread over all the neighbourhood of Cock Lane, that the house of Parsons\nwas haunted by the ghost of poor Fanny, and that the daughter of Parsons,\na girl about twelve years of age, had several times seen and conversed\nwith the spirit, who had, moreover, informed her, that she had not died of\nthe small-pox, as was currently reported, but of poison, administered by\nMr. Kent. Parsons, who originated, took good care to countenance these\nreports; and, in answer to numerous inquiries, said his house was every\nnight, and had been for two years, in fact, ever since the death of Fanny,\ntroubled by a loud knocking at the doors and in the walls. Having thus\nprepared the ignorant and credulous neighbours to believe or exaggerate\nfor themselves what he had told them, he sent for a gentleman of a higher\nclass in life, to come and witness these extraordinary occurrences. The\ngentleman came accordingly, and found the daughter of Parsons, to whom the\nspirit alone appeared, and whom alone it answered, in bed, trembling\nviolently, having just seen the ghost, and been again informed that she\nhad died from poison. A loud knocking was also heard from every part of\nthe chamber, which so mystified the not very clear understanding of the\nvisitor, that he departed, afraid to doubt and ashamed to believe, but\nwith a promise to bring the clergyman of the parish and several other\ngentlemen on the following day, to report upon the mystery."
+    }
+  ]
+}

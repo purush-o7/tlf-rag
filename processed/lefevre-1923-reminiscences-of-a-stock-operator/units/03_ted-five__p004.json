@@ -1,0 +1,158 @@
+{
+  "book": "lefevre-1923-reminiscences-of-a-stock-operator",
+  "chapter": "03_ted-five",
+  "passage": 4,
+  "units": [
+    {
+      "title": "Pyramiding: Buying Only on a Rising Scale",
+      "concept": "Pyramiding",
+      "category": "risk",
+      "tags": [
+        "bullish",
+        "pyramiding",
+        "breakout",
+        "confirmation",
+        "scaling-in",
+        "test-order",
+        "position-sizing",
+        "equities"
+      ],
+      "synopsis": "Livermore buys additional lots only after each prior purchase shows a profit, using test orders on reactions to confirm real strength before adding more size.",
+      "signals": [
+        "buy an initial lot and add only if price moves higher and shows a profit",
+        "wait for a reaction after a rise, then watch how price behaves relative to the level of the prior purchase",
+        "place a test order (a small probe buy or sell) to see how the market absorbs it",
+        "if a large buy order fills at rapidly rising prices instead of being filled cheaply, that confirms genuine strength",
+        "confirm general conditions are bullish before committing more capital"
+      ],
+      "psychology": "Confidence to add size should come from being proven right by the market (a real paper profit), not from conviction alone; testing the market before committing more capital protects against being badly wrong on a large scale.",
+      "keywords": {
+        "chart": [
+          "pyramid entries",
+          "scale-in buying",
+          "add to winners",
+          "test order volume",
+          "pullback continuation"
+        ],
+        "news_sentiment": [
+          "bullish momentum confirmation",
+          "buying on strength",
+          "position scaling news"
+        ]
+      },
+      "content": "Well, I wasn't that lazy, but I found it easier to think of individual stocks than of the general market and therefore of individual fluctuations rather than of general movements. I had to change and I did.\n\nPeople don't seem to grasp easily the fundamentals of stock trading. I have often said that to buy on a rising market is the most comfortable way of buying stocks. Now, the point is not so much to buy as cheap as possible or go short at top prices, but to buy or sell at the right time. When I am bearish and I sell a stock, each sale must be at a lower level than the previous sale. When I am buying, the reverse is true. I must buy on rising scale.\n\nI don't buy long stock on a scale down, I buy on a scale up.\n\nLet us suppose, for example, that I am buying some stock. I'll buy two thousand shares at 110. If the stock goes up to 111 after I buy it I am, at least temporarily, right in my operation, because it is a point higher; it shows me a profit. Well, because I am right I go in and buy another two thousand shares. If the market is still rising I buy a third lot of two thousand shares. Say the price goes up to 114. I think it is enough for the time being. I now have a trading basis to work from. I am long six thousand shares at an average of 111%, and the stock is selling at 114. I won't buy any more just then. I wait and see. I figure that at some stage of the rise there is going to be a reaction. I want to see how the market takes care of itself after that reaction. It will probably react to where I got my third lot. Say that after going higher it falls back to 112%, and then rallies. Well, just as it goes back to 113% I shoot an order to buy four thousand—at the market of course. Well, if I get that four thousand at 113% I know something is wrong and I'll give a testing order—that is. I'll sell one thousand shares to see how the market takes it. But suppose that of the order to buy the four thousand shares that I put in when the price was 113% I get two thousand at 114 and five hundred at 114% and the rest on the way up so that for the last five hundred I pay 115%. Then I know I am right. It is the way I get the four thousand shares that tells me whether I am right in buying that particular stock at that particular time—for of course I am working on the assumption that I have checked up general conditions pretty well and they are bullish. I never want to buy stocks too cheap or too easily."
+    },
+    {
+      "title": "Testing Tips Against the Tape, Not Trusting Rumor",
+      "concept": "Tape Reading as Verification of Tips",
+      "category": "psychology",
+      "tags": [
+        "tip",
+        "insider-information",
+        "rumor",
+        "tape-reading",
+        "verification",
+        "test-order",
+        "neutral",
+        "equities"
+      ],
+      "synopsis": "A tipster insists insiders are secretly buying Sugar, but Deacon White responds by selling into the market in escalating test lots; when the stock fails to break on his selling and instead keeps rising, he concludes the story is genuine and reverses to buy, showing that only the tape's real reaction to real orders proves what is actually happening.",
+      "signals": [
+        "treat unverified tips or rumors of insider buying or selling with skepticism",
+        "place real test orders into the market to see whether it truly absorbs supply or demand",
+        "if selling into a supposed 'buying' story is easily absorbed without the price breaking, that suggests genuine underlying demand",
+        "if the market fails to absorb test selling and keeps rising, the hidden-buying story may be true",
+        "let the market's actual response to your own orders be the final word, not the source of the tip"
+      ],
+      "psychology": "The crowd's desire for a shortcut (a 'hot tip') makes tipsters overconfident and eager for validation, while a disciplined trader treats all secondhand information as a hypothesis to be tested against real market behavior rather than accepted on faith.",
+      "keywords": {
+        "chart": [
+          "test order absorption",
+          "tape reading",
+          "supply demand test",
+          "order flow reaction"
+        ],
+        "news_sentiment": [
+          "insider buying rumor",
+          "tip verification",
+          "unconfirmed accumulation story",
+          "tariff-driven speculation"
+        ]
+      },
+      "content": "I remember a story I heard about Deacon S. V. White when he was one of the big operators of the Street. He was a very fine old man, clever as they make them, and brave. He did some wonderful things in his day, from all I've heard.\n\nIt was in the old days when Sugar was one of the most continuous purveyors of fireworks in the market. H. O. Havemeyer, president of the company, was in the heyday of his power. I gather from talks with the old-timers that H.O. and his following had all the resources of cash and cleverness necessary to put through successfully any deal in their own stock. They tell me that Havemeyer trimmed more small professional traders in that stock than any other insider in any other stock. As a rule, the floor traders are more likely to thwart the insiders' game than help it.\n\nOne day a man who knew Deacon White rushed into the office all excited and said, \"Deacon, you told me if I ever got any good information to come to you at once with it and if you used it you'd carry me for a few hundred shares.\" He paused for breath and for confirmation.\n\nThe deacon looked at him in that meditative way he had and said, \"I don't know whether I ever told you exactly that or not, but I am willing to pay for information that I can use.\"\n\n\"Well, I've got it for you.\"\n\n\"Now, that's nice,\" said the deacon, so mildly that the man with the info swelled up and said, \"Yes, sir, deacon.\"\n\nThen he came closer so nobody else would hear and said, \"H. O. Havemeyer is buying Sugar.\"\n\n\"Is he?\" asked the deacon quite calmly.\n\nIt peeved the informant, who said impressively: \"Yes, sir. Buying all he can get, deacon.\"\n\n\"My friend, are you sure?\" asked old S.V.\n\n\"Deacon, I know it for a positive fact. The old inside gang are buying all they can lay their hands on. It's got something to do with the tariff and there's going to be a killing in the common. It will cross the preferred. And that means a sure thirty points for a starter.\"\n\n\"□'you really think so?\" And the old man looked at him over the top of the old-fashioned silver-rimmed spectacles that he had put on to look at the tape.\n\n\"Do I think so? No, I don't think so; I know so. Absolutely! Why, deacon, when H. O. Havemeyer and his friends buy Sugar as they're doing now they're never satisfied with anything less than forty points net. I shouldn't be surprised to see the market get away from them any minute and shoot up before they've got their full lines. There ain't as much of it kicking around the brokers' offices as there was a month ago.\"\n\n\"He's buying Sugar, eh?\" repeated the deacon absently.\n\n\"Buying it? Why, he's scooping it in as fast as he can without putting up the price on himself.\"\n\n\"So?\" said the deacon. That was all.\n\nBut it was enough to nettle the tipster, and he said, \"Yes, sir-ree! And I call that very good information. Why, it's absolutely straight.\"\n\n\"Is it?\"\n\n\"Yes; and it ought to be worth a whole lot. Are you going to use it?\"\n\n\"Oh, yes. I'm going to use it.\"\n\n\"When?\" asked the information bringer suspiciously.\n\n\"Right away.\" And the deacon called: \"Frank!\" It was the first name of his shrewdest broker, who was then in the adjoining room.\n\n\"Yes, sir,\" said Frank.\n\n\"I wish you'd go over to the Board and sell ten thousand Sugar.\"\n\n\"Sell?\" yelled the tipster. There was such suffering in his voice that Frank, who had started out at a run, halted in his tracks.\n\n\"Why, yes,\" said the deacon mildly.\n\n\"But I told you H. O. Havemeyer was buying it!\"\n\n\"I know you did, my friend,\" said the deacon calmly; and turning to the broker: \"Make haste, Frank!\"\n\nThe broker rushed out to execute the order and the tipster turned red.\n\n\"I came in here,\" he said furiously, \"with the best information I ever had. I brought it to you because I thought you were my friend, and square. I expected you to act on it—\"\n\n\"I am acting on it,\" interrupted the deacon in a tranquillising voice.\n\n\"But I told you H.O. and his gang were buying!\"\n\n\"That's right. I heard you.\"\n\n\"Buying! Buying! I said buying!\" shrieked the tipster.\n\n\"Yes, buying! That is what I understood you to say,\" the deacon assured him. He was standing by the ticker, looking at the tape.\n\n\"But you are selling it.\"\n\n\"Yes; ten thousand shares.\" And the deacon nodded. \"Selling it, of course.\"\n\nHe stopped talking to concentrate on the tape and the tipster approached to see what the deacon saw, for the old man was very foxy. While he was looking over the deacon's shoulder a clerk came in with a slip, obviously the report from Frank. The deacon barely glanced at it. He had seen on the tape how his order had been executed.\n\nIt made him say to the clerk, \"Tell him to sell another ten thousand Sugar.\"\n\n\"Deacon, I swear to you that they really are buying the stock!\"\n\n\"Did Mr. Havemeyer tell you?\" asked the deacon quietly.\n\n\"Of course not! He never tells anybody anything. He would not bat an eyelid to help his best friend make a nickel. But I know this is true.\"\n\n\"Do not allow yourself to become excited, my friend.\"\n\nAnd the deacon held up a hand. He was looking at the tape. The tip-bringer said, bitterly:\n\n\"If I had known you were going to do the opposite of what I expected I'd never have wasted your time or mine. But I am not going to feel glad when you cover that stock at an awful loss. I'm sorry for you, deacon. Honest! If you'll excuse me I'll go elsewhere and act on my own information.\"\n\n\"I'm acting on it. I think I know a little about the market-net as much, perhaps, as you and your friend H. O. Havemeyer, but still a little. What I am doing is what my experience tells me is the wise thing to do with that information you brought me. After a man has been in Wall Street as long as I have he is grateful for anybody who feels sorry for him. Remain calm, my friend.\"\n\nThe man just stared at the deacon, for whose judgment and nerve he had great respect.\n\nPretty soon the clerk came in again and handed a report to the deacon, who looked at it and said: \"Now tell him to buy thirty thousand Sugar. Thirty thousand!\"\n\nThe clerk hurried away and the tipster just grunted and looked at the old gray fox.\n\n\"My friend,\" the deacon explained kindly, \"I did not doubt that you were telling me the truth as you saw it. But even if I had heard H. O. Havemeyer tell you himself, I still would have acted as I did. For there was only one way to find out if anybody was buying the stock in the way you said H. O. Havemeyer and his friends were buying it, and that was to do what I did. The first ten thousand shares went fairly easily. It was not quite conclusive. But the second ten thousand was absorbed by a market that did not stop rising. The way the twenty thousand shares were taken by somebody proved to me that somebody was in truth willing to take all the stock that was offered. It doesn't particularly matter at this point who that particular somebody may be. So I have covered my shorts and am long ten thousand shares, and I think that your information was good as far as it went.\"\n\n\"And how far does it go?\" asked the tipster.\n\n\"You have five hundred shares in this office at the average price of the ten thousand shares,\" said the deacon. \"Good day, my friend. Be calm the next time.\"\n\n\"Say, deacon,\" said the tipster, \"won't you please sell mine when you sell yours? I don't know as much as I thought I did.\""
+    },
+    {
+      "title": "Distributing a Large Position Requires Waiting for Market Absorption",
+      "concept": "Distribution (Large-Line Liquidation)",
+      "category": "price-action",
+      "tags": [
+        "distribution",
+        "neutral",
+        "liquidity",
+        "tape-reading",
+        "timing",
+        "large-line",
+        "equities"
+      ],
+      "synopsis": "A trader carrying a large paper profit cannot sell at will—he must wait until buying power appears in the market able to absorb his size, using tape reading to judge the right moment, since beginning at exactly the right time matters more than any other factor.",
+      "signals": [
+        "a large position ('a big line') cannot be liquidated all at once without moving the market against you",
+        "watch for periods when the market appears able to absorb large size (buying power is present) before selling",
+        "test the market's absorptive capacity rather than assuming it based on your own desire to sell",
+        "avoid committing a full position at the start of a new move unless conditions are confirmed as exactly right",
+        "add to a position only after the initial transaction shows a profit"
+      ],
+      "psychology": "The urge to cash in a large paper profit must be subordinated to market reality—size can only be sold when the crowd is willing to absorb it, so patience and observation matter more than the trader's own conviction or preferred timing.",
+      "keywords": {
+        "chart": [
+          "distribution top",
+          "large block liquidation",
+          "volume absorption",
+          "tape reading exit"
+        ],
+        "news_sentiment": [
+          "large holder selling",
+          "institutional distribution",
+          "block trade absorption"
+        ]
+      },
+      "content": "That's the theory. That is why I never buy stocks cheap. Of course I always try to buy effectively—in such a way as to help my side of the market. When it comes to selling stocks, it is plain that nobody can sell unless somebody wants those stocks.\n\nIf you operate on a large scale you will have to bear that in mind all the time. A man studies conditions, plans his operations carefully and proceeds to act. He swings a pretty fair line and he accumulates a big profit—on paper. Well, that man can't sell at will. You can't expect the market to absorb fifty thousand shares of one stock as easily as it does one hundred. He will have to wait until he has a market there to take it. There comes the time when he thinks the requisite buying power is there. When that opportunity comes he must seize it. As a rule he will have been waiting for it. He has to sell when he can, not when he wants to. To learn the time, he has to watch and test. It is no trick to tell when the market can take what you give it. But in starting a movement it is unwise to take on your full line unless you are convinced that conditions are exactly right. Remember that stocks are never too high for you to begin buying or too low to begin selling. But after the initial transaction, don't make a second unless the first shows you a profit. Wait and watch. That is where your tape reading comes in—to enable you to decide as to the proper time for beginning. Much depends upon beginning at exactly the right time. It took me years to realize the importance of this. It also cost me some hundreds of thousands of dollars."
+    },
+    {
+      "title": "Never Average a Losing Position",
+      "concept": "Cutting Losses Early / No Averaging Down",
+      "category": "risk",
+      "tags": [
+        "bearish",
+        "loss-aversion",
+        "stop-loss",
+        "risk-management",
+        "averaging-down",
+        "neutral",
+        "equities"
+      ],
+      "synopsis": "Livermore distinguishes disciplined pyramiding from reckless doubling-down: if the very first small lot of a new position shows a loss, the trader should recognize he is wrong immediately rather than adding more.",
+      "signals": [
+        "buy or sell an initial small lot before committing to a full position",
+        "if the first lot immediately shows a loss, treat it as a signal that the trade thesis is wrong, at least for now",
+        "do not add to a position in order to lower the average cost of a loser",
+        "distinguish pyramiding (adding to winners) from gambling (adding to losers)"
+      ],
+      "psychology": "The instinct to add to a losing position in hopes of a better average price is a gambler's impulse rather than a trader's; recognizing being wrong quickly requires overriding the ego's resistance to admitting error.",
+      "keywords": {
+        "chart": [
+          "stop loss",
+          "averaging down",
+          "losing position",
+          "first loss best loss"
+        ],
+        "news_sentiment": [
+          "risk management discipline",
+          "cut losses early",
+          "position sizing rules"
+        ]
+      },
+      "content": "I don't mean to be understood as advising persistent pyramiding. A man can pyramid and make big money that he couldn't make if he didn't pyramid; of course. But what I meant to say was this: Suppose a man's line is five hundred shares of stock. I say that he ought not to buy it all at once; not if he is speculating. If he is merely gambling the only advice I have to give him is, don't!\n\nSuppose he buys his first hundred, and that promptly shows him a loss. Why should he go to work and get more stock? He ought to see at once that he is in wrong; at least temporarily."
+    }
+  ]
+}

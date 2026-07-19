@@ -1,0 +1,176 @@
+{
+  "book": "wyckoff-1910-studies-in-tape-reading",
+  "chapter": "00_library-of-the-university-of-california",
+  "passage": 6,
+  "units": [
+    {
+      "title": "Managing Fear, Hesitation, and Uncertainty with Stops",
+      "concept": null,
+      "category": "psychology",
+      "tags": [
+        "neutral",
+        "psychology",
+        "fear",
+        "hesitation",
+        "uncertainty",
+        "stop-loss",
+        "discipline"
+      ],
+      "synopsis": "Stop orders are most useful when a trend indication becomes unclear, letting the operator narrow risk without a rigid rule; fear (from over-trading), hesitation, and uncertainty are identified as the tape reader's deadliest enemies, to be countered by discipline and prompt action.",
+      "signals": [
+        "Trend indication becomes unclear after an initial commitment",
+        "Operator is uncertain whether to hold, close, or reverse a position",
+        "Failure to act immediately on a clear/definite indication (hesitation)",
+        "Position size large enough relative to capital to provoke fear"
+      ],
+      "psychology": "Fear arises from over-trading and oversized positions relative to one's tolerance; hesitation comes from reluctance to act on a clear signal, especially when closing a trade. The tape reader must submit to the tape's authority (obey orders 'with promptness and precision') rather than let emotion delay action.",
+      "keywords": {
+        "chart": [
+          "trailing stop placement",
+          "stop order adjustment",
+          "trend reversal signal"
+        ],
+        "news_sentiment": [
+          "trader psychology fear and hesitation",
+          "overtrading risk management"
+        ]
+      },
+      "content": "It is the same with the Tape Reader. He is hampered by an automatic stop. It is best that he be free to act as his judgment dictates, without feeling compelled by a prior resolution to act according to a hard and fast rule. There is another time when the stop order is of value to the Tape Reader, viz., when his indications are not clearly defined. The original commitment should, of course, be made only when the trend is positively indicated, but situations will develop when he will be uncertain whether to stand pat, close out, or reverse his position. At such a time it seems better to push the stop up to a point as close as possible to the market price, without choking off the trade. By this we mean a reasonable area should be allowed for temporary fluctuations. If the stock emerges from its uncertainty by going in the desired direction, the stop can be changed or cancelled. If its trend becomes adverse, the trade is automatically closed.\n\nFear, hesitation and uncertainty are deadly enemies of the Tape Reader. The chief cause of fear is over-trading. Therefore commitments should be no greater than can be borne by one's susceptibility in this respect.\n\nHesitation must be overcome by self training. To observe a positive indication and not act upon it is fatal — more so in closing than in opening a trade. The appearance of a definite indication should be immediately followed by an order. Seconds are often more valuable than minutes. The Tape Reader is not the captain — he is but the engineer who controls the machinery. The Tape is the pilot and the engineer must obey orders with promptness and precision.\n\nUncertainty may be reduced by the use of stops as above, or by closing a trade whenever one's course is not entirely clear."
+    },
+    {
+      "title": "Line of Least Resistance and Avoiding Quiet Markets",
+      "concept": "Line of Least Resistance",
+      "category": "trend-framework",
+      "tags": [
+        "trend",
+        "line-of-least-resistance",
+        "quiet-market",
+        "range-bound",
+        "neutral",
+        "continuation"
+      ],
+      "synopsis": "The tape reader follows the immediate trend (the line of least resistance) and goes with the market rather than opposing it, and should avoid narrow, directionless 'quiet' markets since trading costs make them unprofitable.",
+      "signals": [
+        "Stock swings within only a couple of points with no discernible trend",
+        "Trading friction (commissions) costs roughly half a point per round trip",
+        "A move starts with visible impetus/energy suggesting it can travel far enough to be worth two to five points"
+      ],
+      "psychology": "Opposing the trend pits one's own small position and judgment against the market's aggregate supply, demand, and manipulative forces — a losing proposition; going with the trend puts those same forces to work for the trader instead of against them.",
+      "keywords": {
+        "chart": [
+          "narrow trading range",
+          "flat consolidation",
+          "trend momentum",
+          "breakout impetus"
+        ],
+        "news_sentiment": [
+          "market trend direction",
+          "low volatility range-bound trading"
+        ]
+      },
+      "content": "We have defined a Tape Reader as one who follows the immediate trend. This means that he pursues the line of least resistance. He goes with the market — he does not buck it. The operator who opposes the immediate trend pits his judgment and his hundred or more shares against the world's supply or demand and the weight of its millions of shares. Armed with a broom, he is trying to stay the incoming tide.\n\nWhen he goes with the trend, the forces of supply, demand and manipulation are working for and with him.\n\nA market which swings within a radius of a couple of points cannot be said to have a trend, and is a good one for the Tape Reader to avoid. The reason is: Unless he catches the extremes of the little swings, he cannot pay commissions, take occasional losses and come out ahead. No yacht can win in a dead calm. As it costs him nearly half a point to trade, each risk should contain a probable two to five points profit, or it is not justified.\n\nA mechanical engineer, given the weight of an object, the force of the blow which strikes it, and the element through which it must pass, can figure approximately how far the object will be driven. So the Tape Reader, by gauging the impetus or the energy with which a stock starts and sustains a movement, decides whether it is likely to travel far enough to warrant his going with it — whether it will pay its expenses and remunerate him for his boldness."
+    },
+    {
+      "title": "Cutting Losses Short, Letting Profits Run, and Mental Stops",
+      "concept": "Cut Losses, Let Profits Run",
+      "category": "risk",
+      "tags": [
+        "risk-management",
+        "stop-loss",
+        "mental-stop",
+        "profit-taking",
+        "no-averaging",
+        "neutral"
+      ],
+      "synopsis": "Unlike the tip-trader who takes tiny profits but tolerates large losses, the tape reader must cut losses at the smallest fraction and aim for large gains, preferring mental stops with market orders over resting floor stops, never increasing risk after being stopped out, and avoiding both averaging and arbitrary profit caps.",
+      "signals": [
+        "Position moves against entry by a small predefined amount — exit immediately",
+        "Being stopped out shortly after entry (does not by itself invalidate the original judgment)",
+        "Temptation to average into a losing position — a warning sign to avoid, not act on",
+        "A profitable move gaining strength as it advances — hold rather than capping gains arbitrarily"
+      ],
+      "psychology": "The ordinary tip-trading public takes small profits eagerly but clings to losses out of hope; the disciplined tape reader inverts this, treats each trade on its own defined-risk basis, and refuses to 'grope' for tops or bottoms via averaging.",
+      "keywords": {
+        "chart": [
+          "stop loss discipline",
+          "trailing profit",
+          "risk reward asymmetry"
+        ],
+        "news_sentiment": [
+          "cut losses let profits run",
+          "averaging down risk trading"
+        ]
+      },
+      "content": "The ordinary tip-trading speculator gulps a point or two profit and disdains a loss, unless it is big enough to strangle him. The Tape Reader must do the opposite — he must cut out every possible eighth loss and search for chances to make three, five and ten points. He does not have to grasp everything that looks like an opportunity. It is not necessary for him to be in the market continuously. He chooses only the best of what the tape offers.\n\nHis original risks can be gradually effaced by clever arrangement of stop orders when a stock goes his way. He may keep these in his head or put them on the floor. For my own part I prefer, having decided upon a danger point, to maintain a mental stop and when the price is reached close the trade at the market. Reason: There may be ground for a change of plan or opinion at the last moment; if a stop is on the floor it takes time to cancel or change it, hence there is a period of a few minutes when the operator does not know where he stands. By using mental stops and market orders he always knows where he stands, except as regards the prices at which his orders are executed. The main consideration is, he knows whether he is in or out.\n\nIf the operator is shaken out of his holdings immediately after entering the trade, it does not prove his judgment in error. Some accident may have happened, some untoward development in a particular issue, of sufficient weight to affect the rest of the list. It is these unknown quantities that make the limitation of losses most important. In such a case it would be folly to change the stop so that the risk is increased. This, while customary with the public, is something a Tape Reader seldom does. Each trade is made on its own basis, and for certain definite reasons. At the outset the amount of risk should be decided upon, and, except in very rare instances, should not be changed, except on the side of profit. The Tape Reader must eliminate, not enhance, his risk.\n\nAveraging does not come within the province of the Tape Reader. Averaging is groping for the top or bottom. The Tape Reader must not grope. He must see and know, or he should not act.\n\nIt is impossible to fix a rule governing the amount of profit the operator should accept. In a general way, there should be no limit set as to the profits. A deal, when entered, may look as though it would yield three or four points, but if the strength increases with the advance it may run ten points before there is any sign of a halt."
+    },
+    {
+      "title": "Market-Derived Stop Placement Using Points of Resistance",
+      "concept": "Trailing Stop via Points of Resistance",
+      "category": "price-action",
+      "tags": [
+        "bullish",
+        "stop-loss",
+        "points-of-resistance",
+        "higher-highs",
+        "trailing-stop",
+        "breakout"
+      ],
+      "synopsis": "Stops are most effective when set by the market's own swing structure rather than arbitrarily: an example shows buying on a raised low (point of resistance), then trailing the stop up beneath each successive higher pullback low as the stock makes new highs.",
+      "signals": [
+        "A prior swing low fails to be revisited on a later dip, showing selling pressure weakening (point of resistance raised)",
+        "Buy near a higher low that holds above the previous low",
+        "Place initial stop just below the new point of resistance (the raised low)",
+        "As each new high is made, raise the stop to just below the most recent pullback low"
+      ],
+      "psychology": "",
+      "keywords": {
+        "chart": [
+          "higher highs and higher lows",
+          "points of resistance",
+          "trailing stop on swing lows",
+          "breakout to new high"
+        ],
+        "news_sentiment": []
+      },
+      "content": "The placing of stops is most effectual and scientific when indicated by the market itself. An example of this is as follows:\n\n[FIGURE — Chart of a stock's price swings between roughly 127⅞ and 131¼, annotated: 'Initial stop, 127⅞'; 'Buying point, 128⅜'; 'Stop raised to 129⅝'; showing successive higher lows and higher highs.]\n\nHere a stock, fluctuating between 128 and 129, gives a buying indication at 128⅜. Obviously, if the indication is true, the price will not again break 128, having met buying sufficiently strong to turn it up twice from that figure and a third time from 128⅜. The fact that it did not touch 128 on the last down swing forecasts a higher up swing; it shows that the downward pressure was not so strong and the demand slightly more urgent. In other words, the point of resistance was raised ⅜. Having bought at 128⅜, the stop is placed at 127⅞, which is ½ below the last point of resistance.\n\nThe stock goes above its previous top (129⅝) and continues to 130¼. At any time after it has crossed 130 the operator may raise his stop to cost plus commission (129). The stock reacts at 129⅝, then continues the advance to above 131. As soon as a new high point is reached the stop is raised to 129⅝, as 129⅝ was the point of resistance on the dip.\n\nIn such a case the initial risk was ½ plus commissions, etc., the market giving a well defined stop point, making an arbitrary stop not only unnecessary but expensive. The illustration is given in chart form, but the experienced Tape Reader generally carries these swings in his head. A series of higher tops and bottoms are made in a pronounced up swing and the reverse in a down swing.\n\nArbitrary stops may, of course, be used at any time, especially if one wishes to clinch a substantial profit, but until a stock gets away from the price at which it was entered, it seems best to use the stops it develops for itself."
+    },
+    {
+      "title": "Closing or Reversing a Trade on Tape Signals — The Union Pacific/Reading Example",
+      "concept": "Reading Volume and Tape Signals to Exit",
+      "category": "volume",
+      "tags": [
+        "reversal",
+        "volume",
+        "tape-reading",
+        "exit-signal",
+        "bearish",
+        "leaders",
+        "distribution"
+      ],
+      "synopsis": "The tape itself, not a fixed rule, tells the tape reader when to close or reverse a trade; a worked example from January 4th shows how an abnormally heavy volume churn within a narrow range in a leading stock (Reading), followed by its failure to advance further, warned of exhausted demand and a coming market decline.",
+      "signals": [
+        "The trend 'thread' in a leading stock (e.g., Union Pacific, Reading) suddenly reverses",
+        "Extremely large volume (tens of thousands of shares) transacted within a very narrow price range in a market leader",
+        "A leader fails to progress further after absorbing heavy volume at a level",
+        "Other correlated leading stocks going dull/featureless at the same time",
+        "A stock or market that cannot be advanced is assumed likely to decline"
+      ],
+      "psychology": "Heavy volume absorbed without further price progress can mean large operators are either checking an advance or using the activity to unload (distribute) into apparent demand while masking their selling; the tape reader must read this 'hollowness' as an objective warning rather than react on hope or opinion.",
+      "keywords": {
+        "chart": [
+          "volume spike narrow range",
+          "churn at resistance",
+          "leader stock reversal",
+          "climactic volume",
+          "distribution warning"
+        ],
+        "news_sentiment": [
+          "heavy volume no price progress",
+          "market leader failing to advance",
+          "hollow market warning"
+        ]
+      },
+      "content": "The Tape Reader must close a trade (1) when the tape tells him to close; (2) when his stop is caught; (3) when his position is not clear; (4) when he has a large or satisfactory profit.\n\nThe first and most important reason for closing a trade is: The tape says so. This indication may appear in various forms. Assuming that one is trading in a leader like Union Pacific or Reading, the warning may come in the stock itself. Within the ribbon of sales recorded on the tape, there runs the fine silken thread of the trend. It is clearly distinguishable to one sufficiently versed in the art of Tape Reading, and, for reasons previously explained, is most readily observed in the leaders. Hence when one is short of Union Pacific and this thread suddenly indicates that the market has turned upward, it is folly to remain short. Not only must one cover quickly, but if the power of the movement is sufficient to warrant the risk, the operator must go long. In a market of sufficient breadth and swing, the Tape Reader will find that when it is time to close a trade, it is usually time to reverse his position. One must have the flexibility of whalebone, and entertain no rigid opinion. He must obey the tape implicitly.\n\nThe indication to close a trade may come from another stock, several stocks or the general market. For example, on January 4th this year, the day of the Supreme Court decision in Consolidated Gas, suppose the operator was long of Union Pacific at 11 o'clock, having paid therefor 182⅝.\n\nBetween 11 and 12 o'clock Union rallied to 183½, and Reading, which was more active, to 144. Just before, and immediately after, the noon hour, tremendous transactions took place in Reading, over 50,000 shares changing hands within three-quarters of a point. These may have been largely wash sales, accompanied by inside selling; it is impossible to tell. If they were not, the inference is that considerable buying power developed in Reading at this level and was met by selling heavy enough to supply all bidders and prevent the stock advancing above 144½. Large quantities coming within a small range indicated either one of two things: (1) That considerable buying power suddenly developed at this point, and the insiders chose to check it or to take advantage of the opportunity to unload. (2) The demonstration in Reading may have been intended to distract attention from other stocks in which large operators were unloading. (There is no special evidence of this, except in New York Central.)\n\nIf the selling is not sufficient to check the upward move, the market for Reading will absorb all that is offered and advance, now or later, to a higher level, but in this case the selling was more effectual than the buying, and Reading fell back, warning the operator that the temporary leader on the bull side of the market had met with defeat.\n\nIf a stock or the whole market cannot be advanced, the assumption is that it will decline — a market seldom stands still. At this point the operator was, therefore, on the lookout for a slump.\n\nReading subsided, in small lots, back to 143⅞. Union Pacific, after selling at 183½, declined to 183⅛. Both stocks developed dullness, and the whole market became more or less without feature.\n\nSuddenly Union Pacific came 183⅛. 500.183.200.182⅞. 500.⅝, indicating not only a lack of demand, but remarkably poor support. Immediately following this, New York Central, which sold only a few minutes before 400.131½ came 131. 1700.130⅞. 500.130. This demonstrated that the market was remarkably hollow and in a position..."
+    }
+  ]
+}

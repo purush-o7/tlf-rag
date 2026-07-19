@@ -1,0 +1,184 @@
+{
+  "book": "nelson-1903-abc-of-stock-speculation",
+  "chapter": "21_chapter-xxxiii",
+  "passage": 4,
+  "units": [
+    {
+      "title": "Long-Run Value vs. Short-Term Manipulation",
+      "concept": "Value vs. Manipulated Price",
+      "category": "general",
+      "tags": [
+        "value",
+        "manipulation",
+        "insiders",
+        "long-term",
+        "mean-reversion",
+        "neutral"
+      ],
+      "synopsis": "While manipulators can move prices artificially in the short run, the collective judgment of investors and insiders ultimately reasserts the stock's true value, and price stability signals insiders see the stock as fairly priced.",
+      "signals": [
+        "Stock reverting toward a 'middle point' or true value after an artificial spike or drop",
+        "Extended calm/stability in price suggesting insiders view it as neither cheap nor dear",
+        "Sharp artificial moves fading once the manipulation campaign ends"
+      ],
+      "psychology": "Insiders and long-term investors act as the ultimate arbiter of price; a manipulator can mislead investors and mark prices up or down temporarily, but cannot permanently override the collective valuation judgment of those who buy and hold as investors.",
+      "keywords": {
+        "chart": [
+          "mean reversion",
+          "price consolidation",
+          "insider buying",
+          "range-bound price"
+        ],
+        "news_sentiment": [
+          "insider buying activity",
+          "stock manipulation",
+          "fair value estimate",
+          "institutional accumulation"
+        ]
+      },
+      "content": "The investor determines the prices of stocks in the long\nrun. This statement is sometimes disputed by those who\npoint to the fluctuations which are confessedly made by\nmanipulators without regard to value. It is true that\nsuch fluctuations occur, but when the manipulation is over\nthe voice of the investor is again heard. If he decides that\na given stock is worth only so much, the manipulator will\nultimately be compelled to accept that valuation because\nmanipulation cannot be kept up. The object of manipula-\ntion is to buy below value and sell above value. The ex-\nperience of all traders will afford many illustrations of\nhow stocks have recovered after artificial depression and\nrelapsed after artificial advances to the middle point which\nrepresented value as it was understood by those who\nbought or held as investors.\n\nValue has little to do with temporary fluctuations in\nstock prices, but is the determining factor in the long run.\nValues, when applied to stocks, are determined, in the\nend, by the return to the investor, and nothing is more\ncertain than that the investor establishes the price of\nstocks. The manipulator is all-powerful for a time. He\ncan mark prices up or down. He can mislead investors,\ninducing them to buy when he wishes to sell, and to sell,\nwhen he wishes to buy; but manipulation in a stock can-\nnot be permanent, and in the end the investor learns the\napproximate truth. His decision to keep his stock or to\nsell it then makes a price independent of speculation and,\nin a large sense, indicative of true value. It is so indica-\ntive because the price made is well known to insiders, who\nalso know better than anyone else the true value of the\nstock. If the price is too low, insiders will buy; hence\nstability in the price of a stock means that insiders do not\nthink the stock especially cheap or dear."
+    },
+    {
+      "title": "Stop-Loss Order Shakeouts",
+      "concept": "Stop Hunting",
+      "category": "risk",
+      "tags": [
+        "stop-loss",
+        "manipulation",
+        "shakeout",
+        "bearish",
+        "stop-hunting",
+        "fear"
+      ],
+      "synopsis": "An old trader explains how specialists learn where clusters of stop-loss orders sit and how manipulating interests deliberately drive price to trigger ('shake out') those stops before letting the market move back.",
+      "signals": [
+        "Price dips just far enough to trigger a cluster of visible stop orders, then reverses",
+        "A sudden brief move through an obvious level followed by a quick snapback",
+        "Specialists/market makers aware of a large concentration of resting stop orders"
+      ],
+      "psychology": "Manipulators exploit the fact that specialists can see where protective stop orders are clustered, deliberately engineering a move to trigger mass forced selling ('shake them out') before reversing the market to their own advantage.",
+      "keywords": {
+        "chart": [
+          "stop hunt",
+          "false breakdown",
+          "wick below support",
+          "liquidity sweep"
+        ],
+        "news_sentiment": [
+          "stop loss cascade",
+          "market manipulation specialist",
+          "forced selling"
+        ]
+      },
+      "content": "The evident uncovering of many stop-loss orders on a\ndecline moved an old trader to belittle their use for specu-\nlative protection. \"When a man,\" said he, \"gives his\nbroker a stop order he thinks that only he and his broker\nknow it. But the broker, being a busy man, turns the\nstop over to some two-dollar specialist in that particular\nstock. In the course of a week, or two weeks, the prin-\ncipal specialists in any active stock accumulate a large\nnumber of such orders. Then the manipulating interests\ngo to them and say: 'What have you got in the way of\nstops?' The specialists disclose what they have, and if the\nstops are abundant enough the manipulating interests\nsay: 'Shake them out.' That's why it so often happens\nthat a stock moves just far enough against you to catch\nyour stop and then moves back again.\""
+    },
+    {
+      "title": "Sentiment-Driven Daily Fluctuations and Floor-Trader Herd Reaction",
+      "concept": "Herd Behavior on News",
+      "category": "behavioral-bias",
+      "tags": [
+        "sentiment",
+        "herd-behavior",
+        "news",
+        "short-term",
+        "momentum",
+        "bullish",
+        "bearish"
+      ],
+      "synopsis": "Short-term price swings are driven less by long-range forecasting and more by professional floor traders reacting in unison to hour-by-hour news, which amplifies the speed and extent of rallies and declines.",
+      "signals": [
+        "A rapid, outsized rally or selloff immediately following a specific news item or piece of special buying/selling",
+        "Trading activity clustering around one or two 'prominent facts' rather than broad analysis",
+        "Many participants buying or selling simultaneously in reaction to the same trigger"
+      ],
+      "psychology": "Professional floor traders, skilled at reacting quickly to incoming news rather than forecasting the distant future, herd into the same trades at the same moment, which speeds up and exaggerates the resulting price move.",
+      "keywords": {
+        "chart": [
+          "intraday volatility spike",
+          "news-driven rally",
+          "sharp reversal on news",
+          "volume spike"
+        ],
+        "news_sentiment": [
+          "breaking market news",
+          "trader sentiment shift",
+          "news catalyst stock move"
+        ]
+      },
+      "content": "Daily fluctuations in the stock market are influenced\nby sentiment. There are perhaps 400 men who trade more\nor less on the floor of the Exchange. They are not gen-\nerally the class of operators who try to forecast the some-\nwhat distant future, but their object in their daily trading\nis to act promptly on such news and developments as come\nto them hour by hour. Practice in this has made the\nprofessional traders extremely skillful in detecting signs\nof changes in the market and in reading anything that is\nlikely to affect trading. The result is that the attention of\nthese operators is apt to be fixed on one or two prominent\nfacts and the trading of all hinges more or less on develop-\nments at those points. If the market is declining and it\nbegins to rally on some special news or special buying,\ntraders all want to buy at the same time, causing the speed\nof the recovery. Or, if news is unfavorable, the room wants\nto sell all at the same time, causing the rapidity and the\nextent of decline."
+    },
+    {
+      "title": "The Danger of Trading on Early Information and Wall Street's Business Model",
+      "concept": null,
+      "category": "psychology",
+      "tags": [
+        "insider-information",
+        "risk",
+        "public-investor",
+        "distribution",
+        "wall-street",
+        "greed"
+      ],
+      "synopsis": "The 'Minister and the Stock Exchange' anecdote (plus the Rothschild/Waterloo aside) warns that trading on privileged early information is often ruinous rather than profitable, while a separate point notes Wall Street's underlying business is exchanging securities for the public's money, after which the public rarely sells the stock back.",
+      "signals": [
+        "Temptation to trade aggressively on a private tip or scoop before it becomes public",
+        "Persistent selling pressure from 'the Street' into steady public/retail demand",
+        "Public buyers holding purchased securities long-term rather than trading them back to the market"
+      ],
+      "psychology": "The lure of an information edge tempts traders into oversized, poorly-judged bets that can ruin them; meanwhile the public, motivated by hope of profit, tends to become permanent holders, supplying Wall Street with money in exchange for the securities it wants to distribute.",
+      "keywords": {
+        "chart": [
+          "distribution phase",
+          "public buying at highs"
+        ],
+        "news_sentiment": [
+          "insider trading tip",
+          "early information stock trade",
+          "retail investor buying",
+          "stock distribution to public"
+        ]
+      },
+      "content": "Early information affecting stock market fluctuations\nis dangerous to trifle with and the story of the \"Minister\nand the Stock Exchange,\" as told in the following letter\nto the London Spectator, illustrates the point:\n\nsir: Permit me to Impart to you the substance of a family legend. My\ngrandfather was a city man, a Member of Parliament, and an adherent of\nthe Grenville party. On matters connected with \"the city\" the politician\nwas in the habit of consulting the city man in question. On one occasion\nwhen the subject of conversation was the possibility of realizing large profits\nfrom early information. Lord Grenville asked my grandfather whether he\nthought all the stories told of these large profits were founded on fact. My\ngrandfather answered that he was not a stockjobber, still less a political\nauthority, but that he could easily test the matter if Lord Grenville wished\nit. His Lordship then said: \"I will give you the earliest information ob-\ntainable in the position I hold as Prime Minister, and you shall try your\nfortune and mine in dealing on the Stock Exchange.\"\n\nAt the end of a year the statesman and merchant met again to study the\naccount after the earliest information given by the Prime Minister to the\ncity man had been acted on. My grandfather rendered the account, and\nshowed that, had the information led to transactions on a large scale, all\nparties connected with them would have been utterly ruined.\n\nWhen the battle of Waterloo was fought it was not the Government which\ntold the news to Rothschild, but Rothschild who told it to the Government.\n\nIn my own experience I have known the man with the most brilliant pros-\npects granted to any one utterly disgraced and ruined by attempting to\ndeal in the manner suggested. His own description of what occurred will\nsuffice. He had not a minute's peace all the morning till the evening paper\ncame in with the news obtained by its editor, not by the speculator's\nexclusive information. H. R. G.\n\nIf the public would realize one thing, and realize it so\nthat it never forgot it, its chances in Wall Street would\nbe materially improved. From the Wall Street point of\nview — meaning thereby the sentiment prevailing as a\nwhole, and on an average on the part of the speculative\nand financial community — the public has money which\nWall Street desires that it shall exchange for securities.\nIt is true that so far as a large section of the Street is\nconcerned there is not the slightest desire to knowingly\nsell worthless securities to the public. The essence, how-\never, of the matter is that Wall Street is always in the\nposition of selling securities to the public for money,\nsometimes being able to sell easily and in quantity, and at\nother times not being able to sell much, and that only with\ndifficulty. The public should remember that all the\nmanipulation of Wall Street has but one end, namely, to\nexchange securities for money. For in the long run the\npublic does not sell securities. What it buys and pays for\nit generally keeps. Once stocks have been sold to the pub-\nlic they seldom or never return in any quantity to the\nStreet."
+    },
+    {
+      "title": "Patience, the Market as a Discounting Mechanism, and Disciplined Risk-Taking",
+      "concept": null,
+      "category": "risk",
+      "tags": [
+        "patience",
+        "discounting",
+        "position-sizing",
+        "overtrading",
+        "margin",
+        "recency-bias",
+        "bearish",
+        "bullish"
+      ],
+      "synopsis": "Combines several risk lessons: patience is the first requisite of speculation because prices act as a 'skirmish line' discounting future developments; Addison Cammack's big-bear approach of pressing advantages but retreating fast when wrong beats a stubborn small trader; proper margin sizing avoids overtrading and allows averaging; and traders wrongly assume that whichever conditions currently prevail will persist, when change is the only constant.",
+      "signals": [
+        "Prices moving out ahead of confirmed developments and then 'falling back' when overextended",
+        "A period of 'slack water' (narrow, indecisive trading) near market turning points",
+        "A trader retreating quickly from a losing position to preserve capital rather than fighting on",
+        "Margin sized to allow averaging into a position rather than one maximal bet",
+        "Commentary insisting the current boom or slump 'is different' and will persist"
+      ],
+      "psychology": "Successful operators pair patience (waiting for a real move to develop rather than cutting profits short) with humility (retreating quickly like the 'big, wise bear' when wrong, rather than fighting like a stubborn 'cub') and capital discipline (sizing margin to survive and average); most traders instead overtrade and fall for the illusion that the present regime — bull, bear, dull, or active — will last indefinitely.",
+      "keywords": {
+        "chart": [
+          "market discounting future news",
+          "slack water consolidation",
+          "position averaging",
+          "trend exhaustion"
+        ],
+        "news_sentiment": [
+          "market patience trading",
+          "overtrading losses",
+          "margin call risk",
+          "market regime change",
+          "recency bias investors"
+        ]
+      },
+      "content": "Jay Gould said once that the first requisite for suc-\ncessful speculation was patience. Most operators realize\nthat they have cut short their profits, frequently and\nneedlessly, by the lack of patience. A great movement in\nthe market does not usually come suddenly. The market,\nwhile manipulated in a narrow sense, is in its large sense\ncreated by conditions. The prices of stocks act as a sort\nof skirmish line, out in front of the developments that\nhave actually occurred, and in the direction of those which\nare expected to occur. When they get too far out, they have\nto fall back. Then, when the facts become clear, they\nmove for a time with a rush. When the tide is nearly in\nor nearly out, there is a period of slack water. When the\nbusiness tide is nearly in or nearly out, there is a period\nwhen it is impossible to say definitely that conditions have\nchanged in a large way either for better or for worse.\nSome conditions may have changed and others not, with\nthe balance doubtful. This makes a corresponding situa-\ntion in the stock market. Prices go off on that which is\nunfavorable and recover again on that which is favorable.\nThe net change during such a time may be small even if\nthe market is fairly active and the gross changes are quite\nlarge.\n\n\"Addison Cammack, a great bear trader in his day, be-\nlieved in Napoleon's famous dictum: 'The Lord is on\nthe side of the heaviest battalions.' That is, he would\nstart to sell the market; if it yielded, he would follow\nup the advantage with an avalanche of selling orders;\nhe overwhelmed his opponents. The simple question was,\ncould he sell more stock than the other side was able to\nor willing to buy. If the heavier battalion happened to be\non the other side and the market continued to advance he\nquickly beat a retreat so as to be able to fight another day.\nAnd this is the difference between the big, wise bear and the\nfoolish little bear. The big bear knows that some time\nconditions will be ripe to hammer the market. He tries\nit occasionally. Frequently he makes a mistake, but he\nwithdraws from the field with his resources practically in-\ntact. His opportunity surely comes, and then there is\ndismay among the bulls. The cub specimen, however, does\nnot know enough to run away from danger. He continues\nto fight when there is no fighting chance. That is why\nAddison Cammack retired from the field with the reputa-\ntion of having been a very big and dangerous bear, while\nso many cubs with bear instincts never grew up into fear-\nsome objects.\" — Schuyler West.\n\nQuestion — In answer to an inquiry, you say $1,000 is\nthe proper margin for trading in 10 shares. In most stocks\nlisted $1,000 would more than pay outright for 10 shares.\nIn many stocks listed $1,000 would pay outright for 20\nshares. Will you, therefore, be good enough to explain\nyour meaning? Should not the size of the margin be\ngoverned by the nature of the security bought, and by the\npurchase value, rather than by any arbitrary rule? — Z.\n\nAnswer — There is a general impression that $1,000 is a\nfair margin for 100 shares of stock. Perhaps no one idea\nin speculation has cost traders more money. If a man buys\n100 shares, with 10 per cent, margin, he is in no position\nto average his account, and moderate losses absorb his capi-\ntal so rapidly as to leave him little option except to lose\nmoney. The man who looked upon $1,000 as the proper\nmargin for dealing in 10 shares would, as you say, buy\noutright in some cases. But, supposing his first purchase\nto have been made on an estimate of value, he would be\nable to buy a second lot, and even a third lot, if it should\nbecome necessary and his opinion of value was unchanged.\nThe ability to stay and to average wisely would mean a\nprofit in the end. The great curse of speculation is over-\ntrading. If operators would work on a basis illustrated by\nthe relation of $1,000 to 10 shares, they would be very\nmuch surer of making money than they are now. The\namount of margin is not to be considered with reference\nto the initial purchase, but as bearing upon the ability of\nthe trader to stay in the market and to turn and take ad-\nvantage of such opportunities as may occur. This cannot\nbe done without a large factor of safety.\n\n\"There is always a disposition in people's minds to think\nthat existing conditions will be permanent. When the\nmarket is down and dull, it is hard to make people be-\nlieve that this is the prelude to a period of activity and\nadvance. When prices are up and the country is prosper-\nous, it is always said that while preceding booms have\nnot lasted, there are circumstances connected with this one\nwhich make it unlike its predecessors and give assurance\nof permanency. The one fact pertaining to all conditions\nis that they will change. This change follows modifica-\ntions of the law of supply and demand. The cycle of"
+    }
+  ]
+}

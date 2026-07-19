@@ -1,0 +1,181 @@
+{
+  "book": "mackay-1841-extraordinary-popular-delusions",
+  "chapter": "45_relics",
+  "passage": 14,
+  "units": [
+    {
+      "title": "Mass Enthusiasm Cools While a Motivated Core Carries the Trend",
+      "concept": null,
+      "category": "psychology",
+      "tags": [
+        "neutral",
+        "sentiment-decay",
+        "narrowing-participation",
+        "elite-continuation",
+        "motivation-shift",
+        "historical"
+      ],
+      "synopsis": "Broad popular enthusiasm for the Crusade fades to indifference after the first wave, but a narrower, self-selected group (the knighthood) keeps the movement alive — driven not by the original cause but by new incentives like glory and social prestige.",
+      "signals": [
+        "widespread initial fervor cools into general public indifference",
+        "participation narrows to a smaller committed subgroup after the broad crowd exits",
+        "the continuing group's stated motive diverges from the original driver of the movement (glory/honour replacing religious cause)",
+        "external validation (poetry, romance, peer recognition) sustains the core group's engagement"
+      ],
+      "psychology": "An initial contagious mania naturally decays once the broad population loses interest, but a smaller group with identity, status, or career stakes in the activity continues pursuing it — reframing their motivation around prestige and peer approval rather than the original justification.",
+      "keywords": {
+        "chart": [
+          "volume decline after initial spike",
+          "low-volume continuation",
+          "narrowing participation breadth"
+        ],
+        "news_sentiment": [
+          "waning retail interest",
+          "smart money continuation",
+          "sentiment fade after initial hype",
+          "niche conviction holds"
+        ]
+      },
+      "content": "We now come to the consideration of the third Crusade, and of the causes\nwhich rendered it necessary. The epidemic frenzy, which had been cooling\never since the issue of the first expedition, was now extinct, or very\nnearly so, and the nations of Europe looked with cold indifference upon\nthe armaments of their princes. But chivalry had flourished in its natural\nelement of war, and was now in all its glory. It continued to supply\narmies for the Holy Land when the popular ranks refused to deliver up\ntheir able-bodied swarms. Poetry, which, more than religion, inspired the\nthird Crusade, was then but \"_caviare_ to the million,\" who had other\nmatters, of sterner import, to claim all their attention. But the knights\nand their retainers listened with delight to the martial and amatory\nstrains of the minstrels, minnesängers, trouvères, and troubadours, and\nburned to win favour in ladies' eyes by shewing prowess in the Holy Land.\nThe third was truly the romantic era of the Crusades. Men fought then, not\nso much for the sepulchre of Jesus, and the maintenance of a Christian\nkingdom in the East, as to gain glory for themselves in the best and\nalmost only field where glory could be obtained. They fought, not as\nzealots, but as soldiers; not for religion, but for honour; not for the\ncrown of martyrdom, but for the favour of the lovely."
+    },
+    {
+      "title": "Shock Defeat Triggers Grief and Rapid Mobilization",
+      "concept": null,
+      "category": "psychology",
+      "tags": [
+        "bearish",
+        "shock-event",
+        "capitulation",
+        "fear",
+        "mobilization",
+        "contagion"
+      ],
+      "synopsis": "News of a catastrophic defeat (the fall of Jerusalem) cascades through the leadership and clergy of Europe, producing acute grief and incapacitation followed by an urgent, coordinated campaign to rally the crowd back into action.",
+      "signals": [
+        "a severe, unexpected loss event triggers immediate widespread dismay among stakeholders",
+        "leadership figures are emotionally incapacitated by the shock (grief, even death)",
+        "successor leadership moves quickly to convert shock into organized calls for renewed action",
+        "eyewitness or credible messengers are deployed to spread urgency and recruit fresh commitment"
+      ],
+      "psychology": "A sudden, severe loss produces grief and panic that can paralyze leadership in the short term, but is quickly followed by a top-down effort to channel the crowd's fear and outrage into coordinated remobilization.",
+      "keywords": {
+        "chart": [
+          "gap down on bad news",
+          "capitulation candle",
+          "panic-driven volume spike"
+        ],
+        "news_sentiment": [
+          "crisis headline shock",
+          "market rout reaction",
+          "leadership response to crash",
+          "calls to rally after heavy losses"
+        ]
+      },
+      "content": "It is not necessary to enter into a detail of the events by which Saladin\nattained the sovereignty of the East, or how, after a succession of\nengagements, he planted the Moslem banner once more upon the battlements\nof Jerusalem. The Christian knights and population, including the grand\norders of St. John, the Hospitallers, and the Templars, were sunk in an\nabyss of vice, and, torn by unworthy jealousies and dissensions, were\nunable to resist the well-trained armies which the wise and mighty Saladin\nbrought forward to crush them. But the news of their fall created a\npainful sensation among the chivalry of Europe, whose noblest members were\nlinked to the dwellers in Palestine by many ties, both of blood and\nfriendship. The news of the great battle of Tiberias, in which Saladin\ndefeated the Christian host with terrible slaughter, arrived first in\nEurope, and was followed in quick succession by that of the capture of\nJerusalem, Antioch, Tripoli, and other cities. Dismay seized upon the\nclergy. The Pope (Urban III.) was so affected by the news that he pined\naway for grief, and was scarcely seen to smile again, until he sank into\nthe sleep of death. His successor, Gregory VIII., felt the loss as\nacutely, but had better strength to bear it, and instructed all the clergy\nof the Christian world to stir up the people to arms for the recovery of\nthe Holy Sepulchre. William Archbishop of Tyre, a humble follower in the\npath of Peter the Hermit, left Palestine to preach to the kings of Europe\nthe miseries he had witnessed, and to incite them to the rescue."
+    },
+    {
+      "title": "Saladin's Tithe: Forced Participation Through Taxation and Coercion",
+      "concept": null,
+      "category": "general",
+      "tags": [
+        "coercion",
+        "taxation",
+        "compliance",
+        "resentment",
+        "mandate",
+        "wealth-extraction"
+      ],
+      "synopsis": "A mandatory levy is imposed on everyone unwilling to personally join the Crusade, with severe penalties (loss of freedom) for non-payment and legal amnesty for those who enlist — and even the clergy who favored the scheme for others resist paying it themselves.",
+      "signals": [
+        "a universal mandatory levy is imposed on non-participants to fund the collective effort",
+        "harsh punishment (loss of freedom/status) attaches to default on the mandate",
+        "compliant participants receive special legal protections/amnesty as an incentive",
+        "the group that most vocally endorsed the mandate for others resists contributing itself",
+        "coercive enforcement (deliberate damage/pressure) is used to extract compliance from resistant parties"
+      ],
+      "psychology": "Publicly mandated schemes generate outward compliance but often conceal resentment and passive resistance, especially among those who advocated the burden fall on others; only direct coercive pressure converts stated support into actual payment.",
+      "keywords": {
+        "chart": [
+          "forced-selling liquidation",
+          "margin-call driven flows"
+        ],
+        "news_sentiment": [
+          "mandatory contribution levy",
+          "regulatory tax backlash",
+          "compliance deadline pressure",
+          "special-interest exemption hypocrisy"
+        ]
+      },
+      "content": "It was\nagreed at the same time that a tax, called Saladin's tithe, and consisting\nof the tenth part of all possessions, whether landed or personal, should\nbe enforced over Christendom, upon every one who was either unable or\nunwilling to assume the cross. The lord of every feof, whether lay or\necclesiastical, was charged to raise the tithe within his own\njurisdiction; and any one who refused to pay his quota, became by that act\nthe bondsman and absolute property of his lord. At the same time the\ngreatest indulgence was shewn to those who assumed the cross; no man was\nat liberty to stay them by process of any kind, whether for debt, or\nrobbery, or murder. The king of France, at the breaking up of the\nconference, summoned a parliament at Paris, where these resolutions were\nsolemnly confirmed, while Henry II. did the same for his Norman\npossessions at Rouen, and for England at Geddington, in Northamptonshire.\nTo use the words of an ancient chronicler, \"he held a parliament about\nthe voyage into the Holy Land, and troubled the whole land with the paying\nof tithes towards it.\"\n\nBut it was not England alone that was \"_troubled_\" by the tax. The people\nof France also looked upon it with no pleasant feelings, and appear from\nthat time forth to have changed their indifference for the Crusade into\naversion. Even the clergy, who were exceedingly willing that other people\nshould contribute half, or even all their goods in furtherance of their\nfavourite scheme, were not at all anxious to contribute a single sous\nthemselves. Millot relates that several of them cried out against the\nimpost. Among the rest, the clergy of Rheims were called upon to pay their\nquota, but sent a deputation to the king, begging him to be contented with\nthe aid of their prayers, as they were too poor to contribute in any other\nshape. Philip Augustus knew better, and by way of giving them a lesson,\nemployed three nobles of the vicinity to lay waste the Church lands. The\nclergy, informed of the outrage, applied to the king for redress. \"I will\naid you with my prayers,\" said the monarch condescendingly, \"and will\nentreat those gentlemen to let the Church alone.\" He did as he had\npromised, but in such a manner that the nobles, who appreciated the joke,\ncontinued their devastations as before. Again the clergy applied to the\nking. \"What would you have of me?\" he replied, in answer to their\nremonstrances: \"you gave me your prayers in my necessity, and I have given\nyou mine in yours.\" The clergy understood the argument, and thought it the\nwiser course to pay their quota of Saladin's tithe without further parley.\n\nThis anecdote shews the unpopularity of the Crusade. If the clergy\ndisliked to contribute, it is no wonder that the people felt still greater\nantipathy."
+    },
+    {
+      "title": "Conduct Code Imposed to Prevent Repeat of Prior Ruinous Excess",
+      "concept": null,
+      "category": "risk",
+      "tags": [
+        "risk-control",
+        "discipline",
+        "governance",
+        "prior-failure",
+        "excess",
+        "rules"
+      ],
+      "synopsis": "Having identified that gambling, violence, and camp followers ruined earlier Crusades, the leaders pre-emptively imposed a strict, tiered code of penalties before the campaign began — an early example of instituting risk controls based on lessons from past failure.",
+      "signals": [
+        "explicit rules are drafted specifically to address causes identified in prior failed attempts",
+        "penalties are tiered by rank/status rather than applied uniformly",
+        "categories of participants or behaviors are excluded outright (e.g. camp followers, unlimited gambling)",
+        "rules are announced publicly before the venture begins, not reactively during it",
+        "evasion of the rules still occurs despite the prohibition (attempted disguise to bypass exclusion)"
+      ],
+      "psychology": "Institutional memory of what caused previous losses drives proactive governance and rule-setting, but formal rules alone do not eliminate the underlying impulse to break them — enforcement and evasion coexist.",
+      "keywords": {
+        "chart": [
+          "post-crash volatility controls",
+          "circuit-breaker triggered session"
+        ],
+        "news_sentiment": [
+          "new trading rules announced",
+          "risk management overhaul after losses",
+          "regulatory reform post-crisis",
+          "position limit enforcement"
+        ]
+      },
+      "content": "With a view of purging their camp from the follies and vices which had\nproved so ruinous to preceding expeditions, they drew up a code of laws\nfor the government of the army. Gambling had been carried to a great\nextent, and proved the fruitful source of quarrels and bloodshed; and one\nof their laws prohibited any person in the army, beneath the degree of a\nknight, from playing at any game for money. Knights and clergymen might\nplay for money, but no one was permitted to lose or gain more than twenty\nshillings in a day, under a penalty of one hundred shillings. The personal\nattendants of the monarchs were also allowed to play to the same extent.\nThe penalty in their case for infraction was that they should be whipped\nnaked through the army for the space of three days. Any Crusader, who\nstruck another and drew blood, was ordered to have his hand cut off; and\nwhoever slew a brother Crusader was condemned to be tied alive to the\ncorpse of his victim, and buried with him. No young women were allowed to\nfollow the army, to the great sorrow of many vicious and of many virtuous\ndames, who had not courage to elude the decree by dressing in male attire.\nBut many high-minded and affectionate maidens and matrons, bearing the\nsword or the spear, followed their husbands and lovers to the war in spite\nof King Richard, and in defiance of danger. The only women allowed to\naccompany the army in their own habiliments were washerwomen of fifty\nyears complete, and any others of the fair sex who had reached the same\nage."
+    },
+    {
+      "title": "Alliance Oath Undermined by Unilateral Action and Jealousy",
+      "concept": null,
+      "category": "psychology",
+      "tags": [
+        "alliance",
+        "rivalry",
+        "jealousy",
+        "distrust",
+        "coalition-breakdown",
+        "neutral"
+      ],
+      "synopsis": "Two allied leaders publicly swear brotherhood and mutual trust, but one partner's unilateral aggressive seizure of Messina breeds suspicion in the other, planting distrust that outlasts a superficial reconciliation.",
+      "signals": [
+        "partners formally pledge mutual trust and shared purpose before a joint venture begins",
+        "one partner takes unilateral, aggressive action beyond the agreed scope",
+        "the other partner reinterprets the ally's motives as self-interested rather than aligned with the shared goal",
+        "outward peace is restored, but distrust persists beneath the surface going forward"
+      ],
+      "psychology": "Formal pledges of alliance are fragile when incentives diverge; a single unilateral act by one party can convert a partner's trust into lasting suspicion, even after the immediate conflict is smoothed over.",
+      "keywords": {
+        "chart": [
+          "joint-venture divergence",
+          "partner-driven volatility spike"
+        ],
+        "news_sentiment": [
+          "alliance fracture",
+          "partner dispute headline",
+          "co-investor trust breakdown",
+          "unilateral move sparks jealousy"
+        ]
+      },
+      "content": "They met with a numerous and brilliant retinue at Nonancourt in\nNormandy, where, in sight of their assembled chivalry, they embraced as\nbrothers, and swore to live as friends and true allies, until a period of\nforty days after their return from the Holy Land.\n\nAt Messina the Sicilians charged the most\nexorbitant prices for every necessary of life. Richard's army in vain\nremonstrated. From words they came to blows, and, as a last resource,\nplundered the Sicilians, since they could not trade with them. Continual\nbattles were the consequence, in one of which Lebrun, the favourite\nattendant of Richard, lost his life. The peasantry from far and near came\nflocking to the aid of the townspeople, and the battle soon became\ngeneral. Richard, irritated at the loss of his favourite, and incited by\nreport that Tancred, the king of Sicily, was fighting at the head of his\nown people, joined the _mêlée_ with his boldest knights, and, beating back\nthe Sicilians, attacked the city sword in hand, stormed the battlements,\ntore down the flag of Sicily, and planted his own in its stead. This\ncollision gave great offence to the king of France, who became from that\ntime jealous of Richard, and apprehensive that his design was not so much\nto re-establish the Christian kingdom of Jerusalem, as to make conquests\nfor himself. He, however, exerted his influence to restore peace between\nthe English and Sicilians, and shortly afterwards set sail for Acre, with\ndistrust of his ally germinating in his heart."
+    }
+  ]
+}

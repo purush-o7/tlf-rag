@@ -1,0 +1,152 @@
+{
+  "book": "mackay-1841-extraordinary-popular-delusions",
+  "chapter": "24_jacques-coeur",
+  "passage": 0,
+  "units": [
+    {
+      "title": "Cornering the Market via Forestalling and Monopoly",
+      "concept": "Cornering the Market / Forestalling and Monopoly",
+      "category": "general",
+      "tags": [
+        "manipulation",
+        "scarcity",
+        "monopoly",
+        "hoarding",
+        "speculation",
+        "supply-squeeze",
+        "commodities",
+        "crowd-resentment"
+      ],
+      "synopsis": "Jacques Coeur used his access to state funds to buy up staple commodities, engineer scarcity, and sell at inflated prices — a classic supply-cornering scheme that enriched him while breeding public resentment.",
+      "signals": [
+        "concentrated, well-funded buying of a single commodity or security by one dominant player",
+        "artificial scarcity emerging after mass accumulation of supply",
+        "sharp price spikes once the supply is cornered",
+        "public backlash or accusations of exploitation from those squeezed by the shortage"
+      ],
+      "psychology": "Greed exploiting privileged access to capital and royal favor to manufacture scarcity, met with class resentment toward an upstart who turns his own advantage against the group he came from.",
+      "keywords": {
+        "chart": [
+          "volume spike before breakout",
+          "accumulation phase",
+          "supply squeeze",
+          "short squeeze",
+          "cornering the market"
+        ],
+        "news_sentiment": [
+          "hoarding",
+          "monopoly",
+          "price gouging",
+          "market manipulation",
+          "forestalling",
+          "commodity squeeze"
+        ]
+      },
+      "content": "He possessed an extensive knowledge of finance, and turned it wonderfully to his own advantage, as soon as he became entrusted with extensive funds. He speculated in articles of the first necessity, and made himself popular by buying up grain, honey, wines, and other produce, till there was a scarcity, when he sold it again at enormous profit. Strong in the royal favour, he did not hesitate to oppress the poor by continual acts of forestalling and monopoly. As there is no enemy so bitter as the estranged friend, so of all the tyrants and tramplers upon the poor, there is none so fierce and reckless as the upstart that sprang from their ranks. The offensive pride of Jacques Coeur to his inferiors was the theme of indignant reproach in his own city, and his cringing humility to those above him was as much an object of contempt to the aristocrats into whose society he thrust himself. But Jacques did not care for the former, and to the latter he was blind."
+    },
+    {
+      "title": "Using a False Narrative to Disguise the Real Source of Wealth",
+      "concept": "Cover Story for Fraudulent Gains",
+      "category": "behavioral-bias",
+      "tags": [
+        "fraud",
+        "deception",
+        "cover-story",
+        "rationalization",
+        "credibility",
+        "embezzlement",
+        "greed",
+        "reputation"
+      ],
+      "synopsis": "Jacques Coeur invented a plausible but false explanation — claiming to have discovered the philosopher's stone — to account for his suspiciously large fortune once rumors of embezzlement and coin debasement began to circulate, and reinforced it with symbolic displays and a written treatise.",
+      "signals": [
+        "unusually large, unexplained wealth accumulation prompting public suspicion",
+        "a convenient alternative story surfacing only after questions arise",
+        "recruitment of outside 'experts' to lend credibility to the story",
+        "physical or published displays (buildings, treatises) built to reinforce the false claim"
+      ],
+      "psychology": "Fear of exposure drives fabrication of a socially acceptable explanation for gains actually obtained through fraud, using borrowed authority (alchemists, a treatise, monumental architecture) to manufacture legitimacy in the face of rising public distrust.",
+      "keywords": {
+        "chart": [],
+        "news_sentiment": [
+          "fraud allegations",
+          "embezzlement",
+          "cover story",
+          "unusual wealth explanation",
+          "ponzi scheme narrative",
+          "accounting irregularities"
+        ]
+      },
+      "content": "This remarkable pretender to the secret of the philosopher's stone was contemporary with the last mentioned. He was a great personage at the court of Charles VII., and in the events of his reign played a prominent part. From a very humble origin he rose to the highest honours of the state, and amassed enormous wealth by peculation and plunder of the country which he should have served. It was to hide his delinquencies in this respect, and to divert attention from the real source of his riches, that he boasted of having discovered the art of transmuting the inferior metals into gold and silver.\n\nEvery body said that so much wealth could not have been honestly acquired; and both rich and poor longed for the day that should humble the pride of the man, whom the one class regarded as an upstart and the other as an oppressor. Jacques was somewhat alarmed at the rumours that were afloat respecting him, and of dark hints that he had debased the coin of the realm and forged the king's seal to an important document, by which he had defrauded the state of very considerable sums. To silence these rumours, he invited many alchymists from foreign countries to reside with him, and circulated a counter rumour, that he had discovered the secret of the philosopher's stone. He also built a magnificent house in his native city, over the entrance of which he caused to be sculptured the emblems of that science. Some time afterwards he built another, no less splendid, at Montpellier, which he inscribed in a similar manner. He also wrote a treatise upon the hermetic philosophy, in which he pretended that he knew the secret of transmuting metals."
+    },
+    {
+      "title": "Fraud Exposed: Trial, Conviction, and Downfall",
+      "concept": "Fraud Discovery and Legal Consequences",
+      "category": "risk",
+      "tags": [
+        "fraud",
+        "legal-risk",
+        "conviction",
+        "confiscation",
+        "downfall",
+        "exposure",
+        "counterparty-risk",
+        "reputation"
+      ],
+      "synopsis": "Despite the alchemy cover story, Jacques Coeur's actual crimes — currency debasement, forgery, embezzlement — were eventually exposed, leading to arrest, conviction, a huge fine, and exile; even so, some observers went on believing the false narrative long after conviction.",
+      "signals": [
+        "a formal investigation or trial following persistent rumors of wrongdoing",
+        "conviction on the underlying financial crimes even as the cover story collapses",
+        "penalties (fines, confiscation, banishment) later softened through political favor or connections",
+        "a subset of believers rationalizing the fraud away even after it is legally established"
+      ],
+      "psychology": "The gap between short-term successful deception and eventual accountability; a compelling narrative can outlive its own debunking, as sympathizers keep defending it after the facts are settled.",
+      "keywords": {
+        "chart": [],
+        "news_sentiment": [
+          "fraud conviction",
+          "regulatory investigation",
+          "asset forfeiture",
+          "corporate collapse",
+          "executive fraud trial",
+          "embezzlement charges"
+        ]
+      },
+      "content": "But all these attempts to disguise his numerous acts of peculation proved unavailing; and he was arrested in 1452, and brought to trial on several charges. Upon one only, which the malice of his enemies invented to ruin him, was he acquitted; which was, that he had been accessory to the death, by poison, of his kind patroness, Agnes Sorel. Upon the others he was found guilty, and sentenced to be banished the kingdom, and to pay the enormous fine of four hundred thousand crowns. It was proved that he had forged the king's seal; that in his capacity of master of the mint of Bourges, he had debased, to a very great extent, the gold and silver coin of the realm; and that he had not hesitated to supply the Turks with arms and money to enable them to carry on war against their Christian neighbours, for which service he had received the most munificent recompenses. Charles VII. was deeply grieved at his condemnation, and believed to the last that he was innocent. By his means the fine was reduced within a sum which Jacques Coeur could pay. After remaining for some time in prison, he was liberated, and left France with a large sum of money, part of which, it was alleged, was secretly paid him by Charles out of the produce of his confiscated estates. He retired to Cyprus, where he died about 1460, the richest and most conspicuous personage of the island.\n\nThe writers upon alchymy all claim Jacques Coeur as a member of their fraternity, and treat as false and libellous the more rational explanation of his wealth which the records of his trial afford. Pierre Borel, in his _Antiquités Gauloises_, maintains the opinion that Jacques was an honest man, and that he made his gold out of lead and copper by means of the philosopher's stone. The alchymic adepts in general were of the same opinion; but they found it difficult to persuade even his contemporaries of the fact. Posterity is still less likely to believe it."
+    },
+    {
+      "title": "Collective Delusion Sustained by Authority Endorsement",
+      "concept": "Speculative Mania Legitimized by Authority Figures",
+      "category": "behavioral-bias",
+      "tags": [
+        "mania",
+        "herd-behavior",
+        "delusion",
+        "authority-bias",
+        "speculation",
+        "bubble-psychology",
+        "credulity"
+      ],
+      "synopsis": "Belief in transmuting metals spread across all of Europe and every social class, and was reinforced by kings and emperors publicly endorsing it — showing how authority backing can sustain a collective delusion for centuries.",
+      "signals": [
+        "a speculative belief embraced broadly across a population regardless of class or education",
+        "high-status figures (rulers, institutions) publicly endorsing the belief",
+        "exploitative schemes forming around the belief once it takes hold",
+        "practitioners resorting to escape or evasion when the scheme turns against them"
+      ],
+      "psychology": "Authority endorsement acts as a credibility shortcut, letting a mania persist across an entire continent; greed on the part of power-holders (nobles imprisoning alchemists for gold) mirrors the same greed driving the original belief.",
+      "keywords": {
+        "chart": [],
+        "news_sentiment": [
+          "speculative mania",
+          "bubble psychology",
+          "celebrity endorsement scheme",
+          "institutional backing fraud",
+          "get-rich-quick scheme",
+          "pseudo-science craze"
+        ]
+      },
+      "content": "INFERIOR ADEPTS OF THE FOURTEENTH AND FIFTEENTH CENTURIES.\n\nMany other pretenders to the secrets of the philosopher's stone appeared in every country in Europe, during the fourteenth and fifteenth centuries. The possibility of transmutation was so generally admitted, that every chemist was more or less an alchymist. Germany, Holland, Italy, Spain, Poland, France, and England produced thousands of obscure adepts, who supported themselves, in the pursuit of their chimera, by the more profitable resources of astrology and divination. The monarchs of Europe were no less persuaded than their subjects of the possibility of discovering the philosopher's stone. Henry VI. and Edward IV. of England encouraged alchymy. In Germany, the Emperors Maximilian, Rudolph, and Frederic II. devoted much of their attention to it; and every inferior potentate within their dominions imitated their example. It was a common practice in Germany, among the nobles and petty sovereigns, to invite an alchymist to take up his residence among them, that they might confine him in a dungeon till he made gold enough to pay millions for his ransom. Many poor wretches suffered perpetual imprisonment in consequence. A similar fate appears to have been intended by Edward II. for Raymond Lulli, who, upon the pretence that he was thereby honoured, was accommodated with apartments in the Tower of London. He found out in time the trick that was about to be played him, and managed to make his escape; some of his biographers say, by jumping into the Thames, and swimming to a vessel that lay waiting to receive him. In the sixteenth century, the same system was pursued, as will be shewn more fully in the life of Seton the Cosmopolite."
+    }
+  ]
+}

@@ -1,0 +1,179 @@
+{
+  "book": "hamilton-1922-stock-market-barometer",
+  "chapter": "01_chapter-ii",
+  "passage": 0,
+  "units": [
+    {
+      "title": "Dow Theory's Three Market Movements",
+      "concept": "Dow Theory",
+      "category": "trend-framework",
+      "tags": [
+        "trend-framework",
+        "primary-trend",
+        "secondary-reaction",
+        "daily-fluctuation",
+        "dow-theory",
+        "neutral",
+        "long-term",
+        "equities"
+      ],
+      "synopsis": "Hamilton previews Dow's theory as identifying three concurrent stock market movements — the primary trend (roughly one to three-plus years), secondary reactions or rallies within it, and the minor daily fluctuation — and asserts manipulation cannot materially alter the barometer.",
+      "signals": [
+        "Distinguish moves lasting under a year to three-plus years (primary) from shorter counter-moves (secondary) from day-to-day noise (daily)",
+        "Treat the aggregate market movement as reflecting the sum of collective business knowledge rather than any single actor's intent"
+      ],
+      "psychology": "The market's movement expresses the pooled knowledge and sentiment of all participants ('Wall Street's knowledge of the business of the country'), not the will or morality of any individual.",
+      "keywords": {
+        "chart": [
+          "primary trend",
+          "secondary reaction",
+          "daily fluctuation",
+          "Dow Jones average",
+          "bull market",
+          "bear market"
+        ],
+        "news_sentiment": [
+          "Dow theory",
+          "stock market barometer",
+          "business conditions sentiment"
+        ]
+      },
+      "content": "WE shall prove, by strict analysis, the fidelity of the stock market barometer, tested over a long period of years. With the aid of Dow's theory of the price movement we shall examine the major swings upwards or downwards, extending from less than a year to three years or more; their secondary interruption in reactions or rallies, as the case may be ; and the relatively unimportant but always present daily fluctuation. We shall see that all these movements are based upon the sum of Wall Street's knowledge of the business of the country; that they have no more to do with morality than the precession of the equinoxes, and that manipulation cannot materially deflect the barometer."
+    },
+    {
+      "title": "The Craft and Psychology of Stock Manipulation",
+      "concept": null,
+      "category": "psychology",
+      "tags": [
+        "manipulation",
+        "psychology",
+        "gambling",
+        "crowd-behavior",
+        "neutral",
+        "equities"
+      ],
+      "synopsis": "A quoted fictional description of a stock manipulator argues that successful manipulation requires deep knowledge of market conditions and human psychology — selling while appearing to buy so the crowd infers prices must rise.",
+      "signals": [
+        "Watch for apparent buying pressure that may mask actual distribution (selling disguised as buying)",
+        "Recognize that convincing manipulation requires that it not 'look manipulated'"
+      ],
+      "psychology": "Exploits the crowd's tendency to infer future price direction from perceived order flow, and preys on 'the wonderful imagination of the American people' and the psychology of gambling.",
+      "keywords": {
+        "chart": [
+          "distribution",
+          "hidden selling",
+          "apparent demand",
+          "order flow"
+        ],
+        "news_sentiment": [
+          "stock manipulation",
+          "market corner",
+          "pump and distribute"
+        ]
+      },
+      "content": "Here is his own description of such a manipulator. It is in a short story published in 1901, called The Break in Turpentine:\n\n\"Now, manipulators of stocks are bora, not made. The art is most difficult, for stocks should be manipulated in such wise that they will not look manipulated. Anybody can buy stocks or can sell them. But not every one can sell stocks and at the same time convey the impression that he is buying them, and that prices therefore must inevitably go much higher. It requires boldness and consummate judgment, knowledge of technical stock market conditions, infinite ingenuity and mental agility, absolute familiarity with human nature, a careful study of the curious psychological phenomena of gambling and long experience with the Wall Street public and with the wonderful imagination of the American people; to say nothing of knowing thoroughly the various brokers to be employed, their capabilities, limitations and personal temperaments; also, their price.\"\n\nThat is professedly fiction, and, incidentally, more true and respectable as art than the product of the melodrama or the screen. It lays no stress on the deeper knowledge of values and business conditions necessary to assure the existence of the kind of market which alone makes manipulation possible."
+    },
+    {
+      "title": "Northern Pacific Corner: A Secondary Reaction, Not a Trend Change",
+      "concept": "Secondary Reaction",
+      "category": "trend-framework",
+      "tags": [
+        "secondary-reaction",
+        "primary-trend",
+        "bull-market",
+        "panic",
+        "corner",
+        "equities",
+        "bullish"
+      ],
+      "synopsis": "The 1901 Northern Pacific corner caused a sharp stock market panic, but it occurred within an ongoing primary bull market and produced only a severe secondary reaction — the primary upward move resumed and did not top out until sixteen months later.",
+      "signals": [
+        "A sudden panic or corner-driven spike does not by itself signal the end of the primary trend",
+        "Confirm whether the primary trend resumes after the panic subsides before concluding the trend has reversed"
+      ],
+      "psychology": "Dramatic, headline-grabbing events (corners, panics) can be mistaken by the public for evidence against the market's integrity or trend, when in fact they are secondary noise within the larger primary movement.",
+      "keywords": {
+        "chart": [
+          "secondary reaction",
+          "primary bull market resumption",
+          "panic spike",
+          "corner squeeze"
+        ],
+        "news_sentiment": [
+          "Northern Pacific corner 1901",
+          "stock market panic",
+          "short squeeze"
+        ]
+      },
+      "content": "Even an incident so spectacular as the Northern Pacific corner, with the purely stock market panic which it produced, cannot be pleaded as an example of a kind of manipulation which would disable our barometer. That particular panic occurred in the course of a primary bull market. It produced merely a severe secondary reaction, for the upward movement was resumed and did not culminate until sixteen months afterwards. That incident of 1901, however, is still alive and kicking, so far as the politicians who denounce Wall Street are concerned."
+    },
+    {
+      "title": "Dow Theory Applies to Any Free Market",
+      "concept": "Dow Theory",
+      "category": "trend-framework",
+      "tags": [
+        "trend-framework",
+        "universal",
+        "cross-market",
+        "gold",
+        "fixed-income",
+        "primary-trend",
+        "secondary-reaction"
+      ],
+      "synopsis": "Hamilton argues Dow's theory is a universal law of free markets, not a New York peculiarity — a properly compiled average of any market's stocks (London, Paris, Berlin, or Kaffir mining shares) would show the same primary, secondary, and daily movements, with gold-mining stocks tending to flourish when other industries are stagnant and fixed-income securities moving inversely to the cost of living.",
+      "signals": [
+        "Apply primary/secondary/daily movement analysis to any free securities market, not just US exchanges",
+        "Compare gold-mining stock averages against fixed-income securities to gauge the purchasing power of gold relative to bonds",
+        "Expect fixed-income security prices to move inversely to the cost of living"
+      ],
+      "psychology": "",
+      "keywords": {
+        "chart": [
+          "London Stock Exchange average",
+          "Paris Bourse",
+          "Berlin Boerse",
+          "Kaffir mining shares",
+          "fixed income securities",
+          "gold vs bonds"
+        ],
+        "news_sentiment": [
+          "cost of living bonds inverse relation",
+          "gold mining industry stagnation",
+          "international stock exchange averages"
+        ]
+      },
+      "content": "Let us be serious, and get back to our text. The law that governs the movement of the stock market, formulated here, would be equally true of the London Stock Exchange, the Paris Bourse or even the Berlin Boerse. But we may go further. The principles underlying that law would be true if those Stock Exchanges and ours were wiped out of existence. They would come into operation again, automatically and inevitably, with the re-establishment of a free market in securities in any great Capital. So far as I know, there has not been a record corresponding to the Dow-Jones averages kept by any of die London financial publications. But the stock market there would have the same quality of forecast which the New York market has if similar data were available.\n\nIt would be possible to compile from the London Stock Exchange list two or more representative groups of stocks and show their primary, their secondary and their daily movements over the period of years covered by Wetenhall's list and the London Stock Exchange official list. An average made up of the prices of the British railroads might well confirm our own. There is in London a longer and more diversified list of industrial stocks to draw upon. The averages of the South African mining stocks in the Kaffir market, properly compiled from the first Transvaal gold rush in 1889, would have an interest all their own. They would show how gold mining tends to flourish when other industries are stagnant or even prostrated. The comparison of that average with the movement of securities held for fixed income would be highly instructive to the economist. It would demonstrate in the most vivid way the relation of the purchasing power of gold to bonds held for investment. It would prove conclusively the axiom that the price of securities held for fixed income is in inverse ratio to the cost of living, as we shall see for ourselves in a later chapter."
+    },
+    {
+      "title": "The Barometer Is Bigger Than the Market",
+      "concept": "Dow Theory",
+      "category": "general",
+      "tags": [
+        "dow-theory",
+        "manipulation",
+        "interpretation",
+        "neutral",
+        "market-structure",
+        "general"
+      ],
+      "synopsis": "Hamilton contends the market as a whole — and the barometer built from Dow's theory — is bigger than any manipulator or group of financiers; Dow was the first to extract the underlying truth from the raw facts of stock market price movement.",
+      "signals": [
+        "No single manipulator or financier group can overpower or permanently distort aggregate market movement",
+        "Distinguish raw price facts from the interpreted truth Dow's theory reveals about underlying business conditions"
+      ],
+      "psychology": "Popular imagination (the 'Wall Street of the movies') mistakes isolated facts and scandals for the whole truth, missing that the aggregated, dispassionate market movement is larger and more meaningful than any individual's actions.",
+      "keywords": {
+        "chart": [
+          "Dow Jones average",
+          "price movement interpretation"
+        ],
+        "news_sentiment": [
+          "Charles Dow theory",
+          "market interpretation vs raw facts",
+          "Wall Street public perception"
+        ]
+      },
+      "content": "It is difficult, and with many observers it has proved impossiblci to regard Wall Street comprehendingly from the inside. Just as it will be shown that the market is bigger than the manipulator, bigger than all the financiers put together, so it is true that the stock market barometer is in a way bigger than the stock market itself. A modern writer, G. K. Chesterton, has said that the fact without the truth is sterile, that the fact without the truth is even false. It was not until Charles H. Dow propounded his theory of the price movement that any real attempt had been made to elicit and set forth the truth contained in the fact of the stock market. Can we make it possible for the man whose business brings him into the midst of that whirling machinery to understand the power which moves it, and even something of the way that power is generated? Apparently the only picture which has hitherto reached the popular retina is the distorted image which we have called the Wall Street of the movies."
+    }
+  ]
+}

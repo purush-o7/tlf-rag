@@ -1,0 +1,186 @@
+{
+  "book": "mackay-1841-extraordinary-popular-delusions",
+  "chapter": "45_relics",
+  "passage": 20,
+  "units": [
+    {
+      "title": "Complacency and Decline After Repeated Success",
+      "concept": "Overconfidence Bias",
+      "category": "behavioral-bias",
+      "tags": [
+        "bearish",
+        "complacency",
+        "overconfidence",
+        "winning-streak",
+        "sentiment",
+        "distribution",
+        "psychology"
+      ],
+      "synopsis": "After a string of victories, Louis's army grew complacent and undisciplined; success weakened rather than strengthened them, leaving them vulnerable when conditions turned.",
+      "signals": [
+        "extended run of wins/gains preceding the event",
+        "visible relaxation of discipline or risk controls after success",
+        "deteriorating underlying condition masked by a strong track record",
+        "belief that 'nothing more remains to be done' after early gains"
+      ],
+      "psychology": "Repeated success breeds a false sense of invincibility, leading participants to abandon discipline and grow complacent, which precedes their downfall — analogous to traders who relax risk discipline after a winning streak.",
+      "keywords": {
+        "chart": [
+          "overbought after extended rally",
+          "momentum exhaustion after winning streak",
+          "complacency top"
+        ],
+        "news_sentiment": [
+          "market complacency",
+          "overconfidence",
+          "euphoria after gains",
+          "excess risk appetite"
+        ]
+      },
+      "content": "But too much confidence proved the bane of his army. They thought, as they had accomplished so much, that nothing more remained to be done, and gave themselves up to ease and luxury. When, by the command of Louis, they marched towards Cairo, they were no longer the same men; success, instead of inspiring, had unnerved them; debauchery had brought on disease, and disease was aggravated by the heat of a climate to which none of them were accustomed."
+    },
+    {
+      "title": "Flushed with Victory: Overextension After an Early Win",
+      "concept": "Overtrading After a Win",
+      "category": "behavioral-bias",
+      "tags": [
+        "bearish",
+        "overextension",
+        "recklessness",
+        "overtrading",
+        "greed",
+        "reversal",
+        "drawdown"
+      ],
+      "synopsis": "Emboldened by an initial win, Count d'Artois recklessly chased the retreating enemy far beyond his position of strength, ignoring his numerical disadvantage, and was cut off and destroyed.",
+      "signals": [
+        "a quick early win prompting aggressive follow-through beyond the original plan",
+        "ignoring size or exposure limits after a success",
+        "chasing a retreating position into unfavorable, unsupported territory",
+        "becoming isolated from support/hedges after overextending"
+      ],
+      "psychology": "An initial success triggers overconfidence and greed, causing disregard for risk limits and a chase for further gains, leaving the participant isolated and overwhelmed once the situation reverses.",
+      "keywords": {
+        "chart": [
+          "blow-off move after breakout",
+          "overextended rally reversal",
+          "failed breakout trap"
+        ],
+        "news_sentiment": [
+          "overtrading after a win",
+          "greed-driven overexposure",
+          "chasing momentum"
+        ]
+      },
+      "content": "Their progress towards Massoura, on the road to Cairo, was checked by the Thanisian canal, on the banks of which the Saracens were drawn up to dispute the passage. Louis gave orders that a bridge should be thrown across: and the operations commenced under cover of two cat-castles, or high movable towers. The Saracens soon destroyed them by throwing quantities of Greek fire, the artillery of that day, upon them, and Louis was forced to think of some other means of effecting his design. A peasant agreed, for a considerable bribe, to point out a ford where the army might wade across, and the Count d'Artois was despatched with fourteen hundred men to attempt it, while Louis remained to face the Saracens with the main body of the army. The Count d'Artois got safely over, and defeated the detachment that had been sent to oppose his landing. Flushed with the victory, the brave count forgot the inferiority of his numbers, and pursued the panic-stricken enemy into Massoura. He was now completely cut off from the aid of his brother Crusaders, which the Moslems perceiving, took courage and returned upon him, with a force swollen by the garrison of Massoura, and by reinforcements from the surrounding districts. The battle now became hand to hand. The Christians fought with the energy of desperate men, but the continually increasing numbers of the foe surrounded them completely, and cut off all hope, either of victory or escape. The Count d'Artois was among the foremost of the slain; and when Louis arrived to the rescue, the brave advanced-guard was nearly cut to pieces. Of the fourteen hundred but three hundred remained. The fury of the battle was now increased threefold. The French king and his troops performed prodigies of valour, and the Saracens, under the command of the Emir Ceccidun, fought as if they were determined to exterminate, in one last decisive effort, the new European swarm that had settled upon their coast."
+    },
+    {
+      "title": "Self-Deception About an Adverse Outcome",
+      "concept": "Denial Bias",
+      "category": "behavioral-bias",
+      "tags": [
+        "neutral",
+        "denial",
+        "cognitive-dissonance",
+        "self-deception",
+        "loss-aversion",
+        "sentiment"
+      ],
+      "synopsis": "Despite having effectively lost strategic ground, the army told itself it was victorious, refusing to admit the enemy had withdrawn rather than retreated — a self-serving denial that masked the true, dire situation from those below its leaders.",
+      "signals": [
+        "declaring 'victory' despite underlying deterioration",
+        "refusal to mark a position or situation to reality",
+        "public narrative of success while leadership privately knows the truth is worse",
+        "rationalizing an adverse event as a favorable one"
+      ],
+      "psychology": "Self-love and ego prevent an honest acknowledgment of loss, so participants reframe a bad outcome as a good one, delaying recognition of true risk — mirroring loss-averse traders who refuse to admit a losing position.",
+      "keywords": {
+        "chart": [
+          "false breakout claimed as breakout",
+          "denial rally after failed test",
+          "distribution disguised as strength"
+        ],
+        "news_sentiment": [
+          "denial of losses",
+          "spin on bad results",
+          "cognitive dissonance in markets"
+        ]
+      },
+      "content": "At the fall of the evening dews the Christians were masters of the field of Massoura, and flattered themselves that they were the victors. Self-love would not suffer them to confess that the Saracens had withdrawn, and not retreated; but their leaders were too wofully convinced that that fatal field had completed the disorganisation of the Christian army, and that all hopes of future conquest were at an end."
+    },
+    {
+      "title": "The Pastoureaux: Crowd Mania Sparked by an Unverified Claim",
+      "concept": "Crowd Mania",
+      "category": "psychology",
+      "tags": [
+        "bullish",
+        "mania",
+        "herd-behavior",
+        "contagion",
+        "fanaticism",
+        "crowd",
+        "unverified-claims"
+      ],
+      "synopsis": "A single fanatic's unverified claim of a divine vision triggered a mass, leaderless movement of tens of thousands of ordinary people who abandoned their livelihoods to follow him, ultimately descending into violence and massacre.",
+      "signals": [
+        "a charismatic figure making an extraordinary, unverifiable claim",
+        "rapid, self-reinforcing recruitment far beyond the original target audience",
+        "participants abandoning normal productive activity to join the movement",
+        "initial tacit encouragement by authorities followed by loss of control",
+        "escalating excess or violence as the crowd swells"
+      ],
+      "psychology": "An unverified claim of authority spreads rapidly through susceptible crowds, who follow with blind conviction; the movement's size and momentum become self-sustaining until it turns destructive, echoing herd-driven speculative manias detached from underlying fundamentals.",
+      "keywords": {
+        "chart": [
+          "parabolic speculative mania",
+          "retail-driven blow-off top",
+          "unsustainable volume spike"
+        ],
+        "news_sentiment": [
+          "crowd mania",
+          "herd behavior",
+          "unverified rumor driving buying",
+          "speculative frenzy",
+          "FOMO contagion"
+        ]
+      },
+      "content": "In France, a very different feeling was the result. The news of the king's capture spread consternation through the country. A fanatic monk of Citeaux suddenly appeared in the villages, preaching to the people, and announcing that the Holy Virgin, accompanied by a whole army of saints and martyrs, had appeared to him, and commanded him to stir up the shepherds and farm-labourers to the defence of the cross. To them only was his discourse addressed; and his eloquence was such, that thousands flocked around him, ready to follow wherever he should lead. The pastures and the corn-fields were deserted, and the shepherds, or _pastoureaux_, as they were termed, became at last so numerous as to amount to upwards of fifty thousand,--Millot says one hundred thousand men. The Queen Blanche, who governed as regent during the absence of the king, encouraged at first the armies of the _pastoureaux_; but they soon gave way to such vile excesses that the peaceably disposed were driven to resistance. Robbery, murder, and violation marked their path; and all good men, assisted by the government, united in putting them down. They were finally dispersed, but not before three thousand of them had been massacred. Many authors say that the slaughter was still greater."
+    },
+    {
+      "title": "Doubling Down: A Second Crusade to Redeem the First",
+      "concept": "Sunk Cost Fallacy",
+      "category": "behavioral-bias",
+      "tags": [
+        "bearish",
+        "sunk-cost",
+        "escalation-of-commitment",
+        "fanaticism",
+        "ignoring-warnings",
+        "risk"
+      ],
+      "synopsis": "Driven by fanaticism and a desire to redeem his earlier military failure, Louis launched a second, larger Crusade against the explicit advice of clear-headed advisors, and the venture ended in his death and failure.",
+      "signals": [
+        "doubling down on a previously failed venture instead of walking away",
+        "motivation driven by a desire to 'win back' prior losses or reputation rather than fresh analysis",
+        "explicit warnings from advisors being overridden",
+        "committing larger resources than the prior failed attempt",
+        "deteriorating conditions ignored until they become catastrophic"
+      ],
+      "psychology": "Past investment of effort and reputation creates pressure to continue rather than cut losses; the desire to retrieve a prior failure overrides rational risk assessment and clear warnings, leading to compounding losses — the sunk cost fallacy that keeps traders in or re-entering a losing strategy.",
+      "keywords": {
+        "chart": [
+          "re-entry into failed trade setup",
+          "adding to a losing position",
+          "repeat breakdown pattern"
+        ],
+        "news_sentiment": [
+          "doubling down after losses",
+          "ignoring analyst warnings",
+          "escalation of commitment",
+          "chasing losses"
+        ]
+      },
+      "content": "The ten years' truce concluded in 1264, and St. Louis was urged by two powerful motives to undertake a second expedition for the relief of Palestine. These were, fanaticism on the one hand, and a desire of retrieving his military fame on the other, which had suffered more than his parasites liked to remind him of. The pope, of course, encouraged his design, and once more the chivalry of Europe began to bestir themselves. In 1268, Edward, the heir of the English monarchy, announced his determination to join the Crusade; and the pope (Clement IV.) wrote to the prelates and clergy to aid the cause by their persuasions and their revenues. In England, they agreed to contribute a tenth of their possessions; and by a parliamentary order, a twentieth was taken from the corn and movables of all the laity at Michaelmas. In spite of the remonstrances of the few clear-headed statesmen who surrounded him, urging the ruin that might in consequence fall upon his then prosperous kingdom, Louis made every preparation for his departure. The warlike nobility were nothing loath; and in the spring of 1270, the king set sail with an army of sixty thousand men. He was driven by stress of weather into Sardinia, and while there, a change in his plans took place. Instead of proceeding to Acre, as he originally intended, he shaped his course for Tunis, on the African coast. The king of Tunis had some time previously expressed himself favourably disposed towards the Christians and their religion, and Louis, it appears, had hopes of converting him, and securing his aid against the sultan of Egypt. \"What honour would be mine,\" he used to say, \"if I could become godfather to this Mussulman king!\" Filled with this idea he landed in Africa, near the site of the city of Carthage, but found that he had reckoned without his host. The king of Tunis had no thoughts of renouncing his religion, nor intention of aiding the Crusaders in any way. On the contrary, he opposed their landing with all the forces that could be collected on so sudden an emergency. The French, however, made good their first position, and defeated the Moslems with considerable loss. They also gained some advantage over the reinforcements that were sent to oppose them; but an infectious flux appeared in the army, and put a stop to all future victories. The soldiers died at the rate of a hundred in a day. The enemy, at the same time, made as great havoc as the plague. St. Louis himself was one of the first attacked by the disease. His constitution had been weakened by fatigues, and even before he left France he was unable to bear the full weight of his armour. It was soon evident to his sorrowing soldiers that their beloved monarch could not long survive. He lingered for some days, and died in Carthage in the fifty-sixth year of his age, deeply regretted by his army and his subjects, and leaving behind him one of the most singular reputations in history."
+    }
+  ]
+}

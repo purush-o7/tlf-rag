@@ -1,0 +1,171 @@
+{
+  "book": "wyckoff-1910-studies-in-tape-reading",
+  "chapter": "03_at-the-offered",
+  "passage": 0,
+  "units": [
+    {
+      "title": "Precision Execution and Holding Your Own Stop Orders",
+      "concept": "Order Execution Discipline",
+      "category": "risk",
+      "tags": [
+        "execution",
+        "stop-orders",
+        "broker",
+        "discipline",
+        "neutral",
+        "tape-reading"
+      ],
+      "synopsis": "Wyckoff demands instant, no-discretion execution at the exact bid or offered price and holds his own stop orders so he can act the instant his indications trigger, rather than leaving timing to a broker.",
+      "signals": [
+        "orders marked 'sell at the bid price and report instantly' with no broker discretion to 'try to do better'",
+        "trader personally holds stop orders and phones the order to buy or sell 'at the market' the instant the stop price is reached",
+        "own broker handles the order directly rather than a specialist or other floor broker"
+      ],
+      "psychology": "Tape-reading signals are fleeting; a few moments' delay or a broker's discretion to seek a better price can turn a correctly timed signal into a lost opportunity or a loss.",
+      "keywords": {
+        "chart": [
+          "order execution",
+          "stop order",
+          "bid ask spread",
+          "slippage"
+        ],
+        "news_sentiment": [
+          "trade execution speed",
+          "broker discretion"
+        ]
+      },
+      "content": "The selling slips read, \"Sell at the bid\nprice and report instantly/' Such orders\nleave nothing to the discretion of the\nbroker. He cannot \"try to do better\"\nthan the momentary bid or offered price.\nLike Paddy at the wake, his business is\nto \"hit the first man who opens his\nmouth.\"\n\nOrdinarily it is expected and is really The Broker's\nan advantage to the general run of specu- Discretion\nlators to have the broker use some dis-\ncretion; that is, try to do better, provid-\ning there is no chance of losing his mar-\nket. But I do not wish my broker to act\nthus for me. My indications usually\nshow me the exact moment when a stock\nshould be bought or sold and a few\nmoments' delay often means a good\nmany dollars lost.\n\nWith the execution of orders reduced\nto a matter of seconds, I can also hold\nstop orders in my own hands and when\nthe stop price is reached, 'phone the order\nto buy or sell at the market. Results\nare very satisfactory as my own broker\nhandles the orders and not the specialist\nor some other floor broker."
+    },
+    {
+      "title": "Position Sizing to Protect Mental Equilibrium",
+      "concept": "Position Sizing for Psychological Control",
+      "category": "psychology",
+      "tags": [
+        "position-sizing",
+        "psychology",
+        "self-control",
+        "risk",
+        "losing-streak",
+        "mental-state"
+      ],
+      "synopsis": "The tape reader should scale trade size down when a losing streak threatens judgment, and should stop trading altogether when physical or mental condition impairs quick, accurate decision-making.",
+      "signals": [
+        "a series of losses is upsetting the trader's judgment",
+        "reducing shares to one-half, one-quarter, or as low as ten shares to remove the dollar factor",
+        "loss of sleep or poor physical condition impairing the ability to carry quotations in mind or plan and execute moves quickly"
+      ],
+      "psychology": "Emotional and physical strain degrades judgment; cutting position size removes dollar-stakes as a distraction and allows honest self-examination instead of continuing to trade while compromised.",
+      "keywords": {
+        "chart": [],
+        "news_sentiment": [
+          "trader burnout",
+          "risk management position sizing",
+          "trading discipline"
+        ]
+      },
+      "content": "To return to the question of mental\nequilibrium, the Tape Reader should be\ncareful to trade only in such amounts as\nwill not interfere with his judgment. If\nhe finds that a series of losses upsets him\nit is an easy matter to reduce the num-\nber of shares one-half or a quarter of the\nregular amount, or even to ten shares so\nthat the dollars involved are no longer\na factor. This gives him a chance for a\nlittle self-examination.\n\nIf a person is in poor physical condi-\ntion or his mental alertness below par\nfor any reason, he may be unable to\nstand the excitement attending the work.\nLoss of sleep, for example, may render\none unfit to carry all the quotations in\nhis head, or to plan and execute his\nmoves quickly and accurately. When\nanything of this kind occurs which pre-\nvents the free play of all the faculties\nit is best to bring the day's work to a\nclose."
+    },
+    {
+      "title": "The Nimble Eighth — Compounding Small, Consistent Net Profits",
+      "concept": "Nimble Eighth (Compounding Small Profits)",
+      "category": "risk",
+      "tags": [
+        "compounding",
+        "position-sizing",
+        "net-profit",
+        "scalping",
+        "capital-growth",
+        "bullish",
+        "bearish"
+      ],
+      "synopsis": "Wyckoff argues the goal is net profit, not gross points captured, and shows via a 250-day table how averaging a small fractional profit per trade while scaling up the trading unit as capital grows can turn $1,000 into over $10,000 net.",
+      "signals": [
+        "average profit target as small as 1/8 point per trade, net of what is lost",
+        "increase trading unit by 100 shares every time $1,000 of capital is accumulated",
+        "judge results by how much is made net over many trades, not by isolated big-point moves"
+      ],
+      "psychology": "Traders are tempted to chase large point moves by holding for days, but the 'kitty' (costs and losses) erodes those gains; one trader who could never overcome the 'kitty' by scalping gradually cut his per-trade loss from $20 to $12 to $8 before turning consistently profitable, illustrating that disciplined small edges compound better than swinging for big wins.",
+      "keywords": {
+        "chart": [
+          "position sizing",
+          "compounding returns",
+          "equity curve"
+        ],
+        "news_sentiment": [
+          "consistent trading profits",
+          "scalping strategy"
+        ]
+      },
+      "content": "profits Some of my readers think it futile to\n\naim for a fractional average profit per\ntrade when there are many full points per\nday to be made by holding on through\ndays and weeks and getting full benefit of\nthe big moves. Admitting that it is\npossible to make many more points at\ntimes there is a risk of losses correspond-\ning to the profits and the question is not\nB how much we can make, but how much\nwe can make net.\n\nTape Reading reduces profit-making\nto a manufacturing basis.\n\nTo show how the nimble eighths pile\nup when their cumulative power is fully\nemployed, I have prepared a table repre-\nsenting the results of 250 trading days,\nstarting with a capital of $1,000. It is\nassumed that the Tape Reader has reach-\ned that stage of expertness where he can\naverage one trade a day and a profit of\n$12.50 per trade, and that as fast as\n\n$1,000 is accumulated he adds ioo shares\nto his trading unit.\n\nI can hear the expressions of those\nwho look over these figures: \"Oh!\nThat looks all very well on paper, but\nwait till it comes to doing it in the mar-\nket.\"\n\nThese results depend solely upon the\nTape Reader's ability to make % more\nthan he loses per day. There is no limit\nto the number of shares he can trade in,\nprovided he has the margin. If he is at\nall proficient his margin will not be\ndepleted more than a few points before\nhe makes up his losses and more. He\nis not pyramiding in the ordinary sense\nof the word; he is simply doing an in-\ncreasing volume of shares as his capital\nexpands. All progressive business men\nincrease commitments as fast as war-\nranted by their capital and opportunities.\n\nThe Nimble\nEighth\n\nW^Kat a profit of 1-8 per day would amount to in\n250 days if profits were used as additional margin.\n\ndays\n\n100 shares\n\n$12.50\n\na day\n\n$1,000.00 in\n\n80\n\n200\n\n25.00\n\n<<\n\n1,000.00 \"\n\n40\n\n300\n\n37.50\n\n•i\n\n1,012.50 \"\n\n27\n\n400\n\n50.00\n\nii\n\n1,000.00 \"\n\n20\n\n500\n\n62.50\n\n<<\n\n1,000.00 \"\n\n16\n\n600\n\n75.00\n\n«<\n\n1,050.00 \"\n\n14\n\n700\n\n87.50\n\nn\n\n1,050.00 \"\n\n12\n\n800\n\n100.00\n\n<<\n\n1,000.00 \"\n\n10\n\n900\n\n112.50\n\n<<\n\n1,012.50 \"\n\n9\n\n1000 <\n\n125.00\n\n(I\n\n1,000.00 \"\n\n8\n\n1100\n\n137.50\n\n«<\n\n962.50 \" •\n\n7\n\n1200\n\n150.00\n\n<<\n\n1,050.00 \"\n\n7\n\n$12,137.50 »■\n\n250\n\nLess\n\ntax\n\n. . , .1,942.00\n\nNet profit $10,195.50\n\nAssuming that there are about three\nhundred Stock Exchange sessions in the\nyear, the two hundred and fifty days\nfigured represent five-sixths of a year\nor ten months. From that time on,\nhaving struck his gait, the Tape Reader\ncan, without increasing his unit to over\n1 200 shares, make $900 a week or $46,-\n800 a year.\n\nOne trader who for years has been\ntoe*\"Kitty\"to trying to scalp the market and who could\n\nnever quite overcome the \"kitty,\" reports\nthat his first attempts at applying these\nrules resulted in a loss of about $20 per\ntrade. This he gradually reduced to\n$12, then to $8, finally succeeding in\nthrowing the balance over to the credit\nside and is now able to make a daily\nprofit of from $12 to $30 per 100 shares.\nThis is doing very well indeed. I have\nno doubt that his profits will continue to\nincrease."
+    },
+    {
+      "title": "Stop Placement, Letting Profits Run, and the 'Get Out' Signal",
+      "concept": "Trailing Stop and Cutting Losses Short",
+      "category": "risk",
+      "tags": [
+        "stop-loss",
+        "trailing-stop",
+        "risk-reward",
+        "bullish",
+        "bearish",
+        "breakeven",
+        "tape-reading"
+      ],
+      "synopsis": "Wyckoff enters trades with a stop only 1/8 to 1/2 point away, pushes the stop to breakeven as soon as the trade moves favorably, and exits purely on tape 'danger signals' rather than a fixed profit target — illustrated by three same-day trades that moved almost instantly in his favor.",
+      "signals": [
+        "enter at a point allowing protection with a stop 1/8 to 1/2 point away, limiting risk to that fraction plus commission and tax",
+        "push the stop up to a no-loss point as soon as the trade moves favorably",
+        "exit the instant a tape 'danger signal' or 'get out' indication appears, regardless of current profit or loss on the day"
+      ],
+      "psychology": "Mastery of self — clear-headedness, quickness of thought, accuracy of judgment, promptness, foresight, intuition, courage and initiative — produces a winning average; fixating on the size of any single profit or loss undermines that discipline.",
+      "keywords": {
+        "chart": [
+          "trailing stop",
+          "breakeven stop",
+          "risk reward ratio",
+          "tape reading signals"
+        ],
+        "news_sentiment": [
+          "stop loss discipline",
+          "risk management trading"
+        ]
+      },
+      "content": "Some people seem to hold the opinion\nthat as the profits desired are only }i\naverage per trade one should limit him-\nself in taking profits. Perhaps I\nhave not made myself clear in this\nrespect.\n\nI buy and sell when I get my indica-\ntions. In going into a trade I do not\nknow whether it will show a profit or a\nloss, or how much. I try to trade at a\npoint where I can secure protection with\na stop from %toY2 point away, so that\nmy risk is limited to this fraction plus\ncommission and tax. If the trade goes\n\nin my favor I push the stop up as soon\nas possible, to a point where there can be\nno loss.\n\nI do not let profits run blindly but\nonly so long as there appears no indica-\ntion on which to close. No matter where\nmy stop order stands, I am always on\nthe watch for danger signals. Some-\ntimes I get them way in advance of the Taking Profits\ntime a trade should be closed; in other\ninstances my \"get out\" will flash onto\nthe tape as suddenly and as clearly de-\nfined as a streak of lightning against a\nblack sky.\n\nWhen the tape says \"get out\" I never\nstop to reckon how much profit or loss\nI have or whether I am ahead or behind\non the day. I strive for an increasing\naverage profit but I do not keep my eye\nso much on the fractions or points made\nor lost, so much as on myself.\n\nI endeavor to perfect myself in clear-\nheadedness, quickness of thought, ac-\ncuracy of judgment, promptness in plan-\nning and executing my plays, foresight,\nintuition, courage and initiative. Master-\nful control of myself in these respects\nwill produce a winning average — it is\nmerely a question of practice.\n\nTo show how accurately the method\nworks out in practice, I will describe one\nrecent day's trading in which there were\nthree transactions, involving six orders\n(three buying and three selling). The\nmarket did not go one-eighth against me\nin jive orders out of the six. In the\n\nsixth, the stock went ^ above the selling\nprice at which my order was given. I\nhave never seen nor heard of this feat\nbeing accomplished before by anyone in\nWall Street. Details follow:\n\nI had no open trades. Kansas City\nSouthern, which had been intensely dull,\ncame on the tape 2600 at 46 J4. I gave\na buying order and before it could reach\nthe \"post\" the Tape said 46% and 47.\nThe stock rose steadily and after sell-\ning at 48% and coming back to 48J/2 I\ngave the selling order. It has not touch-\ned 485^ again up to now.\n\nTr\"«sful The next trade was m Reading. I\n\nsaw that it was being held in check in\nspite of its great strength. The stock\nhad opened at 158. After a certain bulge\nI saw the reaction coming. When it ar-\nrived, and the stock was selling at 157^4,\nI gave the buying order, got mine at\n157% and it has not been there since. It\nimmediately rose to 158^. I noted sell-\ning indications and gave the order while\nthe stock was at that price on the tape.\nIt did not react sufficiently to warrant\nmy picking it up again and later went to\n159H> which was ^ above my selling\nindication.\n\nSouthern Pacific suddenly loomed up\nas a winner and I bought it at 135. It\npromptly went to 135^2. The rest of the\nmarket began to look temporarily over-\nbulled, so I gave my order to sell when\nthe stock was 135^, which proved to be\nthe highest for the day, making the fifth\n\ntime out of six orders when my stock\nmoved almost instantly in my favor.\n\nThis illustration is not prompted by\negotism. It is given as an example of\nthe high percentage of accuracy possible\nunder this method of trading. I do not\npretend to be able to accomplish these re-\nsults except occasionally, but I am con-\nstantly striving toward being able to do\nso in a large percentage of my trades.\n\nIf one makes 2% points one day and\nloses 2 points in the next two days, he\nis y% ahead for the three days, or an\naverage of % per day. He may have\nlosing and winning streaks, get discourag-\ned and lose his nerve at times, but if he\nis made of the right stuff he will in time\novercome all obstacles and land at the de-\nsired goal."
+    },
+    {
+      "title": "Closing Trades at the Culmination of the Immediate Trend",
+      "concept": "Immediate Trend Culmination / Exit Timing",
+      "category": "trend-framework",
+      "tags": [
+        "exit-timing",
+        "immediate-trend",
+        "reversal",
+        "bullish",
+        "distribution",
+        "culmination",
+        "tape-reading"
+      ],
+      "synopsis": "Knowing when to close a trade is as important as entering correctly; Wyckoff describes losing most of his profit by failing to sell New York Central at the spectacular, 'noisy' 139 bid that marked the culmination of that day's immediate upward move, before the stock reacted and the broader market sold off.",
+      "signals": [
+        "a spectacular, noisily bid price (e.g., a large bid for thousands of shares) that looks like bait for outside buyers",
+        "selling pressure ceasing in the market's leading/pounding stocks, signaling a buy opportunity in a laggard",
+        "after a culmination high, wait out the normal reaction and only re-enter (long or short) if indications are still aligned with the prior trend"
+      ],
+      "psychology": "A trader can correctly read the direction of a move yet still surrender most of the available profit by failing to recognize the exhaustion point of the immediate trend; a spectacular bid designed to draw in outside buyers is itself a warning sign of a local top rather than confirmation to keep holding.",
+      "keywords": {
+        "chart": [
+          "exhaustion move",
+          "climax bid",
+          "reaction",
+          "trend culmination",
+          "reversal signal"
+        ],
+        "news_sentiment": [
+          "market top signals",
+          "exhaustion rally"
+        ]
+      },
+      "content": "T\n\nHE student of Tape Reading,\nespecially he who puts his\nknowledge into actual prac-\ntice, is constantly evolving\nnew ideas and making discoveries\nwhich modify or nullify his former\nmethods. From each new elevation\nhe enjoys a broader view; what were\nobstacles disappear; his problems\ngradually simplify.\n\nWe have previously denned Tape\nReading as the art of determining the\nimmediate trend of prices. If one can\ndo this successfully in the majority of\nhis trades, his profits should roll up.\nBut scenting the trend and getting in\nright is only one-half of the business.\nriif<finScyin Knowing when to close a trade is just\n\nas important, if not the most impor-\ntant part of a complete transaction.\n\nAt a certain point in my trading, I\nbecame aware that a large percentage\nof my losing trades resulted from fail-\nure to close at the culmination of what\nI have termed the immediate trend. An\nexample will make this clear: New\n\nYork Central was on a certain day the\nstrongest stock in a bull market which ,\n\nshowed a tendency to react. The pres-\nsure was on Reading and Steel. My in-\ndications were all bullish, so I couldn't\nconsistently sell either of the latter\nshort. I was looking for an opportu-\nnity to buy. The market began to\nslide off, Reading and Steel being the\nprincipal clubs with which the pound-\ning was done. I watched them closely\nand the moment I saw that the selling\nof these two stocks had ceased, gave\nmy order to buy New York Central,\ngetting it at 137^. It never touched\nthere again, and in ten minutes was\n139 bid for 5,000 shares. Here I should\nhave sold, as my buying indication was\nfor that particular advance. Especial-\nly should I have sold when I saw the An Errof\nrise culminate in a spectacular bid\nwhich looked like bait for outside buy-\ners. Of course the stock might have\ngone higher. The main trend for the\nday was upward. But for the time\nbeing 139 was the high point. I knew\nthe stock was due to react from this\nfigure, and it did, but at the bottom\nof the normal reaction selling broke\nout in fresh quarters and the whole\nmarket came down heavily. The result\nwas that my profit was only a fraction\nof what it ought to have been.\n\nThis is the way the trade might\nhave been made : I should have sold\nwhen 139 was noisily bid, and when\n\nthe reaction had run its course, picked\nit up again, provided indications were\nstill bullish. If they were not I would\nhave been in the position of looking\nto get short instead of waiting for a\nchance to get out of my long."
+    }
+  ]
+}

@@ -1,0 +1,151 @@
+{
+  "book": "mackay-1841-extraordinary-popular-delusions",
+  "chapter": "32_sendivogius",
+  "passage": 0,
+  "units": [
+    {
+      "title": "Unverified Claims and Public 'Proof' of a Miraculous Method",
+      "concept": "Unverified Claim / Staged Proof of Performance",
+      "category": "psychology",
+      "tags": [
+        "credulity",
+        "greed",
+        "proof",
+        "deception",
+        "reputation",
+        "historical",
+        "general"
+      ],
+      "synopsis": "Sendivogius acquired a supposed transmutation powder and staged a convincing public demonstration before the Emperor, which was then memorialized and treated as durable proof of a repeatable wealth-generating method.",
+      "signals": [
+        "A dramatic, witnessed demonstration of an extraordinary claim in front of a high-status audience",
+        "Physical or documentary 'proof' (a commemorative tablet, an inscription) created after the fact to cement belief",
+        "Third-party corroboration cited decades later as if it settles the question of authenticity",
+        "The claim conveniently follows the death of the original source (Seton), removing anyone who could contradict it"
+      ],
+      "psychology": "Onlookers and authorities anchor on a single successful-seeming demonstration and institutionalize it as fact, rather than seeking repeatable, independent verification — the same credulity that lets a single convincing 'track record' or staged result stand in for real due diligence.",
+      "keywords": {
+        "chart": [
+          "breakout confirmation on single event",
+          "unverified spike",
+          "one-off anomalous move"
+        ],
+        "news_sentiment": [
+          "unverified claim",
+          "too good to be true",
+          "guaranteed returns claim",
+          "staged demonstration",
+          "credulous crowd"
+        ]
+      },
+      "content": "On the death of Seton, Sendivogius married his widow, hoping to learn from her some of the secrets of her deceased lord in the art of transmutation. The ounce of black powder stood him, however, in better service; for the alchymists say, that by its means he converted great quantities of quicksilver into the purest gold. It is also said that he performed this experiment successfully before the Emperor Rudolph II., at Prague; and that the emperor, to commemorate the circumstance, caused a marble tablet to be affixed to the wall of the room in which it was performed, bearing this inscription, \"Faciat hoc quispiam alius, quod fecit Sendivogius Polonus.\" M. Desnoyers, secretary to the Princess Mary of Gonzaga, Queen of Poland, writing from Warsaw in 1651, says that he saw this tablet, which existed at that time, and was often visited by the curious."
+    },
+    {
+      "title": "Guarding a Valuable Secret: Concealment and Misdirection",
+      "concept": "Asset Concealment and Evasive Precaution",
+      "category": "risk",
+      "tags": [
+        "secrecy",
+        "concealment",
+        "disguise",
+        "risk-management",
+        "protection",
+        "high-value-asset"
+      ],
+      "synopsis": "Once known to possess something believed enormously valuable, Sendivogius adopted elaborate, ongoing precautions — hidden compartments, decoys, and disguises — to keep it from being seized by opportunists.",
+      "signals": [
+        "An asset (or its holder) known publicly to be extremely valuable becomes a target the moment its existence is disclosed",
+        "Physical/positional concealment of the valuable item away from its obvious owner (hidden in a chariot step, worn by a steward)",
+        "Identity misdirection (swapping places with a servant) used specifically when danger is anticipated",
+        "Refusal of favorable-seeming offers (a court position) in order to retain independence and control over the secret"
+      ],
+      "psychology": "Possessing a rare, publicly-known edge creates constant predation risk; rational holders respond not by flaunting it further but by layering concealment, decoys, and unpredictability into their routine.",
+      "keywords": {
+        "chart": [
+          "low visibility positioning",
+          "hidden accumulation",
+          "off-exchange holding"
+        ],
+        "news_sentiment": [
+          "insider target",
+          "asset protection",
+          "secrecy around proprietary method",
+          "high-value target precautions"
+        ]
+      },
+      "content": "The after-life of Sendivogius is related in a Latin memoir of him by one Brodowski, his steward; and is inserted by Pierre Borel in his _Treasure of Gaulish Antiquities_. The Emperor Rudolph, according to this authority, was so well pleased with his success, that he made him one of his councillors of state, and invited him to fill a station in the royal household and inhabit the palace. But Sendivogius loved his liberty, and refused to become a courtier. He preferred to reside on his own patrimonial estate of Gravarna, where, for many years, he exercised a princely hospitality. His philosophic powder, which, his steward says, was red, and not black, he kept in a little box of gold; and with one grain of it he could make five hundred ducats, or a thousand rix-dollars. He generally made his projection upon quicksilver. When he travelled, he gave this box to his steward, who hung it round his neck by a gold chain next his skin. But the greatest part of the powder he used to hide in a secret place cut into the step of his chariot. He thought that, if attacked at any time by robbers, they would not search such a place as that. When he anticipated any danger, he would dress himself in his valet's clothes, and, mounting the coach-box, put the valet inside. He was induced to take these precautions, because it was no secret that he possessed the philosopher's stone; and many unprincipled adventurers were on the watch for an opportunity to plunder him."
+    },
+    {
+      "title": "Betrayed Confidence and Violent Pursuit of the Secret",
+      "concept": "Greed-Driven Pursuit of a Rumored Secret",
+      "category": "behavioral-bias",
+      "tags": [
+        "greed",
+        "betrayal",
+        "fomo",
+        "theft",
+        "insider-information",
+        "manipulation",
+        "bearish-for-victim"
+      ],
+      "synopsis": "A prince who extracted a private demonstration under a promise of secrecy immediately betrayed that trust, dispatching an armed agent to rob Sendivogius of the powder and materials rather than pay or wait for legitimate access to the method.",
+      "signals": [
+        "A privileged party extracts a private, one-off demonstration under a pledge of confidentiality",
+        "That pledge is broken the moment the demonstrator leaves, in favor of an aggressive shortcut to the secret",
+        "Armed/coercive force (a dozen mounted men, stripping and binding the victim) substitutes for legitimate acquisition",
+        "The pursuit targets not just information but any transportable proof or valuables associated with it (powder, manuscript, medal, jeweled cap)"
+      ],
+      "psychology": "The desire to possess a guaranteed money-making secret overrides both promises and legal norms; once someone believes a shortcut to certain wealth exists and is within reach, greed escalates quickly from persuasion to coercion.",
+      "keywords": {
+        "chart": [
+          "forced liquidation",
+          "raid on holdings",
+          "sudden capitulation"
+        ],
+        "news_sentiment": [
+          "betrayal of trust",
+          "theft of trade secret",
+          "fomo-driven aggression",
+          "hostile takeover of information",
+          "broken confidentiality agreement"
+        ]
+      },
+      "content": "A German prince, whose name Brodowski has not thought fit to chronicle, served him a scurvy trick, which ever afterwards put him on his guard. This prince went on his knees to Sendivogius, and entreated him in the most pressing terms to satisfy his curiosity, by converting some quicksilver into gold before him. Sendivogius, wearied by his importunity, consented, upon a promise of inviolable secrecy. After his departure, the prince called a German alchymist, named Muhlenfels, who resided in his house, and told him all that had been done. Muhlenfels entreated that he might have a dozen mounted horsemen at his command, that he might instantly ride after the philosopher, and either rob him of all his powder, or force from him the secret of making it. The prince desired nothing better; Muhlenfels, being provided with twelve men well mounted and armed, pursued Sendivogius in hot haste. He came up with him at a lonely inn by the road-side, just as he was sitting down to dinner. He at first endeavoured to persuade him to divulge the secret; but finding this of no avail, he caused his accomplices to strip the unfortunate Sendivogius and tie him naked to one of the pillars of the house. He then took from him his golden box, containing a small quantity of the powder; a manuscript book on the philosopher's stone; a golden medal, with its chain, presented to him by the Emperor Rudolph; and a rich cap, ornamented with diamonds, of the value of one hundred thousand rix-dollars. With this booty he decamped, leaving Sendivogius still naked and firmly bound to the pillar. His servants had been treated in a similar manner; but the people of the inn released them all as soon as the robbers were out of sight.\n\nSendivogius proceeded to Prague, and made his complaint to the emperor. An express was instantly sent off to the prince, with orders that he should deliver up Muhlenfels and all his plunder. The prince, fearful of the emperor's wrath, caused three large gallows to be erected in his court-yard; on the highest of which he hanged Muhlenfels, with another thief on each side of him. He thus propitiated the emperor, and got rid of an ugly witness against himself. He sent back, at the same time, the bejewelled hat, the medal and chain, and the treatise upon the philosopher's stone, which had been stolen from Sendivogius. As regarded the powder, he said he had not seen it, and knew nothing about it."
+    },
+    {
+      "title": "Post-Exposure Disinformation: Feigning Poverty and Accepting a Bad Reputation to Protect an Edge",
+      "concept": "Disinformation to Preserve an Informational Edge",
+      "category": "psychology",
+      "tags": [
+        "deception",
+        "misdirection",
+        "reputation-management",
+        "secrecy",
+        "self-preservation"
+      ],
+      "synopsis": "After nearly losing everything to theft, Sendivogius stopped demonstrating his method to strangers and actively spread false signals about his own poverty, illness, and even counterfeited money — choosing to be seen as a fraud rather than reveal or lose his real advantage.",
+      "signals": [
+        "Ceasing public demonstrations of a valuable capability after an exposure/theft incident",
+        "Deliberately signaling weakness or hardship (feigned illness, feigned poverty) to lower others' interest in targeting you",
+        "Willingly accepting a damaged reputation (being thought a cheat) as an acceptable cost of protecting the real edge",
+        "Substituting a decoy or false version of the 'product' (counterfeit coin) rather than the genuine method"
+      ],
+      "psychology": "Once burned by others' greed, a holder of a valuable edge may rationally choose to actively mislead observers about their capability or status, preferring reputational damage or disbelief to renewed predation.",
+      "keywords": {
+        "chart": [
+          "fake weakness before accumulation",
+          "decoy price action",
+          "false distribution signal"
+        ],
+        "news_sentiment": [
+          "misdirection",
+          "feigned distress",
+          "reputation sacrificed for secrecy",
+          "counterfeit",
+          "false signal to deter pursuers"
+        ]
+      },
+      "content": "This adventure made Sendivogius more prudent; he would no longer perform the process of transmutation before any strangers, however highly recommended. He pretended also to be very poor; and sometimes lay in bed for weeks together, that people might believe he was suffering from some dangerous malady, and could not therefore, by any possibility, be the owner of the philosopher's stone. He would occasionally coin false money, and pass it off as gold; preferring to be esteemed a cheat rather than a successful alchymist.\n\nMany other extraordinary tales are told of this personage by his steward Brodowski, but they are not worth repeating. He died in 1636, aged upwards of eighty, and was buried in his own chapel at Gravarna. Several works upon alchymy have been published under his name."
+    }
+  ]
+}

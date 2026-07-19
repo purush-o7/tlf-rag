@@ -1,0 +1,114 @@
+{
+  "book": "hamilton-1922-stock-market-barometer",
+  "chapter": "10_chapter-xi",
+  "passage": 1,
+  "units": [
+    {
+      "title": "The Unpunctured Cycle — No Mechanical Symmetry in Bull and Bear Markets",
+      "concept": "Unpunctured Cycle",
+      "category": "trend-framework",
+      "tags": [
+        "bull-market",
+        "bear-market",
+        "cycle",
+        "asymmetry",
+        "duration",
+        "neutral",
+        "major-swing"
+      ],
+      "synopsis": "Hamilton argues that stock market action and reaction are not equal — bull and bear markets differ unpredictably in both the extent of price movement and the time consumed, so any attempt to force the averages into a mathematically regular, recurring 'cycle' is an empty theory that will eventually fail its believers.",
+      "signals": [
+        "Comparing the point-extent of successive bull and bear swings and finding no matching or offsetting pattern",
+        "Comparing the duration of bull markets versus bear markets — bull markets tend to run materially longer",
+        "Divergence between industrials and railroads in the size of a simultaneous swing",
+        "Absence of a fixed periodicity despite a 'rough' apparent regularity in swings"
+      ],
+      "psychology": "The desire for order leads observers to impose a false, physics-like regularity (equal action/reaction, fixed cycles) onto human affairs, which are inherently unstable and elusive — a comforting illusion rather than a demonstrated law.",
+      "keywords": {
+        "chart": [
+          "bull market duration",
+          "bear market decline points",
+          "major swing extent",
+          "industrials vs railroads divergence",
+          "cycle theory price averages"
+        ],
+        "news_sentiment": [
+          "market cycle theory debunked",
+          "bull bear market symmetry",
+          "stock market periodicity"
+        ]
+      },
+      "content": "THE UNPUNCTURED CYCLE 123\nDoes the Physical Law Apply?\n\nSuch a system as that of Harvard University is not\ncommitted to the proposition that in human affairs\naction and reaction are equal. That is a fine-sounding\nphrase, but it should require incalculably more evi-\ndence than has yet been adduced to persuade us to\nadapt a law of physics to something so unstable and\nelusive as human nature itself. Among the many\nthings which our stock market averages prove, one\nstands out clearly. It is that so far as the price move-\nment is concerned action and reaction are not equal.\nWe do not have an instance of a bull market offset in\nthe extent of its advance by an exactly corresponding\ndecline in a bear market. And if this is. true, as it\ndemonstrably is, about the extent of the price move-\nment in any given major swing, it is still more true\nabout the time consumed. We have seen that bull\nmarkets are, as a rule, of materially longer duration\nthan bear markets. There is no automatically balan-\ncing equation there. I do not believe there is such an\nequation in human affairs anywhere. Certainly there\nis none recorded in history. I am compelled to rely\nupon others for tabular figure compilations of all\nkinds, and do not profess to have used my modest\nrazor for the cutting of any of these tables of stone.\nBut in all the study of figures prepared for use in my\nprofession, I have been unable to find a balance of\naction and reaction.\n\n124 THE STOCK MARKET BAROMETER\n\nExtent and Duration Incalculable\n\nCertainly the stock market barometer shows noth-\ning of the kind. There ^is no approximation to the\nregularity of the pendulum, either in the arc of the\nswing or its velocity. We see a bear market declining\nforty points, a bull market advancing fifty points over\nmore than twice the period, a bear market declining\nnearly sixty points, a bull market recovering forty-\nfive points, a bear market declining less than thirty\npoints, a major swing upward of not much more than\ntwenty points, a bull market advancing nearly sixty\npoints in the industrials with a simultaneous advance\nof less than thirty in the railroads, and a different\nperiod for each successive swing. This, in approxi-\nmate figures, is the record for a quarter of a century.\nThere is, obviously, a rough periodicity about such\nmovements. But if we begin to twist them into some\nmathematically calculable, regularly recurring \"cycle,\"\nthe next main movement, up or down, will leave us all\nadrift, with nothing to hold on to but an empty theory\nand an empty purse."
+    },
+    {
+      "title": "False Mystique of Experts, Tipsters, and Insiders",
+      "concept": "Insider and Tipster Unreliability",
+      "category": "behavioral-bias",
+      "tags": [
+        "insiders",
+        "tipsters",
+        "overconfidence",
+        "authority-bias",
+        "neutral",
+        "individual-stocks",
+        "wall-street"
+      ],
+      "synopsis": "Teachers and trade practitioners (like tipster agencies and corporate insiders) have an incentive to exaggerate the mystery of their craft to preserve authority and business, but insiders are too narrowly focused on their own company to judge the broader market, and tipsters tell speculators what they want to hear rather than what they need to know.",
+      "signals": [
+        "A stock-tipping service or advisor that is 'never bearish' regardless of market conditions",
+        "Claims that unnamed 'insiders are always buying' a particular stock",
+        "Reliance on corporate executives' opinions about their own stock as a proxy for market timing",
+        "Excessive emphasis on the 'difficulty' or secrecy of a method as a sign of its value"
+      ],
+      "psychology": "Authority figures (teachers, tipsters, insiders) unconsciously exaggerate the difficulty and mystery of their trade to protect their position and eliminate competition; insiders are naturally bullish on their own company but too narrowly specialized to judge the overall market, and sufficient inside information can actually mislead and ruin a speculator.",
+      "keywords": {
+        "chart": [
+          "individual stock speculation",
+          "insider buying claims"
+        ],
+        "news_sentiment": [
+          "insider buying news",
+          "stock tip services",
+          "insider trading sentiment",
+          "corporate executive stock comments"
+        ]
+      },
+      "content": "Sham Mysteries\n\nI do not want to dogmatize about this, although I\nam trying to make what is essentially a scientifically\ntreated subject popularly interesting, if, indeed, ser-\nmons are ever popular. One trouble of all teaching,\nand a moral danger to every teacher, is that the\nauthority necessarily accorded to the instructor leads\nhim to make something of a mystery of his trade. His\n\n125 THE UNPUNCTURED CYCLE\n\nunconscious desire to eliminate embarrassing competi-\ntion leads him to exaggeration of the difficulties to be\nencountered in acquiring a sound knowledge of the\nsubject. In a brief time, as human affairs run, there\nwill be a sort of cult amplifying and complicating an\notherwise simple thesis. Every religion breeds a\npriesthood, where sacerdotal succession becomes more\nimportant, or at least much more jealously defended,\nthan mere salvation. Both in the English common\nlaw and the canon law handicrafts were sometimes\nreferred to as mysteries. The plumber who comes\ninto your house likes you to believe that his elaborate\npreparations, and the general mess he makes, are evi-\ndence of the difficulty of the task he has accomplished\n— a difficulty you as a layman are entirely unable to\nmeasure — and a sufficient pretext for the extortionate\nbill he renders.\n\nTipsters and Insiders\n\nI have known some likable people connected with\nwhat are frankly stock-tipping agencies. There is a\nmarket for what they supply, and they are necessarily\nexcellent judges of human nature. They are never\nbearish on the stock market. They are often success-\nful and prosperous in a bull market, and I suppose that\nthe savings of the fat years support them in the lean\nones. They tell the unscientific speculator what he\nwants to know, but not what he needs to know. Some-\ntimes the guessing is good, and always there is the sug-\ngestion that there is a. mystery about reading the stock\n\n126 THE STOCK MARKET BAROMETER\n\nmarket movement. If this is true of what they teach\non the general market, it is still more true about ind^\nvidual stocks. With them \"insiders\" are always buy-\ning. In my experience I have known many insiders,\nand for every purpose of the small speculator they\nwere far oftener wrong than right.\n\nAs a matter of fact these so-called insiders, the real\nmen who conduct the real business of a corporation,\nare too busy to spend their time over the stock ticker.\nThey are far too limited, too restricted to their par-\nticular trade, to be good judges of the turn of the\nmarket. They are normally bullish on their own prop-\nerty, in the respect that they believe it to be a growing\nconcern with great possibilities. But of the fluctua-\ntions of business which will affect their stock, together\nwith the rest in the same group or all the other rail-\nroad and industrial stocks in the same market, their\nview is singularly limited. It is not mere cynicism but\ntruth to say that sufficient inside information can ruin\nanybody in Wall Street.\n\nThat is not only true, but it is an excellent thing that\nit is true. Of course the executive officers of large\ncorporations should have a sound general knowledge\nof conditions outside their own sphere. They should\nbe well instructed. They might read this book with\nadvantage, if it only taught them to take a more objec-\ntive view. But even with the basis of a general educa-\ntion, such as is required in a good university of the\nman who intends afterwards to specialize in law or\nsurgery, their, very occupation unduly affects their\nsense of proportion."
+    },
+    {
+      "title": "The Market as a Trustworthy Guide That Discounts All Known Information",
+      "concept": "Market Discounts All Known Information",
+      "category": "trend-framework",
+      "tags": [
+        "discounting",
+        "forecast",
+        "aggregation",
+        "bullish",
+        "bearish",
+        "neutral",
+        "averages",
+        "general-market"
+      ],
+      "synopsis": "The stock market barometer is superior to cycles, tipsters, or any single expert because it aggregates every scrap of available information — daily trading 'sifts the wheat from the chaff' — and reflects the collective verdict on business conditions in price, often ahead of any individual analyst's own study.",
+      "signals": [
+        "Price advancing or declining ahead of published business-condition data or analyst reports",
+        "Daily trading action treated as a continuous referendum on the quality of underlying business conditions",
+        "Preference for the aggregate market averages over any single cycle theory, system, or inside tip"
+      ],
+      "psychology": "The market's price movement represents the pooled, competitively tested judgment of all participants each day, which is inherently more objective and timely than the necessarily narrow, self-interested, or self-mystifying views of any individual forecaster, tipster, or insider.",
+      "keywords": {
+        "chart": [
+          "dow jones industrial average",
+          "dow jones railroad average",
+          "market averages forecast"
+        ],
+        "news_sentiment": [
+          "market discounts future",
+          "stock market barometer",
+          "aggregate market sentiment vs business conditions"
+        ]
+      },
+      "content": "Our Trustworthy Guide\n\nThis is why the stock market barometer is so valu-\nable. It makes little of cycles or systems, interesting\nand even well-grounded inferences or common fads.\nIt uses them all so far as they are useful, together\nwith every other scrap of information it is possible\nto collect. The market movement reflects all the real\nknowledge available, and every day's trading sifts the\nwheat from the chaff. If the resultant showing of\ngrain is poor, the market reflects the estimate of its\nvalue in lower prices. If the winnowing is good, prices\nadvance long before the most industrious and up-to-\ndate student of general business conditions can bushel\nup the residue and set it forth in his pictorial chart.\nFew of us can be Keplers or Newtons. But it is pos-\nsible to formulate working rules which will help and\nprotect any man in that forecast of the future which\nhe must necessarily make every day of his life. This\nis what the stock market barometer does. It makes\nno false claims. It admits highly human and obvious\nlimitations. But such as it is, it ':an honestly claim\nthat it has a quality of forecast ^hich no other busi-\nness record yet devised has even closely approached."
+    }
+  ]
+}

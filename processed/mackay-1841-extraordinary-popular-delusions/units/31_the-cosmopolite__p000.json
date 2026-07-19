@@ -1,0 +1,83 @@
+{
+  "book": "mackay-1841-extraordinary-popular-delusions",
+  "chapter": "31_the-cosmopolite",
+  "passage": 0,
+  "units": [
+    {
+      "title": "Disputed Identity of the Cosmopolite",
+      "concept": null,
+      "category": "general",
+      "tags": [
+        "historical",
+        "identity-dispute",
+        "alchemy",
+        "biography",
+        "neutral"
+      ],
+      "synopsis": "Introduces the unresolved historical debate over who wrote under the pseudonym 'the Cosmopolite,' generally believed to be Alexander Seton, sometimes confused with the Polish alchemist Michael Sendivogius.",
+      "signals": [],
+      "psychology": "",
+      "keywords": {
+        "chart": [],
+        "news_sentiment": [
+          "pseudonymous authorship",
+          "historical alchemy figures"
+        ]
+      },
+      "content": "THE COSMOPOLITE.\n\nMany disputes have arisen as to the real name of the alchymist who wrote\nseveral works under the above designation. The general opinion is that he\nwas a Scotsman named Seton, and that by a fate very common to alchymists\nwho boasted too loudly of their powers of transmutation, he ended his days\nmiserably in a dungeon, into which he was thrown by a German potentate\nuntil he made a million of gold to pay his ransom. By some he has been\nconfounded with Michael Sendivog, or Sendivogius, a Pole, a professor of\nthe same art, who made a great noise in Europe at the commencement of the\nseventeenth century. Lenglet du Fresnoy, who is in general well informed\nwith respect to the alchymists, inclines to the belief that these\npersonages were distinct; and gives the following particulars of the\nCosmopolite, extracted from George Morhoff, in his _Epistola ad\nLangelottum_, and other writers."
+    },
+    {
+      "title": "Seton's Imprisonment and Refusal to Divulge the Secret Under Torture",
+      "concept": null,
+      "category": "psychology",
+      "tags": [
+        "conviction",
+        "coercion",
+        "greed",
+        "obstinacy",
+        "secrecy",
+        "bearish",
+        "capitulation-refusal"
+      ],
+      "synopsis": "A ruler, believing Seton possessed a guaranteed method of manufacturing gold, imprisoned and tortured him to extract the secret; Seton's absolute refusal to yield despite months of torment illustrates unwavering conviction in the face of extreme coercive pressure.",
+      "signals": [],
+      "psychology": "The elector's greed for a guaranteed source of wealth drove him to escalate from persuasion to imprisonment to torture, showing how belief in a 'sure thing' can corrupt judgment and justify extreme measures; Seton's refusal to capitulate even as his health collapsed shows conviction that will not break even when the personal cost becomes catastrophic — a pattern of holding a position against all pressure rather than surrendering it.",
+      "keywords": {
+        "chart": [],
+        "news_sentiment": [
+          "guaranteed returns scheme",
+          "coercion for a secret system",
+          "refusal to disclose a 'sure thing'",
+          "holding conviction under pressure"
+        ]
+      },
+      "content": "About the year 1600, one Jacob Haussen, a Dutch pilot, was shipwrecked on\nthe coast of Scotland. A gentleman, named Alexander Seton, put off in a\nboat, and saved him from drowning, and afterwards entertained him\nhospitably for many weeks at his house on the shore. Haussen saw that he\nwas addicted to the pursuits of chemistry, but no conversation on the\nsubject passed between them at the time. About a year and a half\nafterwards, Haussen being then at home at Enkhuysen, in Holland, received\na visit from his former host. He endeavoured to repay the kindness that\nhad been shewn him; and so great a friendship arose between them that\nSeton, on his departure, offered to make him acquainted with the great\nsecret of the philosopher's stone. In his presence the Scotsman transmuted\na great quantity of base metal into pure gold, and gave it him as a mark\nof his esteem. Seton then took leave of his friend, and travelled into\nGermany. At Dresden he made no secret of his wonderful powers, having, it\nis said, performed transmutation successfully before a great assemblage of\nthe learned men of that city. The circumstance coming to the ears of the\nDuke or Elector of Saxony, he gave orders for the arrest of the alchymist.\nHe caused him to be imprisoned in a high tower, and set a guard of forty\nmen to watch that he did not escape, and that no strangers were admitted\nto his presence. The unfortunate Seton received several visits from the\nelector, who used every art of persuasion to make him divulge his secret.\nSeton obstinately refused either to communicate his secret, or to make any\ngold for the tyrant; on which he was stretched upon the rack, to see if\nthe argument of torture would render him more tractable. The result was\nstill the same; neither hope of reward nor fear of anguish could shake\nhim. For several months he remained in prison, subjected alternately to a\nsedative and a violent regimen, till his health broke, and he wasted away\nalmost to a skeleton."
+    },
+    {
+      "title": "Sendivogius's Patient Infiltration and Seton's Costly Escape",
+      "concept": null,
+      "category": "psychology",
+      "tags": [
+        "patience",
+        "planning",
+        "execution",
+        "sunk-cost",
+        "pyrrhic-outcome",
+        "neutral",
+        "historical"
+      ],
+      "synopsis": "Sendivogius freed Seton not through force but through a slow, deliberate campaign of hospitality and trust-building with the guards before executing a single decisive escape; the rescue succeeded, but Seton's body was already too ruined by prior torment for him to survive long afterward.",
+      "signals": [],
+      "psychology": "Sendivogius's method shows the value of patient, incremental positioning (befriending guards over time) before a decisive, well-timed move, rather than acting impulsively; Seton's death shortly after achieving freedom illustrates how damage sustained while holding a position can persist and prove fatal even after the position is finally resolved successfully — a pyrrhic outcome despite ultimate 'success.'",
+      "keywords": {
+        "chart": [],
+        "news_sentiment": [
+          "patient covert positioning",
+          "pyrrhic victory",
+          "damage from prolonged pressure outlasting the resolution"
+        ]
+      },
+      "content": "There happened at that time to be in Dresden a learned Pole, named Michael\nSendivogius, who had wasted a good deal of his time and substance in the\nunprofitable pursuits of alchymy. He was touched with pity for the hard\nfate, and admiration for the intrepidity of Seton; and determined, if\npossible, to aid him in escaping from the clutch of his oppressor. He\nrequested the elector's permission to see the alchymist, and obtained it\nwith some difficulty. He found him in a state of great wretchedness, shut\nup from the light of day in a noisome dungeon, and with no better couch or\nfare than those allotted to the worst of criminals. Seton listened eagerly\nto the proposal of escape, and promised the generous Pole that he would\nmake him richer than an eastern monarch if by his means he were liberated.\nSendivogius immediately commenced operations; he sold some property which\nhe possessed near Cracow, and with the proceeds led a merry life at\nDresden. He gave the most elegant suppers, to which he regularly invited\nthe officers of the guard, and especially those who did duty at the prison\nof the alchymist. He insinuated himself at last into their confidence, and\nobtained free ingress to his friend as often as he pleased; pretending\nthat he was using his utmost endeavours to conquer his obstinacy and worm\nhis secret out of him. When their project was ripe, a day was fixed upon\nfor the grand attempt; and Sendivogius was ready with a post-chariot to\nconvey him with all speed into Poland. By drugging some wine which he\npresented to the guards of the prison, he rendered them so drowsy that he\neasily found means to scale a wall unobserved, with Seton, and effect his\nescape. Seton's wife was in the chariot awaiting him, having safely in her\npossession a small packet of a black powder, which was, in fact, the\nphilosopher's stone, or ingredient for the transmutation of iron and\ncopper into gold. They all arrived in safety at Cracow; but the frame of\nSeton was so wasted by torture of body and starvation, to say nothing of\nthe anguish of mind he had endured, that he did not long survive. He died\nin Cracow, in 1603 or 1604, and was buried under the cathedral church of\nthat city. Such is the story related of the author of the various works\nwhich bear the name of the Cosmopolite. A list of them may be found in the\nthird volume of the _History of the Hermetic Philosophy_."
+    }
+  ]
+}

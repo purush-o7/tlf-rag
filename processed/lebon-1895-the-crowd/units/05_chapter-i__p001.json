@@ -1,0 +1,177 @@
+{
+  "book": "lebon-1895-the-crowd",
+  "chapter": "05_chapter-i",
+  "passage": 1,
+  "units": [
+    {
+      "title": "Time as the True Agent of Social Change",
+      "concept": null,
+      "category": "psychology",
+      "tags": [
+        "neutral",
+        "patience",
+        "gradual-change",
+        "crowd",
+        "long-term",
+        "consolidation"
+      ],
+      "synopsis": "Le Bon argues that lasting political and social transformation cannot be forced or rushed; it unfolds slowly over long periods, and unease about sudden upheaval is misplaced because time itself restores equilibrium.",
+      "signals": [
+        "Widespread public anxiety about rapid, disruptive change in a system",
+        "Calls to force immediate transformation rather than let a process mature",
+        "Historical precedent showing prior systems took centuries to stabilize"
+      ],
+      "psychology": "Collective anxiety arises when observers expect fast resolution of large structural shifts; the underlying crowd/system dynamic actually resolves only through extended, often 'troubled' transitional periods, not through intervention.",
+      "keywords": {
+        "chart": [
+          "long-term consolidation",
+          "multi-year base",
+          "slow trend formation",
+          "extended sideways range"
+        ],
+        "news_sentiment": [
+          "market uncertainty",
+          "structural transition",
+          "policy transition period",
+          "wait and see sentiment"
+        ]
+      },
+      "content": "Time, in consequence, is our veritable master, and it suffices to\nleave it free to act to see all things transformed. At the\npresent day we are very uneasy with regard to the threatening\naspirations of the masses and the destructions and upheavals\nforeboded thereby. Time, without other aid, will see to the\nrestoration of equilibrium. \"No form of government,\" M. Lavisse\nvery properly writes, \"was founded in a day. Political and\nsocial organisations are works that demand centuries. The feudal\nsystem existed for centuries in a shapeless, chaotic state before\nit found its laws; absolute monarchy also existed for centuries\nbefore arriving at regular methods of government, and these\nperiods of expectancy were extremely troubled.\""
+    },
+    {
+      "title": "Institutions Are Products of National Character, Not Its Creator",
+      "concept": "Institutional Determinism (Structure-Change Fallacy)",
+      "category": "behavioral-bias",
+      "tags": [
+        "neutral",
+        "illusion",
+        "structural-bias",
+        "identity-vs-label",
+        "reform"
+      ],
+      "synopsis": "The belief that changing institutions or rules by decree can remedy a society's defects is a persistent delusion; institutions are the outcome of a people's ideas, sentiments and customs, not the cause of them, so renaming a structure does not change its underlying character.",
+      "signals": [
+        "Reformers assume changing formal rules/labels will change underlying behavior",
+        "Two entities with near-identical formal structures produce opposite outcomes (e.g. prosperity vs. anarchy)",
+        "A revolution changes the name of a system while its substance persists unmodified"
+      ],
+      "psychology": "This is the illusion that surface-level structural change substitutes for the deeper, slow-moving character/culture that actually drives outcomes — mistaking the label for the mechanism.",
+      "keywords": {
+        "chart": [
+          "false breakout on rebranded structure",
+          "same pattern different ticker",
+          "structural similarity across instruments"
+        ],
+        "news_sentiment": [
+          "regulatory overhaul",
+          "governance reform",
+          "rule change vs behavior change",
+          "constitutional reform"
+        ]
+      },
+      "content": "4. POLITICAL AND SOCIAL INSTITUTIONS\n\nThe idea that institutions can remedy the defects of societies,\nthat national progress is the consequence of the improvement of\ninstitutions and governments, and that social changes can be\neffected by decrees-- this idea, I say, is still generally\naccepted. It was the starting-point of the French Revolution,\nand the social theories of the present day are based upon it.\n\nThe most continuous experience has been unsuccessful in shaking\nthis grave delusion. Philosophers and historians have\nendeavoured in vain to prove its absurdity, but yet they have had\nno difficulty in demonstrating that institutions are the outcome\nof ideas, sentiments, and customs, and that ideas, sentiments,\nand customs are not to be recast by recasting legislative codes.\nA nation does not choose its institutions at will any more than\nit chooses the colour of its hair or its eyes. Institutions and\ngovernments are the product of the race. They are not the\ncreators of an epoch, but are created by it. Peoples are not\ngoverned in accordance with their caprices of the moment, but as\ntheir character determines that they shall be governed.\nCenturies are required to form a political system and centuries\nneeded to change it. Institutions have no intrinsic virtue: in\nthemselves they are neither good nor bad. Those which are good\nat a given moment for a given people may be harmful in the\nextreme for another nation.\n\nMoreover, it is in no way in the power of a people to really\nchange its institutions. Undoubtedly, at the cost of violent\nrevolutions, it can change their name, but in their essence they\nremain unmodified. The names are mere futile labels with which\nan historian who goes to the bottom of things need scarcely\nconcern himself. It is in this way, for instance, that\nEngland,[9] the most democratic country in the world, lives,\nnevertheless, under a monarchical regime, whereas the countries\nin which the most oppressive despotism is rampant are the\nSpanish-American Republics, in spite of their republican\nconstitutions. The destinies of peoples are determined by their\ncharacter and not by their government. I have endeavoured to\nestablish this view in my previous volume by setting forth\ncategorical examples.\n\n[9] The most advanced republicans, even of the United States,\nrecognise this fact. The American magazine, The Forum, recently\ngave categorical expression to the opinion in terms which I\nreproduce here from the Review of Reviews for December, 1894:--\n\n\"It should never be forgotten, even by the most ardent enemies of\nan aristocracy, that England is to-day the most democratic\ncountry of the universe, the country in which the rights of the\nindividual are most respected, and in which the individual\npossesses the most liberty.\""
+    },
+    {
+      "title": "Incremental Reform Beats Radical Constitution-Making",
+      "concept": "Anglo-Saxon Gradualism vs. Latin Radicalism",
+      "category": "general",
+      "tags": [
+        "neutral",
+        "incrementalism",
+        "risk",
+        "path-dependence",
+        "reform",
+        "trend-continuation"
+      ],
+      "synopsis": "Durable systems (illustrated by England's constitutional evolution) are built by only changing a specific part when a real, felt grievance demands it, never for the sake of symmetry or abstract reasoning; deeply entrenched structures (like French centralisation) resist violent removal and reassert themselves even more strongly if forced.",
+      "signals": [
+        "A rule or structure is changed only in response to a specific, concrete grievance",
+        "Reform proceeds piecemeal 'part by part' rather than as a wholesale redesign",
+        "An attempt to violently remove a deeply entrenched structural feature is met with strong reversion/backlash"
+      ],
+      "psychology": "Preference for convenience and necessity-driven adjustment over speculative, symmetry-seeking redesign reflects a crowd/system's resistance to abrupt discontinuity; forcing removal of an entrenched feature triggers a violent snap-back rather than durable change.",
+      "keywords": {
+        "chart": [
+          "incremental trend adjustment",
+          "step-wise breakout",
+          "failed attempt to break entrenched support/resistance",
+          "reversion after forced break"
+        ],
+        "news_sentiment": [
+          "gradual policy adjustment",
+          "piecemeal reform",
+          "backlash against radical overhaul",
+          "centralization vs decentralization debate"
+        ]
+      },
+      "content": "To lose time in the manufacture of cut-and-dried constitutions\nis, in consequence, a puerile task, the useless labour of an\nignorant rhetorician. Necessity and time undertake the charge of\nelaborating constitutions when we are wise enough to allow these\ntwo factors to act. This is the plan the Anglo-Saxons have\nadopted, as their great historian, Macaulay, teaches us in a\npassage that the politicians of all Latin countries ought to\nlearn by heart. After having shown all the good that can be\naccomplished by laws which appear from the point of view of pure\nreason a chaos of absurdities and contradictions, he compares the\nscores of constitutions that have been engulfed in the\nconvulsions of the Latin peoples with that of England, and points\nout that the latter has only been very slowly changed part by\npart, under the influence of immediate necessities and never of\nspeculative reasoning.\n\n\"To think nothing of symmetry and much of convenience; never to\nremove an anomaly merely because it is an anomaly; never to\ninnovate except when some grievance is felt; never to innovate\nexcept so far as to get rid of the grievance; never to lay down\nany proposition of wider extent than the particular case for\nwhich it is necessary to provide; these are the rules which have,\nfrom the age of John to the age of Victoria, generally guided the\ndeliberations of our two hundred and fifty Parliaments.\"\n\nIt would be necessary to take one by one the laws and\ninstitutions of each people to show to what extent they are the\nexpression of the needs of each race and are incapable, for that\nreason, of being violently transformed. It is possible, for,\ninstance, to indulge in philosophical dissertations on the\nadvantages and disadvantages of centralisation; but when we see a\npeople composed of very different races devote a thousand years\nof efforts to attaining to this centralisation; when we observe\nthat a great revolution, having for object the destruction of all\nthe institutions of the past, has been forced to respect this\ncentralisation, and has even strengthened it; under these\ncircumstances we should admit that it is the outcome of imperious\nneeds, that it is a condition of the existence of the nation in\nquestion, and we should pity the poor mental range of politicians\nwho talk of destroying it. Could they by chance succeed in this\nattempt, their success would at once be the signal for a\nfrightful civil war,[10] which, moreover, would immediately bring\nback a new system of centralisation much more oppressive than the\nold.\n\n[10] If a comparison be made between the profound religious and\npolitical dissensions which separate the various parties in\nFrance, and are more especially the result of social questions,\nand the separatist tendencies which were manifested at the time\nof the Revolution, and began to again display themselves towards\nthe close of the Franco-German war, it will be seen that the\ndifferent races represented in France are still far from being\ncompletely blended. The vigorous centralisation of the\nRevolution and the creation of artificial departments destined to\nbring about the fusion of the ancient provinces was certainly its\nmost useful work. Were it possible to bring about the\ndecentralisation which is to-day preoccupying minds lacking in\nforesight, the achievement would promptly have for consequence\nthe most sanguinary disorders. To overlook this fact is to leave\nout of account the entire history of France."
+    },
+    {
+      "title": "Illusions and Words, Not Institutions, Sway the Crowd Mind",
+      "concept": null,
+      "category": "psychology",
+      "tags": [
+        "neutral",
+        "sentiment",
+        "rhetoric",
+        "illusion",
+        "crowd-psychology",
+        "narrative"
+      ],
+      "synopsis": "Institutions themselves carry no intrinsic power over outcomes; when they appear to move a crowd, it is really the illusions and words attached to them — not the structures — that drive the crowd's mind.",
+      "signals": [
+        "Identical institutional structures produce opposite outcomes across two groups",
+        "Wars or upheavals are fought to impose a structure believed to have near-magical power",
+        "A structure's perceived power turns out to rest on the narrative/label attached to it rather than the structure itself"
+      ],
+      "psychology": "Crowds attribute quasi-supernatural, relic-like power to institutions and are moved not by the institutions' actual mechanics but by the illusions and rhetoric ('words') built around them — a key driver of collective belief and mass action.",
+      "keywords": {
+        "chart": [
+          "price move driven by narrative not fundamentals",
+          "sentiment-driven rally divorced from structure"
+        ],
+        "news_sentiment": [
+          "narrative-driven sentiment",
+          "rhetoric and market mood",
+          "hype vs fundamentals",
+          "words moving markets",
+          "sentiment illusion"
+        ]
+      },
+      "content": "The conclusion to be drawn from what precedes is, that it is not\nin institutions that the means is to be sought of profoundly\ninfluencing the genius of the masses. When we see certain\ncountries, such as the United States, reach a high degree of\nprosperity under democratic institutions, while others, such as\nthe Spanish-American Republics, are found existing in a pitiable\nstate of anarchy under absolutely similar institutions, we should\nadmit that these institutions are as foreign to the greatness of\nthe one as to the decadence of the others. Peoples are governed\nby their character, and all institutions which are not intimately\nmodelled on that character merely represent a borrowed garment, a\ntransitory disguise. No doubt sanguinary wars and violent\nrevolutions have been undertaken, and will continue to be\nundertaken, to impose institutions to which is attributed, as to\nthe relics of saints, the supernatural power of creating welfare.\nIt may be said, then, in one sense, that institutions react on\nthe mind of the crowd inasmuch as they engender such upheavals.\nBut in reality it is not the institutions that react in this\nmanner, since we know that, whether triumphant or vanquished,\nthey possess in themselves no virtue. It is illusions and words\nthat have influenced the mind of the crowd, and especially\nwords-- words which are as powerful as they are chimerical, and\nwhose astonishing sway we shall shortly demonstrate."
+    },
+    {
+      "title": "The Delusion That Instruction Reforms Character",
+      "concept": "Knowledge/Education Illusion",
+      "category": "behavioral-bias",
+      "tags": [
+        "neutral",
+        "overconfidence",
+        "rote-learning",
+        "illusion",
+        "education"
+      ],
+      "synopsis": "The widespread dogma that formal instruction improves and equalizes people is contradicted by evidence; rote, book-based 'Latin' education fails to build judgment or initiative and correlates with rising criminality, showing that acquired knowledge does not remake underlying instincts or character.",
+      "signals": [
+        "A belief is treated as unquestionable simply because it is repeated constantly (dogma-like status)",
+        "Statistical data (e.g. rising criminality among the more 'educated') contradicts the popular assumption",
+        "Learning is measured by memorization/recitation rather than independent judgment or initiative"
+      ],
+      "psychology": "This is a knowledge-illusion bias: mistaking accumulation of memorized information for genuine improvement in judgment, character, or decision-making capacity — repetition of a claim manufactures false certainty ('steadfast dogma') independent of supporting evidence.",
+      "keywords": {
+        "chart": [
+          "overconfidence after study/backtesting",
+          "rote-strategy failure in live conditions"
+        ],
+        "news_sentiment": [
+          "education reform debate",
+          "credentialism",
+          "overconfidence bias",
+          "knowledge illusion",
+          "book-learning vs practical skill"
+        ]
+      },
+      "content": "5. INSTRUCTION AND EDUCATION\n\nForemost among the dominant ideas of the present epoch is to be\nfound the notion that instruction is capable of considerably\nchanging men, and has for its unfailing consequence to improve\nthem and even to make them equal. By the mere fact of its being\nconstantly repeated, this assertion has ended by becoming one of\nthe most steadfast democratic dogmas. It would be as difficult\nnow to attack it as it would have been formerly to have attacked\nthe dogmas of the Church.\n\nOn this point, however, as on many others, democratic ideas are\nin profound disagreement with the results of psychology and\nexperience. Many eminent philosophers, among them Herbert\nSpencer, have had no difficulty in showing that instruction\nneither renders a man more moral nor happier, that it changes\nneither his instincts nor his hereditary passions, and that at\ntimes--for this to happen it need only be badly directed--it is\nmuch more pernicious than useful. Statisticians have brought\nconfirmation of these views by telling us that criminality\nincreases with the generalisation of instruction, or at any rate\nof a certain kind of instruction, and that the worst enemies of\nsociety, the anarchists, are recruited among the prize-winners of\nschools; while in a recent work a distinguished magistrate, M.\nAdolphe Guillot, made the observation that at present 3,000\neducated criminals are met with for every 1,000 illiterate\ndelinquents, and that in fifty years the criminal percentage of\nthe population has passed from 227 to 552 for every 100,000\ninhabitants, an increase of 133 per cent. He has also noted in\ncommon with his colleagues that criminality is particularly on\nthe increase among young persons, for whom, as is known,\ngratuitous and obligatory schooling has--in France--replaced\napprenticeship.\n\nIt is not assuredly--and nobody has ever maintained this\nproposition-- that well-directed instruction may not give very\nuseful practical results, if not in the sense of raising the\nstandard of morality, at least in that of developing professional\ncapacity. Unfortunately the Latin peoples, especially in the\nlast twenty-five years, have based their systems of instruction\non very erroneous principles, and in spite of the observations of\nthe most eminent minds, such as Breal, Fustel de Coulanges,\nTaine, and many others, they persist in their lamentable\nmistakes. I have myself shown, in a work published some time\nago, that the French system of education transforms the majority\nof those who have undergone it into enemies of society, and\nrecruits numerous disciples for the worst forms of socialism.\n\nThe primary danger of this system of education--very properly\nqualified as Latin--consists in the fact that it is based on the\nfundamental psychological error that the intelligence is\ndeveloped by the learning by heart of text-books. Adopting this\nview, the endeavour has been made to enforce a knowledge of as\nmany hand-books as possible. From the primary school till he\nleaves the university a young man does nothing but acquire books\nby heart without his judgment or personal initiative being ever\ncalled into play. Education consists for him in reciting by\nheart and obeying.\n\n\"Learning lessons, knowing by heart a grammar or a compendium,\nrepeating well and imitating well--that,\" writes a former\nMinister of Public Instruction, M. Jules Simon, \"is a ludicrous\nform of education whose every effort is an act of faith tacitly\nadmitting the infallibility of the master, and whose only results\nare a belittling of ourselves and a rendering of us impotent.\""
+    }
+  ]
+}

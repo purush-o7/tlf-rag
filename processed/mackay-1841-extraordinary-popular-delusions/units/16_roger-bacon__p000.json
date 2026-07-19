@@ -1,0 +1,62 @@
+{
+  "book": "mackay-1841-extraordinary-popular-delusions",
+  "chapter": "16_roger-bacon",
+  "passage": 0,
+  "units": [
+    {
+      "title": "Roger Bacon and the Alchemy Delusion",
+      "concept": "Delusion of the Wise (Conviction Bias in Genius)",
+      "category": "behavioral-bias",
+      "tags": [
+        "mania",
+        "conviction",
+        "authority-bias",
+        "speculative-belief",
+        "crowd-psychology",
+        "neutral",
+        "historical",
+        "long-horizon"
+      ],
+      "synopsis": "Even Roger Bacon, one of the most brilliant and rational minds of his age, was captured by the alchemy delusion and spent significant time pursuing the philosopher's stone; his stature lent credibility to the pursuit and made other learned men more convinced of its feasibility, illustrating how prevailing manias can co-opt genuine intellect and authority to reinforce a widespread false belief.",
+      "signals": [
+        "A widely-doubted or speculative pursuit gains legitimacy because a highly respected/credentialed figure publicly engages with it",
+        "Genuine expertise and real discoveries in adjacent fields are used (by the individual or by observers) to lend credibility to an unproven belief",
+        "Contemporary observers cannot rationally explain a genius's other achievements, so they attribute them to external/mystical forces rather than questioning their own framework",
+        "An intelligent participant rationalizes time and resources spent on the unproven pursuit as secondary to their 'real' legitimate work"
+      ],
+      "psychology": "The passage shows that intellectual brilliance does not immunize a person against the dominant delusion of their era; Bacon's engagement with alchemy made the pursuit seem more 'practicable' to his contemporaries, showing how social proof from a credible/authoritative figure can entrench a crowd belief even when the belief itself has no rational basis. It also shows the reverse bias of onlookers: unable to explain Bacon's genuine achievements, they attributed them to the devil rather than revise their understanding — a refusal to update priors when reality contradicts an existing worldview.",
+      "keywords": {
+        "chart": [],
+        "news_sentiment": [
+          "expert endorsement of speculative asset",
+          "smart money buying into hype",
+          "credentialed figure lends credibility",
+          "authority bias in market narrative",
+          "genius investor blind spot"
+        ]
+      },
+      "content": "The powerful delusion of alchymy seized upon a mind still greater than that of Raymond Lulli. Roger Bacon firmly believed in the philosopher's stone, and spent much of his time in search of it. His example helped to render all the learned men of the time more convinced of its practicability, and more eager in the pursuit. He was born at Ilchester, in the county of Somerset, in the year 1214. He studied for some time in the University of Oxford, and afterwards in that of Paris, in which he received the degree of doctor of divinity. Returning to England in 1240, he became a monk of the order of St. Francis. He was by far the most learned man of his age; and his acquirements were so much above the comprehension of his contemporaries, that they could only account for them by supposing that he was indebted for them to the devil. Voltaire has not inaptly designated him \"De l'or encrouté de toutes les ordures de son siècle;\" but the crust of superstition that enveloped his powerful mind, though it may have dimmed, could not obscure the brightness of his genius. To him, and apparently to him only, among all the inquiring spirits of the time, were known the properties of the concave and convex lens. He also invented the magic lantern; that pretty plaything of modern days, which acquired for him a reputation that embittered his life. In a history of alchymy, the name of this great man cannot be omitted, although unlike many others of whom we shall have occasion to speak, he only made it secondary to other pursuits. The love of universal knowledge that filled his mind, would not allow him to neglect one branch of science, of which neither he nor the world could yet see the absurdity. He made ample amends for his time lost in this pursuit by his knowledge in physics and his acquaintance with astronomy. The telescope, burning-glasses, and gunpowder, are discoveries which may well carry his fame to the remotest time, and make the world blind to the one spot of folly--the diagnosis of the age in which he lived, and the circumstances by which he was surrounded."
+    },
+    {
+      "title": "Bacon's Alchemical Writings and Their Later Legacy",
+      "concept": null,
+      "category": "general",
+      "tags": [
+        "historical",
+        "publication",
+        "legacy",
+        "neutral",
+        "long-horizon",
+        "reference"
+      ],
+      "synopsis": "Bacon's treatises on the philosopher's stone were published and translated decades and centuries after being written, showing how the alchemy narrative was propagated and preserved through later print editions.",
+      "signals": [],
+      "psychology": "",
+      "keywords": {
+        "chart": [],
+        "news_sentiment": []
+      },
+      "content": "His treatise on the _Admirable Power of Art and Nature in the Production of the Philosopher's Stone_ was translated into French by Girard de Tormes, and published at Lyons in 1557. His _Mirror of Alchymy_ was also published in French in the same year, and in Paris in 1612, with some additions from the works of Raymond Lulli. A complete list of all the published treatises upon the subject may be seen in Lenglet du Fresnoy."
+    }
+  ]
+}

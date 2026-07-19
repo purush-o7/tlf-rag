@@ -1,0 +1,152 @@
+{
+  "book": "nelson-1903-abc-of-stock-speculation",
+  "chapter": "18_chapter-xxx",
+  "passage": 1,
+  "units": [
+    {
+      "title": "Trading Rule for the Public: Value, Activity, and Bear-Manipulation Motives",
+      "concept": null,
+      "category": "general",
+      "tags": [
+        "value",
+        "activity",
+        "stop-orders",
+        "bear-manipulation",
+        "risk-control",
+        "equities",
+        "neutral"
+      ],
+      "synopsis": "The public should trade the way professionals do: judge an active stock against its intrinsic value, ride cheap stocks while activity persists but sell when activity dies, and use stop orders for caution when a stock trades above value; bear manipulation is usually (about 80% of the time) discounting unfavorable news rather than accumulation.",
+      "signals": [
+        "A previously quiet stock suddenly becomes active",
+        "Activity ceases after a run — treated as a sell signal",
+        "Stock trading above intrinsic value — warrants stop orders",
+        "A stock under bear attack — wait for the attack to cease and for a short-covering rally before buying"
+      ],
+      "psychology": "Insiders and manipulators act on information the public doesn't yet have — bull moves often front-run good news being withheld, while bear attacks mostly front-run bad news; the public is advised to mimic professional caution rather than react emotionally to price activity alone.",
+      "keywords": {
+        "chart": [
+          "volume spike on previously quiet stock",
+          "activity followed by stagnation",
+          "short covering rally",
+          "stop order placement above/below value"
+        ],
+        "news_sentiment": [
+          "insider selling ahead of bad news",
+          "favorable news being withheld",
+          "short interest buildup",
+          "bear raid"
+        ]
+      },
+      "content": "\"The rule for the public ought to be essentially the\nrule which is followed by professional traders. When a\nstock is made active, consider it first with reference to its\nvalue. If it is intrinsically cheap, it can ordinarily bo\ntraded in as long as it is kept active. But it is generally\nwise to sell when activity ceases. If the stock is apparently\nabove its value, a good deal more caution ought to be ex-\nercised about going in, and stop orders should be used\nto guard against severe drops.\n\n\"Generally speaking, manipulation in a new property is\nfor the purpose of selling; in an established property, bull\nmanipulation is usually discounting some favorable news\nwhich insiders are holding back. Bear manipulation in\nperhaps eighty per cent, of cases is the discounting of some-\nthing which is unfavorable. In twenty per cent, perhaps,\nit is for the purpose of accumulating stock with reference\nto a succeeding rise.\n\n\"As a whole, however, bear manipulation is founded on\nknowledge that the stock under treatment is intrinsically\ndear. It is not, as a rule, good judgment to buy stocks\nwhich are under attack until the attack ceases and there\nare indications of a rally on the short interest which may\nhave been made by those who followed the decline.^'"
+    },
+    {
+      "title": "Manipulator Psychology vs. the Speculative and Investing Public",
+      "concept": "Herding Behavior",
+      "category": "behavioral-bias",
+      "tags": [
+        "bullish",
+        "manipulation",
+        "herding",
+        "momentum-chasing",
+        "accumulation",
+        "distribution",
+        "equities"
+      ],
+      "synopsis": "Manipulators buy quietly ahead of an anticipated future value increase, then advance prices so the public will 'take the stock off their hands'; the speculative public chases strength by buying on advances (rarely on declines), the opposite of the investing public, which buys weakness and sells strength.",
+      "signals": [
+        "Quiet accumulation before a price advance begins",
+        "A well-sustained advance on large trading volume drawing in outside buyers",
+        "Public buying concentrated on up-moves rather than down-moves",
+        "A named clique or individual apparently leading a stock or group of stocks higher"
+      ],
+      "psychology": "The speculative public follows momentum and buys into strength, unloading the manipulator's position for him, while the more disciplined investing public does the opposite — buying declines and selling advances; campaign success hinges on whether the public herds as expected.",
+      "keywords": {
+        "chart": [
+          "quiet accumulation before breakout",
+          "large volume sustained advance",
+          "public follow-through buying on strength",
+          "distribution into rally"
+        ],
+        "news_sentiment": [
+          "stock promotion campaign",
+          "clique-driven rally",
+          "insider accumulation ahead of favorable outlook",
+          "public chasing rising stock"
+        ]
+      },
+      "content": "\"The stock market alternates between periods of activ-\n\nity and periods of rest. Its periods of activity are usually\nstarted by manipulation and continued by a mixture\nof manipulation and public buying. Professional\ntraders and the public usually try to follow the lead of\nsome individual or clique which is apparently advancing\nsome particular stock or stocks.\n\n\"The main difference between manipulators and general\ntraders is that the manipulator endeavors to take advan-\ntage of conditions which he thinks will exist in the future.\nHe believes that the condition of money or change in the\nvalue of a particular stock or something else will cause a\ngiven security to be worth more three months hence than\nit is now. He buys stocks quietly and then advances the\nprice slowly or rapidly, as the case may be, with the ex-\npectation that the public will take his stock off his hands\nwhen it sees what he saw at the beginning. Whether the\npublic does this or refuses to do it determines the success\nof the campaign.\n\n\"In a majority of cases, a well sustained advance sup-\nported by large trading will bring enough outside buying\nto enable a manipulator to unload a substantial line of\nstock. The speculative public always buys on advances\nand seldom on declines, in which respect it differs from\nthe investing public which buys on declines and sells on\nadvances. One of the most skillful manipulators in Wall\nStreet says that any stock possessing merit and having\nsome influential fact to be made the basis of a campaign\ncan be marketed at an advance in price, if the manipulat-\ning interest is willing to pay the cost of such a campaign,\nwhich would perhaps average $250,000."
+    },
+    {
+      "title": "Creating an Artificial but Legitimate Market",
+      "concept": null,
+      "category": "general",
+      "tags": [
+        "manipulation",
+        "market-mechanics",
+        "brokers",
+        "liquidity",
+        "equities",
+        "neutral"
+      ],
+      "synopsis": "Manipulation cost is largely spent on creating an active market by having brokers place matched buy and sell orders through many participants; the resulting market is 'artificial' in origin but legitimate in that anyone could step in and trade at the established price.",
+      "signals": [
+        "Simultaneous large buy and sell orders placed through different brokers in the same stock",
+        "Many brokers participating in the trading of one name",
+        "A price level established with genuine two-sided access for outside participants"
+      ],
+      "psychology": "Manipulators exploit the fact that orchestrated but broker-diffused trading looks and functions like a genuine open market, giving outsiders confidence to participate even though the initial activity was engineered.",
+      "keywords": {
+        "chart": [
+          "unusual broker participation breadth",
+          "two-sided matched order activity",
+          "artificial-looking but liquid trading range"
+        ],
+        "news_sentiment": [
+          "stock exchange rules on order matching",
+          "market manipulation via broker networks",
+          "artificial market creation"
+        ]
+      },
+      "content": "\"This cost is chiefly applied to the creation of a mar-\nket. The rules of the Stock Exchange do not permit A to\ntell B to buy stock from C at a given price, but it does not\nprohibit A from telling B to buy 10,000 shares of a given\nstock and at the same time telling C to sell 10,000 shares\nof the same stock. The results of such an operation would\nshow that many brokers had participated in the trading,\nthrough a wish to take either the buying or the selling\nside, and that on the whole the market, although artificial\nin one sense, had been legitimate in the sense that anybody\nhad a chance to step in and buy or sell at the price es-\ntablished."
+    },
+    {
+      "title": "Bull Campaign Rotation: High-Priced Leaders to Middle to Cheap Stocks",
+      "concept": "Stock/Sector Rotation",
+      "category": "trend-framework",
+      "tags": [
+        "bullish",
+        "rotation",
+        "leaders",
+        "laggards",
+        "continuation",
+        "equities",
+        "sector-rotation"
+      ],
+      "synopsis": "A market-wide bull campaign typically begins by moving two or three prominent, tightly-held, high-quality leader stocks (e.g., St. Paul, Rock Island, Northwest) higher to attract attention, then rotates money into middle-class stocks, and finally into cheap/low-quality names (e.g., Erie) as the public increasingly prefers lower-priced shares even if intrinsically less cheap; a prolonged campaign can repeat this leader-to-laggard cycle.",
+      "signals": [
+        "Two or three prominent, closely-held, high-investment-interest stocks advance first and draw public attention",
+        "After a 5-10 point rise in leaders, capital rotates into middle-tier stocks",
+        "After middle-tier stocks advance, low-priced/low-quality stocks (historically Erie) begin moving",
+        "Manipulators moving a classically 'worthless' stock like Erie historically signaled the campaign's later or ending stage",
+        "In a prolonged campaign, the leader-to-middle-to-cheap sequence repeats a second time"
+      ],
+      "psychology": "The public avoids stocks that already look expensive or have advanced sharply, preferring cheaper-priced shares regardless of intrinsic value — manipulators exploit this preference by rotating promotional effort down the price/quality ladder to keep drawing in fresh buying.",
+      "keywords": {
+        "chart": [
+          "leader stocks breaking out first",
+          "rotation from high-priced to low-priced names",
+          "broadening market participation",
+          "late-stage rally in low-quality/speculative stocks"
+        ],
+        "news_sentiment": [
+          "blue-chip leaders rallying",
+          "market breadth expanding to lower-tier stocks",
+          "speculative low-priced stocks surging late in rally",
+          "bull campaign rotation"
+        ]
+      },
+      "content": "\"A bull campaign in the market is a far bigger under-\ncaking than a campaign in one stock, because many stocks\nhave to be moved. On the other hand, it is sometimes\neasier because it invites co-operation from many sources,\nand sometimes a very small amount of encouragement in\na stock is sufficient to induce its friends to do all that\nis required to promote an active speculation.\n\n\"The general progress in a bull market is for the manip-\nulating interest to take two or three prominent stocks, and\nby making them active and higher attract attention to the\nfact that a campaign has been started. It is customary\nto take stocks of the best class, in which there is a large\ninvestment interest and where the supply of floating stock\nliable to come on the market is known not to be large.\nThis is why St. Paul is so often used as a leader, and\nwhy closely held stocks like Eock Island, Northwest and\nothers of that class are frequently advanced materially at\nthe beginning of a bull campaign.\n\n\"After stocks of this kind have been put up from\n5 to 10 points, it is customary to shift the trading to\nstocks of the middle class on the idea that the public will\nnot buy where there has been very large advances or where\nprices are very high, but will buy the cheaper stocks, even\nif they are intrinsically dearer. After stocks of this kind\nhave been carried up a few points, it is customary to take\nup stocks of still lower price. It was considered for\nmany years that when manipulators moved Erie, the end\nof a period of rising prices was at hand, because Erie was\nregarded as of next to no value and putting it up was\nconsidered diversion of the public, while other stocks were\nbeing sold.\n\n\"In a prolonged bull campaign, after the manipulators\nhave moved the low priced stocks, they sometimes go back\nand move the others all over again, following the same or-\nder— the high priced stocks first, stocks of the middle class\nnext, and then the cheapest on the list.\""
+    }
+  ]
+}

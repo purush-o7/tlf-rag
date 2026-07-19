@@ -1,0 +1,177 @@
+{
+  "book": "lefevre-1923-reminiscences-of-a-stock-operator",
+  "chapter": "03_ted-five",
+  "passage": 0,
+  "units": [
+    {
+      "title": "Judging Stock Behavior Through Tape Reading",
+      "concept": "Tape Reading / Stock Behavior",
+      "category": "price-action",
+      "tags": [
+        "tape-reading",
+        "price-action",
+        "behavior",
+        "precedent",
+        "diagnosis",
+        "neutral"
+      ],
+      "synopsis": "Livermore explains that speculation is more than mathematics or fixed rules — it requires judging whether a stock's behavior conforms to precedents observed from past study, and avoiding any stock that 'doesn't act right' since you can't safely predict what an unexplainable move will do next.",
+      "signals": [
+        "stock deviates from its typical or expected behavior pattern",
+        "price action fails to conform to precedents the trader has observed",
+        "inability to diagnose why a stock is acting the way it is"
+      ],
+      "psychology": "Confidence in a trade comes from recognizing familiar patterns of stock behavior; trading a stock whose behavior can't be explained removes the trader's edge entirely — no diagnosis means no reliable prognosis.",
+      "keywords": {
+        "chart": [
+          "stock behavior analysis",
+          "price action precedent",
+          "tape reading"
+        ],
+        "news_sentiment": [
+          "unusual stock behavior",
+          "stock not acting right"
+        ]
+      },
+      "content": "The average ticker hound — or, as they used to call him, tape-worm — goes wrong, I suspect, as much from over-specialization as from anything else. It means a highly expensive inelasticity. After all, the game of speculation isn't all mathematics or set rules, however rigid the main laws may be. Even in my tape reading something enters that is more than mere arithmetic. There is what I call the behavior of a stock, actions that enable you to judge whether or not it is going to proceed in accordance with the precedents that your observation has noted. If a stock doesn't act right don't touch it; because, being unable to tell precisely what is wrong, you cannot tell which way it is going. No diagnosis, no prognosis. No prognosis, no profit."
+    },
+    {
+      "title": "The Limits of Chart-Based Trading Systems",
+      "concept": "Chart Reading Limitations",
+      "category": "indicator",
+      "tags": [
+        "charting",
+        "technical-analysis",
+        "limitations",
+        "correlation",
+        "fundamentals",
+        "neutral"
+      ],
+      "synopsis": "Traders built elaborate price charts and mathematical correlation systems to forecast markets — one chartist's method was even judged '100 per cent right' but too slow for active trading, and a trained mathematician's highly refined charting system won for years until World War I broke every historical precedent it relied on.",
+      "signals": [
+        "chart tracks curves, dips, peaks, and primary/secondary movements",
+        "individual stock curve compared against the general market curve to validate a tip",
+        "system built on minute correlational and seasonal study across stocks, bonds, grain, cotton, and money markets",
+        "unprecedented external events (e.g. war) invalidating historical correlations the system depends on"
+      ],
+      "psychology": "Overreliance on any single mechanical system breeds false confidence; a chart reader who pushes confidence in dips and peaks to its logical limit is bound to go broke, because no chart can override the fact that the market is a bull market when conditions are bullish and a bear market when conditions are bearish — appraising conditions is what actually matters.",
+      "keywords": {
+        "chart": [
+          "price chart pattern",
+          "technical chart system",
+          "chart-based trading",
+          "correlation and seasonal chart study"
+        ],
+        "news_sentiment": [
+          "technical analysis reliability",
+          "unprecedented market conditions",
+          "world war market disruption"
+        ]
+      },
+      "content": "It is a very old thing, this of noting the behavior of a stock and studying its past performances. When I first came to New York there was a broker's office where a Frenchman used to talk about his chart. At first I thought he was a sort of pet freak kept by the firm because they were good-natured. Then I learned that he was a persuasive and most impressive talker. He said that the only thing that didn't lie because it simply couldn't was mathematics. By means of his curves he could forecast market movements. Also he could analyse them, and tell, for instance, why Keene did the right thing in his famous Atchison preferred bull manipulation, and later why he went wrong in his Southern Pacific pool. At various times one or another of the professional traders tried the Frenchman's system — and then went back to their old unscientific methods of making a living. Their hit-or-miss system was cheaper, they said. I heard that the Frenchman said Keene admitted that the chart was 100 per cent right but claimed that the method was too slow for practical use in an active market.\n\nThen there was one office where a chart of the daily movement of prices was kept. It showed at a glance just what each stock had done for months. By comparing individual curves with the general market curve and keeping in mind certain rules the customers could tell whether the stock on which they got an unscientific tip to buy was fairly entitled to a rise. They used the chart as a sort of complementary tipster. To-day there are scores of commission houses where you find trading charts. They come ready-made from the offices of statistical experts and include not only stocks but commodities.\n\nI should say that a chart helps those who can read it or rather who can assimilate what they read. The average chart reader, however, is apt to become obsessed with the notion that the dips and peaks and primary and secondary movements are all there is to stock speculation. If he pushes his confidence to its logical limit he is bound to go broke. There is an extremely able man, a former partner of a well-known Stock Exchange house, who is really a trained mathematician. He is a graduate of a famous technical school. He devised charts based upon a very careful and minute study of the behavior of prices in many markets — stocks, bonds, grain, cotton, money, and so on. He went back years and years and traced the correlations and seasonal movements — oh, everything. He used his charts in his stock trading for years. What he really did was to take advantage of some highly intelligent averaging. They tell me he won regularly — until the World War knocked all precedents into a cocked hat. I heard that he and his large following lost millions before they desisted. But not even a world war can keep the stock market from being a bull market when conditions are bullish, or a bear market when conditions are bearish. And all a man needs to know to make money is to appraise conditions."
+    },
+    {
+      "title": "Distinguishing Speculation from Gambling by Studying Conditions",
+      "concept": "Gambling vs. Speculating",
+      "category": "psychology",
+      "tags": [
+        "speculation",
+        "gambling",
+        "discipline",
+        "anticipation",
+        "fundamentals",
+        "neutral"
+      ],
+      "synopsis": "Livermore describes his shift from reactive, short-horizon bucket-shop trading to studying trade reports, railroad earnings, and financial statistics so he could anticipate stock movements in advance, framing this as the essential difference between gambling on fluctuations and speculating on inevitable advances and declines — underpinned by disciplined living and proving conclusions with real money.",
+      "signals": [
+        "studying trade reports, railroad earnings, and financial/commercial statistics before trading",
+        "forming a market thesis ahead of time rather than reacting to short-term fluctuations",
+        "testing a trading conclusion by actually risking money on it",
+        "maintaining physical and mental fitness (sleep, moderation) to preserve trading judgment"
+      ],
+      "psychology": "True speculation requires anticipating inevitable market moves rather than betting on fluctuations; confidence and clear judgment come from a professionally dispassionate attitude, which itself depends on personal discipline rather than dissipation.",
+      "keywords": {
+        "chart": [
+          "macro trend anticipation",
+          "fundamental analysis stock"
+        ],
+        "news_sentiment": [
+          "trade reports",
+          "railroad earnings",
+          "commercial statistics",
+          "financial statistics"
+        ]
+      },
+      "content": "I didn't mean to get off the track like that, but I can't help it when I think of my first few years in Wall Street. I know now what I did not know then, and I think of the mistakes of my ignorance because those are the very mistakes that the average stock speculator makes year in and year out.\n\nAfter I got back to New York to try for the third time to beat the market in a Stock Exchange house I traded quite actively. I didn't expect to do as well as I did in the bucket shops, but I thought that after a while I would do much better because I would be able to swing a much heavier line. Yet, I can see now that my main trouble was my failure to grasp the vital difference between stock gambling and stock speculation. Still, by reason of my seven years' experience in reading the tape and a certain natural aptitude for the game, my stake was earning not indeed a fortune but a very high rate of interest. I won and lost as before, but I was winning on balance. The more I made the more I spent. This is the usual experience with most men. No, not necessarily with easy-money pickers, but with every human being who is not a slave of the hoarding instinct. Some men, like old Russell Sage, have the money-making and the money-hoarding instinct equally well developed, and of course they die disgustingly rich.\n\nThe game of beating the market exclusively interested me from ten to three every day, and after three, the game of living my life. Don't misunderstand me. I never allowed pleasure to interfere with business. When I lost it was because I was wrong and not because I was suffering from dissipation or excesses. There never were any shattered nerves or rum-shaken limbs to spoil my game. I couldn't afford anything that kept me from feeling physically and mentally fit. Even now I am usually in bed by ten. As a young man I never kept late hours, because I could not do business properly on insufficient sleep. I was doing better than breaking even and that is why I didn't think there was any need to deprive myself of the good things of life. The market was always there to supply them. I was acquiring the confidence that comes to a man from a professionally dispassionate attitude toward his own method of providing bread and butter for himself.\n\nThe first change I made in my play was in the matter of time. I couldn't wait for the sure thing to come along and then take a point or two out of it as I could in the bucket shops. I had to start much earlier if I wanted to catch the move in Fullerton's office. In other words, I had to study what was going to happen; to anticipate stock movements. That sounds asininely commonplace, but you know what I mean. It was the change in my own attitude toward the game that was of supreme importance to me. It taught me, little by little, the essential difference between betting on fluctuations and anticipating inevitable advances and declines, between gambling and speculating.\n\nI had to go further back than an hour in my studies of the market — which was something I never would have learned to do in the biggest bucket shop in the world. I interested myself in trade reports and railroad earnings and financial and commercial statistics. Of course I loved to trade heavily and they called me the Boy Plunger; but I also liked to study the moves. I never thought that anything was irksome if it helped me to trade more intelligently. Before I can solve a problem I must state it to myself. When I think I have found the solution I must prove I am right. I know of only one way to prove it; and that is, with my own money.\n\nSlow as my progress seems now, I suppose I learned as fast as I possibly could, considering that I was making money on balance. If I had lost oftener perhaps it might have spurred me to more continuous study. I certainly would have had more mistakes to spot. But I am not sure of the exact value of losing, for if I had lost more I would have lacked the money to test out the improvements in my methods of trading."
+    },
+    {
+      "title": "Cutting Profits Short in a Bull Market",
+      "concept": "Premature Profit-Taking",
+      "category": "behavioral-bias",
+      "tags": [
+        "profit-taking",
+        "bull-market",
+        "conservatism",
+        "pullback",
+        "greed",
+        "fear",
+        "bullish"
+      ],
+      "synopsis": "Even while correctly diagnosing a bull market and buying into it, Livermore kept taking small profits and waiting for reactions to re-buy that never came, watching stocks run ten points further while he sat with a mere four-point gain — turning what should have been a fortune into a fraction of it through excessive conservatism.",
+      "signals": [
+        "taking profits early in a confirmed uptrend based on 'safe/conservative' conventional wisdom",
+        "waiting for a reaction to re-enter that never materializes",
+        "stock continuing to run sharply higher after the position was closed",
+        "being directionally right on the market but capturing only a small fraction of the available move"
+      ],
+      "psychology": "A desire to appear prudent and 'never grow poor taking profits' leads traders to exit winning trades far too early; being 100 per cent right on the trend isn't enough if holding discipline sacrifices the bulk of the move.",
+      "keywords": {
+        "chart": [
+          "missed continuation after early exit",
+          "trend continuation after profit taking",
+          "bull market breakout"
+        ],
+        "news_sentiment": [
+          "bull market rally",
+          "profit taking sell-off"
+        ]
+      },
+      "content": "Studying my winning plays in Fullerton's office I discovered that although I often was 100 per cent right on the market — that is, in my diagnosis of conditions and general trend — I was not making as much money as my market \"rightness\" entitled me to. Why wasn't I?\n\nThere was as much to learn from partial victory as from defeat.\n\nFor instance, I had been bullish from the very start of a bull market, and I had backed my opinion by buying stocks. An advance followed, as I had clearly foreseen. So far, all very well. But what else did I do? Why, I listened to the elder statesmen and curbed my youthful impetuousness. I made up my mind to be wise and play carefully, conservatively. Everybody knew that the way to do that was to take profits and buy back your stocks on reactions. And that is precisely what I did, or rather what I tried to do; for I often took profits and waited for a reaction that never came. And I saw my stock go kiting up ten points more and I sitting there with my four-point profit safe in my conservative pocket. They say you never grow poor taking profits. No, you don't. But neither do you grow rich taking a four-point profit in a bull market. Where I should have made twenty thousand dollars I made two thousand. That was what my conservatism did for me."
+    },
+    {
+      "title": "The Grades of Suckers",
+      "concept": "Grades of Market Participants (Suckers)",
+      "category": "behavioral-bias",
+      "tags": [
+        "sucker",
+        "psychology",
+        "overconfidence",
+        "dip-buying",
+        "bearish-reaction",
+        "retail",
+        "neutral"
+      ],
+      "synopsis": "Livermore classifies losing market participants into tiers — the raw tyro who knows nothing, the semisucker who parrots trading aphorisms and prides himself on buying declines by the point, and the plain ignorant sucker who buys blindly in a bull market and gets wiped out in a healthy reaction — with the semisucker lasting longest yet still missing the one rule that matters.",
+      "signals": [
+        "buying purely because price has fallen a certain number of points from the top",
+        "quoting trading aphorisms and 'rules of the game' without real understanding of the market",
+        "blind, hope-driven buying in a big bull market followed by a sharp reaction that wipes out the gains",
+        "average survival span in the market correlating with sophistication of the sucker grade"
+      ],
+      "psychology": "Each grade of sucker carries just enough false confidence — from raw ignorance, from secondhand market 'wisdom,' or from superficial bargain-hunting rules — to keep losing money in a progressively more sophisticated but equally fatal way, all while missing the one rule that matters: don't be a sucker.",
+      "keywords": {
+        "chart": [
+          "buy the dip pattern",
+          "bull market blow-off reaction",
+          "points off the top"
+        ],
+        "news_sentiment": [
+          "retail investor sentiment",
+          "dip buying behavior",
+          "market top reaction"
+        ]
+      },
+      "content": "About the time I discovered what a small percentage of what I should have made I was getting I discovered something else, and that is that suckers differ among themselves according to the degree of experience.\n\nThe tyro knows nothing, and everybody, including himself, knows it. But the next, or second, grade thinks he knows a great deal and makes others feel that way too. He is the experienced sucker, who has studied — not the market itself but a few remarks about the market made by a still higher grade of suckers. The second-grade sucker knows how to keep from losing his money in some of the ways that get the raw beginner. It is this semisucker rather than the 100 per cent article who is the real all-the-year-round support of the commission houses. He lasts about three and a half years on an average, as compared with a single season of from three to thirty weeks, which is the usual Wall Street life of a first offender. It is naturally the semisucker who is always quoting the famous trading aphorisms and the various rules of the game. He knows all the don'ts that ever fell from the oracular lips of the old stagers — excepting the principal one, which is: Don't be a sucker!\n\nThis semisucker is the type that thinks he has cut his wisdom teeth because he loves to buy on declines. He waits for them. He measures his bargains by the number of points it has sold off from the top. In big bull markets the plain unadulterated sucker, utterly ignorant of rules and precedents, buys blindly because he hopes blindly. He makes most of the money — until one of the healthy reactions takes it away from him at one fell swoop. But the Careful Mike sucker does what I did when I thought I was playing the game intelligently — according to the intelligence of others. I knew I needed to change my bucket-shop methods and I thought I was solving my problem with any change, particularly one that assayed high gold values according to the experienced traders among the customers."
+    }
+  ]
+}

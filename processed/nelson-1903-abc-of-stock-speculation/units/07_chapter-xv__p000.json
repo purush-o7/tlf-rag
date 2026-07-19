@@ -1,0 +1,191 @@
+{
+  "book": "nelson-1903-abc-of-stock-speculation",
+  "chapter": "07_chapter-xv",
+  "passage": 0,
+  "units": [
+    {
+      "title": "Mechanics of Short Selling and the Loaning Rate",
+      "concept": "Short Selling",
+      "category": "general",
+      "tags": [
+        "bearish",
+        "short-selling",
+        "margin",
+        "borrowing",
+        "mechanics",
+        "stocks"
+      ],
+      "synopsis": "Explains the technical process of selling short (borrowing shares through a broker chain, posting cash security, later covering) and how the loaning rate on borrowed stock signals the size of the short interest.",
+      "signals": [
+        "loaning rate quoted flat (no interest paid to the short) signals strong demand to borrow the stock",
+        "loaning rate at a premium (short pays extra, e.g. 1-33 = $3.12/day per 100 shares) signals very large short interest",
+        "loaning rate below the going money rate indicates many traders are short and driving borrow demand",
+        "corners occur only about once in ten years but are destructive to shorts caught in them"
+      ],
+      "psychology": "The public distrusts short selling as unnatural because it means selling property one does not own, but the author argues it is normal, safe trading roughly half of every decade since active stocks are as easy to borrow as money.",
+      "keywords": {
+        "chart": [
+          "short interest",
+          "days to cover",
+          "borrow rate",
+          "margin loan"
+        ],
+        "news_sentiment": [
+          "short interest report",
+          "stock borrow fee",
+          "hard to borrow",
+          "short selling ban"
+        ]
+      },
+      "content": "A correspondent writes: \"You demonstrate that an operator in stocks ought to work on the short side of the market during about half of almost every decade. I feel some hesitation about selling property which I do not own. Will you not make it clear how the short side of the market is normal trading?\"\n\nIt is quite true that in each of the past four decades it would have been wise to have worked on the short side at least half of the time. It is also true that the public as a whole does not like short selling. It is true that corners occur at long intervals and are destructive to those caught therein. But they occur so seldom as to make them a very remote danger. There is about one in ten years.\n\nWe have explained the principle of short selling many times, but will state the process once more. A customer X directs Broker A to sell short 100 shares of Union Pacific at par. Broker B buys it. A, not having the stock goes to Broker C, and borrows from him 100 shares of Union Pacific, giving as security $10,000 in cash. This stock is then delivered by A to B, who pays A $10,000 therefor. Matters then rest until Union Pacific advances or declines enough to make X wish to close his account. He then directs A to buy Union Pacific, say at 95, and A gets the stock from Broker D. The stock thus obtained is delivered to C, who thereupon returns the money which he has had as security and $9,500 of the amount goes to D, leaving $500, less expenses, as the profit of X on the transaction.\n\nWhile X is waiting to see what the market is going to do C has the use of A's $10,000, and under ordinary conditions, pays interest on this money. This interest is called the loaning rate on stocks and is usually a little below the current rate for loans on collateral.\n\nThe lower these rates are, compared with the rate for money, the more demand there is to borrow that particular stock, and the loaning rate is the point to be watched by those who may be short, to see whether the short interest is large or small.\n\nIn case the demand to borrow a certain stock is very large, the loaning rate will be quoted flat, which means in the case cited that C would get the use of A's $10,000 without paying any interest. If the demand for the stock should be still greater, A might have not only to give C the $10,000 without interest, but pay C a small premium in addition. When the loaning rate of a stock is quoted at 1-33 it means that C gets his $10,000 from A, without interest, and in addition a premium of $3.12 a day for each 100 shares, which has to be paid by X, who must also pay all dividends that may be declared on the stock.\n\nIn ordinary lines of business, selling short with the idea of borrowing for delivery would be impossible. In the stock market it is impracticable to sell distributed bonds or investment stocks short because such securities are held by investors, and are not carried in quantity by brokers, hence, could not be readily borrowed. But, in active stocks, there is no difficulty whatever in borrowing.\n\nThe reason is this: Every broker who carries many stocks employs a great deal more money than he possesses. In theory, a broker carrying for a customer 100 shares of Union Pacific at par would make up the money for the purchase by using $1,000 belonging to the customer, $1,000 of the money of the brokerage firm, and then borrow $8,000 from a bank on the security of the 100 shares of stock purchased.\n\nAn active broker, consequently, is always a large borrower of money, and when he borrows from a bank he is expected to put up 20 per cent margin on his loan. But if he can lend stocks he gets the full value of the stock and does not have to put up any of his own money or of his customer's money. Hence, every broker is willing to lend stocks, particularly when the demand for stock is sufficient to make the rate of interest lower than the market rate, as the broker in this case makes a profit by charging his customer who is long 5 or 6 per cent interest, while he perhaps secures his money without any cost through lending the stock flat.\n\nThis, from the standpoint of the short seller, is what makes his operation practically safe. Ordinarily, it is just as easy to borrow active stocks as it is to borrow money, and squeezes of shorts through inability to borrow are little if any more frequent than squeezes of \"longs\" through the difficulty of brokers in borrowing money."
+    },
+    {
+      "title": "Short Squeezes: Natural and Manipulated",
+      "concept": "Short Squeeze",
+      "category": "price-action",
+      "tags": [
+        "bullish",
+        "short-squeeze",
+        "manipulation",
+        "covering",
+        "reversal",
+        "stocks"
+      ],
+      "synopsis": "Describes how short squeezes arise either naturally or through deliberate manipulation of the stock-loan supply, forcing shorts to cover and temporarily spiking the price before it resumes its prior trend.",
+      "signals": [
+        "friends of a property persuade holders to withhold stock from the loan market for a day or two",
+        "loaning rate spikes sharply (author cites up to a fraction of a percent per day or higher) as borrowed stock is recalled",
+        "shorts cover in a panic, driving the price up for about two to three days",
+        "price typically falls back below the squeeze level once holders resume selling or lending the stock",
+        "a persistent, large short interest that keeps a stock lending at a premium for a long time is treated as near-certain evidence of an eventual decline"
+      ],
+      "psychology": "Shorts become alarmed when they cannot borrow stock to maintain their position and are forced to buy back in fear, temporarily overpowering the underlying trend; manipulators exploit this fear deliberately by choking the loan supply.",
+      "keywords": {
+        "chart": [
+          "short squeeze spike",
+          "v-shaped reversal",
+          "borrow rate spike",
+          "volume spike on cover"
+        ],
+        "news_sentiment": [
+          "short squeeze",
+          "shorts covering",
+          "stock recalled from loan",
+          "borrow rate surge"
+        ]
+      },
+      "content": "Squeezes of shorts sometimes develop themselves and are sometimes manipulated. When friends of a property see a large short interest they sometimes try to persuade holders of the stock to agree not to lend it for a day or two and thus scare shorts to cover by difficulty in borrowing. If this undertaking is successful brokers are notified to return borrowed stock, and when they try to borrow elsewhere they find little offering. The loaning rate possibly runs up to a fraction of a per cent a day, or perhaps higher.\n\nShorts are alarmed and cover, advancing the price of the stock and enabling holders to sell at a profit. Such a squeeze usually lasts only two or three days, as by that time the advanced price leads those who have the stock to either sell it or lend it, and the price then usually goes lower than before. Sometimes there is a short interest so large and so persistent as to keep a stock lending at a premium for some time. This is usually almost certain evidence of decline, but the expenses of premiums and the necessity of paying dividends sometimes eat up the profits so that but little remains even after considerable fall in price. Mr. Gould is said to have once remained short of New York Central over four years, and to have had a large profit as between his buying and his selling price, but to have had the greater part of it eaten up in dividends."
+    },
+    {
+      "title": "Criteria for Selecting a Stock to Sell Short",
+      "concept": "Short Sale Candidate Selection",
+      "category": "risk",
+      "tags": [
+        "bearish",
+        "stock-selection",
+        "overvaluation",
+        "dividends",
+        "swing-trading",
+        "position-sizing"
+      ],
+      "synopsis": "Lays out a checklist for choosing which stock to sell short: overpriced relative to shrinking future value, active and large-capital, widely distributed, high-priced with dividend risk, and traded around swings while holding a core position through the larger move.",
+      "signals": [
+        "price is above intrinsic value and future value appears to be shrinking",
+        "an active, large-capital, old stock with wide (not concentrated) distribution",
+        "a high-priced stock with a reasonable probability that dividends will be reduced or passed",
+        "sell on advances, cover part on moderate declines (roughly 4-5 points) while the market stays steady",
+        "hold a core short position through temporary swings once the market turns distinctly weak"
+      ],
+      "psychology": "",
+      "keywords": {
+        "chart": [
+          "overbought at highs",
+          "distribution",
+          "large float",
+          "swing high"
+        ],
+        "news_sentiment": [
+          "dividend cut",
+          "dividend suspended",
+          "overvalued stock",
+          "earnings decline"
+        ]
+      },
+      "content": "In picking out a stock to sell short, the first consideration ought to be that the price is above value, and that future value appears to be shrinking. It should be an active stock and, if possible, a stock of large capital. It should be an old stock by preference, which means having wide distribution instead of concentrated ownership. By preference it should be a high priced stock with a reasonable probability that dividends will be reduced or passed. Such a stock should be sold on advances and bought in on moderate declines, say 4 or 5 points, as long as the market seems to be reasonably steady. But, if the market becomes distinctly weak, only part of the short stock should be bought in with the hope that some short interest may be established at a price so high as to be out of reach of temporary swings. The best profits in the stock market are made by people who get long or short at extremes and stay for months or years before they take their profit."
+    },
+    {
+      "title": "Panic Declines Erase Value Distinctions, Then Value Reasserts",
+      "concept": "Flight from Quality in Panics",
+      "category": "price-action",
+      "tags": [
+        "bearish",
+        "panic",
+        "capitulation",
+        "recovery",
+        "value",
+        "general-decline"
+      ],
+      "synopsis": "In a violent general decline all stocks fall together regardless of merit, because holders sell their best (least shorted) stocks first and find no covering demand for them; but on recovery, and over the longer run, the genuinely good stock recovers faster and holds up better than the poor one as intrinsic value reasserts itself.",
+      "signals": [
+        "in a violent or continued decline, good and bad stocks fall together with no clear demand distinction",
+        "a high-quality stock can fall harder than a low-quality one in a panic because there is little short interest in it to generate covering demand",
+        "on recovery, the higher-quality stock rebounds faster and further than the poor stock",
+        "over months of trading, the better stock ends up notably higher than the poor one even if they moved together during swings",
+        "a stock whose underlying value is genuinely improving can advance even during a broader bear market"
+      ],
+      "psychology": "During a margin call or panic, holders sell their best stocks first because those are the ones with buyers; but since good stocks have little short interest, there's no short-covering demand to cushion the drop, and only later does investment demand step in to mark the divergence between good and bad.",
+      "keywords": {
+        "chart": [
+          "panic decline",
+          "capitulation low",
+          "V-shaped recovery",
+          "flight to quality",
+          "sector divergence"
+        ],
+        "news_sentiment": [
+          "market panic",
+          "margin call selling",
+          "flight to quality",
+          "earnings-driven divergence"
+        ]
+      },
+      "content": "The question is frequently asked whether in taking a bearish view of the general market it is expected that all stocks will go down together or that some will fall and others not.\n\nThe answer to this question takes two forms — the first is the speculative movement; the second the effect of values. When the market goes down, especially if the decline is violent or continued, all stocks fall; not perhaps equally, but enough to be regarded as participating fully in a general decline. Indeed, it often happens that a stock of admitted large value will fall more in a panic than a stock of little value.\n\nThe reason is that when people have been carrying various stocks, some good and some bad, and a time comes when they are obliged to suddenly furnish additional margin or reduce their commitments, they try to sell the stocks for which they think the market will be best, namely, their best stocks. But the very merit of such stocks prevents the existence of a short interest, hence when considerable amounts are offered in a panic there is no demand for covering purposes, and, in fact, no demand except from investors who may not know of the decline or who may not have money for investment at that particular moment. Consequently the good stock drops until it meets an investment demand somewhere. This condition was illustrated by the action of Delaware & Hudson in the panic of May 9, 1901. It had nearly, if not quite, the largest decline of any stock on the list, falling in half an hour from 160 to 105, chiefly because people generally did not know the price at which stock was being offered.\n\nIt may be accepted, therefore, that in a general decline merit in a stock will not count for the time being. Good and bad will decline measurably alike. But here comes in a marked distinction. When the recovery comes, a day or a week later, the good stock will recover more and hold its recovery better than the poor stock. Delaware & Hudson is again a good illustration. After the quotation of 105 was printed on May 9 orders to buy the stock came from all sections, and in another hour the price was in the neighborhood of 150.\n\nValue will always work out in the course of time. A stock intrinsically cheap and a stock intrinsically dear may be selling at the same price at a given time. As the result of six months' trading they may have presented the appearance of moving together in most of the fluctuations, but at the end of the period the good stock will be 10 points higher than the poor one, the difference representing a little smaller decline and a little better rally in each of five or six swings.\n\nThis exactly describes what will occur all through the market during the next bear period, whenever that period comes. There will be a sifting of the better from the worse, visible enough at a distance, but not conspicuous at any particular stage in the process.\n\nWhere there is a great change in the value of a stock it will advance in a bear period. The market as a whole declined from 1881 to 1885, but in that period Manhattan, while participating in most of the market swings, went from the neighborhood of 39 to the neighborhood of par, because the increased earnings of the company increased value steadily and largely during that time."
+    },
+    {
+      "title": "Trading by Relative Value and Hedged Pair Positions",
+      "concept": "Pairs Trading (Long/Short Hedge)",
+      "category": "risk",
+      "tags": [
+        "neutral",
+        "pairs-trade",
+        "hedge",
+        "relative-value",
+        "long-short",
+        "stocks"
+      ],
+      "synopsis": "Advises operators to trade based on a conviction of which stocks are above or below their true value, and describes the practice of hedging by going long a stock that is undervalued while shorting one that is overvalued in the same group, so each position protects the other while the general market's direction is unclear.",
+      "signals": [
+        "sell stocks believed above their value when they are showing strength, buy them back on the next general decline",
+        "buy stocks believed below their value for a rally, sell on a moderate profit",
+        "in a doubtful/unclear market, pair a short in a conspicuously overvalued stock with a long in a conspicuously undervalued one in the same sector",
+        "historical example pairs: long Northwest / short St. Paul; long Manhattan / short Metropolitan or Brooklyn"
+      ],
+      "psychology": "Pairing an overvalued short against an undervalued long lets a trader express a relative-value view without needing to be right about the market's overall direction, since one leg hedges the other until the broader trend clarifies.",
+      "keywords": {
+        "chart": [
+          "relative strength",
+          "spread trade",
+          "long-short pair",
+          "sector divergence"
+        ],
+        "news_sentiment": [
+          "pairs trade",
+          "relative value",
+          "sector rotation",
+          "long/short hedge fund strategy"
+        ]
+      },
+      "content": "The practical lesson is that a stock operator should not deal in stocks unless he thinks he knows their value, nor unless he can watch conditions so as to recognize changes in value as they come along. He should then have at least a conviction as to what stocks are above their value and what are below their value at a given time. If the main tendency of the market is downward, he should sell stocks which he believes to be above their value when they are very strong, taking them in on the next general decline. In buying for a rally, he should invariably take the stocks that are below their value, selling them also when a moderate profit is shown.\n\nWhen the market appears in a doubtful position it is sometimes wise to sell short a stock that is conspicuously above its value and buy a stock which is conspicuously below its value, believing that one will protect the other until the position of the general market becomes clear. It was formerly very popular for traders to be long of Northwest and short of St. Paul, usually with good results.\n\nDuring the past year (1901-2) there have been operators who have aimed to be long of Manhattan and short of either Metropolitan or Brooklyn on the same line of rea-"
+    }
+  ]
+}

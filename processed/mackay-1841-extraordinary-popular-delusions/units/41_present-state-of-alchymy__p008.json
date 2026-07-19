@@ -1,0 +1,156 @@
+{
+  "book": "mackay-1841-extraordinary-popular-delusions",
+  "chapter": "41_present-state-of-alchymy",
+  "passage": 8,
+  "units": [
+    {
+      "title": "Everyday Omens and the Instinct to Read Signs into Random Events",
+      "concept": "Apophenia / Illusory Pattern Recognition",
+      "category": "behavioral-bias",
+      "tags": [
+        "superstition",
+        "pattern-seeking",
+        "apophenia",
+        "fear",
+        "greed",
+        "folklore",
+        "cross-cultural",
+        "neutral"
+      ],
+      "synopsis": "People habitually assign predictive meaning to trivial, unrelated events (a piebald horse, an itch, a sneeze), and this instinct is not culture-specific but appears everywhere in slightly different local dress.",
+      "signals": [
+        "Arbitrary or coincidental events treated as predictive of future outcomes",
+        "Rules multiplying without any underlying evidence (e.g. wilful vs. accidental act changing the 'omen')",
+        "Same underlying impulse recurring across unrelated cultures with only surface details changed",
+        "Trivial stimuli (an itch, a stray animal) inflating into hope or dread disproportionate to their actual significance"
+      ],
+      "psychology": "A craving to reduce uncertainty about the future drives people to invent causal or predictive links between unrelated events and outcomes; the same fear/hope response recurs regardless of the specific 'signal' used, and even trivial stimuli are enough to trigger it.",
+      "keywords": {
+        "chart": [
+          "spurious correlation",
+          "overfitting signals",
+          "false pattern confirmation",
+          "random noise mistaken for signal"
+        ],
+        "news_sentiment": [
+          "superstition",
+          "lucky charm trading",
+          "gut feeling market call",
+          "folklore belief",
+          "irrational omen"
+        ]
+      },
+      "content": "Among good omens, one of the most conspicuous is to meet a piebald horse.\nTo meet two of these animals is still more fortunate; and if on such an\noccasion you spit thrice, and form any reasonable wish, it will be\ngratified within three days. It is also a sign of good fortune if you\ninadvertently put on your stocking wrong side out. If you wilfully wear\nyour stocking in this fashion, no good will come of it. It is very lucky\nto sneeze twice; but if you sneeze a third time, the omen loses its power,\nand your good fortune will be nipped in the bud. If a strange dog follow\nyou, and fawn on you, and wish to attach itself to you, it is a sign of\nvery great prosperity. Just as fortunate is it if a strange male cat comes\nto your house and manifests friendly intentions towards your family. If a\nshe cat, it is an omen, on the contrary, of very great misfortune. If a\nswarm of bees alight in your garden, some very high honour and great joys\nawait you.\n\nBesides these glimpses of the future, you may know something of your fate\nby a diligent attention to every itching that you may feel in your body.\nThus, if the eye or the nose itches, it is a sign you will be shortly\nvexed; if the foot itches, you will tread upon strange ground; and if the\nelbow itches, you will change your bedfellow. Itching of the right hand\nprognosticates that you will soon have a sum of money; and, of the left,\nthat you will be called upon to disburse it.\n\nThese are but a few of the omens which are generally credited in modern\nEurope. A complete list of them would fatigue from its length, and sicken\nfrom its absurdity. It would be still more unprofitable to attempt to\nspecify the various delusions of the same kind which are believed among\noriental nations. Every reader will remember the comprehensive formula of\ncursing preserved in _Tristram Shandy_--curse a man after any fashion you\nremember or can invent, you will be sure to find it there. The oriental\ncreed of omens is not less comprehensive. Every movement of the body,\nevery emotion of the mind, is at certain times an omen. Every form and\nobject in nature, even the shape of the clouds and the changes of the\nweather; every colour, every sound, whether of men or animals, or birds or\ninsects, or inanimate things, is an omen. Nothing is too trifling or\ninconsiderable to inspire a hope which is not worth cherishing, or a fear\nwhich is sufficient to embitter existence."
+    },
+    {
+      "title": "Mother Bridget's Dream and Omen Book: Ritualized Fortune-Telling Recipes",
+      "concept": "Ritualized Confirmation-Seeking",
+      "category": "behavioral-bias",
+      "tags": [
+        "ritual",
+        "confirmation-bias",
+        "superstition",
+        "divination",
+        "folklore",
+        "neutral",
+        "process"
+      ],
+      "synopsis": "A catalogue of elaborate, highly specific rituals tied to particular calendar days, each promising that following the exact procedure will reveal one's future — illustrating how people manufacture rigid, complicated 'systems' to feel they are extracting certainty from chance.",
+      "signals": [
+        "Highly specific step-by-step procedures (exact ingredients, timing, wording) claimed to guarantee a predictive result",
+        "Claims that the method 'fails' only if not followed exactly, insulating the belief from disconfirmation",
+        "Different rituals for different calendar dates, each with its own self-contained mythology",
+        "Promise of certainty ('success') attached to mechanical repetition of a ritual rather than evidence"
+      ],
+      "psychology": "Elaborate, rule-bound rituals give practitioners an illusion of control and agency over an unknowable future; the specificity and difficulty of the procedure itself lends the outcome false credibility, and failure can always be blamed on imperfect execution rather than the method being baseless.",
+      "keywords": {
+        "chart": [
+          "rigid trading system rules",
+          "curve-fitted indicator recipe",
+          "unfalsifiable strategy criteria"
+        ],
+        "news_sentiment": [
+          "fortune telling",
+          "divination ritual",
+          "market ritual belief",
+          "confirmation bias process"
+        ]
+      },
+      "content": "From the belief in omens springs the superstition that has, from very\nearly ages, set apart certain days, as more favourable than others, for\nprying into the secrets of futurity. The following, copied verbatim from\nthe popular _Dream and Omen Book_ of Mother Bridget, will shew the belief\nof the people of England at the present day. Those who are curious as to\nthe ancient history of these observances, will find abundant aliment in\nthe _Every-day Book_.\n\n\"_The 1st of January._--If a young maiden drink, on going to bed, a pint\nof cold spring water, in which is beat up an amulet, composed of the yolk\nof a pullet's egg, the legs of a spider, and the skin of an eel pounded,\nher future destiny will be revealed to her in a dream. This charm fails of\nits effect if tried any other day of the year.\n\n\"_Valentine Day._--Let a single woman go out of her own door very early in\nthe morning, and if the first person she meets be a woman, she will not be\nmarried that year; if she meet a man she will be married within three\nmonths.\n\n\"_Lady Day._--The following charm may be tried this day with certain\nsuccess: String thirty-one nuts on a string, composed of red worsted mixed\nwith blue silk, and tie it round your neck on going to bed, repeating\nthese lines:\n\n\"Oh, I wish! oh, I wish to see\nWho my true love is to be!\n\nShortly after midnight, you will see your lover in a dream, and be\ninformed at the same time of all the principal events of your future life.\n\n\"_St. Swithin's Eve._--Select three things you most wish to know; write\nthem down with a new pen and red ink on a sheet of fine wove paper, from\nwhich you must previously cut off all the corners and burn them. Fold the\npaper into a true lover's knot, and wrap round it three hairs from your\nhead. Place the paper under your pillow for three successive nights, and\nyour curiosity to know the future will be satisfied.\n\n\"_St. Mark's Eve._--Repair to the nearest churchyard as the clock strikes\ntwelve, and take from a grave on the south side of the church three tufts\nof grass (the longer and ranker the better), and on going to bed place\nthem under your pillow, repeating earnestly three several times,\n\n'The Eve of St. Mark by prediction is blest,\nSet therefore my hopes and my fears all to rest:\nLet me know my fate, whether weal or woe;\nWhether my rank's to be high or low;\nWhether to live single, or be a bride,\nAnd the destiny my star doth provide.'\n\nShould you have no dream that night, you will be single and miserable all\nyour life. If you dream of thunder and lightning, your life will be one of\ngreat difficulty and sorrow.\n\n\"_Candlemas Eve._--On this night (which is the purification of the Virgin\nMary), let three, five, seven, or nine young maidens assemble together in\na square chamber. Hang in each corner a bundle of sweet herbs, mixed with\nrue and rosemary. Then mix a cake of flour, olive-oil, and white sugar;\nevery maiden having an equal share in the making and the expense of it.\nAfterwards it must be cut into equal pieces, each one marking the piece as\nshe cuts it with the initials of her name. It is then to be baked one hour\nbefore the fire, not a word being spoken the whole time, and the maidens\nsitting with their arms and knees across. Each piece of cake is then to be\nwrapped up in a sheet of paper, on which each maiden shall write the love\npart of Solomon's Songs. If she put this under her pillow she will dream\ntrue. She will see her future husband and every one of her children, and\nwill know besides whether her family will be poor or prosperous, a comfort\nto her or the contrary.\n\n\"_Midsummer._--Take three roses, smoke them with sulphur, and exactly at\nthree in the day bury one of the roses under a yew-tree; the second in a\nnewly-made grave, and put the third under your pillow for three nights,\nand at the end of that period burn it in a fire of charcoal. Your dreams\nduring that time will be prophetic of your future destiny, and, what is\nstill more curious and valuable, says Mother Bridget, the man whom you are\nto wed will enjoy no peace till he comes and visits you. Besides this, you\nwill perpetually haunt his dreams.\n\n\"_St. John's Eve._--Make a new pincushion of the very best black velvet\n(no inferior quality will answer the purpose), and on one side stick your\nname at full length with the very smallest pins that can be bought (none\nother will do). On the other side make a cross with some very large pins,\nand surround it with a circle. Put this into your stocking when you take\nit off at night, and hang it up at the foot of the bed. All your future\nlife will pass before you in a dream.\n\n\"_First New Moon of the year._--On the first new moon in the year take a\npint of clear spring water, and infuse into it the _white_ of an egg laid\nby a _white_ hen, a glass of _white_ wine, three almonds peeled _white_,\nand a tablespoonful of _white_ rose-water. Drink this on going to bed, not\nmaking more nor less than three draughts of it; repeating the following\nverses three several times in a clear distinct voice, but not so loud as\nto be overheard by any body:\n\n'If I dream of water pure\nBefore the coming morn,\n'Tis a sign I shall be poor,\nAnd unto wealth not born.\nIf I dream of tasting beer,\nMiddling then will be my cheer--\nChequer'd with the good and bad,\nSometimes joyful, sometimes sad;\nBut should I dream of drinking wine,\nWealth and pleasure will be mine.\nThe stronger the drink, the better the cheer--\nDreams of my destiny, appear, appear!'\n\n\"_Twenty-ninth of February._--This day, as it only occurs once in four\nyears, is peculiarly auspicious to those who desire to have a glance at\nfuturity, especially to young maidens burning with anxiety to know the\nappearance and complexion of their future lords. The charm to be adopted\nis the following: Stick twenty-seven of the smallest pins that are made,\nthree by three, into a tallow candle. Light it up at the wrong end, and\nthen place it in a candlestick made out of clay, which must be drawn from\na virgin's grave. Place this on the chimney-place, in the left-hand\ncorner, exactly as the clock strikes twelve, and go to bed immediately.\nWhen the candle is burnt out, take the pins and put them into your left\nshoe; and before nine nights have elapsed your fate will be revealed to\nyou.\""
+    },
+    {
+      "title": "The Enduring but Diminishing Human Desire to Know the Future",
+      "concept": "Uncertainty Aversion / Predictive Compulsion",
+      "category": "psychology",
+      "tags": [
+        "uncertainty",
+        "fear",
+        "universality",
+        "decline",
+        "neutral",
+        "long-term",
+        "sentiment"
+      ],
+      "synopsis": "The impulse behind omen-belief is the same everywhere — a refusal to accept that the future is concealed — and while such follies persist among the credulous, their social credibility has visibly diminished over time.",
+      "signals": [
+        "Same underlying anxiety about the unknown expressed through locally-flavored customs",
+        "Practitioners of prediction losing public standing and operating with less openness than before",
+        "Persistent demand for certainty even as the specific superstitious vehicles for it fall out of favor"
+      ],
+      "psychology": "Fear of death and misfortune sustains a perpetual demand for certainty about the future among the credulous and anxious, even as rational critique erodes the social legitimacy of the specific superstitions used to satisfy that demand — the underlying craving outlasts any one belief system.",
+      "keywords": {
+        "chart": [
+          "long-term sentiment cycle",
+          "declining reliance on gut-feel signals",
+          "erosion of discredited indicators"
+        ],
+        "news_sentiment": [
+          "market uncertainty",
+          "fear of the unknown",
+          "loss of credibility",
+          "crowd anxiety",
+          "declining superstition"
+        ]
+      },
+      "content": "We have now taken a hasty review of the various modes of seeking to\ndiscover the future, especially as practised in modern times. The main\nfeatures of the folly appear essentially the same in all countries.\nNational character and peculiarities operate some difference of\ninterpretation. The mountaineer makes the natural phenomena which he most\nfrequently witnesses prognosticative of the future. The dweller in the\nplains, in a similar manner, seeks to know his fate among the signs of the\nthings that surround him, and tints his superstition with the hues of his\nown clime. The same spirit animates them all--the same desire to know that\nwhich Infinite Mercy has concealed. There is but little probability that\nthe curiosity of mankind in this respect will ever be wholly eradicated.\nDeath and ill fortune are continual bugbears to the weak-minded, the\nirreligious, and the ignorant; and while such exist in the world, divines\nwill preach upon its impiety and philosophers discourse upon its absurdity\nin vain. Still it is evident that these follies have greatly diminished.\nSoothsayers and prophets have lost the credit they formerly enjoyed, and\nskulk in secret now where they once shewed their faces in the blaze of\nday. So far there is manifest improvement."
+    },
+    {
+      "title": "The Magnetisers: Belief and Imagination as a Cure — the Placebo Effect",
+      "concept": "Placebo Effect (Belief-Driven Outcomes)",
+      "category": "behavioral-bias",
+      "tags": [
+        "belief",
+        "confidence",
+        "suggestion",
+        "placebo",
+        "self-fulfilling",
+        "bullish",
+        "sentiment"
+      ],
+      "synopsis": "Imagination and confidence alone, independent of any real substance behind them, can produce genuine physical results — illustrated by the Prince of Orange curing scurvy-stricken soldiers with a fake 'rare medicine' that was really just camomile and wormwood, and by the harmful mirror-image effect seen in witchcraft-induced hysteria.",
+      "signals": [
+        "An intervention with no real underlying substance still produces measurable positive results because participants trust it",
+        "Authority or ceremony ('greatest value and extremest rarity') amplifying the credibility, and thus the effect, of an otherwise ordinary intervention",
+        "The same suggestion mechanism working in reverse to produce harm (fear-induced hysteria from perceived curses) as well as benefit",
+        "Gratitude and increased trust in the authority figure following the perceived 'cure', reinforcing the belief loop"
+      ],
+      "psychology": "Faith in an authority or a ritual can be sufficient by itself to produce real outcomes — positive when framed as healing, negative when framed as a curse — because the mind's expectation, not the actual content of the intervention, drives the physical or behavioral response; this is the same suggestion mechanism whether the frame is medical, religious, or otherwise.",
+      "keywords": {
+        "chart": [
+          "self-fulfilling prophecy price move",
+          "confidence-driven rally",
+          "sentiment-led breakout without fundamentals"
+        ],
+        "news_sentiment": [
+          "placebo effect",
+          "power of suggestion",
+          "market confidence",
+          "authority-driven belief",
+          "self-fulfilling prophecy",
+          "crowd faith"
+        ]
+      },
+      "content": "THE MAGNETISERS.\n\nSome deemed them wondrous wise, and some believed them mad.\n_Beattie's Minstrel_.\n\n[Illustration: T]\n\nThe wonderful influence of imagination in the cure of diseases is well\nknown. A motion of the hand, or a glance of the eye, will throw a weak and\ncredulous patient into a fit; and a pill made of bread, if taken with\nsufficient faith, will operate a cure better than all the drugs in the\npharmacopoeia. The Prince of Orange, at the siege of Breda, in 1625, cured\nall his soldiers, who were dying of the scurvy, by a philanthropic piece\nof quackery, which he played upon them with the knowledge of the\nphysicians, when all other means had failed.[64] Many hundreds of\ninstances, of a similar kind, might be related, especially from the\nhistory of witchcraft. The mummeries, strange gesticulations, and\nbarbarous jargon of witches and sorcerers, which frightened credulous and\nnervous women, brought on all those symptoms of hysteria and other similar\ndiseases, so well understood now, but which were then supposed to be the\nwork of the Devil, not only by the victims and the public in general, but\nby the operators themselves.\n\n[64] See Van der Mye's account of the siege of Breda. The\ngarrison, being afflicted with scurvy, the Prince of Orange\nsent the physicians two or three small phials, containing a\ndecoction of camomile, wormwood, and camphor, telling them to\npretend that it was a medicine of the greatest value and\nextremest rarity, which had been procured with very much\ndanger and difficulty from the East; and so strong, that two\nor three drops would impart a healing virtue to a gallon of\nwater. The soldiers had faith in their commander; they took\nthe medicine with cheerful faces, and grew well rapidly. They\nafterwards thronged about the prince in groups of twenty and\nthirty at a time, praising his skill, and loading him with\nprotestations of gratitude."
+    }
+  ]
+}

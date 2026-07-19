@@ -1,0 +1,158 @@
+{
+  "book": "lefevre-1923-reminiscences-of-a-stock-operator",
+  "chapter": "09_r-fifteen",
+  "passage": 17,
+  "units": [
+    {
+      "title": "The Speculator's Inherent Risks and Deadly Enemies",
+      "concept": "Ignorance, Greed, Fear, and Hope",
+      "category": "psychology",
+      "tags": [
+        "neutral",
+        "risk",
+        "fear",
+        "greed",
+        "hope",
+        "ignorance",
+        "misinformation"
+      ],
+      "synopsis": "Speculation carries irreducible risks from chance events and human nature, and the speculator's deadly enemies — ignorance, greed, fear and hope — cannot be legislated away; deliberate misinformation is a further, disguised source of loss.",
+      "signals": [],
+      "psychology": "Losses stem not only from bad luck or bad plans but from the trader's own greed, fear, and hope, plus vulnerability to camouflaged misinformation that exploits those same emotions.",
+      "keywords": {
+        "chart": [],
+        "news_sentiment": [
+          "market speculation risk",
+          "trader psychology greed fear",
+          "deliberate misinformation stocks"
+        ]
+      },
+      "content": "S peculation in stocks will never disappear. It isn't desirable that it should. It cannot be checked by warnings as to its dangers. You cannot prevent people from guessing wrong no matter how able or how experienced they may be. Carefully laid plans will miscarry because the unexpected and even the unexpectable will happen. Disaster may come from a convulsion of nature or from the weather, from your own greed or from some man's vanity; from fear or from uncontrolled hope. But apart from what one might call his natural foes, a speculator in stocks has to contend with certain practices or abuses that are indefensible normally as well as commercially.\n\nThere are many thousands of people who buy and sell stocks speculatively but the number of those who speculate profitably is small. As the public always is \"in\" the market to some extent, it follows that there are losses by the public all the time. The speculator's deadly enemies are: Ignorance, greed, fear and hope. All the statute books in the world and all the rules of all the Exchanges on earth cannot eliminate these from the human animal. Accidents which knock carefully conceived plans skyhigh also are beyond regulation by bodies of cold-blooded economists or warm-hearted philanthropists. There remains another source of loss and that is, deliberate misinformation as distinguished from straight tips. And because it is apt to come to a stock trader variously disguised and camouflaged, it is the more insidious and dangerous."
+    },
+    {
+      "title": "Market Evolution: Regulation Improves, Complexity Grows",
+      "concept": null,
+      "category": "general",
+      "tags": [
+        "neutral",
+        "market-structure",
+        "regulation",
+        "complexity",
+        "history"
+      ],
+      "synopsis": "Since the bucket-shop era, exchange regulation has genuinely improved, but speculation has grown harder because the number of actively traded stocks and industries a trader must track has multiplied.",
+      "signals": [],
+      "psychology": "The persistence of remaining abuses is attributed to Wall Street's ingrained conservatism rather than deliberate wrongdoing.",
+      "keywords": {
+        "chart": [],
+        "news_sentiment": [
+          "stock exchange regulation history",
+          "bucket shops",
+          "market breadth number of listed stocks"
+        ]
+      },
+      "content": "As I look back and consider what were the common practices twenty-five years ago when I first came to Wall Street, I have to admit that there have been many changes for the better. The old-fashioned bucket shops are gone, though bucketeering \"brokerage\" houses still prosper at the expense of men and women who persist in playing the game of getting rich quick. The Stock Exchange is doing excellent work not only in getting after these out-and-out swindlers but in insisting upon strict adherence to its rules by its own members. Many wholesome regulations and restrictions are now strictly enforced but there is still room for improvement. The ingrained conservatism of Wall Street rather than ethical callousness is to blame for the persistence of certain abuses.\n\nDifficult as profitable stock speculation always has been it is becoming even more difficult every day. It was not so long ago when a real trader could have a good working knowledge of practically every stock on the list. In 1901, when J. P. Morgan brought out the United States Steel Corporation, which was merely a consolidation of lesser consolidations most of which were less than two years old, the Stock Exchange had 275 stocks on its list and about 100 in its \"unlisted department\"; and this included a lot that a chap didn't have to know anything about because they were small issues, or inactive by reason of being minority or guaranteed stocks and therefore lacking in speculative attractions. In fact, an overwhelming majority were stocks in which there had not been a sale in years. Today there are about 900 stocks on the regular list and in our recent active markets about 600 separate issues were traded in. Moreover, the old groups or classes of stocks were easier to keep track of. They not only were fewer but the capitalization was smaller and the news a trader had to be on the lookout for did not cover so wide a field. But today, a man is trading in everything; almost every industry in the world is represented. It requires more time and more work to keep posted and to that extent speculation has become much more difficult for those who operate intelligently."
+    },
+    {
+      "title": "Tips, Rumours, and Anonymous \"Semi-Official\" Statements",
+      "concept": null,
+      "category": "behavioral-bias",
+      "tags": [
+        "neutral",
+        "rumor",
+        "tips",
+        "misinformation",
+        "anonymity",
+        "bullish",
+        "greed"
+      ],
+      "synopsis": "Outsiders trade on tips and rumors, and the most dangerous form is the anonymous, authoritative-sounding press quote (\"a leading banker,\" \"a prominent director\") that the public has no way to verify or hold accountable.",
+      "signals": [
+        "news items quoting an unnamed 'leading insider', 'prominent director', 'high official', or 'someone in authority'",
+        "bullish claims in tickers/newspapers with no attributable named source",
+        "surplus-holding sellers (dealers, manipulators, pools) circulating bullish items to aid disposal"
+      ],
+      "psychology": "The public trusts tips from well-meaning friends and authority-sounding anonymous quotes, but has no protection against either ordinary bad tips or deliberately planted rumors designed to move the market.",
+      "keywords": {
+        "chart": [],
+        "news_sentiment": [
+          "unnamed insider quote",
+          "anonymous banker statement",
+          "wall street rumor",
+          "semi-official bullish news"
+        ]
+      },
+      "content": "The average outsider, of course, trades either on tips or on rumours, spoken or printed, direct or implied. Against ordinary tips you cannot guard. For instance, a lifelong friend sincerely desires to make you rich by telling you what he has done, that is, to buy or sell some stock. His intent is good. If the tip goes wrong what can you do? Also against the professional or crooked tipster the public is protected to about the same extent that he is against gold-bricks or wood-alcohol. But against the typical Wall Street rumours, the speculating public has neither protection nor redress. Wholesale dealers in securities, manipulators, pools and individuals resort to various devices to aid them in disposing of their surplus holdings at the best possible prices. The circulation of bullish items by the newspapers and the tickers is the most pernicious of all.\n\nGet the slips of the financial news-agencies any day and it will surprise you to see how many statements of an implied semi-official nature they print. The authority is some \"leading insider\" or \"a prominent director\" or \"a high official\" or someone \"in authority\" who presumably knows what he is talking about. Here are today's slips. I pick an item at random. Listen to this: \"A leading banker says it is too early yet to expect a declining market.\"\n\nDid a leading banker really say that and if he said it why did he say it? Why does he not allow his name to be printed? Is he afraid that people will believe him if he does?\n\nHere is another one about a company the stock of which has been active this week. This time the man who makes the statement is a \"prominent director.\" Now which—if any—of the company's dozen directors is doing the talking? It is plain that by remaining anonymous nobody can be blamed for any damage that may be done by the statement."
+    },
+    {
+      "title": "Manipulation Behind Advances and the Public's Craving for Explanations",
+      "concept": "Manufactured News for Distribution",
+      "category": "behavioral-bias",
+      "tags": [
+        "bullish",
+        "manipulation",
+        "distribution",
+        "insiders",
+        "anonymity",
+        "greed"
+      ],
+      "synopsis": "Nearly every advance in an individual stock involves insider manipulation aimed solely at selling at the best profit, and manipulators feed the public's demand for a reason with anonymous bullish 'explanations' engineered to facilitate that distribution.",
+      "signals": [
+        "a stock advance accompanied by press 'explanations' attributed to unnamed insiders or directors",
+        "broker customers demanding to know why a stock is rising",
+        "a wave of unnamed bullish statements calculated to make the public buy or hold"
+      ],
+      "psychology": "The public wants a credible reason before it will buy or hold, so insiders supply authoritative-sounding but unaccountable anonymous commentary that converts show-me skepticism into credulous buying — enabling insiders to sell into that demand.",
+      "keywords": {
+        "chart": [],
+        "news_sentiment": [
+          "anonymous bullish article",
+          "insider explains stock rise",
+          "unnamed director statement",
+          "manipulation distribution"
+        ]
+      },
+      "content": "Quite apart from the intelligent study of speculation everywhere the trader in stocks must consider certain facts in connection with the game in Wall Street. In addition to trying to determine how to make money one must also try to keep from losing money. It is almost as important to know what not to do as to know what should be done. It is therefore well to remember that manipulation of some sort enters into practically all advances in individual stocks and that such advances are engineered by insiders with one object in view and one only and that is to sell at the best profit possible.\n\nHowever, the average broker's customer believes himself to be a business man from Missouri if he insists upon being told why a certain stock goes up. Naturally, the manipulators \"explain\" the advance in a way calculated to facilitate distribution. I am firmly convinced that the public's losses would be greatly reduced if no anonymous statements of a bullish nature were allowed to be printed. I mean statements calculated to make the public buy or hold stocks.\n\nThe overwhelming majority of the bullish articles printed on the authority of unnamed directors or insiders convey unreliable and misleading impressions to the public. The public loses many millions of dollars every year by accepting such statements as semi-official and therefore trustworthy."
+    },
+    {
+      "title": "Silent Insider Accumulation Followed by a Manufactured Bullish Campaign",
+      "concept": "Insider Accumulation-to-Distribution Cycle",
+      "category": "trend-framework",
+      "tags": [
+        "bullish",
+        "accumulation",
+        "distribution",
+        "insiders",
+        "silence",
+        "rumor",
+        "markup"
+      ],
+      "synopsis": "Insiders quietly buy a depressed, inactive stock before any news breaks and stay silent as it rises on their own buying; once fully positioned, they unleash a growing wave of anonymous bullish statements so the public's buying carries the price higher while they sit on (and later distribute) their position.",
+      "signals": [
+        "stock inactive/depressed at a quotation with no news coverage or public attention",
+        "steady, unexplained price rise with insiders publicly denying any knowledge of a 'warrant for the rise'",
+        "sudden onset of anonymous bullish rumours ('on good authority') once insiders have accumulated all the stock they want",
+        "public buying volume increasing after the rumour wave begins, pushing price further up",
+        "confirmatory news (e.g. dividend resumption or increase) arriving only after the rise, followed by increasingly enthusiastic anonymous testimonials",
+        "insiders holding ('sitting on') accumulated stock while earnings and rumours continue to improve"
+      ],
+      "psychology": "Insiders act on non-public knowledge of a genuine business turn, accumulating without tipping their hand while the public and press remain in the dark; once positioned, they orchestrate a rising drumbeat of unnamed authoritative-sounding publicity that exploits the public's craving for confirmation, drawing in buyers who chase the story rather than the fundamentals.",
+      "keywords": {
+        "chart": [
+          "accumulation base low volume",
+          "inactive stock price flat",
+          "unexplained rally rising volume",
+          "breakout after silence"
+        ],
+        "news_sentiment": [
+          "unnamed insider no comment on rise",
+          "dividend resumption announcement",
+          "earnings turnaround phenomenal",
+          "anonymous director bullish testimonial",
+          "stock has turned the corner rumor"
+        ]
+      },
+      "content": "Say for example that a company has gone through a period of depression in its particular line of business. The stock is inactive. The quotation represents the general and presumably accurate belief of its actual value. If the stock were too cheap at that level somebody would know it and buy it and it would advance. If too dear somebody would know enough to sell it and the price would decline. As nothing happens one way or another nobody talks about it or does anything.\n\nThe turn comes in the line of business the company is engaged in. Who are the first to know it, the insiders or the public? You can bet it isn't the public. What happens next? Why, if the improvement continues the earnings will increase and the company will be in position to resume dividends on the stock; or, if dividends were not discontinued, to pay a higher rate. That is, the value of the stock will increase.\n\nSay that the improvement keeps up. Does the management make public that glad fact? Does the president tell the stockholders? Does a philanthropic director come out with a signed statement for the benefit of that part of the public that reads the financial page in the newspapers and the slips of the news agencies? Does some modest insider pursuing his usual policy of anonymity come out with an unsigned statement to the effect that the company's future is most promising? Not this time. Not a word is said by anyone and no statement whatever is printed by newspapers or tickers.\n\nThe value-making information is carefully kept from the public while the now taciturn \"prominent insiders\" go into the market and buy all the cheap stock they can lay their hands on. As this well-informed but unostentatious buying keeps on, the stock rises. The financial reporters, knowing that the insiders ought to know the reason for the rise, ask questions. The unanimously anonymous insiders unanimously declare that they have no news to give out. They do not know that there is any warrant for the rise. Sometimes they even state that they are not particularly concerned with the vagaries of the stock market or the actions of stock speculators.\n\nThe rise continues and there comes a happy day when those who know have all the stock they want or can carry. The Street at once begins to hear all kinds of bullish rumours. The tickers tell the traders \"on good authority\" that the company has definitely turned the corner. The same modest director who did not wish his name used when he said he knew no warrant for the rise in the stock is now quoted—of course not by name—as saying that the stockholders have every reason to feel greatly encouraged over the outlook.\n\nUrged by the deluge of bullish news items the public begins to buy the stock. These purchases help to put the price still higher. In due course the predictions of the uniformly unnamed directors come true and the company resumes dividend payments; or increases the rate, as the case may be. With that the bullish items multiply. They not only are more numerous than ever but much more enthusiastic. A \"leading director,\" asked point blank for a statement of conditions, informs the world that the improvement is more than keeping up. A \"prominent insider,\" after much coaxing, is finally induced by a news-agency to confess that the earnings are nothing short of phenomenal. A \"well-known banker,\" who is affiliated in a business way with the company, is made to say that the expansion in the volume of sales is simply unprecedented in the history of the trade. If not another order came in the company would run night and day for heaven knows how many months. A \"member of the finance committee,\" in a double-leaded manifesto, expresses his astonishment at the public's astonishment over the stock's rise. The only astonishing thing is the stock's moderation in the climbing line. Anybody who will analyse the forthcoming annual report can easily figure how much more than the market-price the book-value of the stock is. But in no instance is the name of the communicative philanthropist given.\n\nAs long as the earnings continue good and the insiders do not discern any sign of a let up in the company's prosperity they sit on the stock they bought at the low"
+    }
+  ]
+}

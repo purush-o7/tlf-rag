@@ -1,0 +1,191 @@
+{
+  "book": "mackay-1841-extraordinary-popular-delusions",
+  "chapter": "45_relics",
+  "passage": 1,
+  "units": [
+    {
+      "title": "Persecution Fuels the Pilgrimage Mania",
+      "concept": "Adversity as Validation (Escalation of Commitment)",
+      "category": "behavioral-bias",
+      "tags": [
+        "bullish",
+        "capitulation",
+        "fear",
+        "crowd-behavior",
+        "herd",
+        "narrative",
+        "sentiment",
+        "conviction"
+      ],
+      "synopsis": "Reports of pilgrims' suffering under Turkish persecution, rather than deterring new pilgrims, paradoxically intensified the rush to Jerusalem, as hardship was reinterpreted as proof of spiritual merit.",
+      "signals": [
+        "Bad news or hardship stories circulate widely yet fail to trigger exit, and instead get reframed as validation of the cause",
+        "Returning participants' negative testimonials still recruit more participants rather than warn them off",
+        "Difficulty of the endeavor is publicly reframed as a badge of honor or a marker of higher future reward"
+      ],
+      "psychology": "The crowd rationalizes suffering as proof the pursuit is worthwhile ('the greater the danger, the fairer chance that sins of deep dye would be atoned for'), a form of escalation of commitment where sunk pain increases resolve rather than triggering retreat.",
+      "keywords": {
+        "chart": [
+          "bad news rally",
+          "failed breakdown after negative headline",
+          "buy the dip despite negative catalyst",
+          "capitulation reversal"
+        ],
+        "news_sentiment": [
+          "persecution",
+          "hardship testimonial",
+          "negative headline ignored",
+          "sunk cost narrative",
+          "suffering as proof"
+        ]
+      },
+      "content": "But this was not the greatest of their difficulties. On their arrival in\nJerusalem they found that a sterner race had obtained possession of the\nHoly Land. The caliphs of Bagdad had been succeeded by the harsh Turks of\nthe race of Seljook, who looked upon the pilgrims with contempt and\naversion. The Turks of the eleventh century were more ferocious and less\nscrupulous than the Saracens of the tenth. They were annoyed at the\nimmense number of pilgrims who overran the country, and still more so\nbecause they shewed no intention of quitting it. The hourly expectation of\nthe last judgment kept them waiting; and the Turks, apprehensive of being\nat last driven from the soil by the swarms that were still arriving,\nheaped up difficulties in their way. Persecution of every kind awaited\nthem. They were plundered, and beaten with stripes, and kept in suspense\nfor months at the gates of Jerusalem, unable to pay the golden bezant that\nwas to procure them admission.\n\nWhen the first epidemic terror of the day of judgment began to subside, a\nfew pilgrims ventured to return to Europe, their hearts big with\nindignation at the insults they had suffered. Every where as they passed\nthey related to a sympathising auditory the wrongs of Christendom. Strange\nto say, even these recitals increased the mania for pilgrimage. The\ngreater the dangers of the way, the fairer chance that sins of deep dye\nwould be atoned for. Difficulty and suffering only heightened the merit,\nand fresh hordes issued from every town and village, to win favour in the\nsight of heaven by a visit to the holy sepulchre. Thus did things continue\nduring the whole of the eleventh century."
+    },
+    {
+      "title": "The Charismatic Catalyst Appears: Peter the Hermit",
+      "concept": "Charismatic Catalyst / Trigger Figure",
+      "category": "psychology",
+      "tags": [
+        "catalyst",
+        "leader",
+        "narrative",
+        "momentum",
+        "trigger",
+        "crowd",
+        "bullish"
+      ],
+      "synopsis": "A latent mania needs a spark; Peter the Hermit emerges as the individual perfectly attuned to the mood of his age, providing the charismatic trigger that converts diffuse public sentiment into an organized movement.",
+      "signals": [
+        "A figure emerges who is 'exactly suited to the age' — perfectly timed, neither ahead of nor behind prevailing sentiment",
+        "The catalyst carries personal firsthand grievance or experience that lends credibility to the message",
+        "Pre-existing conditions ('the train... was now laid') only await 'the hand to apply the torch'"
+      ],
+      "psychology": "A latent, widely-shared grievance or desire remains inert until a single eloquent, obsessive individual (bordering on 'insane') channels and amplifies it, showing how crowds need a figurehead to convert diffuse sentiment into coordinated action.",
+      "keywords": {
+        "chart": [
+          "breakout on catalyst",
+          "volume spike on news trigger",
+          "story stock ignition"
+        ],
+        "news_sentiment": [
+          "charismatic founder",
+          "key opinion leader",
+          "evangelist",
+          "viral spokesperson",
+          "narrative trigger"
+        ]
+      },
+      "content": "The train that was to explode so fearfully was now laid, and there wanted\nbut the hand to apply the torch. At last the man appeared upon the scene.\nLike all who have ever achieved so great an end, Peter the Hermit was\nexactly suited to the age; neither behind it nor in advance of it; but\nacute enough to penetrate its mystery ere it was discovered by any other.\nEnthusiastic, chivalrous, bigoted, and, if not insane, not far removed\nfrom insanity, he was the very prototype of the time. True enthusiasm is\nalways persevering and always eloquent, and these two qualities were\nunited in no common degree in the person of this extraordinary preacher.\nHe was a monk of Amiens, and ere he assumed the hood had served as a\nsoldier. He is represented as having been ill favoured and low in stature,\nbut with an eye of surpassing brightness and intelligence. Having been\nseized with the mania of the age, he visited Jerusalem, and remained there\ntill his blood boiled to see the cruel persecution heaped upon the\ndevotees. On his return home he shook the world by the eloquent story of\ntheir wrongs."
+    },
+    {
+      "title": "Every Class Converges on the Crusade for Different Reasons",
+      "concept": "Convergence of Self-Interest (Crowd Alignment)",
+      "category": "behavioral-bias",
+      "tags": [
+        "convergence",
+        "crowd",
+        "alignment",
+        "greed",
+        "fear",
+        "institutional",
+        "narrative",
+        "bullish"
+      ],
+      "synopsis": "Clergy, nobility, kings, and commoners each backed the Crusade for entirely different, self-serving motives (piety, remission of sins, ridding the realm of troublemakers, escape from feudal oppression), and this convergence of unrelated interests made the movement unstoppable.",
+      "signals": [
+        "Multiple distinct groups independently arrive at supporting the same trend for unrelated reasons",
+        "Trusted authorities 'recommend' the trend to a population already primed by prior belief",
+        "Insiders/rulers privately support the mania as a way to offload risk or unwanted elements, even while the public narrative stays idealistic"
+      ],
+      "psychology": "A mania becomes overwhelming not because everyone shares the same reasoning, but because every stakeholder group finds its own separate incentive to join — policy, fear, greed, and faith all pointing the same direction at once.",
+      "keywords": {
+        "chart": [
+          "broad-based rally across sectors",
+          "institutional and retail buying together",
+          "every constituency bullish"
+        ],
+        "news_sentiment": [
+          "broad consensus",
+          "bipartisan support",
+          "institutional endorsement plus retail hype",
+          "aligned incentives",
+          "everyone buying for different reasons"
+        ]
+      },
+      "content": "Before entering into any further details of the marvellous results of his\npreaching, it will be advisable to cast a glance at the state of the mind\nof Europe, that we may understand all the better the causes of his\nsuccess. First of all, there was the priesthood, which, exercising as it\ndid the most conspicuous influence upon the fortunes of society, claims\nthe largest share of attention. Religion was the ruling idea of that day,\nand the only civiliser capable of taming such wolves as then constituted\nthe flock of the faithful. The clergy were all in all; and though they\nkept the popular mind in the most slavish subjection with regard to\nreligious matters, they furnished it with the means of defence against all\nother oppression except their own. In the ecclesiastical ranks were\nconcentrated all the true piety, all the learning, all the wisdom of the\ntime; and, as a natural consequence, a great portion of power, which their\nvery wisdom perpetually incited them to extend. The people knew nothing of\nkings and nobles, except in the way of injuries inflicted. The first ruled\nfor, or more properly speaking against, the barons, and the barons only\nexisted to brave the power of the kings, or to trample with their iron\nheels upon the neck of prostrate democracy. The latter had no friend but\nthe clergy, and these, though they necessarily instilled the superstition\nfrom which they themselves were not exempt, yet taught the cheering\ndoctrine that all men were equal in the sight of heaven. Thus, while\nFeudalism told them they had no rights in this world, Religion told them\nthey had every right in the next. With this consolation they were for the\ntime content, for political ideas had as yet taken no root. When the\nclergy, for other reasons, recommended the Crusade, the people joined in\nit with enthusiasm. The subject of Palestine filled all minds; the\npilgrims' tales of two centuries warmed every imagination; and when their\nfriends, their guides, and their instructors preached a war so much in\naccordance with their own prejudices and modes of thinking, the enthusiasm\nrose into a frenzy.\n\nBut while religion inspired the masses, another agent was at work upon the\nnobility. These were fierce and lawless; tainted with every vice, endowed\nwith no virtue, and redeemed by one good quality alone, that of courage.\nThe only religion they felt was the religion of fear. That and their\noverboiling turbulence alike combined to guide them to the Holy Land. Most\nof them had sins enough to answer for. They lived with their hand against\nevery man, and with no law but their own passions. They set at defiance\nthe secular power of the clergy; but their hearts quailed at the awful\ndenunciations of the pulpit with regard to the life to come. War was the\nbusiness and the delight of their existence; and when they were promised\nremission of all their sins upon the easy condition of following their\nfavourite bent, it is not to be wondered at that they rushed with\nenthusiasm to the onslaught, and became as zealous in the service of the\ncross as the great majority of the people, who were swayed by more purely\nreligious motives. Fanaticism and the love of battle alike impelled them\nto the war, while the kings and princes of Europe had still another motive\nfor encouraging their zeal. Policy opened their eyes to the great\nadvantages which would accrue to themselves by the absence of so many\nrestless, intriguing, and bloodthirsty men, whose insolence it required\nmore than the small power of royalty to restrain within due bounds. Thus\nevery motive was favourable to the Crusades. Every class of society was\nalike incited to join or encourage the war: kings and the clergy by\npolicy, the nobles by turbulence and the love of dominion, and the people\nby religious zeal and the concentrated enthusiasm of two centuries,\nskilfully directed by their only instructors."
+    },
+    {
+      "title": "Peter's Preaching Spreads Contagious Devotion",
+      "concept": "Social Contagion / Herd Mania",
+      "category": "psychology",
+      "tags": [
+        "contagion",
+        "herd",
+        "mania",
+        "relic-worship",
+        "crowd",
+        "bullish",
+        "fomo",
+        "euphoria"
+      ],
+      "synopsis": "After securing papal backing, Peter the Hermit preaches across France, Germany, and Italy; crowds venerate him to the point of collecting hairs from his mule as relics, illustrating how enthusiasm becomes self-reinforcing and irrational once it takes hold of a crowd.",
+      "signals": [
+        "A figure gains official sanction or endorsement (Pope Urban II granting 'full powers') that legitimizes and scales the message",
+        "Crowd behavior escalates to irrational reverence, such as collecting relics or extreme offerings",
+        "'Countless thousands' respond across multiple regions almost simultaneously as the enthusiasm becomes self-propagating ('communicating his own madness to his hearers')"
+      ],
+      "psychology": "Enthusiasm is contagious — once a credible authority validates a charismatic advocate, the crowd's devotion escalates past rational proportion, worshipping the messenger himself (relic-collecting) rather than just the underlying cause.",
+      "keywords": {
+        "chart": [
+          "parabolic move after endorsement",
+          "viral momentum across multiple markets",
+          "euphoric volume surge"
+        ],
+        "news_sentiment": [
+          "viral endorsement",
+          "cult following",
+          "fan mania",
+          "celebrity worship",
+          "faceless crowd euphoria"
+        ]
+      },
+      "content": "It was in Palestine itself that Peter the Hermit first conceived the grand\nidea of rousing the powers of Christendom to rescue the Christians of the\nEast from the thraldom of the Mussulmans, and the sepulchre of Jesus from\nthe rude hands of the infidel. The subject engrossed his whole mind. Even\nin the visions of the night he was full of it. One dream made such an\nimpression upon him, that he devoutly believed the Saviour of the world\nhimself appeared before him, and promised him aid and protection in his\nholy undertaking. If his zeal had ever wavered before, this was sufficient\nto fix it for ever.\n\nPeter, after he had performed all the penances and duties of his\npilgrimage, demanded an interview with Simeon, the Patriarch of the Greek\nChurch at Jerusalem. Though the latter was a heretic in Peter's eyes, yet\nhe was still a Christian, and felt as acutely as himself for the\npersecutions heaped by the Turks upon the followers of Jesus. The good\nprelate entered fully into his views, and, at his suggestion, wrote\nletters to the Pope, and to the most influential monarchs of Christendom,\ndetailing the sorrows of the faithful, and urging them to take up arms in\ntheir defence. Peter was not a laggard in the work. Taking an affectionate\nfarewell of the Patriarch, he returned in all haste to Italy. Pope Urban\nII. occupied the apostolic chair. It was at that time far from being an\neasy seat. His predecessor Gregory had bequeathed him a host of disputes\nwith the Emperor Henry IV. of Germany, and he had converted Philip I. of\nFrance into an enemy by his strenuous opposition to an adulterous\nconnexion formed by that monarch. So many dangers encompassed him, that\nthe Vatican was no secure abode, and he had taken refuge in Apulia, under\nthe protection of the renowned Robert Guiscard. Thither Peter appears to\nhave followed him, though in what spot their meeting took place is not\nstated with any precision by ancient chroniclers or modern historians.\nUrban received him most kindly; read, with tears in his eyes, the epistle\nfrom the Patriarch Simeon, and listened to the eloquent story of the\nHermit with an attention which shewed how deeply he sympathised with the\nwoes of the Christian Church. Enthusiasm is contagious; and the Pope\nappears to have caught it instantly from one whose zeal was so unbounded.\nGiving the Hermit full powers, he sent him abroad to preach the holy war\nto all the nations and potentates of Christendom. The Hermit preached, and\ncountless thousands answered to his call. France, Germany, and Italy\nstarted at his voice, and prepared for the deliverance of Zion. One of the\nearly historians of the Crusade, who was himself an eye-witness of the\nrapture of Europe,[1] describes the personal appearance of the Hermit at\nthis time. He says, that there appeared to be something of divine in every\nthing which he said or did. The people so highly reverenced him, that they\nplucked hairs from the mane of his mule that they might keep them as\nrelics. While preaching, he wore in general a woollen tunic, with a\ndark-coloured mantle, which fell down to his heels. His arms and feet were\nbare; and he ate neither flesh nor bread, supporting himself chiefly upon\nfish and wine. \"He set out,\" says the chronicler, \"from whence I know not;\nbut we saw him passing through the towns and villages, preaching every\nwhere, and the people surrounding him in crowds, loading him with\nofferings, and celebrating his sanctity with such great praises, that I\nnever remember to have seen such honours bestowed upon any one.\" Thus he\nwent on, untired, inflexible, and full of devotion, communicating his own\nmadness to his hearers, until Europe was stirred from its very depths.\n\n[1] Guibert de Nogent."
+    },
+    {
+      "title": "The Pope's Council Institutionalizes the Movement",
+      "concept": "Institutional Validation Amplifying Mania",
+      "category": "psychology",
+      "tags": [
+        "institutional",
+        "endorsement",
+        "legitimacy",
+        "council",
+        "top-down",
+        "bullish",
+        "continuation"
+      ],
+      "synopsis": "While Peter stirred the common people, Pope Urban II worked the elite in parallel, convening a council at Placentia where the clergy unanimously endorsed the Crusade and each member was authorized to spread the call — turning grassroots fervor into an institutionally sanctioned campaign.",
+      "signals": [
+        "Grassroots enthusiasm is paralleled by a top-down institutional process such as a formal council or vote",
+        "Unanimous endorsement from an authoritative body removes any remaining doubt or dissent",
+        "The endorsement is structured to cascade further, with each member 'empowered to preach it to his people' — a distribution mechanism for the mania"
+      ],
+      "psychology": "Institutional unanimity removes the last checks on a crowd movement — once official gatekeepers ratify what the masses already believe, dissent evaporates and the mania is free to scale without internal resistance.",
+      "keywords": {
+        "chart": [
+          "institutional buy-in confirming retail rally",
+          "analyst upgrade wave",
+          "unanimous board approval news"
+        ],
+        "news_sentiment": [
+          "unanimous endorsement",
+          "official sanction",
+          "regulatory approval",
+          "institutional consensus",
+          "top-down validation"
+        ]
+      },
+      "content": "While the Hermit was appealing with such signal success to the people, the\nPope appealed with as much success to those who were to become the chiefs\nand leaders of the expedition. His first step was to call a council at\nPlacentia, in the autumn of the year 1095. Here, in the assembly of the\nclergy, the Pope debated the grand scheme, and gave audience to emissaries\nwho had been sent from Constantinople by the Emperor of the East, to\ndetail the progress made by the Turks in their design of establishing\nthemselves in Europe. The clergy were of course unanimous in support of\nthe Crusade; and the council separated, each individual member of it being\nempowered to preach it to his people."
+    }
+  ]
+}

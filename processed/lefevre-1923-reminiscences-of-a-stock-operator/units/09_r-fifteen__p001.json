@@ -1,0 +1,164 @@
+{
+  "book": "lefevre-1923-reminiscences-of-a-stock-operator",
+  "chapter": "09_r-fifteen",
+  "passage": 1,
+  "units": [
+    {
+      "title": "Coffee Deal and the Futility of Post-Mortems",
+      "concept": "Post-Mortem Analysis in Speculation",
+      "category": "psychology",
+      "tags": [
+        "neutral",
+        "risk",
+        "commodities",
+        "investment-vs-speculation",
+        "hindsight",
+        "uncertainty"
+      ],
+      "synopsis": "Lefèvre reflects on his coffee trade as his most 'legitimate' commodity operation, noting that even a trade that looks logically certain to succeed can fail, and that reviewing past trades ('post-mortems') is only useful for the lessons it teaches, not for regret.",
+      "signals": [],
+      "psychology": "Even when a trade's logic seems airtight, the operator must accept that certainty is an illusion in speculation; the value of reviewing a loss or missed profit lies in expanding one's mental list of hazards rather than dwelling on the outcome.",
+      "keywords": {
+        "chart": [],
+        "news_sentiment": [
+          "commodity price fixing",
+          "coffee market regulation",
+          "War Industries Board",
+          "speculation vs investment"
+        ]
+      },
+      "content": "I have heard Mr. Bernard M. Baruch say that the War Industries Board took into consideration this factor—the insuring of a supply—in fixing prices, and for that reason some of the complaints about the high limit on certain commodities were unjust. When the Coffee Exchange resumed business, later on, coffee sold at twenty-three cents. The American people paid that price because of the small supply, and the supply was small because the price had been fixed too low, at the suggestion of philanthropic shorts, to make it possible to pay the high ocean freights and thus insure continued importations.\n\nI have always thought that my coffee deal was the most legitimate of all my trades in commodities. I considered it more of an investment than a speculation. I was in it over a year. If there was any gambling it was done by the patriotic roasters with German names and ancestry. They had coffee in Brazil and they sold it to me in New York. The Price Fixing Committee fixed the price of the only commodity that had not advanced. They protected the public against profiteering before it started, but not against the inevitable higher prices that followed. Not only that, but even when green coffee hung around nine cents a pound, roasted coffee went up with everything else. It was only the roasters who benefited. If the price of green coffee had gone up two or three cents a pound it would have meant several millions for me. And it wouldn't have cost the public as much as the later advance did.\n\nPost-mortems in speculation are a waste of time. They get you nowhere. But this particular deal has a certain educational value. It was as pretty as any I ever went into. The rise was so sure, so logical, that I figured that I simply couldn't help making several millions of dollars. But I didn't.\n\nOn two other occasions I have suffered from the action of exchange committees making rulings that changed trading rules without warning. But in those cases my own position, while technically right, was not quite so sound commercially as in my coffee trade. You cannot be dead sure of anything in a speculative operation. It was the experience I have just told you that made me add the unexpectable to the unexpected in my list of hazards."
+    },
+    {
+      "title": "Why Raids Can't Keep a Stock Down",
+      "concept": "Inside Buying Support Against Raids",
+      "category": "price-action",
+      "tags": [
+        "bearish",
+        "reversal",
+        "support",
+        "inside-buying",
+        "manipulation",
+        "distribution"
+      ],
+      "synopsis": "Lefèvre argues that no manipulator can permanently depress a stock's price below its real value because bargain-hunting insider buying will always absorb it; genuine sharp breaks are almost always legitimate declines, not the work of a single 'raider'.",
+      "signals": [
+        "a stock pushed below apparent value that fails to rally afterward signals weak or absent inside buying",
+        "a stock that rebounds quickly after a sharp break suggests inside buying stepped in",
+        "widespread blaming of 'raids' or a single operator for a decline, used as an unexplained excuse rather than real information"
+      ],
+      "psychology": "The public prefers a simple villain (a 'raider') to explain unexplained price drops rather than accept that the decline reflects real value; this 'inverted tip' discourages investors from acting rationally (e.g., selling short) because it offers a false reason to expect a reversal.",
+      "keywords": {
+        "chart": [
+          "failed rally after breakdown",
+          "sharp break with no bounce",
+          "support at bargain levels"
+        ],
+        "news_sentiment": [
+          "stock raid accusations",
+          "manipulator blamed for decline",
+          "insider buying rumors",
+          "unjustified short selling"
+        ]
+      },
+      "content": "After the coffee episode I was so successful in other commodities and on the short side of the stock market, that I began to suffer from silly gossip. The professionals in Wall Street and the newspaper writers got the habit of blaming me and my alleged raids for the inevitable breaks in prices. At times my selling was called unpatriotic—whether I was really selling or not. The reason for exaggerating the magnitude and the effect of my operations, I suppose, was the need to satisfy the public's insatiable demand for reasons for each and every price movement.\n\nAs I have said a thousand times, no manipulation can put stocks down and keep them down. There is nothing mysterious about this. The reason is plain to everybody who will take the trouble to think about it half a minute. Suppose an operator raided a stock—that is, put the price down to a level below its real value—what would inevitably happen? Why, the raider would at once be up against the best kind of inside buying. The people who know what a stock is worth will always buy it when it is selling at bargain prices. If the insiders are not able to buy, it will be because general conditions are against their free command of their own resources, and such conditions are not bull conditions. When people speak about raids the inference is that the raids are unjustified; almost criminal. But selling a stock down to a price much below what it is worth is mighty dangerous business. It is well to bear in mind that a raided stock that fails to rally is not getting much inside buying and where there is a raid—that is, unjustified short selling—there is usually apt to be inside buying; and when there is that, the price does not stay down. I should say that in ninety-nine cases out of a hundred, so-called raids are really legitimate declines, accelerated at times but not primarily caused by the operations of a professional trader, however big a line he may be able to swing. The theory that most of the sudden declines or particular sharp breaks are the results of some plunger's operations probably was invented as an easy way of supplying reasons to those speculators who, being nothing but blind gamblers, will believe anything that is told them rather than do a little thinking. The raid excuse for losses that unfortunate speculators so often receive from brokers and financial gossipers is really an inverted tip. The difference lies in this: A bear tip is distinct, positive advice to sell short. But the inverted tip—that is, the explanation that does not explain—serves merely to keep you from wisely selling short. The natural tendency when a stock breaks badly is to sell it. There is a reason—an unknown reason but a good reason; therefore, get out. But it is not wise to get out when the break is the result of a raid by an operator, because the moment he stops the price must rebound. Inverted tips!"
+    },
+    {
+      "title": "The Universal Craving for Tips",
+      "concept": "Tip-Seeking Behavior",
+      "category": "behavioral-bias",
+      "tags": [
+        "neutral",
+        "greed",
+        "vanity",
+        "tips",
+        "retail-investor",
+        "promoter"
+      ],
+      "synopsis": "Lefèvre describes how both amateur speculators and professional promoters are driven by an almost universal appetite for stock tips, regardless of their actual quality, and how promoters exploit this as a cheap, self-propagating form of advertising.",
+      "signals": [
+        "customers of commission houses eagerly passing along unverified tips",
+        "a promoter maintaining a constant flow of tips to the public as informal marketing"
+      ],
+      "psychology": "Tip-seekers are driven by greed and vanity, wanting to both receive and give tips regardless of quality; because recipients pass tips onward, tip distribution becomes self-reinforcing, endless-chain advertising that promoters exploit deliberately.",
+      "keywords": {
+        "chart": [],
+        "news_sentiment": [
+          "stock tip",
+          "hot tip rumor",
+          "commission house chatter",
+          "pump promoter tips"
+        ]
+      },
+      "content": "I I ips! How people want tips! They crave not only to get them but to give them. There is greed involved, and vanity. It is very amusing, at times, to watch really intelligent people fish for them. And the tip-giver need not hesitate about the quality, for the tip-seeker is not really after good tips, but after any tip. If it makes good, fine! If it doesn't, better luck with the next. I am thinking of the average customer of the average commission house. There is a type of promoter or manipulator that believes in tips first, last and all the time. A good flow of tips is considered by him as a sort of sublimated publicity work, the best merchandising dope in the world, for, since tip-seekers and tip-takers are invariably tip-passers, tip-broadcasting becomes a sort of endless-chain advertising. The tipster-promoter labors under the delusion that no human being breathes who can resist a tip if properly delivered. He studies the art of handing them out artistically."
+    },
+    {
+      "title": "The Borneo Tin Pool: Markup, Defense, and Distribution",
+      "concept": "Stock Pool Markup-and-Distribution Scheme",
+      "category": "price-action",
+      "tags": [
+        "bullish",
+        "distribution",
+        "pool-manipulation",
+        "boom",
+        "breakout",
+        "markup"
+      ],
+      "synopsis": "A promoter's pool floats Borneo Tin during a boom and marks the price up in stages to distribute stock to an eager public; Lefèvre buys a large early position, forces the pool to either buy him out or let the price run, then sells into the pool's markup near the top before the boom exhausts itself.",
+      "signals": [
+        "a new issue priced too conservatively for the current boom, drawing in eager early buyers",
+        "a large early buyer accumulating stock right at the market debut, forcing the pool's hand",
+        "a pool repeatedly marking up price in stages (e.g., to 120, then 150) to facilitate distribution",
+        "pool tipping floor traders and commission houses to create temporary demand on the way down",
+        "public buying dips on the fallacy that a stock once at a high price must be 'cheap' well below it"
+      ],
+      "psychology": "During a speculative boom the public wants easy gambling profit rather than genuine investment and will buy anything adequately tipped; the pool exploits this by manufacturing scarcity and momentum, while a large independent trader who understands the pool's resources and public psychology can force the pool to accommodate him rather than shake him out.",
+      "keywords": {
+        "chart": [
+          "markup phase",
+          "stair-step price increases",
+          "distribution near highs",
+          "reaction rally into resistance"
+        ],
+        "news_sentiment": [
+          "new stock issue during boom",
+          "pool manipulation",
+          "stock promoter markup",
+          "IPO speculative frenzy"
+        ]
+      },
+      "content": "I get tips by the hundreds every day from all sorts of people. I'll tell you a story about Borneo Tin. You remember when the stock was brought out? It was at the height of the boom. The promoter's pool had taken the advice of a very clever banker and decided to float the new company in the open market at once instead of letting an underwriting syndicate take its time about it. It was good advice. The only mistake the members of the pool made came from inexperience. They did not know what the stock market was capable of doing during a crazy boom and at the same time they were not intelligently liberal. They were agreed on the need of marking up the price in order to market the stock, but they started the trading at a figure at which the traders and the speculative pioneers could not buy it without misgivings.\n\nBy rights the promoters ought to have got stuck with it, but in the wild bull market their hoggishness turned out to be rank conservatism. The public was buying anything that was adequately tipped. Investments were not wanted. The demand was for easy money; for the sure gambling profit. Gold was pouring into this country through the huge purchases of war material. They tell me that the promoters, while making their plans for bringing out Borneo stock, marked up the opening price three different times before their first transaction was officially recorded for the benefit of the public.\n\nI had been approached to join the pool and I had looked into it but I didn't accept the offer because if there is any market manoeuvring to do, I like to do it myself. I trade on my own information and follow my own methods. When Borneo Tin was brought out, knowing what the pool's resources were and what they had planned to do, and also knowing what the public was capable of, I bought ten thousand shares during the first hour of the first day. Its market debut was successful at least to that extent. As a matter of fact the promoters found the demand so active that they decided it would be a mistake to lose so much stock so soon. They found out that I had acquired my ten thousand shares about at the same time that they found out that they would probably be able to sell every share they owned if they merely marked up the price twenty-five or thirty points. They therefore concluded that the profit on my ten thousand shares would take too big a chunk out of the millions they felt were already as good as banked. So they actually ceased their bull operations and tried to shake me out. But I simply sat tight. They gave me up as a bad job because they didn't want the market to get away from them, and then they began to put up the price, without losing any more stock than they could help.\n\nThey saw the crazy height that other stocks rose to and they began to think in billions. Well, when Borneo Tin got up to 120 I let them have my ten thousand shares. It checked the rise and the pool managers let up on their jacking-up process. On the next general rally they again tried to make an active market for it and disposed of quite a little, but the merchandising proved to be rather expensive. Finally they marked it up to 150. But the bloom was off the bull market for keeps, so the pool was compelled to market what stock it could on the way down to those people who love to buy after a good reaction, on the fallacy that a stock that has once sold at 150 must be cheap at 130 and a great bargain at 120.\n\nAlso, they passed the tip to the floor traders, who often are able to make a temporary market, and later to the commission houses. Every little helped and the pool was using every device known. The trouble was that the time for bulling stocks had passed. The suckers had swallowed other hooks. The Borneo bunch didn't or wouldn't see it."
+    },
+    {
+      "title": "The 'Confidential' Insider Tip Approach",
+      "concept": "Insider Tip Lure",
+      "category": "behavioral-bias",
+      "tags": [
+        "bullish",
+        "greed",
+        "insider-information",
+        "confidential-tip",
+        "retail-investor",
+        "social-engineering"
+      ],
+      "synopsis": "The Borneo Tin pool manager deliberately engineers a social encounter to feed Mrs. Livingston a supposedly exclusive, confidential 'buy' tip, illustrating the classic manipulative pattern of flattering a target and framing information as rare and privileged to induce buying.",
+      "signals": [
+        "an approach emphasizing exclusivity and secrecy ('you are the only person I've told')",
+        "flattery and cultivated personal rapport preceding the actual tip",
+        "vague references to unpublished 'cables' or news as justification for urgency",
+        "urging immediate action at the next market opening"
+      ],
+      "psychology": "The tip-giver manufactures a sense of privileged access and personal trust to bypass the target's normal skepticism, exploiting the desire to feel specially chosen and to act on 'inside' information before the public does.",
+      "keywords": {
+        "chart": [],
+        "news_sentiment": [
+          "insider tip",
+          "confidential stock information",
+          "pool manager promotion",
+          "unverified market rumor"
+        ]
+      },
+      "content": "I was down in Palm Beach with my wife. One day I made a little money at Gridley's and when I got home I gave Mrs. Livingston a five-hundred-dollar bill out of it. It was a curious coincidence, but that same night she met at a dinner the president of the Borneo Tin Company, a Mr. Wisenstein, who had become the manager of the stock pool. We didn't learn until some time afterward that this Wisenstein deliberately manoeuvred so that he sat next to Mrs. Livingston at dinner.\n\nHe laid himself out to be particularly nice to her and talked most entertainingly. In the end he told her, very confidentially, \"Mrs. Livingston, I'm going to do something I've never done before. I am very glad to do it because you know exactly what it means.\" He stopped and looked at Mrs. Livingston anxiously, to make sure she was not only wise but discreet. She could read it on his face, plain as print. But all she said was, \"Yes.\"\n\n\"Yes, Mrs. Livingston. It has been a very great pleasure to meet you and your husband, and I want to prove that I am sincere in saying this because I hope to see a great deal of both of you. I am sure I don't have to tell you that what I am going to say is strictly confidential!\" Then he whispered, \"If you will buy some Borneo Tin you will make a great deal of money.\"\n\n\"Do you think so?\" she asked.\n\n\"Just before I left the hotel,\" he said, \"I received some cables with news that won't be known to the public for several days at least. I am going to gather in as much of the stock as I can. If you get some at the opening to-morrow you will be buying it at the same time and at the same price as I. I give you my word that Borneo Tin will surely advance. You are the only person that I have told this to. Absolutely the only one!\"\n\nShe thanked him and then she told him that she didn't know anything about speculating in stocks. But he assured her it wasn't necessary for her to know any more than he had told her. To make sure she heard it correctly he repeated his advice to her:"
+    }
+  ]
+}

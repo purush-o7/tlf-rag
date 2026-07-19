@@ -1,0 +1,192 @@
+{
+  "book": "lebon-1895-the-crowd",
+  "chapter": "02_chapter-ii",
+  "passage": 2,
+  "units": [
+    {
+      "title": "Crowd-Driven Mythologization of History and Heroes",
+      "concept": "Narrative Distortion / Myth-Making by Crowds",
+      "category": "psychology",
+      "tags": [
+        "myth-making",
+        "narrative-distortion",
+        "crowd-memory",
+        "legend",
+        "reputation-cycle",
+        "neutral"
+      ],
+      "synopsis": "Historical and heroic narratives are not objective records but are continuously reshaped by crowd imagination, race, and time, so the popularly-held legend of a figure can invert completely within decades.",
+      "signals": [
+        "a public figure's reputation flips (idealized vs. vilified) across different periods with no new facts added",
+        "multiple contradictory 'versions' of the same story circulating simultaneously",
+        "consensus narrative changes faster than the underlying facts could justify",
+        "later observers doubt the narrative ever reflected reality at all"
+      ],
+      "psychology": "The crowd cannot hold onto nuanced, documented truth; it prefers legend, and reshapes any narrative according to prevailing collective mood and racial/cultural bias rather than fact, with each retelling amplifying rather than correcting distortion.",
+      "keywords": {
+        "chart": [
+          "long-term sentiment reversal",
+          "narrative-driven repricing"
+        ],
+        "news_sentiment": [
+          "myth",
+          "legend",
+          "reputation reversal",
+          "hero narrative",
+          "historical revisionism"
+        ]
+      },
+      "content": "It clearly results from what precedes that works of history must\nbe considered as works of pure imagination. They are fanciful\naccounts of ill-observed facts, accompanied by explanations the\nresult of reflection. To write such books is the most absolute\nwaste of time. Had not the past left us its literary, artistic,\nand monumental works, we should know absolutely nothing in\nreality with regard to bygone times. Are we in possession of a\nsingle word of truth concerning the lives of the great men who\nhave played preponderating parts in the history of humanity--men\nsuch as Hercules, Buddha, or Mahomet? In all probability we are\nnot. In point of fact, moreover, their real lives are of slight\nimportance to us. Our interest is to know what our great men\nwere as they are presented by popular legend. It is legendary\nheroes, and not for a moment real heroes, who have impressed the\nminds of crowds.\n\nUnfortunately, legends--even although they have been definitely\nput on record by books--have in themselves no stability. The\nimagination of the crowd continually transforms them as the\nresult of the lapse of time and especially in consequence of\nracial causes. There is a great gulf fixed between the\nsanguinary Jehovah of the Old Testament and the God of Love of\nSainte Therese, and the Buddha worshipped in China has no traits\nin common with that venerated in India.\n\nIt is not even necessary that heroes should be separated from us\nby centuries for their legend to be transformed by the\nimagination of the crowd. The transformation occasionally takes\nplace within a few years. In our own day we have seen the legend\nof one of the greatest heroes of history modified several times\nin less than fifty years. Under the Bourbons Napoleon became a\nsort of idyllic and liberal philanthropist, a friend of the\nhumble who, according to the poets, was destined to be long\nremembered in the cottage. Thirty years afterwards this\neasy-going hero had become a sanguinary despot, who, after having\nusurped power and destroyed liberty, caused the slaughter of\nthree million men solely to satisfy his ambition. At present we\nare witnessing a fresh transformation of the legend. When it has\nundergone the influence of some dozens of centuries the learned\nmen of the future, face to face with these contradictory\naccounts, will perhaps doubt the very existence of the hero, as\nsome of them now doubt that of Buddha, and will see in him\nnothing more than a solar myth or a development of the legend of\nHercules. They will doubtless console themselves easily for this\nuncertainty, for, better initiated than we are to-day in the\ncharacteristics and psychology of crowds, they will know that\nhistory is scarcely capable of preserving the memory of anything\nexcept myths."
+    },
+    {
+      "title": "Exaggeration, Simplicity, and Contagion in Crowd Sentiment",
+      "concept": "Sentiment Extremism and Contagion",
+      "category": "behavioral-bias",
+      "tags": [
+        "extremes",
+        "no-middle-ground",
+        "contagion",
+        "suggestion",
+        "fear",
+        "greed",
+        "herd-behavior"
+      ],
+      "synopsis": "Crowds feel only simple, extreme emotions rather than nuanced ones—suspicion instantly becomes certainty and mild disapproval becomes fury—because feelings spread through contagion and suggestion, gaining force the more visibly they are approved of.",
+      "signals": [
+        "sentiment moving rapidly from mild concern straight to panic, or from mild optimism straight to euphoria",
+        "sentiment/positioning gauges clustering at extremes rather than settling near neutral",
+        "a single view or rumor amplifying rapidly once visibly echoed across a crowd or feed",
+        "absence of measured, doubtful, or hedged opinions once a mood takes hold"
+      ],
+      "psychology": "An individual in a crowd loses the capacity for fine distinctions and doubt, seeing things only as a simplified whole; any feeling once expressed spreads quickly by suggestion and contagion, and visible mass approval further increases its force, driving sentiment to extremes.",
+      "keywords": {
+        "chart": [
+          "extreme sentiment reading",
+          "sentiment spike",
+          "volatility spike",
+          "panic move"
+        ],
+        "news_sentiment": [
+          "market panic",
+          "euphoria",
+          "herd mentality",
+          "fear and greed index",
+          "capitulation",
+          "fomo"
+        ]
+      },
+      "content": "Whether the feelings exhibited by a crowd be good or bad, they\npresent the double character of being very simple and very\nexaggerated. On this point, as on so many others, an individual\nin a crowd resembles primitive beings. Inaccessible to fine\ndistinctions, he sees things as a whole, and is blind to their\nintermediate phases. The exaggeration of the sentiments of a\ncrowd is heightened by the fact that any feeling when once it is\nexhibited communicating itself very quickly by a process of\nsuggestion and contagion, the evident approbation of which it is\nthe object considerably increases its force.\n\nThe simplicity and exaggeration of the sentiments of crowds have\nfor result that a throng knows neither doubt nor uncertainty.\nLike women, it goes at once to extremes. A suspicion transforms\nitself as soon as announced into incontrovertible evidence. A\ncommencement of antipathy or disapprobation, which in the case of\nan isolated individual would not gain strength, becomes at once\nfurious hatred in the case of an individual in a crowd."
+    },
+    {
+      "title": "Anonymity and Loss of Individual Responsibility Amplify Crowd Excess",
+      "concept": "Deindividuation / Diffusion of Responsibility",
+      "category": "behavioral-bias",
+      "tags": [
+        "anonymity",
+        "diffusion-of-responsibility",
+        "impunity",
+        "mob-behavior",
+        "capitulation",
+        "crowd-size"
+      ],
+      "synopsis": "Crowds act more violently and extremely than any isolated individual would because their size gives a sense of impunity and temporary collective power, releasing normally-suppressed instincts—though the same release can, under skilled influence, produce collective heroism instead.",
+      "signals": [
+        "collective action (mass selling/buying) that no single participant would undertake alone",
+        "intensity of behavior scaling with the size of the participating crowd (e.g. participation/volume)",
+        "outcomes attributed to 'the market' or 'the crowd' rather than identifiable individuals",
+        "occasional bursts of collective heroism or devotion arising from the same anonymity, not only excess"
+      ],
+      "psychology": "The certainty of impunity, strengthened by numbers, combined with a sense of temporary immense power, frees the foolish, ignorant, and envious from awareness of their own insignificance, releasing atavistic instincts that fear of punishment normally keeps an accountable individual from acting on.",
+      "keywords": {
+        "chart": [
+          "volume surge",
+          "mass liquidation",
+          "blow-off top",
+          "capitulation volume"
+        ],
+        "news_sentiment": [
+          "mob behavior",
+          "risk-on frenzy",
+          "panic selling",
+          "herd buying",
+          "collective panic"
+        ]
+      },
+      "content": "The violence of the feelings of crowds is also increased,\nespecially in heterogeneous crowds, by the absence of all sense\nof responsibility. The certainty of impunity, a certainty the\nstronger as the crowd is more numerous, and the notion of a\nconsiderable momentary force due to number, make possible in the\ncase of crowds sentiments and acts impossible for the isolated\nindividual. In crowds the foolish, ignorant, and envious persons\nare freed from the sense of their insignificance and\npowerlessness, and are possessed instead by the notion of brutal\nand temporary but immense strength.\n\nUnfortunately, this tendency of crowds towards exaggeration is\noften brought to bear upon bad sentiments. These sentiments are\natavistic residuum of the instincts of the primitive man, which\nthe fear of punishment obliges the isolated and responsible\nindividual to curb. Thus it is that crowds are so easily led\ninto the worst excesses.\n\nStill this does not mean that crowds, skilfully influenced, are\nnot capable of heroism and devotion and of evincing the loftiest\nvirtues; they are even more capable of showing these qualities\nthan the isolated individual. We shall soon have occasion to\nrevert to this point when we come to study the morality of\ncrowds."
+    },
+    {
+      "title": "Crowds Demand Exaggerated, Idealized Heroes and Sentiments",
+      "concept": "Idealization / Halo Effect in Crowd Perception",
+      "category": "behavioral-bias",
+      "tags": [
+        "idealization",
+        "halo-effect",
+        "hero-worship",
+        "narrative",
+        "overconfidence",
+        "persuasion"
+      ],
+      "synopsis": "Because crowds respond only to exaggerated sentiment, they inflate the virtues of their heroes beyond anything real, and are moved by repeated bold affirmation rather than reasoned argument—so even experts cannot reliably predict which stories a crowd will embrace.",
+      "signals": [
+        "public figures, leaders, or 'star' assets credited with qualities far beyond what evidence supports",
+        "persuasion succeeding through repeated bold assertion rather than argument or data",
+        "a narrative succeeding with the crowd despite informed insiders' own uncertainty or rejection of it",
+        "success or failure of a story hinging on unpredictable crowd taste rather than its objective merits"
+      ],
+      "psychology": "Crowds need amplified, simple, black-and-white qualities in the figures and narratives they invest belief in; measured or qualified claims fail to move them, so effective persuaders resort to exaggeration, affirmation, and repetition instead of proof—this exaggeration applies only to sentiment, not to intelligence, which is instead lowered in a crowd.",
+      "keywords": {
+        "chart": [
+          "hype cycle",
+          "meme stock rally",
+          "story stock momentum"
+        ],
+        "news_sentiment": [
+          "hero worship",
+          "cult stock",
+          "overhyped narrative",
+          "story stock mania",
+          "exaggerated claims"
+        ]
+      },
+      "content": "Given to exaggeration in its feelings, a crowd is only impressed\nby excessive sentiments. An orator wishing to move a crowd must\nmake an abusive use of violent affirmations. To exaggerate, to\naffirm, to resort to repetitions, and never to attempt to prove\nanything by reasoning are methods of argument well known to\nspeakers at public meetings.\n\nMoreover, a crowd exacts a like exaggeration in the sentiments of\nits heroes. Their apparent qualities and virtues must always be\namplified. It has been justly remarked that on the stage a crowd\ndemands from the hero of the piece a degree of courage, morality,\nand virtue that is never to be found in real life.\n\nQuite rightly importance has been laid on the special standpoint\nfrom which matters are viewed in the theatre. Such a standpoint\nexists no doubt, but its rules for the most part have nothing to\ndo with common sense and logic. The art of appealing to crowds\nis no doubt of an inferior order, but it demands quite special\naptitudes. It is often impossible on reading plays to explain\ntheir success. Managers of theatres when accepting pieces are\nthemselves, as a rule, very uncertain of their success, because\nto judge the matter it would be necessary that they should be\nable to transform themselves into a crowd.[6]\n\n[6] It is understandable for this reason why it sometimes happens\nthat pieces refused by all theatrical managers obtain a\nprodigious success when by a stroke of chance they are put on the\nstage. The recent success of Francois Coppee's play \"Pour la\nCouronne\" is well known, and yet, in spite of the name of its\nauthor, it was refused during ten years by the managers of the\nprincipal Parisian theatres.\n\n\"Charley's Aunt,\" refused at every theatre, and finally staged at\nthe expense of a stockbroker, has had two hundred representations\nin France, and more than a thousand in London. Without the\nexplanation given above of the impossibility for theatrical\nmanagers to mentally substitute themselves for a crowd, such\nmistakes in judgment on the part of competent individuals, who\nare most interested not to commit such grave blunders, would be\ninexplicable. This is a subject that I cannot deal with here,\nbut it might worthily tempt the pen of a writer acquainted with\ntheatrical matters, and at the same time a subtle\npsychologist--of such a writer, for instance, as M. Francisque\nSarcey.\n\nHere, once more, were we able to embark on more extensive\nexplanations, we should show the preponderating influence of\nracial considerations. A play which provokes the enthusiasm of\nthe crowd in one country has sometimes no success in another, or\nhas only a partial and conventional success, because it does not\nput in operation influences capable of working on an altered\npublic.\n\nI need not add that the tendency to exaggeration in crowds is\nonly present in the case of sentiments and not at all in the\nmatter of intelligence. I have already shown that, by the mere\nfact that an individual forms part of a crowd, his intellectual\nstandard is immediately and considerably lowered. A learned\nmagistrate, M. Tarde, has also verified this fact in his\nresearches on the crimes of crowds. It is only, then, with\nrespect to sentiment that crowds can rise to a very high or, on\nthe contrary, descend to a very low level."
+    },
+    {
+      "title": "Crowds Accept Beliefs Absolutely and Submit Only to Strength",
+      "concept": "Crowd Intolerance and Authority-Worship (Anarchy/Servitude Oscillation)",
+      "category": "behavioral-bias",
+      "tags": [
+        "absolutism",
+        "intolerance",
+        "authority",
+        "strength-vs-weakness",
+        "trend-following",
+        "oscillation"
+      ],
+      "synopsis": "Crowds accept or reject ideas wholesale as absolute truth or absolute error, tolerate no contradiction, and reserve admiration for forceful authority while despising weakness—so a crowd swings between anarchic revolt and servile obedience depending on how strong the prevailing authority appears.",
+      "signals": [
+        "prevailing consensus treated as unquestionable, with dissenting views met with hostility",
+        "a strong, dominant trend or leader attracting escalating devotion and followers",
+        "a weakening trend or faltering leader triggering swift loss of respect and reversal of allegiance",
+        "alternation between periods of extreme compliance (trend-following, low volatility) and extreme revolt (breakdowns, crashes)"
+      ],
+      "psychology": "Unable to judge truth or error for itself yet certain of its own strength, a crowd substitutes force for evidence: it shows docile respect for force and contempt for kindness or weakness, admiring tyrants who oppress it while trampling the same authority once it loses power—producing an alternation between anarchy and servitude tied to how strong the authority appears at any moment.",
+      "keywords": {
+        "chart": [
+          "strong uptrend",
+          "trend breakdown",
+          "support failure",
+          "momentum reversal",
+          "regime change"
+        ],
+        "news_sentiment": [
+          "market consensus",
+          "contrarian view suppressed",
+          "flight to strength",
+          "loss of confidence",
+          "authority figure market"
+        ]
+      },
+      "content": "3. THE EXAGGERATION AND INGENUOUSNESS OF THE SENTIMENTS OF CROWDS.\n\n4. THE INTOLERANCE, DICTATORIALNESS AND CONSERVATISM OF CROWDS.\n\nCrowds are only cognisant of simple and extreme sentiments; the\nopinions, ideas, and beliefs suggested to them are accepted or\nrejected as a whole, and considered as absolute truths or as not\nless absolute errors. This is always the case with beliefs\ninduced by a process of suggestion instead of engendered by\nreasoning. Every one is aware of the intolerance that\naccompanies religious beliefs, and of the despotic empire they\nexercise on men's minds.\n\nBeing in doubt as to what constitutes truth or error, and having,\non the other hand, a clear notion of its strength, a crowd is as\ndisposed to give authoritative effect to its inspirations as it\nis intolerant. An individual may accept contradiction and\ndiscussion; a crowd will never do so. At public meetings the\nslightest contradiction on the part of an orator is immediately\nreceived with howls of fury and violent invective, soon followed\nby blows, and expulsion should the orator stick to his point.\nWithout the restraining presence of the representatives of\nauthority the contradictor, indeed, would often be done to death.\n\nDictatorialness and intolerance are common to all categories of\ncrowds, but they are met with in a varying degree of intensity.\nHere, once more, reappears that fundamental notion of race which\ndominates all the feelings and all the thoughts of men. It is\nmore especially in Latin crowds that authoritativeness and\nintolerance are found developed in the highest measure. In fact,\ntheir development is such in crowds of Latin origin that they\nhave entirely destroyed that sentiment of the independence of the\nindividual so powerful in the Anglo-Saxon. Latin crowds are only\nconcerned with the collective independence of the sect to which\nthey belong, and the characteristic feature of their conception\nof independence is the need they experience of bringing those who\nare in disagreement with themselves into immediate and violent\nsubjection to their beliefs. Among the Latin races the Jacobins\nof every epoch, from those of the Inquisition downwards, have\nnever been able to attain to a different conception of liberty.\n\nAuthoritativeness and intolerance are sentiments of which crowds\nhave a very clear notion, which they easily conceive and which\nthey entertain as readily as they put them in practice when once\nthey are imposed upon them. Crowds exhibit a docile respect for\nforce, and are but slightly impressed by kindness, which for them\nis scarcely other than a form of weakness. Their sympathies have\nnever been bestowed on easy-going masters, but on tyrants who\nvigorously oppressed them. It is to these latter that they\nalways erect the loftiest statues. It is true that they\nwillingly trample on the despot whom they have stripped of his\npower, but it is because, having lost his strength, he has\nresumed his place among the feeble, who are to be despised\nbecause they are not to be feared. The type of hero dear to\ncrowds will always have the semblance of a Caesar. His insignia\nattracts them, his authority overawes them, and his sword instils\nthem with fear.\n\nA crowd is always ready to revolt against a feeble, and to bow\ndown servilely before a strong authority. Should the strength of\nan authority be intermittent, the crowd, always obedient to its\nextreme sentiments, passes alternately from anarchy to servitude,\nand from servitude to anarchy."
+    }
+  ]
+}

@@ -1,0 +1,174 @@
+{
+  "book": "lefevre-1923-reminiscences-of-a-stock-operator",
+  "chapter": "07_r-twelve",
+  "passage": 1,
+  "units": [
+    {
+      "title": "Susceptibility to a Persuasive, Magnetic Personality",
+      "concept": "Susceptibility to Persuasive Personality",
+      "category": "behavioral-bias",
+      "tags": [
+        "neutral",
+        "psychology",
+        "persuasion",
+        "overconfidence",
+        "influence",
+        "trader-mindset"
+      ],
+      "synopsis": "A trader recounts how a relentless, persistent salesman (the book agent) and later a brilliant, plausible market analyst (Percy Thomas) can override even an experienced person's own convictions; no one is fully immune to the influence of a sufficiently magnetic personality.",
+      "signals": [
+        "someone repeatedly pressing a view backed by 'exclusive' facts or figures you cannot verify",
+        "a persuader who is confident, articulate, and well-read, making disagreement feel unreasonable",
+        "feeling your own independently-gathered information starting to feel unreliable next to theirs",
+        "being talked not into agreement but into uncertainty and indecision"
+      ],
+      "psychology": "A confident, articulate persuader can make a listener doubt their own independently verified information, replacing conviction with uncertainty — which is worse than being simply wrong, because it destroys the ability to trade with confidence.",
+      "keywords": {
+        "chart": [],
+        "news_sentiment": [
+          "analyst influence",
+          "market guru persuasion",
+          "loss of conviction",
+          "sentiment override",
+          "narrative-driven trading"
+        ]
+      },
+      "content": "\"Yes,\" I told him, \"I do. But whether I will or not depends\nwhat it is you have in mind.\"\n\n\"Take me with you into Mr. Ed Harding's office and tell\nhim to let me talk to him three minutes by the clock. Then\nleave me alone with him.\"\n\nI shook my head and said, \"He is a good friend of mine.\"\n\n\"He's fifty years old and a stock broker,\" said the book\nagent.\n\nThat was perfectly true, so I took him into Ed's office. I did\nnot hear anything more from or about that book agent.\nBut one evening some weeks later when I was going\nuptown I ran across him in a Sixth Avenue L train. He\nraised his hat very politely and I nodded back. He came\nover and asked me, \"How do you do, Mr. Livingston? And\nhow is Mr. Harding?\"\n\n\"He's well. Why do you ask?\" I felt he was holding back a\nstory.\n\n\"I sold him two thousand dollars' worth of books that day\nyou took me in to see him.\"\n\n\"He never said a word to me about it,\" I said.\n\n\"No; that kind doesn't talk about it.\"\n\n\"What kind doesn't talk?\"\n\n\"The kind that never makes mistakes on account of its\nbeing bad business to make them. That kind always\nknows what he wants and nobody can tell him different.\nThat is the kind that's educating my children and keeps\nmy wife in good humor. You did me a good turn, Mr.\nLivingston. I expected it when I gave up the two hundred\ndollars you were so anxious to present to me.\"\n\n\"And if Mr. Harding hadn't given you an order?\"\n\n\"Oh, but I knew he would. I had found out what kind of\nman he was. He was a cinch.\"\n\n\"Yes. But if he hadn't bought any books?\" I persisted.\n\n\"I'd have come back to you and sold you something.\nGood day, Mr. Livingston. I am going to see the mayor.\"\nAnd he got up as we pulled up at Park Place.\n\n\"I hope you sell him ten sets,\" I said. His Honor was a\nTammany man.\n\n\"I'm a Republican, too,\" he said, and went out, not hastily,\nbut leisurely, confident that the train would wait. And it\ndid.\n\nI have told you this story in such detail because it\nconcerned a remarkable man who made me buy what I\ndid not wish to buy. He was the first man who did that to\nme. There never should have been a second, but there\nwas. You can never bank on there being but one\nremarkable salesman in the world or on complete\nimmunization from the influence of personality.\n\nWhen Percy Thomas left my office, after I had pleasantly\nbut definitely declined to enter into a working alliance\nwith him, I would have sworn that our business paths\nwould never cross. I was not sure I'd ever see him again.\nBut on the very next day he wrote me a letter thanking\nme for my offers of help and inviting me to come and see\nhim. I answered that I would. He wrote again. I called.\n\nI got to see a great deal of him. It was always a pleasure\nfor me to listen to him, he knew so much and he\nexpressed his knowledge so interestingly. I think he is the\nmost magnetic man I ever met.\n\nWe talked of many things, for he is a widely read man\nwith an amazing grasp of many subjects and a\nremarkable gift for interesting generalization. The\nwisdom of his speech is impressive; and as for\nplausibility, he hasn't an equal. I have heard many people\naccuse Percy Thomas of many things, including\ninsincerity, but I sometimes wonder if his remarkable\nplausibility does not come from the fact that he first\nconvinces himself so thoroughly as to acquire thereby a\ngreatly increased power to convince others.\n\nOf course we talked about market matters at great\nlength. I was not bullish on cotton, but he was. I could\nnot see the bull side at all, but he did. He brought up so\nmany facts and figures that I ought to have been\noverwhelmed, but I wasn't. I couldn't disprove them\nbecause I could not deny their authenticity, but they did\nnot shake my belief in what I read for myself. But he kept\nat it until I no longer felt sure of my own information as\ngathered from the trade papers and the dailies. That\nmeant I couldn't set the market with my own eyes. A man\ncannot be convinced against his own convictions, but he\ncan be talked into a state of uncertainty and indecision,\nwhich is even worse, for that means that he cannot trade\nwith confidence and comfort."
+    },
+    {
+      "title": "Losing Independent Judgment: From Bearish to Bullish Under Influence",
+      "concept": "Abandoning Independent Judgment",
+      "category": "behavioral-bias",
+      "tags": [
+        "bullish",
+        "bearish",
+        "reversal",
+        "conviction",
+        "cotton",
+        "capitulation",
+        "trader-mindset"
+      ],
+      "synopsis": "Under Percy Thomas's sustained persuasion, the trader abandoned his own bearish, short position in cotton and reversed to buy a huge long line — not because the market told him to, but because he stopped trusting his own analysis and started playing someone else's game.",
+      "signals": [
+        "covering a position not because your own analysis changed but because someone else's confidence eroded yours",
+        "reversing from bearish to bullish (or vice versa) purely on another's conviction",
+        "accumulating a position without the normal discipline or pacing you'd otherwise apply",
+        "acting on borrowed facts rather than facts you can personally verify"
+      ],
+      "psychology": "Once a trader accepts someone else's premises as his own, the resulting conclusions inevitably align with the persuader's — the trader stops thinking independently and effectively becomes 'another man' trading someone else's convictions rather than his own.",
+      "keywords": {
+        "chart": [
+          "cotton futures 1908",
+          "position reversal",
+          "short covering",
+          "long accumulation"
+        ],
+        "news_sentiment": [
+          "cotton market bull case",
+          "reversal of conviction",
+          "following another's analysis",
+          "loss of trading discipline"
+        ]
+      },
+      "content": "I cannot say that I got all mixed up, exactly, but I lost my\npoise; or rather, I ceased to do my own thinking. I cannot\n\ngive you in detail the various steps by which I reached\nthe state of mind that was to prove so costly to me. I\nthink it was his assurances of the accuracy of his figures,\nwhich were exclusively his, and the undependability of\nmine, which were not exclusively mine, but public\nproperty. He harped on the utter reliability, as proved\ntime and again, of all his ten thousand correspondents\nthroughout the South. In the end I came to read\nconditions as he himself read them—because we were\nboth reading from the same page of the same book, held\nby him before my eyes. He has a logical mind. Once I\naccepted his facts it was a cinch that my own\nconclusions, derived from his facts, would agree with his\nown.\n\nWhen he began his talks with me about the cotton\nsituation I not only was bearish but I was short of the\nmarket. Gradually, as I began to accept his facts and\nfigures, I began to fear I had been basing my previous\nposition on misinformation. Of course I could not feel\nthat way and not cover. And once I had covered because\nThomas made me think I was wrong, I simply had to go\nlong. It is the way my mind works. You know, I have done\nnothing in my life but trade in stocks and commodities. I\nnaturally think that if it is wrong to be bearish it must be\nright to be a bull. And if it is right to be a bull it is\nimperative to buy. As my old Palm Beach friend said Pat\nHearne used to say, \"You can't tell till you bet!\" I must\nprove whether I am right on the market or not; and the\nproofs are to be read only in my brokers' statements at\nthe end of the month.\n\nI started in to buy cotton and in a jiffy I had my usual line,\nabout sixty thousand bales. It was the most asinine play\nof my career. Instead of standing or falling by my own\nobservation and deductions I was merely playing another\nman's game. It was eminently fitting that my silly plays\nshould not end with that. I not only bought when I had no\nbusiness to be bullish but I didn't accumulate my line in\naccordance with the promptings of experience. I wasn't\ntrading right. Having listened, I was lost."
+    },
+    {
+      "title": "Averaging a Losing Position While Cutting the Profit Short",
+      "concept": "Averaging Down / Cutting Profits Short",
+      "category": "risk",
+      "tags": [
+        "bearish",
+        "cotton",
+        "wheat",
+        "averaging-down",
+        "loss-aversion",
+        "distribution",
+        "commodities"
+      ],
+      "synopsis": "Facing a loss in cotton and a profit in wheat, the trader sold the profitable wheat and kept — then kept adding to — the losing cotton position, even buying it in Liverpool to prop up the price, ballooning it to 440,000 bales before finally capitulating and selling out.",
+      "signals": [
+        "holding or adding to a position that is showing a loss while selling one that is showing a profit",
+        "buying more of a losing position specifically to 'support' or keep the price from falling",
+        "position size ballooning far beyond a normal/planned line",
+        "trying to average a losing trade instead of cutting it"
+      ],
+      "psychology": "Loss aversion and ego investment in being right drive traders to nurse losers and harvest winners early — the reverse of sound practice — because admitting the loser is wrong feels worse than sacrificing the certain, smaller gain.",
+      "keywords": {
+        "chart": [
+          "cotton 440000 bales 1908",
+          "wheat rally 20 cents",
+          "averaging down cotton",
+          "price support buying"
+        ],
+        "news_sentiment": [
+          "cotton price support",
+          "wheat bull run 1908",
+          "commodity speculation losses",
+          "averaging a losing trade"
+        ]
+      },
+      "content": "The market was not going my way. I am never afraid or\nimpatient when I am sure of my position. But the market\ndidn't act the way it should have acted had Thomas been\nright. Having taken the first wrong step I took the second\nand the third, and of course it muddled me all up. I\nallowed myself to be persuaded not only into not taking\nmy loss but into holding up the market. That is a style of\nplay foreign to my nature and contrary to my trading\nprinciples and theories. Even as a boy in the bucket\nshops I had known better. But I was not myself. I was\nanother man—a Thomasized person.\n\nI not only was long of cotton but I was carrying a heavy\nline of wheat. That was doing famously and showed me a\nhandsome profit. My fool efforts to bolster up cotton had\nincreased my line to about one hundred and fifty\nthousand bales. I may tell you that about this time I was\nnot feeling very well. I don't say this to furnish an excuse\nfor my blunders, but merely to state a pertinent fact. I\nremember I went to Bayshore for a rest.\n\nWhile there I did some thinking. It seemed to me that my\nspeculative commitments were overlarge. I am not timid\n\nas a rule, but I got to feeling nervous and that made me\ndecide to lighten my load. To do this 1 must clean up\neither the cotton or the wheat.\n\nIt seems incredible that knowing the game as well as 1 did\nand with an experience of twelve or fourteen years of\nspeculating in stocks and commodities 1 did precisely the\nwrong thing. The cotton showed me a loss and 1 kept it.\nThe wheat showed me a profit and 1 sold it out. It was an\nutterly foolish play, but all 1 can say in extenuation is that\nit wasn't really my deal, but Thomas'. Of all speculative\nblunders there are few greater than trying to average a\nlosing game. My cotton deal proved it to the hilt a little\nlater. Always sell what shows you a loss and keep what\nshows you a profit. That was so obviously the wise thing\nto do and was so well known to me that even now 1\nmarvel at myself for doing the reverse.\n\nAnd so 1 sold my wheat, deliberately cut short my profit in\nit. After 1 got out of it the price went up twenty cents a\nbushel without stopping. If 1 had kept it 1 might have\ntaken a profit of about eight million dollars. And having\ndecided to keep on with the losing proposition 1 bought\nmore cotton!\n\n1 remember very clearly how every day 1 would buy\ncotton, more cotton. And why do you think 1 bought it?\n\nTo keep the price from going down! If that isn't a\nsupersucker play, what is? 1 simply kept putting up more\nand more money—more money to lose eventually. My\nbrokers and my intimate friends couldn't understand it;\nand they don't to this day. Of course if the deal had\nturned out differently 1 would have been a wonder. More\n\nthan once I was warned against placing too much\nreliance on Percy Thomas' brilliant analyses. To this I paid\nno heed, but kept on buying cotton to keep it from going\ndown. I was even buying it in Liverpool. I accumulated\nfour hundred and forty thousand bales before I realized\nwhat I was doing. And then it was too late. So I sold out\nmy line."
+    },
+    {
+      "title": "The High Cost of Surrendering Your Own Judgment",
+      "concept": "Cost of Abandoning Independent Judgment",
+      "category": "psychology",
+      "tags": [
+        "bearish",
+        "capitulation",
+        "loss-aversion",
+        "fear",
+        "reflection",
+        "wall-street",
+        "trader-mindset"
+      ],
+      "synopsis": "The trader lost nearly all the millions he had made, concluding that susceptibility to a magnetic, brilliant personality is a genuine hazard for a speculator, and that fate charges whatever tuition it decides regardless of the lesson's actual worth.",
+      "signals": [
+        "a large drawdown traced back to following someone else's conviction rather than one's own analysis",
+        "recognizing in hindsight that a string of 'wrong' decisions were really just one decision: to stop trusting yourself",
+        "lifestyle retrenchment following a large loss (selling assets, cutting expenses)"
+      ],
+      "psychology": "Losses caused by abandoning one's own discipline for another's plausible conviction teach that a magnetic personality is as dangerous to a trader as bad market analysis itself — the market presents its bill without regard to whether the lesson was worth the price.",
+      "keywords": {
+        "chart": [],
+        "news_sentiment": [
+          "Jesse Livingston cotton losses",
+          "Percy Thomas influence",
+          "trader loses fortune 1908",
+          "speculator drawdown"
+        ]
+      },
+      "content": "I lost nearly all that I had made out of all my other deals in\nstocks and commodities. I was not completely cleaned\nout, but I had left fewer hundreds of thousands than I had\nmillions before I met my brilliant friend Percy Thomas. For\nme of all men to violate all the laws that experience had\ntaught me to observe in order to prosper was more than\nasinine.\n\nTo learn that a man can make foolish plays for no reason\nwhatever was a valuable lesson. It cost me millions to\nlearn that another dangerous enemy to a trader is his\nsusceptibility to the urgings of a magnetic personality\nwhen plausibly expressed by a brilliant mind. It has\nalways seemed to me, however, that I might have learned\nmy lesson quite as well if the cost had been only one\nmillion. But Fate does not always let you fix the tuition\nfee. She delivers the educational wallop and presents her\nown bill, knowing you have to pay it, no matter what the\namount may be. Having learned what folly I was capable\nof I closed that particular incident. Percy Thomas went\nout of my life.\n\nThere I was, with more than nine-tenths of my stake, as\nJim Fisk used to say, gone where the woodbine twineth—\nup the spout. I had been a millionaire rather less than a\n\nyear. My millions I had made by using brains, helped by\nluck. I had lost them by reversing the process. I sold my\ntwo yachts and was decidedly less extravagant in my\nmanner of living."
+    },
+    {
+      "title": "Trading to Meet Personal Cash Needs",
+      "concept": "Trading to Cover Personal Expenses",
+      "category": "risk",
+      "tags": [
+        "neutral",
+        "risk",
+        "margin",
+        "cash-need",
+        "capital-preservation",
+        "wall-street"
+      ],
+      "synopsis": "Facing an urgent personal need for two hundred thousand dollars, the trader chose to try to make the market pay for it rather than draw down his trading margin — a decision he flags as one of the most common sources of loss for the average commission-house customer.",
+      "signals": [
+        "needing to raise a specific sum of cash and deciding to try to earn it from the market rather than withdraw it from savings/margin",
+        "trading with borrowed conviction that the market 'owes' you money for a personal bill",
+        "reduced trading margin combined with pressure to trade aggressively to recover losses"
+      ],
+      "psychology": "The hope of making the market pay a specific personal bill is a powerful, common trap — it turns trading into an obligation-driven activity rather than an objective read of price, and tends to drain the trader's capital instead.",
+      "keywords": {
+        "chart": [],
+        "news_sentiment": [
+          "trading to pay bills",
+          "margin call personal expenses",
+          "commission house customer losses",
+          "using market to raise cash"
+        ]
+      },
+      "content": "But that one blow wasn't enough. Luck was against me. I\nran up first against illness and then against the urgent\nneed of two hundred thousand dollars in cash. A few\nmonths before that sum would have been nothing at all;\nbut now it meant almost the entire remnant of my fleet¬\nwinged fortune. I had to supply the money and the\nquestion was: Where would I get it? I didn't want to take it\nout of the balance I kept at my brokers' because if I did I\nwouldn't have much of a margin left for my own trading;\nand I needed trading facilities more than ever if I was to\nwin back my millions quickly. There was only one\nalternative that I could see, and that was to take it out of\nthe stock market!\n\nJust think of it! If you know much about the average\ncustomer of the average commission house you will\nagree with me that the hope of making the stock market\npay your bill is one of the most prolific sources of loss in\nWall Street. You will chip out all you have if you adhere to\nyour determination."
+    }
+  ]
+}

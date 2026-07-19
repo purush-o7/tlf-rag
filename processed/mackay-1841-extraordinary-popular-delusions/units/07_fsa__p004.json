@@ -1,0 +1,117 @@
+{
+  "book": "mackay-1841-extraordinary-popular-delusions",
+  "chapter": "07_fsa",
+  "passage": 4,
+  "units": [
+    {
+      "title": "Manufacturing an Ancient Pedigree for Alchemy",
+      "concept": "Appeal to False Authority / Legendary Origin",
+      "category": "behavioral-bias",
+      "tags": [
+        "neutral",
+        "narrative-construction",
+        "authority-appeal",
+        "greed",
+        "myth-making",
+        "legitimacy",
+        "historical",
+        "crowd-belief"
+      ],
+      "synopsis": "Believers in alchemy invented or stretched claims of antiquity — tracing it to Noah, Shem, Moses, the Egyptians, Hermes Trismegistus, and even the Chinese — to lend the practice unearned credibility, though at least one such claim (Father Martini's) is noted as unsupported.",
+      "signals": [
+        "A belief system's proponents claim descent from ancient, revered, or mythic figures",
+        "Unsupported historical claims are cited as if self-evidently true",
+        "A dubious scriptural or historical episode (e.g. the golden calf) is reinterpreted as proof of the doctrine",
+        "Competing origin stories coexist without resolution, each serving the same legitimizing purpose"
+      ],
+      "psychology": "Attaching a new or dubious idea to ancient, authoritative, or sacred figures manufactures instant legitimacy and silences skepticism — the crowd defers to invented pedigree rather than evidence.",
+      "keywords": {
+        "chart": [
+          "speculative narrative rally",
+          "hype-driven price surge",
+          "story stock breakout"
+        ],
+        "news_sentiment": [
+          "unverified origin claims",
+          "appeal to authority scheme",
+          "get-rich-quick narrative",
+          "pseudo-historical legitimacy claims"
+        ]
+      },
+      "content": "For more than a thousand years the art of alchymy captivated many noble spirits, and was believed in by millions. Its origin is involved in obscurity. Some of its devotees have claimed for it an antiquity coeval with the creation of man himself, others, again, would trace it no further back than the time of Noah. Vincent de Beauvais argues, indeed, that all the antediluvians must have possessed a knowledge of alchymy; and particularly cites Noah as having been acquainted with the _elixir vitæ_, or he could not have lived to so prodigious an age, and have begotten children when upwards of five hundred. Lenglet du Fresnoy, in his _History of the Hermetic Philosophy_, says, \"Most of them pretended that Shem, or Chem, the son of Noah, was an adept in the art, and thought it highly probable that the words _chemistry_ and _alchymy_ are both derived from his name.\" Others say, the art was derived from the Egyptians, amongst whom it was first founded by Hermes Trismegistus. Moses, who is looked upon as a first-rate alchymist, gained his knowledge in Egypt; but he kept it all to himself, and would not instruct the children of Israel in its mysteries. All the writers upon alchymy triumphantly cite the story of the golden calf, in the 32d chapter of Exodus, to prove that this great lawgiver was an adept, and could make or unmake gold at his pleasure. It is recorded, that Moses was so wrath with the Israelites for their idolatry, \"that he took the calf which they had made, and burned it in the fire, and ground it to powder, and strewed it upon the water, and made the children of Israel drink of it.\" This, say the alchymists, he never could have done had he not been in possession of the philosopher's stone; by no other means could he have made the powder of gold float upon the water. But we must leave this knotty point for the consideration of the adepts in the art, if any such there be, and come to more modern periods of its history. The Jesuit, Father Martini, in his _Historia Sinica_, says, it was practised by the Chinese two thousand five hundred years before the birth of Christ; but his assertion, being unsupported, is worth nothing."
+    },
+    {
+      "title": "The Alchemical Theory and the Cost of a Flawed Model",
+      "concept": "Sunk Cost Pursuit of a Flawed Theoretical Framework",
+      "category": "behavioral-bias",
+      "tags": [
+        "neutral",
+        "greed",
+        "sunk-cost",
+        "theory-driven",
+        "conviction",
+        "distribution",
+        "wasted-effort",
+        "long-term"
+      ],
+      "synopsis": "Once transmutation became a widely credited theory (via a two-substance model of metals and the philosopher's stone), pretenders faced legal punishment while genuinely learned men nonetheless poured years of time, health, and money into the pursuit despite it yielding nothing.",
+      "signals": [
+        "A plausible-sounding theoretical model is constructed to explain why the scheme should work",
+        "Authorities/institutions treat the practice as fraud when caught, yet belief persists elsewhere",
+        "Educated, capable people commit sustained resources (time, health, wealth) to a single unproven model",
+        "Widespread credence among credentialed or elite figures (ecclesiastics) reinforces continued commitment"
+      ],
+      "psychology": "A coherent-sounding theory, even if wrong, gives believers a rational-seeming justification to keep committing resources — intelligence and diligence do not protect against a flawed premise, and sunk effort deepens the commitment rather than triggering doubt.",
+      "keywords": {
+        "chart": [
+          "prolonged drawdown holding pattern",
+          "capital committed to losing thesis",
+          "theory-driven position sizing"
+        ],
+        "news_sentiment": [
+          "sunk cost fallacy",
+          "smart money stuck in bad thesis",
+          "regulatory crackdown on scheme",
+          "conviction despite losses"
+        ]
+      },
+      "content": "It would appear, however, that pretenders to the art of making gold and silver existed in Rome in the first centuries after the Christian era, and that, when discovered, they were liable to punishment as knaves and impostors. At Constantinople, in the fourth century, the transmutation of metals was very generally believed in, and many of the Greek ecclesiastics wrote treatises upon the subject. Their names are preserved, and some notice of their works given, in the third volume of Langlet du Fresnoy's _History of the Hermetic Philosophy_. Their notion appears to have been, that all metals were composed of two substances; the one, metallic earth; and the other, a red inflammable matter, which they called sulphur. The pure union of these substances formed gold; but other metals were mixed with and contaminated by various foreign ingredients. The object of the philosopher's stone was to dissolve or neutralise all these ingredients, by which iron, lead, copper, and all metals would be transmuted into the original gold. Many learned and clever men wasted their time, their health, and their energies, in this vain pursuit; but for several centuries it took no great hold upon the imagination of the people."
+    },
+    {
+      "title": "Dormancy and Resurgence of a Delusion Across Centuries",
+      "concept": "Mania Dormancy and Revival Under a Charismatic Figurehead",
+      "category": "psychology",
+      "tags": [
+        "neutral",
+        "dormant-cycle",
+        "revival",
+        "crowd-belief",
+        "leadership-figure",
+        "long-term",
+        "historical",
+        "capitulation"
+      ],
+      "synopsis": "The alchemical delusion faded from popular attention for centuries before resurfacing among the Arabians in the eighth century, at which point a single dominant figure emerged to be enshrined as the tradition's founding master.",
+      "signals": [
+        "A once-prominent belief goes quiet, with little recorded activity or public grip for an extended period",
+        "The idea resurfaces later in a different culture or region rather than dying out entirely",
+        "Renewed traction coincides with the emergence of one influential, tradition-defining figure",
+        "That figure becomes retroactively mythologized as the 'father' or origin point of the field"
+      ],
+      "psychology": "Manias do not necessarily end permanently when public interest wanes — they can lie dormant and re-ignite elsewhere, often needing a single charismatic or authoritative figure to relegitimize and organize the crowd's renewed belief.",
+      "keywords": {
+        "chart": [
+          "dormant asset re-accumulation",
+          "multi-decade base before breakout",
+          "cycle revival after long consolidation"
+        ],
+        "news_sentiment": [
+          "revival of old speculative theme",
+          "new figurehead reignites narrative",
+          "dormant sector regains attention"
+        ]
+      },
+      "content": "The history of the delusion appears, in a manner, lost from this time till the eighth century, when it appeared amongst the Arabians. From this period it becomes easier to trace its progress. A master then appeared, who was long looked upon as the father of the science, and whose name is indissolubly connected with it."
+    }
+  ]
+}

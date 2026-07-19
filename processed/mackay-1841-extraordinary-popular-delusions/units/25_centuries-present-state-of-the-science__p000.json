@@ -1,0 +1,106 @@
+{
+  "book": "mackay-1841-extraordinary-popular-delusions",
+  "chapter": "25_centuries-present-state-of-the-science",
+  "passage": 0,
+  "units": [
+    {
+      "title": "Escalation of a Speculative Narrative's Promised Rewards",
+      "concept": null,
+      "category": "behavioral-bias",
+      "tags": [
+        "greed",
+        "narrative-expansion",
+        "mania",
+        "crowd-psychology",
+        "hype",
+        "historical",
+        "neutral"
+      ],
+      "synopsis": "As the alchemical pursuit persisted, its claimed payoff expanded from merely transmuting metals into a promise to solve all human difficulties, cure disease, and grant communion with the divine — illustrating how a speculative story's promises inflate the longer a mania runs.",
+      "signals": [
+        "core promise of a trend broadening well beyond its original, narrow claim",
+        "supporters invoking unrelated benefits (health, spirituality, universal knowledge) to justify continued belief",
+        "piling of ever-larger, less falsifiable claims onto an unproven premise"
+      ],
+      "psychology": "Believers rationalize continued faith and effort by inflating the imagined payoff; rather than being challenged by lack of proof, the promise grows more grandiose and totalizing, deepening emotional commitment.",
+      "keywords": {
+        "chart": [
+          "narrative-driven rally",
+          "speculative asset story expansion"
+        ],
+        "news_sentiment": [
+          "grandiose claims speculative asset",
+          "hype narrative escalating",
+          "unfounded promises driving mania"
+        ]
+      },
+      "content": "During the sixteenth and seventeenth centuries, the search for the philosopher's stone was continued by thousands of the enthusiastic and the credulous; but a great change was introduced during this period. The eminent men who devoted themselves to the study totally changed its aspect, and referred to the possession of their wondrous stone and elixir, not only the conversion of the base into the precious metals, but the solution of all the difficulties of other sciences. They pretended that by its means man would be brought into closer communion with his Maker; that disease and sorrow would be banished from the world; and that \"the millions of spiritual beings who walk the earth unseen\" would be rendered visible, and become the friends, companions, and instructors of mankind."
+    },
+    {
+      "title": "Contagion of Belief Among Reputable, Intelligent Figures",
+      "concept": null,
+      "category": "behavioral-bias",
+      "tags": [
+        "contagion",
+        "herd-behavior",
+        "credulity",
+        "elite-participation",
+        "geographic-spread",
+        "historical"
+      ],
+      "synopsis": "The Rosicrucian-tinged doctrines spread rapidly from Germany into France and England, capturing not just the credulous masses but also clever, eminent figures like Paracelsus and Dee — showing that intelligence and reputation do not immunize participants against a spreading mania.",
+      "signals": [
+        "a belief or trend spreading quickly across regions or markets",
+        "respected, credentialed, or 'smart' figures publicly adopting an unproven idea",
+        "adoption lending secondhand legitimacy that accelerates further uptake"
+      ],
+      "psychology": "Herd behavior and social proof: when clever, respected individuals buy into a narrative, their participation signals legitimacy to others, who defer to perceived expertise rather than independently scrutinizing the claim.",
+      "keywords": {
+        "chart": [
+          "smart money inflows",
+          "institutional participation surge",
+          "cross-market contagion"
+        ],
+        "news_sentiment": [
+          "experts endorse speculative trend",
+          "elite adoption of unproven asset",
+          "mania spreading across regions"
+        ]
+      },
+      "content": "In the seventeenth century more especially, these poetical and fantastic doctrines excited the notice of Europe; and from Germany, where they had been first disseminated by Rosencreutz, spread into France and England, and ran away with the sound judgment of many clever but too enthusiastic searchers for the truth. Paracelsus, Dee, and many others of less note, were captivated by the grace and beauty of the new mythology, which was arising to adorn the literature of Europe. Most of the alchymists of the sixteenth century, although ignorant of the Rosicrucians as a sect, were, in some degree, tinctured with their fanciful tenets: but before we speak more fully of these poetical visionaries, it will be necessary to resume the history of the hermetic folly, and trace the gradual change that stole over the dreams of the adepts."
+    },
+    {
+      "title": "Delusions Intensify Rather Than Fade With Time",
+      "concept": null,
+      "category": "behavioral-bias",
+      "tags": [
+        "persistence",
+        "escalation",
+        "delusion",
+        "mania",
+        "crowd-psychology",
+        "long-term",
+        "bearish-warning"
+      ],
+      "synopsis": "Mackay flags that the infatuation with the pursuit grew stronger, not weaker, as generations passed — a warning that speculative manias can deepen over time instead of self-correcting through repeated failure.",
+      "signals": [
+        "a speculative belief persisting or intensifying across multiple cycles or generations despite no proof of success",
+        "repeated failure to deliver the promised outcome met with more enthusiasm rather than skepticism",
+        "each new cohort of participants escalating the claims further than the last"
+      ],
+      "psychology": "Absence of correction reinforces belief rather than dispelling it; confirmation bias and collective identity allow a mania to compound and grow across time rather than being extinguished by accumulating disconfirming evidence.",
+      "keywords": {
+        "chart": [
+          "multi-cycle bubble persistence",
+          "repeated mania pattern over decades"
+        ],
+        "news_sentiment": [
+          "speculative mania intensifying over time",
+          "bubble not deflating despite failures",
+          "long-running market delusion"
+        ]
+      },
+      "content": "It will be seen that the infatuation increased rather than diminished as the world grew older."
+    }
+  ]
+}

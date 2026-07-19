@@ -1,0 +1,187 @@
+{
+  "book": "hamilton-1922-stock-market-barometer",
+  "chapter": "09_chapter-x",
+  "passage": 1,
+  "units": [
+    {
+      "title": "The 'Line' Breakout as an Early Bear Warning",
+      "concept": "Line (Dow Theory)",
+      "category": "trend-framework",
+      "tags": [
+        "bearish",
+        "breakout",
+        "line",
+        "dow-theory",
+        "railroad-stocks",
+        "warning"
+      ],
+      "synopsis": "The Wall Street Journal flagged a 'line' (narrow trading range) forming in the active railroad stocks in December 1906 and warned that a break below its lower level would signal a coming decline, while explicitly stopping short of calling a change in the primary bull trend.",
+      "signals": [
+        "Formation of a horizontal 'line' (narrow trading range) in a group of leading stocks (e.g., the active rails)",
+        "A break through the lower level of the line",
+        "Treat the break as a warning of a possible bear swing only, not yet confirmation the primary trend has reversed"
+      ],
+      "psychology": "Analysts recognized early warning signs but deliberately avoided premature declarations, showing disciplined restraint against overcalling a trend reversal too early in a long bull market.",
+      "keywords": {
+        "chart": [
+          "line formation",
+          "trading range breakout",
+          "railroad average",
+          "support break",
+          "twenty active rails"
+        ],
+        "news_sentiment": [
+          "Wall Street Journal 1906 caution",
+          "railroad stocks warning",
+          "1906 market top signal"
+        ]
+      },
+      "content": "Near the top of this bull market The Wall Street Journal uttered a caution. It pointed out, on December 15, 1906, that there had been a \"line,\" especially in the twenty active railroad stocks, and that the possibility of a break through the lower level of the line should be considered as indicating the warning of a coming decline. This forecast did not commit itself to anything more than a possible bear swing in what had been for three years a primary bull market. It was altogether too early to call the actual turn."
+    },
+    {
+      "title": "Time Lag Between Trend Change and Confirmed Recognition of a Primary Bear Market",
+      "concept": "Primary Trend Confirmation Lag (Dow Theory)",
+      "category": "trend-framework",
+      "tags": [
+        "bearish",
+        "primary-trend",
+        "confirmation-lag",
+        "seasonality",
+        "professional-selling",
+        "dow-theory"
+      ],
+      "synopsis": "Professional traders began selling and prices started declining in January 1907, but it took time and further price action before the existence of a primary bear market was actually conceded, illustrating how confirmation of a major trend change lags the actual turn.",
+      "signals": [
+        "Professional/insider selling appearing ahead of the broader public decline",
+        "Price weakness during a normally seasonally bullish period (e.g., January, a cheap-money reinvestment season)",
+        "Elapsed time between the first break and formal recognition of a primary trend change",
+        "High money rates set against otherwise strong reported earnings"
+      ],
+      "psychology": "Talking bearish is socially unpopular on Wall Street even as evidence accumulates, so commentators resist conceding a primary bear market until the weight of price action forces the conclusion; the 'prophet of evil' is without honor until proven right.",
+      "keywords": {
+        "chart": [
+          "january decline",
+          "primary bear market confirmation",
+          "dow theory secondary reaction",
+          "1907 railroad average decline"
+        ],
+        "news_sentiment": [
+          "1907 panic origins",
+          "call money rates 1907",
+          "clearing house certificates 1907",
+          "Harriman roads dividend 1906"
+        ]
+      },
+      "content": "In the beginning of 1907, large railroad earnings, materialized in the case of the spectacular dividend policy announced for the Harriman roads during 1906, were set off against high money rates, which, as we soon saw, were already beginning to warn the market, and business generally, of that severe crisis brought about later in the year; when the reserve of the old national banking system virtually went to pieces, call money became practically unobtainable at unparalleled rates, and the banks resorted to clearing-house certificates for the first time since the panic of 1893.\n\nIn the month of January, 1907, the active professional traders were selling stocks. Political meddling was beginning to scare investors, and before the year was out there was what amounted to a strike of capital. The decline in stocks had already started, and it is interesting to trace the elapsed time taken to decide that a major bear swing had replaced the preceding long-continued bull movement. A decline of prices in January is always disturbing to the stock market because that is a time of year when, other things being equal, the tendency is oftenest bullish. It is a time for cheap money, and the reinvestment of the profits of the preceding year. It is a time, moreover, when it is peculiarly unpopular to talk bearish in Wall Street. The prophet of evil, as I have already frequently demonstrated, is totally without honor in that part of the country."
+    },
+    {
+      "title": "Undigested Securities, the Bearish-Influences List, and the Market's Discounting of Future Facts",
+      "concept": "Discounting Mechanism / Market Discounts All Known Facts",
+      "category": "general",
+      "tags": [
+        "bearish",
+        "discounting",
+        "undigested-securities",
+        "new-issues",
+        "overvaluation",
+        "fundamentals",
+        "macro"
+      ],
+      "synopsis": "Despite strong reported earnings, an oversupply of new stock issues ('undigested securities') and a published list of eleven bearish macro/political influences were already being weighed by the market by March 1907; Hamilton argues no bear market has ever occurred that wasn't later justified by facts, since the market anticipates consequences before they are fully visible.",
+      "signals": [
+        "Heavy new-issue supply ('undigested securities') during a long bull market",
+        "Divergence between strong reported earnings and weakening price averages",
+        "A published list of specific macro/political headwinds (inflation, rate readjustment, land speculation, regulation, political agitation, financial-interest conflict, oversupply of securities, exogenous shocks)",
+        "Press attempting to reassure investors during an already-confirmed decline"
+      ],
+      "psychology": "The market looks past current good news to future consequences; a phrase like 'undigested securities' captures how excessive optimism during a boom masks building fragility that the price averages register before the fundamentals or the public catch up.",
+      "keywords": {
+        "chart": [
+          "1907 averages decline",
+          "undigested securities",
+          "new issue supply",
+          "primary bear market march 1907"
+        ],
+        "news_sentiment": [
+          "1907 bearish influences",
+          "Roosevelt corporate regulation",
+          "anti-railroad agitation",
+          "socialistic sentiment attacks on wealth",
+          "San Francisco earthquake economic impact",
+          "Harriman investigation"
+        ]
+      },
+      "content": "In the long bull market there had been an unusually large emission of new issues, and it was then that the late J. Pierpont Morgan originated the phrase about undigested securities. America loves a good phrase, and that one caught hold. Industrial earnings, and especially those of the United States Steel Corporation, continued remarkably good. The railroads were making an excellent showing of both gross and net. But the sharp decline in the averages in January made our commentator most cautious, particularly in declining to predict a rally, much less assume that nothing more than a secondary reaction had been established. It was altogether too soon to be positive about the major movement. In fact the severe decline kept everybody guessing; but it appears from the records that early in March the existence of a primary bear market was conceded and The Wall Street Journal, very like any other newspaper, was doing all it could to cheer up the dispirited investor with a statement of the genuinely satisfactory features.\n\nBut the market was looking at all the facts, and the far-reaching consequences of some of them were reflected in stocks. These bear arguments were given on March 15, 1907, and they read curiously now. They were:\n\n\"1. Excessive prosperity.\n2. High cost of living, due largely to the effect upon prices of a great gold production.\n3. Readjustment of values to the higher rates of interest.\n4. Speculation in land absorbing liquid capital that might otherwise be available for commercial enterprises.\n5. Roosevelt and his policy of government regulation of the corporations.\n6. Anti-railroad agitation in the various states.\n7. Progress of socialistic sentiment and demagogic attacks on wealth.\n8. Harriman investigation of exposure of bad practices in high finance.\n9. War between big financial interests.\n10. Over-production of securities.\n11. Effect of San Francisco earthquake.\"\n\nThere were other causes quoted of only momentary consequence, in which possible bear manipulation was put last. It has been said already that there never was a bear market which was not justified by the facts subsequently disclosed. Are we not entitled to say that some of these influences became permanent, to an extent which even the stock market could not possibly foresee, conceding that it is, at least theoretically, of longer and larger vision than any of us? As after events proved, the over-regulation of the railroads alone was sufficient to justify investors in protecting themselves, whatever the consequences to the stock market might be."
+    },
+    {
+      "title": "Abnormal Tight Money as a Leading Indicator of the 1907 Crisis",
+      "concept": "Money Market Tightness as Leading Indicator",
+      "category": "indicator",
+      "tags": [
+        "bearish",
+        "money-market",
+        "interest-rates",
+        "leading-indicator",
+        "credit-conditions",
+        "macro"
+      ],
+      "synopsis": "An unusually tight money market in February 1907 — abnormal for a season when money should be cheap — was recognized as a warning the stock market absorbed well ahead of the general business collapse, which then hit with sudden, near-overnight severity.",
+      "signals": [
+        "Money rates unusually tight during a seasonally cheap-money period",
+        "Divergence between strong reported gross/net earnings and tightening credit",
+        "Sudden, near-overnight collapse in physical business activity (e.g., freight traffic) after a period of apparent strength",
+        "Idle capacity (e.g., empty freight cars) appearing abruptly at a system-wide level"
+      ],
+      "psychology": "The stock market, as an aggregator of informed judgment, registers credit stress and anticipates a business downturn well before the real economy visibly slows, so tight money against seasonal expectation should be treated as foresight rather than noise.",
+      "keywords": {
+        "chart": [
+          "1907 money market",
+          "call money rates february 1907",
+          "stock averages vs business activity"
+        ],
+        "news_sentiment": [
+          "Alexander Dana Noyes Forty Years of American Finance",
+          "1907 tight money crisis",
+          "railroad freight traffic collapse 1907",
+          "Samuel Rea Pennsylvania Railroad"
+        ]
+      },
+      "content": "In retrospect, the year 1907 seems to me the most interesting I have ever spent in Wall Street, and perhaps the most instructive. It is full of lessons and warnings. I wish that the scope of these discussions permitted a treatment of it in greater detail. There is no better story of it for the student than that of Alexander Dana Noyes in his Forty Years of American Finance. He was financial editor of the Evening Post at that time. I remember that at the beginning of the year, when industry was booming, when railroad gross and net earnings were making about the best showing on record, when the stock market was only receding a little from three years of advance, where prices, moreover, at least on paper, had not overtaken values, he was struck, as I was, by the abnormal money market. That is the time of year when money should be cheap, and it was almost painfully tight in February. The stock market foresaw the meaning of it long before we did, as the major bear swing of 1907 showed.\n\nNot only was the collapse in business tremendous. It developed with a suddenness which simply took our breath away. At the close of the year I was traveling on the Pennsylvania railroad with Mr. Samuel Rea, now the president and then the first vice-president of the road. The Pennsylvania carries — and carried then — a tenth of the railroad freight of the United States. Mr. Rea said that at a time when they were only a month away from the peak of their load, apparently able to count upon the crop movement and the industrial traffic, both ways, of the Pittsburgh district, business seemed to shut up like a jackknife, almost overnight. We could see the empty cars in the stub-end sidings and yards all along the system between Philadelphia and Pittsburgh, at a time of year when railroads are normally using everything but the cripples in the repair shops."
+    },
+    {
+      "title": "Crowd Psychology: Scorn for Bears and the Market's Foresight of Political Consequences",
+      "concept": "Bearish Sentiment Aversion / Market Discounting of Political Risk",
+      "category": "psychology",
+      "tags": [
+        "bearish",
+        "crowd-psychology",
+        "political-risk",
+        "fear",
+        "denial",
+        "capital-strike"
+      ],
+      "synopsis": "A broker's anecdote likening cornered short-sellers to the humbled priests of Baal illustrates the crowd's instinct to mock or dismiss bears, while the account of the 1893 Sherman Silver Purchase Act panic and the 1907 political climate shows the market anticipating the damage of political meddling and regulation before it fully materializes, provoking a broad withdrawal of capital.",
+      "signals": [
+        "Public or political ridicule/dismissal of bearish voices before a decline is confirmed",
+        "A recurring folk phrase or anecdote capturing early, dismissed warning signs ('a little cloud... like a man's hand')",
+        "Legislative or regulatory over-reach coinciding with a period of prior prosperity",
+        "Widespread investor fear and withdrawal of capital ('strike of capital') following political shocks",
+        "A multi-year lag between a political root cause and its full economic consequence"
+      ],
+      "psychology": "Crowds instinctively deride and marginalize bearish forecasters, much as a mob mocks the humbled followers of a false god; meanwhile fear of political and regulatory overreach, once it takes hold, drives capital to withdraw broadly, and the market's aggregate foresight prices in these political consequences well ahead of the general public.",
+      "keywords": {
+        "chart": [
+          "1907 panic price action",
+          "strike of capital 1907"
+        ],
+        "news_sentiment": [
+          "Sherman Silver Purchase Act 1893 panic",
+          "political regulation risk stock market",
+          "government regulation of corporations 1907",
+          "bureaucratic meddling business impact"
+        ]
+      },
+      "content": "There was a broker of that time, since dead, whose face comes up before me as I write. He talked in terms of Wall Street, but his illustrations were vivid and his intelligence was well above the average. He was an educated lover of music, and much more reverent than he sounded. He was speaking to me one day about a performance of Mendelssohn's \"Elijah\" that he had once heard, with the title role taken by the greatest oratorio artist of all time, the late Charles Santley. The dramatic story had appealed to my friend. He talked of the priests of Baal being \"cornered bears of the stock Elijah controlled,\" and of \"their frantic efforts to cover their shorts.\" He was impressed with the way Elijah had, as he expressed it, \"joshed\" them in their extremity, suggesting that their god was taking a nap or was, peradventure, \"on a journey.\" There was a phrase that had stuck in his mind which describes the condition at the beginning of 1907: \"Behold, there ariseth a little cloud out of the sea, like a man's hand.\" The \"great rain\" followed in the autumn of the year 1907.\n\nThere had been nothing like it since the collapse of 1893, when that Congressional monument of economic ignorance and sectional folly, the Sherman Silver Purchase Act, reaped its grisly harvest in the most demoralizing and far-reaching panic we ever saw. That seemed to have been a lesson to our lawgivers. The lean years which followed that panic, with the almost universal bankruptcy of the railroads and those who served them, finally put the fear of the Lord into the politicians. For ten prosperous years previous to 1907 they had quit kicking the business dog around. But in that year they had fully resumed that highly expensive sport, and before the end of the year there was a strike of capital. Every man who had anything to lose was terrified. Every man who knew anything foresaw what bureaucratic meddling and unintelligent regulation would do for the business of the country. It seems to me, if I am not wandering from my text, that this is largely what is the matter with the country now, war or no war, and that the stock market for two years past has been foreseeing some of the further consequences of fool politics. It may also be that in the impending improvement in business, already foreshadowed by the averages and the underlying investment demand shown in bonds, the market foresees some return to sanity, even if the indications in Congress at present are anything but encouraging."
+    }
+  ]
+}

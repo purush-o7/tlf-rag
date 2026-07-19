@@ -1,0 +1,174 @@
+{
+  "book": "lefevre-1923-reminiscences-of-a-stock-operator",
+  "chapter": "04_chaptereight",
+  "passage": 6,
+  "units": [
+    {
+      "title": "Line of Least Resistance in Narrow Markets",
+      "concept": "Line of Least Resistance",
+      "category": "price-action",
+      "tags": [
+        "neutral",
+        "breakout",
+        "range-bound",
+        "tape-reading",
+        "consolidation",
+        "commodities"
+      ],
+      "synopsis": "In a narrow, range-bound market there is no point guessing the next big move; wait for price to break through the range's limit in either direction before committing, as shown by the wheat trade at $1.20.",
+      "signals": [
+        "price confined to a narrow range for an extended period with no clear direction",
+        "price closes above (or below) the established range limit",
+        "no need for statistics or fundamental analysis before acting — just wait for the breakout",
+        "the true cause of the breakout (e.g., hidden buying/selling) often only becomes clear after the fact"
+      ],
+      "psychology": "Resist the urge to forecast; concern yourself with making money rather than insisting the tape agree with your opinion, and never argue with or demand explanations from the market.",
+      "keywords": {
+        "chart": [
+          "range breakout",
+          "consolidation range",
+          "narrow trading range",
+          "support resistance breakout"
+        ],
+        "news_sentiment": [
+          "wheat supply europe purchases",
+          "grain market short interest",
+          "commodity breakout news"
+        ]
+      },
+      "content": "This experience has been the experience of so many\ntraders so many times that I can give this rule: In a narrow\nmarket, when prices are not getting anywhere to speak of\nbut move within a narrow range, there is no sense in\ntrying to anticipate what the next big movement is going\nto be—up or down. The thing to do is to watch the\nmarket, read the tape to determine the limits of the get-\nnowhere prices, and make up your mind that you will not\n\ntake an interest until the price breaks through the limit in\neither direction. A speculator must concern himself with\nmaking money out of the market and not with insisting\nthat the tape must agree with him. Never argue with it or\nask it for reasons or explanations. Stock-market post¬\nmortems don't pay dividends.\n\nNot so long ago I was with a party of friends. They got to\ntalking wheat. Some of them were bullish and others\nbearish. Finally they asked me what I thought. Well, I had\nbeen studying the market for some time. I knew they did\nnot want any statistics or analyses of conditions. So I\nsaid: \"If you want to make some money out of wheat I\ncan tell you how to do it.\"\n\nThey all said they did and I told them, \"If you are sure you\nwish to make money in wheat just you watch it. Wait. The\nmoment it crosses $1.20 buy it and you will get a nice\nquick play in it!\"\n\n\"Why not buy it now, at $1,14?\" one of the party asked.\n\n\"Because I don't know yet that it is going up at all.\"\n\n\"Then why buy it at $1.20? It seems a mighty high price.\"\n\n\"Do you wish to gamble blindly in the hope of getting a\ngreat big profit or do you wish to speculate intelligently\nand get a smaller but much more probable profit?\"\n\nThey all said they wanted the smaller but surer profit, so I\nsaid, \"Then do as I tell you. If it crosses $1.20 buy.\"\n\nAs I told you, I had watched it a long time. For months it\nsold between $1.10 and $1.20, getting nowhere in\nparticular. Well, sir, one day it closed at above $1.19. I got\nready for it. Sure enough the next day it opened at\n$1.2014, and I bought. It went to $1.21, to $1.22, to $1.23,\nto $1.25, and I went with it.\n\nNow I couldn't have told you at the time just what was\ngoing on. I didn't get any explanations about its behavior\nduring the course of the limited fluctuations. I couldn't\ntell whether the breaking through the limit would be up\nthrough $1.20 or down through $1.10, though I suspected\nit would be up because there was not enough wheat in\nthe world for a big break in prices.\n\nAs a matter of fact, it seems Europe had been buying\nquietly and a lot of traders had gone short of it at around\n$1.19. Owing to the European purchases and other\ncauses, a lot of wheat had been taken out of the market,\nso that finally the big movement got started. The price\nwent beyond the $1.20 mark. That was all the point I had\nand it was all I needed. I knew that when it crossed $1.20\nit would be because the upward movement at last had\ngathered force to push it over the limit and something\nhad to happen. In other words, by crossing $1.20 the line\nof least resistance of wheat prices was established. It was\na different story then.\n\nI remember that one day was a holiday with us and all our\nmarkets were closed. Well, in Winnipeg wheat opened up\nsix cents a bushel. When our market opened on the\nfollowing day, it also was up six cents a bushel. The price\njust went along the line of least resistance."
+    },
+    {
+      "title": "Pyramiding Only When Proven Right",
+      "concept": "Pyramiding",
+      "category": "risk",
+      "tags": [
+        "bullish",
+        "pyramiding",
+        "position-sizing",
+        "trend-following",
+        "risk-management",
+        "commodities"
+      ],
+      "synopsis": "Build a position gradually, buying more only after each increment shows a profit, and exit entirely at the first sign of loss rather than averaging down, since being wrong — even temporarily — should never be tolerated.",
+      "signals": [
+        "start with a partial position (e.g., one-fifth or one-tenth of the intended full line)",
+        "add to the position only after price advances a set amount past the prior purchase",
+        "exit the entire position immediately if it shows a loss instead of adding to it",
+        "full intended position size reached only through a series of profit-confirmed additions"
+      ],
+      "psychology": "A trader must be willing to accept small, cheap losses on exploratory entries in exchange for certainty of being right before committing full size; the goal is to always have a position on when the real, profitable move occurs.",
+      "keywords": {
+        "chart": [
+          "pyramid buying",
+          "scaling into a breakout",
+          "adding to winners",
+          "trend continuation entries"
+        ],
+        "news_sentiment": [
+          "cotton market speculation history",
+          "position sizing strategy trading"
+        ]
+      },
+      "content": "What I have told you gives you the essence of my trading\nsystem as based on studying the tape. I merely learn the\nway prices are most probably going to move. I check up\nmy own trading by additional tests, to determine the\npsychological moment. I do that by watching the way the\nprice acts after I begin.\n\nIt is surprising how many experienced traders there are\nwho look incredulous when I tell them that when I buy\nstocks for a rise I like to pay top prices and when I sell I\nmust sell low or not at all. It would not be so difficult to\nmake money if a trader always stuck to his speculative\nguns—that is, waited for the line of least resistance to\ndefine itself and began buying only when the tape said\nup or selling only when it said down. He should\naccumulate his line on the way up. Let him buy one-fifth\nof his full line. If that does not show him a profit he must\nnot increase his holdings because he has obviously\nbegun wrong; he is wrong temporarily and there is no\nprofit in being wrong at any time. The same tape that\nsaid UP did not necessarily lie merely because it is now\nsaying NOT YET.\n\nIn cotton I was very successful in my trading for a long\ntime. I had my theory about it and I absolutely lived up to\nit. Suppose I had decided that my line would be forty to\nfifty thousand bales. Well, I would study the tape as I told\nyou, watching for an opportunity either to buy or to sell.\nSuppose the line of least resistance indicated a bull\nmovement. Well, I would buy ten thousand bales. After I\ngot through buying that, if the market went up ten points\nover my initial purchase price, I would take on another\nten thousand bales. Same thing. Then, if I could get\n\ntwenty points' profit, or one dollar a bale, I would buy\ntwenty thousand more. That would give me my line—my\nbasis for my trading. But if after buying the first ten or\ntwenty thousand bales, it showed me a loss, out I'd go. I\nwas wrong. It might be I was only temporarily wrong. But\nas I have said before it doesn't pay to start wrong in\nanything.\n\nWhat I accomplished by sticking to my system was that I\nalways had a line of cotton in every real movement. In the\ncourse of accumulating my full line I might chip out fifty\nor sixty thousand dollars in these feeling-out plays of\nmine. This looks like a very expensive testing, but it\nwasn't. After the real movement started, how long would\nit take me to make up the fifty thousand dollars I had\ndropped in order to make sure that I began to load up at\nexactly the right time? No time at all! It always pays a man\nto be right at the right time.\n\nAs I think I also said before, this describes what I may call\nmy system for placing my bets. It is simple arithmetic to\nprove that it is a wise thing to have the big bet down only\nwhen you win, and when you lose to lose only a small\nexploratory bet, as it were. If a man trades in the way I\nhave described, he will always be in the profitable\nposition of being able to cash in on the big bet."
+    },
+    {
+      "title": "Pat Hearne's Trailing Stop-Loss Pyramid",
+      "concept": "Trailing Stop-Loss Pyramiding",
+      "category": "risk",
+      "tags": [
+        "bullish",
+        "stop-loss",
+        "pyramiding",
+        "trailing-stop",
+        "discipline",
+        "equities"
+      ],
+      "synopsis": "Pat Hearne bought a fixed lot of an active stock and added another lot on each 1% advance, always keeping a stop-loss one point below his last purchase and trailing it upward, so that losses were never allowed to exceed one point.",
+      "signals": [
+        "buy a fixed lot (e.g., 100 shares) of an active, liquid stock",
+        "add another equal lot on each ~1% price advance",
+        "place a stop-loss order one point below the most recent purchase price",
+        "move the stop up as price rises further",
+        "get stopped out on a roughly 1% reaction, capping the loss regardless of whether it comes from margin or paper profits"
+      ],
+      "psychology": "Treats speculation as a game of chance to be played with sound, consistent betting method rather than chased for long-shot tips; sure, modest money is preferred over gambling for a big score, embodied in the maxim 'you can't tell till you bet.'",
+      "keywords": {
+        "chart": [
+          "trailing stop loss",
+          "stop below last purchase",
+          "stepped position adds on strength"
+        ],
+        "news_sentiment": [
+          "stock speculation discipline history",
+          "wall street risk management maxims"
+        ]
+      },
+      "content": "Professional traders have always had some system or\nother based upon their experience and governed either\nby their attitude toward speculation or by their desires. I\nremember I met an old gentleman in Palm Beach whose\nname I did not catch or did not at once identify. I knew he\nhad been in the Street for years, way back in Civil War\n\ntimes, and somebody told me that he was a very wise old\ncodger who had gone through so many booms and\npanics that he was always saying there was nothing new\nunder the sun and least of all in the stock market.\n\nThe old fellow asked me a lot of questions. When I got\nthrough telling him about my usual practice in trading he\nnodded and said, \"Yes! Yes! You're right. The way you're\nbuilt, the way your mind runs, makes your system a good\nsystem for you. It comes easy for you to practice what\nyou preach, because the money you bet is the least of\nyour cares. I recollect Pat Hearne. Ever hear of him? Well,\nhe was a very well-known sporting man and he had an\naccount with us. Clever chap and nervy. He made money\nin stocks, and that made people ask him for advice. He\nwould never give any. If they asked him point-blank for\nhis opinion about the wisdom of their commitments he\nused a favorite race-track maxim of his: 'You can't tell till\nyou bet.' He traded in our office. He would buy one\nhundred shares of some active stock and when, or if, it\nwent up 1 per cent he would buy another hundred. On\nanother point's advance, another hundred shares; and so\non. He used to say he wasn't playing the game to make\nmoney for others and therefore he would put in a stop-\nloss order one point below the price of his last purchase.\nWhen the price kept going up he simply moved up his\nstop with it. On a 1 per cent reaction he was stopped out.\nHe declared he did not see any sense in losing more than\none point, whether it came out of his original margin or\nout of his paper profits.\n\n\"You know, a professional gambler is not looking for long\nshots, but for sure money. Of course long shots are fine\n\nwhen they come in. In the stock market Pat wasn't after\ntips or playing to catch twenty-points-a-week advances,\nbut sure money in sufficient quantity to provide him with\na good living. Of all the thousands of outsiders that I have\nrun across in Wall Street, Pat Hearne was the only one\nwho saw in stock speculation merely a game of chance\nlike faro or roulette, but, nevertheless, had the sense to\nstick to a relatively sound betting method."
+    },
+    {
+      "title": "Roberts: The Cost of Abandoning a Proven Stop-Loss System",
+      "concept": "Loss Aversion / Discipline Breakdown",
+      "category": "behavioral-bias",
+      "tags": [
+        "bearish",
+        "stop-loss",
+        "discipline",
+        "loss-aversion",
+        "overconfidence",
+        "short-selling"
+      ],
+      "synopsis": "A trader who prospered following Pat Hearne's stop-loss system abandoned it after a big win, let losses run instead of cutting them, and lost everything; later, while pyramiding a profitable short in Lake Shore, he again refused to set a stop and gave the profits back.",
+      "signals": [
+        "trader succeeds consistently while following a strict stop-loss rule",
+        "abandons the rule after a large winning streak or big stake",
+        "fails to place a stop-loss on a subsequent position",
+        "holds a losing (or unprotected) position on the belief the move 'hasn't fairly begun'",
+        "gains built through pyramiding are given back after refusing to cut or protect the position"
+      ],
+      "psychology": "After success, overconfidence and hope override discipline — the trader listens to 'hope's whispers' instead of sticking to a proven method, letting losses run as though they were profits.",
+      "keywords": {
+        "chart": [
+          "failed stop loss discipline",
+          "pyramiding without a stop",
+          "reversal after unprotected pyramid"
+        ],
+        "news_sentiment": [
+          "lake shore railroad stock 1875",
+          "bill travers market hammer 1875",
+          "historical short squeeze"
+        ]
+      },
+      "content": "\"After Hearne's death one of our customers who had\nalways traded with Pat and used his system made over\none hundred thousand dollars in Lackawanna. Then he\nswitched over to some other stock and because he had\nmade a big stake he thought he need not stick to Pat's\nway. When a reaction came, instead of cutting short his\nlosses he let them run—as though they were profits. Of\ncourse every cent went. When he finally quit he owed us\nseveral thousand dollars.\n\n\"He hung around for two or three years. He kept the fever\nlong after the cash had gone; but we did not object as\nlong as he behaved himself. I remember that he used to\nadmit freely that he had been ten thousand kinds of an\nass not to stick to Pat Hearne's style of play. Well, one day\nhe came to me greatly excited and asked me to let him\nsell some stock short in our office. He was a nice enough\nchap who had been a good customer in his day and I told\nhim I personally would guarantee his account for one\nhundred shares.\n\n\"He sold short one hundred shares of Lake Shore. That\nwas the time Bill Travers hammered the market, in 1875.\nMy friend Roberts put out that Lake Shore at exactly the\n\nright time and kept selling it on the way down as he had\nbeen wont to do in the old successful days before he\nforsook Pat Hearne's system and instead listened to\nhope's whispers.\n\n\"Well, sir, in four days of successful pyramiding, Roberts'\naccount showed him a profit of fifteen thousand dollars.\nObserving that he had not put in a stop-loss order I spoke\nto him about it and he told me that the break hadn't fairly\nbegun and he wasn't going to be shaken out by any one-\npoint reaction. This was in August. Before the middle of\nSeptember he borrowed ten dollars from me for a baby\ncarriage—his fourth. He did not stick to his own proved\nsystem. That's the trouble with most of them,\" and the old\nfellow shook his head at me."
+    },
+    {
+      "title": "Hope and Fear as the Speculator's Chief Enemies",
+      "concept": "Hope and Fear (Behavioral Bias)",
+      "category": "psychology",
+      "tags": [
+        "bearish",
+        "bullish",
+        "hope",
+        "fear",
+        "loss-aversion",
+        "human-nature",
+        "discipline"
+      ],
+      "synopsis": "Speculation works against human nature: traits like hope, which serve people well in other pursuits, become fatal weaknesses in the market because they lead traders to hold losing positions longer than they should.",
+      "signals": [
+        "holding a losing position while hoping for a turnaround instead of exiting per plan",
+        "letting hope override a predefined trading rule or stop-loss",
+        "emotional reasoning replacing tape/price-based decisions"
+      ],
+      "psychology": "The very human tendency to hope for the best is an asset in empire-building and pioneering but becomes the speculator's enemy, since it delays cutting losses and causes greater damage the longer it is indulged.",
+      "keywords": {
+        "chart": [],
+        "news_sentiment": [
+          "trading psychology hope and fear",
+          "behavioral finance loss aversion"
+        ]
+      },
+      "content": "And he was right. I sometimes think that speculation\nmust be an unnatural sort of business, because I find that\nthe average speculator has arrayed against him his own\nnature. The weaknesses that all men are prone to are fatal\nto success in speculation—usually those very weaknesses\nthat make him likable to his fellows or that he himself\nparticularly guards against in those other ventures of his\nwhere they are not nearly so dangerous as when he is\ntrading in stocks or commodities.\n\nThe speculator's chief enemies are always boring from\nwithin. It is inseparable from human nature to hope and\nto fear. In speculation when the market goes against you\nyou hope that every day will be the last day—and you lose\nmore than you should had you not listened to hope—to\nthe same ally that is so potent a success-bringer to\nempire builders and pioneers, big and little. And when"
+    }
+  ]
+}

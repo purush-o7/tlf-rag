@@ -1,0 +1,197 @@
+{
+  "book": "hamilton-1922-stock-market-barometer",
+  "chapter": "06_chapter-vii",
+  "passage": 0,
+  "units": [
+    {
+      "title": "Dow Theory Recap: Three Movements and the Accumulation/Distribution Line",
+      "concept": "Dow Theory - Line (Accumulation/Distribution)",
+      "category": "trend-framework",
+      "tags": [
+        "trend-framework",
+        "accumulation",
+        "distribution",
+        "line",
+        "neutral",
+        "primary-trend",
+        "secondary-reaction",
+        "daily-fluctuation"
+      ],
+      "synopsis": "Restates Dow's theory of three concurrent market movements (primary swing, secondary reaction, daily fluctuation) and explains that a prolonged narrow trading range ('line') signals accumulation or distribution, with the subsequent breakout direction revealing whether stock supply has been absorbed or increased.",
+      "signals": [
+        "Extended sideways trading within a narrow price range",
+        "The range gains significance as the number of trading days within it increases",
+        "Subsequent breakout direction (up = market 'bare of stocks'/accumulation, down = 'saturated with oversupply'/distribution)"
+      ],
+      "psychology": "Large operators absorb or unload stock quietly during the 'line' without alerting the public, so the eventual breakout direction reveals whether smart money was accumulating or distributing.",
+      "keywords": {
+        "chart": [
+          "trading range",
+          "line formation",
+          "narrow consolidation",
+          "breakout",
+          "accumulation base",
+          "distribution top"
+        ],
+        "news_sentiment": [
+          "accumulation",
+          "distribution",
+          "sideways market",
+          "Dow theory",
+          "primary bull market",
+          "primary bear market"
+        ]
+      },
+      "content": "READERS of preceding chapters may well pause here to take count of how much we have been able to infer, and how much of our inference we have been able to prove, starting on the sound basis of Dow's theory of the stock market. We have satisfied ourselves that he was right when he said that there are in progress three definite movements in the market — the major swing, upwards or downwards; its occasional suspension by a secondary rally or reaction, as the case may be; and the incalculable, and for our purposes largely negligible, daily fluctuation. We can satisfy ourselves from examples that a period of trading within a narrow range — what we have called a \"line\" — gaining significance as the number of trading days increases, can only mean accumulation or distribution, and that the subsequent price movement shows whether the market has become bare of stocks or saturated with an oversupply."
+    },
+    {
+      "title": "News Known Is News Discounted",
+      "concept": "News Known Is News Discounted",
+      "category": "psychology",
+      "tags": [
+        "discounting",
+        "prediction",
+        "neutral",
+        "panic",
+        "expectation",
+        "general-business",
+        "barometer"
+      ],
+      "synopsis": "The market's major swings are justified by future business conditions, not present ones, because the market discounts known information in advance; only in a panic is the market genuinely taken by surprise.",
+      "signals": [
+        "Market direction runs counter to current business headlines",
+        "Widely known bearish/bullish facts fail to move prices further",
+        "Sudden, surprise-driven price shocks characteristic of panics (the exception to discounting)"
+      ],
+      "psychology": "The aggregate of informed buyers and sellers prices in everything that is publicly known; once information is common knowledge it has no further power to move prices, so the market instead reflects a forecast of conditions months ahead.",
+      "keywords": {
+        "chart": [
+          "divergence from headlines",
+          "leading indicator",
+          "panic spike",
+          "forward-pricing"
+        ],
+        "news_sentiment": [
+          "news discounted",
+          "market anticipates",
+          "priced in",
+          "panic surprise",
+          "future business conditions",
+          "stock market barometer"
+        ]
+      },
+      "content": "But we have been able to go further than this. From the preceding article alone we see that every major swing is justified by the subsequent condition of the country's general business. It has neither needed nor received manipulation. The market consequently has often seemed to run counter to business conditions, but only for the reason which represents its greatest usefulness. It is then fulfilling its true function of prediction. It is telling us not what business is to-day but what the future course of business will be. News known is news discounted. What everybody knows has ceased to be a market factor, except in the rare instance of a panic, when the stock market is confessedly taken by surprise.\n\nWhen these articles appeared in serial form in Barron's, the national financial weekly, I included the following inference, based upon the reading of our barometer, on September 18, 1921, the date when the quoted paragraph was written. It appeared on November 5, 1921. It was no guess, but a scientific deduction from sound premises, and correctly announced the change in the main direction of the market.\n\n\"There is a pertinent instance and test in the action of the current market. I have been challenged to offer proof of the prediction value of the stock market barometer. With the demoralized condition of European finance, the disaster to the cotton crop, the uncertainties produced by deflation, the unprincipled opportunism of our lawmakers and tax-imposers, all the aftermath of war inflation — unemployment, uneconomic wages in coal mining and railroading — with all these things overhanging the business of the country at the present moment, the stock market has acted as if there were better things in sight. It has been saying that the bear market which set in at the end of October and the beginning of November, 1919, saw its low point on June 20, 1921, at 64.90 for the twenty industrials and 65.52 for the twenty railroad stocks.\""
+    },
+    {
+      "title": "Contemporary Example: Tracking the 1921 Line of Accumulation",
+      "concept": "Confirmation of the Averages",
+      "category": "price-action",
+      "tags": [
+        "accumulation",
+        "confirmation",
+        "bullish",
+        "railroads",
+        "industrials",
+        "line",
+        "breakout",
+        "1921"
+      ],
+      "synopsis": "A worked example applying Dow theory in real time: as railroad and industrial averages both formed extended 'lines' with no new bear-market lows, and the industrials made a higher rally high than before, the analysis correctly read this as accumulation and an approaching primary bull market.",
+      "signals": [
+        "Both averages must confirm each other before a trend change is declared",
+        "A technical break through the lower edge of a line that is quickly resumed (false breakdown)",
+        "One average making a new, higher rally high than its previous rally while the other has not yet",
+        "Distance in points to a new bear-market low vs. distance to a repeated new high used to judge which move is more likely",
+        "A clear, well-developed line of accumulation across both averages"
+      ],
+      "psychology": "The market is not trading on today's common knowledge (a hard winter, known bearish factors) but on the sum of expert opinion about conditions many months ahead, so a firm floor forming despite bad news reflects quiet absorption of the floating supply of stock.",
+      "keywords": {
+        "chart": [
+          "Dow theory confirmation",
+          "double average line",
+          "railroad average",
+          "industrial average",
+          "higher high",
+          "false breakdown",
+          "line of accumulation"
+        ],
+        "news_sentiment": [
+          "primary bull market forecast",
+          "resumption of bear market",
+          "confirmation of averages",
+          "1921 stock market",
+          "Wall Street Journal study in the price movement"
+        ]
+      },
+      "content": "At the beginning of the last week of August, 1921, it looked as if the bear market might be resumed by the establishment of new low points in both averages. But remembering that the averages must confirm each other, The Wall Street Journal said, on August 25th:\n\n\"So far as the averages are concerned, they are far from encouraging to the bull, but they do not yet jointly indicate a definite resumption of the main bear movement.\"\n\nThe railroad stocks were forming a \"line\" at that time, and after a technical break of a fraction of a point through on the lower side it was resumed, and no new low point, indicating a definite resumption of the main bear movement, was given. On September 21st, after a remarkable continuance of the line of probable accumulation in the railroad stocks and a confirmatory rally in the industrials, The Wall Street Journal's \"Study in the Price Movement\" said:\n\n\"It is beside the point to say that we are facing a hard winter. The stock market is meaningless if it does not look beyond such contingencies. It seems to be forecasting a solid foundation for better general business in the spring. It may well be that the stage for a primary bull market is being set.\"\n\nBy that time both the industrials and the railroads had well-developed lines of presumed accumulation, and the former had significantly made a higher point than that of the previous rally. The Wall Street Journal's analysis of October 4th said:\n\n\"By the well-tried methods of reading the stock market averages, only a decline of eight points in the industrial average, and nine points in the railroads, or below the low figures of the main bear movement recorded June 20th, would indicate a resumption of that movement. On the other hand, the railroad stocks alone at present figures would need to advance less than a point to record the repeated new high for both averages which would indicate a primary bull market. The industrials have already recorded that point, and both averages have shown a remarkably clear and distinct line of accumulation which is likely at any time to disclose a market bereft of its floating supply of stocks.\"\n\nIn the last paragraph of this closely reasoned analysis it was said:\n\n\"Prices are low because all these bearish factors our critics adduce have been discounted in the prices. When the market is taken by surprise there is a panic, and history records how seldom it is taken by surprise. To-day all the bear factors are known, serious as they admittedly are. But the stock market is not trading on what is common knowledge to-day but upon the sum of expert knowledge applied to conditions as they can be foreseen many months ahead.\""
+    },
+    {
+      "title": "The Manipulation Myth and the Professional's Real Edge",
+      "concept": "No Unfair Advantage for the Professional Speculator",
+      "category": "behavioral-bias",
+      "tags": [
+        "manipulation",
+        "professional-trading",
+        "insider-information",
+        "neutral",
+        "reasoning",
+        "public-perception",
+        "speculation"
+      ],
+      "synopsis": "The public wrongly assumes professionals win through manipulation or inside information, when in fact successful speculators like Livermore and Baruch simply apply disciplined reasoning about future value from publicly available facts, exactly as Dow himself described.",
+      "signals": [
+        "Public/press narratives portraying large operators as omnipotent or manipulative",
+        "A speculator publicly stating their reasoning is based on anticipated future business conditions rather than a tip",
+        "Congressional or public testimony showing profit derived from analysis, not inside information",
+        "A widely held reputation for power that itself becomes a business asset, independent of actual capability"
+      ],
+      "psychology": "An 'invulnerable' reputation, even if undeserved, becomes self-reinforcing because others assume the professional can dictate terms; meanwhile the professional's actual edge is simply doing the hard analytical work of anticipating future value that most market participants skip.",
+      "keywords": {
+        "chart": [],
+        "news_sentiment": [
+          "market manipulation",
+          "inside information",
+          "Jesse Livermore",
+          "Bernard Baruch",
+          "Charles Dow editorial",
+          "speculation is hard work",
+          "Standard Oil dissolution"
+        ]
+      },
+      "content": "The professional speculator might well encourage the general belief that he is invulnerable and invincible, even if an ignorant public assumes that the cards are stacked against itself and that the professional knows their backs as well as their faces. Many years ago the late Henry H. Rogers, who was not talking for publication, said to me: \"The sensational newspapers, which are always attacking John D. Rockefeller and his associates for their wealth, have put millions into the treasury of the Standard Oil Company. You and I know that we are not omniscient or all-powerful. But, by editorial innuendo and suggestion in cartoons, the people who hold us up to popular envy and hate have created exactly that impression. When everybody who may have to do business with us assumes in advance that we can dictate our own terms, we have an invaluable business asset.\" The same agitation brought about the dissolution of the Standard Oil into its thirty-three constituent companies. That operation trebled the value of Standard Oil shares, and, incidentally, the price of gasoline. Perhaps these newspaper proprietors were holders of the stock. That was before the era of the Ford car, however, and they may have assumed that it was a public service to make the rich owner of a motor car pay more for his gasoline.\n\nAssumption of an unfair advantage for the professional is absolutely baseless. The reasoning of a professional like Jesse Livermore is merely the reasoning presented in this and preceding articles, backed by a study of general conditions. He said on October 3, 1921, that he had been buying, and, giving him the credence of ordinary courtesy for such a voluntary statement, it is clear that he was trying to shape in his own mind what the investing and speculating public would think at a date as far ahead as he could see.\n\nThis is not manipulation. These speculators are not creating any false market or deceptive appearance of activity to lure the public into the game, like the \"barker\" outside a Midway show. On October 3d Jesse Livermore was quoted in the columns of Barron's as saying that \"all market movements are based on sound reasoning. Unless a man can anticipate future events his ability to speculate successfully is limited.\" And he went on to add: \"Speculation is a business. It is neither guesswork nor a gamble. It is hard work and plenty of it.\"\n\nLet us compare this with the words of Charles H. Dow in The Wall Street Journal twenty years before. In the editorial of July 20, 1901, he said:\n\n\"The market is not like a balloon plunging hither and thither in the wind. As a whole, it represents a serious, well-considered effort on the part of farsighted and well-informed men to adjust prices to such values as exist or which are expected to exist in the not too remote future. The thought with great operators is not whether a price can be advanced, but whether the value of property which they propose to buy will lead investors and speculators six months hence to take stock at figures from ten to twenty points above present prices.\"\n\nObserve how the none too deftly expressed thought of Livermore parallels the more perfectly shaped definition of the detached and dispassionate Dow. Bernard M. Baruch, after the war, gave evidence before a Congressional committee as to a market operation by which he had largely profited. He showed in the simplest manner that he had merely analyzed a known cause and foreseen clearly its probable market effect. He showed, what nobody who knows him would question, that he had no \"inside information,\" so called, and that no employee in a Washington department had sold the secrets of his office. Wall Street holds such secrets as of little value. They may give an unfair advantage so far as individual stocks are concerned, but they could be entirely neglected with imperceptible loss, even if the secret were not generally as worthless as the seller of it."
+    },
+    {
+      "title": "The Good Loser: Taking Equal Risk Without Complaint",
+      "concept": "The Good Loser",
+      "category": "psychology",
+      "tags": [
+        "risk",
+        "loss-acceptance",
+        "neutral",
+        "professional-trading",
+        "discipline",
+        "counterparty-risk"
+      ],
+      "synopsis": "Great speculators earn their profits fairly by paying the seller's asking price and accepting the same risk of being wrong as their counterparty, and they neither whine when they lose nor boast when they win.",
+      "signals": [
+        "A buyer paying the seller's own asking price rather than exploiting distress",
+        "Both counterparties believing their own reasoning (to sell or to buy) is sound",
+        "A trader accepting losses without complaint and wins without boasting"
+      ],
+      "psychology": "Every trade is a disagreement between two parties who each trust their own information and judgment; the professional accepts that being wrong is simply part of taking the same risk as everyone else, and emotional composure in both winning and losing is a mark of genuine skill rather than unfair advantage.",
+      "keywords": {
+        "chart": [],
+        "news_sentiment": [
+          "James R. Keene",
+          "Jay Gould",
+          "Addison Cammack",
+          "Jesse Livermore",
+          "Bernard Baruch",
+          "speculator discipline",
+          "risk acceptance"
+        ]
+      },
+      "content": "What is there that was done by James R. Keene or Jay Gould, by Addison Cammack or other great market figure of the past, which could not have been done, in the fairest way, by men of equal brains and intelligence, willing to pay the price of arduous study for the knowledge necessary to success? What is there that Jesse Livermore or Bernard M. Baruch do which is open to criticism? They pay the seller his price, but they do not accept stock sold \"with a string to it.\" The vendor thinks his reasons for selling as good as theirs for buying what he sells. If he were a jobber in the woolen trade, selling his investment in American Woolen stock, or a banker selling United States Steel common on the devastating foreign competition which he thinks he foresees, he would consider his own sources of information better than those of the speculators. They take the same risks that he does. They are often wrong, but they do not whimper about it. I have known many operators of this kind, and I never heard them whine when they lost, or boast greatly when they won."
+    }
+  ]
+}

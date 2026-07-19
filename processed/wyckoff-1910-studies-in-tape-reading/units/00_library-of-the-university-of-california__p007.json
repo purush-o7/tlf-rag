@@ -1,0 +1,183 @@
+{
+  "book": "wyckoff-1910-studies-in-tape-reading",
+  "chapter": "00_library-of-the-university-of-california",
+  "passage": 7,
+  "units": [
+    {
+      "title": "Cross-Stock Confirmation of Weakness",
+      "concept": "Tape Reading Confirmation Across Leaders",
+      "category": "price-action",
+      "tags": [
+        "bearish",
+        "confirmation",
+        "distribution",
+        "weakness",
+        "multi-stock",
+        "tape-reading",
+        "large-lots"
+      ],
+      "synopsis": "Weakness appearing in a stock unrelated to the one being actively traded (New York Central) confirms weakness already seen in Reading and Union Pacific, serving as an 'advance notice' that a decline is coming.",
+      "signals": [
+        "large quantities sold at a new low after a running decline",
+        "absence of supporting (buying) orders at the low",
+        "sellers forced to make price concessions to unload holdings",
+        "unusually large lot sizes given a narrow market, implying large (not small) sellers",
+        "simultaneous weakness confirmed across multiple leading/pivotal stocks"
+      ],
+      "psychology": "Large, informed sellers cannot unload size without leaving visible tape evidence — forced concessions and absent support reveal distribution before it becomes obvious in the stock actually being traded.",
+      "keywords": {
+        "chart": [
+          "multi-stock confirmation",
+          "distribution volume",
+          "leaders divergence",
+          "breakdown confirmation"
+        ],
+        "news_sentiment": [
+          "large block selling",
+          "institutional distribution",
+          "market breadth deterioration"
+        ]
+      },
+      "content": "tion to develop great weakness. The\nlarge quantities of New York Central\nat the low figure, after a running de-\ncline of a point and one-half, showed\nthat there was not only an absence of\nsupporting orders, but that sellers\nwere obliged to make great conces-\nsions in order to dispose of their hold-\nings. The quantities, especially in\nview of the narrowness of the market,\nproved that the sellers were not small\nfry.\n\nCoupled with the wet blanket put on\nReading and the poor support in Un-\nion Pacific, this weakness in New York\nCentral was another advance notice of\na decline. On any further indication\nhe must be ready to jump out of his\nlong stock and get short of the market."
+    },
+    {
+      "title": "Public Buying at the Top of a Bulge",
+      "concept": "Buying at the Top (Retail Distribution Target)",
+      "category": "behavioral-bias",
+      "tags": [
+        "bullish-trap",
+        "fomo",
+        "greed",
+        "fear",
+        "distribution",
+        "retail",
+        "weak-hands"
+      ],
+      "synopsis": "Manipulators induce the outside public to buy heavily near the top of a price 'bulge'; because these buyers chase price on impulse, they are the first to panic and sell at the first sign of weakness, making the stock an ideal short-sale target.",
+      "signals": [
+        "large volume on only a fractional price advance (a 'bulge')",
+        "large lots apparently distributed around a round-number high",
+        "public boasting/enthusiasm about buying at recent highs",
+        "stock likely to see forced/panicked selling as soon as weakness appears"
+      ],
+      "psychology": "A large-volume bulge makes the ordinary trader 'intensely bullish,' prompting impulsive buying at the top; because the purchase was driven by excitement rather than analysis, these traders are quickest to become scared and dump their holdings at the first hint of weakness — a cycle manipulators deliberately exploit.",
+      "keywords": {
+        "chart": [
+          "volume bulge",
+          "distribution top",
+          "blow-off top",
+          "climax volume"
+        ],
+        "news_sentiment": [
+          "retail euphoria",
+          "fomo buying",
+          "market top sentiment",
+          "public speculation"
+        ]
+      },
+      "content": "While waiting for his cue, the Tape\nReader has time to consider which\nstock among the leaders is the most\ndesirable for selling. He quickly\nchooses Reading, on the ground that\nTrie large lots which have apparently\nbeen distributed around 144 will prob-\nably come into the market as soon as\nweakness develops. Reason : The\noutside public generally buys on just\nsuch bulges as the one which has ta-\nken place in Reading, j A large vol-\nume, even if accompanied by only a\nfractional advance, has the effect of\nmaking the ordinary trader intensely\nbullish, the result being that he bites\noff a lot. of long stock at the top of the\n\n—69—\n\nCatching\nthe Cue\n\nPublic\nBuying\n\nTape Reading\n\nbulge. This is exactly what the man-\nipulator wishes him to do. We have\nall heard people boast that their pur-\nBuying at chase was at the top eighth and that\nthe Top it had the effect of turning the stock\n\ndown. Those who make their pur-\nchases after this fashion are quickest\nto become scared at the first appear-\nance of weakness, and throw over-\nboard what they have bought. In\nchoosing Reading, therefore, the Tape\nReader is picking out the stock in\nwhich he is likely to have the most\nhelp on the bear side."
+    },
+    {
+      "title": "Waiting for the Thrust — Executing the Short",
+      "concept": null,
+      "category": "price-action",
+      "tags": [
+        "bearish",
+        "breakdown",
+        "short-sale",
+        "thrust",
+        "tape-reading",
+        "execution",
+        "multi-stock"
+      ],
+      "synopsis": "A minute-by-minute tape-reading narrative in which the trader watches several leading stocks weaken in unison, waits for a decisive accelerating decline ('the thrust') in Consolidated Gas as confirmation, and then sells Reading short right as the whole list breaks wide open.",
+      "signals": [
+        "a previously dull, erratic stock suddenly turns active and weak, drawing attention",
+        "repeated rallies fail to hold and peter out",
+        "increasing size offered ('heavy') at successively lower prices",
+        "a sharp, accelerating decline across multiple stocks simultaneously (the 'thrust')",
+        "waiting for trend confirmation across the whole list rather than acting on one stock alone"
+      ],
+      "psychology": "Effective tape reading requires patience — refusing to act on isolated or ambiguous weakness and waiting until multiple stocks confirm the same trend ('working in complete harmony') before committing capital.",
+      "keywords": {
+        "chart": [
+          "breakdown confirmation",
+          "synchronized selloff",
+          "support failure",
+          "acceleration thrust",
+          "tape reading"
+        ],
+        "news_sentiment": [
+          "market breadth decline",
+          "sector-wide selloff"
+        ]
+      },
+      "content": "At 12.30 the market is standing still,\nthe majority of transactions being in\nsmall lots and at only fractional\nchanges. Reading shows the effect of\nthe recent unloading. It is coming out\n500.143^4.500.^.400.^.34. The oper-\nator realizes that Reading is probably\na short sale right here, with a stop or-\nder at 144/4 or y%y on the ground\nthat the bulls must have an extraor-\ndinary amount of latent buying power\nin order to push the stock above its\nformer top, where, at every eighth ad-\nvance over 144%, they will encounter\na considerable portion of 50,000\nshares. This reasoning, however, is\nall aside from our main argument,\nwhich is to show how the cue to get\nout will be given by stocks other than\nthat in which the operator is working.\n\nUnion Pacific shows on the tape in\nsmall lots at 182% ; New York Cen-\n\n—70—\n\nStop Orders, Trading Rules, &c.\n\ntral 1 100.130.900.%. The rest of the\n\nmarket seems to have all the snap and\n\nginger taken out of it and the operator\n\ndoes not like his position on the long\n\nside. He has no definite indication to\n\nsell short, however, but feeling that\n\nhis chances on the long side have been\n\nreduced to practically nil by the weak\n\nundertone of the market, he therefore Closing Out\n\ngets out of his Union Pacific and\n\nwaits until the tape tells him to sell\n\nReading short.\n\nUnion Pacific weakens to 182%.\nThe others slide off fractionally. The\nweakness is not positive enough to\nforecast any big break, so he continues\nto wait. There are 1800 shares of Un-\nion altogether at 182%, followed by\n3000 at 182%. Other stocks respond\nand the market looks more bearish.\n\nConsolidated Gas comes 163%.%.\n163. This is the first sign of activity\nin the stock, but the move is nothing\nunusual for Gas, as its fluctuations are\ngenerally wide and erratic. The bal-\nance of the list rallies a fraction. Gas\ncomes 162^2.%. 500.162%. At this\npoint Gas, which has been very dull\nheretofore, now forces itself, by its de-\ncline and weakness, upon the notice of\nthe operator. He begins to look upon\nthe stock as the possible shears which\nwill cut the thread of the market and\nlet everything down.\n\n12.45 — Gas 500.161% . It is very ?re*k\n\nweak. The balance of the list is in as\n\n—71—\n\nTape Reading\n\nsteady, Union Pacific 182^, Central\n130^6, Reading 143J4. There is a\nfractional rally — Union Pacific to\n182% and Gas to 162. Plenty of Cen-\ntral for sale around 130; Reading is\n\nThe rally peters out. There is a\ngradual weakening all around, but the\nTape Reader cannot go with the trend\nuntil he is sure of a big swing. Cen-\ntral comes 129%, showing that after\nall the buyers at 130 are filled up con-\nsiderable stock is still for sale. The\nothers show only in small lots. The\nmarket is on the verge of a decline;\nit is where a push or a jar of any sort\nwill start it down. Union Pacific is\nheavy at 182^.300.^.200.3^, Reading\n143^.^.1000^2, Central 2000.130.800.\n\nThe Thrust Here is the thrust he has been look-\n\ning for! Gas 163^4.200.^.400.161.300.\n1 60^ .400. 160! He waits no longer,\nbut gives an order to sell Reading\nshort at the market. They are all on\nthe run now, Reading 143^.600.%.\n1300.J4. Central 130.129^, Gas 500,\n1 59/^2 • Something very rotten about\nGas and it's a cinch to sell it short if\nyou don't mind trading in a buzz-saw\nstock.\n\nThe market breaks so rapidly that\nhe does not get over 142% for his\nReading, but he is short not far from (\nthe. top of what looks like a wide open\nbreak.\n\n—72-\n\nStop Orders, Trading Rules, &c.\n\nEverything is slumping now — Steel,.\nSmelters, Southern Pacific, St. Paul.\nUnion Pacific is down to 181^, and\nthe rest in proportion.\n\nGas 158^.158.300.157.156.155.154.153\nand the rest \"come tumbling af-\nter.\" Reading 141^.500.^.400.141.\n1 40 Ya .500.^.200.140.600.139^4.500.^.\nUnion 181. l8o%.%.*4. ^.600.^.5 00 . The Break\n180.179^.500.^.300.^, Central 127^.\n\nThe above illustrates some of the\nworkings of a Tape Reader's mind ;\nalso how a break in a stock, entirely\nforeign to that which is being traded\nin, will furnish the indication to get\nout and go short of one stock or an-\nother.\n\nThe indication to close a trade may\ncome from the general market where\nthe trend is clearly developed through-\nout the list, all stocks working in com-\nplete harmony. One of the best indi-\ncations in this line is the strength or\nweakness on rallies and reactions.\nThese will be discussed in a subse-\nquent issue."
+    },
+    {
+      "title": "Tape Reflects News Before the Tickers",
+      "concept": "Information Edge of the Tape",
+      "category": "general",
+      "tags": [
+        "information-edge",
+        "news",
+        "insider-trading",
+        "tape-reading",
+        "neutral",
+        "order-flow"
+      ],
+      "synopsis": "The Consolidated Gas break was caused by an unannounced Supreme Court decision; those who heard the ruling first sold immediately, and their selling showed on the tape minutes before the news reached the public via news tickers, giving tape readers an informational edge.",
+      "signals": [
+        "sudden, otherwise unexplained weakness or selling volume in a stock ahead of any public news",
+        "prior dullness in the stock suggesting even insiders were uncertain of the outcome",
+        "a subsequent news announcement that retroactively explains the earlier tape action"
+      ],
+      "psychology": "Those with earliest access to material information act on it immediately (selling short), leaving footprints on the tape well before the news becomes public — rewarding traders who read the tape directly over those who wait for news to travel by phone, wire, or ticker.",
+      "keywords": {
+        "chart": [
+          "unexplained volume spike",
+          "pre-news selling",
+          "informed order flow"
+        ],
+        "news_sentiment": [
+          "insider trading",
+          "court decision impact",
+          "news leak",
+          "information asymmetry"
+        ]
+      },
+      "content": "Of course the break in Gas, which News From\nfinally touched 138, is due to the Su- the Tape\npreme Court decision, which was an-\nnounced on the news tickers at 1.1\np. mv but, as is usually the case, the\ntape told the news many mintues be-\nfore anything else. This is one of the\nadvantages of getting your news from\nthe first place where it is reflected.\nOther people who wait for such infor-\n\n—73—\n\nTape Reading\n\nmation to sift through telephone and\ntelegraph wires and reach them by the\nroundabout way of news tickers or\nword of mouth, are working under a\ntremendous handicap.\n\nThat not even the insiders knew\nwhat the decision was to be is shown\nin the dullness of the stock all morn-\ning. Those who heard the decision in\nthe Supreme Court chamber doubtless\ndid the double-quick to the telephone\nand sold the stock short. Their sales\nshowed on the tape before the news ar-\nrived in New York. Tape Readers were,\ntherefore, first to be notified. They were\nshort before the Street knew what had\nhappened."
+    },
+    {
+      "title": "Volumes and Their Significance — Market Price Defined",
+      "concept": "Bid-Ask Volume Analysis",
+      "category": "volume",
+      "tags": [
+        "volume",
+        "bid-ask",
+        "market-price",
+        "neutral",
+        "order-flow",
+        "tape-reading",
+        "leaders"
+      ],
+      "synopsis": "Market price is not the last sale but the combined bid and asked price; comparing the volume transacted at the bid versus the offer reveals which side currently has the upper hand, an effect most visible and reliable in heavily-traded leading/pivotal stocks.",
+      "signals": [
+        "compare cumulative volume printed at the bid price vs. at the asked price in a sequence of tape prints",
+        "larger volume transacted on the up side (at the offer) implies buying is more urgent, favoring a move to the higher price next",
+        "focus analysis on pivotal/leader stocks (e.g. Union Pacific, Reading) where large operators must trade in size and reveal their hand"
+      ],
+      "psychology": "Market price is a constantly shifting balance ('a pair of scales') between buyers and sellers; dominant players — whether insiders, manipulators, or the public — cannot move large size without leaving a visible volume signature on the tape.",
+      "keywords": {
+        "chart": [
+          "bid ask volume",
+          "order flow imbalance",
+          "tape reading leaders",
+          "pivotal stock volume"
+        ],
+        "news_sentiment": []
+      },
+      "content": "V. Volumes and Their Significance\n\nAS the whole object of these stud-\nies is to learn to read what the\ntape says, I will now explain a\npoint which is probably one of\nthe most valuable in the practice of the\nart. This must be known and understood\nbefore we proceed, otherwise the explan-\nations cannot be made clear.\n\nFirst of all, we must recognize that\nthe market for any stock — at whatever\nlevel it may be — is composed of two\nsides, represented by the bid and the\nasked price. Please remember that the\nlast sale is something entirely different\nfrom the market price. If Steel has just\nsold at 50, this figure represents what\nhas happened. It is history. The mar-\nket price of Steel is either 49Ms@5° or\n50@so^. The bid and asked prices\ncombined form the market price.\n\nThis market price is like a pair of\nscales, and the volume of stock thrown\nby sellers and reached for by purchasers\nshows toward which side the prepon-\nderance of weight has momentarily shift-\ned. For example, when the tape shows\n\n—75—\n\n\"Market\n\nPrice\"\n\nDefined\n\nTape Reading\n\nUS.\n\n500 . 50 . 1000 . ys . 50 . 1500 . ys\n\nthe market price is 50@*/£, and the large\nvolumes are on the up side. In these\nfour transactions there are 700 shares\nsold at 50 against 2,500 taken at S°Ht\nproving that at the moment the buying\nis more urgent than the selling. The de-\nduction here to be made is that Steel\nwill probably sell at 50J4 before 49%.\nThere is no certainty in this, for supply\nand demand is changing with every sec-\nond, not only in Steel but in every other\nstock on the list.\n. Here is one advantage in trading in\n\ntheVLeaders> tne leaders. The influence of demand or\n\npressure is concentrated or at least\nstrongly felt in the principal stocks. The\nhand of the dominant power, whether it\nbe an insider, an outside manipulator or\nthe public, is shown in these volumes.\nEspecially is this true in the pivotal\nstocks, like Union Pacific, Reading and\nothers, which are generally used by the\nHarriman and Rockefeller parties. The\nreason is simple. These big fellows can-\nnot put their stocks up or down without\ntrading in enormous amounts. In an ad-\nvancing market they are obliged to reach\nup for or bid up their stocks, as, for ex-\nample :\n\n—76—\n\nVolumes\n\nand\n\nTheir\n\nSignifi\n\ncance\n\nU\n182 ."
+    }
+  ]
+}

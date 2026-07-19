@@ -1,0 +1,169 @@
+{
+  "book": "lefevre-1923-reminiscences-of-a-stock-operator",
+  "chapter": "05_er-eleven",
+  "passage": 1,
+  "units": [
+    {
+      "title": "Cammack's Bull Tip Becomes Bear-Campaign Ammunition",
+      "concept": null,
+      "category": "psychology",
+      "tags": [
+        "opportunism",
+        "bear-campaign",
+        "positioning",
+        "tip",
+        "flexibility",
+        "stocks"
+      ],
+      "synopsis": "A trader (Cammack) instantly recognizes that a bullish tip on St. Paul, though profitable in itself, is more valuable as a way to acquire cheap supply for launching a much larger bear campaign.",
+      "signals": [
+        "A tip or trade opportunity that runs counter to your overall market view but supplies cheap stock/position for a bigger planned campaign",
+        "Ability to act instantly on the secondary strategic value of a trade rather than just its immediate profit"
+      ],
+      "psychology": "Skilled operators subordinate the small, obvious profit to the larger strategic opportunity, acting decisively without needing to deliberate once they see the bigger picture.",
+      "keywords": {
+        "chart": [
+          "St. Paul railroad stock 1906-1907",
+          "bear market setup"
+        ],
+        "news_sentiment": [
+          "insider tips",
+          "bear campaign",
+          "market manipulation history"
+        ]
+      },
+      "content": "St. Paul didn't stop on that move until it reached forty-four and Cammack made a killing in it. He played his cards with consummate skill and profited accordingly. The point I would make is his habitual attitude toward trading. He didn't have to reflect. He saw instantly what was far more important to him than his profit on that one stock. He saw that he had providentially been offered an opportunity to begin his big bear operations not only at the proper time but with a proper initial push. The St. Paul tip made him buy instead of sell because he saw at once that it gave him a vast supply of the best ammunition for his bear campaign."
+    },
+    {
+      "title": "Herd Instinct: A One-Sided, All-Bearish Cotton Market",
+      "concept": "Herd Instinct",
+      "category": "behavioral-bias",
+      "tags": [
+        "bearish",
+        "crowd-psychology",
+        "contrarian",
+        "herd-instinct",
+        "rumor",
+        "cotton",
+        "consensus"
+      ],
+      "synopsis": "News of a famous trader's cotton losses spreads and exaggerates through rumor, and Livermore notices that virtually every trader has piled onto the same one-sided bearish view in July cotton — a red flag rather than reassurance.",
+      "signals": [
+        "Market gossip/rumors growing more exaggerated each time they're retold",
+        "Near-unanimous positioning by traders on one side of a market ('everybody was selling')",
+        "Crowd citing safety or conservatism as justification for a one-sided trade",
+        "Contagion of example — traders acting the same way simply because others are doing it"
+      ],
+      "psychology": "The herd instinct and contagion of example lead traders to pile onto the same side of a trade, mistaking crowded consensus for safety; when everyone already holds the same position, the market becomes vulnerable to a squeeze.",
+      "keywords": {
+        "chart": [
+          "July cotton 1908 corner",
+          "crowded short positioning"
+        ],
+        "news_sentiment": [
+          "cotton market rumor",
+          "Percy Thomas cotton corner",
+          "one-sided bearish sentiment"
+        ]
+      },
+      "content": "To get back to myself. After I closed my trade in wheat and corn I went South in my yacht. I cruised about in Florida waters, having a grand old time. The fishing was great. Everything was lovely. I didn't have a care in the world and I wasn't looking for any.\n\nOne day I went ashore at Palm Beach. I met a lot of Wall Street friends and others. They were all talking about the most picturesque cotton speculator of the day. A report from New York had it that Percy Thomas had lost every cent. It wasn't a commercial bankruptcy; merely the rumor of the world-famous operator's second Waterloo in the cotton market.\n\nI had always felt a great admiration for him. The first I ever heard of him was through the newspapers at the time of the failure of the Stock Exchange house of Sheldon & Thomas, when Thomas tried to corner cotton. Sheldon, who did not have the vision or the courage of his partner, got cold feet on the very verge of success. At least, so the Street said at the time. At all events, instead of making a killing they made one of the most sensational failures in years. I forget how many millions. The firm was wound up and Thomas went to work alone. He devoted himself exclusively to cotton and it was not long before he was on his feet again. He paid off his creditors in full with interest—debts he was not legally obliged to discharge—and withal had a million dollars left to himself. His comeback in the cotton market was in its way as remarkable as Deacon S. V. White's famous stock-market exploit of paying off one million dollars in one year. Thomas' pluck and brains made me admire him immensely.\n\nEverybody in Palm Beach was talking about the collapse of Thomas' deal in March cotton. You know how the talk goes—and grows; the amount of misinformation and exaggeration and improvements that you hear. Why, I've seen a rumor about myself grow so that the fellow who started it did not recognize it when it came back to him in less than twenty-four hours, swollen with new and picturesque details.\n\nThe news of Percy Thomas' latest misadventure turned my mind from the fishing to the cotton market. I got files of the trade papers and read them to get a line on conditions. When I got back to New York I gave myself up to studying the market. Everybody was bearish and everybody was selling July cotton. You know how people are. I suppose it is the contagion of example that makes a man do something because everybody around him is doing the same thing. Perhaps it is some phase or variety in the herd instinct. In any case it was, in the opinion of hundreds of traders, the wise and proper thing to sell July cotton—and so safe too! You couldn't call that general selling reckless; the word is too conservative. The traders simply saw one side to the market and a great big profit. They certainly expected a collapse in prices."
+    },
+    {
+      "title": "Stealth Accumulation of a Huge Cotton Position",
+      "concept": "Stealth Accumulation",
+      "category": "price-action",
+      "tags": [
+        "bullish",
+        "accumulation",
+        "cornering",
+        "cotton",
+        "large-position",
+        "liquidity"
+      ],
+      "synopsis": "Because so many traders were short and selling, Livermore was able to quietly accumulate 120,000 bales of July cotton without difficulty, absorbing the entire floating supply of contracts.",
+      "signals": [
+        "Ability to build a very large position with little friction because sellers are abundant on the other side",
+        "One-sided selling pressure that lets an accumulator buy 'all the floating contracts' without moving price much"
+      ],
+      "psychology": "When one side of the market is crowded and eager to sell, the opposing accumulator can build size cheaply and unnoticed, setting up the conditions for a later squeeze.",
+      "keywords": {
+        "chart": [
+          "open interest buildup July cotton",
+          "large position accumulation"
+        ],
+        "news_sentiment": [
+          "cotton contract accumulation",
+          "cornering a commodity market"
+        ]
+      },
+      "content": "I saw all this, of course, and it struck me that the chaps who were short didn't have a terrible lot of time to cover in. The more I studied the situation the clearer I saw this, until I finally decided to buy July cotton. I went to work and quickly bought one hundred thousand bales. I experienced no trouble in getting it because it came from so many sellers. It seemed to me that I could have offered a reward of one million dollars for the capture, dead or alive, of a single trader who was not selling July cotton and nobody would have claimed it.\n\nI should say this was in the latter part of May. I kept buying more and they kept on selling it to me until I had picked up all the floating contracts and I had one hundred and twenty thousand bales."
+    },
+    {
+      "title": "Trapping the Shorts and Trading the Line of Least Resistance",
+      "concept": "Line of Least Resistance",
+      "category": "price-action",
+      "tags": [
+        "bullish",
+        "short-squeeze",
+        "line-of-least-resistance",
+        "closing-price",
+        "cotton",
+        "breakout",
+        "risk"
+      ],
+      "synopsis": "By concentrating buy orders in the final minutes of trading, Livermore traps shorts at the close; the outsized overnight follow-through in Liverpool confirms his read that the market was following the line of least resistance, even as he stays mindful of the risk of holding a position larger than the market may be able to absorb.",
+      "signals": [
+        "Placing large buy orders in the last minutes of a session to push the close to its high and trap short sellers overnight",
+        "A disproportionately large follow-through move in a correlated or related market (e.g., an overseas market gapping far beyond the prior session's advance)",
+        "Scarcity of supply increasing as price rises rather than sellers flooding in on strength",
+        "Absence of panic or a stampede among the trapped short side despite a sharp advance"
+      ],
+      "psychology": "Confirmation that a market is moving along its line of least resistance breeds conviction, but a disciplined operator still weighs the risk that their own large position may exceed what the market can absorb when it comes time to sell.",
+      "keywords": {
+        "chart": [
+          "cotton futures gap up",
+          "short squeeze close on high",
+          "Liverpool cotton overnight gap"
+        ],
+        "news_sentiment": [
+          "short squeeze cotton",
+          "commodity corner news",
+          "overnight futures gap"
+        ]
+      },
+      "content": "A couple of days after I had bought the last of it it began to go up. Once it started the market was kind enough to keep on doing very well indeed—that is, it went up from forty to fifty points a day.\n\nOne Saturday—this was about ten days after I began operations—the price began to creep up. I did not know whether there was any more July cotton for sale. It was up to me to find out, so I waited until the last ten minutes. At that time, I knew, it was usual for those fellows to be short and if the market closed up for the day they would be safely hooked. So I sent in four different orders to buy five thousand bales each, at the market, at the same time. That ran the price up thirty points and the shorts were doing their best to wriggle away. The market closed at the top. All I did, remember, was to buy that last twenty thousand bales.\n\nThe next day was Sunday. But on Monday, Liverpool was due to open up twenty points to be on a parity with the advance in New York. Instead, it came fifty points higher. That meant that Liverpool had exceeded our advance by 100 per cent. I had nothing to do with the rise in that market. This showed me that my deductions had been sound and that I was trading along the line of least resistance. At the same time I was not losing sight of the fact that I had a whopping big line to dispose of. A market may advance sharply or rise gradually and yet not possess the power to absorb more than a certain amount of selling.\n\nOf course the Liverpool cables made our own market wild. But I noticed the higher it went the scarcer July cotton seemed to be. I wasn't letting go any of mine. Altogether that Monday was an exciting and not very cheerful day for the bears; but for all that, I could detect no signs of impending bear panic; no beginnings of a blind stampede to cover. And I had one hundred and forty thousand bales for which I must find a market."
+    },
+    {
+      "title": "The Corner Goes Public: Rumor Becomes Front-Page News",
+      "concept": null,
+      "category": "psychology",
+      "tags": [
+        "publicity",
+        "rumor",
+        "exposure",
+        "cotton-corner",
+        "newspaper",
+        "risk"
+      ],
+      "synopsis": "Once Livermore's cotton position becomes large enough, word leaks and a newspaper publishes a front-page story naming him as having cornered July cotton, illustrating how a sufficiently large position eventually attracts public and press attention.",
+      "signals": [
+        "A large, concentrated position becoming known to the market or press once it grows large enough to be noticed",
+        "Being casually questioned by peers about news reports before any official disclosure",
+        "Front-page financial press coverage naming a specific operator or position as a 'corner'"
+      ],
+      "psychology": "A sufficiently large market position cannot stay hidden forever; publicity and rumor catch up with size, turning a private strategy into public knowledge and market talk.",
+      "keywords": {
+        "chart": [
+          "cotton corner news 1908",
+          "press coverage of large position"
+        ],
+        "news_sentiment": [
+          "cotton corner headline",
+          "trader named in press",
+          "market manipulation allegation"
+        ]
+      },
+      "content": "On Tuesday morning as I was walking to my office I met a friend at the entrance of the building.\n\n\"That was quite a story in the World this morning,\" he said with a smile.\n\n\"What story?\" I asked.\n\n\"What? Do you mean to tell me you haven't seen it?\"\n\n\"I never see the World,\" I said. \"What is the story?\"\n\n\"Why, it's all about you. It says you've got July cotton cornered.\"\n\n\"I haven't seen it,\" I told him and left him. I don't know whether he believed me or not. He probably thought it was highly inconsiderate of me not to tell him whether it was true or not.\n\nWhen I got to the office I sent out for a copy of the paper. Sure enough, there it was, on the front page, in big headlines:"
+    }
+  ]
+}

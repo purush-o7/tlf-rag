@@ -1,0 +1,176 @@
+{
+  "book": "wyckoff-1910-studies-in-tape-reading",
+  "chapter": "00_library-of-the-university-of-california",
+  "passage": 1,
+  "units": [
+    {
+      "title": "Tape Reader's Close-Stop Risk Discipline",
+      "concept": null,
+      "category": "risk",
+      "tags": [
+        "risk-management",
+        "stop-loss",
+        "intraday",
+        "reversal",
+        "no-overnight",
+        "tape-reading",
+        "discipline"
+      ],
+      "synopsis": "Tape readers limit losses with close stops and can instantly reverse position when wrong, and by closing out before the close they avoid overnight risk and interest carrying charges.",
+      "signals": [
+        "trader uses a tight stop-loss on every position",
+        "position closed out before end of session rather than held overnight",
+        "position size increased only after the trade's direction is confirmed and gaining",
+        "willingness to reverse from long to short (or vice versa) instantly on new tape evidence"
+      ],
+      "psychology": "Discipline and non-attachment to a position — the trader treats direction as provisional and reacts immediately to new evidence rather than hoping or fearing, since he 'leaves nothing to chance.'",
+      "keywords": {
+        "chart": [
+          "stop loss placement",
+          "intraday position reversal",
+          "flat position at close"
+        ],
+        "news_sentiment": [
+          "overnight risk",
+          "interest carrying cost",
+          "position sizing discipline"
+        ]
+      },
+      "content": "The Tape Reader has many advan-\ntages over the long swing operator. He\nnever ventures far from shore; that is,\nhe plays with a close stop, never laying\nhimself open to a large loss. Accidents\nor catastrophes cannot seriously injure\nhim because he can reverse his position\nin an instant, and follow the new-formed\nstream from source to mouth. As his\nposition on either the long or short side\nis confirmed and emphasized, he in-\ncreases his line, thus following up and\ncumulating the advantage gained.\n\nA simon-pure Tape Reader does not g Secure\ncare to carry stocks over night. The\ntape is then silent, and he only knows\nwhat to do when it tells him. Something\nmay occur at midnight which may\ncrumple up his diagram of the next\nday's market. He leaves nothing to\nchance; hence he prefers a clean sheet\nwhen the 3 o'clock gong strikes.\n\nBy this method interest charges are\navoided, reducing the percentage against\nhim to a considerable extent."
+    },
+    {
+      "title": "Fruit Vendor Analogy and the Average-Profit Objective",
+      "concept": null,
+      "category": "psychology",
+      "tags": [
+        "average-profit",
+        "consistency",
+        "risk-reduction",
+        "carrying-cost",
+        "habit-formation",
+        "win-rate",
+        "discipline"
+      ],
+      "synopsis": "Wyckoff compares the tape reader to a fruit vendor who takes small, certain daily profits rather than chasing one huge windfall, arguing the trader's true goal is a consistent average profit built into unconscious habit — illustrated by a real record of 42 wins out of 71 trades.",
+      "signals": [
+        "trader targets a small, consistent average profit rather than a single large score",
+        "risk is reduced as a favorable position develops, not increased",
+        "a run of losses is accepted as normal rather than triggering panic",
+        "performance is measured by win/loss count and gross points across many trades, not any single trade",
+        "trading decisions become an automatic, rehearsed habit after extended practice"
+      ],
+      "psychology": "The vendor/tape-reader avoids greed for one outsized gain, instead compounding steady small edges over time; through repetition, sound judgment becomes unconscious habit, like instinctively taking an umbrella when the sky darkens, so decisions are made calmly rather than in the heat of the moment.",
+      "keywords": {
+        "chart": [
+          "win rate tracking",
+          "gross points profit vs loss",
+          "average daily profit"
+        ],
+        "news_sentiment": [
+          "trading consistency",
+          "edge over many trades",
+          "discretionary trading habit formation"
+        ]
+      },
+      "content": "The Tape Reader is like a vendor of\nfruit who, each morning, provides him-\nself with a stock of the choicest and\nmose. seasonable products, and for which\nthere is the greatest demand. He pays\nhis cash and disposes of the goods as\nquickly as possible, at a profit varying\nfrom 50 to 100 per cent, on cost. To\ncarry his stock over night causes a loss\non account of spoilage. This corresponds\nwith the interest charge to the trader. j\n\n—13—\n\nTape Reading\n\nThe fruit vendor is successful because\nhe knows what and when to buy, also\nwhere and how to sell. But there are\nstormy days when he cannot go out ;\nwhen buyers do not appear; when he is\narrested, fined, or locked up by a blue-\ncoated despot or his wares are scattered\nabroad by a careless truckman.\n\nWall Street will readily apply these\nsituations to the various attitudes in\nwhich the Tape Reader finds himself.\nPeriods of Pie ventures $100 to make $200, and as\n\nk°ss the market goes in his favor his risk is\n\nreduced, but there are times when he\nfinds himself at sea, with his stock dete-\nriorating. Or the market is so unsettled\nthat he does not know how to act; he is\ncaught on stop or held motionless in a\ndead market; he takes a series of losses,\nor is obliged to be away from the tape\nwhen opportunities occur. His calcula-\ntions are completely upset by some un-\nforeseen event or his capital is impaired\nby overtrading or poor judgment.\n\nThe vendor does not hope to buy a\nbarrel of apples for $3 and sell them\nthe same day for $300. He expects to\nmake from nothing to $3 a day. He de-\npends upon a small but certain profit,\nwhich will average enough over a week\nor a month to pay him for his time and\nlabor.\n\nThis is the objective point of the Tape\nReader — to make an average profit. In\na month's operations he may make $3,500\nand lose $3,000 — a net profit of $500 to\n\n—14—\n\nIntroductory\n\nshow for his work. If he can keep this\naverage up, trading in ioo-share lots,\nthroughout a year, he has only to increase\nhis unit to 200, 300, and 500 shares or\nmore, and the results will be tremendous.\n\nThe amount of capital or the size of\nthe order is of secondary importance to\nthis question : Can you trade in and out\nof all kinds of markets and show an Average\naverage profit of say y% per cent, per Profits\nday? If so, you are proficient in the art.\nIf you can trade with only a small aver-\nage loss per day, or come out even, you\nare rapidly getting there.\n\nIn the December Ticker there was set\nforth the record made by a trader whose\noperations showed 42 profits out of 71\ntrades, the gross points profit being 50^\nagainst 37% gross points loss. This was\ngood work, although the commissions\nand tax threw the net result over into a\nloss of 6 points. We mention this mere-\nly to show the standard by which success\nin Tape Reading should be measured.\n\nThe trader who there disclosed the\noutcome of his efforts was not a Tape\nReader. He operated largely upon in-\nformation and had no fixed method.\n\nA Tape Reader abhors information\nand follows a definite and thoroughly\ntested plan, which after months and\nyears of practice becomes second nature\nto him. His mind forms habits which\noperate automatically in guiding his mar-\nket ventures.\n\nNo intelligent human need be told that\n\n—15—\n\nTape Reading\n\nwhen the sky darkens and the thunder\nrolls there's likely to be a shower. He\nunconsciously notes the preliminary\nsigns, dons a raincoat and takes an um-\nbrella.\n\nLong practice will make the Tape\nReader just as proficient in forecasting\nstock market events, but his intuition will\nbe reinforced by logic, reason and analy-\nsis."
+    },
+    {
+      "title": "Tape Reader vs. Scalper — Method vs. Impulse",
+      "concept": null,
+      "category": "psychology",
+      "tags": [
+        "scalper",
+        "discipline",
+        "emotionless-trading",
+        "tips",
+        "impulse-trading",
+        "method",
+        "neutral"
+      ],
+      "synopsis": "Wyckoff contrasts the reckless Scalper, who trades on tips and guesses purely for a quick point, with the disciplined Tape Reader, who acts like an unemotional automaton executing a tested method without hope, fear, elation, or depression.",
+      "signals": [
+        "entries based on tips, rumors, or hearsay (scalper red flag)",
+        "no emotional reaction of elation or depression around trade outcomes",
+        "decisions follow a weighed, repeatable process rather than impulse or a 'jouncing' erratic style"
+      ],
+      "psychology": "The Scalper is driven by greed and impatience and reacts emotionally to each trade; the Tape Reader has trained emotion out of the process, achieving equanimity before, during, and after every trade, like a smooth-running Pullman coach versus a rattling, track-jumping car.",
+      "keywords": {
+        "chart": [
+          "erratic scalp entries",
+          "point-and-a-half quick trades"
+        ],
+        "news_sentiment": [
+          "fear and greed in trading",
+          "tip-driven trading",
+          "trading discipline vs impulsivity"
+        ]
+      },
+      "content": "The Scalper Here we find the characteristics which\n\ndistinguish the Tape Reader from the\nScalper. The latter is essentially one\nwho tries to grab a point or two profit\n\"without rhyme or reason\" — he don't\ncare how, so long as he gets it.\n\nA Scalper will trade on a tip, a look,\na guess, a hearsay, on what he thinks or\nwhat a friend of a friend of Morgan's\nsays.\n\nThe Tape Reader evolves himself into\nan automaton which takes note of a sit-\nuation, weighs it, decides upon a course\nand gives an order. There is no quick-\nening of the pulse, no nerves, no hopes\nor fears. The result produces neither\nelation nor depression. There is equa-\nnimity before,\" during and after the\ntrade.\n\nThe Scalper is a bob-tailed car with\nrattling windows, a jouncing motion and\na strong tendency to jump the track.\n\nThe Tape Reader is like a Pullman\ncoach, which travels smoothly and stead-\nily along the roadbed of the tape, acquir-\ning direction and speed from the market\n\n—16—\n\nQualifications\nof a Tape\nReader\n\nIntroductory\n\nengine, and being influenced by nothing\nelse whatever."
+    },
+    {
+      "title": "Qualifications of a Tape Reader — Self-Reliance and Seclusion from Outside Influence",
+      "concept": null,
+      "category": "behavioral-bias",
+      "tags": [
+        "self-reliance",
+        "social-proof",
+        "seclusion",
+        "market-knowledge",
+        "news-ticker",
+        "independence",
+        "herd-influence"
+      ],
+      "synopsis": "A true Tape Reader must be self-reliant and deeply knowledgeable about the market and its stocks, and should seclude himself from tips, gossip, and even other traders' opinions (and be cautious with news), because even a passing awareness that someone disagrees can unconsciously bias his judgment and cause a costly hesitation.",
+      "signals": [
+        "trader isolates from broker's-office gossip and tips",
+        "trader avoids being swayed by others' stated opinions on market direction",
+        "hesitation or a missed opportunity traceable to an outside opinion crossing the trader's mind",
+        "preference for the tape's real-time signal over the news ticker's after-the-fact explanation"
+      ],
+      "psychology": "Even a trader who believes 'nothing influences me' can be unconsciously deterred by learning another trader holds the opposite view — the mere thought 'he may be right' creates hesitation that destroys the opportunity, illustrating how social proof/herd bias operates below conscious awareness; seclusion is used deliberately to protect judgment.",
+      "keywords": {
+        "chart": [],
+        "news_sentiment": [
+          "herd mentality in trading",
+          "social proof bias",
+          "news lag vs price action",
+          "contrarian independence",
+          "anticipating news vs reacting to news"
+        ]
+      },
+      "content": "Having thus described our ideal Tape\nReader in a general way, let us inquire\ninto some of the requisite qualifica-\ntions.\n\nFirst, he must be absolutely self-re-\nliant. A dependent person whose judg-\nment hangs upon that of others will find\nhimself swayed by a thousand outside\ninfluences. At critical points his judg-\nment will be useless. He must be able\nto say: \"The facts are — ; the resulting\nindications are — ; therefore I will do\nthus and so.\"\n\nNext he must be familiar with the\ntechnicalities of the market, so that\nevery little incident affecting prices will\nbe given due weight. He should know\nthe history, earnings and financial condi-\ntion of the companies in whose stock he\nis trading; the ways of the manipulators;\nthe different kinds of markets ; be able\nto measure the effect of news and\nrumors; know when and in what stocks\nit is best to trade ; measure the forces\nbehind them; know when to cut a loss\nand take a profit.\n\nHe must study the various swings and Knowledge of\nknow where the market and his partial- Market\nlar stock stand; must recognize the in-\nherent weakness or strength of the mar-\nket; understand the basis or logic of\nmovements. He should study the fun-\ndamentals and sift the wheat from the\nchaff ; recognize the turning points of the\n\n—17—\n\nNerve and\nPatience\n\nSeclusion\n\nTape Reading\n\nmarket ; see in his mind's eye what is\nhappening on the floor.\n\nHe must have the nerve to stand a\nseries of losses; persistence to keep him\nat the work during adverse periods ; self-\ncontrol to avoid overtrading and a phleg-\nmatic disposition to ballast and balance\nhim at all times.\n\nFor perfect concentration as a pro-\ntection from the tips, gossip and other\ninfluences which abound in a broker's\noffice, he should, if possible, seclude him-\nself. A tiny room with a ticker, a desk\nand private telephone connection with\nhis broker's office are all the facilities re-\nquired. The work requires such delicate\nbalance of the faculties that the slightest\ninfluence either way may throw the result\nagainst the trader. He may say:\n\"Nothing influences me,\" but uncon-\nsciously it does affect his judgment to\nknow that another man is bearish at a\npoint where he thinks stocks should be\nbought. The mere thought, \"He may be\nright,\" has a deterring influence upon\nhim ; he hesitates ; the opportunity is lost.\nNo matter how the market goes from\nthat point, he has missed a cog and his\nmental machinery is thrown out of gear.\nSilence is a much needed lubricant to the\nTape Reader's mind.\n\nThe advisability of having even a news\nticker in the room, is a subject for dis-\ncussion.\n\nThe tape tells the present and future\nof the market.\n\n-18—\n\nIntroductory\n\nThe news ticker records what has hap-\npened. It announces the cause for the\neffect which has already been more or\nless felt in the market.\n\nMoney is made in Tape Reading by\nanticipating what is coming — not by\nwaiting till it happens and going with\nthe crowd.\n\nThe effect of news is an entirely dif- News\nferent proposition. Considerable light\nis thrown on the technical strength or\nweakness of the market and special\nstocks by their action in the face of im-\nportant news. For the moment it seems\nto us that a news ticker might be ad-\nmitted to the sanctum, provided its whis-\nperings are given only the weight to\nwhich they are entitled.\n\nTo evolve a practical method — one\nwhich any trader may use in his daily\noperations and which those with vary-\ning proficiency in the art of Tape Read-\ning will find of value and assistance —\nsuch is the task we have set before us\ni:i this series. Perhaps we shall succeed ;\nperhaps not.\n\nWe will consider all the market fac- Our Task\ntors of vital importance in Tape Read-\ning, as well as methods used by experts.\nThese will be illustrated by reproductions\nfrom the tape. Every effort will be made\nto produce something of definite, tangible\nvalue to those who are now operating in\na bit-or-miss sort of way."
+    },
+    {
+      "title": "Start Small — Trading in Ten-Share Lots to Build Experience",
+      "concept": null,
+      "category": "risk",
+      "tags": [
+        "position-sizing",
+        "capital",
+        "beginner",
+        "risk-management",
+        "overtrading",
+        "odd-lots",
+        "start-small"
+      ],
+      "synopsis": "Wyckoff advises novices to begin trading in small ten-share lots rather than large round lots, since paper trading lacks the real fear and mental strain of live money and only actual small-scale practice builds genuine skill and judgment.",
+      "signals": [
+        "novice begins with a minimal position size (e.g., ten shares) rather than 100-500 share round lots",
+        "trader has only practiced on paper and has not yet felt the emotional strain of a live loss",
+        "position size is increased gradually only after a demonstrated track record of success",
+        "desire to start with large lots driven by greed-of-gain or get-rich-quick impulse rather than experience"
+      ],
+      "psychology": "Real capital at risk introduces fear and mental anguish absent from paper trading, which warps judgment (e.g., closing a trade early just for mental relief); starting with the smallest practical size protects the undisciplined beginner from the impatience that drives him to 'start at the top and work down' like a novice sprinter racing professionals.",
+      "keywords": {
+        "chart": [],
+        "news_sentiment": [
+          "position sizing for beginners",
+          "risk of overtrading",
+          "paper trading vs live trading psychology",
+          "odd lot trading"
+        ]
+      },
+      "content": "Actual\n\nTrading\n\nNecessary\n\nII. Preliminary Suggestions\n\nWHEN embarking on any new\nenterprise, the first thing\nto consider is the amount of\ncapital required. To study\nTape Reading \"on paper\" is one thing,\nbut to practice and become proficient in\nthe art is quite another. Almost anyone\ncan make money on imaginary trades,\nfor these require no risk of any kind —\nthe mind is free from the strain which\naccompanies an actual venture ; fear does\nnot enter into the situation; patience is\nunlimited.\n\nAll this is changed when even a\nsmall market commitment is made. The\ntrader of slight experience suffers men-\ntal anguish if the stock does not instant-\nly go his way; he is afraid of a large\nloss, hence his judgment becomes warp-\ned, and he closes the trade in order to\nsecure mental relief.\n\nAs these are all symptoms of inex-\nperience, they cannot be overcome by\navoiding the issue. The brave and the\nbusiness-like thing to do is to wade right\ninto the game and learn to play it un-\nder conditions which are to be met and\n\n—20-\n\nPreliminary Suggestions\n\nconquered before success can be at-\ntained.\n\nAfter a complete absorption of every\navailable piece of educational writing\nbearing upon Tape Reading, it is best\nto commence trading in ten share lots,\nso as to acquire genuine trading experi-\nence. This may not suit some people\nwith a propensity for gambling, and\nwho look upon the ten-share trader as\na piker. The average lamb with $10,000 Start Small\nwants to commence with 100 to 500-\nshare lots — he wishes to start at the top\nand work down. It is only a question\nof time when he will have to trade in\nten-share lots.\n\nTo us it seems better to start at the\nbottom with ten shares. There is plenty\nof time in which to increase the unit\nif you are successful. If success is not\neventually realized you will be many dol-\nlars better off for having ventured the\nminimum quantity.\n\nIt has already been shown in The\nTicker's Inquiry Column that the mar-\nket for odd lots on the New York Stock\nExchange is most satfs factory, so there\nis no other excuse for the novice who\ndesires to trade in round lots than\ngreed-of-gain, or get-rich-quick. Think\nof a baby, just learning to walk, being\nentered in a race with professional\nsprinters !\n\nIn the previous chapter we suggest-\ned that success in Tape Reading should\n\n—21—\n\nPoints, Not\nDollars\n\nCapital\n\nTape Reading"
+    }
+  ]
+}

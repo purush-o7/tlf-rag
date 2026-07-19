@@ -1,0 +1,196 @@
+{
+  "book": "mackay-1841-extraordinary-popular-delusions",
+  "chapter": "06_list-of-bubbles",
+  "passage": 1,
+  "units": [
+    {
+      "title": "General Court Meeting: Insiders Talk Up the Stock",
+      "concept": null,
+      "category": "psychology",
+      "tags": [
+        "bearish",
+        "distribution",
+        "insider-selling",
+        "authority-bias",
+        "crowd-psychology",
+        "historical",
+        "equities"
+      ],
+      "synopsis": "Facing collapsing confidence, South Sea directors convened a mass meeting where officials and prominent speculators publicly praised the company's success — even though some had already profited by selling out — but the rhetoric failed to reverse sentiment.",
+      "signals": [
+        "emergency public meeting called specifically to restore confidence after a price break",
+        "officials and known 'winners' publicly praising the scheme",
+        "a lauding speaker shrewdly suspected of having already sold out at the top",
+        "mixed crowd reaction (hissing amid applause) signaling underlying distrust beneath surface optimism"
+      ],
+      "psychology": "Insiders who have already exited talk up the asset to protect their gains and manage the crowd, while remaining holders applaud out of wishful thinking rather than fresh conviction.",
+      "keywords": {
+        "chart": [
+          "failed rally on news",
+          "distribution after top",
+          "insider selling into strength",
+          "confidence meeting price reaction"
+        ],
+        "news_sentiment": [
+          "company reassures investors",
+          "director resigns after selling shares",
+          "management touts fundamentals amid decline",
+          "public relations campaign stock"
+        ]
+      },
+      "content": "The state of things now became alarming. To prevent, if possible, the\nutter extinction of public confidence in their proceedings, the directors\nsummoned a general court of the whole corporation, to meet in Merchant\nTailors' Hall on the 8th of September. By nine o'clock in the morning, the\nroom was filled to suffocation; Cheapside was blocked up by a crowd unable\nto gain admittance, and the greatest excitement prevailed. The directors\nand their friends mustered in great numbers. Sir John Fellowes, the\nsub-governor, was called to the chair. He acquainted the assembly with the\ncause of their meeting; read to them the several resolutions of the court\nof directors, and gave them an account of their proceedings; of the taking\nin the redeemable and unredeemable funds, and of the subscriptions in\nmoney. Mr. Secretary Craggs then made a short speech, wherein he commended\nthe conduct of the directors, and urged that nothing could more\neffectually contribute to the bringing this scheme to perfection than\nunion among themselves. He concluded with a motion for thanking the court\nof directors for their prudent and skilful management, and for desiring\nthem to proceed in such manner as they should think most proper for the\ninterest and advantage of the corporation. Mr. Hungerford, who had\nrendered himself very conspicuous in the House of Commons for his zeal in\nbehalf of the South-Sea company, and who was shrewdly suspected to have\nbeen a considerable gainer by knowing the right time to sell out, was very\nmagniloquent on this occasion. He said that he had seen the rise and fall,\nthe decay and resurrection of many communities of this nature, but that,\nin his opinion, none had ever performed such wonderful things in so short\na time as the South-Sea company. They had done more than the crown, the\npulpit, or the bench could do. They had reconciled all parties in one\ncommon interest; they had laid asleep, if not wholly extinguished, all the\ndomestic jars and animosities of the nation. By the rise of their stock,\nmonied men had vastly increased their fortunes; country gentlemen had seen\nthe value of their lands doubled and trebled in their hands. They had at\nthe same time done good to the Church, not a few of the reverend clergy\nhaving got great sums by the project. In short, they had enriched the\nwhole nation, and he hoped they had not forgotten themselves. There was\nsome hissing at the latter part of this speech, which for the extravagance\nof its eulogy was not far removed from satire; but the directors and their\nfriends, and all the winners in the room, applauded vehemently. The Duke\nof Portland spoke in a similar strain, and expressed his great wonder why\nany body should be dissatisfied; of course, he was a winner by his\nspeculations, and in a condition similar to that of the fat alderman in\n_Joe Miller's Jests_, who, whenever he had eaten a good dinner, folded his\nhands upon his paunch, and expressed his doubts whether there could be a\nhungry man in the world.\n\n[Illustration: MR. SECRETARY CRAGGS.]"
+    },
+    {
+      "title": "Relentless Decline Driven by Overextended Credit",
+      "concept": null,
+      "category": "price-action",
+      "tags": [
+        "bearish",
+        "breakdown",
+        "credit",
+        "leverage",
+        "capitulation",
+        "panic",
+        "historical"
+      ],
+      "synopsis": "Despite the reassurance meeting, the stock fell day after day from 640 to 400, as contemporaries recognized the underlying cause: far too much paper credit (200 million) circulating on far too little actual specie (10 million).",
+      "signals": [
+        "continuous multi-day decline immediately following a failed confidence-restoring event",
+        "insiders ('most considerable men') quietly withdrawing before the broader public panic",
+        "credit/leverage extended vastly beyond underlying cash reserves as the structural flaw",
+        "rising social panic, business failures, and ruined households as capitulation indicators",
+        "individual investors refusing sound sell advice out of hope for further gains, then losing everything"
+      ],
+      "psychology": "Retail investors' avarice and hope for outsized gains ('making mountains out of mole-hills') leave them exposed once insiders exit and paper credit built on a thin reserve base contracts.",
+      "keywords": {
+        "chart": [
+          "multi-day breakdown after failed bounce",
+          "gap down sequence",
+          "leverage unwind",
+          "capitulation selloff"
+        ],
+        "news_sentiment": [
+          "credit crunch",
+          "overleveraged company",
+          "run on speculative stock",
+          "families ruined by speculation",
+          "specie shortage"
+        ]
+      },
+      "content": "Several resolutions were passed at this meeting, but they had no effect\nupon the public. Upon the very same evening the stock fell to six hundred\nand forty, and on the morrow to five hundred and forty. Day after day it\ncontinued to fall, until it was as low as four hundred. In a letter dated\nSeptember 13th, from Mr. Broderick, M.P., to Lord Chancellor Middleton,\nand published in Coxe's _Walpole_, the former says: \"Various are the\nconjectures why the South-Sea directors have suffered the cloud to break\nso early. I made no doubt but they would do so when they found it to their\nadvantage. They have stretched credit so far beyond what it would bear,\nthat specie proves insufficient to support it. Their most considerable men\nhave drawn out, securing themselves by the losses of the deluded,\nthoughtless numbers, whose understandings have been overruled by avarice\nand the hope of making mountains out of mole-hills. Thousands of families\nwill be reduced to beggary. The consternation is inexpressible--the rage\nbeyond description, and the case altogether so desperate, that I do not\nsee any plan or scheme so much as thought of for averting the blow, so\nthat I cannot pretend to guess what is next to be done.\" Ten days\nafterwards, the stock still falling, he writes: \"The company have yet come\nto no determination, for they are in such a wood that they know not which\nway to turn. By several gentlemen lately come to town, I perceive the very\nname of a South-Sea-man grows abominable in every country. A great many\ngoldsmiths are already run off, and more will daily. I question whether\none-third, nay, one-fourth of them can stand it. From the very beginning,\nI founded my judgment of the whole affair upon the unquestionable maxim,\nthat ten millions (which is more than our running cash) could not\ncirculate two hundred millions, beyond which our paper credit extended.\nThat, therefore, whenever that should become doubtful, be the cause what\nit would, our noble state machine must inevitably fall to the ground.\"\n\n[20] Gay (the poet), in that disastrous year, had a present from\nyoung Craggs of some South-Sea stock, and once supposed\nhimself to be master of twenty thousand pounds. His friends\npersuaded him to sell his share, but he dreamed of dignity\nand splendour, and could not hear to obstruct his own\nfortune. He was then importuned to sell as much as would\npurchase a hundred a year for life, \"which,\" says Fenton,\n\"will make you sure of a clean shirt and a shoulder of mutton\nevery day.\" This counsel was rejected; the profit and\nprincipal were lost, and Gay sunk under the calamity so low\nthat his life became in danger.--_Johnson's Lives of the\nPoets_"
+    },
+    {
+      "title": "False Rumor Triggers a Spike and Reversal Amid Rescue Talks",
+      "concept": "Rumor-driven volatility",
+      "category": "psychology",
+      "tags": [
+        "bullish",
+        "bearish",
+        "rumor",
+        "reversal",
+        "whipsaw",
+        "rescue-attempt",
+        "volatility"
+      ],
+      "synopsis": "An unconfirmed rumor that the Bank of England would back South Sea bonds triggered a sharp same-day rally that reversed once the rumor proved groundless, while the government and both institutions negotiated an actual rescue plan.",
+      "signals": [
+        "sharp intraday price spike driven purely by an unconfirmed rumor (580 to 670)",
+        "rapid same-day reversal once the rumor is shown to be false",
+        "government/ministry intervention and urgent appeals to a stronger institution for rescue",
+        "the prospective rescuer negotiating cautiously and reluctantly rather than acting decisively",
+        "public speeches downplaying the panic as an irrational, exaggerated fear"
+      ],
+      "psychology": "A market in a downtrend grasps at any positive rumor for a relief bounce, but the reversal is swift once the rumor is unconfirmed; a potential rescuer hesitates to entangle itself with a collapsing counterparty out of self-preservation.",
+      "keywords": {
+        "chart": [
+          "rumor spike reversal",
+          "failed breakout on unconfirmed news",
+          "relief rally in downtrend",
+          "bear market rally"
+        ],
+        "news_sentiment": [
+          "unconfirmed rumor moves stock",
+          "central bank bailout speculation",
+          "rumor denied",
+          "government intervention talks",
+          "bailout negotiation"
+        ]
+      },
+      "content": "On the 12th of September, at the earnest solicitation of Mr. Secretary\nCraggs, several conferences were held between the directors of the South\nSea and the directors of the Bank. A report which was circulated, that the\nlatter had agreed to circulate six millions of the South-Sea company's\nbonds, caused the stock to rise to six hundred and seventy; but in the\nafternoon, as soon as the report was known to be groundless, the stock\nfell again to five hundred and eighty; the next day to five hundred and\nseventy, and so gradually to four hundred.\n\nThe ministry were seriously alarmed at the aspect of affairs. The\ndirectors could not appear in the streets without being insulted;\ndangerous riots were every moment apprehended. Despatches were sent off to\nthe king at Hanover, praying his immediate return. Mr. Walpole, who was\nstaying at his country seat, was sent for, that he might employ his known\ninfluence with the directors of the Bank of England to induce them to\naccept the proposal made by the South-Sea company for circulating a number\nof their bonds.\n\nThe Bank was very unwilling to mix itself up with the affairs of the\ncompany; it dreaded being involved in calamities which it could not\nrelieve, and received all overtures with visible reluctance. But the\nuniversal voice of the nation called upon it to come to the rescue. Every\nperson of note in commercial politics was called in to advise in the\nemergency. A rough draft of a contract drawn up by Mr. Walpole was\nultimately adopted as the basis of further negotiations, and the public\nalarm abated a little.\n\nOn the following day, the 20th of September, a general court of the\nSouth-Sea company was held at Merchant Tailors' Hall, in which resolutions\nwere carried, empowering the directors to agree with the Bank of England,\nor any other persons, to circulate the company's bonds, or make any other\nagreement with the Bank which they should think proper. One of the\nspeakers, a Mr. Pulteney, said it was most surprising to see the\nextraordinary panic which had seized upon the people. Men were running to\nand fro in alarm and terror, their imaginations filled with some great\ncalamity, the form and dimensions of which nobody knew:\n\n\"Black it stood as night--\nFierce as ten furies--terrible as hell.\"\n\nAt a general court of the Bank of England held two days afterwards, the\ngovernor informed them of the several meetings that had been held on the\naffairs of the South-Sea company, adding that the directors had not yet\nthought fit to come to any decision upon the matter. A resolution was then\nproposed, and carried without a dissentient voice, empowering the\ndirectors to agree with those of the South Sea to circulate their bonds,\nto what sum, and upon what terms, and for what time, they might think\nproper."
+    },
+    {
+      "title": "Contagion Spreads: Bank Runs and a Reversed Rescue Subscription",
+      "concept": null,
+      "category": "risk",
+      "tags": [
+        "bearish",
+        "contagion",
+        "bank-run",
+        "systemic-risk",
+        "liquidity-crisis",
+        "capitulation"
+      ],
+      "synopsis": "A rescue subscription opened to strong demand but reversed by midday as South Sea stock kept collapsing, triggering runs on goldsmiths and bankers exposed to the stock and forcing a key clearing firm to stop payment, which in turn caused a run on the Bank of England itself.",
+      "signals": [
+        "early oversubscription/enthusiasm followed by an intraday reversal of sentiment",
+        "run on financial intermediaries (goldsmiths, bankers) who had lent against the collapsing collateral",
+        "failure or stoppage of a key clearing/credit firm signaling systemic stress",
+        "contagion spreading from the failing asset to the institution attempting the rescue",
+        "extreme drawdown to a small fraction of peak value (down to 135 from prior highs)"
+      ],
+      "psychology": "Panic and self-preservation spread through interconnected credit relationships once the original mania's collateral value fails, overwhelming even a well-capitalized rescuer.",
+      "keywords": {
+        "chart": [
+          "capitulation to new lows",
+          "liquidity crisis price action",
+          "collapse to fraction of peak",
+          "systemic selloff"
+        ],
+        "news_sentiment": [
+          "bank run",
+          "counterparty stops payments",
+          "clearing firm insolvency",
+          "contagion spreads to lenders",
+          "subscription oversubscribed then withdrawn"
+        ]
+      },
+      "content": "Thus both parties were at liberty to act as they might judge best for the\npublic interest. Books were opened at the Bank for a subscription of three\nmillions for the support of public credit, on the usual terms of 15l. per\ncent deposit, 3l. per cent premium, and 5l. per cent interest. So great\nwas the concourse of people in the early part of the morning, all eagerly\nbringing their money, that it was thought the subscription would be filled\nthat day; but before noon, the tide turned. In spite of all that could be\ndone to prevent it, the South-Sea company's stock fell rapidly. Their\nbonds were in such discredit, that a run commenced upon the most eminent\ngoldsmiths and bankers, some of whom, having lent out great sums upon\nSouth-Sea stock, were obliged to shut up their shops and abscond. The\nSword-blade company, who had hitherto been the chief cashiers of the\nSouth-Sea company, stopped payment. This being looked upon as but the\nbeginning of evil, occasioned a great run upon the Bank, who were now\nobliged to pay out money much faster than they had received it upon the\nsubscription in the morning. The day succeeding was a holiday (the 29th of\nSeptember), and the Bank had a little breathing time. They bore up against\nthe storm; but their former rivals, the South-Sea company, were wrecked\nupon it. Their stock fell to one hundred and fifty, and gradually, after\nvarious fluctuations, to one hundred and thirty-five."
+    },
+    {
+      "title": "Bank Withdraws Support: Final Collapse and Retrospective Verdict",
+      "concept": null,
+      "category": "general",
+      "tags": [
+        "bearish",
+        "collapse",
+        "bubble",
+        "fraud",
+        "hindsight",
+        "mania"
+      ],
+      "synopsis": "Unwilling to be dragged down trying to save the South Sea Company, the Bank of England withdrew from the informal rescue agreement, and the bubble's eight-month rise and fall was later summarized as built on fraud, illusion, credulity, and infatuation.",
+      "signals": [
+        "rescuer withdraws once its own survival is put at risk",
+        "an informal rescue agreement with no binding penalty is abandoned without consequence",
+        "a full mania cycle (rise, peak, collapse) completing within a short, defined timeframe (eight months)",
+        "retrospective identification of fraud/illusion as the true foundation once 'artful management' is exposed"
+      ],
+      "psychology": "A bubble sustained by credulity and infatuation collapses completely once its fraudulent foundation is discovered, and no institution will sacrifice itself to prop up a structure whose foundation is already gone.",
+      "keywords": {
+        "chart": [
+          "bubble rise and total collapse",
+          "boom to bust full cycle",
+          "peak to trough drawdown"
+        ],
+        "news_sentiment": [
+          "bailout withdrawn",
+          "fraud uncovered",
+          "bubble bursts",
+          "post-mortem on speculative mania",
+          "credulity and infatuation"
+        ]
+      },
+      "content": "The Bank, finding they were not able to restore public confidence, and\nstem the tide of ruin, without running the risk of being swept away with\nthose they intended to save, declined to carry out the agreement into\nwhich they had partially entered. They were under no obligation whatever\nto continue; for the so-called Bank contract was nothing more than the\nrough draught of an agreement, in which blanks had been left for several\nimportant particulars, and which contained no penalty for their secession.\n\"And thus,\" to use the words of the Parliamentary History, \"were seen, in\nthe space of eight months, the rise, progress, and fall of that mighty\nfabric, which, being wound up by mysterious springs to a wonderful height,\nhad fixed the eyes and expectations of all Europe, but whose foundation,\nbeing fraud, illusion, credulity, and infatuation, fell to the ground as\nsoon as the artful management of its directors was discovered.\""
+    }
+  ]
+}

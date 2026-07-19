@@ -1,0 +1,150 @@
+{
+  "book": "mackay-1841-extraordinary-popular-delusions",
+  "chapter": "45_relics",
+  "passage": 66,
+  "units": [
+    {
+      "title": "Raleigh's Restraint: Resisting the Urge for Impulsive Retaliation",
+      "concept": null,
+      "category": "psychology",
+      "tags": [
+        "self-control",
+        "impulse",
+        "discipline",
+        "restraint",
+        "individual",
+        "neutral"
+      ],
+      "synopsis": "A man with a long history of reflexive, violent reactions to provocation demonstrates that a habitual reactive pattern can be consciously overridden once its true cost has been internalized.",
+      "signals": [
+        "A prior pattern of repeated impulsive reactions to provocation",
+        "A public, humiliating trigger designed to provoke an immediate response",
+        "A deliberate pause instead of an automatic reaction",
+        "Verbal reframing of consequences in place of acting on the impulse"
+      ],
+      "psychology": "Shows that even a deeply ingrained reactive habit can be consciously suppressed once a person has fully weighed the cost of past impulsive actions, even when the surrounding social code expects immediate retaliation.",
+      "keywords": {
+        "chart": [
+          "failed follow-through after provocation spike",
+          "no reaction candle despite shock event",
+          "reversal of habitual reactive pattern"
+        ],
+        "news_sentiment": [
+          "restraint",
+          "discipline",
+          "overriding impulse",
+          "emotional control"
+        ]
+      },
+      "content": "[68] Raleigh at one period of his life appeared to be an\ninveterate duellist, and it was said of him that he had been\nengaged in more encounters of the kind than any man of note\namong his contemporaries. More than one fellow-creature he\nhad deprived of life; but he lived long enough to be\nconvinced of the sinfulness of his conduct, and made a solemn\nvow never to fight another duel. The following anecdote of\nhis forbearance is well known, but it will bear repetition:\n\nA dispute arose in a coffee-house between him and a young man\non some trivial point, and the latter, losing his temper,\nimpertinently spat in the face of the veteran. Sir Walter,\ninstead of running him through the body, as many would have\ndone, or challenging him to mortal combat, coolly took out\nhis handkerchief, wiped his face, and said, \"Young man, if I\ncould as easily wipe from my conscience the stain of killing\nyou, as I can this spittle from my face, you should not live\nanother minute.\" The young man immediately begged his\npardon."
+    },
+    {
+      "title": "Trivial Disputes Escalating Into Fatal Outcomes",
+      "concept": null,
+      "category": "behavioral-bias",
+      "tags": [
+        "escalation",
+        "overreaction",
+        "trivial-trigger",
+        "fatal-outcome",
+        "bearish",
+        "conflict"
+      ],
+      "synopsis": "Two real duels show how disputes that began over trivial, almost absurd causes were escalated by a rigid honour code into fatal, wildly disproportionate outcomes.",
+      "signals": [
+        "An objectively trivial or petty triggering event",
+        "A rigid rule system (a 'code') that mandates a formal, disproportionate response",
+        "Escalation through ritual (challenge, choice of weapons) rather than any off-ramp for de-escalation",
+        "Final outcome (death) wildly disproportionate to the original cause"
+      ],
+      "psychology": "Demonstrates how a rigid, rule-bound social system converts an insignificant triggering event into a severe, irreversible outcome, because participants feel compelled to follow the 'code' to its conclusion rather than exercise proportionate judgment.",
+      "keywords": {
+        "chart": [
+          "minor catalyst triggering outsized selloff",
+          "disproportionate volatility on trivial news",
+          "escalating volume from a small initial trigger"
+        ],
+        "news_sentiment": [
+          "overreaction to minor news",
+          "disproportionate market response",
+          "escalation risk",
+          "trivial catalyst outsized move"
+        ]
+      },
+      "content": "Two of the most notorious duels of modern times had their origin in causes\nno more worthy than the quarrel of a dog and the favour of a prostitute:\nthat between Macnamara and Montgomery arising from the former; and that\nbetween Best and Lord Camelford from the latter. The dog of Montgomery\nattacked a dog belonging to Macnamara, and each master interfering in\nbehalf of his own animal, high words ensued. The result was the giving and\naccepting a challenge to mortal combat. The parties met on the following\nday, when Montgomery was shot dead, and his antagonist severely wounded.\nThe affair created a great sensation at the time, and Heaviside, the\nsurgeon who attended at the fatal field to render his assistance if\nnecessary, was arrested as an accessory to the murder, and committed to\nNewgate.\n\nIn the duel between Best and Lord Camelford, two pistols were used which\nwere considered to be the best in England. One of them was thought\nslightly superior to the other, and it was agreed that the belligerents\nshould toss up a piece of money to decide the choice of weapons. Best\ngained it, and at the first discharge, Lord Camelford fell mortally\nwounded. But little sympathy was expressed for his fate; he was a\nconfirmed duellist, had been engaged in many meetings of the kind, and the\nblood of more than one fellow-creature lay at his door. As he had sowed,\nso did he reap; and the violent man met an appropriate death."
+    },
+    {
+      "title": "Legal and Royal Decrees Fail to Permanently Suppress an Entrenched Social Custom",
+      "concept": null,
+      "category": "behavioral-bias",
+      "tags": [
+        "regulation",
+        "enforcement-failure",
+        "authority",
+        "social-custom",
+        "resurgence",
+        "neutral"
+      ],
+      "synopsis": "Repeated attempts by monarchs and governments across Europe and America to ban duelling through severe punishment only suppressed it temporarily, resurfacing whenever strict personal enforcement by an authority lapsed.",
+      "signals": [
+        "Severe formal penalties or edicts introduced to eliminate a behavior",
+        "Suppression holding only while a specific authority personally and vigorously enforces it",
+        "Resurgence of the behavior once that enforcing authority is removed or succeeded by someone less committed",
+        "Persistence of the same underlying behavior across many jurisdictions despite widely varying punishments"
+      ],
+      "psychology": "Shows that formal rules and harsh penalties alone rarely eliminate a deeply socially rewarded behavior; suppression holds only as long as enforcement is active and credible, while the underlying social incentive structure remains untouched.",
+      "keywords": {
+        "chart": [
+          "temporary volatility suppression after intervention",
+          "resurgence of speculative activity once oversight relaxes",
+          "short-lived effect of circuit breakers or bans"
+        ],
+        "news_sentiment": [
+          "regulatory crackdown",
+          "enforcement fatigue",
+          "rule circumvention",
+          "policy reversal",
+          "ban resurgence"
+        ]
+      },
+      "content": "It now only remains to notice the means that have been taken to stay the\nprevalence of this madness of false honour in the various countries of the\ncivilised world. The efforts of the governments of France and England have\nalready been mentioned, and their want of success is but too well known.\nThe same efforts have been attended with the same results elsewhere. In\ndespotic countries, where the will of the monarch has been strongly\nexpressed and vigorously supported, a diminution of the evil has for a\ntime resulted, but only to be increased again, when death relaxed the iron\ngrasp, and a successor appeared of less decided opinions on the subject.\nThis was the case in Prussia, under the great Frederick, of whose aversion\nto duelling a popular anecdote is recorded. It is stated of him that he\npermitted duelling in his army, but only upon the condition that the\ncombatants should fight in presence of a whole battalion of infantry,\ndrawn up on purpose to see fair play. The latter received strict orders,\nwhen one of the belligerents fell, to shoot the other immediately. It is\nadded, that the known determination of the king effectually put a stop to\nthe practice.\n\nThe Emperor Joseph II. of Austria was as firm as Frederick, although the\nmeasures he adopted were not so singular. The following letter explains\nhis views on the subject:\n\n\"TO GENERAL * * * * *\n\n\"MY GENERAL,\n\n\"You will immediately arrest the Count of K. and Captain W. The\ncount is young, passionate, and influenced by wrong notions of\nbirth and a false spirit of honour. Captain W. is an old soldier,\nwho will adjust every dispute with the sword and pistol, and who\nhas received the challenge of the young count with unbecoming\nwarmth.\n\n\"I will suffer no duelling in my army. I despise the principles of\nthose who attempt to justify the practice, and who would run each\nother through the body in cold blood.\n\n\"When I have officers who bravely expose themselves to every\ndanger in facing the enemy--who at all times exhibit courage,\nvalour, and resolution in attack and defence, I esteem them\nhighly. The coolness with which they meet death on such occasions\nis serviceable to their country, and at the same time redounds to\ntheir own honour; but should there be men amongst them who are\nready to sacrifice every thing to their vengeance and hatred, I\ndespise them. I consider such a man as no better than a Roman\ngladiator.\n\n\"Order a court-martial to try the two officers. Investigate the\nsubject of their dispute with that impartiality which I demand\nfrom every judge; and he that is guilty, let him be a sacrifice to\nhis fate and the laws.\n\n\"Such a barbarous custom, which suits the age of the Tamerlanes\nand Bajazets, and which has often had such melancholy effects on\nsingle families, I will have suppressed and punished, even if it\nshould deprive me of one half of my officers. There are still men\nwho know how to unite the character of a hero with that of a good\nsubject; and he only can be so who respects the laws.\n\n\"_August, 1771._ JOSEPH.\"[69]\n\n[69] Vide the Letters of Joseph II. to distinguished Princes and\nStatesmen, published for the first time in England in _The\nPamphleteer_ for 1821. They were originally published in\nGermany a few years previously, and throw a great light upon\nthe character of that monarch and the events of his reign.\n\nIn the United States of America the code varies considerably. In one or\ntwo of the still wild and simple states of the far West, where no duel has\nyet been fought, there is no specific law upon the subject beyond that in\nthe Decalogue, which says, \"Thou shalt do no murder;\" but duelling every\nwhere follows the steps of modern civilisation; and by the time the\nbackwoodsman is transformed into the citizen, he has imbibed the false\nnotions of honour which are prevalent in Europe and around him, and is\nready, like his progenitors, to settle his differences with the pistol. In\nthe majority of the States the punishment for challenging, fighting, or\nacting as second, is solitary imprisonment and hard labour for any period\nless than a year, and disqualification for serving any public office for\ntwenty years. In Vermont the punishment is total disqualification for\noffice, deprivation of the rights of citizenship, and a fine; in fatal\ncases, the same punishment as that of murderers. In Rhode Island, the\ncombatant, though death does not ensue, is liable to be carted to the\ngallows, with a rope about his neck, and to sit in this trim for an hour\nexposed to the peltings of the mob. He may be further imprisoned for a\nyear, at the option of the magistrate. In Connecticut the punishment is\ntotal disqualification for office or employ, and a fine varying from one\nhundred to a thousand dollars. The laws of Illinois require certain\nofficers of the state to make oath, previous to their instalment, that\nthey have never been, nor ever will be, concerned in a duel.[70]\n\n[70] _Encyclopedia Americana_, art. Duelling.\n\nAmongst the edicts against duelling, promulgated at various times in\nEurope, may be mentioned that of Augustus King of Poland, in 1712, which\ndecreed the punishment of death against principals and seconds, and minor\npunishments against the bearers of a challenge. An edict was also\npublished at Munich, in 1773, according to which both principals and\nseconds, even in duels where no one was either killed or wounded, should\nbe hanged, and their bodies buried at the foot of the gallows.\n\nThe king of Naples issued an ordinance against duelling in 1838, in which\nthe punishment of death is decreed against all concerned in a fatal duel.\nThe bodies of those killed, and of those who may be executed in\nconsequence, are to be buried in unconsecrated ground, and without any\nreligious ceremony; nor is any monument to be erected on the spot. The\npunishment for duels in which either, or both, are wounded, and for those\nin which no damage whatever is done, varies according to the case, and\nconsists of fine, imprisonment, loss of rank and honours, and incapacity\nfor filling any public situation. Bearers of challenges may also be\npunished with fine and imprisonment."
+    },
+    {
+      "title": "Social Pressure and Fear of Ostracism as the True Driver Behind the Custom",
+      "concept": "Social Proof / Herd Behavior",
+      "category": "behavioral-bias",
+      "tags": [
+        "herd-behavior",
+        "social-proof",
+        "fear",
+        "peer-pressure",
+        "conformity",
+        "fomo"
+      ],
+      "synopsis": "The author argues duelling persisted not from individual malice but from overwhelming social pressure: fear of being branded a coward by peers outweighed fear of the law, driving people to act against their own better judgment to conform.",
+      "signals": [
+        "Individual private judgment conflicting with public or peer expectation",
+        "Fear of reputational damage (being seen as weak or wrong) outweighing fear of formal/legal consequence",
+        "A behavior persisting despite strong formal deterrents because the informal social reward/punishment structure is stronger",
+        "First-person testimony attributing an action to 'public opinion' rather than personal choice"
+      ],
+      "psychology": "Illustrates that crowd or social opinion can function as a more powerful behavioral force than law or self-interest: individuals conform and act against their own judgment to avoid social scorn, because fear of ostracism outweighs formal rules or even fear of death.",
+      "keywords": {
+        "chart": [
+          "herd-driven rally despite weak fundamentals",
+          "fomo breakout into resistance",
+          "crowd capitulation despite contrarian signal"
+        ],
+        "news_sentiment": [
+          "fear of missing out",
+          "social proof",
+          "peer pressure to conform",
+          "crowd sentiment overriding fundamentals",
+          "herd mentality",
+          "public opinion driving behavior"
+        ]
+      },
+      "content": "It might be imagined that enactments so severe all over the civilised\nworld would finally eradicate a custom, the prevalence of which every wise\nand good man must deplore. But the frowns of the law never yet have\ntaught, and never will teach, men to desist from this practice, as long as\nit is felt that the lawgiver sympathises with it in his heart. The stern\njudge upon the bench may say to the unfortunate wight who has been called\na liar by some unmannerly opponent, \"If you challenge him, you meditate\nmurder, and are guilty of murder!\" but the same judge, divested of his\nrobes of state, and mixing in the world with other men, would say, \"If you\ndo not challenge him, if you do not run the risk of making yourself a\nmurderer, you will be looked upon as a mean-spirited wretch, unfit to\nassociate with your fellows, and deserving nothing but their scorn and\ntheir contempt!\" It is society, and not the duellist, who is to blame.\nFemale influence too, which is so powerful in leading men either to good\nor to evil, takes in this case the evil part. Mere animal bravery has,\nunfortunately, such charms in the female eye, that a successful duellist\nis but too often regarded as a sort of hero; and the man who refuses to\nfight, though of truer courage, is thought a poltroon, who may be trampled\non. Mr. Graves, a member of the American legislature, who, early in 1838,\nkilled a Mr. Cilley in a duel, truly and eloquently said, on the floor of\nthe House of Representatives, when lamenting the unfortunate issue of that\nencounter, that society was more to blame than he was. \"Public opinion,\"\nsaid the repentant orator, \"is practically the paramount law of the land.\nEvery other law, both human and divine, ceases to be observed; yea,\nwithers and perishes in contact with it. It was this paramount law of this\nnation and of this House that forced me, under the penalty of dishonour,\nto subject myself to the code, which impelled me unwillingly into this\ntragical affair. Upon the heads of this nation, and at the doors of this\nHouse, rests the blood with which my unfortunate hands have been stained!\"\n\nAs long as society is in this mood; as long as it thinks that the man who\nrefuses to resent an insult, deserved that insult, and should be scouted\naccordingly; so long, it is to be feared, will duelling exist, however\nsevere the laws may be. Men must have redress for injuries inflicted; and\nwhen those injuries are of such a nature that no tribunal will take\ncognisance of them, the injured will take the law into their own hands,\nand right themselves in the opinion of their fellows, at the hazard of\ntheir lives. Much as the sage may affect to despise the opinion of the\nworld, there are few who would not rather expose their lives a hundred\ntimes than be condemned to live on, in society, but not of it--a by-word\nof reproach to all who know their history, and a mark for scorn to point\nhis finger at."
+    }
+  ]
+}

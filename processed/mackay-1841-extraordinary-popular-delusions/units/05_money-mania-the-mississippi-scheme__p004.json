@@ -1,0 +1,154 @@
+{
+  "book": "mackay-1841-extraordinary-popular-delusions",
+  "chapter": "05_money-mania-the-mississippi-scheme",
+  "passage": 4,
+  "units": [
+    {
+      "title": "Instant Wealth and Extreme Volatility During the Mississippi Bubble",
+      "concept": "Speculative Mania (Melt-Up)",
+      "category": "psychology",
+      "tags": [
+        "bullish",
+        "greed",
+        "euphoria",
+        "volatility",
+        "bubble",
+        "retail-speculation",
+        "historical"
+      ],
+      "synopsis": "During the Mississippi Scheme, share prices swung so violently within hours that servants, coachmen, and cookmaids became instantly wealthy, illustrating the extreme volatility and effortless-seeming gains characteristic of a speculative mania's blow-off phase.",
+      "signals": [
+        "sharp intraday price swings (e.g. shares rising ten to twenty per cent in a few hours)",
+        "unsophisticated or low-status participants (servants, coachmen, footmen) suddenly enriched",
+        "anecdotes of overnight fortunes circulating through the public",
+        "hired staff abandoning normal employment after speculative windfalls",
+        "newly rich behaving ostentatiously beyond their prior social station"
+      ],
+      "psychology": "Greed and euphoria override caution as speculative gains appear easy and universal; the promise of effortless wealth draws in participants across every social class, including those with no market knowledge, while sudden riches produce absurd and undisciplined behavior.",
+      "keywords": {
+        "chart": [
+          "parabolic price move",
+          "blow-off top",
+          "volatility spike",
+          "volume surge",
+          "intraday gap"
+        ],
+        "news_sentiment": [
+          "overnight fortune",
+          "get rich quick",
+          "speculative mania",
+          "bubble anecdotes",
+          "retail frenzy"
+        ]
+      },
+      "content": "The price of shares sometimes rose ten or twenty per cent in the course of\na few hours, and many persons in the humbler walks of life, who had risen\npoor in the morning, went to bed in affluence. An extensive holder of\nstock, being taken ill, sent his servant to sell two hundred and fifty\nshares, at eight thousand livres each, the price at which they were then\nquoted. The servant went, and, on his arrival in the Jardin de Soissons,\nfound that in the interval the price had risen to ten thousand livres. The\ndifference of two thousand livres on the two hundred and fifty shares,\namounting to 500,000 livres, or 20,000l. sterling, he very coolly\ntransferred to his own use, and giving the remainder to his master, set\nout the same evening for another country. Law's coachman in a very short\ntime made money enough to set up a carriage of his own, and requested\npermission to leave his service. Law, who esteemed the man, begged of him\nas a favour, that he would endeavour, before he went, to find a substitute\nas good as himself. The coachman consented, and in the evening brought two\nof his former comrades, telling Mr. Law to choose between them, and he\nwould take the other. Cookmaids and footmen were now and then as lucky,\nand, in the full-blown pride of their easily-acquired wealth, made the\nmost ridiculous mistakes. Preserving the language and manners of their\nold, with the finery of their new station, they afforded continual\nsubjects for the pity of the sensible, the contempt of the sober, and the\nlaughter of every body."
+    },
+    {
+      "title": "Elite Avarice and Status-Buying with Bubble Wealth",
+      "concept": null,
+      "category": "behavioral-bias",
+      "tags": [
+        "greed",
+        "avarice",
+        "status",
+        "elite",
+        "bubble",
+        "historical",
+        "social-climbing"
+      ],
+      "synopsis": "A newly wealthy speculator named André used his Mississippi-bond fortune to buy his infant daughter's marriage into the impoverished nobility, showing how quickly-gained speculative wealth corrupted judgment and fueled status-driven excess among both nouveau riche and old elites.",
+      "signals": [
+        "newly rich speculators using paper fortunes to purchase social status",
+        "established elites compromising principles in exchange for speculative wealth",
+        "large one-off wealth transfers tied to non-economic (status) motives",
+        "schemes collapsing when the underlying speculative fortune collapses"
+      ],
+      "psychology": "Sudden wealth triggers status anxiety and a craving for social legitimacy; both the newly rich and the established aristocracy abandon their principles for money, showing how mania-era paper wealth distorts values and judgment across all of society.",
+      "keywords": {
+        "chart": [],
+        "news_sentiment": [
+          "nouveau riche",
+          "conspicuous consumption",
+          "status buying",
+          "aristocracy scandal",
+          "wealth-driven marriage"
+        ]
+      },
+      "content": "But the folly and meanness of the higher ranks of society were still more\ndisgusting. One instance alone, related by the Duke de St. Simon, will shew\nthe unworthy avarice which infected the whole of society. A man of the\nname of André, without character or education, had, by a series of\nwell-timed speculations in Mississippi bonds, gained enormous wealth in an\nincredibly short space of time. As St. Simon expresses it, \"he had\namassed mountains of gold.\" As he became rich, he grew ashamed of the\nlowness of his birth, and anxious above all things to be allied to\nnobility. He had a daughter, an infant only three years of age, and he\nopened a negotiation with the aristocratic and needy family of D'Oyse,\nthat this child should, upon certain conditions, marry a member of that\nhouse. The Marquis D'Oyse, to his shame, consented, and promised to marry\nher himself on her attaining the age of twelve, if the father would pay\nhim down the sum of a hundred thousand crowns, and twenty thousand livres\nevery year until the celebration of the marriage. The marquis was himself\nin his thirty-third year. This scandalous bargain was duly signed and\nsealed, the stockjobber furthermore agreeing to settle upon his daughter,\non the marriage-day, a fortune of several millions. The Duke of Brancas,\nthe head of the family, was present throughout the negotiation, and\nshared in all the profits. St. Simon, who treats the matter with the\nlevity becoming what he thought so good a joke, adds, \"that people did not\nspare their animadversions on this beautiful marriage,\" and further\ninforms us, \"that the project fell to the ground some months afterwards by\nthe overthrow of Law, and the ruin of the ambitious Monsieur André.\" It\nwould appear, however, that the noble family never had the honesty to\nreturn the hundred thousand crowns."
+    },
+    {
+      "title": "Crime Wave and Moral Breakdown Amid the Paper-Money Boom",
+      "concept": null,
+      "category": "psychology",
+      "tags": [
+        "greed",
+        "crime",
+        "moral-hazard",
+        "bubble",
+        "social-breakdown",
+        "historical",
+        "paper-money"
+      ],
+      "synopsis": "As paper wealth from the Mississippi Scheme flooded Paris, robberies and assassinations became commonplace — most notoriously the murder of a wealthy broker by the aristocratic Count d'Horn — showing how a mania's easy paper riches erode public morality even among the highest ranks.",
+      "signals": [
+        "rising street robberies and violent crime coinciding with a paper-asset boom",
+        "wealthy speculators/brokers becoming targets for theft due to visibly large holdings",
+        "public and judicial figures under pressure to shield elites from consequences",
+        "erosion of public sympathy for victimized speculators",
+        "spread of gambling and speculative excess into previously conservative social classes"
+      ],
+      "psychology": "The circulation of large, easily-carried paper wealth breeds temptation, desperation, and diminished restraint; a mania's moral hazard extends beyond reckless investing into outright criminality, and neither wealth nor noble rank offers immunity from the corrupting pull of easy money.",
+      "keywords": {
+        "chart": [],
+        "news_sentiment": [
+          "fraud during bubble",
+          "crime wave speculation",
+          "white collar crime",
+          "market mania scandal",
+          "paper money crime"
+        ]
+      },
+      "content": "Amid events like these, which, humiliating though they be, partake largely\nof the ludicrous, others occurred of a more serious nature. Robberies in\nthe streets were of daily occurrence, in consequence of the immense sums,\nin paper, which people carried about with them. Assassinations were also\nfrequent. One case in particular fixed the attention of the whole of\nFrance, not only on account of the enormity of the offence, but of the\nrank and high connexions of the criminal.\n\n[Illustration]\n\nThe Count d'Horn, a younger brother of the Prince d'Horn, and related to\nthe noble families of D'Aremberg, De Ligne, and De Montmorency, was a\nyoung man of dissipated character, extravagant to a degree, and\nunprincipled as he was extravagant. In connexion with two other young men\nas reckless as himself, named Mille, a Piedmontese captain, and one\nDestampes, or Lestang, a Fleming, he formed a design to rob a very rich\nbroker, who was known, unfortunately for himself, to carry great sums\nabout his person. The count pretended a desire to purchase of him a number\nof shares in the Company of the Indies, and for that purpose appointed to\nmeet him in a _cabaret_, or low public-house, in the neighbourhood of the\nPlace Vendôme. The unsuspecting broker was punctual to his appointment; so\nwere the Count d'Horn and his two associates, whom he introduced as his\nparticular friends. After a few moments' conversation, the Count d'Horn\nsuddenly sprang upon his victim, and stabbed him three times in the breast\nwith a poniard. The man fell heavily to the ground, and, while the count\nwas employed in rifling his portfolio of bonds in the Mississippi and\nIndian schemes to the amount of one hundred thousand crowns, Mille, the\nPiedmontese, stabbed the unfortunate broker again and again, to make sure\nof his death, But the broker did not fall without a struggle, and his\ncries brought the people of the _cabaret_ to his assistance. Lestang, the\nother assassin, who had been set to keep watch at a staircase, sprang from\na window and escaped; but Mille and the Count d'Horn were seized in the\nvery act.\n\nThis crime, committed in open day, and in so public a place as a\n_cabaret_, filled Paris with consternation. The trial of the assassins\ncommenced on the following day; and the evidence being so clear, they were\nboth found guilty, and condemned, to be broken alive on the wheel. The\nnoble relatives of the Count d'Horn absolutely blocked up the\nante-chambers of the regent, praying for mercy on the misguided youth, and\nalleging that he was insane. The regent avoided them as long as possible,\nbeing determined that, in a case so atrocious, justice should take its\ncourse. But the importunity of these influential suitors was not to be\novercome so silently; and they at last forced themselves into the presence\nof the regent, and prayed him to save their house the shame of a public\nexecution. They hinted that the Princes d'Horn were allied to the\nillustrious family of Orleans; and added, that the regent himself would be\ndisgraced if a kinsman of his should die by the hands of a common\nexecutioner. The regent, to his credit, was proof against all their\nsolicitations, and replied to their last argument in the words of\nCorneille:\n\n\"Le crime fait la honte, et non pas l'échafaud:\"\n\nadding, that whatever shame there might be in the punishment he would very\nwillingly share with the other relatives. Day after day they renewed their\nentreaties, but always with the same result. At last they thought, that if\nthey could interest the Duke de St. Simon in their favour--a man, for whom\nthe regent felt sincere esteem--they might succeed in their object. The\nduke, a thorough aristocrat, was as shocked as they were that a noble\nassassin should die by the same death as a plebeian felon, and represented\nto the regent the impolicy of making enemies of so numerous, wealthy, and\npowerful a family. He urged, too, that in Germany, where the family of\nD'Aremberg had large possessions, it was the law, that no relative of a\nperson broken on the wheel could succeed to any public office or employ\nuntil a whole generation had passed away. For this reason, he thought the\npunishment of the guilty count might be transmuted into beheading, which\nwas considered all over Europe as much less infamous. The regent was moved\nby this argument, and was about to consent, when Law, who felt peculiarly\ninterested in the fate of the murdered man, confirmed him in his former\nresolution to let the law take its course.\n\nThe relatives of D'Horn were now reduced to the last extremity. The Prince\nde Robec Montmorency, despairing of other methods, found means to\npenetrate into the dungeon of the criminal, and offering him a cup of\npoison, implored him to save them from disgrace. The Count d'Horn turned\naway his head, and refused to take it. Montmorency pressed him once more;\nand losing all patience at his continued refusal, turned on his heel, and\nexclaiming, \"Die, then, as thou wilt, mean-spirited wretch! thou art fit\nonly to perish by the hands of the hangman!\" left him to his fate.\n\nD'Horn himself petitioned the regent that he might be beheaded; but Law,\nwho exercised more influence over his mind than any other person, with the\nexception of the notorious Abbé Dubois, his tutor, insisted that he could\nnot in justice succumb to the self-interested views of the D'Horns. The\nregent had from the first been of the same opinion; and within six days\nafter the commission of their crime, D'Horn and Mille were broken on the\nwheel in the Place de Grève. The other assassin, Lestang, was never\napprehended.\n\nThis prompt and severe justice was highly pleasing to the populace of\nParis. Even M. de Quincampoix, as they called Law, came in for a share of\ntheir approbation for having induced the regent to shew no favour to a\npatrician. But the number of robberies and assassinations did not\ndiminish; no sympathy was shewn for rich jobbers when they were plundered.\nThe general laxity of public morals, conspicuous enough before, was\nrendered still more so by its rapid pervasion of the middle classes, who\nhad hitherto remained comparatively pure between the open vices of the\nclass above and the hidden crimes of the class below them. The pernicious\nlove of gambling diffused itself through society, and bore all public and\nnearly all private virtue before it."
+    },
+    {
+      "title": "Illusory Prosperity Masking the Approaching Crash",
+      "concept": "Euphoria Phase / Blow-off Top",
+      "category": "psychology",
+      "tags": [
+        "bullish",
+        "euphoria",
+        "inflation",
+        "blow-off-top",
+        "complacency",
+        "macro",
+        "historical"
+      ],
+      "synopsis": "Surging trade, immigration, wages, prices, and construction created a dazzling illusion of widespread prosperity in Paris during the Mississippi Scheme, blinding the population to the looming collapse — a classic marker of a bubble's euphoric final stage before the reversal.",
+      "signals": [
+        "rapid population and capital inflow into a boom city",
+        "wages and consumer prices rising sharply together",
+        "construction and building activity accelerating broadly",
+        "widespread visible affluence and confident spending",
+        "universal optimism with no visible concern for underlying risk"
+      ],
+      "psychology": "Widespread, visible improvements in living standards create a false sense of security, causing the crowd to disregard warning signs; euphoria at a bubble's peak blinds market participants to the storm gathering just beneath the surface.",
+      "keywords": {
+        "chart": [
+          "blow-off top",
+          "distribution phase",
+          "topping pattern",
+          "euphoria peak",
+          "climax volume"
+        ],
+        "news_sentiment": [
+          "boomtown",
+          "asset bubble euphoria",
+          "wage inflation",
+          "construction boom",
+          "irrational exuberance"
+        ]
+      },
+      "content": "For a time, while confidence lasted, an impetus was given to trade which\ncould not fail to be beneficial. In Paris especially the good results were\nfelt. Strangers flocked into the capital from every part, bent not only\nupon making money, but on spending it. The Duchess of Orleans, mother of\nthe regent, computes the increase of the population during this time, from\nthe great influx of strangers from all parts of the world, at 305,000\nsouls. The housekeepers were obliged to make up beds in garrets, kitchens,\nand even stables, for the accommodation of lodgers; and the town was so\nfull of carriages and vehicles of every description, that they were\nobliged, in the principal streets, to drive at a foot-pace for fear of\naccidents. The looms of the country worked with unusual activity to supply\nrich laces, silks, broad-cloth, and velvets, which being paid for in\nabundant paper, increased in price four-fold. Provisions shared the\ngeneral advance. Bread, meat, and vegetables were sold at prices greater\nthan had ever before been known; while the wages of labour rose in exactly\nthe same proportion. The artisan who formerly gained fifteen sous per diem\nnow gained sixty. New houses were built in every direction; an illusory\nprosperity shone over the land, and so dazzled the eyes of the whole\nnation, that none could see the dark cloud on the horizon announcing the\nstorm that was too rapidly approaching."
+    }
+  ]
+}

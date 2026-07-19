@@ -1,0 +1,180 @@
+{
+  "book": "lebon-1895-the-crowd",
+  "chapter": "08_chapter-iv",
+  "passage": 1,
+  "units": [
+    {
+      "title": "Crowd Opinions Are Volatile Unless Anchored to Deep-Rooted Beliefs",
+      "concept": "Herd Mentality",
+      "category": "behavioral-bias",
+      "tags": [
+        "crowd-psychology",
+        "sentiment-volatility",
+        "herd-behavior",
+        "fickle",
+        "historical-example",
+        "neutral"
+      ],
+      "synopsis": "Crowd opinions that are not tied to a race's deep general beliefs and sentiments are unstable and reverse rapidly, as shown by France's swings between monarchism, revolution, and empire, and between Catholicism and atheism, within a single generation.",
+      "signals": [
+        "rapid, repeated reversal of a popular stance within a short span (years, not generations)",
+        "same individuals or leaders publicly reversing prior convictions without friction",
+        "opinion shift not linked to any enduring underlying belief system",
+        "shifts driven purely by suggestion and contagion rather than reasoned conviction"
+      ],
+      "psychology": "Opinions formed only by suggestion and contagion, with no anchor in a deeper collective belief, are inherently unstable — they form and dissolve as quickly as sandhills shaped by wind, unlike convictions rooted in a group's core identity which resist change.",
+      "keywords": {
+        "chart": [
+          "sentiment reversal without catalyst",
+          "whipsaw price action",
+          "rapid trend reversal"
+        ],
+        "news_sentiment": [
+          "public opinion reversal",
+          "crowd sentiment swing",
+          "flip in popular consensus",
+          "contagion-driven opinion shift"
+        ]
+      },
+      "content": "In the absence of this philosophic test it might be supposed that crowds change their political or religious beliefs frequently and at will. All history, whether political, religious, artistic, or literary, seems to prove that such is the case.\n\nAs an example, let us take a very short period of French history, merely that from 1790 to 1820, a period of thirty years' duration, that of a generation. In the course of it we see the crowd at first monarchical become very revolutionary, then very imperialist, and again very monarchical. In the matter of religion it gravitates in the same lapse of time from Catholicism to atheism, then towards deism, and then returns to the most pronounced forms of Catholicism. These changes take place not only amongst the masses, but also amongst those who direct them. We observe with astonishment the prominent men of the Convention, the sworn enemies of kings, men who would have neither gods nor masters, become the humble servants of Napoleon, and afterwards, under Louis XVIII., piously carry candles in religious processions.\n\nNumerous, too, are the changes in the opinions of the crowd in the course of the following seventy years. The \"Perfidious Albion\" of the opening of the century is the ally of France under Napoleon's heir; Russia, twice invaded by France, which looked on with satisfaction at French reverses, becomes its friend.\n\nIn literature, art, and philosophy the successive evolutions of opinion are more rapid still. Romanticism, naturalism, mysticism, &c., spring up and die out in turn. The artist and the writer applauded yesterday are treated on the morrow with profound contempt.\n\nWhen, however, we analyse all these changes in appearance so far reaching, what do we find? All those that are in opposition with the general beliefs and sentiments of the race are of transient duration, and the diverted stream soon resumes its course. The opinions which are not linked to any general belief or sentiment of the race, and which in consequence cannot possess stability, are at the mercy of every chance, or, if the expression be preferred, of every change in the surrounding circumstances. Formed by suggestion and contagion, they are always momentary; they crop up and disappear as rapidly on occasion as the sandhills formed by the wind on the sea-coast."
+    },
+    {
+      "title": "Three Causes of Rising Opinion Volatility: Weakened Beliefs, Crowd Power, and the Press",
+      "concept": null,
+      "category": "behavioral-bias",
+      "tags": [
+        "sentiment-volatility",
+        "media-influence",
+        "herd-behavior",
+        "information-overload",
+        "news-driven",
+        "neutral"
+      ],
+      "synopsis": "Opinion volatility is increasing for three reasons: the decay of stabilizing general beliefs, the unchecked growing power of crowds, and the newspaper press exposing crowds to constantly contradictory suggestions that cancel each other out before any view can spread widely.",
+      "signals": [
+        "erosion of a previously stabilizing consensus narrative",
+        "increasing influence/size of the crowd relative to counterbalancing authorities",
+        "high-frequency conflicting news/opinion flow preventing any single narrative from taking hold",
+        "narratives dying out quickly before reaching broad acceptance"
+      ],
+      "psychology": "As old stabilizing beliefs weaken and crowd power grows unchecked, a constant stream of contradictory press-driven suggestions destroys each opinion before it can become dominant, leaving only ephemeral, haphazard sentiment.",
+      "keywords": {
+        "chart": [
+          "choppy price action",
+          "no sustained trend",
+          "news-driven volatility spikes"
+        ],
+        "news_sentiment": [
+          "conflicting headlines",
+          "sentiment whipsaw",
+          "narrative fatigue",
+          "news overload",
+          "short-lived consensus"
+        ]
+      },
+      "content": "At the present day the changeable opinions of crowds are greater in number than they ever were, and for three different reasons.\n\nThe first is that as the old beliefs are losing their influence to a greater and greater extent, they are ceasing to shape the ephemeral opinions of the moment as they did in the past. The weakening of general beliefs clears the ground for a crop of haphazard opinions without a past or a future.\n\nThe second reason is that the power of crowds being on the increase, and this power being less and less counterbalanced, the extreme mobility of ideas, which we have seen to be a peculiarity of crowds, can manifest itself without let or hindrance.\n\nFinally, the third reason is the recent development of the newspaper press, by whose agency the most contrary opinions are being continually brought before the attention of crowds. The suggestions that might result from each individual opinion are soon destroyed by suggestions of an opposite character. The consequence is that no opinion succeeds in becoming widespread, and that the existence of all of them is ephemeral. An opinion nowadays dies out before it has found a sufficiently wide acceptance to become general."
+    },
+    {
+      "title": "Governments and Statesmen Follow Crowd Opinion Rather Than Direct It",
+      "concept": null,
+      "category": "psychology",
+      "tags": [
+        "crowd-power",
+        "institutions-follow-sentiment",
+        "herd-behavior",
+        "policy-reactive",
+        "neutral"
+      ],
+      "synopsis": "Authority once used to shape public opinion; now governments and statesmen fear and merely follow crowd sentiment, to the point that alliances (e.g., Franco-Russian) and leaders' public conduct are driven by popular movements rather than reasoned direction.",
+      "signals": [
+        "leaders/institutions publicly courting or reacting to popular sentiment instead of setting a course",
+        "major policy or alliance decisions attributed to a popular movement rather than a reasoned plan",
+        "authority figures submitting positions to public judgment (e.g., interviews) rather than asserting them",
+        "instability in official conduct tracking shifts in public mood"
+      ],
+      "psychology": "Institutions that once shaped belief now dread and chase crowd sentiment, because raw crowd power has grown while the traditional counterweights to it have weakened — a reversal of the normal leader-follower relationship.",
+      "keywords": {
+        "chart": [
+          "policy-driven price moves",
+          "reactive institutional flows"
+        ],
+        "news_sentiment": [
+          "policymakers reacting to public opinion",
+          "sentiment-driven policy shift",
+          "populist pressure on institutions",
+          "leaders following the crowd"
+        ]
+      },
+      "content": "A phenomenon quite new in the world's history, and most characteristic of the present age, has resulted from these different causes; I allude to the powerlessness of governments to direct opinion.\n\nIn the past, and in no very distant past, the action of governments and the influence of a few writers and a very small number of newspapers constituted the real reflectors of public opinion. To-day the writers have lost all influence, and the newspapers only reflect opinion. As for statesmen, far from directing opinion, their only endeavour is to follow it. They have a dread of opinion, which amounts at times to terror, and causes them to adopt an utterly unstable line of conduct.\n\nThe opinion of crowds tends, then, more and more to become the supreme guiding principle in politics. It goes so far to-day as to force on alliances, as has been seen recently in the case of the Franco-Russian alliance, which is solely the outcome of a popular movement. A curious symptom of the present time is to observe popes, kings, and emperors consent to be interviewed as a means of submitting their views on a given subject to the judgment of crowds. Formerly it might have been correct to say that politics were not a matter of sentiment. Can the same be said to-day, when politics are more and more swayed by the impulse of changeable crowds, who are uninfluenced by reason and can only be guided by sentiment?"
+    },
+    {
+      "title": "The Press Becomes a Passive Mirror of Crowd Sentiment, Losing Its Authority to Shape Opinion",
+      "concept": null,
+      "category": "psychology",
+      "tags": [
+        "media-reflects-sentiment",
+        "herd-behavior",
+        "loss-of-authority",
+        "crowd-following",
+        "neutral"
+      ],
+      "synopsis": "The press, once a shaper of opinion, now merely reflects and chases the crowd's incessant mood changes to retain readers, abandoning editorial doctrine and even literary criticism; tracking the effect of events on opinion has become the chief preoccupation of both press and governments.",
+      "signals": [
+        "media outlets abandoning strong editorial stances in favor of pure information/entertainment content",
+        "commentary/criticism losing power to make or break a work or narrative",
+        "publications closely tracking real-time reaction to events, speeches, or announcements",
+        "crowd praising and condemning the same subject in rapid succession"
+      ],
+      "psychology": "Competitive pressure forces the press to abandon leading opinion and instead continuously mirror the crowd's incessant mood swings, since asserting an unpopular doctrine risks losing an audience that is itself infinitely mobile and unpredictable.",
+      "keywords": {
+        "chart": [
+          "sentiment-tracking indicators",
+          "media-flow reaction to events"
+        ],
+        "news_sentiment": [
+          "media follows public mood",
+          "loss of editorial influence",
+          "reactive press coverage",
+          "rapid praise-to-criticism reversal",
+          "sentiment tracking by outlets"
+        ]
+      },
+      "content": "As to the press, which formerly directed opinion, it has had, like governments, to humble itself before the power of crowds. It wields, no doubt, a considerable influence, but only because it is exclusively the reflection of the opinions of crowds and of their incessant variations. Become a mere agency for the supply of information, the press has renounced all endeavour to enforce an idea or a doctrine. It follows all the changes of public thought, obliged to do so by the necessities of competition under pain of losing its readers. The old staid and influential organs of the past, such as the Constitutionnel, the Debats, or the Siecle, which were accepted as oracles by the preceding generation, have disappeared or have become typical modern papers, in which a maximum of news is sandwiched in between light articles, society gossip, and financial puffs. There can be no question to-day of a paper rich enough to allow its contributors to air their personal opinions, and such opinions would be of slight weight with readers who only ask to be kept informed or to be amused, and who suspect every affirmation of being prompted by motives of speculation. Even the critics have ceased to be able to assure the success of a book or a play. They are capable of doing harm, but not of doing a service. The papers are so conscious of the uselessness of everything in the shape of criticism or personal opinion, that they have reached the point of suppressing literary criticism, confining themselves to citing the title of a book, and appending a \"puff\" of two or three lines.\n\nThe close watching of the course of opinion has become to-day the principal preoccupation of the press and of governments. The effect produced by an event, a legislative proposal, a speech, is without intermission what they require to know, and the task is not easy, for nothing is more mobile and changeable than the thought of crowds, and nothing more frequent than to see them execrate to-day what they applauded yesterday."
+    },
+    {
+      "title": "Growing Indifference and the Danger of a Single Opinion Gaining Total Dominance",
+      "concept": null,
+      "category": "behavioral-bias",
+      "tags": [
+        "consensus-risk",
+        "contrarian",
+        "crowd-capriciousness",
+        "indifference",
+        "extreme-sentiment",
+        "neutral"
+      ],
+      "synopsis": "As general beliefs erode and no single view can dominate, crowds grow indifferent except on matters touching immediate interests; yet the author warns that if any one opinion ever did gain enough prestige to be universally enforced, it would become tyrannical — so the very instability and indifference of crowd opinion may be what postpones a civilization's decline.",
+      "signals": [
+        "declining genuine conviction on doctrinal/ideological questions outside a narrow committed base",
+        "growing public apathy toward issues not directly touching immediate self-interest",
+        "erosion of once-sacred reverence or hatred attached to historical figures/symbols",
+        "a single opinion or narrative approaching near-universal, unchallenged acceptance (flagged as a risk condition, not a stable end state)"
+      ],
+      "psychology": "Discussion and analysis wear away the prestige of opinions over time, breeding widespread indifference; paradoxically this instability guards against the far greater danger of one opinion achieving total, tyrannical dominance over a crowd that is otherwise capricious and only temporarily easy to govern.",
+      "keywords": {
+        "chart": [
+          "consensus extreme reversal",
+          "crowded trade unwind",
+          "sentiment exhaustion"
+        ],
+        "news_sentiment": [
+          "universal consensus warning sign",
+          "declining public conviction",
+          "apathy toward prior hot-button issue",
+          "one-sided narrative dominance risk"
+        ]
+      },
+      "content": "This total absence of any sort of direction of opinion, and at the same time the destruction of general beliefs, have had for final result an extreme divergency of convictions of every order, and a growing indifference on the part of crowds to everything that does not plainly touch their immediate interests. Questions of doctrine, such as socialism, only recruit champions boasting genuine convictions among the quite illiterate classes, among the workers in mines and factories, for instance. Members of the lower middle class, and working men possessing some degree of instruction, have either become utterly sceptical or extremely unstable in their opinions.\n\nThe evolution which has been effected in this direction in the last twenty-five years is striking. During the preceding period, comparatively near us though it is, opinions still had a certain general trend; they had their origin in the acceptance of some fundamental belief. By the mere fact that an individual was a monarchist he possessed inevitably certain clearly defined ideas in history as well as in science, while by the mere fact that he was a republican, his ideas were quite contrary. A monarchist was well aware that men are not descended from monkeys, and a republican was not less well aware that such is in truth their descent. It was the duty of the monarchist to speak with horror, and of the republican to speak with veneration, of the great Revolution. There were certain names, such as those of Robespierre and Marat, that had to be uttered with an air of religious devotion, and other names, such as those of Caesar, Augustus, or Napoleon, that ought never to be mentioned unaccompanied by a torrent of invective. Even in the French Sorbonne this ingenuous fashion of conceiving history was general.\n\nAt the present day, as the result of discussion and analysis, all opinions are losing their prestige; their distinctive features are rapidly worn away, and few survive capable of arousing our enthusiasm. The man of modern times is more and more a prey to indifference.\n\nThe general wearing away of opinions should not be too greatly deplored. That it is a symptom of decadence in the life of a people cannot be contested. It is certain that men of immense, of almost supernatural insight, that apostles, leaders of crowds--men, in a word, of genuine and strong convictions--exert a far greater force than men who deny, who criticise, or who are indifferent, but it must not be forgotten that, given the power possessed at present by crowds, were a single opinion to acquire sufficient prestige to enforce its general acceptance, it would soon be endowed with so tyrannical a strength that everything would have to bend before it, and the era of free discussion would be closed for a long time. Crowds are occasionally easy-going masters, as were Heliogabalus and Tiberius, but they are also violently capricious. A civilisation, when the moment has come for crowds to acquire a high hand over it, is at the mercy of too many chances to endure for long. Could anything postpone for a while the hour of its ruin, it would be precisely the extreme instability of the opinions of crowds and their growing indifference with respect to all general beliefs."
+    }
+  ]
+}

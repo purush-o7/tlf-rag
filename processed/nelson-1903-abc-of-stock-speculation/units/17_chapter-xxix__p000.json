@@ -1,0 +1,173 @@
+{
+  "book": "nelson-1903-abc-of-stock-speculation",
+  "chapter": "17_chapter-xxix",
+  "passage": 0,
+  "units": [
+    {
+      "title": "The Three-Party Mechanics of Short Selling",
+      "concept": "Short Selling",
+      "category": "general",
+      "tags": [
+        "bearish",
+        "short-selling",
+        "mechanics",
+        "borrowing",
+        "equities",
+        "margin"
+      ],
+      "synopsis": "Explains how operating for a fall requires three parties (short seller, buyer, and stock lender) unlike a simple long trade, using a worked A/B/C/D example to show how stock is borrowed, delivered, and later covered for a profit.",
+      "signals": [],
+      "psychology": "",
+      "keywords": {
+        "chart": [
+          "short interest",
+          "borrowed shares",
+          "margin account"
+        ],
+        "news_sentiment": [
+          "short selling explained",
+          "stock loan mechanics",
+          "borrow stock to sell short"
+        ]
+      },
+      "content": "A correspondent asks for an explanation in detail of the meaning of \"a large short interest,' \"a squeeze of shorts,' \"loaning rates for stocks,' etc.\n\nThis inquiry implies some lack of comprehension of the principles involved in short selling, and as it comes from a banker, it is possible that others may be interested in a statement of how it is practicable to operate for a fall. The present form of operating for a fall is a modern de-vice. It was preceded by a system of \"buyers and sellers options\" by means of which a buyer or seller acquired a right to deal at specified prices at dates more or less distant from the date of the contract. This, however, was a rather awkward method of trading and has ceased to exist in this market, except w^hen it is unusually diflficult to borrow stock.\n\nIn operating for a rise, only two parties are necessary for the contract. One buys and one sells. Delivery of the stock is made by the seller to the buyer; payment is re-ceived and the transaction is closed.\n\nAn operation for a fall, as carried on in the New York Stock Exchange, require three parties for its completion. Let us suppose that People's Gas is selling at par. A, although not the owner of any People's Gas, believes thai the price will go lower. He, accordingly, offers a hundred shares of the stock at par. B accepts this offer and acquires the stock. A thereupon goes to C, who owns People's Gas, and borrows 100 shares, which A then delivers to B. B pays A $10,000, the price of 100 shares, and the transaction, as far as A and B are concerned, is at an end. But A, in order to obtain the use of the stock owned by C, has to deliver to C $10,000 as security for the return of the bor-rowed stock. Time elapses when it may be supposed that People's Gas has fallen to 95. A then buys of D 100 shares at 95, and, receiving the stock from D, returns it to C, the previous lender, and receives back from' C the $10,000 deposited as security for the loan of the stock. A has, therefore, made $500 as the result of the operation for a fall begun with B,\n\nA number of questions may be anticipated. Can A with certainty borrow stock from C ? If C has the stock, and some one always has it, he is willing to lend it because there is little risk in so doing and because C gets the use of A's money, deposited as security, at lower rates of inter-est than C would have to pay for the use of the same amount of money if borrowed from a bank. Furthermore, if C borrowed $10,003 from his bank, he would be obliged to give as collateral securities valued at perhaps $12,000, whereas by loaning his stock to A he, in effect, procures a loan of $10,000 from A by the use of only $10,000 col-lateral.\n\nThe practice of borrowing and lending stocks is so uni-versal that it is as much a part of the business to borrow stocks as it is to borrow money at the banks. The customer of an office has no trouble or difficulty on this account. He merely gives the order to sell, margins his account, and the broker arranges the terms of borrowing with his fellow brokers."
+    },
+    {
+      "title": "Loaning Rates and Premiums on Borrowed Stock",
+      "concept": "Stock Loan Premium",
+      "category": "general",
+      "tags": [
+        "bearish",
+        "short-interest",
+        "loaning-rates",
+        "premium",
+        "cost-of-carry",
+        "equities"
+      ],
+      "synopsis": "Describes how heavy demand to borrow a stock drives loaning rates down (from normal interest, to 'flat', to a paid premium), and notes that shorting is generally cheaper than a long position since the short seller normally pays no interest.",
+      "signals": [
+        "rising short interest reduces the interest paid on deposited collateral",
+        "stock going 'flat' (no interest paid on collateral)",
+        "stock trading at a premium to borrow, sometimes up to 1/16% per day or more in extraordinary cases"
+      ],
+      "psychology": "",
+      "keywords": {
+        "chart": [
+          "short interest ratio",
+          "days to cover",
+          "stock loan fee"
+        ],
+        "news_sentiment": [
+          "hard to borrow stock",
+          "short squeeze fee",
+          "stock borrow rate",
+          "cost to short"
+        ]
+      },
+      "content": "If there is a general impression that a stock is going to fall many people may sell it short at the same time. In this case, the borrowing demand may exceed the current supply. When this occurs the loaning rates fall. That is to say, A gives C the $10,000 as before described; but, on account of the demand for the stock, C does not pay as much interest. Assuming the money rate to be 4 per cent., the rate on borrowed stock under normal conditions might be 3 1/2 per cent., but if the demand to borrow were quite large, the lender of the stock would have to pay only 2 per cent, or even less for the money received as security.\n\nIf the demand to borrow were still greater, the stock would loan at what is called \"flat,\" which means that no interest would be paid on the money deposited ; or, with a still greater demand, A would be compelled not only to give C the use of the $10,000 without interest, but would have to give C an arbitrary sum, called premium, in addition for the use of the borrowed stock. Premiums range all the way from 1-256 up to 1 per cent, or more a day — the latter, of course, only in very extraordinary cases. A premium of 1-16 of 1 per cent, per day is as high as premiums often go even in a bear market. This means that A not only gives his money without interest, but pays C $6.25 per day for the use of 100 shares of stock. This premium is, of course, charged by the broker to the customer who is short of the stock.\n\nGenerally speaking, it is cheaper to operate on tlie short than upon the long side of the market. The interest ac-count always runs against the operator for a rise, while the operator for a fall, selling a non-dividend stock, has no interest to pay, unless the short interest creates a premium. Some houses allow customers a part of the in-terest received on account of short sales. Traders usually operate more heavily upon the short than upon the long side, as it does not take as much capital, the money required in borrowing stocks being furnished by the buyer."
+    },
+    {
+      "title": "Squeeze of Shorts",
+      "concept": "Short Squeeze",
+      "category": "reversal",
+      "tags": [
+        "bullish",
+        "short-squeeze",
+        "reversal",
+        "capitulation",
+        "volatility",
+        "equities"
+      ],
+      "synopsis": "Defines a squeeze of shorts: bulls or stock owners call in loaned stock, forcing short sellers to buy in for delivery and driving a rapid, sometimes sharp, price advance not based on underlying value.",
+      "signals": [
+        "large stock loans called in on the same day by owners/bulls",
+        "borrowers unable to find replacement lenders, forced to buy stock for delivery",
+        "sudden, sharp price advance disconnected from value",
+        "typical squeezes advance 4-5 points, larger ones 10 points, rare extremes 30-40 points in a day"
+      ],
+      "psychology": "Bear-campaign owners of depreciating stock combine to call in loaned shares, deliberately trapping short sellers who must buy at any price to meet delivery obligations; the resulting forced buying feeds on itself as bulls join in pushing quotations higher.",
+      "keywords": {
+        "chart": [
+          "short squeeze",
+          "sharp price spike",
+          "sudden reversal rally",
+          "volume spike on rally"
+        ],
+        "news_sentiment": [
+          "short squeeze",
+          "shorts covering",
+          "stock loan recall",
+          "forced buy-in"
+        ]
+      },
+      "content": "All this suggests the meaning of the term \"squeeze of shorts.\" If a large number of people are borrowing stocks, those who lend the stocks know who the borrowers are, and in a general way, something of the amount which is being borrowed. The rules provide that the borrower can any day return fhe stock borrowed and receive back his money. The lender can any day return the money deposited and get back the stock loaned, in which case some other lendei* must be found.\n\nWhen a bear campaign is under way, the owners of stocks see their property depreciate in value. They then sometimes form combinations for the purpose of calling in a large part of the stock loaned in some one day. The consequence is that the borrowers, being notified to return stock, look about for other lenders, and, finding the supply insufficient, are obliged to buy stock in order to get it for delivery, and this buying, coming suddenly, is apt to make a rapid advance in prices, especially as the bulls who have called in the stock usually join in advancing quotations.\n\nThis would seem to be a very dangerous position for the bear, but in practice squeezes do not usually last very long or cause very great fluctuations. There have been cases where a squeeze of shorts has sent the price of a stock up 30 or 40 points in one day. There have been a considerable number of squeezes which have advanced prices as much as 10 points in a day. Ordinarily, however, the total advance in a squeeze is not more than 4 or 5 points because the owners of stock, who understand the reasons for decline as well as anybody, take advantage of the rise to sell and the bulls, therefore, supply their bear friends with stock enougl) to make the required deliveries. The possibilities of thia kind always make the short interest watched with more or less attention as containing the germs of advance not founded on value, but on the necessity of having stock to deliver."
+    },
+    {
+      "title": "Corners",
+      "concept": "Corner",
+      "category": "risk",
+      "tags": [
+        "bullish",
+        "corner",
+        "manipulation",
+        "rare",
+        "extreme-risk",
+        "equities"
+      ],
+      "synopsis": "Describes a corner as a rare, disastrous event where bears have sold more stock short than exists, letting bulls bid the price to any level; notes that responsible market leaders (e.g., Gould) have deliberately avoided engineering corners even when possible.",
+      "signals": [
+        "aggregate short sales exceeding total shares in existence",
+        "bears unable to obtain stock for delivery at any price",
+        "bulls able to bid price up without limit"
+      ],
+      "psychology": "Over-confident bears oversell a stock believing supply is ample; when it is not, bulls exploit the trapped shorts, though prudent market leaders recognize corners inflict heavy losses on cornerers too and often refuse to press the advantage.",
+      "keywords": {
+        "chart": [
+          "corner",
+          "extreme short squeeze",
+          "parabolic price spike",
+          "Northern Pacific 1901"
+        ],
+        "news_sentiment": [
+          "stock market corner",
+          "oversold short interest",
+          "bear trap extreme",
+          "Northern Pacific corner"
+        ]
+      },
+      "content": "A corner is a disastrous affair, very seldom occurring. It means that the bears in over confidence have sold more of a certain stock than there is in existence. It is, therefore, impossible for some of the bears to obtain stock for deliv-ery and the bulls therefore are able to bid the price up to any figure which they like. It is theoretically possible for a bear to be absolutely ruined in a close corner, but such a thing is almost impossible in these days of large capitaliza-tion. The last close corner in the market was in Northern Pacific. A corner usually inflicts great loss upon the people who make one as well as upon the bears who are caught, and knowledge of this fact has led the great market lead-ers time and again to refuse to permit corners when the oversold condition of the market would have justified it. Mr. Gould could undoubtedly have made a close corner in Missouri Pacific in 1884, but he absolutely refused to permit anything more than a well sustained squeeze of shorts."
+    },
+    {
+      "title": "Psychological Aversion to the Short Side",
+      "concept": null,
+      "category": "psychology",
+      "tags": [
+        "bearish",
+        "loss-aversion",
+        "bias",
+        "short-selling",
+        "sentiment",
+        "risk"
+      ],
+      "synopsis": "Argues that shorting a large, actively traded stock is no more dangerous than being long, yet the public and even professional traders have an instinctive aversion to selling short, despite bear periods historically lasting roughly half of every decade and more total money being lost on the long side.",
+      "signals": [
+        "prefer shorting only large-capitalization, actively traded, widely distributed stocks",
+        "fractional/odd-lot short sales can require borrowing a full round lot",
+        "bear periods have historically occupied about half of each decade"
+      ],
+      "psychology": "The public and even seasoned traders carry a natural, largely unexamined aversion to operating for a fall, treating short selling as inherently riskier than being long even though the author argues the risk is comparable and more money is historically lost staying long.",
+      "keywords": {
+        "chart": [
+          "bear market duration",
+          "long vs short positioning"
+        ],
+        "news_sentiment": [
+          "bias against short selling",
+          "investor aversion to shorting",
+          "bear market psychology"
+        ]
+      },
+      "content": "Broadly speaking, there is no more danger in being short of the market than in being long, although care should be taken to sell only stocks of large capital, which are known to have been distributed and in which trading is active. There is a little more difficulty in selling frac-tional lots short on account of the fact that it is some-times necessary for the broker to borrow 100 shares in or-der to deliver 20 or 30 shares. Ordinarily, however, this is arranged with the odd lot dealers without difficulty.\n\nThe public as a whole avoids the short side, partly through not understanding it and partly through what seems to be a natural feeling against operating for a fall. Even among professional traders, there are many who have an instinctive feeling against the short side of the market. This, however, should be overcome by anyone dealing in stocks, inasmuch as the bear period is usually longer than the bull period and, in recent years an oper-ator should have been a bear through at least half of every decade.\n\nIt has been said occasionally that bears never make fortunes. There are exceptions to this rule, and, so far as it is a rule, it is due to the fact that the general de-velopment of the country has had a tendency to bring out whole people who stayed long of securities even through a reorganization. This will probably be true to a certain extent in the future. Nevertheless a great deal more money has been lost on the long side of stocks than was ever lost on the short side. There is no sound reason against operating for a fall, when a bear period is under way."
+    }
+  ]
+}

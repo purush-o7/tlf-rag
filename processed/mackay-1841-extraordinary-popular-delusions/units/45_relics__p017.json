@@ -1,0 +1,178 @@
+{
+  "book": "mackay-1841-extraordinary-popular-delusions",
+  "chapter": "45_relics",
+  "passage": 17,
+  "units": [
+    {
+      "title": "Frenzied Destruction of Priceless Art During the Sack of Constantinople",
+      "concept": null,
+      "category": "behavioral-bias",
+      "tags": [
+        "greed",
+        "frenzy",
+        "irrational-valuation",
+        "mob-behavior",
+        "destruction",
+        "bearish",
+        "capitulation"
+      ],
+      "synopsis": "Victorious Crusader soldiers who spared human life for its worth nonetheless destroyed priceless bronze and marble artworks purely for their scrap value, showing how a crowd in a frenzy of greed will annihilate assets of great intrinsic worth for a fraction of their value.",
+      "signals": [
+        "a conquering or panicking crowd targets easily-monetized assets first",
+        "valuable assets are broken down for salvage/scrap value rather than preserved or sold intact",
+        "destruction outpaces any rational profit motive, becoming an end in itself"
+      ],
+      "psychology": "Collective ferocity and avarice override any recognition of an asset's true worth; the crowd, driven by short-term greed, destroys irreplaceable value to realize a small, immediate gain.",
+      "keywords": {
+        "chart": [
+          "capitulation selling",
+          "forced liquidation",
+          "value destruction"
+        ],
+        "news_sentiment": [
+          "panic selling",
+          "liquidation",
+          "mob mentality",
+          "fire sale"
+        ]
+      },
+      "content": "In many of the bloody wars which defile the page of history, we find that\nsoldiers, utterly reckless of the works of God, will destroy his\nmasterpiece, man, with unsparing brutality, but linger with respect round\nthe beautiful works of art. They will slaughter women and children, but\nspare a picture; will hew down the sick, the helpless, and the\nhoary-headed, but refrain from injuring a fine piece of sculpture. The\nLatins, on their entrance into Constantinople, respected neither the works\nof God nor man, but vented their brutal ferocity upon the one, and\nsatisfied their avarice upon the other. Many beautiful bronze statues,\nabove all price as works of art, were broken into pieces to be sold as old\nmetal. The finely-chiselled marble, which could be put to no such vile\nuses, was also destroyed with a recklessness, if possible, still more\natrocious.[18]\n\n[18] The following is a list of some of the works of art thus\ndestroyed, from Nicetas, a contemporary Greek author: 1st. A\ncolossal Juno, from the forum of Constantine, the head of\nwhich was so large that four horses could scarcely draw it\nfrom the place where it stood to the palace. 2d. The statue\nof Paris, presenting the apple to Venus. 3d. An immense\nbronze pyramid, crowned by a female figure, which turned with\nthe wind. 4th. The colossal statue of Bellerophon, in bronze,\nwhich was broken down and cast into the furnace. Under the\ninner nail of the horse's hind foot on the left side, was\nfound a seal wrapped in a woollen cloth. 5th. A figure of\nHercules, by Lysimachus, of such vast dimensions that the\nthumb was equal in circumference to the waist of a man. 6th.\nThe Ass and his Driver, cast by order of Augustus after the\nbattle of Actium, in commemoration of his having discovered\nthe position of Anthony through the means of an ass-driver.\n7th. The Wolf suckling the Twins of Rome. 8th. The gladiator\nin combat with a lion. 9th. The Hippopotamus. 10th. The\nSphinxes. 11th. An Eagle fighting with a Serpent. 12th. A\nbeautiful statue of Helen. 13th. A group, with a monster\nsomewhat resembling a bull, engaged in deadly conflict with a\nserpent; and many other works of art, too numerous to\nmention."
+    },
+    {
+      "title": "Fragility of Power Won Through Conquest — Baldwin's Short-Lived Dynasty",
+      "concept": null,
+      "category": "general",
+      "tags": [
+        "short-lived-gains",
+        "instability",
+        "succession",
+        "boom-bust",
+        "reversal"
+      ],
+      "synopsis": "The new Latin dynasty founded on the spoils of Constantinople collapsed within sixty years, illustrating how gains seized suddenly through conquest can prove just as fleeting as the regime they replaced.",
+      "signals": [
+        "power or gains acquired suddenly and by force rather than gradual consolidation",
+        "no durable structure built to sustain the initial gain",
+        "rapid reversal within a relatively short time frame after the peak"
+      ],
+      "psychology": "A quick, forceful seizure of power creates an illusion of durability, but without genuine consolidation the gains prove as transient as the collapse that preceded them.",
+      "keywords": {
+        "chart": [
+          "blow-off top followed by breakdown",
+          "failed breakout that reverses"
+        ],
+        "news_sentiment": [
+          "short-lived rally",
+          "regime change",
+          "unsustainable gains"
+        ]
+      },
+      "content": "The carnage being over, and the spoil distributed, six persons were chosen\nfrom among the Franks and six from among the Venetians, who were to meet\nand elect an emperor, previously binding themselves by oath to select the\nindividual best qualified among the candidates. The choice wavered between\nBaldwin count of Flanders and Boniface marquis of Montferrat, but fell\neventually upon the former. He was straightway robed in the imperial\npurple, and became the founder of a new dynasty. He did not live long to\nenjoy his power, or to consolidate it for his successors, who, in their\nturn, were soon swept away. In less than sixty years the rule of the\nFranks at Constantinople was brought to as sudden and disastrous a\ntermination as the reign of Murzuphlis: and this was the grand result of\nthe fifth Crusade."
+    },
+    {
+      "title": "The Children's Crusade — Mass Delusion Exploited by False Leaders",
+      "concept": "Crowd Mania",
+      "category": "psychology",
+      "tags": [
+        "mania",
+        "herd-behavior",
+        "blind-faith",
+        "exploitation",
+        "contagion",
+        "bullish-fervor",
+        "fraud"
+      ],
+      "synopsis": "Tens of thousands of children were whipped into religious fervor by two monks and marched toward Palestine, with many sold into slavery, showing how contagious conviction can override judgment, warnings, and even parental authority.",
+      "signals": [
+        "a charismatic promoter stokes emotional or ideological fervor in an untrained, credulous crowd",
+        "participants dismiss warnings, authority figures, or obvious risk to join the movement",
+        "the crowd's zeal is later revealed to have been exploited by its promoters for private gain",
+        "even outside observers mistake the mania's intensity for genuine, well-founded conviction"
+      ],
+      "psychology": "Contagious conviction and devotion suppress critical thinking; the deluded crowd become both believers and victims, while the leaders who whipped up the fervor profit or disappear, and even distant observers mistake mania for authentic resolve.",
+      "keywords": {
+        "chart": [
+          "parabolic move driven by retail fervor",
+          "pump and dump pattern"
+        ],
+        "news_sentiment": [
+          "retail mania",
+          "hype-driven rally",
+          "promoter-driven scheme",
+          "pump and dump",
+          "blind faith in a narrative"
+        ]
+      },
+      "content": "Pope Innocent III., although he had looked with no very unfavourable eye\nupon these proceedings, regretted that nothing had been done for the\nrelief of the Holy Land; still, upon every convenient occasion, he\nenforced the necessity of a new Crusade. Until the year 1213, his\nexhortations had no other effect than to keep the subject in the mind of\nEurope. Every spring and summer detachments of pilgrims continued to set\nout for Palestine to the aid of their brethren, but not in sufficient\nnumbers to be of much service. These periodical passages were called the\n_passagium Martii_, or the passage of March, and the _passagium Johannis_,\nor the passage of the festival of St. John. These did not consist entirely\nof soldiers, armed against the Saracen, but of pilgrims led by devotion,\nand in performance of their vows, bearing nothing with them but their\nstaff and their wallet. Early in the spring of 1213 a more extraordinary\nbody of Crusaders was raised in France and Germany. An immense number of\nboys and girls, amounting, according to some accounts, to thirty thousand,\nwere incited by the persuasion of two monks to undertake the journey to\nPalestine. They were no doubt composed of the idle and deserted children\nwho generally swarm in great cities, nurtured in vice and daring, and\nready for any thing. The object of the monks seems to have been the\natrocious one of inveigling them into slave-ships, on pretence of sending\nthem to Syria, and selling them for slaves on the coast of Africa.[19]\nGreat numbers of these poor victims were shipped at Marseilles; but the\nvessels, with the exception of two or three, were wrecked on the shores of\nItaly, and every soul perished. The remainder arrived safely in Africa,\nand were bought up as slaves, and sent off into the interior of the\ncountry. Another detachment arrived at Genoa; but the accomplices in this\nhorrid plot having taken no measures at that port, expecting them all at\nMarseilles, they were induced to return to their homes by the Genoese.\n\n[19] See Jacob de Voragine and Albericus.\n\nFuller, in his quaint history of the _Holy Warre_, says that this Crusade\nwas done by the instinct of the devil; and he adds a reason, which may\nprovoke mirth now, but which was put forth by the worthy historian in all\nsoberness and sincerity. He says, \"the devil, being cloyed with the\nmurdering of men, desired a cordial of children's blood to comfort his\nweak stomach;\" as epicures, when tired of mutton, resort to lamb for a\nchange.\n\nIt appears from other authors that the preaching of the vile monks had\nsuch an effect upon these deluded children that they ran about the\ncountry, exclaiming, \"O Lord Jesus, restore thy cross to us!\" and that\nneither bolts nor bars, the fear of fathers, nor the love of mothers, was\nsufficient to restrain them from journeying to Jerusalem.\n\nThe details of these strange proceedings are exceedingly meagre and\nconfused, and none of the contemporary writers who mention the subject\nhave thought it worth while to state the names of the monks who originated\nthe scheme, or the fate they met for their wickedness. Two merchants of\nMarseilles, who were to have shared in the profits, were, it is said,\nbrought to justice for some other crime, and suffered death; but we are\nnot informed whether they divulged any circumstances relating to this\nmatter.\n\nPope Innocent III. does not seem to have been aware that the causes of\nthis juvenile Crusade were such as have been stated, for, upon being\ninformed that numbers of them had taken the cross, and were marching to\nthe Holy Land, he exclaimed, \"These children are awake while we sleep!\" He\nimagined, apparently, that the mind of Europe was still bent on the\nrecovery of Palestine, and that the zeal of these children implied a sort\nof reproach upon his own lukewarmness."
+    },
+    {
+      "title": "King Andrew's Crusade — Fear Overriding a Position of Advantage",
+      "concept": "Fear-Driven Abandonment of Opportunity",
+      "category": "behavioral-bias",
+      "tags": [
+        "fear",
+        "indecision",
+        "abandonment",
+        "missed-opportunity",
+        "bearish-panic",
+        "exit"
+      ],
+      "synopsis": "Despite commanding an efficient army that had caught the Saracens off guard and stood poised to seize a key fortress, King Andrew of Hungary was overcome by sudden fear and retreated without acting, later abandoning the campaign entirely.",
+      "signals": [
+        "a favorable, surprise advantage is in hand with the opposition unprepared",
+        "the leader hesitates or retreats at the moment of decision despite no new adverse information",
+        "the position is abandoned entirely soon after, converting an advantage into a total loss of opportunity"
+      ],
+      "psychology": "A sudden loss of nerve at the point of maximum advantage causes an actor to abandon a winning position without any change in the underlying facts, converting an edge into a wasted opportunity.",
+      "keywords": {
+        "chart": [
+          "failure to follow through on a breakout",
+          "premature exit near target",
+          "stopped out despite favorable setup"
+        ],
+        "news_sentiment": [
+          "loss of conviction",
+          "panic exit",
+          "abandoned position"
+        ]
+      },
+      "content": "Very soon afterwards, he bestirred himself with more activity, and sent an\nencyclical letter to the clergy of Christendom, urging them to preach a new\nCrusade. As usual, a number of adventurous nobles, who had nothing else to\ndo, enrolled themselves with their retainers. At a Council of Lateran,\nwhich was held while these bands were collecting, Innocent announced that\nhe himself would take the Cross, and lead the armies of Christ to the\ndefence of his sepulchre. In all probability he would have done so, for he\nwas zealous enough; but death stepped in, and destroyed his project ere it\nwas ripe. His successor encouraged the Crusade, though he refused to\naccompany it; and the armament continued in France, England, and Germany.\nNo leaders of any importance joined it from the former countries. Andrew\nking of Hungary was the only monarch who had leisure or inclination to\nleave his dominions. The Dukes of Austria and Bavaria joined him with a\nconsiderable army of Germans, and marching to Spalatro, took ship for\nCyprus, and from thence to Acre.\n\nThe whole conduct of the king of Hungary was marked by pusillanimity and\nirresolution. He found himself in the Holy Land at the head of a very\nefficient army; the Saracens were taken by surprise, and were for some\nweeks unprepared to offer any resistance to his arms. He defeated the\nfirst body sent to oppose him, and marched towards Mount Tabor with the\nintention of seizing upon an important fortress which the Saracens had\nrecently constructed. He arrived without impediment at the mount, and\nmight have easily taken it; but a sudden fit of cowardice came over him,\nand he returned to Acre without striking a blow. He very soon afterwards\nabandoned the enterprise altogether, and returned to his own country."
+    },
+    {
+      "title": "Squandered Advantage and Fanatical Refusal of Favorable Terms at Damietta",
+      "concept": null,
+      "category": "behavioral-bias",
+      "tags": [
+        "complacency",
+        "overconfidence",
+        "fanaticism",
+        "refusal-to-deal",
+        "distrust",
+        "missed-exit",
+        "bearish"
+      ],
+      "synopsis": "After winning a key tower at Damietta, the Crusaders squandered their advantage in revelry, and later rejected a highly favorable peace offer — all of Palestine in exchange for leaving Egypt — purely on one fanatic's insistence that the enemy's word could never be trusted, a refusal that led to a far costlier outcome.",
+      "signals": [
+        "an early tactical win is followed by celebration or complacency instead of pressing the advantage",
+        "a favorable settlement or exit is offered on clearly good terms",
+        "a single dogmatic voice frames any deal with the counterparty as inherently deceptive, overriding cost-benefit analysis",
+        "the group rejects the good terms and suffers a far worse outcome as a result"
+      ],
+      "psychology": "Overconfidence after an early success breeds complacency, while entrenched distrust and fanatical conviction override rational evaluation of a favorable offer, leading decision-makers to reject a good deal and suffer an avoidable, protracted loss.",
+      "keywords": {
+        "chart": [
+          "failure to take profit after initial breakout",
+          "refusing a favorable exit or settlement level",
+          "prolonged drawdown after rejecting a good price"
+        ],
+        "news_sentiment": [
+          "rejected settlement",
+          "overconfidence after early win",
+          "refusal to negotiate",
+          "dogmatic conviction against the evidence"
+        ]
+      },
+      "content": "Tardy reinforcements arrived at intervals from Europe; and the Duke of\nAustria, now the chief leader of the expedition, had still sufficient\nforces at his command to trouble the Saracens very seriously. It was\nresolved by him, in council with the other chiefs, that the whole energy\nof the Crusade should be directed upon Egypt, the seat of the Saracen\npower in its relationship to Palestine, and from whence were drawn the\ncontinual levies that were brought against them by the sultan. Damietta,\nwhich commanded the river Nile, and was one of the most important cities\nof Egypt, was chosen as the first point of attack. The siege was forthwith\ncommenced, and carried on with considerable energy, until the Crusaders\ngained possession of a tower, which projected into the middle of the\nstream, and was looked upon as the very key of the city.\n\nWhile congratulating themselves upon this success, and wasting in revelry\nthe time which should have been employed in turning it to further\nadvantage, they received the news of the death of the wise Sultan\nSaphaddin. His two sons, Camhel and Cohreddin, divided his empire between\nthem. Syria and Palestine fell to the share of Cohreddin, while Egypt was\nconsigned to the other brother, who had for some time exercised the\nfunctions of lieutenant of that country. Being unpopular among the\nEgyptians, they revolted against him, giving the Crusaders a finer\nopportunity for making a conquest than they had ever enjoyed before. But,\nquarrelsome and licentious as they had been from time immemorial, they did\nnot see that the favourable moment had come; or seeing, could not profit\nby it. While they were revelling or fighting among themselves, under the\nwalls of Damietta, the revolt was suppressed, and Camhel firmly\nestablished on the throne of Egypt. In conjunction with his brother\nCohreddin, his next care was to drive the Christians from Damietta, and\nfor upwards of three months they bent all their efforts to throw in\nsupplies to the besieged, or draw on the besiegers to a general\nengagement. In neither were they successful; and the famine in Damietta\nbecame so dreadful that vermin of every description were thought luxuries,\nand sold for exorbitant prices. A dead dog became more valuable than a\nlive ox in time of prosperity. Unwholesome food brought on disease, and\nthe city could hold out no longer for absolute want of men to defend the\nwalls.\n\nCohreddin and Camhel were alike interested in the preservation of so\nimportant a position, and, convinced of the certain fate of the city, they\nopened a conference with the crusading chiefs, offering to yield the whole\nof Palestine to the Christians upon the sole condition of the evacuation\nof Egypt. With a blindness and wrong-headedness almost incredible, these\nadvantageous terms were refused, chiefly through the persuasion of\nCardinal Pelagius, an ignorant and obstinate fanatic, who urged upon the\nDuke of Austria and the French and English leaders, that infidels never\nkept their word; that their offers were deceptive, and merely intended to\nbetray. The conferences were brought to an abrupt termination by the\nCrusaders, and a last attack made upon the walls of Damietta. The besieged\nmade but slight resistance, for they had no hope, and the Christians\nentered the city, and found, out of seventy thousand people, but three\nthousand remaining: so fearful had been the ravages of the twin fiends,\nplague and famine."
+    }
+  ]
+}

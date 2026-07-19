@@ -1,0 +1,92 @@
+{
+  "book": "mackay-1841-extraordinary-popular-delusions",
+  "chapter": "45_relics",
+  "passage": 54,
+  "units": [
+    {
+      "title": "Sequential Crowd Manias for Songs and Slang",
+      "concept": "Crowd Fad Rotation",
+      "category": "behavioral-bias",
+      "tags": [
+        "herd-behavior",
+        "mania",
+        "fad-rotation",
+        "crowd-psychology",
+        "sentiment-cycle",
+        "narrative-shift",
+        "neutral"
+      ],
+      "synopsis": "Mackay traces how London's popular obsessions with particular songs, slang phrases, and gestures (\"Cherry ripe,\" \"Tommy and Jerry,\" nose-thumbing, \"The Sea, the Sea!,\" \"Jim Crow\") followed one another in unbroken succession, each saturating public attention completely for months before abruptly burning out and being replaced by the next craze.",
+      "signals": [
+        "a single theme or phrase becomes inescapable across all demographics and venues simultaneously",
+        "no rational connection between the object of the craze and its popularity (e.g. a nonsense chorus taken as evidence of national character)",
+        "the mania persists for a bounded period (roughly six months to a year) before wearing itself out",
+        "the shift to the next craze happens abruptly with no clear trigger, only exhaustion of the old one",
+        "imitative behavior spreads the fad beyond its origin (street-minstrels, children, blackened-face imitators)",
+        "outside observers construct elaborate but false explanatory theories from the craze alone"
+      ],
+      "psychology": "The crowd's craving for shared distraction and relief from care drives collective fixation on one theme at a time; conformity and imitation amplify it until satiation sets in, at which point attention rotates wholesale to a new object rather than fading gradually.",
+      "keywords": {
+        "chart": [
+          "sector rotation",
+          "meme stock rotation",
+          "narrative exhaustion",
+          "volume spike then fade",
+          "trending ticker rotation",
+          "theme momentum decay"
+        ],
+        "news_sentiment": [
+          "trending topic",
+          "viral narrative",
+          "meme stock mania",
+          "hype cycle",
+          "market fad",
+          "social media buzz",
+          "narrative shift",
+          "sentiment saturation"
+        ]
+      },
+      "content": "But it must not be supposed that there were no interregna between the dominion of one slang phrase and another. They did not arise in one long line of unbroken succession, but shared with song the possession of popular favour. Thus, when the people were in the mood for music, slang advanced its claims to no purpose; and when they were inclined for slang, the sweet voice of music wooed them in vain. About thirty years ago London resounded with one chorus, with the love of which every body seemed to be smitten. Girls and boys, young men and old, maidens and wives and widows, were all alike musical. There was an absolute mania for singing; and the worst of it was, that, like good Father Philip in the romance of _The Monastery_, they seemed utterly unable to change their tune. \"Cherry ripe!\" \"Cherry ripe!\" was the universal cry of all the idle in the town. Every unmelodious voice gave utterance to it; every crazy fiddle, every cracked flute, every wheezy pipe, every street-organ was heard in the same strain, until studious and quiet men stopped their ears in desperation, or fled miles away into the fields or woodlands to be at peace. This plague lasted for a twelvemonth, until the very name of cherries became an abomination in the land. At last the excitement wore itself away, and the tide of favour set in a new direction. Whether it was another song or a slang phrase is difficult to determine at this distance of time; but certain it is, that very shortly afterwards people went mad upon a dramatic subject, and nothing was to be heard of but \"_Tommy and Jerry_.\" Verbal wit had amused the multitude long enough, and they became more practical in their recreation. Every youth on the town was seized with the fierce desire of distinguishing himself by knocking down the \"_charlies_,\" being locked up all night in a watch-house, or kicking up a row among loose women and blackguard men in the low dens of St. Giles's. Imitative boys vied with their elders in similar exploits, until this unworthy passion (for such it was) had lasted, like other follies, its appointed time, and the town became merry after another fashion. It was next thought the height of vulgar wit to answer all questions by placing the point of the thumb upon the tip of the nose, and twirling the fingers in the air. If one man wished to insult or annoy another, he had only to make use of this cabalistic sign in his face, and his object was accomplished. At every street-corner where a group was assembled, the spectator who was curious enough to observe their movements would be sure to see the fingers of some of them at their noses, either as a mark of incredulity, surprise, refusal, or mockery, before he had watched two minutes. There is some remnant of this absurd custom to be seen to this day; but it is thought low even among the vulgar.\n\nAbout sixteen years ago, London became again most preposterously musical. The _vox populi_ wore itself hoarse by singing the praises of \"The Sea, the Sea!\" If a stranger (and a philosopher) had walked through London, and listened to the universal chorus, he might have constructed a very pretty theory upon the love of the English for the sea-service, and our acknowledged superiority over all other nations upon that element. \"No wonder,\" he might have said, \"that this people is invincible upon the ocean. The love of it mixes with their daily thoughts; they celebrate it even in the market-place; their street-minstrels excite charity by it; and high and low, young and old, male and female, chant _lo pæans_ in its praise. Love is not honoured in the national songs of this warlike race--Bacchus is no god to them; they are men of sterner mould, and think only of 'the Sea, the Sea!' and the means of conquering upon it.\"\n\nSuch would, doubtless, have been his impression if he had taken the evidence only of his ears. Alas, in those days for the refined ears that _were_ musical! great was their torture when discord, with its thousand diversities of tone, struck up this appalling anthem--there was no escape from it. The migratory minstrels of Savoy caught the strain, and pealed it down the long vistas of quiet streets, till their innermost and snuggest apartments re-echoed with the sound. Men were obliged to endure this crying evil for full six months, wearied to desperation, and made _sea_-sick on the dry land.\n\nSeveral other songs sprang up in due succession, afterwards, but none of them, with the exception of one, entitled \"All round my Hat,\" enjoyed any extraordinary share of favour, until an American actor introduced a vile song called \"Jim Crow.\" The singer sang his verses in appropriate costume, with grotesque gesticulations, and a sudden whirl of his body at the close of each verse. It took the taste of the town immediately, and for months the ears of orderly people were stunned by the senseless chorus--\n\n\"Turn about and wheel about,\nAnd do just so--\nTurn about and wheel about,\nAnd jump, Jim Crow!\"\n\nStreet-minstrels blackened their faces in order to give proper effect to the verses; and fatherless urchins, who had to choose between thieving and singing for their livelihood, took the latter course, as likely to be the more profitable, as long as the public taste remained in that direction. The uncouth dance, its accompaniment, might be seen in its full perfection on market nights in any great thoroughfare; and the words of the song might be heard, piercing above all the din and buzz of the ever-moving multitude. He, the calm observer, who during the hey-day popularity of this doggrel,\n\n\"Sate beside the public way,\nThick strewn with summer dust, and saw the stream\nOf people there was hurrying to and fro,\nNumerous as gnats upon the evening gleam,\"\n\nmight have exclaimed with Shelley, that\n\n\"The million, with fierce song and maniac dance,\nDid rage around.\"\n\nThe philosophic theorist we have already supposed soliloquising upon the English character, and forming his opinion of it from their exceeding love for a sea-song, might, if he had again dropped suddenly into London, have formed another very plausible theory to account for our unremitting efforts for the abolition of the slave-trade. \"Benevolent people!\" he might have said, \"how unbounded are your sympathies! Your unhappy brethren of Africa, differing from you only in the colour of their skins, are so dear to you, and you begrudge so little the twenty millions you have paid on their behalf, that you love to have a memento of them continually in your sight. Jim Crow is the representative of that injured race, and as such is the idol of your populace! See how they all sing his praises! how they imitate his peculiarities! how they repeat his name in their moments of leisure and relaxation! They even carve images of him to adorn their hearths, that his cause and his sufferings may never be forgotten! Oh, philanthropic England! oh, vanguard of civilisation!\"\n\nSuch are a few of the peculiarities of the London multitude, when no riot, no execution, no murder, no balloon, disturbs the even current of their thoughts. These are the whimsies of the mass--the harmless follies by which they unconsciously endeavour to lighten the load of care which presses upon their existence. The wise man, even though he smile at them, will not altogether withhold his sympathy, and will say, \"Let them enjoy their slang phrases and their choruses if they will; and if they cannot be happy, at least let them be merry.\" To the Englishman, as well as to the Frenchman of whom Beranger sings, there may be some comfort in so small a thing as a song, and we may own with him that\n\n\"Au peuple attristé\nCe qui rendra la gaîté,\nC'est la GAUDRIOLE!\nO gué!\nC'est la GAUDRIOLE!\""
+    },
+    {
+      "title": "Popular Admiration of Great Thieves and Robin Hood",
+      "concept": "Hero Worship of Successful Rule-Breakers",
+      "category": "psychology",
+      "tags": [
+        "hero-worship",
+        "cult-following",
+        "risk-taker",
+        "glorification",
+        "survivorship",
+        "folklore",
+        "neutral"
+      ],
+      "synopsis": "Mackay describes how ordinary people across countries admire and mythologize bold, successful thieves and outlaws, epitomized by Robin Hood, forgiving their crimes and celebrating their daring, skill, and generosity while turning them into enduring folk heroes.",
+      "signals": [
+        "public sympathy attaches to a daring, successful transgressor rather than to the rule of law or the victims of the transgression",
+        "the crowd valorizes courage, cunning, and generosity in a figure while ignoring or minimizing their wrongdoing",
+        "even facing punishment, the admired figure is celebrated for defiance and composure rather than pitied or condemned",
+        "small or ordinary virtues (charity, gallantry) become amplified into legendary status when attached to a famous risk-taker",
+        "the reputation persists and grows across generations, detached from the original facts"
+      ],
+      "psychology": "A mix of sympathy from the poor toward those who take from the rich, and a broader human fascination with daring and adventure, leads crowds to forgive the methods of a successful risk-taker and elevate them into a celebrated hero, judging outcome and charisma over ethics or legality.",
+      "keywords": {
+        "chart": [
+          "star trader cult following",
+          "guru stock picks",
+          "insider admiration despite scandal",
+          "celebrity trader hype"
+        ],
+        "news_sentiment": [
+          "celebrity trader",
+          "market guru cult following",
+          "forgiven scandal",
+          "Robin Hood effect",
+          "populist admiration",
+          "meme trader hero worship"
+        ]
+      },
+      "content": "[Illustration: SHERWOOD FOREST.]\n\nPOPULAR ADMIRATION OF GREAT THIEVES.\n\n_Jack._ Where shall we find such another set of practical philosophers, who, to a man, are above the fear of death!\n\n_Wat._ Sound men and true!\n\n_Robin._ Of tried courage and indefatigable industry!\n\n_Ned._ Who is there here that would not die for his friend?\n\n_Harry._ Who is there here that would betray him for his interest?\n\n_Mat._ Shew me a gang of courtiers that could say as much!\n\n_Dialogue of Thieves in the Beggar's Opera_.\n\nWhether it be that the multitude, feeling the pangs of poverty, sympathise with the daring and ingenious depredators who take away the rich man's superfluity, or whether it be the interest that mankind in general feel for the records of perilous adventure, it is certain that the populace of all countries look with admiration upon great and successful thieves. Perhaps both these causes combine to invest their career with charms in the popular eye. Almost every country in Europe has its traditional thief, whose exploits are recorded with all the graces of poetry, and whose trespasses\n\n\"Are cited up in rhymes,\nAnd sung by children in succeeding tunes.\"[45]\n\n[45] Shakspeare's _Rape of Lucretia_.\n\nThose travellers who have made national manners and characteristics their peculiar study, have often observed and remarked upon this feeling. The learned Abbé le Blanc, who resided for some time in England at the commencement of the eighteenth century, says, in his amusing letters on the English and French nations, that he continually met with Englishmen who were not less vain in boasting of the success of their highwaymen than of the bravery of their troops. Tales of their address, their cunning, or their generosity, were in the mouths of every body, and a noted thief was a kind of hero in high repute. He adds that the mob, in all countries, being easily moved, look in general with concern upon criminals going to the gallows; but an English mob looked upon such scenes with extraordinary interest: they delighted to see them go through their last trials with resolution, and applauded those who were insensible enough to die as they had lived, braving the justice both of God and men: such, he might have added, as the noted robber Macpherson, of whom the old ballad says:\n\n\"Sae rantingly, sae wantonly,\nSae dauntingly gaed he:\nHe played a spring, and danced it round\nBeneath the gallows tree.\"\n\nAmong these traditional thieves the most noted in England, or perhaps in any country, is Robin Hood, a name which popular affection has encircled with a peculiar halo. \"He robbed the rich to give to the poor;\" and his reward has been an immortality of fame, a tithe of which would be thought more than sufficient to recompense a benefactor of his species. Romance and poetry have been emulous to make him all their own; and the forest of Sherwood, in which he roamed with his merry men, armed with their long bows, and clad in Lincoln green, has become the resort of pilgrims, and a classic spot sacred to his memory. The few virtues he had, which would have ensured him no praise if he had been an honest man, have been blazoned forth by popular renown during seven successive centuries, and will never be forgotten while the English tongue endures. His charity to the poor, and his gallantry and respect for women, have made him the pre-eminent thief of all the world."
+    }
+  ]
+}

@@ -1,0 +1,118 @@
+{
+  "book": "nelson-1903-abc-of-stock-speculation",
+  "chapter": "19_chapter-xxxi",
+  "passage": 0,
+  "units": [
+    {
+      "title": "The Panic-Recovery Cycle: Five Historical Stock Panics (1873–1901)",
+      "concept": "Panic Selling Climax and V-Shaped Recovery",
+      "category": "reversal",
+      "tags": [
+        "bearish",
+        "capitulation",
+        "recovery",
+        "panic",
+        "reversal",
+        "weekly",
+        "historical",
+        "large-cap"
+      ],
+      "synopsis": "A tabulated comparison of five major stock panics (1873, 1884, 1893, 1895, 1901) shows that sharp, rapid declines in leading active stocks were consistently followed within about a week by substantial recoveries, often retracing a majority of the loss.",
+      "signals": [
+        "Sudden multi-point decline across a broad list of active stocks over a few days, culminating in a single sharp break",
+        "Average percentage decline can be measured across a basket of leading stocks to gauge panic severity",
+        "Recovery measured within a week of the low typically recovers a significant fraction (often half or more) of the panic decline",
+        "Low point of the panic is the reference low from which recovery is measured, not the pre-panic high"
+      ],
+      "psychology": "Crowd fear during a panic drives forced and emotional selling that pushes prices well below where normal buying and selling pressure would take them; as the panic passes, bargain hunting and short covering produce a swift partial-to-substantial rebound.",
+      "keywords": {
+        "chart": [
+          "panic decline",
+          "V-shaped recovery",
+          "selling climax",
+          "sharp reversal after decline",
+          "weekly recovery pattern"
+        ],
+        "news_sentiment": [
+          "stock market panic 1873 1884 1893 1895 1901",
+          "financial panic history",
+          "market crash and recovery",
+          "panic selling stocks"
+        ]
+      },
+      "content": "The Eecord op Five Panics.\n\nRecorded below are the movements of a few active stocks in the panics of 1873, 1884, 1893, 1895 and 1901. The figures include the high prices prevailing shortly before the panic, in some cases those the day previous, and in others several days prior thereto. The low prices are the low points in the panic. The recovery given is to prices established within a week or the low point in the panic, coming in some cases within a few days and others not until nearly a week afterwards.\n\nWe are accustomed to think of the panic of 1873 as a very serious event. It was sufficiently serious to compel the closing of the Stock Exchange, but the decline outside of Lake Shore and Western Union, seems singularly small in view of losses which have been seen since. The panic itself was the culmination of a feverish market which had lasted all the week, the final break coming on Saturday. The average decline in that panic for nine active stocks was 10.33 per cent.\n\n1873 Panic — N. Y. Central, Erie, Lake Shore, Wabash, Rock Island, St. Paul, Lackawanna, Western Union (High, Low, Decline, Recovery figures given).\n\nThe panic of 1884 reflected a larger average movement of prices, the losses of May 13-16 running from 8 to 15 points. The panic proper covered two days, while the recovery for ten stocks amounted to about five-eighths of the loss.\n\n1884 Panic — Lake Shore, Rock Island, St. Paul, Burlington, Louisville, Missouri Pacific, Union Pacific, Western Union (High, Low, Decline, Recovery figures given).\n\nThe panic of 1893 was not very severe in the extent of the losses. The average fall in 13 stocks was 7.34 per cent, and in only a few cases did the loss exceed ten points. In the leading stocks quoted the losses were from 7 to 9 points, while the recovery was in nearly every case larger than the panic decline.\n\n1893 Panic — Burlington, St. Paul, Rock Island, Louisville, Missouri Pacific, Sugar, Chicago Gas, Western Union (High, Low, Decline, Recovery figures given).\n\nThe Venezuela panic of 1895 was about equal in intensity to the panics of 1873 and 1884. The average of 15 stocks fell 9.72 per cent, and a considerable proportion of the losses exceeded 10 points. The recovery was normal, about two-thirds the amount of the decline.\n\n1895 Panic — Burlington, St. Paul, Rock Island, N. Y. Central, Louisville, Missouri Pacific, Jersey Central, Sugar, Chicago Gas, Western Union (High, Low, Decline, Recovery figures given)."
+    },
+    {
+      "title": "The 1901 Panic: Unprecedented Speed and Scale of Decline and Recovery",
+      "concept": "Climactic Panic Driven by Excessive Speculation",
+      "category": "psychology",
+      "tags": [
+        "bearish",
+        "bullish",
+        "capitulation",
+        "fear",
+        "extreme-volatility",
+        "speculation",
+        "weekly",
+        "reversal"
+      ],
+      "synopsis": "The 1901 panic produced declines and recoveries far larger and faster than any prior panic on record, with individual stocks swinging over 40-50 points within a single week, driven by a market of unusually heavy trading volume.",
+      "signals": [
+        "Decline magnitude dramatically exceeds historical panic norms (drops of 40+ points in single stocks within days)",
+        "Bulk of the total decline occurring between one day's close and the next day's low (a violent one-day capitulation)",
+        "Recovery nearly as large and as fast as the decline itself, occurring within the same week",
+        "Elevated market-wide daily volume (millions of shares) accompanying the panic"
+      ],
+      "psychology": "Heavy speculative participation and large-scale trading created a rush to sell that overwhelmed normal buyer/seller balance, producing fear and disorientation among onlookers ('left onlookers almost dazed'); the swiftness of the subsequent recovery was what prevented the panic from becoming a lasting financial catastrophe.",
+      "keywords": {
+        "chart": [
+          "1901 panic",
+          "sharp one-day capitulation",
+          "rapid V-recovery",
+          "extreme volatility spike"
+        ],
+        "news_sentiment": [
+          "1901 stock market panic",
+          "Northern Pacific corner panic",
+          "Union Pacific panic recovery",
+          "market crash speculation excess"
+        ]
+      },
+      "content": "The following shows the fluctuation in a few stocks in the panic of 1901: Atchison com, Burlington, St. Paul, Rock Island, Louisville, Manhattan, Missouri Pacific, N. Y. Central, Union Pacific, Amalgamated Copper, Tobacco, People's Gas, U. S. Steel com (High, Low, Decline, Recovery figures given).\n\nThe declines are amazing when compared with the losses in other panics. Drops exceeded 40 points each in Atchison, St. Paul, Rock Island, Manhattan, Missouri Pacific and Union Pacific. The figures showing the high point were in some cases a week or more before the low point, but the drop as between the close, May 8th, and the low point, May 9th, covered in most cases a large proportion of the total decline.\n\nThe recovery was equally noteworthy. Union Pacific fell 57 points and rose 47 1/2 points within one week. Missouri Pacific fell 44 3/4 points and recovered 36 1/2 points in the same time. Other changes were almost as pronounced, going to show that in the extent of the fluctuations the panic this month was not to be named in the same breath with any panic record in the past.\n\nIt came and went so swiftly as to leave onlookers almost dazed. The speed and the extent of the recovery was all that saved the panic from being a financial catastrophe.\n\nA long train of ills followed the smaller declines in panics past. The ills would have been a calamity had the low prices of May 9, 1901, continued for twenty-four hours."
+    },
+    {
+      "title": "Volume Amplifies the Extent of Price Movement",
+      "concept": "Volume-Price Relationship",
+      "category": "volume",
+      "tags": [
+        "volume",
+        "price-action",
+        "neutral",
+        "trading-activity",
+        "panic",
+        "general"
+      ],
+      "synopsis": "The unusually high trading volume of 1901 (two to three million shares daily) explains why the price swings during that panic far exceeded what normal selling pressure would produce, illustrating a direct relationship between volume of trading and magnitude of price movement.",
+      "signals": [
+        "Daily share volume well above normal (e.g., two to three million shares a day in a 'great market')",
+        "Prices moving further than normal proportional to how far volume exceeds normal levels",
+        "A violent disturbance of the normal balance between buyers and sellers accompanying heavy activity"
+      ],
+      "psychology": "When a very large volume of trading is present, any imbalance between buyers and sellers gets transmitted into price with amplified force — great activity in participation translates directly into great movement in price, beyond what the underlying investment merits would justify.",
+      "keywords": {
+        "chart": [
+          "volume spike",
+          "high volume price swing",
+          "volume confirms price move",
+          "abnormal trading volume"
+        ],
+        "news_sentiment": [
+          "trading volume market volatility",
+          "high volume panic selling",
+          "relationship between volume and price"
+        ]
+      },
+      "content": "The fluctuations of the May 9 panic show that while investment stock was not greatly disturbed and while commission houses proved to be strong enough to endure the strain without failure, the large trading which had been the feature of the market that year resulted in a rush to sell which carried prices far below what the decline would have been under normal selling pressure.\n\nIn other words, a great market represented by transactions of from two to three million shares a day, carries with it the possibility of movements in prices as much greater than normal as is the volume of trading greater than normal. There is a relation between the volume of business and the movement of prices. Great activity means great movements whenever the normal balance between buyers and sellers is violently disturbed."
+    }
+  ]
+}

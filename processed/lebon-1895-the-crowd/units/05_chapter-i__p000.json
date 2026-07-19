@@ -1,0 +1,146 @@
+{
+  "book": "lebon-1895-the-crowd",
+  "chapter": "05_chapter-i",
+  "passage": 0,
+  "units": [
+    {
+      "title": "Remote vs. Immediate Factors in Crowd Belief Formation",
+      "concept": "Remote vs Immediate Factors",
+      "category": "psychology",
+      "tags": [
+        "crowd-psychology",
+        "herd-behavior",
+        "catalyst",
+        "conditioning",
+        "neutral",
+        "multi-timeframe"
+      ],
+      "synopsis": "Crowd convictions arise from two layers: slow-acting remote factors that prepare the ground for a belief, and immediate factors that ignite it into sudden, visible action; apparent suddenness masks a long prior incubation.",
+      "signals": [
+        "A 'sudden' shift in crowd conviction that on inspection was preceded by long, quiet preparation",
+        "An identifiable trigger event (speech, headline, resistance to a reform) that detonates already-primed sentiment",
+        "Historical precedent where a triggering event only worked because underlying conditions were already ripe"
+      ],
+      "psychology": "Crowds appear to change their minds instantly, but the instant reversal is only the release of tension built up by unseen, long-duration preparatory forces; the immediate factor is the spark, not the fuel.",
+      "keywords": {
+        "chart": [
+          "breakout after long base",
+          "coiling price action before news",
+          "volatility contraction pattern",
+          "pre-catalyst consolidation"
+        ],
+        "news_sentiment": [
+          "sentiment shift trigger event",
+          "market reaction to catalyst vs underlying trend",
+          "pent-up demand before news",
+          "why did the market suddenly move"
+        ]
+      },
+      "content": "Having studied the mental constitution of crowds and become acquainted with their modes of feeling, thinking, and reasoning, we shall now proceed to examine how their opinions and beliefs arise and become established.\n\nThe factors which determine these opinions and beliefs are of two kinds: remote factors and immediate factors.\n\nThe remote factors are those which render crowds capable of adopting certain convictions and absolutely refractory to the acceptance of others. These factors prepare the ground in which are suddenly seen to germinate certain new ideas whose force and consequences are a cause of astonishment, though they are only spontaneous in appearance. The outburst and putting in practice of certain ideas among crowds present at times a startling suddenness. This is only a superficial effect, behind which must be sought a preliminary and preparatory action of long duration.\n\nThe immediate factors are those which, coming on the top of this long, preparatory working, in whose absence they would remain without effect, serve as the source of active persuasion on crowds; that is, they are the factors which cause the idea to take shape and set it loose with all its consequences. The resolutions by which collectivities are suddenly carried away arise out of these immediate factors; it is due to them that a riot breaks out or a strike is decided upon, and to them that enormous majorities invest one man with power to overthrow a government.\n\nThe successive action of these two kinds of factors is to be traced in all great historical events. The French Revolution--to cite but one of the most striking of such events--had among its remote factors the writings of the philosophers, the exactions of the nobility, and the progress of scientific thought. The mind of the masses, thus prepared, was then easily roused by such immediate factors as the speeches of orators, and the resistance of the court party to insignificant reforms.\n\nAmong the remote factors there are some of a general nature, which are found to underlie all the beliefs and opinions of crowds. They are race, traditions, time, institutions, and education.\n\nWe now proceed to study the influence of these different factors."
+    },
+    {
+      "title": "Race as Inherited Predisposition of Crowd Behaviour",
+      "concept": "Inherited Predisposition (Race)",
+      "category": "psychology",
+      "tags": [
+        "crowd-psychology",
+        "inherited-bias",
+        "cultural-conditioning",
+        "neutral",
+        "cross-market",
+        "long-term"
+      ],
+      "synopsis": "The deepest driver of a crowd's character is inherited disposition ('race'): a fixed genius passed down through generations that shapes beliefs and institutions and resists outside influence unless it aligns with that inherited character.",
+      "signals": [
+        "Different crowds (markets, nations, communities) reacting differently to the same external stimulus because of divergent underlying 'character'",
+        "An outside influence or foreign practice producing only temporary effect before the native disposition reasserts itself",
+        "Persistent behavioral differences across markets/participant bases that don't converge despite similar information"
+      ],
+      "psychology": "A crowd's inherited character (built up over its entire history) dominates momentary environmental suggestion; foreign influences only stick if they don't contradict this deep-seated disposition, otherwise their effect is fleeting.",
+      "keywords": {
+        "chart": [
+          "cross-market divergence same news",
+          "market-specific behavior pattern",
+          "structural difference in reaction to catalyst"
+        ],
+        "news_sentiment": [
+          "home bias",
+          "national market character",
+          "structural sentiment divergence across regions",
+          "inherited market behavior"
+        ]
+      },
+      "content": "1. RACE\n\nThis factor, race, must be placed in the first rank, for in itself it far surpasses in importance all the others. We have sufficiently studied it in another work; it is therefore needless to deal with it again. We showed, in a previous volume, what an historical race is, and how, its character once formed, it possesses, as the result of the laws of heredity such power that its beliefs, institutions, and arts--in a word, all the elements of its civilisation--are merely the outward expression of its genius. We showed that the power of the race is such that no element can pass from one people to another without undergoing the most profound transformations.\n\nEnvironment, circumstances, and events represent the social suggestions of the moment. They may have a considerable influence, but this influence is always momentary if it be contrary to the suggestions of the race; that is, to those which are inherited by a nation from the entire series of its ancestors.\n\nWe shall have occasion in several of the chapters of this work to touch again upon racial influence, and to show that this influence is so great that it dominates the characteristics peculiar to the genius of crowds. It follows from this fact that the crowds of different countries offer very considerable differences of beliefs and conduct and are not to be influenced in the same manner."
+    },
+    {
+      "title": "Traditions: The Crowd's Resistance to Changing Established Beliefs",
+      "concept": "Anchoring to Tradition / Status Quo Bias",
+      "category": "behavioral-bias",
+      "tags": [
+        "anchoring",
+        "status-quo-bias",
+        "crowd-psychology",
+        "consensus",
+        "reversal-resistance",
+        "neutral"
+      ],
+      "synopsis": "Traditions are the accumulated synthesis of past belief and exert immense force on crowds; crowds cling to traditional ideas with the greatest obstinacy, and even after violent, apparently total rejection, the old consensus tends to quietly re-establish itself.",
+      "signals": [
+        "A widely-held market narrative or 'old rule' that survives a sharp shock largely intact once the shock fades",
+        "Crowd resistance to abandoning a long-held thesis despite superficial 'changes' that turn out to be cosmetic (name/label changes, not substance)",
+        "Rapid reversion to a prior consensus view/positioning after an extreme dislocation, once the initial panic passes"
+      ],
+      "psychology": "Traditions are the invisible, deeply internalized masters of the crowd's mind — unlike visible authority (idols, tyrants) that can be broken instantly, ingrained belief only yields to slow erosion over long time, not to sudden revolt; apparent radical breaks with the past often revert once the disruptive pressure lifts.",
+      "keywords": {
+        "chart": [
+          "mean reversion to prior trend after shock",
+          "failed breakdown reclaim of old range",
+          "old resistance becomes support again",
+          "reversion to consensus positioning"
+        ],
+        "news_sentiment": [
+          "market reverts to old narrative",
+          "consensus view survives shock",
+          "sentiment snapback after panic",
+          "old regime reasserts itself"
+        ]
+      },
+      "content": "2. TRADITIONS\n\nTraditions represent the ideas, the needs, and the sentiments of the past. They are the synthesis of the race, and weigh upon us with immense force.\n\nThe biological sciences have been transformed since embryology has shown the immense influence of the past on the evolution of living beings; and the historical sciences will not undergo a less change when this conception has become more widespread. As yet it is not sufficiently general, and many statesmen are still no further advanced than the theorists of the last century, who believed that a society could break off with its past and be entirely recast on lines suggested solely by the light of reason.\n\nA people is an organism created by the past, and, like every other organism, it can only be modified by slow hereditary accumulations.\n\nIt is tradition that guides men, and more especially so when they are in a crowd. The changes they can effect in their traditions with any ease, merely bear, as I have often repeated, upon names and outward forms.\n\nThis circumstance is not to be regretted. Neither a national genius nor civilisation would be possible without traditions. In consequence man's two great concerns since he has existed have been to create a network of traditions which he afterwards endeavours to destroy when their beneficial effects have worn themselves out. Civilisation is impossible without traditions, and progress impossible without the destruction of those traditions. The difficulty, and it is an immense difficulty, is to find a proper equilibrium between stability and variability. Should a people allow its customs to become too firmly rooted, it can no longer change, and becomes, like China, incapable of improvement. Violent revolutions are in this case of no avail; for what happens is that either the broken fragments of the chain are pieced together again and the past resumes its empire without change, or the fragments remain apart and decadence soon succeeds anarchy.\n\nThe ideal for a people is in consequence to preserve the institutions of the past, merely changing them insensibly and little by little. This ideal is difficult to realise. The Romans in ancient and the English in modern times are almost alone in having realised it.\n\nIt is precisely crowds that cling the most tenaciously to traditional ideas and oppose their being changed with the most obstinacy. This is notably the case with the category of crowds constituting castes. I have already insisted upon the conservative spirit of crowds, and shown that the most violent rebellions merely end in a changing of words and terms. At the end of the last century, in the presence of destroyed churches, of priests expelled the country or guillotined, it might have been thought that the old religious ideas had lost all their strength, and yet a few years had barely lapsed before the abolished system of public worship had to be re-established in deference to universal demands.\n\n\"What is everywhere seen with respect to the keeping of Sunday and attendance at the churches proves that the majority of Frenchmen desire to return to their old usages and that it is no longer opportune to resist this natural tendency. . . . The great majority of men stand in need of religion, public worship, and priests. IT IS AN ERROR OF SOME MODERN PHILOSOPHERS, BY WHICH I MYSELF HAVE BEEN LED AWAY, to believe in the possibility of instruction being so general as to destroy religious prejudices, which for a great number of unfortunate persons are a source of consolation. . . . The mass of the people, then, must be allowed its priests, its altars, and its public worship.\"\n\nBlotted out for a moment, the old traditions had resumed their sway.\n\nNo example could better display the power of tradition on the mind of crowds. The most redoubtable idols do not dwell in temples, nor the most despotic tyrants in palaces; both the one and the other can be broken in an instant. But the invisible masters that reign in our innermost selves are safe from every effort at revolt, and only yield to the slow wearing away of centuries."
+    },
+    {
+      "title": "Time as the Slow Builder and Destroyer of Crowd Beliefs",
+      "concept": "Time as Belief Accumulator",
+      "category": "trend-framework",
+      "tags": [
+        "accumulation",
+        "gradual-build",
+        "neutral",
+        "long-term",
+        "trend-formation",
+        "distribution"
+      ],
+      "synopsis": "Time is the fundamental force that both creates and destroys crowd beliefs: convictions are not formed at hazard but accumulate gradually over a long prior period, and it is time alone that later prepares their decay.",
+      "signals": [
+        "A prevailing market belief/narrative that only became 'obviously true' after a long, slow accumulation of confirming evidence, not a single event",
+        "Ideas or trends that are 'realisable at one epoch and not another' — timing/context-dependent readiness of the crowd to accept a thesis",
+        "Long, quiet base-building or top-building phases preceding a visible, sudden trend move"
+      ],
+      "psychology": "Crowds do not adopt beliefs by chance; each belief has deep roots reaching far into the past, and time is what accumulates the 'detritus' of prior sentiment that a new belief springs from — beliefs are the daughters of the past and, in turn, shape the future, but are always time's slaves.",
+      "keywords": {
+        "chart": [
+          "long base before breakout",
+          "slow accumulation phase",
+          "multi-year trend formation",
+          "gradual distribution top"
+        ],
+        "news_sentiment": [
+          "narrative building over months",
+          "gradual sentiment shift",
+          "long-term thesis maturation",
+          "why now vs earlier timing of a trend"
+        ]
+      },
+      "content": "3. TIME\n\nIn social as in biological problems time is one of the most energetic factors. It is the sole real creator and the sole great destroyer. It is time that has made mountains with grains of sand and raised the obscure cell of geological eras to human dignity. The action of centuries is sufficient to transform any given phenomenon. It has been justly observed that an ant with enough time at its disposal could level Mount Blanc. A being possessed of the magical force of varying time at his will would have the power attributed by believers to God.\n\nIn this place, however, we have only to concern ourselves with the influence of time on the genesis of the opinions of crowds. Its action from this point of view is still immense. Dependent upon it are the great forces such as race, which cannot form themselves without it. It causes the birth, the growth, and the death of all beliefs. It is by the aid of time that they acquire their strength and also by its aid that they lose it.\n\nIt is time in particular that prepares the opinions and beliefs of crowds, or at least the soil on which they will germinate. This is why certain ideas are realisable at one epoch and not at another. It is time that accumulates that immense detritus of beliefs and thoughts on which the ideas of a given period spring up. They do not grow at hazard and by chance; the roots of each of them strike down into a long past. When they blossom it is time that has prepared their blooming; and to arrive at a notion of their genesis it is always back in the past that it is necessary to search. They are the daughters of the past and the mothers of the future, but throughout the slaves of time."
+    }
+  ]
+}

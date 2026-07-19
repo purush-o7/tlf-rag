@@ -1,0 +1,152 @@
+{
+  "book": "lebon-1895-the-crowd",
+  "chapter": "03_chapter-iii",
+  "passage": 0,
+  "units": [
+    {
+      "title": "Fundamental (Stream) Ideas vs. Transitory (Wave) Ideas",
+      "concept": "Signal vs Noise",
+      "category": "psychology",
+      "tags": [
+        "neutral",
+        "trend",
+        "noise",
+        "sentiment-shift",
+        "long-term",
+        "short-term",
+        "crowd-psychology"
+      ],
+      "synopsis": "Crowd belief systems are made of a small number of slow-moving fundamental ideas (the deep current) and many fast-changing transitory ideas (surface ripples) that are more visible but far less consequential.",
+      "signals": [
+        "distinguish a market's deep, slow-changing narrative/regime from daily headline-driven chatter",
+        "surface volatility or a burst of new 'hot takes' does not by itself signal a change in the underlying trend",
+        "watch for erosion of the few dominant fundamental narratives — their loss of solidity precedes structural regime change"
+      ],
+      "psychology": "Crowds fixate on visible, ever-changing surface stimuli while the truly powerful, trend-defining beliefs move almost imperceptibly beneath them.",
+      "keywords": {
+        "chart": [
+          "long-term trend",
+          "regime change",
+          "underlying trend vs noise",
+          "macro trend structure"
+        ],
+        "news_sentiment": [
+          "dominant market narrative",
+          "sentiment noise vs macro theme",
+          "structural belief shift"
+        ]
+      },
+      "content": "WHEN studying in a preceding work the part played by ideas in the evolution of nations, we showed that every civilisation is the outcome of a small number of fundamental ideas that are very rarely renewed. We showed how these ideas are implanted in the minds of crowds, with what difficulty the process is effected, and the power possessed by the ideas in question when once it has been accomplished. Finally we saw that great historical perturbations are the result, as a rule, of changes in these fundamental ideas.\n\nHaving treated this subject at sufficient length, I shall not return to it now, but shall confine myself to saying a few words on the subject of such ideas as are accessible to crowds, and of the forms under which they conceive them.\n\nThey may be divided into two classes. In one we shall place accidental and passing ideas created by the influences of the moment: infatuation for an individual or a doctrine, for instance. In the other will be classed the fundamental ideas, to which the environment, the laws of heredity and public opinion give a very great stability; such ideas are the religious beliefs of the past and the social and democratic ideas of to-day.\n\nThese fundamental ideas resemble the volume of the water of a stream slowly pursuing its course; the transitory ideas are like the small waves, for ever changing, which agitate its surface, and are more visible than the progress of the stream itself although without real importance.\n\nAt the present day the great fundamental ideas which were the mainstay of our fathers are tottering more and more. They have lost all solidity, and at the same time the institutions resting upon them are severely shaken. Every day there are formed a great many of those transitory minor ideas of which I have just been speaking; but very few of them to all appearance seem endowed with vitality and destined to acquire a preponderating influence."
+    },
+    {
+      "title": "Ideas Must Simplify Into Images — and Contradictory Ones Coexist Unnoticed",
+      "concept": null,
+      "category": "behavioral-bias",
+      "tags": [
+        "neutral",
+        "contradiction",
+        "oversimplification",
+        "herd",
+        "sentiment-flip",
+        "lack-of-critical-thinking"
+      ],
+      "synopsis": "To move a crowd, an idea must be reduced to a simple, absolute image; crowds can hold mutually contradictory beliefs at once because their lack of critical spirit prevents them from noticing the inconsistency.",
+      "signals": [
+        "market narratives that gain traction tend to be simple, absolute, and image-like (e.g. 'this stock only goes up'), not nuanced",
+        "watch for a market simultaneously pricing in contradictory stories (e.g. 'soft landing' and 'recession fears') without apparent cognitive dissonance",
+        "sudden, complete flips in crowd sentiment can occur because one stored idea simply replaces another, not because new logical evidence arrived"
+      ],
+      "psychology": "Crowds cannot hold logical, connected chains of reasoning; instead they store simplified, image-like ideas that can be swapped in and out like magic-lantern slides, so opposing beliefs can be 'simultaneously current' without the crowd perceiving any contradiction.",
+      "keywords": {
+        "chart": [
+          "sentiment reversal",
+          "narrative flip",
+          "conflicting price action",
+          "whipsaw"
+        ],
+        "news_sentiment": [
+          "contradictory headlines",
+          "narrative switch",
+          "bullish and bearish stories coexisting",
+          "crowd cognitive dissonance"
+        ]
+      },
+      "content": "Whatever be the ideas suggested to crowds they can only exercise effective influence on condition that they assume a very absolute, uncompromising, and simple shape. They present themselves then in the guise of images, and are only accessible to the masses under this form. These imagelike ideas are not connected by any logical bond of analogy or succession, and may take each other's place like the slides of a magic-lantern which the operator withdraws from the groove in which they were placed one above the other. This explains how it is that the most contradictory ideas may be seen to be simultaneously current in crowds. According to the chances of the moment, a crowd will come under the influence of one of the various ideas stored up in its understanding, and is capable, in consequence, of committing the most dissimilar acts. Its complete lack of the critical spirit does not allow of its perceiving these contradictions.\n\nThis phenomenon is not peculiar to crowds. It is to be observed in many isolated individuals, not only among primitive beings, but in the case of all those--the fervent sectaries of a religious faith, for instance--who by one side or another of their intelligence are akin to primitive beings. I have observed its presence to a curious extent in the case of educated Hindoos brought up at our European universities and having taken their degree. A number of Western ideas had been superposed on their unchangeable and fundamental hereditary or social ideas. According to the chances of the moment, the one or the other set of ideas showed themselves each with their special accompaniment of acts or utterances, the same individual presenting in this way the most flagrant contradictions. These contradictions are more apparent than real, for it is only hereditary ideas that have sufficient influence over the isolated individual to become motives of conduct. It is only when, as the result of the intermingling of different races, a man is placed between different hereditary tendencies that his acts from one moment to another may be really entirely contradictory. It would be useless to insist here on these phenomena, although their psychological importance is capital. I am of opinion that at least ten years of travel and observation would be necessary to arrive at a comprehension of them."
+    },
+    {
+      "title": "Ideas Become Sentiment: Slow to Implant, Slow to Eradicate, Then Irresistible",
+      "concept": "Belief Perseverance",
+      "category": "psychology",
+      "tags": [
+        "neutral",
+        "narrative-persistence",
+        "sticky-belief",
+        "lagging-crowd",
+        "confirmation-bias",
+        "long-term",
+        "capitulation"
+      ],
+      "synopsis": "An idea only moves crowds once it sinks below logic into the unconscious and becomes a sentiment; this takes a long time to build and just as long to unwind, so entrenched market beliefs resist facts and evidence and crowds lag experts by 'generations.'",
+      "signals": [
+        "a well-established market narrative or consensus view will not reverse quickly even when clear contradicting evidence appears",
+        "individuals shown clear disproving evidence tend to revert to their original view within days — expect the same at the crowd/market level",
+        "once a narrative has fully taken hold (become 'sentiment'), its resulting trend/move can be forceful and long-lasting, resistant to opposition",
+        "professional/'smart money' views may diverge for a long time from the crowd, which remains anchored to the old, discredited belief"
+      ],
+      "psychology": "Logical proof or plain evidence has little power over minds once an idea has become an unconscious sentiment; conviction, not demonstration, drives conduct — explaining why market consensus is sticky, resists correction, and produces prolonged, hard-to-reverse trends once truly entrenched.",
+      "keywords": {
+        "chart": [
+          "trend persistence",
+          "slow reversal",
+          "consensus breakdown",
+          "prolonged trend",
+          "narrative-driven rally or selloff"
+        ],
+        "news_sentiment": [
+          "entrenched consensus",
+          "market slow to price in new evidence",
+          "sticky narrative",
+          "smart money vs crowd lag",
+          "belief perseverance"
+        ]
+      },
+      "content": "Ideas being only accessible to crowds after having assumed a very simple shape must often undergo the most thoroughgoing transformations to become popular. It is especially when we are dealing with somewhat lofty philosophic or scientific ideas that we see how far-reaching are the modifications they require in order to lower them to the level of the intelligence of crowds. These modifications are dependent on the nature of the crowds, or of the race to which the crowds belong, but their tendency is always belittling and in the direction of simplification. This explains the fact that, from the social point of view, there is in reality scarcely any such thing as a hierarchy of ideas--that is to say, as ideas of greater or less elevation. However great or true an idea may have been to begin with, it is deprived of almost all that which constituted its elevation and its greatness by the mere fact that it has come within the intellectual range of crowds and exerts an influence upon them.\n\nMoreover, from the social point of view the hierarchical value of an idea, its intrinsic worth, is without importance. The necessary point to consider is the effects it produces. The Christian ideas of the Middle Ages, the democratic ideas of the last century, or the social ideas of to-day are assuredly not very elevated. Philosophically considered, they can only be regarded as somewhat sorry errors, and yet their power has been and will be immense, and they will count for a long time to come among the most essential factors that determine the conduct of States.\n\nEven when an idea has undergone the transformations which render it accessible to crowds, it only exerts influence when, by various processes which we shall examine elsewhere, it has entered the domain of the unconscious, when indeed it has become a sentiment, for which much time is required.\n\nFor it must not be supposed that merely because the justness of an idea has been proved it can be productive of effective action even on cultivated minds. This fact may be quickly appreciated by noting how slight is the influence of the clearest demonstration on the majority of men. Evidence, if it be very plain, may be accepted by an educated person, but the convert will be quickly brought back by his unconscious self to his original conceptions. See him again after the lapse of a few days and he will put forward afresh his old arguments in exactly the same terms. He is in reality under the influence of anterior ideas, that have become sentiments, and it is such ideas alone that influence the more recondite motives of our acts and utterances. It cannot be otherwise in the case of crowds.\n\nWhen by various processes an idea has ended by penetrating into the minds of crowds, it possesses an irresistible power, and brings about a series of effects, opposition to which is bootless. The philosophical ideas which resulted in the French Revolution took nearly a century to implant themselves in the mind of the crowd. Their irresistible force, when once they had taken root, is known. The striving of an entire nation towards the conquest of social equality, and the realisation of abstract rights and ideal liberties, caused the tottering of all thrones and profoundly disturbed the Western world. During twenty years the nations were engaged in internecine conflict, and Europe witnessed hecatombs that would have terrified Ghengis Khan and Tamerlane. The world had never seen on such a scale what may result from the promulgation of an idea.\n\nA long time is necessary for ideas to establish themselves in the minds of crowds, but just as long a time is needed for them to be eradicated. For this reason crowds, as far as ideas are concerned, are always several generations behind learned men and philosophers. All statesmen are well aware to-day of the admixture of error contained in the fundamental ideas I referred to a short while back, but as the influence of these ideas is still very powerful they are obliged to govern in accordance with principles in the truth of which they have ceased to believe."
+    },
+    {
+      "title": "Crowds Reason by False Analogy and Hasty Generalization, Not Logic",
+      "concept": "Hasty Generalization (False Analogy Reasoning)",
+      "category": "behavioral-bias",
+      "tags": [
+        "neutral",
+        "false-analogy",
+        "overgeneralization",
+        "herd-mentality",
+        "narrative-driven",
+        "logic-fallacy"
+      ],
+      "synopsis": "Crowds are not persuaded by chains of logical argument; their 'reasoning' merely links superficially similar things and generalizes wildly from a single case, and they are swayed only by vivid images and simple phrases, not sound demonstration.",
+      "signals": [
+        "watch for market crowds generalizing one company's bad earnings into a sell-off across an entire unrelated sector on a weak surface similarity",
+        "vivid, emotionally-charged headlines or soundbites move price more than detailed, logically rigorous analysis or long reports",
+        "single-anecdote reasoning ('one employer exploited me, so all employers must') shows up as overreaction to a single data point or single company's news"
+      ],
+      "psychology": "Crowd 'reasoning' associates dissimilar things through only apparent resemblance and jumps from one particular case to a sweeping generalization; a chain of real logic is incomprehensible to crowds, so persuasive images and short vivid phrases move them far more than volumes of careful argument.",
+      "keywords": {
+        "chart": [
+          "sector contagion",
+          "overreaction to single data point",
+          "sympathy selloff",
+          "knee-jerk move"
+        ],
+        "news_sentiment": [
+          "overgeneralized headline",
+          "single-anecdote narrative",
+          "sector-wide contagion from one company",
+          "emotionally persuasive soundbite",
+          "false analogy in market commentary"
+        ]
+      },
+      "content": "It cannot absolutely be said that crowds do not reason and are not to be influenced by reasoning.\n\nHowever, the arguments they employ and those which are capable of influencing them are, from a logical point of view, of such an inferior kind that it is only by way of analogy that they can be described as reasoning.\n\nThe inferior reasoning of crowds is based, just as is reasoning of a high order, on the association of ideas, but between the ideas associated by crowds there are only apparent bonds of analogy or succession. The mode of reasoning of crowds resembles that of the Esquimaux who, knowing from experience that ice, a transparent body, melts in the mouth, concludes that glass, also a transparent body, should also melt in the mouth; or that of the savage who imagines that by eating the heart of a courageous foe he acquires his bravery; or of the workman who, having been exploited by one employer of labour, immediately concludes that all employers exploit their men.\n\nThe characteristics of the reasoning of crowds are the association of dissimilar things possessing a merely apparent connection between each other, and the immediate generalisation of particular cases. It is arguments of this kind that are always presented to crowds by those who know how to manage them. They are the only arguments by which crowds are to be influenced. A chain of logical argumentation is totally incomprehensible to crowds, and for this reason it is permissible to say that they do not reason or that they reason falsely and are not to be influenced by reasoning. Astonishment is felt at times on reading certain speeches at their weakness, and yet they had an enormous influence on the crowds which listened to them, but it is forgotten that they were intended to persuade collectivities and not to be read by philosophers. An orator in intimate communication with a crowd can evoke images by which it will be seduced. If he is successful his object has been attained, and twenty volumes of harangues--always the outcome of reflection--are not worth the few phrases which appealed to the brains it was required to convince."
+    }
+  ]
+}

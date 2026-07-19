@@ -1,0 +1,141 @@
+{
+  "book": "hamilton-1922-stock-market-barometer",
+  "chapter": "12_chapter-xiii",
+  "passage": 1,
+  "units": [
+    {
+      "title": "Bear Operators' Unfair Reputation",
+      "concept": null,
+      "category": "behavioral-bias",
+      "tags": [
+        "bearish",
+        "short-selling",
+        "reputation",
+        "psychology",
+        "historical",
+        "sentiment"
+      ],
+      "synopsis": "Bear operators are widely blamed for far more market 'wrecking' than they actually did, because a bull campaign can be run quietly while a bear campaign is dramatic and puts its operator in the spotlight; historical bear operators like Cammack were often also fundamentally optimistic on the country's prosperity.",
+      "signals": [],
+      "psychology": "The public assigns disproportionate blame and visibility to short sellers because bear campaigns are inherently dramatic and conspicuous, while bull accumulation can be conducted quietly in the background; this creates a lasting negative bias against bears even when their actual market impact was limited or short-lived.",
+      "keywords": {
+        "chart": [],
+        "news_sentiment": [
+          "short seller blame",
+          "bear raid accusations",
+          "market manipulation narrative",
+          "public perception of shorts",
+          "wall street patriotism criticism"
+        ]
+      },
+      "content": "There is another reason why bear operators arc\ncredited with more short selling and market \"wreck-\ning\" than they ever performed or even conceived*\nSuch an operator can bull stocks and keep himself in\nthe background, while a campaign on the bear side\nis usually dramatic, with the principal figure very much\nin the spotlight. Addison Cammack's era was rather\nbefore my time, but people who knew him well say\nthat his bear campaigns were short, sometimes success-\nful and sometimes not, and that he would have been\nsoon ruined or driven into other environment if he\nhad not been an excellent judge of values, and much\nmore interested financially in the growth and prosper-\nity of the country than in efforts to check it. He made\nhis big money buying Northern Pacific, on reconstruc-\ntion, at $7 a share. He probably had more real\nbelief in the greatness of the United States than some\nof those critics who are so ready to impugn Wall\nStreet's patriotism. Keene was right, if premature, in\nhis abortive bull campaign in Southern Pacific."
+    },
+    {
+      "title": "Short Selling Commodities vs. Bullish Stock Positions",
+      "concept": null,
+      "category": "general",
+      "tags": [
+        "bearish",
+        "bullish",
+        "commodities",
+        "wheat",
+        "cotton",
+        "decoupling",
+        "sentiment"
+      ],
+      "synopsis": "There is nothing contradictory about holding a bull position in stocks while shorting a commodity like wheat or cotton, since commodity and stock market movements cannot be synchronized and often move independently or inversely; the 1919 wheat pool's collapse illustrated the danger of artificial price corners.",
+      "signals": [
+        "commodity prices moving opposite to or independent of the stock market",
+        "attempted 'corners' or pools artificially propping up a commodity price",
+        "stock market weakness or warnings preceding the failure of a commodity pool"
+      ],
+      "psychology": "The public and political groups (e.g. farmers) resent short sellers even when the shorting serves a public interest such as breaking an artificial price corner, because they conflate personal financial motive with harm to the community.",
+      "keywords": {
+        "chart": [
+          "wheat price chart 1919-1921",
+          "cotton price chart",
+          "commodity vs equity divergence"
+        ],
+        "news_sentiment": [
+          "wheat pool collapse",
+          "commodity corner",
+          "non-partisan league wheat",
+          "farm bloc politics",
+          "grain price manipulation"
+        ]
+      },
+      "content": "A bear has few friends , because obviously he can-\nnot make money unless other people lose it. It is\n•curiously illogical that this feeling against him extends\neven to the cases where he forsakes stocks for opera-\ntions on the short side in commodities like wheat or\ncotton. But there is nothing incompatible with a\nbull position in stocks and a bear position in wheat.\nThere is nothing antagonistic to the greater prosperity\nof the country in believing that such prosperity will\nbe enhanced if the humble consuming worker can get\nmore flour or bread at lower prices. It would be\nutterly impossible to synchronize the movements of\nwheat or cotton with those of stocks. These commodi-\nties often decline when securities are advancing. It is\nflot the general opinion, but it seems to me that a bear\nof wheat who breaks a corner in that commodity,\n«ven if his end is selfish, is performing something in\nthe nature of a public service.\n\nSuch an opinion as this, of course, will be unpopular\nwith the farmer and still more unpopular with the\nfarmer's political friends, to whom wheat at $5 a\nbushel looks like prosperity, with wealth beyond the\ndreams of avarice. It might well mean famine and\nwidespread destitution. The farmer and his friends\nhave become sensitive since their own wheat pool (not\ndifferent morally from any other attempted corner in\nthe staff of life), formed in 1919 to carry the price\nof wheat above $3 a bushel, collapsed under the futile\nleadership of the Non-Partisan League and the moral\nsupport of some of the members of what now con-\nstitutes the agricultural \"bloc\" in the United States\nSenate. That corner failed, and it is no unkindness\nto the farmer to say that it deserved to fail. The\nstock market of 1920 was warning him that such a\npool could not succeed, in ample time for him to have\nrealized all his wheat at prices well over $2 a bushel."
+    },
+    {
+      "title": "The Accumulation/Distribution Line and Secondary Movements as Self-Correction",
+      "concept": "Line of Accumulation/Distribution (Dow Theory)",
+      "category": "trend-framework",
+      "tags": [
+        "bullish",
+        "bearish",
+        "line",
+        "secondary-reaction",
+        "accumulation",
+        "distribution",
+        "breakout",
+        "trend-confirmation"
+      ],
+      "synopsis": "A sideways 'line' forming during a secondary reaction, followed by a break above (or below) that line, typically confirms only after the fact that the primary bull (or bear) trend has resumed at a new extreme; secondary movements exist to correct and self-adjust the barometer rather than to give clean advance predictions.",
+      "signals": [
+        "a horizontal 'line' (trading range) forms during or after a secondary reaction",
+        "price breaks above the line after a line of accumulation, confirming bull resumption at a new high beyond the prior secondary decline's origin",
+        "the line's confirmation typically occurs after, not before, the secondary break or rally has already happened"
+      ],
+      "psychology": "Secondary movements are driven by more transitory, short-term conditions than the major swing, and function like a self-adjusting mechanism (compared to a ship's compass-correcting circles) because the barometer must account for human nature, which is not as fixed or predictable as a physical instrument.",
+      "keywords": {
+        "chart": [
+          "trading range breakout",
+          "line of accumulation",
+          "line of distribution",
+          "secondary reaction low",
+          "new high after consolidation"
+        ],
+        "news_sentiment": [
+          "dow theory secondary swing",
+          "market consolidation breakout",
+          "bull market resumption confirmation"
+        ]
+      },
+      "content": "We are not wandering from our text. Weakness in\nthe cotton or grain markets may have much to do with\nsecondary reactions in the stock market, if only for\nthe financial commitments involved. Secondary move-\nments, indeed, are influenced by much more transitory\nconditions than any of those which govern the major\nswing. The question is pertinently asked, whether a secondary\nreaction gives a dependable line. There would be such a prediction, naturally,\nif, in the course of a major bull swing, the market rests\nin both averages, and then a price below the\nline would indicate that saturation point had been reached;\nand the converse would be true in a bear market.\nBut experience tells us that when the line occurs it is,\ngenerally, not before but after a secondary break or\nrally. This line, then, is most useful to the speculator\nwho has previously sold and wants to get into the\nmarket again, because a bull indication after a line of\naccumulation would point the way to a new figure\nhigher than that from which the secondary decline\ntook its origin. Such a new top would be conclusive\nevidence, on all our records, that the bull movement\nhad been resumed.\n\nBut these discussions are designed less for specu-\nlators than for those who wish to study the stock\nmarket barometer as a guide to the general business\nof the country. These students may well ask what is\nthe real purpose and usefulness of the secondary\nmovement. If we are allowed to mix our metaphor,\nit may be said that the secondary movement is not\nunlike a device sometimes used for adjusting com-\npasses. Many of you have seen a ship's launch de-\nscribing circles in the harbor, and wondered what it\nmeant. I am well aware that the metaphor is anything\nbut perfect, but it is clear that the secondary move-\nment serves the valuable purpose of correcting our\nbarometer. Our guide is, to that extent at least, self-\nadjusting. Remember that we are dealing with no\nsuch certain element as the mercury in the tube, whose\nproperties we know all about. The stock market\nbarometer is taking every conceivable thing into ac-\ncount, including that most fluid, inconstant and incal-\nculable element, human nature itself. We cannot,\ntherefore, expect the mechanical exactness of physical\nscience."
+    },
+    {
+      "title": "Skepticism Toward Overly Precise Forecasts and the Need for Dual Confirmation",
+      "concept": "Dow Theory Mutual Confirmation of the Averages",
+      "category": "indicator",
+      "tags": [
+        "neutral",
+        "confirmation",
+        "forecast-precision",
+        "dow-theory",
+        "criticism",
+        "reliability"
+      ],
+      "synopsis": "A market barometer that appears too exact should be treated with suspicion, much like uniformly identical police testimony; claims that a single active stock can predict turns with mathematical exactness are unconvincing, and while some hold that the averages must confirm each other, no forecasting method should be expected to achieve inhuman precision.",
+      "signals": [
+        "disagreement over the exact date of a turning point (e.g., low of a bear market) between different averages",
+        "claims of 'mathematical exactness' in predicting turns from a single stock's price action",
+        "critics citing secondary movements the barometer failed to forecast as proof of its invalidity"
+      ],
+      "psychology": "Both excessive confidence in precise, mechanical predictions and excessive, bad-faith criticism demanding impossible accuracy are forms of overreach; genuine market forecasting must tolerate uncertainty because it accounts for unpredictable human nature rather than fixed physical laws.",
+      "keywords": {
+        "chart": [
+          "divergence between industrial and rail averages",
+          "single-stock prediction claims",
+          "bear market low confirmation"
+        ],
+        "news_sentiment": [
+          "dow theory averages must confirm",
+          "market forecasting skepticism",
+          "overfitting market predictions",
+          "barometer reliability criticism"
+        ]
+      },
+      "content": "We might well be disposed to suspect our barom-\neter if it were too exact. Our attitude would be that\nof a city magistrate toward police evidence, when\nevery police witness tells exactly the same story in the\nsame words. Such evidence is altogether too good to\nbe true. I am repeatedly asked if I am quite sure\nabout the low or high point of a given turning date;\nwhether, for instance, the low of the bear market\nfrom which we are now emerging was really June,\n1921, or should not be considered in relation to the\nnew low point, scored by the industrials alone, in\nthe following August. It has been said that the\naverages must confirm each other, but if you like to\ntake it that way and it suits your habit of mind, by\nall means allow yourself that much latitude. I can-\nnot see that it makes any material difference. I have\nbeen shown figure charts where bear and bull move-\nments, from the course of a single constantly active\nstock like United States Steel common, were profes-\nsedly predicted with mathematical exactness. They\nhave not inspired me, and I do not believe that they\ncould stand the long years of test to which our barom-\neter has been subjected.\n\nThere are other critics, far less kindly and with no\nreal desire to help, who find no difficulty in picking\nholes in our theory because they do not wish to be\nconvinced. They are merely contentious. They can,\nof course, find plenty of movements, especially secon-\ndary ones, which they think the barometer failed to\nforecast. What of it? An instrument of any such\naccuracy as they demand would be a human impossi-\nbility, and indeed, I do not think that any of us, in\nthe present stage of man's moral development, could\nbe trusted with such a certainty. One way to bring\nabout a world smash would be for some thoroughly\nwell-intentioned altruist to take the management of the\nplanet out of the hands of its Creator."
+    }
+  ]
+}

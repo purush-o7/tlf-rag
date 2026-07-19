@@ -1,0 +1,192 @@
+{
+  "book": "mackay-1841-extraordinary-popular-delusions",
+  "chapter": "05_money-mania-the-mississippi-scheme",
+  "passage": 1,
+  "units": [
+    {
+      "title": "Posthumous Reversal of Public Sentiment Toward Louis XIV",
+      "concept": "Sentiment Reversal / Herd Reappraisal",
+      "category": "psychology",
+      "tags": [
+        "sentiment-reversal",
+        "crowd-psychology",
+        "hindsight-bias",
+        "fear",
+        "bearish",
+        "narrative-shift",
+        "distribution"
+      ],
+      "synopsis": "A crowd's excessive adulation for a still-living leader flips instantly into hatred and blame once he dies, showing how collective sentiment can reverse suddenly and completely once the object of fear or dependence is removed.",
+      "signals": [
+        "a formerly near-universal consensus (adulation) inverts abruptly after a single triggering event",
+        "selective memory: prior achievements are forgotten, only failures and grievances are recalled",
+        "public symbols of the old consensus (statues, effigies) are physically attacked once sentiment turns"
+      ],
+      "psychology": "Crowd adulation is often fear- or dependence-driven rather than genuine, so it is fragile; once the figure can no longer retaliate, suppressed resentment surfaces all at once and hindsight bias erases the prior consensus, replacing it with a uniformly negative narrative.",
+      "keywords": {
+        "chart": [
+          "sentiment reversal",
+          "blow-off top",
+          "narrative collapse"
+        ],
+        "news_sentiment": [
+          "public opinion reversal",
+          "reputation collapse",
+          "crowd turns against leader"
+        ]
+      },
+      "content": "Hardly was that monarch laid in his grave ere the popular hatred,\nsuppressed so long, burst forth against his memory. He who, during his\nlife, had been flattered with an excess of adulation, to which history\nscarcely offers a parallel, was now cursed as a tyrant, a bigot, and a\nplunderer. His statues were pelted and disfigured; his effigies torn down,\namid the execrations of the populace, and his name rendered synonymous\nwith selfishness and oppression. The glory of his arms was forgotten, and\nnothing was remembered but his reverses, his extravagance, and his\ncruelty."
+    },
+    {
+      "title": "France's Debt Crisis and the Choice of Stealth Debasement Over Honest Default",
+      "concept": "Currency Debasement as Short-Term Fix",
+      "category": "risk",
+      "tags": [
+        "debt-crisis",
+        "currency-debasement",
+        "short-termism",
+        "macro",
+        "risk-management",
+        "kicking-the-can",
+        "bearish"
+      ],
+      "synopsis": "Facing debt so large that revenue could barely cover interest, France's regent rejected the honest but painful option of declared bankruptcy in favor of a quiet currency recoinage that transferred wealth to the treasury while deferring the underlying insolvency.",
+      "signals": [
+        "debt-service obligations dwarf available revenue after expenses",
+        "authorities are offered a transparent, painful fix (declared default/restructuring) and reject it as too dangerous",
+        "a stealthier measure (debasement) is chosen instead, generating an immediate but disguised transfer of wealth",
+        "a small, visible concession (tax relief) is used to quiet public complaint while the larger structural problem persists unaddressed"
+      ],
+      "psychology": "Decision-makers under crisis pressure gravitate toward face-saving, low-friction measures that produce an immediate optical improvement, even when a more honest reckoning would be structurally sounder; the public is pacified by a minor visible relief and forgets the larger prospective danger.",
+      "keywords": {
+        "chart": [
+          "debt crisis",
+          "currency devaluation",
+          "recoinage"
+        ],
+        "news_sentiment": [
+          "sovereign debt crisis",
+          "currency debasement",
+          "default risk",
+          "fiscal reform"
+        ]
+      },
+      "content": "The finances of the country were in a state of the utmost disorder. A\nprofuse and corrupt monarch, whose profuseness and corruption were\nimitated by almost every functionary, from the highest to the lowest\ngrade, had brought France to the verge of ruin. The national debt amounted\nto 3000 millions of livres, the revenue to 145 millions, and the expenses\nof government to 142 millions per annum; leaving only three millions to\npay the interest upon 3000 millions. The first care of the regent was to\ndiscover a remedy for an evil of such magnitude, and a council was early\nsummoned to take the matter into consideration. The Duke de St. Simon was\nof opinion that nothing could save the country from revolution but a\nremedy at once bold and dangerous. He advised the regent to convoke the\nstates-general, and declare a national bankruptcy. The Duke de Noailles, a\nman of accommodating principles, an accomplished courtier, and totally\naverse from giving himself any trouble or annoyance that ingenuity could\nescape from, opposed the project of St. Simon with all his influence. He\nrepresented the expedient as alike dishonest and ruinous. The regent was\nof the same opinion, and this desperate remedy fell to the ground.\n\nThe measures ultimately adopted, though they promised fair, only\naggravated the evil. The first, and most dishonest measure was of no\nadvantage to the state. A recoinage was ordered, by which the currency was\ndepreciated one-fifth; those who took a thousand pieces of gold or silver\nto the mint received back an amount of coin of the same nominal value, but\nonly four-fifths of the weight of metal. By this contrivance the treasury\ngained seventy-two millions of livres, and all the commercial operations\nof the country were disordered. A trifling diminution of the taxes\nsilenced the clamours of the people, and for the slight present advantage\nthe great prospective evil was forgotten."
+    },
+    {
+      "title": "The Chamber of Justice: A Scapegoating Cycle Against Tax Farmers",
+      "concept": "Scapegoating / Mob-Justice Sentiment Cycle",
+      "category": "behavioral-bias",
+      "tags": [
+        "scapegoating",
+        "mob-psychology",
+        "fear",
+        "greed",
+        "informants",
+        "sentiment-cycle",
+        "capitulation"
+      ],
+      "synopsis": "A tribunal created to punish corrupt tax farmers initially delighted the public, but as informant-driven prosecutions spread to lesser offenders and the confiscated wealth was captured by insiders rather than the state, popular sympathy reversed and the campaign was quietly abandoned.",
+      "signals": [
+        "a crisis triggers a punitive body targeting a widely-hated group, met with extravagant public joy",
+        "informants are financially incentivized, causing prosecutions to escalate and widen",
+        "harsh initial penalties (execution, pillory, galleys) give way to mere fines as severity relaxes",
+        "proceeds meant to punish/benefit the public are instead captured by well-connected insiders",
+        "the campaign expands to humbler, less-guilty targets once the major offenders are dealt with",
+        "public sentiment swings from vengeful joy to sympathy for the accused",
+        "authorities discontinue the campaign and grant amnesty once backlash grows loud enough"
+      ],
+      "psychology": "Crowds crave visible retribution against perceived culprits after a crisis and initially cheer harsh punishment, but that fervor is unstable; once it becomes clear that the fruits of the crackdown are being captured by other insiders rather than benefiting the public, and as prosecution spreads to less-guilty targets, sentiment swings toward sympathy for the persecuted — a moral pendulum that ultimately forces authorities to retreat.",
+      "keywords": {
+        "chart": [
+          "mob justice",
+          "witch hunt",
+          "scapegoat rally",
+          "sentiment cycle"
+        ],
+        "news_sentiment": [
+          "regulatory crackdown",
+          "public backlash",
+          "corruption tribunal",
+          "sympathy shift",
+          "amnesty"
+        ]
+      },
+      "content": "A Chamber of Justice was next instituted to inquire into the malversations\nof the loan-contractors and the farmers of the revenues. Tax-collectors\nare never very popular in any country, but those of France at this period\ndeserved all the odium with which they were loaded. As soon as these\nfarmers-general, with all their hosts of subordinate agents, called\n_maltôtiers_,[4] were called to account for their misdeeds, the most\nextravagant joy took possession of the nation. The Chamber of Justice,\ninstituted chiefly for this purpose, was endowed with very extensive\npowers. It was composed of the presidents and councils of the parliament,\nthe judges of the Courts of Aid and of Requests, and the officers of the\nChamber of Account, under the general presidence of the minister of\nfinance. Informers were encouraged to give evidence against the offenders\nby the promise of one-fifth part of the fines and confiscations. A tenth\nof all concealed effects belonging to the guilty was promised to such as\nshould furnish the means of discovering them.\n\n[4] From _maltôte_, an oppressive tax.\n\nThe promulgation of the edict constituting this court caused a degree of\nconsternation among those principally concerned, which can only be\naccounted for on the supposition that their peculation had been enormous.\nBut they met with no sympathy. The proceedings against them justified\ntheir terror. The Bastille was soon unable to contain the prisoners that\nwere sent to it, and the gaols all over the country teemed with guilty or\nsuspected persons. An order was issued to all innkeepers and postmasters\nto refuse horses to such as endeavoured to seek safety in flight; and all\npersons were forbidden, under heavy fines, to harbour them or favour their\nevasion. Some were condemned to the pillory, others to the galleys, and\nthe least guilty to fine and imprisonment. One only, Samuel Bernard, a\nrich banker and farmer-general of a province remote from the capital, was\nsentenced to death. So great had been the illegal profits of this\nman,--looked upon as the tyrant and oppressor of his district,--that he\noffered six millions of livres, or 250,000l. sterling, to be allowed to\nescape.\n\nHis bribe was refused, and he suffered the penalty of death. Others,\nperhaps more guilty, were more fortunate. Confiscation, owing to the\nconcealment of their treasures by the delinquents, often produced less\nmoney than a fine. The severity of the government relaxed, and fines, under\nthe denomination of taxes, were indiscriminately levied upon all offenders;\nbut so corrupt was every department of the administration, that the country\nbenefited but little by the sums which thus flowed into the treasury.\nCourtiers and courtiers' wives and mistresses came in for the chief share\nof the spoils. One contractor had been taxed, in proportion to his wealth\nand guilt, at the sum of twelve millions of livres. The Count ----, a man\nof some weight in the government, called upon him, and offered to procure a\nremission of the fine if he would give him a hundred thousand crowns. \"Vous\nêtes trop tard, mon ami,\" replied the financier; \"I have already made a\nbargain with your wife for fifty thousand.\"[5]\n\n[5] This anecdote is related by M. de la Hode, in his _Life of\nPhilippe of Orleans_. It would have looked more authentic if\nhe had given the names of the dishonest contractor and the\nstill more dishonest minister. But M. de la Hode's book is\nliable to the same objection as most of the French memoirs of\nthat and of subsequent periods. It is sufficient with most of\nthem that an anecdote be _ben trovato_; the _vero_ is but\nmatter of secondary consideration.\n\nAbout a hundred and eighty millions of livres were levied in this manner,\nof which eighty were applied in payment of the debts contracted by the\ngovernment. The remainder found its way into the pockets of the courtiers.\nMadame de Maintenon, writing on this subject, says,--\"We hear every day of\nsome new grant of the regent. The people murmur very much at this mode of\nemploying the money taken from the peculators.\" The people, who, after the\nfirst burst of their resentment is over, generally express a sympathy for\nthe weak, were indignant that so much severity should be used to so little\npurpose. They did not see the justice of robbing one set of rogues to\nfatten another. In a few months all the more guilty had been brought to\npunishment, and the Chamber of Justice looked for victims in humbler walks\nof life. Charges of fraud and extortion were brought against tradesmen of\ngood character in consequence of the great inducements held out to common\ninformers. They were compelled to lay open their affairs before this\ntribunal in order to establish their innocence. The voice of complaint\nresounded from every side; and at the expiration of a year the government\nfound it advisable to discontinue further proceedings. The Chamber of\nJustice was suppressed, and a general amnesty granted to all against whom\nno charges had yet been preferred."
+    },
+    {
+      "title": "Law's Arrival and Pitch for a National Bank",
+      "concept": null,
+      "category": "general",
+      "tags": [
+        "monetary-theory",
+        "paper-money",
+        "credit-proposal",
+        "trust-building",
+        "macro",
+        "leadership-vacuum"
+      ],
+      "synopsis": "Into a leadership vacuum created by an indolent regent, the financier John Law secured an audience and proposed replacing France's inadequate metallic currency with a bank issuing notes backed by royal revenues and land, citing Britain and Holland as proof of concept.",
+      "signals": [
+        "an authority figure avoids hard decisions and delegates unexamined trust to subordinates",
+        "a confident outside operator with a prior reputation gains rapid access to power",
+        "a new-instrument pitch leans on credible foreign precedents to build legitimacy",
+        "the initial charter is deliberately limited in scope pending proof of safety, rather than granted in full"
+      ],
+      "psychology": "An unmotivated authority figure who dislikes the burden of hard decisions is especially receptive to a confident outsider who offers an easy, ready-made solution; credibility for the new proposal is manufactured by invoking already-respected precedents (Britain, Holland).",
+      "keywords": {
+        "chart": [
+          "new financial instrument launch",
+          "central bank proposal",
+          "paper currency"
+        ],
+        "news_sentiment": [
+          "monetary reform proposal",
+          "central bank charter",
+          "john law mississippi"
+        ]
+      },
+      "content": "In the midst of this financial confusion Law appeared upon the scene. No\nman felt more deeply than the regent the deplorable state of the country,\nbut no man could be more averse from putting his shoulders manfully to the\nwheel. He disliked business; he signed official documents without proper\nexamination, and trusted to others what he should have undertaken himself.\nThe cares inseparable from his high office were burdensome to him. He saw\nthat something was necessary to be done; but he lacked the energy to do\nit, and had not virtue enough to sacrifice his ease and his pleasures in\nthe attempt. No wonder that, with this character, he listened favourably\nto the mighty projects, so easy of execution, of the clever adventurer\nwhom he had formerly known, and whose talents he appreciated.\n\nWhen Law presented himself at court he was most cordially received. He\noffered two memorials to the regent, in which he set forth the evils that\nhad befallen France, owing to an insufficient currency, at different times\ndepreciated. He asserted that a metallic currency, unaided by a paper\nmoney, was wholly inadequate to the wants of a commercial country, and\nparticularly cited the examples of Great Britain and Holland to shew the\nadvantages of paper. He used many sound arguments on the subject of\ncredit, and proposed as a means of restoring that of France, then at so\nlow an ebb among the nations, that he should be allowed to set up a bank,\nwhich should have the management of the royal revenues, and issue notes\nboth on that and on landed security. He further proposed that this bank\nshould be administered in the king's name, but subject to the control of\ncommissioners to be named by the States-General."
+    },
+    {
+      "title": "Law's Bank Builds Credibility — Notes Rise to a Premium Over Specie",
+      "concept": "Trust-Building Phase Preceding a Speculative Mania",
+      "category": "trend-framework",
+      "tags": [
+        "accumulation",
+        "trust-building",
+        "bullish",
+        "premium",
+        "credibility",
+        "early-stage",
+        "bank-notes",
+        "mania-precursor"
+      ],
+      "synopsis": "By publicly committing to pay notes at sight in fixed value, Law made his bank's paper more reliable than depreciating coin or discounted government debt; confidence built steadily, notes rose to a premium, real economic activity improved, and the bank expanded rapidly nationwide — the quiet trust-building phase that later fed the mania.",
+      "signals": [
+        "a new instrument publicly commits to strict, unwavering redemption terms",
+        "the instrument's value holds steady while an incumbent (currency or existing debt) keeps depreciating",
+        "the instrument starts trading at a premium to the incumbent, then to a widening premium over time",
+        "real-economy indicators (tax compliance, commerce) improve in step with rising confidence",
+        "rapid geographic/branch expansion follows once early trust is established"
+      ],
+      "psychology": "Consistent, credible commitments (fixed redemption value backed by a public death-penalty pledge against over-issuance) build public trust incrementally rather than all at once; visible outperformance against a distrusted alternative (depreciating coin, heavily discounted government bonds) accelerates adoption, extends credit-worthiness, and quietly seeds the enthusiasm that a later speculative mania will feed on.",
+      "keywords": {
+        "chart": [
+          "premium to par",
+          "note issuance",
+          "credibility build",
+          "early bull trend",
+          "branch expansion"
+        ],
+        "news_sentiment": [
+          "new currency gains trust",
+          "bank note premium",
+          "credit expansion",
+          "confidence rally"
+        ]
+      },
+      "content": "While these memorials were under consideration, Law translated into French\nhis essay on money and trade, and used every means to extend through the\nnation his renown as a financier. He soon became talked of. The confidants\nof the regent spread abroad his praise, and every one expected great\nthings of Monsieur Lass.[6]\n\n[6] The French pronounced his name in this manner to avoid the\nungallic sound, _aw_. After the failure of his scheme, the\nwags said the nation was _lasse de lui_, and proposed that he\nshould in future be known by the name of Monsieur He_las_!\n\nOn the 5th of May, 1716, a royal edict was published, by which Law was\nauthorised, in conjunction with his brother, to establish a bank under the\nname of Law and Company, the notes of which should be received in payment\nof the taxes. The capital was fixed at six millions of livres, in twelve\nthousand shares of five hundred livres each, purchasable one fourth in\nspecie, and the remainder in _billets d'état_. It was not thought\nexpedient to grant him the whole of the privileges prayed for in his\nmemorials until experience should have shewn their safety and advantage.\n\nLaw was now on the high road to fortune. The study of thirty years was\nbrought to guide him in the management of his bank. He made all his notes\npayable at sight, and in the coin current at the time they were issued.\nThis last was a master-stroke of policy, and immediately rendered his\nnotes more valuable than the precious metals. The latter were constantly\nliable to depreciation by the unwise tampering of the government. A\nthousand livres of silver might be worth their nominal value one day, and\nbe reduced one-sixth the next, but a note of Law's bank retained its\noriginal value. He publicly declared at the same time, that a banker\ndeserved death if he made issues without having sufficient security to\nanswer all demands. The consequence was, that his notes advanced rapidly\nin public estimation, and were received at one per cent more than specie.\nIt was not long before the trade of the country felt the benefit.\nLanguishing commerce began to lift up her head; the taxes were paid with\ngreater regularity and less murmuring; and a degree of confidence was\nestablished that could not fail, if it continued, to become still more\nadvantageous. In the course of a year, Law's notes rose to fifteen per\ncent premium, while the _billets d'état_, or notes issued by the\ngovernment as security for the debts contracted by the extravagant Louis\nXIV., were at a discount of no less than seventy-eight and a half per\ncent. The comparison was too great in favour of Law not to attract the\nattention of the whole kingdom, and his credit extended itself day by day.\nBranches of his bank were almost simultaneously established at Lyons,\nRochelle, Tours, Amiens, and Orleans."
+    }
+  ]
+}

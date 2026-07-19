@@ -1,0 +1,154 @@
+{
+  "book": "mackay-1841-extraordinary-popular-delusions",
+  "chapter": "45_relics",
+  "passage": 41,
+  "units": [
+    {
+      "title": "Witch-Doctor Quackery and the Placebo Effect",
+      "concept": "Confirmation Bias / Placebo Effect",
+      "category": "behavioral-bias",
+      "tags": [
+        "fear",
+        "capitulation",
+        "authority-bias",
+        "scapegoating",
+        "placebo",
+        "confirmation-bias",
+        "quackery"
+      ],
+      "synopsis": "Sufferers who had failed to find relief through conventional means turned to 'cunning men' who blamed their ailments on a scapegoated neighbour's witchcraft, and the patient's faith in the prescribed charm produced a perceived cure despite the remedy being worthless.",
+      "signals": [
+        "conventional/expert remedies have already failed, creating desperation",
+        "a fringe authority figure offers a simple external cause (a scapegoat) for a complex problem",
+        "an elaborate but unverifiable ritual or 'proof' is presented to justify the diagnosis",
+        "a fee is charged for a vague charm or prescription",
+        "the sufferer reports improvement that tracks belief/compliance rather than any verifiable mechanism",
+        "the impostor's authority is later hedged or revised when outcomes don't fully match promises"
+      ],
+      "psychology": "Desperation after failed conventional solutions makes people receptive to any authority who offers a clear (if false) causal story; belief itself produces a perceived improvement (placebo), which reinforces trust in the fraud and lets it persist despite lacking real substance.",
+      "keywords": {
+        "chart": [
+          "false breakout confirmation",
+          "belief-driven rally",
+          "unverified catalyst spike"
+        ],
+        "news_sentiment": [
+          "unverified rumor rally",
+          "authority-figure endorsement",
+          "placebo-driven optimism",
+          "scapegoat blame narrative"
+        ]
+      },
+      "content": "In the north of England, the superstition lingers to an almost\ninconceivable extent. Lancashire abounds with witch-doctors, a set of\nquacks who pretend to cure diseases inflicted by the devil. The practices\nof these worthies may be judged of by the following case, reported in the\n_Hertford Reformer_ of the 23d of June 1838. The witch-doctor alluded to\nis better known by the name of the _cunning man_, and has a large practice\nin the counties of Lincoln and Nottingham. According to the writer in the\n_Reformer_, the dupe, whose name is not mentioned, had been for about two\nyears afflicted with a painful abscess, and had been prescribed for\nwithout relief by more than one medical gentleman. He was urged by some of\nhis friends, not only in his own village but in neighbouring ones, to\nconsult the witch-doctor, as they were convinced he was under some evil\ninfluence. He agreed, and sent his wife to the _cunning man_, who lived in\nNew St. Swithin's, in Lincoln. She was informed by this ignorant impostor\nthat her husband's disorder was an infliction of the devil, occasioned by\nhis next-door neighbours, who had made use of certain charms for that\npurpose. From the description he gave of the process, it appears to be the\nsame as that employed by Dr. Fian and Gellie Duncan to work woe upon King\nJames. He stated that the neighbours, instigated by a witch, whom he\npointed out, took some wax and moulded it before the fire into the form of\nher husband, as near as they could represent him; they then pierced the\nimage with pins on all sides, repeated the Lord's Prayer backwards, and\noffered prayers to the devil that he would fix his stings into the person\nwhom that figure represented, in like manner as they pierced _it_ with\npins. To counteract the effects of this diabolical process, the\nwitch-doctor prescribed a certain medicine, and a charm to be worn next\nthe body, on that part where the disease principally lay. The patient was\nto repeat the 109th and 119th Psalms every day, or the cure would not be\neffectual. The fee which he claimed for this advice was a guinea.\n\nSo efficacious is faith in the cure of any malady, that the patient\nactually felt much better after a three weeks' course of this\nprescription. The notable charm which the quack had given was afterwards\nopened, and found to be a piece of parchment covered with some cabalistic\ncharacters and signs of the planets.\n\nThe next-door neighbours were in great alarm that the witch-doctor would,\non the solicitation of the recovering patient, employ some means to punish\nthem for their pretended witchcraft. To escape the infliction, they feed\nanother cunning man, in Nottinghamshire, who told them of a similar charm,\nwhich would preserve them from all the malice of their enemies. The writer\nconcludes by saying, that \"the doctor, not long after he had been thus\nconsulted, wrote to say, that he had discovered that his patient was not\nafflicted by Satan, as he had imagined, but by God, and would continue\nmore or less in the same state till his life's end.\"\n\nAn impostor carried on a similar trade in the neighbourhood of Tunbridge\nWells about the year 1830. He had been in practice for several years, and\ncharged enormous fees for his advice. This fellow pretended to be the\nseventh son of a seventh son, and to be endowed in consequence with\nmiraculous powers for the cure of all diseases, but especially of those\nresulting from witchcraft. It was not only the poor who employed him, but\nladies who rode in their carriages. He was often sent for from a distance\nof sixty or seventy miles by these people, who paid all his expenses to\nand fro, besides rewarding him handsomely. He was about eighty years of\nage, and his extremely venerable appearance aided his imposition in no\nslight degree. His name was Okey or Oakley."
+    },
+    {
+      "title": "French Witch Panic Escalating to Mob Violence",
+      "concept": "Herd Behavior / Mob Escalation",
+      "category": "psychology",
+      "tags": [
+        "mania",
+        "mob-psychology",
+        "escalation",
+        "capitulation",
+        "panic",
+        "groupthink",
+        "violence"
+      ],
+      "synopsis": "A shared belief that illness was caused by witchcraft led a small group to confront an accused 'witch,' and their collective fear and momentum escalated a coercive interrogation into an unpremeditated murder.",
+      "signals": [
+        "a widely-shared but false causal belief (witchcraft) is used to explain an otherwise unexplained event (illness)",
+        "a self-styled expert (the 'white-witch') validates and directs the group's suspicion toward a specific target",
+        "the group acts collectively, each member's presence reinforcing the others' commitment to the plan",
+        "coercive tactics escalate step by step once initial actions fail to produce the desired confirmation",
+        "fear of exposure/reprisal drives further irreversible action once the situation has already gone wrong"
+      ],
+      "psychology": "A false shared narrative, once validated by a self-appointed authority within the group, licenses escalating collective action; each step is rationalized by the group's momentum and the previous step already taken, and fear of consequences drives the group past the point of no return.",
+      "keywords": {
+        "chart": [
+          "cascading sell-off",
+          "panic escalation",
+          "capitulation spike"
+        ],
+        "news_sentiment": [
+          "mob mentality selloff",
+          "collective panic narrative",
+          "scapegoat-driven selling",
+          "escalating fear cycle"
+        ]
+      },
+      "content": "In France, the superstition at this day is even more prevalent than it is\nin England. Garinet, in his history of Magic and Sorcery in that country,\ncites upwards of twenty instances which occurred between the years 1805\nand 1818. In the latter year no less than three tribunals were occupied\nwith trials originating in this humiliating belief: we shall cite only one\nof them. Julian Desbourdes, aged fifty-three, a mason, and inhabitant of\nthe village of Thilouze, near Bourdeaux, was taken suddenly ill, in the\nmonth of January 1818. As he did not know how to account for his malady,\nhe suspected at last that he was bewitched. He communicated this suspicion\nto his son-in-law Bridier, and they both went to consult a sort of idiot,\nnamed Baudouin, who passed for a conjuror or _white-witch_. This man told\nthem that Desbourdes was certainly bewitched, and offered to accompany\nthem to the house of an old man named Renard, who, he said, was\nundoubtedly the criminal. On the night of the 23d of January all three\nproceeded stealthily to the dwelling of Renard, and accused him of\nafflicting persons with diseases by the aid of the devil. Desbourdes fell\non his knees and earnestly entreated to be restored to his former health,\npromising that he would take no measures against him for the evil he had\ndone. The old man denied in the strongest terms that he was a wizard; and\nwhen Desbourdes still pressed him to remove the spell from him, he said he\nknew nothing about the spell, and refused to remove it. The idiot\nBaudouin, the _white-witch_, now interfered, and told his companions that\nno relief for the malady could ever be procured until the old man\nconfessed his guilt. To force him to confession they lighted some sticks\nof sulphur which they had brought with them for the purpose, and placed\nthem under the old man's nose. In a few moments he fell down suffocated\nand apparently lifeless. They were all greatly alarmed; and thinking that\nthey had killed the man, they carried him out and threw him into a\nneighbouring pond, hoping to make it appear that he had fallen in\naccidentally. The pond, however, was not very deep, and the coolness of\nthe water reviving the old man, he opened his eyes and sat up. Desbourdes\nand Bridier, who were still waiting on the bank, were now more alarmed\nthan before, lest he should recover and inform against them. They\ntherefore waded into the pond, seized their victim by the hair of the\nhead, beat him severely, and then held him under water till he was\ndrowned.\n\nThey were all three apprehended on the charge of murder a few days\nafterwards. Desbourdes and Bridier were found guilty of aggravated\nmanslaughter only, and sentenced to be burnt on the back, and to work in\nthe galleys for life. The _white-witch_ Baudouin was acquitted on the\nground of insanity."
+    },
+    {
+      "title": "Superstition as a Recurring, Never-Eradicated Delusion",
+      "concept": "Recurring Mania Cycle",
+      "category": "general",
+      "tags": [
+        "mania",
+        "cycle",
+        "recurring",
+        "delusion",
+        "dormant-risk",
+        "crowd-psychology",
+        "neutral"
+      ],
+      "synopsis": "Mackay observes that entrenched collective delusions are never fully eliminated, only reduced in intensity, and that the same dormant conditions could cause them to flare up again given the right trigger (a charismatic authority figure) even after the mania has largely subsided.",
+      "signals": [
+        "a once-widespread delusion has visibly declined in intensity across a population",
+        "isolated pockets or 'roots' of the old belief persist beneath an apparently rational surface",
+        "commentators note the delusion is dormant rather than eradicated",
+        "the possibility is raised that a new influential figure could revive the mania at scale"
+      ],
+      "psychology": "Deeply rooted collective beliefs are not eliminated by reason or time, only suppressed; the underlying structure of the delusion remains latent and can be reactivated by a sufficiently powerful authority figure, meaning apparent calm should not be mistaken for permanent cure.",
+      "keywords": {
+        "chart": [
+          "dormant volatility regime",
+          "latent bubble conditions",
+          "quiet-period risk buildup"
+        ],
+        "news_sentiment": [
+          "complacency after crisis",
+          "dormant speculative mania",
+          "latent risk resurgence",
+          "historical bubble recurrence"
+        ]
+      },
+      "content": "M. Garinet further informs us that France, at the time he wrote (1818),\nwas overrun by a race of fellows who made a trade of casting out devils\nand finding out witches. He adds also, that many of the priests in the\nrural districts encouraged the superstition of their parishioners by\nresorting frequently to exorcisms whenever any foolish persons took it\ninto their heads that a spell had been thrown over them. He recommended,\nas a remedy for the evil, that all these exorcists, whether lay or\nclerical, should be sent to the galleys, and felt assured that the number\nof witches would then very sensibly diminish.\n\nMany other instances of this lingering belief might be cited both in\nFrance and Great Britain, and indeed in every other country in Europe. So\ndeeply rooted are some errors, that ages cannot remove them. The poisonous\ntree that once overshadowed the land may be cut down by the sturdy efforts\nof sages and philosophers; the sun may shine clearly upon spots where\nvenomous things once nestled in security and shade; but still the\nentangled roots are stretched beneath the surface, and may be found by\nthose who dig. Another king like James I. might make them vegetate again;\nand, more mischievous still, another pope like Innocent VIII. might raise\nthe decaying roots to strength and verdure. Still it is consoling to think\nthat the delirium has passed away; that the raging madness has given place\nto a milder folly; and that we may now count by units the votaries of a\nsuperstition which in former ages numbered its victims by tens of\nthousands, and its votaries by millions.\n\n[Illustration: FLOATING A WITCH.]\n\n[Illustration: PLACE DE GREVE.]"
+    },
+    {
+      "title": "Introduction to the Slow Poisoners: Overbury and the Court of James I",
+      "concept": null,
+      "category": "general",
+      "tags": [
+        "mania",
+        "corruption",
+        "court-intrigue",
+        "conspiracy",
+        "neutral",
+        "historical-context",
+        "greed"
+      ],
+      "synopsis": "Mackay introduces a new historical mania — slow poisoning disguised as natural decay — noting its spread across Europe from the sixteenth to seventeenth centuries, and opens the case of Sir Thomas Overbury's murder within the corrupt, favour-driven court of James I as the lead example.",
+      "signals": [
+        "a covert method (slow poison) mimics a natural/legitimate cause, evading detection by ordinary observers",
+        "the practice spreads across a region over decades before becoming widespread",
+        "legal authorities respond with severe deterrent penalties once the practice is recognized",
+        "the case study centers on court favourites whose rapid, disproportionate rise invites corrupt entanglements"
+      ],
+      "psychology": "",
+      "keywords": {
+        "chart": [
+          "hidden distribution disguised as normal decline",
+          "slow bleed pattern",
+          "stealth decline mimicking natural trend"
+        ],
+        "news_sentiment": [
+          "corruption scandal",
+          "court favoritism",
+          "hidden fraud disguised as legitimate cause",
+          "insider intrigue"
+        ]
+      },
+      "content": "THE SLOW POISONERS.\n\n_Pescara._ The like was never read of.\n\n_Stephano._ In my judgment,\nTo all that shall but hear it, 'twill appear\nA most impossible fable.\n\n_Pescara._ Troth, I'll tell you,\nAnd briefly as I can, by what degrees\nThey fell into this madness.--_Duke of Milan_.\n\nThe atrocious system of poisoning by poisons so slow in their operation as\nto make the victim appear, to ordinary observers, as if dying from a\ngradual decay of nature, has been practised in all ages. Those who are\ncurious in the matter may refer to Beckmann on secret poisons, in his\n_History of Inventions_, in which he has collected several instances of it\nfrom the Greek and Roman writers. Early in the sixteenth century the crime\nseems to have gradually increased, till in the seventeenth it spread over\nEurope like a pestilence. It was often exercised by pretended witches and\nsorcerers, and finally became a branch of education amongst all who laid\nany claim to magical and supernatural arts. In the twenty-first year of\nHenry VIII. an act was passed rendering it high treason. Those found\nguilty of it were to be boiled to death.\n\nOne of the first in point of date, and hardly second to any in point of\natrocity, is the murder by this means of Sir Thomas Overbury; which\ndisgraced the court of James I. in the year 1613. A slight sketch of it\nwill be a fitting introduction to the history of the poisoning mania,\nwhich was so prevalent in France and Italy fifty years later.\n\nRobert Kerr, a Scottish youth, was early taken notice of by James I., and\nloaded with honours, for no other reason that the world could ever\ndiscover than the beauty of his person. James, even in his own day, was\nsuspected of being addicted to the most abominable of all offences; and\nthe more we examine his history now, the stronger the suspicion becomes.\nHowever that may be, the handsome Kerr, lending his smooth cheek even in\npublic to the disgusting kisses of his royal master, rose rapidly in\nfavour. In the year 1613, he was made Lord High Treasurer of Scotland, and\ncreated an English peer by the style and title of Viscount Rochester.\nStill further honours were in store for him.\n\nIn this rapid promotion he had not been without a friend. Sir Thomas\nOverbury, the king's secretary--who appears, from some threats in his own\nletters, to have been no better than a pander to the vices of the king,\nand privy to his dangerous secrets--exerted all his backstair influence to\nforward the promotion of Kerr, by whom he was doubtless repaid in some way\nor other. Overbury did not confine his friendship to this--if friendship\never could exist between two such men--but acted the part of an\n_entremetteur_, and assisted Rochester to carry on an adulterous intrigue\nwith the Lady Frances Howard, the wife of the Earl of Essex. This woman\nwas a person of violent passions, and lost to all sense of shame. Her\nhusband was in her way, and to be freed from him she instituted\nproceedings for a divorce, on grounds which a woman of any modesty or\ndelicacy of feeling would die rather than avow. Her scandalous suit was\nsuccessful, and was no sooner decided than preparations on a scale of the\ngreatest magnificence were made for her marriage with Lord Rochester."
+    }
+  ]
+}

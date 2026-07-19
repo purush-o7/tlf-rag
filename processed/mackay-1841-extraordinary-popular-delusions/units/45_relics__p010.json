@@ -1,0 +1,190 @@
+{
+  "book": "mackay-1841-extraordinary-popular-delusions",
+  "chapter": "45_relics",
+  "passage": 10,
+  "units": [
+    {
+      "title": "Delay Breeds Defection, Decisive Move Triggers Bandwagon",
+      "concept": "Bandwagon Effect Triggered by a Decisive First Mover",
+      "category": "behavioral-bias",
+      "tags": [
+        "bandwagon",
+        "impatience",
+        "breakout",
+        "momentum",
+        "leadership-vacuum",
+        "crowd-psychology",
+        "neutral"
+      ],
+      "synopsis": "Prolonged delay and infighting among leaders nearly fractures the group's cohesion; a decisive, visible move by one leader (burning his own camp and marching) instantly draws followers away from rivals and realigns the whole host.",
+      "signals": [
+        "extended stalling/consolidation causing visible frustration in the rank and file",
+        "talk of abandoning current leadership or direction",
+        "one party commits irreversibly and publicly (no retreat option signaled)",
+        "rapid defection of others toward the decisive mover, including from rival factions",
+        "the broader group aligns and accelerates almost immediately after the move"
+      ],
+      "psychology": "Uncertainty and delay erode confidence in existing leadership; the crowd craves resolution. A visible, irreversible commitment by one actor removes ambiguity and gives the group a focal point to rally around, producing a rapid cascade of followers.",
+      "keywords": {
+        "chart": [
+          "breakout after consolidation",
+          "volume surge on breakout",
+          "leader stock breakout",
+          "sector rotation follow-through"
+        ],
+        "news_sentiment": [
+          "investor impatience",
+          "leadership change rumors",
+          "decisive move sparks rally",
+          "bandwagon buying"
+        ]
+      },
+      "content": "New disputes arose between the Prince of Antioch and the Count of Toulouse\nwith regard to the capture of this town, which were with the utmost\ndifficulty appeased by the other chiefs. Delays also took place in the\nprogress of the army, especially before Archas, and the soldiery were so\nexasperated that they were on the point of choosing new leaders to conduct\nthem to Jerusalem. Godfrey, upon this, set fire to his camp at Archas, and\nmarched forward. He was immediately joined by hundreds of the Provençals\nof the Count of Toulouse. The latter, seeing the turn affairs were taking,\nhastened after them, and the whole host proceeded towards the holy city,\nso long desired amid sorrow, and suffering, and danger."
+    },
+    {
+      "title": "Mass Emotional Contagion at First Sight of the Goal",
+      "concept": "Crowd Euphoria / Emotional Contagion",
+      "category": "psychology",
+      "tags": [
+        "euphoria",
+        "herd-behavior",
+        "imitation",
+        "mania",
+        "sentiment-peak",
+        "crowd-psychology",
+        "neutral"
+      ],
+      "synopsis": "As the army finally glimpses its long-sought objective, individual restraint dissolves into shared, uncontrollable emotional release — tears, prostration, prayer — with even children imitating the adults' fervor purely by contagion rather than understanding.",
+      "signals": [
+        "sudden collective emotional outburst upon nearing a long-anticipated milestone",
+        "behavior spreading through imitation even among participants who don't grasp the underlying rationale (e.g. children copying adults)",
+        "loss of composure/restraint replacing prior discipline or fatigue",
+        "participants abandoning rest/sleep to press toward the goal ahead of schedule"
+      ],
+      "psychology": "Proximity to a long-desired objective produces a wave of shared euphoria that overrides fatigue and individual temperament; the emotion is self-reinforcing and spreads by imitation through the group, including members with no real stake in the underlying cause.",
+      "keywords": {
+        "chart": [
+          "parabolic move near target",
+          "euphoric blow-off volume",
+          "retail participation spike"
+        ],
+        "news_sentiment": [
+          "fear and greed index extreme greed",
+          "euphoria headlines",
+          "retail FOMO",
+          "record inflows near highs"
+        ]
+      },
+      "content": "At Emmaus they\nwere met by a deputation from the Christians of Bethlehem, praying for\nimmediate aid against the oppression of the infidels. The very name of\nBethlehem, the birthplace of the Saviour, was music to their ears, and\nmany of them wept with joy to think they were approaching a spot so\nhallowed. Albert of Aix informs us that their hearts were so touched that\nsleep was banished from the camp, and that, instead of waiting till the\nmorning's dawn to recommence their march, they set out shortly after\nmidnight, full of hope and enthusiasm. For upwards of four hours the\nmail-clad legions tramped stedfastly forward in the dark, and when the sun\narose in unclouded splendour, the towers and pinnacles of Jerusalem\ngleamed upon their sight. All the tender feelings of their nature were\ntouched; no longer brutal fanatics, but meek and humble pilgrims, they\nknelt down upon the sod, and with tears in their eyes, exclaimed to one\nanother \"_Jerusalem! Jerusalem!_\" Some of them kissed the holy ground,\nothers stretched themselves at full length upon it, in order that their\nbodies might come in contact with the greatest possible extent of it, and\nothers prayed aloud. The women and children who had followed the camp from\nEurope, and shared in all its dangers, fatigues, and privations, were more\nboisterous in their joy; the former from long-nourished enthusiasm, and\nthe latter from mere imitation,[9] and prayed, and wept, and laughed till\nthey almost put the more sober to the blush.\n\n[9] Guibert de Nogent relates a curious instance of the\nimitativeness of these juvenile Crusaders. He says that,\nduring the siege of Antioch, the Christian and Saracen boys\nused to issue forth every evening from the town and camp in\ngreat numbers, under the command of captains chosen from among\nthemselves. Armed with sticks instead of swords, and stones\ninstead of arrows, they ranged themselves in battle order,\nand, shouting each the war-cry of their country, fought with\nthe utmost desperation. Some of them lost their eyes, and many\nbecame cripples for life from the injuries they received on\nthese occasions."
+    },
+    {
+      "title": "Insult Converts Resolve into Uncontrolled Fury",
+      "concept": "Outrage-Driven Escalation of Commitment",
+      "category": "behavioral-bias",
+      "tags": [
+        "outrage",
+        "escalation",
+        "revenge",
+        "aggression",
+        "momentum",
+        "crowd-psychology",
+        "bearish"
+      ],
+      "synopsis": "A deliberate provocation (mocking the crusaders' sacred symbol) tips collective bravery into ferocity and madness, and each fighter's sense of personal insult drives effort far beyond what the original cause alone would inspire.",
+      "signals": [
+        "a taunt, insult, or symbolic provocation aimed at the group's identity or convictions",
+        "measured behavior abruptly shifting to disproportionate intensity following the provocation",
+        "participants reframing a shared goal as a personal grievance, amplifying individual effort",
+        "underestimation of the opposing side's resolve reversing once real resistance appears"
+      ],
+      "psychology": "Attacking a group's core symbols or identity converts detached commitment into personal outrage; once the fight feels personal rather than abstract, participants push harder and take greater risks than the original stakes would justify.",
+      "keywords": {
+        "chart": [
+          "spike in volatility after negative catalyst",
+          "aggressive volume on retaliatory selling/buying"
+        ],
+        "news_sentiment": [
+          "market outrage over policy",
+          "short squeeze retaliation",
+          "sentiment flip after provocation",
+          "escalation headlines"
+        ]
+      },
+      "content": "The Saracens upon the ramparts beheld all these manifestations without\nalarm. To incense the Christians, whom they despised, they constructed\nrude crosses, and fixed them upon the walls, and spat upon and pelted them\nwith dirt and stones. This insult to the symbol of their faith raised the\nwrath of the Crusaders to that height that bravery became ferocity, and\nenthusiasm madness. When all the engines of war were completed, the attack\nwas recommenced, and every soldier of the Christian army fought with a\nvigour which the sense of private wrong invariably inspires. Every man had\nbeen personally outraged, and the knights worked at the battering-rams\nwith as much readiness as the meanest soldiers. The Saracen arrows and\nballs of fire fell thick and fast among them, but the tremendous rams\nstill heaved against the walls, while the best marksmen of the host were\nbusily employed in the several floors of the moveable towers in dealing\ndeath among the Turks upon the battlements. Godfrey, Raymond, Tancred, and\nRobert of Normandy, each upon his tower, fought for hours with unwearied\nenergy, often repulsed, but ever ready to renew the struggle. The Turks,\nno longer despising the enemy, defended themselves with the utmost skill\nand bravery till darkness brought a cessation of hostilities."
+    },
+    {
+      "title": "Collective Rage Outruns All Leadership Control",
+      "concept": "Mob Action Overshooting Its Own Objective",
+      "category": "behavioral-bias",
+      "tags": [
+        "mob-behavior",
+        "overshoot",
+        "capitulation",
+        "loss-of-control",
+        "violence",
+        "crowd-psychology",
+        "bearish"
+      ],
+      "synopsis": "Once the walls fall, unleashed collective fury runs far past the original military objective into indiscriminate carnage that not even the army's own leaders can or will stop.",
+      "signals": [
+        "a triggering breakthrough (breach, breakout, capitulation event) unleashes pent-up group energy",
+        "action continues well beyond what the stated objective required",
+        "nominal leaders unable or unwilling to intervene once the crowd is in motion",
+        "extreme, indiscriminate outcomes disproportionate to the triggering event"
+      ],
+      "psychology": "Once a crowd's constrained energy is released by a breakthrough, its momentum exceeds the control of any individual authority; the group acts as a single overwhelming force that runs to an extreme before it can exhaust itself.",
+      "keywords": {
+        "chart": [
+          "climactic selling volume",
+          "capitulation candle",
+          "overshoot past target price",
+          "panic bar"
+        ],
+        "news_sentiment": [
+          "market panic uncontrolled",
+          "capitulation selling",
+          "no bid liquidity vacuum",
+          "central bank unable to calm markets"
+        ]
+      },
+      "content": "Raymond of\nToulouse at last forced his way into the city by escalade, while at the\nvery same moment Tancred and Robert of Normandy succeeded in bursting open\none of the gates. The Turks flew to repair the mischief, and Godfrey of\nBouillon, seeing the battlements comparatively deserted, let down the\ndrawbridge of his moveable tower, and sprang forward, followed by all the\nknights of his train. In an instant after, the banner of the cross floated\nupon the walls of Jerusalem. The Crusaders, raising once more their\nredoubtable war-cry, rushed on from every side, and the city was taken.\nThe battle raged in the streets for several hours, and the Christians,\nremembering their insulted faith, gave no quarter to young or old, male or\nfemale, sick or strong. Not one of the leaders thought himself at liberty\nto issue orders for staying the carnage, and if he had, he would not have\nbeen obeyed. The Saracens fled in great numbers to the mosque of Soliman,\nbut they had not time to fortify themselves within it ere the Christians\nwere upon them. Ten thousand persons are said to have perished in that\nbuilding alone."
+    },
+    {
+      "title": "Popular Frenzy Subsides Once Its Object Is Achieved",
+      "concept": "Climax and Natural Decay of Popular Enthusiasm",
+      "category": "psychology",
+      "tags": [
+        "climax",
+        "sentiment-peak",
+        "exhaustion",
+        "reversal",
+        "mania",
+        "crowd-psychology",
+        "neutral"
+      ],
+      "synopsis": "The instant the long-pursued goal is finally accomplished, the driving popular passion peaks and then naturally fades — later arrivals, even those seeking to make amends, cannot rekindle the original fervor.",
+      "signals": [
+        "achievement of the widely-shared objective coincides with the emotional/participation peak",
+        "enthusiasm measurably weaker among participants who join after the goal is reached",
+        "no fresh catalyst emerges to sustain the prior intensity",
+        "the episode is followed by a quieter, more attritional phase rather than renewed excitement"
+      ],
+      "psychology": "Popular fervor is fueled by unfulfilled desire; once the desired outcome is secured, the emotional engine that sustained the crowd has nothing left to drive it, so intensity subsides even as new participants arrive hoping to share in it.",
+      "keywords": {
+        "chart": [
+          "blow-off top after news confirmed",
+          "sell the news",
+          "volume drying up post-peak",
+          "distribution after climax"
+        ],
+        "news_sentiment": [
+          "sell the news reaction",
+          "enthusiasm fading after milestone",
+          "diminishing follow-through buying",
+          "late arrivals fail to reignite rally"
+        ]
+      },
+      "content": "The grand object for which the popular swarms of Europe had forsaken their\nhomes was now accomplished. The Moslem mosques of Jerusalem were converted\ninto churches for a purer faith, and the mount of Calvary and the\nsepulchre of Christ were profaned no longer by the presence or the power\nof the infidel. Popular frenzy had fulfilled its mission, and, as a\nnatural consequence, it began to subside from that time forth. The news of\nthe capture of Jerusalem brought numbers of pilgrims from Europe, and,\namong others, Stephen count of Chartres and Hugh of Vermandois, to atone\nfor their desertion; but nothing like the former enthusiasm existed among\nthe nations."
+    }
+  ]
+}

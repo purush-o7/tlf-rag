@@ -1,0 +1,148 @@
+{
+  "book": "hamilton-1922-stock-market-barometer",
+  "chapter": "11_chapter-xii",
+  "passage": 1,
+  "units": [
+    {
+      "title": "Bull Markets Are Unpopular With the Crowd",
+      "concept": null,
+      "category": "psychology",
+      "tags": [
+        "bullish",
+        "crowd-psychology",
+        "contrarian",
+        "sentiment",
+        "criticism",
+        "unemployment"
+      ],
+      "synopsis": "During the genuine bull-market turn of 1908-09, Hamilton's bullish forecasts drew virulent public criticism amid general economic discontent and unemployment, illustrating that a true bull market often feels deeply unpopular with the public while it is actually happening.",
+      "signals": [
+        "Widespread public or media hostility toward bullish forecasts during general economic discontent",
+        "Accusations of manipulation or wrongdoing leveled at rising markets",
+        "Recorded sales/volume at multi-year lows, indicating a market too narrow for manipulation to matter",
+        "This pattern recurring in the transition period between a major decline and its succeeding upward movement"
+      ],
+      "psychology": "The public and demagogues resent being told the market is turning up when their own economic experience (unemployment, discontent) says otherwise; charges of manipulation are a scapegoat habitually raised precisely at the transition from bear market to bull market.",
+      "keywords": {
+        "chart": [
+          "volume lowest since 1904",
+          "narrow market low volume",
+          "bear to bull transition",
+          "twenty-five-year chart"
+        ],
+        "news_sentiment": [
+          "bull market unpopular",
+          "manipulation accusations stock market",
+          "unemployment public discontent",
+          "Wall Street criticism"
+        ]
+      },
+      "content": "Looking back on those days of early responsibility^ It is matter of thankfulness to me to have had Dow's sound theory to back me in the face of unbelievably virulent criticism. In the mind of the demagogue Wall Street can never be forgiven for being right when he is wrong. The country at that time was full of all kinds of agitation for the curbing, controlling, regulating and general bedeviling of business. Discontent was general, and it was a winter of unemployment. Some of the letters received, in which this bullish attitude of the stock market was denounced in the most unmeasured terms, would sound funny now, although they were anything but funny then. We seemed to be in the position of the \"coon\" at the country fair who puts his head through a hole in a sheet as a target for those willing to pay their nickels for the privilege of a shot at him. The lightest accusation was that Wall Street was \"fiddling while Rome was burning.\" The general charge took the form that guilty manipulation by gamblers was in progress.\n\nIf you will refer back to the twenty-five-year chart published with an earlier discussion you will note that the recorded sales at that time were the lowest since 1904, indicating a market so narrow that manipulation would have been wasted even if it had been possible. But that charge is always made in a bear market and in the transition period between a major decline and its succeeding upward movement. If I had not already advanced so many arguments to prove what an inconsiderable factor manipulation really is, the volume of sales itself would be sufficient to make my point. But these sturdy protestants thought otherwise, and continued to fill my wastebasket with revilings for many months to come. For a time at least, a bull market was positively unpopular."
+    },
+    {
+      "title": "Volume of Trading Expands in Bull Markets, Contracts in Bear Markets",
+      "concept": "Volume-Price Confirmation",
+      "category": "volume",
+      "tags": [
+        "bullish",
+        "bearish",
+        "volume",
+        "expansion",
+        "contraction",
+        "secondary-reaction",
+        "major-swing"
+      ],
+      "synopsis": "Trading volume is structurally larger during bull markets and smaller during bear markets, because losses shrink the pool of speculative capital in downtrends while paper profits swell it in uptrends; a sharp reaction within a bull market can itself spike volume dramatically.",
+      "signals": [
+        "Rising volume accompanying a rising major price trend",
+        "Contracting volume accompanying a declining major price trend",
+        "Traders operating beyond their real resources in the late stages of a bull market",
+        "A sudden volume spike on a sharp secondary reaction within an ongoing bull market (e.g., the May 1901 Northern Pacific panic, over 1.8 million shares/day)"
+      ],
+      "psychology": "In sustained declines, capital available for speculation shrinks as people lose money, actually and on paper; in advances, paper gains embolden traders to overextend beyond their real resources, especially near the end of a bull market.",
+      "keywords": {
+        "chart": [
+          "volume trend versus price trend",
+          "average daily shares traded",
+          "secondary reaction volume spike",
+          "May 1901 Northern Pacific panic"
+        ],
+        "news_sentiment": [
+          "record trading volume bull market",
+          "volume contraction bear market",
+          "traders overextended beyond resources"
+        ]
+      },
+      "content": "Relevance of the Volume of Trading\n\nIt is worth while to note here that the volume of trading is always larger in a bull market than in a bear market. It expands as prices go up and contracts as they decline. A moment's thought will reveal the reason. When the market has been under long depression many people have lost money, actually and on paper, and the fund for speculation or speculative investment is correspondingly contracted. On the advance, however, many people are making money, actually and on paper, and the wellnigh universal experience has been that in the last stages of a bull market they trade in stocks beyond their real resources. This is uniformly true of major bull swings, but is subject to great modification in the secondary movements. A sharp reaction in a bull market will often stimulate the volume of business. There is a picturesque example of this in the most spectacular reaction of the kind. The average monthly sales in May, 1901, have not been closely approached since. They were more than one million eight hundred thousand shares a day, including Saturdays, when there is only two hours of trading, and it was on the 9th of May that the Northern Pacific panic took place. There will be an opportunity to take up the secondary swing in some detail in a future discussion, and it is not necessary for our purpose to expand upon the subject now."
+    },
+    {
+      "title": "The Analyst Must Keep an Unbiased Mind",
+      "concept": "Pride of Opinion / Confirmation Bias",
+      "category": "behavioral-bias",
+      "tags": [
+        "bias",
+        "objectivity",
+        "pride-of-opinion",
+        "self-interest",
+        "forecasting",
+        "neutral"
+      ],
+      "synopsis": "A market analyst who holds a position naturally becomes biased toward seeing what they hope or expect, so credible analysis of price movement requires being financially disinterested; stubborn attachment to a prior call, or \"pride of opinion,\" is named as a leading cause of speculators' ruin.",
+      "signals": [
+        "An analyst or trader clinging to a forecast after already committing to it publicly or financially",
+        "Interpreting ambiguous evidence to fit a position already taken",
+        "Having a personal stake (long or short) in the outcome being forecast"
+      ],
+      "psychology": "Having a stake in the outcome makes it \"only human to foresee what you hope and, indeed, what you expected when you bought stocks for the rise or sold them short\"; pride of opinion — refusal to abandon a prior view — is said to have ruined more speculators than all other causes combined.",
+      "keywords": {
+        "chart": [],
+        "news_sentiment": [
+          "analyst bias in market forecasting",
+          "pride of opinion speculators",
+          "disinterested unbiased market analysis",
+          "confirmation bias trading psychology"
+        ]
+      },
+      "content": "An Unbiased Mind\n\nNot to be tedious, but to counter the charge of saying \"I told you so,\" on ex post facto evidence, it has been necessary to offer these examples of the practical use of the stock market barometer. There is, indeed, little in these predictions to excite boasting. Any intelligent student of the averages who has once grasped the principle of the stock market barometer can draw such deductions for himself, provided he brings to the task a really unbiased mind. An interest in the stock market would be almost certain to weaken his judgment. It is only human to foresee what you hope and, indeed, what you expected when you bought stocks for the rise or sold them short. But the analyst of the price movement, writing for the guidance of others, must be absolutely disinterested. There are all sorts of traps to catch him if he is not, particularly if he has previously committed himself to inferences not clearly justified by the premises. Sheer pride of opinion has ruined more speculators in the stock market than all other causes put together."
+    },
+    {
+      "title": "Dow Theory: The Two Averages Must Confirm Each Other",
+      "concept": "Dow Theory Confirmation Principle",
+      "category": "trend-framework",
+      "tags": [
+        "dow-theory",
+        "confirmation",
+        "divergence",
+        "industrials",
+        "railroads",
+        "bullish",
+        "accumulation",
+        "neutral"
+      ],
+      "synopsis": "A bullish or bearish signal from one average, such as the industrials forming a \"line\" and pushing above it in a way that suggests accumulation, is unreliable unless confirmed by the other average; a 1921 newspaper forecast that called a bull move in industrials alone while ignoring unconfirming railroads proved badly wrong, since the industrials fell thirteen further points and did not regain the forecast-day level for seven months.",
+      "signals": [
+        "One average forming a \"line\" (trading range) and rallying above it while the other average shows no corresponding strength or evidence of accumulation",
+        "Divergence in direction between the industrial and railroad averages",
+        "A forecast or trading decision based on only one average's signal rather than both",
+        "Two averages varying in strength but, in a genuine major move, not varying in direction"
+      ],
+      "psychology": "The signal from a single average can \"look seductively like the real thing,\" tempting even experienced observers to trust it prematurely; the value of the barometer historically has come more from errors of trusting it too little than too much, underscoring that confirmation across both averages disciplines against wishful, one-sided reading.",
+      "keywords": {
+        "chart": [
+          "industrial average line formation",
+          "railroad average confirmation",
+          "Dow Jones industrial vs rail divergence",
+          "accumulation above trading range",
+          "secondary rally in bear market"
+        ],
+        "news_sentiment": [
+          "Dow theory confirmation of averages",
+          "industrials rally unconfirmed by railroads",
+          "1921 New York American stock forecast",
+          "single average false signal"
+        ]
+      },
+      "content": "An Unfortunate Guess\n\nOne of the shortest ways of going wrong is to accept an indication by one average which has not been clearly confirmed by the other. On May 10, 1921, the New York American ventured into prophecy on its financial page. To reinforce its prediction its forecaster published a reproduction of the Dow-Jones chart. As the chart and the accompanying figures were taken without acknowledgment, altruists who believe that ill-gotten gains do not prosper will hear with satisfaction that the author of the Hearst American article did not even understand the meaning of what he had appropriated. He announced a bull movement for the industrial stocks, even prescribing its limits, a degree of prophecy hitherto unsuspected in the barometer; while the railroad stocks, as he expressed it, \"marked time.\" It was a most unfortunate guess, for the industrials declined a further thirteen points, making their new low in June; while the railroads, so far from marking time, also showed a substantial reaction.\n\nAverages Must Confirm Each Other\n\nThis was a case where the observer was misled by a bullish indication given in the industrial average which was not confirmed by the railroads. The former had been making what we have learned to call a line, and after a secondary rally in a bear market showed some strength, at a figure above the line and calculated to suggest accumulation if there had been any evidence of the same thing in the railroad stocks. But there was nothing of the kind, and it is to be hoped that the readers of the Hearst American article did not follow the tip; for the industrials, as shown by the averages, did not cross the closing figure of the day on which the bullish advice was given until the second trading day of December, seven months after.\n\nIt is possible, however, for us to assume charitably that this expounder of the barometer was not quite so superficial as he sounds. There may have been in his mind a recollection of the bull market of 1919 which the industrials made entirely off their own bat. If you will study the chart published with a later chapter, headed \"An Exception to Prove the Rule,\" you will see that such an experience could not be repeated unless our railroad stocks returned to government ownership and guaranty — a condition which at that time took them entirely out of the speculative class and left them moving downward with bonds and other securities held for fixed income. These, as we know, inevitably decline in price with an advance in the cost of living, which was then in full flood.\n\nThis illustration serves to emphasize the fact that while the two averages may vary in strength they will not materially vary in direction, especially in a major movement. Throughout all the years in which both averages have been kept this rule has proved entirely dependable. It is not only true of the major swings of the market but it is approximately true of the secondary reactions and rallies. It would not be true of the daily fluctuation, and it might be utterly misleading so far as individual stocks are concerned. The indications of a single average can, and do, look seductively like the real thing, as I have discovered to my cost; for in that way I find, upon analysis of articles written long ago, that I more than once went wrong. It says much for the value of our barometer that error came from trusting it too little rather than too much."
+    }
+  ]
+}

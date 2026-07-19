@@ -1,0 +1,182 @@
+{
+  "book": "mackay-1841-extraordinary-popular-delusions",
+  "chapter": "45_relics",
+  "passage": 34,
+  "units": [
+    {
+      "title": "Mob Violence at Pittenweem and the Branding of Elspeth Rule",
+      "concept": "Mob Mentality / Diffusion of Responsibility",
+      "category": "psychology",
+      "tags": [
+        "mob-mentality",
+        "herd-behavior",
+        "capitulation",
+        "fear",
+        "scapegoating",
+        "groupthink",
+        "bearish"
+      ],
+      "synopsis": "A crowd collectively tortures and kills an accused woman while authorities stand by passively, showing how individuals within a mob escalate to violence none would commit alone once collective fervor and diffusion of responsibility take hold.",
+      "signals": [
+        "No single dissenting voice within the crowd despite escalating brutality",
+        "Authorities (magistrates, soldiers) present but passive, legitimizing the action by inaction",
+        "Collective action outpaces what any individual member would do independently",
+        "Punishment continues past the point of the target being incapacitated ('half dead') rather than stopping"
+      ],
+      "psychology": "Deindividuation and diffusion of responsibility let a crowd act with a cruelty no member would exhibit alone; passive authority figures act as tacit permission, reinforcing the mob's momentum rather than checking it.",
+      "keywords": {
+        "chart": [
+          "capitulation candle",
+          "panic selling volume spike",
+          "blow-off climax"
+        ],
+        "news_sentiment": [
+          "mob violence",
+          "crowd hysteria",
+          "public panic",
+          "vigilante justice"
+        ]
+      },
+      "content": "After this trial, there again occurs a lapse of seven years, when the subject was painfully forced upon public attention by the brutal cruelty of the mob at Pittenween. Two women were accused of having bewitched a strolling beggar who was subject to fits, or who pretended to be so, for the purpose of exciting commiseration. They were cast into prison, and tortured until they confessed. One of them, named Janet Cornfoot, contrived to escape, but was brought back to Pittenween next day by a party of soldiers. On her approach to the town she was unfortunately met by a furious mob, composed principally of fishermen and their wives, who seized upon her with the intention of swimming her. They forced her away to the sea-shore, and tying a rope around her body, secured the end of it to the mast of a fishing-boat lying alongside. In this manner they ducked her several times. When she was half dead, a sailor in the boat cut away the rope, and the mob dragged her through the sea to the beach. Here, as she lay quite insensible, a brawny ruffian took down the door of his hut, close by, and placed it on her back. The mob gathered large stones from the beach and piled them upon her till the wretched woman was pressed to death. No magistrate made the slightest attempt to interfere; and the soldiers looked on, delighted spectators. A great outcry was raised against this culpable remissness, but no judicial inquiry was set on foot. This happened in 1704.\n\nThe next case we hear of is that of Elspeth Rule, found guilty of witchcraft before Lord Anstruther, at the Dumfries circuit, in 1708. She was sentenced to be marked in the cheek with a red-hot iron, and banished the realm of Scotland for life."
+    },
+    {
+      "title": "The Caithness Cat-Witch Affair: Confirmation Bias and Confession Under Torture",
+      "concept": "Confirmation Bias / Coerced False Signal",
+      "category": "behavioral-bias",
+      "tags": [
+        "confirmation-bias",
+        "apophenia",
+        "false-signal",
+        "coercion",
+        "pattern-seeking",
+        "neutral"
+      ],
+      "synopsis": "A man forms a belief (cats are witches), his household and neighbors then interpret ambiguous coincidences as proof, and torture manufactures a 'confession' that fits the pre-existing narrative rather than the truth.",
+      "signals": [
+        "A belief is formed first, then evidence is retroactively fitted to it (wounds on bodies matching an earlier story)",
+        "An innocuous alternative explanation is available but rejected once the preferred narrative has taken hold",
+        "Information extracted under duress ('the professional persuasions of the torturer') conforms exactly to what the examiner wants to hear",
+        "The confession snowballs, naming additional 'suspects' and reinforcing the original belief across the wider community",
+        "A skeptical outside authority reviewing the same facts reaches the opposite conclusion and halts the process"
+      ],
+      "psychology": "Confirmation bias and illusory correlation let a community treat coincidental, ambiguous evidence as conclusive proof of a pre-formed belief; pressure and duress then manufacture testimony that self-servingly confirms the narrative instead of reflecting reality, and one credible skeptic re-examining the raw facts is enough to expose the whole chain as unfounded.",
+      "keywords": {
+        "chart": [
+          "false breakout",
+          "fakeout confirmation",
+          "narrative-driven rally"
+        ],
+        "news_sentiment": [
+          "confirmation bias",
+          "unverified rumor spreading",
+          "forced admission",
+          "narrative contagion"
+        ]
+      },
+      "content": "Again there is a long interval. In 1718, the remote county of Caithness, where the delusion remained in all its pristine vigour for years after it had ceased elsewhere, was startled from its propriety by the cry of witchcraft. A silly fellow, named William Montgomery, a carpenter, had a mortal antipathy to cats; and somehow or other these animals generally chose his back-yard as the scene of their catterwaulings. He puzzled his brains for a long time to know why he, above all his neighbours, should be so pestered. At last he came to the sage conclusion that his tormentors were no cats, but witches. In this opinion he was supported by his maid-servant, who swore a round oath that she had often heard the aforesaid cats talking together in human voices. The next time the unlucky tabbies assembled in his back-yard, the valiant carpenter was on the alert. Arming himself with an axe, a dirk, and a broadsword, he rushed out among them. One of them he wounded in the back, a second in the hip, and the leg of a third he maimed with his axe; but he could not capture any of them. A few days afterwards, two old women of the parish died; and it was said, that when their bodies were laid out, there appeared upon the back of one the mark as of a recent wound, and a similar scar upon the hip of the other. The carpenter and his maid were convinced that they were the very cats, and the whole county repeated the same story. Every one was upon the look-out for proofs corroborative; a very remarkable one was soon discovered. Nanny Gilbert, a wretched old creature of upwards of seventy years of age, was found in bed with her leg broken. As she was ugly enough for a witch, it was asserted that she also was one of the cats that had fared so ill at the hands of the carpenter. The latter, when informed of the popular suspicion, asserted that he distinctly remembered to have struck one of the cats a blow with the back of his broadsword, which ought to have broken her leg. Nanny was immediately dragged from her bed and thrown into prison. Before she was put to the torture, she explained in a very natural and intelligible manner how she had broken her limb; but this account did not give satisfaction. The professional persuasions of the torturer made her tell a different tale, and she confessed that she was indeed a witch, and had been wounded by Montgomery on the night stated; that the two old women recently deceased were witches also, besides about a score of others whom she named. The poor creature suffered so much by the removal from her own home, and the tortures inflicted upon her, that she died the next day in prison. Happily for the persons she had named in her confession, Dundas of Arniston, at that time the king's advocate-general, wrote to the sheriff-depute, one Captain Ross of Littledean, cautioning him not to proceed to trial, the \"thing being of too great difficulty, and beyond the jurisdiction of an inferior court.\" Dundas himself examined the precognition with great care, and was so convinced of the utter folly of the whole case, that he quashed all further proceedings."
+    },
+    {
+      "title": "Ignoring the Warning: The Dornoch Execution",
+      "concept": "Institutional Momentum Overriding a Corrective Signal",
+      "category": "continuation",
+      "tags": [
+        "momentum",
+        "ignored-warning",
+        "institutional-bias",
+        "continuation",
+        "neutral",
+        "trend-persistence"
+      ],
+      "synopsis": "The same official who had just been warned by a higher authority to stop these prosecutions goes on, four years later, to condemn another woman anyway — showing how an established pattern of behavior can persist unchanged even after a clear corrective signal has been received.",
+      "signals": [
+        "A clear warning or correction from a credible higher authority is issued and acknowledged",
+        "The same actor later resumes the old pattern regardless, as if the warning never happened",
+        "The underlying justification weakens (the victim is described as insane) yet the outcome proceeds unchanged",
+        "The episode marks the last instance of the pattern before formal rules finally end it"
+      ],
+      "psychology": "Institutional habit and prior conviction can outweigh an explicit corrective signal; an authority figure reverts to the established (flawed) pattern rather than updating on new information, until formal rule changes force the pattern to stop.",
+      "keywords": {
+        "chart": [
+          "trend continuation despite reversal signal",
+          "failure to respect resistance",
+          "late-stage trend exhaustion"
+        ],
+        "news_sentiment": [
+          "regulatory warning ignored",
+          "repeat offense despite caution",
+          "policy inertia"
+        ]
+      },
+      "content": "We find this same sheriff-depute of Caithness very active four years afterwards in another trial for witchcraft. In spite of the warning he had received that all such cases were to be tried in future by the superior courts, he condemned to death an old woman at Dornoch, upon the charge of bewitching the cows and pigs of her neighbours. This poor creature was insane, and actually laughed and clapped her hands at sight of \"the bonnie fire\" that was to consume her. She had a daughter who was lame both of her hands and feet, and one of the charges brought against her was, that she had used this daughter as a pony in her excursions to join the devil's sabbath, and that the devil himself had shod her, and produced lameness.\n\nThis was the last execution that took place in Scotland for witchcraft. The penal statutes were repealed in 1736; and, as in England, whipping, the pillory, or imprisonment, were declared the future punishments of all pretenders to magic or witchcraft."
+    },
+    {
+      "title": "The Continental Witch-Hunt Mania: Scale and Institutionalization",
+      "concept": "Mass Delusion / Institutionalized Groupthink",
+      "category": "psychology",
+      "tags": [
+        "mania",
+        "mass-hysteria",
+        "groupthink",
+        "contagion",
+        "systemic-bias",
+        "neutral",
+        "multi-region"
+      ],
+      "synopsis": "A localized superstition scales into an institutionally sanctioned, cross-border epidemic once religious and civil authorities themselves endorse the underlying belief, producing casualty numbers so large they strain belief even from official records.",
+      "signals": [
+        "A belief spreads geographically once it gains endorsement from top-level authorities (popes, commissioners) rather than staying a local fringe view",
+        "Formal institutions are created specifically to enforce and propagate the belief (dedicated commissioners, tribunals)",
+        "Even respected, pious figures who profess rational or religious principles elsewhere fully endorse the irrational belief",
+        "Casualty/participation numbers scale dramatically once the belief becomes official policy rather than sporadic incident"
+      ],
+      "psychology": "Once a crowd delusion receives top-down institutional endorsement, it stops behaving like an isolated incident and starts behaving like a self-sustaining system — otherwise rational actors within trusted institutions actively propagate it, and the scale of participation grows far beyond what a purely bottom-up panic could achieve.",
+      "keywords": {
+        "chart": [
+          "bubble expansion across markets",
+          "correlated mania across regions",
+          "institutional buy-in driving parabolic move"
+        ],
+        "news_sentiment": [
+          "mass hysteria",
+          "institutional endorsement of a narrative",
+          "cross-border contagion",
+          "official sanction of a mania"
+        ]
+      },
+      "content": "Still for many years after this the superstition lingered both in England and Scotland, and in some districts is far from being extinct even at this day. But before we proceed to trace it any further than to its legal extinction, we have yet to see the frightful havoc it made in continental Europe from the commencement of the seventeenth to the middle of the eighteenth century. France, Germany, and Switzerland were the countries which suffered most from the epidemic. The number of victims in these countries during the sixteenth century has already been mentioned; but at the early part of the seventeenth, the numbers are so great, especially in Germany, that were they not to be found in the official records of the tribunals, it would be almost impossible to believe that mankind could ever have been so maddened and deluded. To use the words of the learned and indefatigable Horst,[35] \"the world seemed to be like a large madhouse for witches and devils to play their antics in.\" Satan was believed to be at every body's call to raise the whirlwind, draw down the lightning, blight the productions of the earth, or destroy the health and paralyse the limbs of man. This belief, so insulting to the majesty and beneficence of the Creator, was shared by the most pious ministers of religion. Those who in their morning and evening prayers acknowledged the one true God, and praised him for the blessings of the seed-time and the harvest, were convinced that frail humanity could enter into a compact with the spirits of hell to subvert his laws and thwart all his merciful intentions. Successive popes, from Innocent VIII. downwards, promulgated this degrading doctrine, which spread so rapidly, that society seemed to be divided into two great factions, the bewitching and the bewitched.\n\n[35] _Zauberbibliothek_, Thiel 5.\n\nThe commissioners named by Innocent VIII. to prosecute the witch-trials in Germany were, Jacob Sprenger, so notorious for his work on demonology, entitled the _Malleus Maleficarum, or Hammer to knock down Witches_; Henry Institor, a learned jurisconsult; and the Bishop of Strasburgh. Bamberg, Trèves, Cologne, Paderborn, and Würzburg, were the chief seats of the commissioners, who, during their lives alone, condemned to the stake, on a very moderate calculation, upwards of three thousand victims. The number of witches so increased, that new commissioners were continually appointed in Germany, France, and Switzerland. In Spain and Portugal the Inquisition alone took cognisance of the crime. It is impossible to search the records of those dark, but now happily non-existing tribunals; but the mind recoils with affright even to form a guess of the multitudes who perished."
+    },
+    {
+      "title": "Codifying the Bias: Bodinus and Boguet's Guilt-Presumption Rules",
+      "concept": "Institutionalized Confirmation Bias (Presumption of Guilt)",
+      "category": "behavioral-bias",
+      "tags": [
+        "confirmation-bias",
+        "asymmetric-evidence",
+        "systemic-bias",
+        "self-reinforcing",
+        "neutral",
+        "rule-codification"
+      ],
+      "synopsis": "Formal 'codes of conduct' were written explicitly to make acquittal nearly impossible and any ambiguous behavior read as proof of guilt, and a concrete case shows ordinary coincidence (a storm following a muttered grievance) being forced through this guilt-presuming framework to a confession and execution.",
+      "signals": [
+        "A formalized rule states that the accused should almost never be acquitted, inverting the normal burden of proof",
+        "Ambiguous or neutral behavior (silence, not crying, looking at the ground) is pre-defined as proof of guilt",
+        "Testimony normally considered unreliable (from children, from persons of bad character) is deemed credible only when it supports the desired conclusion",
+        "A real-world case follows the codified pattern exactly: suspicion, an unrelated coincidental event (a storm), imprisonment, torture, confession, execution"
+      ],
+      "psychology": "When confirmation bias is written into formal rules rather than left to individual judgment, ordinary coincidence becomes indistinguishable from proof — any outcome can be read as confirming the pre-decided conclusion because the framework itself makes disconfirmation structurally impossible.",
+      "keywords": {
+        "chart": [
+          "self-fulfilling technical rule",
+          "any-outcome-confirms-the-thesis pattern"
+        ],
+        "news_sentiment": [
+          "presumption of guilt",
+          "asymmetric burden of proof",
+          "rules that guarantee the desired verdict"
+        ]
+      },
+      "content": "The mode of trial in the other countries is more easily ascertained. Sprenger in Germany, and Bodinus and Delrio in France, have left but too ample a record of the atrocities committed in the much-abused names of justice and religion. Bodinus, of great repute and authority in the seventeenth century, says, \"The trial of this offence must not be conducted like other crimes. Whoever adheres to the ordinary course of justice perverts the spirit of the law, both divine and human. He who is accused of sorcery should never be acquitted, unless the malice of the prosecutor be clearer than the sun; for it is so difficult to bring full proof of this secret crime, that out of a million of witches not one would be convicted if the usual course were followed!\" Henri Boguet, a witch-finder, who styled himself \"The Grand Judge of Witches for the Territory of St. Claude,\" drew up a code for the guidance of all persons engaged in the witch-trials, consisting of seventy articles, quite as cruel as the code of Bodinus. In this document he affirms, that a mere suspicion of witchcraft justifies the immediate arrest and torture of the suspected person. If the prisoner muttered, looked on the ground, and did not shed any tears, all these were proofs positive of guilt! In all cases of witchcraft, the evidence of the child ought to be taken against its parent; and persons of notoriously bad character, although not to be believed upon their oaths on the ordinary occasions of dispute that might arise between man and man, were to be believed, if they swore that any person had bewitched them! Who, when he hears that this diabolical doctrine was the universally received opinion of the ecclesiastical and civil authorities, can wonder that thousands upon thousands of unhappy persons should be brought to the stake? that Cologne should for many years burn its three hundred witches annually? the district of Bamberg its four hundred? Nuremberg, Geneva, Paris, Toulouse, Lyons, and other cities, their two hundred?\n\nA few of these trials may be cited, taking them in the order of priority, as they occurred in different parts of the Continent. In 1595, an old woman residing in a village near Constance, angry at not being invited to share the sports of the country people on a day of public rejoicing, was heard to mutter something to herself, and was afterwards seen to proceed through the fields towards a hill, where she was lost sight of. A violent thunder-storm arose about two hours afterwards, which wet the dancers to the skin, and did considerable damage to the plantations. This woman, suspected before of witchcraft, was seized and imprisoned, and accused of having raised the storm, by filling a hole with wine, and stirring it about with a stick. She was tortured till she confessed, and was burned alive the next evening.\n\n[Illustration: CITY OF LYONS.]"
+    }
+  ]
+}

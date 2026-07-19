@@ -1,0 +1,187 @@
+{
+  "book": "mackay-1841-extraordinary-popular-delusions",
+  "chapter": "45_relics",
+  "passage": 40,
+  "units": [
+    {
+      "title": "Convent Mass Hysteria and the Scapegoat Trial of Maria Renata",
+      "concept": "Mob Scapegoating / Panic Contagion",
+      "category": "psychology",
+      "tags": [
+        "mania",
+        "fear",
+        "scapegoating",
+        "groupthink",
+        "hysteria",
+        "crowd-behavior",
+        "capitulation"
+      ],
+      "synopsis": "A cluster of unexplained psychosomatic symptoms among a closed group of young women escalated into an accusation against a single individual, who was convicted and executed on wildly implausible, uncorroborated testimony.",
+      "signals": [
+        "unexplained, contagious 'affliction' or panic spreading through a tight-knit group",
+        "testimony or rumors becoming progressively more extreme and unfalsifiable as the episode continues",
+        "a single individual or asset singled out as the sole cause of collective distress",
+        "consensus/conviction forming despite absurd, contradictory, or unverifiable evidence"
+      ],
+      "psychology": "Faced with an inexplicable collective affliction, a group fabricates a causal narrative and fixes blame on a scapegoat; increasingly extreme claims are accepted because they confirm the pre-existing fear, while social pressure suppresses dissenting or rational voices.",
+      "keywords": {
+        "chart": [
+          "blow-off top",
+          "panic decline",
+          "capitulation volume",
+          "isolated single-stock crash"
+        ],
+        "news_sentiment": [
+          "scapegoat",
+          "blame",
+          "conspiracy accusation",
+          "mass panic",
+          "witch hunt",
+          "irrational sell-off"
+        ]
+      },
+      "content": "A number of young women in a convent at Würzburg fancied themselves bewitched; they felt, like all hysteric subjects, a sense of suffocation in the throat. They went into fits repeatedly; and one of them, who had swallowed needles, evacuated them at abscesses, which formed in different parts of the body. The cry of sorcery was raised, and a young woman, named Maria Renata Sänger, was arrested on the charge of having leagued with the devil, to bewitch five of the young ladies. It was sworn on the trial that Maria had been frequently seen to clamber over the convent walls in the shape of a pig--that, proceeding to the cellar, she used to drink the best wine till she was intoxicated; and then start suddenly up in her own form. Other girls asserted that she used to prowl about the roof like a cat, and often penetrate into their chamber, and frighten them by her dreadful howlings. It was also said that she had been seen in the shape of a hare, milking the cows dry in the meadows belonging to the convent; that she used to perform as an actress on the boards of Drury Lane theatre in London, and, on the very same night, return upon a broomstick to Würzburg, and afflict the young ladies with pains in all their limbs. Upon this evidence she was condemned, and burned alive in the market-place of Würzburg."
+    },
+    {
+      "title": "The Slow Retreat of a Delusion to the Ignorant Margins",
+      "concept": "Fading but Persistent Bias",
+      "category": "behavioral-bias",
+      "tags": [
+        "persistence",
+        "decline",
+        "ignorance",
+        "bias-lingering",
+        "fringe",
+        "superstition"
+      ],
+      "synopsis": "Mackay observes that as education spreads, a once-universal belief does not vanish but retreats to the least-informed, least-scrutinized corners of society, where it still ruins individual lives.",
+      "signals": [
+        "a discredited market narrative or 'old wives tale' still circulating in less-sophisticated forums or regions long after mainstream consensus has moved on",
+        "individuals or small-caps unfairly penalized purely for superficially resembling a stereotype tied to the old belief",
+        "confidence that 'enlightenment' (regulation, information) is the only thing preventing a recurrence of past excesses"
+      ],
+      "psychology": "Widely-held biases fade only gradually as information diffuses; they persist longest wherever skepticism and education are scarcest, and can still inflict real harm on individuals who fit the stereotype.",
+      "keywords": {
+        "chart": [],
+        "news_sentiment": [
+          "market myth",
+          "outdated belief",
+          "old wives tale investing",
+          "fringe forum sentiment",
+          "urban legend trading"
+        ]
+      },
+      "content": "Here ends this frightful catalogue of murder and superstition. Since that day, the belief in witchcraft has fled from the populous abodes of men, and taken refuge in remote villages and districts too wild, rugged, and inhospitable to afford a resting-place for the foot of civilisation. Rude fishers and uneducated labourers still attribute every phenomenon of nature which they cannot account for, to the devil and witches. Catalepsy, that wondrous disease, is still thought by ignorant gossips to be the work of Satan; and hypochondriacs, uninformed by science of the nature of their malady, devoutly believe in the reality of their visions. The reader would hardly credit the extent of the delusion upon this subject in the very heart of England at this day. Many an old woman leads a life of misery from the unfeeling insults of her neighbours, who raise the scornful finger and hooting voice at her, because in her decrepitude she is ugly, spiteful, perhaps insane, and realises in her personal appearance the description preserved by tradition of the witches of yore. Even in the neighbourhood of great towns the taint remains of this once widely-spread contagion. If no victims fall beneath it, the enlightenment of the law is all that prevents a recurrence of scenes as horrid as those of the seventeenth century. Hundreds upon hundreds of witnesses could be found to swear to absurdities as great as those asserted by the infamous Matthew Hopkins."
+    },
+    {
+      "title": "Trial by Ordeal and the Spread of Accusation from Glen to Burton",
+      "concept": "Herd Behavior / Contagion of Accusation",
+      "category": "behavioral-bias",
+      "tags": [
+        "herd-behavior",
+        "contagion",
+        "mob",
+        "escalation",
+        "groupthink",
+        "panic",
+        "fear"
+      ],
+      "synopsis": "A personal quarrel between two women escalated into a public 'trial by ordeal,' and once one accusation was extracted the mob mechanically applied the same flawed test to new, adjacent targets in a neighboring village.",
+      "signals": [
+        "an isolated dispute or rumor spreading contagiously to an adjacent, superficially similar group (sector/peer stocks)",
+        "a crowd adopting a crude, non-falsifiable pass/fail test as definitive proof",
+        "repeated, mechanical application of the same flawed 'test' to new targets once the first appears to confirm the pattern",
+        "authorities or regulators only intervening after damage has already been done"
+      ],
+      "psychology": "Once a mob commits to a belief, ambiguous evidence (a body floating or sinking) is forced to confirm it; the accusation jumps between adjacent targets purely by association ('as much witches as she was'), and social proof escalates a minor quarrel into sustained collective violence.",
+      "keywords": {
+        "chart": [
+          "sector contagion",
+          "sympathy sell-off",
+          "correlated crash",
+          "copycat panic"
+        ],
+        "news_sentiment": [
+          "contagion",
+          "guilt by association",
+          "sector-wide selloff",
+          "sympathy decline",
+          "mob justice",
+          "trial by ordeal"
+        ]
+      },
+      "content": "In the _Annual Register_ for 1760, an instance of the belief in witchcraft is related, which shews how superstition lingers. A dispute arose in the little village of Glen, in Leicestershire, between two old women, each of whom vehemently accused the other of witchcraft. The quarrel at last ran so high that a challenge ensued, and they both agreed to be tried by the ordeal of swimming. They accordingly stripped to their shifts--procured some men, who tied their thumbs and great toes together, cross-wise, and then, with a cart-rope about their middle, suffered themselves to be thrown into a pool of water. One of them sank immediately, but the other continued struggling a short time upon the surface of the water, which the mob deeming an infallible sign of her guilt, pulled her out, and insisted that she should immediately impeach all her accomplices in the craft. She accordingly told them that, in the neighbouring village of Burton, there were several old women as \"much witches as she was.\" Happily for her, this negative information was deemed sufficient, and a student in astrology, or \"white-witch,\" coming up at the time, the mob, by his direction, proceeded forthwith to Burton in search of all the delinquents. After a little consultation on their arrival, they went to the old woman's house on whom they had fixed the strongest suspicion. The poor old creature on their approach locked the outer door, and from the window of an upstairs room asked what they wanted. They informed her that she was charged with being guilty of witchcraft, and that they were come to duck her; remonstrating with her at the same time upon the necessity of submission to the ordeal, that, if she were innocent, all the world might know it. Upon her persisting in a positive refusal to come down, they broke open the door and carried her out by force, to a deep gravel-pit full of water. They tied her thumbs and toes together and threw her into the water, where they kept her for several minutes, drawing her out and in two or three times by the rope round her middle. Not being able to satisfy themselves whether she were a witch or no, they at last let her go, or, more properly speaking, they left her on the bank to walk home by herself, if she ever recovered. Next day, they tried the same experiment upon another woman, and afterwards upon a third; but, fortunately, neither of the victims lost her life from this brutality. Many of the ringleaders in the outrage were apprehended during the week, and tried before the justices at quarter-sessions. Two of them were sentenced to stand in the pillory and to be imprisoned for a month; and as many as twenty more were fined in small sums for the assault, and bound over to keep the peace for a twelvemonth."
+    },
+    {
+      "title": "Institutionalized Guilt and the Horseshoe Talisman",
+      "concept": "Ritual / Talisman Bias",
+      "category": "behavioral-bias",
+      "tags": [
+        "ritual",
+        "talisman",
+        "superstition",
+        "habit",
+        "folklore",
+        "irrational-attachment",
+        "legend"
+      ],
+      "synopsis": "Decades after any rational basis existed, formal institutions still confessed the 'sin' of repealing witchcraft law, and ordinary people still nailed horseshoes to doors and revisited a haunted-house legend, showing how ritualized beliefs persist by tradition and fear alone, independent of evidence.",
+      "signals": [
+        "a trader or institution continuing a ritual practice (specific indicator, lucky level, seasonal rule) purely 'because it's always been done,' with strong emotional resistance to challenge",
+        "anecdote or legend-driven belief passed down and physically reenacted (e.g., visiting a symbolic level) rather than tested",
+        "hostility toward anyone who tries to remove or debunk the ritual object/rule"
+      ],
+      "psychology": "Ritual offers a false sense of control over uncertainty and fear; because the ritual becomes identity- and community-linked rather than evidence-linked, challenging it provokes disproportionate defensiveness, and the underlying legend is treated as fact regardless of proof.",
+      "keywords": {
+        "chart": [
+          "seasonality pattern",
+          "lucky number level",
+          "round-number support"
+        ],
+        "news_sentiment": [
+          "market superstition",
+          "trading ritual",
+          "folklore trading",
+          "self-fulfilling support level",
+          "legacy belief"
+        ]
+      },
+      "content": "\"So late as the year 1785,\" says Arnot, in his collection and abridgment of _Criminal Trials in Scotland_, \"it was the custom among the sect of Seceders to read from the pulpit an annual confession of sins, national and personal; amongst the former of which was particularly mentioned the 'Repeal by parliament of the penal statute against witches, contrary to the express laws of God.'\"\n\n[Illustration: LADY HATTON'S HOUSE, CROSS STREET, HATTON GARDEN.]\n\nMany houses are still to be found in England with the horse-shoe (the grand preservative against witchcraft) nailed against the threshold. If any over-wise philosopher should attempt to remove them, the chances are that he would have more broken bones than thanks for his interference. Let any man walk into Cross Street, Hatton Garden, and from thence into Bleeding-heart Yard, and learn the tales still told and believed of one house in that neighbourhood, and he will ask himself in astonishment if such things can be in the nineteenth century. The witchcraft of Lady Hatton, the wife of the famous Sir Christopher, so renowned for his elegant dancing in the days of Elizabeth, is as devoutly believed as the Gospels. The room is to be seen where the devil seized her after the expiration of the contract he had made with her, and bore her away bodily to the pit of Tophet: the pump against which he dashed her is still pointed out, and the spot where her heart was found, after he had torn it out of her bosom with his iron claws, has received the name of Bleeding-heart Yard, in confirmation of the story. Whether the horse-shoe still remains upon the door of the haunted house, to keep away other witches, is uncertain. A former inmate relates that, \"about twenty years ago, more than one old woman begged for admittance repeatedly, to satisfy themselves that it was in its proper place. One poor creature, apparently insane, and clothed in rags, came to the door with a tremendous double-knock, as loud as that of a fashionable footman, and walked straight along the passage to the horse-shoe. Great was the wonderment of the inmates, especially when the woman spat upon the horse-shoe, and expressed her sorrow that she could do no harm while it remained there. After spitting upon, and kicking it again and again, she coolly turned round and left the house, without saying a word to any body. This poor creature perhaps intended a joke, but the probability is that she imagined herself a witch. In Saffron Hill, where she resided, her ignorant neighbours gave her that character, and looked upon her with no little fear and aversion.\""
+    },
+    {
+      "title": "Hastings, 1830: Cultivating a Fearsome Reputation and Confirming It by Ordeal",
+      "concept": "Self-Fulfilling Prophecy & Confirmation Bias",
+      "category": "behavioral-bias",
+      "tags": [
+        "self-fulfilling-prophecy",
+        "confirmation-bias",
+        "reputation",
+        "fear",
+        "power",
+        "stubbornness"
+      ],
+      "synopsis": "An old woman leaned into her reputation as a witch because being feared gave her a sense of power, while a fisherman's stoic tolerance of a rigged 'test' was read by onlookers as proof of supernatural ability rather than simple endurance -- both show people interpreting ambiguous behavior to fit and reinforce a story they already believed.",
+      "signals": [
+        "a market figure or entity leaning into a mystique or reputation because notoriety itself confers influence or a following",
+        "onlookers designing an ad hoc 'test' of a belief whose only possible readings reinforce the prior narrative rather than falsify it",
+        "a neutral or mundane explanation (calm under pressure, pain tolerance) being reinterpreted as proof of an extraordinary claim (insider knowledge, special skill)"
+      ],
+      "psychology": "Power and attention derived from a fearsome or mythologized reputation incentivize the individual to sustain the myth ('so dear is power to the human heart'); meanwhile the crowd practices confirmation bias, repeatedly re-running an ambiguous test whose outcomes are read only as validation, never as refutation.",
+      "keywords": {
+        "chart": [
+          "cult stock following",
+          "guru call performance"
+        ],
+        "news_sentiment": [
+          "self-fulfilling prophecy",
+          "confirmation bias",
+          "reputation effect",
+          "guru credibility",
+          "insider knowledge rumor",
+          "cult following"
+        ]
+      },
+      "content": "More than one example of the popular belief in witchcraft occurred in the neighbourhood of Hastings so lately as the year 1830. An aged woman, who resided in the Rope-walk of that town, was so repulsive in her appearance, that she was invariably accused of being a witch by all the ignorant people who knew her. She was bent completely double; and though very old, her eye was unusually bright and malignant. She wore a red cloak, and supported herself on a crutch: she was, to all outward appearance, the very _beau ideal_ of a witch. So dear is power to the human heart, that this old woman actually encouraged the popular superstition; she took no pains to remove the ill impression, but seemed to delight that she, old and miserable as she was, could keep in awe so many happier and stronger fellow-creatures. Timid girls crouched with fear when they met her, and many would go a mile out of their way to avoid her. Like the witches of the olden time, she was not sparing of her curses against those who offended her. The child of a woman who resided within two doors of her was afflicted with lameness, and the mother constantly asserted that the old woman had bewitched her. All the neighbours credited the tale. It was believed, too, that she could assume the form of a cat. Many a harmless puss has been hunted almost to the death by mobs of men and boys, upon the supposition that the animal would start up before them in the true shape of Mother ----.\n\nIn the same town there resided a fisherman, who was the object of unceasing persecution, because it was said that he had sold himself to the devil. It was currently reported that he could creep through a keyhole, and that he had made a witch of his daughter, in order that he might have the more power over his fellows. It was also believed that he could sit on the points of pins and needles and feel no pain. His brother fishermen put him to this test whenever they had an opportunity. In the alehouses which he frequented, they often placed long needles in the cushions of the chairs in such a manner that he could not fail to pierce himself when he sat down. The result of these experiments tended to confirm their faith in his supernatural powers. It was asserted that he never flinched. Such was the popular feeling in the fashionable town of Hastings a few years ago; very probably it is the same now."
+    }
+  ]
+}

@@ -1,0 +1,150 @@
+{
+  "book": "mackay-1841-extraordinary-popular-delusions",
+  "chapter": "45_relics",
+  "passage": 6,
+  "units": [
+    {
+      "title": "Alexius's Insincerity Breeds Universal Distrust",
+      "concept": null,
+      "category": "psychology",
+      "tags": [
+        "distrust",
+        "credibility",
+        "leadership",
+        "reputation",
+        "betrayal",
+        "neutral"
+      ],
+      "synopsis": "Emperor Alexius's repeated insincerity toward the Crusaders eroded trust so thoroughly that his own allies came to regard him as worse than the enemy, showing how a pattern of broken faith destroys credibility even with people who need you as an ally.",
+      "signals": [
+        "repeated use of bribery, intimidation, and cajolery to extract superficial commitments",
+        "a leader demanding symbolic 'homage' or buy-in without substantive follow-through",
+        "allies openly voicing that the counterparty is less trustworthy than declared adversaries",
+        "one party (Raymond de St. Gilles) refusing to comply, signaling a breakdown of consensus trust"
+      ],
+      "psychology": "A pattern of insincere dealing accumulates until the group's collective judgment discounts the actor entirely, regardless of formal authority or promises made.",
+      "keywords": {
+        "chart": [],
+        "news_sentiment": [
+          "credibility erosion",
+          "broken commitments",
+          "trust breakdown",
+          "leadership insincerity",
+          "counterparty risk sentiment"
+        ]
+      },
+      "content": "Alexius, however, had himself to blame, in a great measure, for the indignities he suffered: owing to his insincerity, the Crusaders mistrusted him so much, that it became at last a common saying, that the Turks and Saracens were not such inveterate foes to the Western or Latin Christians as the Emperor Alexius and the Greeks[5]. It would be needless in this sketch, which does not profess to be so much a history of the Crusades, as of the madness of Europe, from which they sprang, to detail the various acts of bribery and intimidation, cajolery and hostility, by which Alexius contrived to make each of the leaders in succession, as they arrived, take the oath of allegiance to him as their suzerain. One way or another he exacted from each the barren homage on which he had set his heart, and they were then allowed to proceed into Asia Minor. One only, Raymond de St. Gilles count of Toulouse, obstinately refused the homage."
+    },
+    {
+      "title": "The Contagious Credulity of a Fearful Crowd",
+      "concept": "Contagious Credulity",
+      "category": "psychology",
+      "tags": [
+        "fear",
+        "rumor",
+        "superstition",
+        "panic",
+        "crowd-belief",
+        "capitulation",
+        "neutral"
+      ],
+      "synopsis": "An unbeaten enemy archer was rumored to be the Devil himself, and this unverified story paralyzed an entire army's morale until one skeptic disproved it by simply shooting him — illustrating how a crowd's credulous belief in an unexamined narrative can be as damaging as the real threat.",
+      "signals": [
+        "a run of unexplained repeated 'wins' by one actor/side attributed to supernatural or unbeatable causes rather than skill or chance",
+        "a rumor spreading unchecked through a group with no one testing it",
+        "visible dismay, hesitation, or paralysis ('dismay ... rapidly paralysing the exertions') spreading through participants who believe the myth",
+        "one dissenting actor who disregards the narrative and tests it directly, breaking the spell for the whole group"
+      ],
+      "psychology": "Mackay explicitly notes the 'contagious credulity of the armies--a credulity which as often led them to the very verge of defeat, as it incited them to victory,' showing that an unverified, fear-driven belief can spread through a group and dictate collective behavior independent of the underlying facts.",
+      "keywords": {
+        "chart": [
+          "unusual streak",
+          "outlier move unexplained",
+          "panic reversal"
+        ],
+        "news_sentiment": [
+          "market rumor",
+          "unverified narrative",
+          "fear spreading",
+          "crowd panic",
+          "myth debunked",
+          "sentiment shock"
+        ]
+      },
+      "content": "Many tales are told of the almost superhuman heroism of the Christian leaders--how one man put a thousand to flight; and how the arrows of the faithful never missed their mark. One anecdote of Godfrey of Bouillon, related by Albert of Aix, is worth recording, not only as shewing the high opinion entertained of his valour, but as shewing the contagious credulity of the armies--a credulity which as often led them to the very verge of defeat, as it incited them to victory. One Turk, of gigantic stature, took his station day by day on the battlements of Nice, and, bearing an enormous bow, committed great havoc among the Christian host. Not a shaft he sped but bore death upon its point; and although the Crusaders aimed repeatedly at his breast, and he stood in the most exposed position, their arrows fell harmless at his feet. He seemed to be invulnerable to attack; and a report was soon spread abroad, that he was no other than the Arch Fiend himself, and that mortal hand could not prevail against him. Godfrey of Bouillon, who had no faith in the supernatural character of the Mussulman, determined, if possible, to put an end to the dismay which was rapidly paralysing the exertions of his best soldiers. Taking a huge cross-bow, he stood forward in front of the army, to try the steadiness of his hand against the much-dreaded archer: the shaft was aimed directly at his heart, and took fatal effect. The Moslem fell amid the groans of the besieged, and the shouts of _Deus adjuva! Deus adjuva!_ the war-cry of the besiegers."
+    },
+    {
+      "title": "Squandering Abundance and Failing to Learn from Famine",
+      "concept": null,
+      "category": "behavioral-bias",
+      "tags": [
+        "overconfidence",
+        "complacency",
+        "greed",
+        "boom-bust",
+        "no-risk-management",
+        "bearish"
+      ],
+      "synopsis": "Each time the Crusaders came into plenty — captured provisions, Antiochetta's pastures, the well-stocked approach to Antioch — they squandered resources through extravagance rather than conserving them, and repeated the same mistake even after already having suffered famine from it, showing how good conditions breed reckless consumption and lessons from past pain are quickly forgotten.",
+      "signals": [
+        "a sudden abundance of resources/capital following a win or windfall",
+        "extravagant, undisciplined consumption or position-sizing immediately after the windfall, with no reserve kept",
+        "the same overextension recurring at the next windfall despite a recent, painful shortage",
+        "self-inflicted scarcity following shortly after abundance ('in less than ten days famine began to stare them in the face')"
+      ],
+      "psychology": "Success and plenty relax discipline and erase the memory of recent hardship; the passage stresses they were 'untaught by the bitter experience of famine' and repeated the identical excess, showing how short-lived the corrective effect of a loss can be once conditions turn favorable again.",
+      "keywords": {
+        "chart": [
+          "overextension after breakout",
+          "blow-off top",
+          "exhaustion after rally"
+        ],
+        "news_sentiment": [
+          "overconfidence after gains",
+          "reckless spending",
+          "windfall squandered",
+          "risk complacency",
+          "repeat mistake after loss"
+        ]
+      },
+      "content": "The latter, who were unaware of the tactics of the enemy, found plenty of provisions in the Turkish camp; but so far from economising these resources, they gave themselves up for several days to the most unbounded extravagance. They soon paid dearly for their heedlessness. ... At length they reached Antiochetta, where they found water in abundance, and pastures for their expiring cattle. Plenty once more surrounded them, and here they pitched their tents. Untaught by the bitter experience of famine, they again gave themselves up to luxury and waste. ... Their force amounted to three hundred thousand fighting men; and we are informed by Raymond d'Argilles, that they had so much provision, that they threw away the greater part of every animal they killed, being so dainty, that they would only eat particular parts of the beast. So insane was their extravagance, that in less than ten days famine began to stare them in the face."
+    },
+    {
+      "title": "Prolonged Hardship Cools Resolve and Triggers Cascading Desertion",
+      "concept": "Capitulation",
+      "category": "psychology",
+      "tags": [
+        "capitulation",
+        "fear",
+        "desertion",
+        "waning-conviction",
+        "herd-behavior",
+        "bearish"
+      ],
+      "synopsis": "As the siege of Antioch dragged on and self-inflicted famine set in, the Crusader leaders' enthusiasm cooled one by one, and when one commander (Faticius) deserted under a pretext, others followed his example — showing how sustained adversity first weakens individual resolve and then spreads into a self-reinforcing wave of abandonment.",
+      "signals": [
+        "a prolonged period of self-inflicted or unexpected hardship following earlier overconfidence",
+        "individual participants quietly detaching or 'intriguing' themselves into safer side positions before the group fully breaks",
+        "visible wavering and loss of zeal among previously committed leaders/participants",
+        "one high-profile departure ('deserted ... under pretence of') followed immediately by others copying the exit"
+      ],
+      "psychology": "Extended, worsening privation erodes commitment gradually rather than all at once; once a credible participant breaks ranks, others use it as cover to exit too, turning individual fatigue into a cascading group capitulation.",
+      "keywords": {
+        "chart": [
+          "capitulation selloff",
+          "volume spike on exit",
+          "breakdown after prolonged decline"
+        ],
+        "news_sentiment": [
+          "investor capitulation",
+          "mass withdrawal",
+          "loss of confidence",
+          "exodus",
+          "waning conviction",
+          "copycat selling"
+        ]
+      },
+      "content": "But with want came a cooling of enthusiasm. The chiefs began to grow weary of the expedition. Baldwin had previously detached himself from the main body of the army, and, proceeding to Edessa, had intrigued himself into the supreme power in that little principality. The other leaders were animated with less zeal than heretofore. Stephen of Chartres and Hugh of Vermandois began to waver, unable to endure the privations which their own folly and profusion had brought upon them. Even Peter the Hermit became sick at heart ere all was over. When the famine had become so urgent that they were reduced to eat human flesh in the extremity of their hunger, Bohemund and Robert of Flanders set forth on an expedition to procure a supply. They were in a slight degree successful; but the relief they brought was not economised, and in two days they were as destitute as before. Faticius, the Greek commander and representative of Alexius, deserted with his division under pretence of seeking for food, and his example was followed by various bodies of Crusaders."
+    }
+  ]
+}

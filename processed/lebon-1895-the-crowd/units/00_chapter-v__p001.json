@@ -1,0 +1,115 @@
+{
+  "book": "lebon-1895-the-crowd",
+  "chapter": "00_chapter-v",
+  "passage": 1,
+  "units": [
+    {
+      "title": "Crowds Are Governed by Impressions, Not Reason or Law",
+      "concept": null,
+      "category": "psychology",
+      "tags": [
+        "crowd-psychology",
+        "irrationality",
+        "sentiment-driven",
+        "herd-behavior",
+        "emotion-over-reason",
+        "neutral"
+      ],
+      "synopsis": "Le Bon argues that crowds cannot be controlled by laws or appeals to rational equity; they respond only to what strikes their imagination or 'seduces' them, illustrated by Napoleon's (via Talleyrand's) mistaken belief that Spaniards would welcome French troops as liberators.",
+      "signals": [
+        "official or 'rational/fair' messaging fails to move public or market sentiment",
+        "crowd reaction defies expert predictions grounded in logic or precedent",
+        "gap between the stated rational narrative and the actual visceral crowd response",
+        "advisers/experts misjudge collective reaction by ignoring group psychology"
+      ],
+      "psychology": "Crowds are moved by impressions and seduction, not by logical argument, legal authority, or perceived fairness; even sophisticated advisers who reason from first principles can badly misjudge how a crowd will actually react.",
+      "keywords": {
+        "chart": [
+          "sentiment divergence from fundamentals",
+          "narrative vs price action",
+          "crowd reaction extremes"
+        ],
+        "news_sentiment": [
+          "public backlash",
+          "policy unpopularity",
+          "investor sentiment misalignment",
+          "narrative rejection",
+          "crowd reaction to intervention"
+        ]
+      },
+      "content": "His most subtle advisers, moreover, did not understand this psychology any better. Talleyrand wrote him that \"Spain would receive his soldiers as liberators.\" It received them as beasts of prey. A psychologist acquainted with the hereditary instincts of the Spanish race would have easily foreseen this reception.\n\nIt is only by obtaining some sort of insight into the psychology of crowds that it can be understood how slight is the action upon them of laws and institutions, how powerless they are to hold any opinions other than those which are imposed upon them, and that it is not with rules based on theories of pure equity that they are to be led, but by seeking what produces an impression on them and what seduces them."
+    },
+    {
+      "title": "The Indirect Tax Illusion — Perceived vs Actual Burden",
+      "concept": "Salience Bias in Cost Perception (Framing Effect)",
+      "category": "behavioral-bias",
+      "tags": [
+        "framing-effect",
+        "salience-bias",
+        "cost-perception",
+        "mental-accounting",
+        "lump-sum-vs-fractional",
+        "crowd-psychology"
+      ],
+      "synopsis": "A burden delivered in small, unnoticed increments (an indirect tax paid in daily fractions) is tolerated far more easily by a crowd than an equal or smaller burden delivered as one visible lump sum, because reaction tracks how vividly a figure strikes the imagination rather than its true total magnitude.",
+      "signals": [
+        "a cost or fee broken into small recurring increments draws little resistance",
+        "an equivalent or smaller cost presented as one aggregated lump sum triggers outsized protest",
+        "crowd/market response tracks the salience and framing of a number rather than its real economic impact",
+        "masses lack the foresight to mentally aggregate small recurring charges into their true total",
+        "policy or pricing framed as 'daily/fractional' versus 'annual/aggregated'"
+      ],
+      "psychology": "The masses judge burdens by how vividly a number strikes the imagination rather than by rational calculation of total cost; a psychologically astute actor (like Napoleon) exploits this, while those who reason from pure theory (ordinary legislators) fail to anticipate that people never act on pure reason.",
+      "keywords": {
+        "chart": [
+          "fee structure impact on demand",
+          "price framing effects",
+          "incremental cost vs lump-sum reaction",
+          "hidden cost drag on returns"
+        ],
+        "news_sentiment": [
+          "tax backlash",
+          "fee transparency debate",
+          "public protest over pricing",
+          "hidden cost sentiment",
+          "framing effect coverage"
+        ]
+      },
+      "content": "For instance, should a legislator, wishing to impose a new tax, choose that which would be theoretically the most just? By no means. In practice the most unjust may be the best for the masses. Should it at the same time be the least obvious, and apparently the least burdensome, it will be the most easily tolerated. It is for this reason that an indirect tax, however exorbitant it be, will always be accepted by the crowd, because, being paid daily in fractions of a farthing on objects of consumption, it will not interfere with the habits of the crowd, and will pass unperceived. Replace it by a proportional tax on wages or income of any other kind, to be paid in a lump sum, and were this new imposition theoretically ten times less burdensome than the other, it would give rise to unanimous protest. This arises from the fact that a sum relatively high, which will appear immense, and will in consequence strike the imagination, has been substituted for the unperceived fractions of a farthing. The new tax would only appear light had it been saved farthing by farthing, but this economic proceeding involves an amount of foresight of which the masses are incapable.\n\nThe example which precedes is of the simplest. Its appositeness will be easily perceived. It did not escape the attention of such a psychologist as Napoleon, but our modern legislators, ignorant as they are of the characteristics of a crowd, are unable to appreciate it. Experience has not taught them as yet to a sufficient degree that men never shape their conduct upon the teaching of pure reason."
+    },
+    {
+      "title": "Psychology, Not the Naturalist's Method, Explains Crowd-Driven Events",
+      "concept": null,
+      "category": "psychology",
+      "tags": [
+        "crowd-psychology",
+        "historical-analysis",
+        "research-method",
+        "mass-behavior",
+        "french-revolution",
+        "neutral"
+      ],
+      "synopsis": "Le Bon contends that major historical and economic phenomena (e.g., the French Revolution) stay incomprehensible under a purely descriptive, naturalist-style method, because such events are driven by moral/psychological forces that naturalism largely ignores.",
+      "signals": [
+        "analysts apply purely descriptive or quantitative methods to crowd-driven events without accounting for group psychology",
+        "historical or market events remain 'incomprehensible' under conventional fact-cataloguing frameworks",
+        "large-scale collective phenomena (revolutions, panics, manias) are propelled by moral/emotional forces rather than measurable material factors alone"
+      ],
+      "psychology": "Crowd-driven historical and economic events are propelled by moral and emotional forces — the 'genius of crowds' — which a purely descriptive, naturalist method fails to capture, leaving even eminent historians to misread events shaped by mass psychology.",
+      "keywords": {
+        "chart": [
+          "mass psychology in historical price events",
+          "market mania case studies",
+          "crowd-driven price moves"
+        ],
+        "news_sentiment": [
+          "crowd psychology analysis",
+          "mass sentiment in historical events",
+          "panic and mania psychology",
+          "behavioral analysis of collective events"
+        ]
+      },
+      "content": "Many other practical applications might be made of the psychology of crowds. A knowledge of this science throws the most vivid light on a great number of historical and economic phenomena totally incomprehensible without it. I shall have occasion to show that the reason why the most remarkable of modern historians, Taine, has at times so imperfectly understood the events of the great French Revolution is, that it never occurred to him to study the genius of crowds. He took as his guide in the study of this complicated period the descriptive method resorted to by naturalists; but the moral forces are almost absent in the case of the phenomena which naturalists have to study. Yet it is precisely these forces that constitute the true mainsprings of history."
+    }
+  ]
+}

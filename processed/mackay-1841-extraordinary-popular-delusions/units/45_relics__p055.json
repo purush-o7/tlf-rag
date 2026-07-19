@@ -1,0 +1,183 @@
+{
+  "book": "mackay-1841-extraordinary-popular-delusions",
+  "chapter": "45_relics",
+  "passage": 55,
+  "units": [
+    {
+      "title": "Turpin the Folk Hero — Public Glorification of a Criminal",
+      "concept": "Halo Effect (Crowd Idealization of a Figure)",
+      "category": "behavioral-bias",
+      "tags": [
+        "neutral",
+        "hero-worship",
+        "halo-effect",
+        "narrative-bias",
+        "folklore",
+        "crowd-psychology",
+        "reputation-inflation"
+      ],
+      "synopsis": "Crowds selectively idealize a notorious criminal, reframing his cruelty and theft as wit, generosity, and courage, showing how a retold and embellished popular narrative can override factual moral assessment.",
+      "signals": [
+        "Popular anecdotes exaggerate a figure's charm or skill while omitting or excusing brutal acts",
+        "Repeated retelling of a story across social circles reinforces admiration over time",
+        "Specific misdeeds get reframed as 'jokes' or examples of 'virtuous' behavior",
+        "Contemporary observers note being 'continually entertained' with flattering versions of the same events"
+      ],
+      "psychology": "Crowd hero-worship / halo effect — the more a story is retold and embellished, the more the public's identification with a 'colorful' figure overrides the negative facts, much as a compelling market narrative around a charismatic promoter or 'genius' trader can eclipse obvious red flags.",
+      "keywords": {
+        "chart": [
+          "narrative-driven rally",
+          "story stock",
+          "cult following"
+        ],
+        "news_sentiment": [
+          "hero worship",
+          "folk hero narrative",
+          "criminal glorification",
+          "charismatic leader bias",
+          "reputation inflation"
+        ]
+      },
+      "content": "Among English thieves of a later date, who has not heard of Claude Duval,\nDick Turpin, Jonathan Wild, and Jack Sheppard, those knights of the road\nand of the town, whose peculiar chivalry formed at once the dread and the\ndelight of England during the eighteenth century? Turpin's fame is unknown\nto no portion of the male population of England after they have attained\nthe age of ten. His wondrous ride from London to York has endeared him to\nthe imagination of millions; his cruelty in placing an old woman upon a\nfire, to force her to tell him where she had hidden her money, is regarded\nas a good joke; and his proud bearing upon the scaffold is looked upon as\na virtuous action. The Abbé le Blanc, writing in 1737, says he was\ncontinually entertained with stories of Turpin--how, when he robbed\ngentlemen, he would generously leave them enough to continue their\njourney, and exact a pledge from them never to inform against him, and how\nscrupulous such gentlemen were in keeping their word. He was one day told\na story with which the relator was in the highest degree delighted.\nTurpin, or some other noted robber, stopped a man whom he knew to be very\nrich, with the usual salutation--\"Your money or your life!\" but not\nfinding more than five or six guineas about him, he took the liberty of\nentreating him, in the most affable manner, never to come out so ill\nprovided; adding that, if he fell in with him, and he had no more than\nsuch a paltry sum, he would give him a good licking. Another story, told\nby one of Turpin's admirers, was of a robbery he had committed upon a Mr.\nC. near Cambridge. He took from this gentleman his watch, his snuff-box,\nand all his money but two shillings, and, before he left him, required his\nword of honour that he would not cause him to be pursued or brought before\na justice. The promise being given, they both parted very courteously.\nThey afterwards met at Newmarket, and renewed their acquaintance. Mr. C.\nkept his word religiously; he not only refrained from giving Turpin into\ncustody, but made a boast that he had fairly won some of his money back\nagain in an honest way. Turpin offered to bet with him on some favourite\nhorse, and Mr. C. accepted the wager with as good a grace as he could have\ndone from the best gentleman in England. Turpin lost his bet and paid it\nimmediately, and was so smitten with the generous behaviour of Mr. C.,\nthat he told him how deeply he regretted that the trifling affair which\nhad happened between them did not permit them to drink together. The\nnarrator of this anecdote was quite proud that England was the birthplace\nof such a highwayman.[46]"
+    },
+    {
+      "title": "The Highwayman's Toll — Extortion Normalized as Custom",
+      "concept": "Normalization of Coercive Extraction",
+      "category": "behavioral-bias",
+      "tags": [
+        "normalization",
+        "status-quo-bias",
+        "compliance",
+        "social-proof",
+        "coercion",
+        "neutral"
+      ],
+      "synopsis": "Travelers routinely set aside a fixed sum as a 'tribute' to robbers, and authorities tolerated the practice, illustrating how a coercive and unfair cost becomes institutionalized custom once it recurs long and widely enough.",
+      "signals": [
+        "A costly or unfair practice becomes described as customary or a 'right' rather than a crime",
+        "Participants pre-adapt behavior (carrying a fixed 'tribute' sum) to accommodate the imposition rather than resist it",
+        "Those who comply passively are treated leniently; those who resist face harsher consequences",
+        "Enforcers/authorities decline to intervene, reinforcing the norm ('watchmen seldom trouble themselves to interfere')"
+      ],
+      "psychology": "Normalization / status-quo bias — once a coercive cost recurs often enough, victims and bystanders stop treating it as abnormal and instead build habitual accommodations around it, much as market participants can normalize recurring inefficiencies (fees, slippage, manipulative practices) as simply 'how it works.'",
+      "keywords": {
+        "chart": [
+          "repeated cost normalization",
+          "habitual friction"
+        ],
+        "news_sentiment": [
+          "normalization of exploitation",
+          "tolerated extraction",
+          "regulatory forbearance",
+          "status quo bias"
+        ]
+      },
+      "content": "[46] The Abbé, in the second volume, in the letter No. 79,\naddressed to Monsieur de Buffon, gives the following curious\nparticulars of the robbers of 1737, which are not without\ninterest at this day, if it were only to shew the vast\nimprovement which has taken place since that period. \"It is\nusual in travelling to put ten or a dozen guineas in a\nseparate pocket, as a tribute to the first that comes to\ndemand them the right of passport, which custom has\nestablished here in favour of the robbers, who are almost the\nonly highway surveyors in England, has made this necessary;\nand accordingly the English call these fellows the 'Gentlemen\nof the Road,' the government letting them exercise their\njurisdiction upon travellers without giving them any great\nmolestation. To say the truth, they content themselves with\nonly taking the money of those who obey without disputing;\nbut notwithstanding their boasted humanity, the lives of\nthose who endeavour to get away are not always safe. They are\nvery strict and severe in levying their impost; and if a man\nhas not wherewithal to pay them, he may run the chance of\ngetting himself knocked on the head for his poverty.\n\n\"About fifteen years ago, these robbers, with the view of\nmaintaining their rights, fixed up papers at the doors of\nrich people about London, expressly forbidding all persons,\nof whatsoever quality or condition, from going out of town\nwithout ten guineas and a watch about them, on pain of death.\nIn bad times, when there is little or nothing to be got on\nthe roads, these fellows assemble in gangs, to raise\ncontributions even in London itself, and the watchmen seldom\ntrouble themselves to interfere with them in their\nvocation.\""
+    },
+    {
+      "title": "Manufacturing a Celebrity — Jack Sheppard's Media Glorification",
+      "concept": "Hype Cycle / Celebrity Contagion",
+      "category": "psychology",
+      "tags": [
+        "hype",
+        "media-amplification",
+        "celebrity",
+        "virality",
+        "narrative",
+        "fomo",
+        "neutral"
+      ],
+      "synopsis": "Jack Sheppard's prison escapes were amplified through prints, a commissioned painting, flattering published verse, and a hit stage pantomime, turning a criminal into a mass-culture celebrity through repeated cross-media exposure alone.",
+      "signals": [
+        "A single dramatic event spawns portraits, prints, and merchandise-like imagery",
+        "Artists and poets publicly celebrate the figure in print, lending cultural legitimacy",
+        "The story is adapted into popular entertainment (a stage pantomime) reaching a mass audience",
+        "Fame and 'topic of conversation' status snowball independent of the person's actual merit or the act's morality"
+      ],
+      "psychology": "Media-driven hype and celebrity contagion — repeated cross-media exposure (visual, poetic, theatrical) manufactures fame and admiration regardless of underlying substance, paralleling how coordinated media/social coverage can inflate a stock, coin, or promoter into a 'must-follow' story.",
+      "keywords": {
+        "chart": [
+          "hype-driven spike",
+          "media-fueled rally",
+          "viral narrative attention"
+        ],
+        "news_sentiment": [
+          "celebrity glorification",
+          "media hype cycle",
+          "viral fame",
+          "narrative amplification",
+          "cult status"
+        ]
+      },
+      "content": "Not less familiar to the people of England is the career of Jack Sheppard,\nas brutal a ruffian as ever disgraced his country, but who has claims upon\nthe popular admiration which are very generally acknowledged. He did not,\nlike Robin Hood, plunder the rich to relieve the poor, nor rob with an\nuncouth sort of courtesy, like Turpin; but he escaped from Newgate with\nthe fetters on his limbs. This achievement, more than once repeated, has\nencircled his felon brow with the wreath of immortality, and made him\nquite a pattern thief among the populace. He was no more than twenty-three\nyears of age at the time of his execution, and he died much pitied by the\ncrowd. His adventures were the sole topics of conversation for months; the\nprint-shops were filled with his effigies, and a fine painting of him was\nmade by Sir Richard Thornhill. The following complimentary verses to the\nartist appeared in the _British Journal_ of November 28th, 1724:\n\n\"Thornhill! 'tis thine to gild with fame\nTh' obscure, and raise the humble name;\nTo make the form elude the grave,\nAnd Sheppard from oblivion save!\n\nApelles Alexander drew--\nCæsar is to Aurelius due;\nCromwell in Lilly's works doth shine,\nAnd Sheppard, Thornhill, lives in thine!\"\n\nThis was a very equivocal sort of compliment, and might have meant, that\nif Apelles were worthy to paint a monarch, Thornhill was worthy to paint a\nthief. But the artist did not view it in that light, nor did the public;\nfor they considered the verses to be very neat, pointed, and flattering.\nSo high was Jack's fame, that he was thought a very fit subject for the\nstage; and a pantomime entertainment, called \"_Harlequin Jack Sheppard_,\"\nwas devised by one Thurmond, and brought out with considerable success at\nDrury Lane Theatre. All the scenes were painted from nature, including the\npublic-house that the robber frequented in Clare Market, and the condemned\ncell from which he had made his escape in Newgate.[47]"
+    },
+    {
+      "title": "Contagion — Youth Imitating Jack Sheppard After Media Exposure",
+      "concept": "Social/Behavioral Contagion",
+      "category": "behavioral-bias",
+      "tags": [
+        "contagion",
+        "imitation",
+        "fomo",
+        "escalation",
+        "risk",
+        "youth",
+        "bearish-consequence"
+      ],
+      "synopsis": "Prison-school interviews with boys show direct testimony that exposure to Jack Sheppard's glamorized stage exploits led them to steal from family and employers to fund repeat theatre visits — a documented chain from popular glorification to imitative, escalating, destructive behavior.",
+      "signals": [
+        "Individuals cite a popular hyped story as the direct trigger for their own risky or dishonest action",
+        "Escalating repeat engagement ('went many times') once initially hooked",
+        "Increasingly risky or dishonest funding methods used to sustain repeated participation (stealing from a parent's pocket, borrowing under a false name)",
+        "Explicit admiration/identification statements ('I thought this... was a clever fellow... I think I should be as clever as him')",
+        "Wide ambient promotion (posters/pictures 'about the streets and on the walls') reinforcing the behavior"
+      ],
+      "psychology": "Social contagion / observational modeling — exposure to a glamorized narrative of transgression lowers the psychological barrier to imitating it, and repeated exposure deepens commitment and escalates the risk taken to sustain it, similar to retail participants repeatedly chasing a hyped trade and escalating exposure to keep participating.",
+      "keywords": {
+        "chart": [
+          "repeat retail buying",
+          "escalating exposure",
+          "fomo-driven reentry"
+        ],
+        "news_sentiment": [
+          "copycat behavior",
+          "social contagion",
+          "imitation effect",
+          "youth risk-taking",
+          "media influence on behavior"
+        ]
+      },
+      "content": "[47] Since the publication of the first edition of this volume,\nJack Sheppard's adventures have been revived. A novel upon\nthe real or fabulous history of the burglar has afforded, by\nits extraordinary popularity, a further exemplification of\nthe allegations in the text. The _Sixth Report of the\nInspector of Prisons for the Northern Districts of England_\ncontains a mass of information upon the pernicious effect of\nsuch romances, and of the dramas founded upon them. The\nInspector examined several boys attending the prison school\nin the New Bailey at Manchester, from whose evidence the\nfollowing passages bearing upon the subject are extracted:\n\n\"J. L. (aged 14). The first time I was ever at the theatre\nwas to see _Jack Sheppard_. There were two or three boys near\nto the house who were going, and they asked me. I took\nsixpence from the money I used to lay up weekly for clothes.\nThe next time I went, which was the week after, I borrowed\nthe money from a boy; I returned it to him the Saturday\nafter. I then went many times. I took the money from my\nmother out of her pocket as she was sitting down, and I\nbeside her. There was more than sixpence in her pocket. I got\na great love for the theatre, and stole from people often to\nget there. _I thought this Jack Sheppard was a clever fellow_\nfor making his escape and robbing his master. _If I could get\nout of gaol, I think I should be as clever as him_: but,\nafter all his exploits, he got done at last. I have had the\nbook out of a library at Dole Field. I had paid two-pence a\nbook for three volumes. I also got _Richard Turpin_, in two\nvolumes, and paid the same. I have seen _Oliver Twist_, and\nthink the Artful Dodger is very like some of the boys here. I\nam here for picking a pocket of 25l.\n\n\"H. C. (aged 15). When we came to Manchester, I went to the\nplay, and saw _Jack Sheppard_ the first night it came out.\nThere were pictures of him about the streets on boards and on\nthe walls; one of them was his picking a pocket in the\nchurch. I liked _Jack Sheppard_ much. I had not been in\nprison there. I was employed in a warehouse at 6s. 6d.\na-week, and was allowed 6d. out of it for myself, and with\nthat I went regularly to the play. I saw _Jack Sheppard_\nafterwards four times in one week. I got the money out of my\nmoney-bag by stealth, and without my master's knowledge. I\nonce borrowed 10s. in my mother's name from Mrs. ----, a\nshopkeeper, with whom she used to deal; I went to the play\nwith it.\n\n\"J. M'D. (aged 15). I have heard of _Jack Sheppard_: a lad\nwhom I know told me of it, who had seen it, and said it was\n_rare fun_ to see him break out of prison.\n\n\"J. L. (aged 11). Has been to the play twice, and seen _Jack\nSheppard_. Went with his brother the first time, and by\nhimself the second. I took the money to go a second time out\nof mother's house, off the chimney-piece, where she had left\na sixpence. It was the first night _Jack Sheppard_ was\nplayed. There was great talk about it, and there were nice\npictures about it all over the walls. I thought him a very\nclever fellow; but Blueskin made the most fun. I first went\nto the markets, and begun by stealing apples. I also knew a\nlad, ----, who has been transported, and went with him two or\nthree times. The most I ever got was 10s. out of a till.\"\n\nThe Inspector's _Report on Juvenile Delinquency at Liverpool_\ncontains much matter of the same kind; but sufficient has\nbeen already quoted to shew the injurious effects of the\ndeification of great thieves by thoughtless novelists."
+    },
+    {
+      "title": "The Street-Preacher's Sermon — Rationalizing Fascination with a Criminal",
+      "concept": "Moral Rationalization of Popular Fascination",
+      "category": "psychology",
+      "tags": [
+        "rationalization",
+        "cognitive-dissonance",
+        "narrative-reframing",
+        "irony",
+        "authority-endorsement",
+        "neutral"
+      ],
+      "synopsis": "Rather than condemning the public's obsession with Jack Sheppard, a street-preacher repurposes his prison-break into a spiritual allegory for salvation, showing how even a moral authority bends an entrenched popular narrative into a legitimizing story instead of opposing it.",
+      "signals": [
+        "An authority figure repurposes a widely known, disreputable story into an approving analogy rather than condemning it",
+        "The reframing borrows the emotional appeal and detailed imagery of the original hype (each physical feat mapped to a virtue)",
+        "Audience engagement is preserved by working within the existing popular narrative instead of rejecting it outright"
+      ],
+      "psychology": "Rationalization / cognitive dissonance resolution — rather than resisting an already-entrenched popular narrative, even would-be critics adapt and legitimize it, showing how pervasive crowd enthusiasm can co-opt dissenting voices, akin to skeptics eventually framing a mania in terms that still validate the crowd's enthusiasm.",
+      "keywords": {
+        "chart": [],
+        "news_sentiment": [
+          "narrative co-optation",
+          "rationalized mania",
+          "authority endorsement of hype",
+          "reframing skepticism"
+        ]
+      },
+      "content": "The Rev. Mr. Villette, the editor of the _Annals of Newgate_, published in\n1754, relates a curious sermon, which he says a friend of his heard\ndelivered by a street-preacher about the time of Jack's execution. The\norator, after animadverting on the great care men took of their bodies,\nand the little care they bestowed upon their souls, continued as follows,\nby way of exemplifying the position:--\"We have a remarkable instance of\nthis in a notorious malefactor, well known by the name of Jack Sheppard.\nWhat amazing difficulties has he overcome! what astonishing things has he\nperformed! and all for the sake of a stinking, miserable carcass, hardly\nworth the hanging! How dexterously did he pick the chain of his padlock\nwith a crooked nail! how manfully he burst his fetters asunder, climb up\nthe chimney, wrench out an iron bar, break his way through a stone wall,\nmake the strong door of a dark entry fly before him, till he got upon the\nleads of the prison, then, fixing a blanket to the wall with a spike, he\nstole out of the chapel! How intrepidly did he descend to the top of the\nturner's house! how cautiously pass down the stair, and make his escape to\nthe street-door!\n\n\"Oh, that ye were all like Jack Sheppard! Mistake me not, my brethren--I\ndon't mean in a carnal, but in a spiritual sense; for I propose to\nspiritualise these things. What a shame it would be if we should not think\nit worth our while to take as much pains, and employ as many deep thoughts\nto save our souls as he has done to preserve his body!\n\n\"Let me exhort ye, then, to open the locks of your hearts with the nail of\nrepentance! Burst asunder the fetters of your beloved lusts, mount the\nchimney of hope, take from thence the bar of good resolution, break\nthrough the stone wall of despair, and all the strongholds in the dark\nentry of the valley of the shadow of death! Raise yourselves to the leads\nof divine meditation, fix the blanket of faith with the spike of the\nChurch, let yourselves down to the turner's house of resignation, and\ndescend the stairs of humility! So shall you come to the door of\ndeliverance from the prison of iniquity, and escape the clutches of that\nold executioner the devil!\""
+    }
+  ]
+}

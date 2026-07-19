@@ -1,0 +1,176 @@
+{
+  "book": "mackay-1841-extraordinary-popular-delusions",
+  "chapter": "41_present-state-of-alchymy",
+  "passage": 4,
+  "units": [
+    {
+      "title": "The Diamond Test: A Vague Answer Cements a Prophet's Reputation",
+      "concept": "Illusion of Skill (Cold Reading)",
+      "category": "behavioral-bias",
+      "tags": [
+        "psychology",
+        "illusion-of-skill",
+        "confirmation-bias",
+        "forecasting",
+        "neutral",
+        "authority-bias"
+      ],
+      "synopsis": "King Henry tests Nixon by hiding a diamond himself; Nixon's generic proverb-answer is accepted as proof of genuine prophetic power, and royal endorsement thereafter makes every subsequent utterance sacred.",
+      "signals": [
+        "a single ambiguous but plausible-sounding answer treated as decisive proof of skill",
+        "the test itself was rigged/self-referential (the questioner already knew the answer)",
+        "one authority figure's belief cascades into institutional credibility (words 'taken down')"
+      ],
+      "psychology": "People conflate one lucky or generically-worded 'hit' with genuine predictive skill, especially once a powerful authority figure publicly endorses it — after which all further claims from that source are accepted uncritically.",
+      "keywords": {
+        "chart": [
+          "analyst call accuracy",
+          "guru track record",
+          "one-hit prediction"
+        ],
+        "news_sentiment": [
+          "market guru credibility",
+          "expert forecast track record",
+          "prophet trader"
+        ]
+      },
+      "content": "It was not long before the fame of the new prophet reached the ears of the\nking, who expressed a wish to see and converse with him. A messenger was\naccordingly despatched to bring him to court; but long before he reached\nCheshire, Nixon knew and dreaded the honours that awaited him. Indeed it\nwas said, that at the very instant the king expressed the wish, Nixon was,\nby supernatural means, made acquainted with it, and that he ran about the\ntown of Over in great distress of mind, calling out, like a madman, that\nHenry had sent for him, and that he must go to court, and be _clammed_,\nthat is, starved to death. These expressions excited no little wonder;\nbut, on the third day, the messenger arrived, and carried him to court,\nleaving on the minds of the good people of Cheshire an impression that\ntheir prophet was one of the greatest ever born. On his arrival King Henry\nappeared to be troubled exceedingly at the loss of a valuable diamond, and\nasked Nixon if he could inform him where it was to be found. Henry had\nhidden the diamond himself, with a view to test the prophet's skill.\nGreat, therefore, was his surprise when Nixon answered him in the words of\nthe old proverb, \"Those who hide can find.\" From that time forth the king\nimplicitly believed that he had the gift of prophecy, and ordered all his\nwords to be taken down."
+    },
+    {
+      "title": "Self-Fulfilling Fear: Nixon's Death by Starvation",
+      "concept": "Self-Fulfilling Prophecy",
+      "category": "behavioral-bias",
+      "tags": [
+        "fear",
+        "self-fulfilling-prophecy",
+        "neglect",
+        "panic",
+        "psychology",
+        "neutral"
+      ],
+      "synopsis": "Nixon obsessively feared starvation despite being well-fed; when his caretaker was called away and forgot him, he was in fact starved to death, fulfilling his own persistent warning.",
+      "signals": [
+        "a persistent, repeated warning of a specific bad outcome despite no current evidence for it",
+        "those responsible for risk oversight dismiss the warning and become distracted by other urgent matters",
+        "neglect during a moment of institutional disruption converts a feared-but-unlikely outcome into reality"
+      ],
+      "psychology": "An individual's fixation on a specific feared outcome, combined with dismissive caretakers and a sudden lapse in oversight, produced exactly the outcome that was warned against — illustrating how ignored risk warnings and neglected safeguards can turn a feared scenario into a realized one.",
+      "keywords": {
+        "chart": [
+          "liquidity crisis",
+          "panic selling",
+          "neglected risk",
+          "black swan"
+        ],
+        "news_sentiment": [
+          "self-fulfilling prophecy",
+          "ignored warning",
+          "market panic"
+        ]
+      },
+      "content": "During all the time of his residence at court he was in constant fear of\nbeing starved to death, and repeatedly told the king that such would be\nhis fate, if he were not allowed to depart, and return into his own\ncountry. Henry would not suffer it, but gave strict orders to all his\nofficers and cooks to give him as much to eat as he wanted. He lived so\nwell, that for some time he seemed to be thriving like a nobleman's\nsteward, and growing as fat as an alderman. One day the king went out\nhunting, when Nixon ran to the palace gate, and entreated on his knees\nthat he might not be left behind to be starved. The king laughed, and\ncalling an officer, told him to take especial care of the prophet during\nhis absence, and rode away to the forest. After his departure, the\nservants of the palace began to jeer at and insult Nixon, whom they\nimagined to be much better treated than he deserved. Nixon complained to\nthe officer, who, to prevent him from being further molested, locked him\nup in the king's own closet, and brought him regularly his four meals a\nday. But it so happened that a messenger arrived from the king to this\nofficer, requiring his immediate presence at Winchester, on a matter of\nlife and death. So great was his haste to obey the king's command, that he\nmounted on the horse behind the messenger, and rode off, without bestowing\na thought upon poor Nixon. He did not return till three days afterwards,\nwhen, remembering the prophet for the first time, he went to the king's\ncloset, and found him lying upon the floor, starved to death, as he had\npredicted."
+    },
+    {
+      "title": "Vague Prophecies Retrofitted to Fit Any Event After the Fact",
+      "concept": "Confirmation Bias / Retrofitted Prediction",
+      "category": "behavioral-bias",
+      "tags": [
+        "confirmation-bias",
+        "vague-forecast",
+        "hindsight-bias",
+        "psychology",
+        "neutral",
+        "pundit-forecast"
+      ],
+      "synopsis": "Nixon's cryptic verses are retroactively matched to real historical events (Culloden, executions), while unfulfilled ones are excused as 'some event will doubtless be twisted to fit them' — showing how ambiguous predictions are always claimed as accurate in hindsight.",
+      "signals": [
+        "cryptic, symbolic language with no specific date, name, or measurable outcome",
+        "believers pattern-match the vague wording onto whatever notable event later occurs",
+        "unfulfilled predictions are left open-ended ('happily... the prophet said nothing of the year') so failure can never be confirmed",
+        "a hierarchy of forecasters (almanac-makers vs. grand prophets) whose reputations rest on the same retrofitting mechanism"
+      ],
+      "psychology": "Once a forecaster acquires a reputation, believers stretch deliberately ambiguous language to match whatever actually happens, crediting 'hits' while never crediting misses — the same mechanism that lets vague market calls ('a correction is coming') be claimed as accurate no matter what the market does.",
+      "keywords": {
+        "chart": [
+          "vague market call",
+          "prediction accuracy retrofit",
+          "analyst hindsight bias"
+        ],
+        "news_sentiment": [
+          "market prophecy fulfilled",
+          "pundit prediction hindsight",
+          "unfalsifiable forecast"
+        ]
+      },
+      "content": "Among the prophecies of his which are believed to have been fulfilled are\nthe following, which relate to the times of the Pretender:\n\n\"_A great man shall come into England,\nBut the son of a king\nShall take from him the victory._\"\n\n\"_Crows shall drink the blood of many nobles,\nAnd the North shall rise against the South._\"\n\n\"_The coek of the North shall be made to flee,\nAnd his feather be plucked for his pride,\nThat he shall almost curse the day that he was born._\"\n\nAll these, say his admirers, are as clear as the sun at noon-day. The\nfirst denotes the defeat of Prince Charles Edward, at the battle of\nCulloden, by the Duke of Cumberland; the second, the execution of Lords\nDerwentwater, Balmerino, and Lovat; and the third, the retreat of the\nPretender from the shores of Britain. Among the prophecies that still\nremain to be accomplished are the following:\n\n\"_Between seven, eight, and nine,\nIn England wonders shall be seen;\nBetween nine and thirteen\nAll sorrow shall be done._\"\n\n\"_Through our own money and our men\nShall a dreadful war begin.\nBetween the sickle and the suck\nAll England shall have a pluck._\"\n\n\"_Foreign nations shall invade England with snow on their helmets, and\nshall bring plague, famine, and murder in the skirts of their garments._\"\n\n\"_The town of Nantwich shall be swept away by a flood._\"\n\nOf the two first of these no explanation has yet been attempted; but some\nevent or other will doubtless be twisted into such a shape as will fit\nthem. The third, relative to the invasion of England by a nation with snow\non their helmets, is supposed by the old women to foretell most clearly a\ncoming war with Russia. As to the last, there are not a few in the town\nmentioned who devoutly believe that such will be its fate. Happily for\ntheir peace of mind, the prophet said nothing of the year that was to\nwitness the awful calamity; so that they think it as likely to be two\ncenturies hence as now.\n\nThe popular biographers of Nixon conclude their account of him by saying,\nthat \"his prophecies are by some persons thought fables; yet by what has\ncome to pass, it is now thought, and very plainly appears, that most of\nthem have proved, or will prove, true; for which we, on all occasions,\nought not only to exert our utmost might to repel by force our enemies,\nbut to refrain from our abandoned and wicked course of life, and to make\nour continual prayer to God for protection and safety.\" To this, though a\n_non sequitur_, every one will cry, Amen!\n\nBesides the prophets, there have been the almanac-makers Lilly, Poor\nRobin, Partridge, and Francis Moore physician, in England and Matthew\nLaensbergh, in France and Belgium. But great as were their pretensions,\nthey were modesty itself in comparison with Merlin, Shipton, and Nixon,\nwho fixed their minds upon higher things than the weather, and were not so\nrestrained as to prophesy for only one year at a time. After such prophets\nthe almanac-makers hardly deserve to be mentioned; not even the renowned\nPartridge, whose prognostications set all England agog in 1708, and whose\ndeath while still alive was so pleasantly and satisfactorily proved by\nIsaac Bickerstaff. The anti-climax would be too palpable, and they and\ntheir doings must be left uncommemorated."
+    },
+    {
+      "title": "Man's Vanity and the Presumption of Predicting the Future",
+      "concept": "Overconfidence Bias / Illusion of Control",
+      "category": "behavioral-bias",
+      "tags": [
+        "overconfidence",
+        "illusion-of-control",
+        "vanity",
+        "psychology",
+        "neutral",
+        "forecasting-desire"
+      ],
+      "synopsis": "Mackay argues that man's inflated sense of self-importance drives the presumptuous belief that the universe (stars, fate) exists to signal his personal destiny, giving rise to countless pseudo-sciences of prediction.",
+      "signals": [
+        "widespread compulsion to 'pierce the darkness of futurity' despite no genuine ability to do so",
+        "belief that vast external forces (stars, omens) exist specifically to forewarn the individual",
+        "proliferation of named 'sciences' (astrology, augury, necromancy, geomancy, palmistry) built purely on the desire to know the future",
+        "curiosity about the future present 'in every breast' and resistant to reason"
+      ],
+      "psychology": "An inflated sense of one's own importance in the scheme of creation makes people believe cosmic and worldly events exist to prognosticate their personal fate; only sustained self-examination and acceptance of uncertainty can counter this innate craving to know what is unknowable.",
+      "keywords": {
+        "chart": [
+          "market astrology",
+          "technical analysis overconfidence",
+          "prediction system"
+        ],
+        "news_sentiment": [
+          "overconfident forecaster",
+          "illusion of control investing",
+          "market prophecy demand"
+        ]
+      },
+      "content": "FORTUNE-TELLING.\n\nAnd men still grope t' anticipate\nThe cabinet designs of Fate;\nApply to wizards to foresee\nWhat shall and what shall never be.\n_Hudibras_, part iii. canto 3.\n\nIn accordance with the plan laid down, we proceed to the consideration of\nthe follies into which men have been led by their eager desire to pierce\nthe thick darkness of futurity. God himself, for his own wise purposes,\nhas more than once undrawn the impenetrable veil which shrouds those awful\nsecrets; and, for purposes just as wise, he has decreed that, except in\nthese instances, ignorance shall be our lot for ever. It is happy for man\nthat he does not know what the morrow is to bring forth; but, unaware of\nthis great blessing, he has, in all ages of the world, presumptuously\nendeavoured to trace the events of unborn centuries, and anticipate the\nmarch of time. He has reduced this presumption into a study. He has\ndivided it into sciences and systems without number, employing his whole\nlife in the vain pursuit. Upon no subject has it been so easy to deceive\nthe world as upon this. In every breast the curiosity exists in a greater\nor less degree, and can only be conquered by a long course of\nself-examination, and a firm reliance that the future would not be hidden\nfrom our sight, if it were right that we should be acquainted with it.\n\nAn undue opinion of our own importance in the scale of creation is at the\nbottom of all our unwarrantable notions in this respect. How flattering to\nthe pride of man to think that the stars in their courses watch over him,\nand typify, by their movements and aspects, the joys or the sorrows that\nawait him! He, less in proportion to the universe than the all-but\ninvisible insects that feed in myriads on a summer's leaf are to this\ngreat globe itself, fondly imagines that eternal worlds were chiefly\ncreated to prognosticate his fate. How we should pity the arrogance of the\nworm that crawls at our feet, if we knew that it also desired to know the\nsecrets of futurity, and imagined that meteors shot athwart the sky to\nwarn it that a tom-tit was hovering near to gobble it up; that storms and\nearthquakes, the revolutions of empires, or the fall of mighty monarchs,\nonly happened to predict its birth, its progress, and its decay! Not a\nwhit less presuming has man shewn himself; not a whit less arrogant are\nthe sciences, so called, of astrology, augury, necromancy, geomancy,\npalmistry, and divination of every kind."
+    },
+    {
+      "title": "Institutionalized Forecasting: Astrology's Golden Age at Court",
+      "concept": "Herding into a Sanctioned Forecasting Industry",
+      "category": "behavioral-bias",
+      "tags": [
+        "herding",
+        "institutional-endorsement",
+        "forecasting-industry",
+        "historical",
+        "neutral",
+        "authority-bias"
+      ],
+      "synopsis": "In the 16th–17th centuries astrology (often paired with alchemy) became state-sanctioned, with monarchs and governments across Europe employing astrologers to guide decisions from marriages to military campaigns.",
+      "signals": [
+        "forecasters bundling multiple unverifiable claims together (alchemy's elixir of life + astrology's future-telling) to boost combined credibility",
+        "government and royal patronage legitimizing an entire industry of prediction",
+        "a large population of named and 'nameless' practitioners in every town, signaling mainstream demand rather than fringe belief",
+        "predictions applied to practical decisions (timing of journeys, marriages, business launches, military campaigns)"
+      ],
+      "psychology": "When institutions and authorities (kings, governments) visibly rely on a class of forecasters, belief in that forecasting discipline becomes normalized and self-reinforcing across society, regardless of whether the underlying predictive claims have any real validity.",
+      "keywords": {
+        "chart": [
+          "institutional herding",
+          "consensus forecast reliance",
+          "sanctioned prediction industry"
+        ],
+        "news_sentiment": [
+          "official forecaster endorsement",
+          "state-sanctioned prediction",
+          "market consensus herding"
+        ]
+      },
+      "content": "Leaving out of view the oracles of pagan antiquity and religious\npredictions in general, and confining ourselves solely to the persons who,\nin modern times, have made themselves most conspicuous in foretelling the\nfuture, we shall find that the sixteenth and seventeenth centuries were\nthe golden age of these impostors. Many of them have been already\nmentioned in their character of alchymists. The union of the two\npretensions is not at all surprising. It was to be expected that those who\nassumed a power so preposterous as that of prolonging the life of man for\nseveral centuries, should pretend, at the same time, to foretell the\nevents which were to mark that preternatural span of existence. The world\nwould as readily believe that they had discovered all secrets, as that\nthey had only discovered one. The most celebrated astrologers of Europe,\nthree centuries ago, were alchymists. Agrippa, Paracelsus, Dr. Dee, and\nthe Rosicrucians, all laid as much stress upon their knowledge of the days\nto come, as upon their pretended possession of the philosopher's stone and\nthe elixir of life. In their time, ideas of the wonderful, the diabolical,\nand the supernatural, were rifer than ever they were before. The devil or\nthe stars were universally believed to meddle constantly in the affairs of\nmen; and both were to be consulted with proper ceremonies. Those who were\nof a melancholy and gloomy temperament betook themselves to necromancy and\nsorcery; those more cheerful and aspiring devoted themselves to astrology.\nThe latter science was encouraged by all the monarchs and governments of\nthat age. In England, from the time of Elizabeth to that of William and\nMary, judicial astrology was in high repute. During that period flourished\nDrs. Dee, Lamb, and Forman; with Lilly, Booker, Gadbury, Evans, and scores\nof nameless impostors in every considerable town and village in the\ncountry, who made it their business to cast nativities, aid in the\nrecovery of stolen goods, prognosticate happy or unhappy marriages,\npredict whether journeys would be prosperous, and note lucky moments for\nthe commencement of any enterprise, from the setting up of a cobbler's\nshop to the marching of an army."
+    }
+  ]
+}

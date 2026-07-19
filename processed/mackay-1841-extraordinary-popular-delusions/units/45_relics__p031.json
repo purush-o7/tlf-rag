@@ -1,0 +1,150 @@
+{
+  "book": "mackay-1841-extraordinary-popular-delusions",
+  "chapter": "45_relics",
+  "passage": 31,
+  "units": [
+    {
+      "title": "Fabricated Testimony Triggers Mass Persecution (The Lancashire Witches)",
+      "concept": "Coerced False-Witness Cascade",
+      "category": "psychology",
+      "tags": [
+        "fear",
+        "credulity",
+        "fabricated-evidence",
+        "mob-justice",
+        "unverified-claim",
+        "historical",
+        "capitulation"
+      ],
+      "synopsis": "A boy coached by his father told a vivid, confidently delivered but entirely fabricated story of witchcraft that was accepted without scrutiny by authorities, triggering mass arrests and executions while the true perpetrators of the fraud went unpunished.",
+      "signals": [
+        "an uncorroborated, single-source account delivered with unusual confidence and detail",
+        "the storyteller or their backers stand to profit financially from the story being believed",
+        "authorities act on the claim without independent verification",
+        "escalation from one accusation to dozens of arrests based on the same unverified source"
+      ],
+      "psychology": "Listeners equated confident, detailed delivery with truthfulness and let existing fear of witchcraft override the need for corroborating evidence; the accuser's father exploited the resulting climate of fear for financial extortion.",
+      "keywords": {
+        "chart": [
+          "unverified rumor spike",
+          "single-source news gap up",
+          "story-driven rally with no confirmation"
+        ],
+        "news_sentiment": [
+          "unverified rumor",
+          "uncorroborated single source claim",
+          "fabricated story credibility",
+          "extortion tied to rumor"
+        ]
+      },
+      "content": "Every one has heard of the \"Lancashire witches,\" a phrase now used to compliment the ladies of that county for their bewitching beauty; but it is not every one who has heard the story in which it originated. A villanous boy, named Robinson, was the chief actor in the tragedy. He confessed many years afterwards that he had been suborned by his father and other persons to give false evidence against the unhappy witches whom he brought to the stake. The time of this famous trial was about the year 1634. This boy Robinson, whose father was a wood-cutter, residing on the borders of Pendle Forest, in Lancashire, spread abroad many rumours against one Mother Dickenson, whom he accused of being a witch. These rumours coming to the ears of the local magistracy, the boy was sent for and strictly examined. He told the following extraordinary story without hesitation or prevarication, and apparently in so open and honest a manner, that no one who heard him doubted the truth of it. He said, that as he was roaming about in one of the glades of the forest, amusing himself by gathering blackberries, he saw two greyhounds before him, which he thought at the time belonged to some gentleman of the neighbourhood. Being fond of sport, he proposed to have a course; and a hare being started, he incited the hounds to run. Neither of them would stir. Angry at the beasts, he seized hold of a switch, with which he was about to punish them, when one of them suddenly started up in the form of a woman, and the other of a little boy. He at once recognised the woman to be the witch Mother Dickenson. She offered him some money to induce him to sell his soul to the devil; but he refused. Upon this she took a bridle out of her pocket, and shaking it over the head of the other little boy, he was instantly turned into a horse. Mother Dickenson then seized him in her arms, sprang upon the horse, and placing him before her, rode with the swiftness of the wind over forests, fields, bogs, and rivers, until they came to a large barn. The witch alighted at the door, and, taking him by the hand, led him inside. There he saw seven old women pulling at seven halters which hung from the roof. As they pulled, large pieces of meat, lumps of butter, loaves of bread, basins of milk, hot puddings, black puddings, and other rural dainties, fell from the halters on to the floor. While engaged in this charm, they made such ugly faces, and looked so fiendish, that he was quite frightened. After they had pulled in this manner enough for an ample feast, they set-to, and shewed, whatever might be said of the way in which their supper was procured, that their epicurism was a little more refined than that of the Scottish witches, who, according to Gellie Duncan's confession, feasted upon dead men's flesh in the old kirk of Berwick. The boy added, that as soon as supper was ready, many other witches came to partake of it, several of whom he named.\n\nIn consequence of this story, many persons were arrested, and the boy Robinson was led about from church to church, in order that he might point out to the officers by whom he was accompanied the hags he had seen in the barn. Altogether, about twenty persons were thrown into prison; eight of them were condemned to die, including Mother Dickenson, upon this evidence alone, and executed accordingly. Among the wretches who concocted this notable story, not one was ever brought to justice for his perjury; and Robinson, the father, gained considerable sums by threatening persons who were rich enough to buy off exposure."
+    },
+    {
+      "title": "The Witch-Finder General: Paid Incentives and Rigged, Unfalsifiable Tests",
+      "concept": "Perverse Incentive with Unfalsifiable Confirmation Test",
+      "category": "behavioral-bias",
+      "tags": [
+        "confirmation-bias",
+        "perverse-incentive",
+        "paid-promoter",
+        "unfalsifiable-test",
+        "fear",
+        "authority-bias",
+        "no-win-scenario"
+      ],
+      "synopsis": "Matthew Hopkins built a lucrative trade as 'Witch-finder General' by charging fees per town and per conviction, applying tests (swimming, prayer recitation, counting tears, watching for an 'imp') so rigged that almost any outcome could be read as proof of guilt.",
+      "signals": [
+        "an evaluator paid per positive finding, creating a direct financial incentive to find guilt",
+        "a test where both possible outcomes (sinking or floating, weeping or not) are interpreted as confirming the same predetermined conclusion",
+        "vague, subjective failure criteria (a missed word, an incoherent syllable) that let the examiner call a failure at will",
+        "prolonged deprivation or duress used to elicit a 'confession' that fits the examiner's thesis"
+      ],
+      "psychology": "A financially motivated examiner exploited existing fear of witchcraft, designing tests with no genuine falsifiable outcome so that confirmation of guilt was virtually guaranteed regardless of the accused's actual behavior.",
+      "keywords": {
+        "chart": [
+          "indicator that confirms every price move as the same signal",
+          "curve-fit rule with no falsifiable failure case",
+          "paid analyst always bullish regardless of data"
+        ],
+        "news_sentiment": [
+          "paid promoter incentive",
+          "conflict of interest in analyst fees",
+          "unfalsifiable claim",
+          "confirmation bias in evaluation criteria"
+        ]
+      },
+      "content": "Among the ill-weeds which flourished amid the long dissensions of the civil war, Matthew Hopkins, the witch-finder, stands eminent in his sphere. This vulgar fellow resided, in the year 1644, at the town of Manningtree, in Essex, and made himself very conspicuous in discovering the devil's marks upon several unhappy witches. The credit he gained by his skill in this instance seems to have inspired him to renewed exertions. In the course of a very short time, whenever a witch was spoken of in Essex, Matthew Hopkins was sure to be present, aiding the judges with his knowledge of \"such cattle,\" as he called them. As his reputation increased, he assumed the title of \"Witch-finder General,\" and travelled through the counties of Norfolk, Essex, Huntingdon, and Sussex, for the sole purpose of finding out witches. In one year he brought sixty poor creatures to the stake. The test he commonly adopted was that of swimming, so highly recommended by King James in his _Demonologie_. The hands and feet of the suspected persons were tied together crosswise, the thumb of the right hand to the toe of the left foot, and _vice versa_. They were then wrapped up in a large sheet or blanket, and laid upon their backs in a pond or river. If they sank, their friends and relatives had the poor consolation of knowing they were innocent; but there was an end of them: if they floated, which, when laid carefully on the water, was generally the case, there was also an end of them; for they were deemed guilty of witchcraft, and burned accordingly.\n\nAnother test was to make them repeat the Lord's prayer and creed. It was affirmed that no witch could do so correctly. If she missed a word, or even pronounced one incoherently, which in her trepidation it was most probable she would, she was accounted guilty. It was thought that witches could not weep more than three tears, and those only from the left eye. Thus the conscious innocence of many persons, which gave them fortitude to bear unmerited torture without flinching, was construed by their unmerciful tormentors into proofs of guilt. In some districts the test resorted to was to weigh the culprit against the church Bible. If the suspected witch proved heavier than the Bible, she was set at liberty. This mode was far too humane for the witch-finders by profession. Hopkins always maintained that the most legitimate modes were pricking and swimming.\n\nHopkins used to travel through his counties like a man of consideration, attended by his two assistants, always putting up at the chief inn of the place, and always at the cost of the authorities. His charges were twenty shillings a town, his expenses of living while there, and his carriage thither and back. This he claimed whether he found witches or not. If he found any, he claimed twenty shillings a head in addition when they were brought to execution. For about three years he carried on this infamous trade, success making him so insolent and rapacious that high and low became his enemies. The Rev. Mr. Gaul, a clergyman of Houghton, in Huntingdonshire, wrote a pamphlet impugning his pretensions, and accusing him of being a common nuisance. Hopkins replied in an angry letter to the functionaries of Houghton, stating his intention to visit their town; but desiring to know whether it afforded many such sticklers for witchcraft as Mr. Gaul, and whether they were willing to receive and entertain him with the customary hospitality, if he so far honoured them. He added, by way of threat, that in case he did not receive a satisfactory reply, \"he would waive their shire altogether, and betake himself to such places where he might do and punish, not only without control, but with thanks and recompense.\" The authorities of Houghton were not much alarmed at this awful threat of letting them alone. They very wisely took no notice either of him or his letter.\n\nMr. Gaul describes in his pamphlet one of the modes employed by Hopkins, which was sure to swell his revenues very considerably. It was a proof even more atrocious than the swimming. He says, that the \"Witch-finder General\" used to take the suspected witch and place her in the middle of a room, upon a stool or table, cross-legged, or in some other uneasy posture. If she refused to sit in this manner, she was bound with strong cords. Hopkins then placed persons to watch her for four-and-twenty hours, during which time she was to be kept without meat or drink. It was supposed that one of her imps would come during that interval and suck her blood. As the imp might come in the shape of a wasp, a moth, a fly, or other insect, a hole was made in the door or window to let it enter. The watchers were ordered to keep a sharp look out, and endeavour to kill any insect that appeared in the room. If any fly escaped, and they could not kill it, the woman was guilty; the fly was her imp, and she was sentenced to be burned, and twenty shillings went into the pockets of Master Hopkins. In this manner he made one old woman confess, because four flies had appeared in the room, that she was attended by four imps, named \"Ilemazar,\" \"Pye-wackett,\" \"Peck-in-the-crown,\" and \"Grizel-Greedigut.\"\n\n[Illustration: MATTHEW HOPKINS.[32]]\n\n[32] This illustration, representing Matthew Hopkins examining two witches, who are confessing to him the names of their imps and familiars, is copied from Caulfield's _Memoirs of Remarkable Persons_, 1794, where it is taken from an extremely rare print."
+    },
+    {
+      "title": "The Mob Turns on the Fraud: Hopkins Hoisted by His Own Test",
+      "concept": "Mania Reversal Against the Promoter",
+      "category": "psychology",
+      "tags": [
+        "sentiment-reversal",
+        "distribution",
+        "mob-mentality",
+        "capitulation",
+        "bearish",
+        "fraud-exposure",
+        "historical"
+      ],
+      "synopsis": "Once his rapacity and a clergyman's public exposure eroded confidence in Hopkins, the same populace that had trusted him turned violently against him and subjected him to his own swimming test, marking the abrupt collapse of his credibility.",
+      "signals": [
+        "a public critique or exposé undermines the figure's credibility",
+        "growing resentment as the figure's self-enrichment becomes visible to the public",
+        "the crowd applies the same standard/test to the former authority figure that he once applied to others",
+        "no formal accounting or record of the figure's downfall — the reversal happens outside official process"
+      ],
+      "psychology": "Trust built on unquestioned authority can collapse suddenly once the crowd perceives self-interest and hypocrisy in the figure they once deferred to, flipping from credulous support to hostile mob action.",
+      "keywords": {
+        "chart": [
+          "blow-off top followed by sharp reversal",
+          "distribution after climax",
+          "promoter-driven stock collapse"
+        ],
+        "news_sentiment": [
+          "exposé undermines credibility",
+          "public backlash against promoter",
+          "fraud allegations reversal",
+          "trust collapse"
+        ]
+      },
+      "content": "It is consoling to think that this impostor perished in his own snare. Mr. Gaul's exposure and his own rapacity weakened his influence among the magistrates; and the populace, who began to find that not even the most virtuous and innocent were secure from his persecution, looked upon him with undisguised aversion. He was beset by a mob at a village in Suffolk, and accused of being himself a wizard. An old reproach was brought against him, that he had, by means of sorcery, cheated the devil out of a certain memorandum-book, in which he, Satan, had entered the names of all the witches in England. \"Thus,\" said the populace, \"you find out witches, not by God's aid, but by the devil's.\" In vain he denied his guilt. The populace longed to put him to his own test. He was speedily stripped, and his thumbs and toes tied together. He was then placed in a blanket, and cast into a pond. Some say that he floated, and that he was taken out, tried, and executed upon no other proof of his guilt. Others assert that he was drowned. This much is positive, that there was an end of him. As no judicial entry of his trial and execution is to be found in any register, it appears most probable that he expired by the hands of the mob. Butler has immortalised this scamp in the following lines of his _Hudibras_:\n\n\"Hath not this present Parliament\nA lieger to the devil sent,\nFully empower'd to treat about\nFinding revolted witches out?\nAnd has he not within a year\nHang'd threescore of them in one shire?\nSome only for not being drown'd,\nAnd some for sitting above ground\nWhole days and nights upon their breeches,\nAnd feeling pain, were hang'd for witches;\nAnd some for putting knavish tricks\nUpon green geese or turkey chicks;\nOr pigs that suddenly deceased\nOf griefs unnatural, as he guessed;\nWho proved himself at length a witch,\nAnd made a rod for his own breech.\""
+    },
+    {
+      "title": "Copycat Scheme Spreads to Scotland Until Authorities Call It Out",
+      "concept": "Fraud Proliferation and Eventual Regulatory Crackdown",
+      "category": "behavioral-bias",
+      "tags": [
+        "copycat-behavior",
+        "perverse-incentive",
+        "regulatory-crackdown",
+        "fear",
+        "unfalsifiable-test",
+        "historical"
+      ],
+      "synopsis": "The paid witch-finding trade spread to Scotland as 'common prickers' using the same rigged pin test, proliferating until it became so widespread and abused that authorities eventually refused their evidence and officially branded them cheats.",
+      "signals": [
+        "a profitable, unverified detection method spreads to new regions or practitioners once its initial success is publicized",
+        "the same rigged evidentiary trick reused (inability to feel or bleed from a pin) with the victim unable to correctly identify the test location",
+        "growing volume of practitioners eventually draws formal scrutiny",
+        "a governing body eventually revokes credibility of the method or its practitioners outright"
+      ],
+      "psychology": "Success of an unscrutinized, profit-driven scheme invites imitators until sheer scale and repeated abuse force authorities to reassess and discredit the whole practice.",
+      "keywords": {
+        "chart": [
+          "copycat pump schemes",
+          "regulatory crackdown on manipulative pattern",
+          "overused indicator loses credibility"
+        ],
+        "news_sentiment": [
+          "regulatory crackdown",
+          "scheme discredited",
+          "copycat fraud",
+          "authorities revoke credibility"
+        ]
+      },
+      "content": "In Scotland also witch-finding became a trade. They were known under the designation of \"common prickers,\" and, like Hopkins, received a fee for each witch they discovered. At the trial of Janet Peaston, in 1646, the magistrates of Dalkeith \"caused John Kincaid of Tranent, the common pricker, to exercise his craft upon her. He found two marks of the devil's making; for she could not feel the pin when it was put into either of the said marks, nor did the marks bleed when the pin was taken out again. When she was asked where she thought the pins were put in her, she pointed to a part of her body distant from the real place. They were pins of three inches in length.\"[33]\n\n[33] Pitcairn's _Records of Justiciary_.\n\nThese common prickers became at last so numerous that they were considered nuisances. The judges refused to take their evidence; and in 1678 the privy council of Scotland condescended to hear the complaint of an honest woman who had been indecently exposed by one of them, and expressed their opinion that common prickers were common cheats."
+    }
+  ]
+}

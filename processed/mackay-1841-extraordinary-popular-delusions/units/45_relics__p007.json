@@ -1,0 +1,188 @@
+{
+  "book": "mackay-1841-extraordinary-popular-delusions",
+  "chapter": "45_relics",
+  "passage": 7,
+  "units": [
+    {
+      "title": "Omens and Superstition Driving Crowd Sentiment Swings",
+      "concept": null,
+      "category": "psychology",
+      "tags": [
+        "neutral",
+        "sentiment",
+        "fear",
+        "greed",
+        "noise",
+        "crowd-behavior",
+        "reversal-of-mood"
+      ],
+      "synopsis": "A besieged, suffering crowd reads meaningless natural events (a hurricane, an earthquake, a comet) as omens, swinging wildly between despair and euphoria with no real change in underlying conditions.",
+      "signals": [
+        "Ambiguous or random events (weather, chance occurrences) being reinterpreted as meaningful signals",
+        "Collective mood swinging sharply between despondency and euphoria without new fundamental information",
+        "Rising internal suspicion and paranoia during prolonged hardship (analogous to distrust/rumor-driven markets)",
+        "Deteriorating underlying conditions (famine, disease) masked temporarily by narrative-driven optimism"
+      ],
+      "psychology": "Under prolonged stress and uncertainty, crowds seek patterns in random noise to regain a sense of control, over-reacting emotionally to signals that carry no real informational content — a proxy for how sentiment can decouple from fundamentals during periods of collective duress.",
+      "keywords": {
+        "chart": [
+          "sentiment extremes without volume confirmation",
+          "false breakout on no news",
+          "whipsaw price action"
+        ],
+        "news_sentiment": [
+          "rumor-driven rally",
+          "unconfirmed catalyst",
+          "crowd panic",
+          "narrative-driven sentiment shift"
+        ]
+      },
+      "content": "Misery was rife among those who remained, and they strove to alleviate it\nby a diligent attention to signs and omens. These, with extraordinary\nvisions seen by the enthusiastic, alternately cheered and depressed them\naccording as they foretold the triumph or pictured the reverses of the\ncross. At one time a violent hurricane arose, levelling great trees with\nthe ground, and blowing down the tents of the Christian leaders. At\nanother time an earthquake shook the camp, and was thought to\nprognosticate some great impending evil to the cause of Christendom. But a\ncomet which appeared shortly afterwards raised them from the despondency\ninto which they had fallen; their lively imaginations making it assume the\nform of a flaming cross leading them on to victory. Famine was not the\nleast of the evils they endured. Unwholesome food, and the impure air from\nthe neighbouring marshes, engendered pestilential diseases, which carried\nthem off more rapidly than the arrows of the enemy. A thousand of them\ndied in a day, and it became at last a matter of extreme difficulty to\nafford them burial. To add to their misery, each man grew suspicious of\nhis neighbour; for the camp was infested by Turkish spies, who conveyed\ndaily to the besieged intelligence of the movements and distresses of the\nenemy. With a ferocity, engendered by despair, Bohemund caused two spies,\nwhom he had detected, to be roasted alive in presence of the army, and\nwithin sight of the battlements of Antioch. But even this example failed\nto reduce their numbers, and the Turks continued to be as well informed as\nthe Christians themselves of all that was passing in the camp."
+    },
+    {
+      "title": "Reinforcement News Sparks a Relief Rally",
+      "concept": "Relief Rally",
+      "category": "price-action",
+      "tags": [
+        "bullish",
+        "reversal",
+        "relief-rally",
+        "capitulation-low",
+        "short-covering",
+        "sentiment"
+      ],
+      "synopsis": "After being reduced to 'the last extremity,' news of arriving reinforcements and supplies lifts a despairing camp, and a hard-fought counter-battle recovers what had been lost — a classic relief rally off a despair low.",
+      "signals": [
+        "Sharp positive reaction to news alone, before the resource/supply actually arrives",
+        "A violent contested move (ambush and pitched battle) before the gain is secured",
+        "Full recovery of previously lost 'position' (the captured provisions) after the rally",
+        "Celebration/euphoria at the rally's resolution (singing, shouting) mirroring blow-off sentiment"
+      ],
+      "psychology": "A crowd at its point of maximum despair over-reacts to the mere news of relief, and the ensuing fight is fought with outsized conviction ('each man fighting as if upon himself alone had depended the fortune of the day') — the intensity of a rally off a low is proportional to the depth of despair that preceded it.",
+      "keywords": {
+        "chart": [
+          "relief rally",
+          "V-shaped bounce off lows",
+          "recapture of prior support",
+          "high-volume reversal candle"
+        ],
+        "news_sentiment": [
+          "reinforcement/bailout news",
+          "short squeeze",
+          "positive catalyst after prolonged decline",
+          "sentiment reversal"
+        ]
+      },
+      "content": "The news of the arrival of a reinforcement of soldiers from Europe, with\nan abundant stock of provisions, came to cheer them when reduced to the\nlast extremity. The welcome succour landed at St. Simeon, the port of\nAntioch, and about six miles from that city. Thitherwards the famishing\nCrusaders proceeded in tumultuous bands, followed by Bohemund and the\nCount of Toulouse, with strong detachments of their retainers and vassals,\nto escort the supplies in safety to the camp. The garrison of Antioch,\nforewarned of this arrival, was on the alert, and a corps of Turkish\narchers was despatched to lie in ambuscade among the mountains and\nintercept their return. Bohemund, laden with provisions, was encountered\nin the rocky passes by the Turkish host. Great numbers of his followers\nwere slain, and he himself had just time to escape to the camp with the\nnews of his defeat. Godfrey of Bouillon, the Duke of Normandy, and the\nother leaders had heard the rumour of this battle, and were at that\ninstant preparing for the rescue. The army was immediately in motion,\nanimated both by zeal and by hunger, and marched so rapidly as to\nintercept the victorious Turks before they had time to reach Antioch with\ntheir spoil. A fierce battle ensued, which lasted from noon till the going\ndown of the sun. The Christians gained and maintained the advantage, each\nman fighting as if upon himself alone had depended the fortune of the day.\nHundreds of Turks perished in the Orontes, and more than two thousand were\nleft dead upon the field of battle. All the provision was recaptured and\nbrought in safety to the camp, whither the Crusaders returned singing\n_Alleluia!_ or shouting _Deus adjuva! Deus adjuva!_"
+    },
+    {
+      "title": "Squandered Relief and the Contagion of a High-Profile Desertion",
+      "concept": "Herding / Contagion Selloff",
+      "category": "behavioral-bias",
+      "tags": [
+        "bearish",
+        "capitulation",
+        "herding",
+        "risk-management",
+        "distribution",
+        "panic"
+      ],
+      "synopsis": "Lacking discipline, the leaders let the rallied gains be squandered rather than rationed, and when a prominent participant (Stephen of Blois) deserts, his exit demoralizes the rest far more than the resource loss itself.",
+      "signals": [
+        "Gains from a rally dissipated through lack of control/rationing rather than external shock (poor risk management)",
+        "Reversion to the prior stressed state ('famine again approached with rapid strides') shortly after a strong rally",
+        "A high-profile participant exiting the position, disproportionately damaging group morale ('moral influence... highly prejudicial')",
+        "Internal pressure building on remaining leadership to act decisively as the crowd murmurs"
+      ],
+      "psychology": "The departure of a prominent figure carries symbolic weight far beyond its literal impact (four thousand of many thousands), because a crowd reads a leader's exit as a signal about the true state of affairs — a classic herding/contagion dynamic where one visible defection triggers doubt in everyone else.",
+      "keywords": {
+        "chart": [
+          "failed follow-through after rally",
+          "distribution without accumulation",
+          "breakdown after high-profile exit"
+        ],
+        "news_sentiment": [
+          "insider/major holder selling",
+          "prominent defection",
+          "confidence contagion",
+          "capitulation trigger"
+        ]
+      },
+      "content": "This relief lasted for some days, and, had it been duly economised, would\nhave lasted much longer; but the chiefs had no authority, and were unable\nto exercise any control over its distribution. Famine again approached\nwith rapid strides, and Stephen count of Blois, not liking the prospect,\nwithdrew from the camp with four thousand of his retainers, and\nestablished himself at Alexandretta. The moral influence of this desertion\nwas highly prejudicial upon those who remained; and Bohemund, the most\nimpatient and ambitious of the chiefs, foresaw that, unless speedily\nchecked, it would lead to the utter failure of the expedition. It was\nnecessary to act decisively; the army murmured at the length of the siege,\nand the sultan was collecting his forces to crush them. Against the\nefforts of the Crusaders Antioch might have held out for months; but\ntreason within effected that which courage without might have striven for\nin vain."
+    },
+    {
+      "title": "Secret Insider Deal Delivers a Breakout",
+      "concept": "Accumulation via Insider Information",
+      "category": "price-action",
+      "tags": [
+        "bullish",
+        "breakout",
+        "accumulation",
+        "insider-information",
+        "secrecy",
+        "stealth-buildup"
+      ],
+      "synopsis": "Bohemund secretly bribes an insider (Phirouz, the Armenian captain guarding a tower) to deliver Antioch, keeping the true plan hidden even from his own army until the operation executes and a sudden breakout is achieved.",
+      "signals": [
+        "Information asymmetry between a small insider group and the broader participants (only leaders know the real plan)",
+        "A cover story circulated to mask accumulation of a position ('an ambuscade' rumor to disguise the real operation)",
+        "Weather/conditions concealing the buildup from outside observers (storm masking the knights' approach)",
+        "A structural failure almost derails the plan (breaking ladder) before it succeeds, going unnoticed by outside monitors",
+        "Rapid execution once the threshold is crossed (portal opened, signal horn, full assault) — the breakout"
+      ],
+      "psychology": "Bohemund exploits a private information edge and enforces strict secrecy, understanding that revealing the plan to the wider group (or to the enemy's spies) would leak the trade and destroy the opportunity — success depends on controlling information flow until the position is fully established.",
+      "keywords": {
+        "chart": [
+          "stealth accumulation before breakout",
+          "low-volume quiet buildup",
+          "sudden breakout on thin information",
+          "false rumor masking real move"
+        ],
+        "news_sentiment": [
+          "insider deal",
+          "information asymmetry",
+          "undisclosed negotiation",
+          "surprise breakout announcement"
+        ]
+      },
+      "content": "Baghasihan, the Turkish prince or emir of Antioch, had under his command\nan Armenian of the name of Phirouz, whom he had entrusted with the defence\nof a tower on that part of the city wall which overlooked the passes of\nthe mountains. Bohemund, by means of a spy who had embraced the Christian\nreligion, and to whom he had given his own name at baptism, kept up a\ndaily communication with this captain, and made him the most magnificent\npromises of reward, if he would deliver up his post to the Crusaders.\nWhether the proposal was first made by Bohemund or by the Armenian is\nuncertain, but that a good understanding soon existed between them is\nundoubted; and a night was fixed for the execution of the project.\nBohemund communicated the scheme to Godfrey and the Count of Toulouse,\nwith the stipulation that, if the city were won, he, as the soul of the\nenterprise, should enjoy the dignity of Prince of Antioch. The other\nleaders hesitated: ambition and jealousy prompted them to refuse their aid\nin furthering the views of the intriguer. More mature consideration\ndecided them to acquiesce, and seven hundred of the bravest knights were\nchosen for the expedition, the real object of which, for fear of spies,\nwas kept a profound secret from the rest of the army. When all was ready,\na report was promulgated that the seven hundred were intended to form an\nambuscade for a division of the sultan's army, which was stated to be\napproaching.\n\nEvery thing favoured the treacherous project of the Armenian captain, who,\non his solitary watch-tower, received due intimation of the approach of\nthe Crusaders. The night was dark and stormy; not a star was visible\nabove, and the wind howled so furiously as to overpower all other sounds:\nthe rain fell in torrents, and the watchers on the towers adjoining to\nthat of Phirouz could not hear the tramp of the armed knights for the\nwind, nor see them for the obscurity of the night and the dismalness of\nthe weather. When within shot of the walls, Bohemund sent forward an\ninterpreter to confer with the Armenian. The latter urged them to make\nhaste, and seize the favourable interval, as armed men, with lighted\ntorches, patrolled the battlements every half hour, and at that instant\nthey had just passed. The chiefs were instantly at the foot of the wall:\nPhirouz let down a rope; Bohemund attached it to the end of a ladder of\nhides, which was then raised by the Armenian, and held while the knights\nmounted. A momentary fear came over the spirits of the adventurers, and\nevery one hesitated. At last Bohemund,[8] encouraged by Phirouz from\nabove, ascended a few steps on the ladder, and was followed by Godfrey,\nCount Robert of Flanders, and a number of other knights. As they advanced,\nothers pressed forward, until their weight became too great for the\nladder, which, breaking, precipitated about a dozen of them to the ground,\nwhere they fell one upon the other, making a great clatter with their\nheavy coats of mail. For a moment they thought that all was lost; but the\nwind made so loud a howling as it swept in fierce gusts through the\nmountain gorges--and the Orontes, swollen by the rain, rushed so noisily\nalong--that the guards heard nothing. The ladder was easily repaired, and\nthe knights ascended two at a time, and reached the platform in safety.\nWhen sixty of them had thus ascended, the torch of the coming patrol was\nseen to gleam at the angle of the wall. Hiding themselves behind a\nbuttress, they awaited his coming in breathless silence. As soon as he\narrived at arm's length, he was suddenly seized, and, before he could open\nhis lips to raise an alarm, the silence of death closed them up for ever.\nThey next descended rapidly the spiral staircase of the tower, and opening\nthe portal, admitted the whole of their companions. Raymond of Toulouse,\nwho, cognisant of the whole plan, had been left behind with the main body\nof the army, heard at this instant the signal horn, which announced that\nan entry had been effected, and, leading on his legions, the town was\nattacked from within and without.\n\n[8] Vide William of Tyre."
+    },
+    {
+      "title": "Hollow Victory: A Breakout Without Fundamentals, Then Renewed Capitulation",
+      "concept": "Bull Trap",
+      "category": "reversal",
+      "tags": [
+        "bearish",
+        "bull-trap",
+        "false-breakout",
+        "reversal",
+        "capitulation",
+        "rumor-amplification"
+      ],
+      "synopsis": "The hard-won capture of Antioch turns out to lack the substance (provisions) the Crusaders needed, and before they can consolidate, a new siege triggers fresh mass desertion, amplified by exaggerated rumors, ending in the withdrawal of key allies.",
+      "signals": [
+        "A breakout/win achieved (city captured) that lacks the underlying fundamental support expected (found treasure but 'of provisions... they found but little')",
+        "New adverse pressure (a fresh siege) arrives before the position can be consolidated",
+        "Escaping participants spread 'exaggerated tales' that amplify fear beyond the actual situation",
+        "A key backer (Stephen of Blois, then Emperor Alexius) reverses course and withdraws support, abandoning the position",
+        "Cascading capitulation: one retreat triggers another further up the chain of participants"
+      ],
+      "psychology": "Winning the objective (Antioch) creates an illusion of security, but the absence of real substance (food) exposes the win as hollow; once a new threat appears, rumor amplification among fleeing participants and the withdrawal of senior backers cascade into a broader collapse of confidence — a textbook bull-trap-to-capitulation sequence.",
+      "keywords": {
+        "chart": [
+          "bull trap",
+          "false breakout reversal",
+          "failed breakout retest",
+          "distribution top followed by breakdown"
+        ],
+        "news_sentiment": [
+          "exaggerated rumor amplification",
+          "major backer withdrawal",
+          "abandonment by key stakeholder",
+          "cascading panic"
+        ]
+      },
+      "content": "Imagination cannot conceive a scene more dreadful than that presented by\nthe devoted city of Antioch on that night of horror. The Crusaders fought\nwith a blind fury, which fanaticism and suffering alike incited. Men,\nwomen, and children were indiscriminately slaughtered, till the streets\nran with blood. Darkness increased the destruction, for when morning\ndawned the Crusaders found themselves with their swords at the breasts of\ntheir fellow-soldiers, whom they had mistaken for foes. The Turkish\ncommander fled, first to the citadel, and that becoming insecure, to the\nmountains, whither he was pursued and slain, and his grey head brought\nback to Antioch as a trophy. At daylight the massacre ceased, and the\nCrusaders gave themselves up to plunder. They found gold, and jewels, and\nsilks, and velvets in abundance, but of provisions, which were of more\nimportance to them, they found but little of any kind. Corn was\nexcessively scarce, and they discovered to their sorrow that in this\nrespect the besieged had been but little better off than the besiegers.\n\n[Illustration: SIEGE OF ANTIOCH.]\n\nBefore they had time to instal themselves in their new position, and take\nthe necessary measures for procuring a supply, the city was invested by\nthe Turks. The sultan of Persia had raised an immense army, which he\nentrusted to the command of Kerbogha, the emir of Mosul, with instructions\nto sweep the Christian locusts from the face of the land. The emir\neffected a junction with Kilij Aslaun, and the two armies surrounded the\ncity. Discouragement took complete possession of the Christian host, and\nnumbers of them contrived to elude the vigilance of the besiegers, and\nescape to Count Stephen of Blois at Alexandretta, to whom they related the\nmost exaggerated tales of the misery they had endured, and the utter\nhopelessness of continuing the war. Stephen forthwith broke up his camp\nand retreated towards Constantinople. On his way he was met by the Emperor\nAlexius, at the head of a considerable force, hastening to take possession\nof the conquests made by the Christians in Asia. As soon as he heard of\ntheir woful plight, he turned back, and proceeded with the Count of Blois\nto Constantinople, leaving the remnant of the Crusaders to shift for\nthemselves."
+    }
+  ]
+}

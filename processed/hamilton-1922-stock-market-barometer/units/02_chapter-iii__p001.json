@@ -1,0 +1,47 @@
+{
+  "book": "hamilton-1922-stock-market-barometer",
+  "chapter": "02_chapter-iii",
+  "passage": 1,
+  "units": [
+    {
+      "title": "Primary Bull/Bear Market Durations Disprove Fixed Five-Year Cycle",
+      "concept": "Dow Theory Primary Trend",
+      "category": "trend-framework",
+      "tags": [
+        "bullish",
+        "bearish",
+        "primary-trend",
+        "cycle",
+        "duration",
+        "dow-theory",
+        "equities"
+      ],
+      "synopsis": "Actual market history (bear market from Sept 1902, bull market Sept 1903–Jan 1907, bear market into Dec 1907) showed primary bull and bear markets vary widely in length, disproving the idea of a fixed five-year primary swing derived from splitting an assumed ten-year cycle.",
+      "signals": [
+        "Primary bear market lasting under a year (Sept 1902 to ~mid-1903)",
+        "Primary bull market becoming 'definitely marked' only some months after its origin (Sept 1903 origin, confirmed by June 1904)",
+        "Extended primary bull market culminating after over three years (Jan 1907)",
+        "Primary bear market coinciding with a financial crisis (1907) lasting under a year (to Dec 1907)"
+      ],
+      "psychology": "Attempts to impose a mechanical, fixed-length cycle onto market behavior reflect a desire for predictive certainty, but the market's actual primary swings are irregular in duration and driven by underlying economic and crisis conditions rather than calendar symmetry.",
+      "keywords": {
+        "chart": [
+          "primary trend duration",
+          "bull market length",
+          "bear market length",
+          "1902 bear market",
+          "1903-1907 bull market",
+          "1907 crisis bear market"
+        ],
+        "news_sentiment": [
+          "Dow Theory primary trend",
+          "market cycle length",
+          "1907 financial crisis",
+          "primary bull market top",
+          "primary bear market bottom"
+        ]
+      },
+      "content": "Events soon disproved Dow's five-year primary\nswings, arrived at by splitting the assunied ten-year\ncycle in half. There was ia primary bear market from\nSeptember, 1902, lasting nearly a year. A primary\nbull market originated in September, 1903, becoming\ndefinitely marked by June, 1904, and culminating in\nJanuary, 1907 — a period of three years and four\nmonths; while the primary bear market which fol-\nlowed it and covered the period of the crisis of 1907\nlasted until the following December — a period of\neleven months."
+    }
+  ]
+}

@@ -1,0 +1,181 @@
+{
+  "book": "mackay-1841-extraordinary-popular-delusions",
+  "chapter": "45_relics",
+  "passage": 58,
+  "units": [
+    {
+      "title": "Institutional Self-Interest Behind the Ordeals",
+      "concept": "Self-Serving Institutional Bias",
+      "category": "behavioral-bias",
+      "tags": [
+        "psychology",
+        "authority",
+        "self-interest",
+        "power",
+        "institutional-bias",
+        "manipulation",
+        "neutral"
+      ],
+      "synopsis": "The clergy condemned trial by combat (where they had no role) while preserving trial by ordeal (which they fully controlled), showing how an institution dresses up a self-interested power grab as moral or divine principle.",
+      "signals": [
+        "a gatekeeper opposes a decision-making method in which it has no control, while defending an alternative that concentrates power in its own hands",
+        "the stated rationale (piety, fairness) conveniently aligns with who retains authority",
+        "power and influence of the institution rise or fall depending on which method is used"
+      ],
+      "psychology": "Institutions rationalize self-serving rule-making as principled or sacred duty; the true driver is retention of decision-making power, not the stated moral concern.",
+      "keywords": {
+        "chart": [
+          "gatekeeper-controlled process",
+          "concentrated decision authority",
+          "conflicted arbiter"
+        ],
+        "news_sentiment": [
+          "conflict of interest",
+          "regulatory capture",
+          "self-dealing",
+          "vested interest"
+        ]
+      },
+      "content": "But it was the blasphemous error of these early ages to expect that the\nAlmighty, whenever he was called upon, would work a miracle in favour of a\nperson unjustly accused. The priesthood, in condemning the duel, did not\ncondemn the principle on which it was founded. They still encouraged the\npopular belief of divine interference in all the disputes or differences\nthat might arise among nations or individuals. It was the very same\nprinciple that regulated the ordeals, which with all their influence they\nsupported against the duel. By the former, the power of deciding the guilt\nor innocence was vested wholly in their hands; while by the latter they\nenjoyed no power or privilege at all. It is not to be wondered at that,\nfor this reason, if for no other, they should have endeavoured to settle\nall differences by the peaceful mode. While that prevailed, they were, as\nthey wished to be, the first party in the state; but while the strong arm\nof individual prowess was allowed to be the judge in all doubtful cases,\ntheir power and influence became secondary to those of the nobility.\n\nThus it was not the mere hatred of bloodshed which induced them to launch\nthe thunderbolts of excommunication against the combatants: it was a\ndesire to retain the power, which, to do them justice, they were in those\ntimes the persons best qualified to wield. The germs of knowledge and\ncivilisation lay within the bounds of their order; for they were the\nrepresentatives of the intellectual, as the nobility were of the physical\npower of man. To centralise this power in the Church, and make it the\njudge of the last resort in all appeals, both in civil and criminal cases,\nthey instituted five modes of trial, the management of which lay wholly in\ntheir hands. These were, the oath upon the evangelists; the ordeal of the\ncross and the fire ordeal, for persons in the higher ranks; the water\nordeal, for the humbler classes; and, lastly, the _corsned_, or bread and\ncheese ordeal, for members of their own body."
+    },
+    {
+      "title": "The Oath Ordeal and the Perjury Loophole",
+      "concept": "Exploited Trust Mechanism",
+      "category": "behavioral-bias",
+      "tags": [
+        "perjury",
+        "trust-erosion",
+        "mechanism-gaming",
+        "flight-to-alternative",
+        "bearish-on-trust",
+        "neutral"
+      ],
+      "synopsis": "The oath upon the evangelists, backed by twelve character witnesses, was gamed by whoever could recruit the most confident false swearers, and this abuse pushed people toward trial by battle as a perceived fairer, harder-to-game alternative.",
+      "signals": [
+        "a verification mechanism relies purely on self-reported/attested claims with no independent check",
+        "outcomes consistently favor whoever can marshal the most confident (not most truthful) participants",
+        "repeated exploitation of a soft mechanism drives migration to a costlier but harder-to-fake alternative"
+      ],
+      "psychology": "When a trust-based system rewards bold false claims over honesty, confidence in the mechanism collapses and participants flee to alternatives perceived as less exploitable, even at greater personal risk.",
+      "keywords": {
+        "chart": [
+          "gamed verification process",
+          "flight to harder verification",
+          "eroding trust in a rule"
+        ],
+        "news_sentiment": [
+          "fraudulent attestation",
+          "loophole exploitation",
+          "trust erosion",
+          "witness manipulation"
+        ]
+      },
+      "content": "The oath upon the evangelists was taken in the following manner. The\naccused who was received to this proof, says Paul Hay, Count du Chastelet,\nin his _Memoirs of Bertrand du Guesclin_, swore upon a copy of the New\nTestament, and on the relics of the holy martyrs, or on their tombs, that\nhe was innocent of the crime imputed to him. He was also obliged to find\ntwelve persons of acknowledged probity who should take oath at the same\ntime that they believed him innocent. This mode of trial led to very great\nabuses, especially in cases of disputed inheritance, where the hardest\nswearer was certain of the victory. This abuse was one of the principal\ncauses which led to the preference given to the trial by battle. It is not\nat all surprising that a feudal baron, or captain of the early ages,\nshould have preferred the chances of a fair fight with his opponent to a\nmode by which firm perjury would always be successful."
+    },
+    {
+      "title": "Rigged 'Divine' Trials: The Cross and Fire Ordeals",
+      "concept": "Illusion of an Impartial Mechanism",
+      "category": "behavioral-bias",
+      "tags": [
+        "manipulation",
+        "illusion-of-fairness",
+        "hidden-control",
+        "authority",
+        "ritual",
+        "deception",
+        "neutral"
+      ],
+      "synopsis": "The cross ordeal (identically wrapped sticks distinguishable only to the priest handling them) and the fire ordeal (irregularly spaced hot ploughshares set by the priests themselves) both looked like neutral divine tests but were secretly controllable by the administrators, who could predetermine the outcome while the public believed in an objective process.",
+      "signals": [
+        "a supposedly random or divinely-arbitrated test whose physical setup is controlled entirely by one interested party",
+        "the operator alone can distinguish or manipulate the variables that determine the 'result'",
+        "high-status or politically important defendants (e.g. a queen) reliably clear the test",
+        "public belief in the test's objectivity persists despite the operator's total control over its parameters"
+      ],
+      "psychology": "People attribute legitimacy to a ritualized, official-looking process even when the party administering it has full latitude to fix the outcome — an illusion of objectivity masking hidden control, reinforced by selective outcomes for those the administrator wishes to protect.",
+      "keywords": {
+        "chart": [
+          "operator-controlled random test",
+          "predetermined outcome disguised as random",
+          "selective enforcement for insiders"
+        ],
+        "news_sentiment": [
+          "rigged process",
+          "manufactured legitimacy",
+          "insider protection",
+          "manipulated verdict"
+        ]
+      },
+      "content": "The trial by, or judgment of, the cross, which Charlemagne begged his sons\nto have recourse to, in case of disputes arising between them, was\nperformed thus:--When a person accused of any crime had declared his\ninnocence upon oath, and appealed to the cross for its judgment in his\nfavour, he was brought into the church, before the altar. The priests\npreviously prepared two sticks exactly like one another, upon one of which\nwas carved a figure of the cross. They were both wrapped up with great\ncare and many ceremonies, in a quantity of fine wool, and laid upon the\naltar, or on the relics of the saints. A solemn prayer was then offered up\nto God, that he would be pleased to discover, by the judgment of his holy\ncross, whether the accused person were innocent or guilty. A priest then\napproached the altar, and took up one of the sticks, and the assistants\nunswathed it reverently. If it was marked with the cross, the accused\nperson was innocent; if unmarked, he was guilty. It would be unjust to\nassert, that the judgments thus delivered were, in all cases, erroneous;\nand it would be absurd to believe that they were left altogether to\nchance. Many true judgments were doubtless given, and, in all probability,\nmost conscientiously; for we cannot but believe that the priests\nendeavoured beforehand to convince themselves by secret inquiry and a\nstrict examination of the circumstances, whether the appellant were\ninnocent or guilty, and that they took up the crossed or uncrossed stick\naccordingly. Although, to all other observers, the sticks, as enfolded in\nthe wool, might appear exactly similar, those who enwrapped them could,\nwithout any difficulty, distinguish the one from the other.\n\nBy the fire-ordeal the power of deciding was just as unequivocally left in\ntheir hands. It was generally believed that fire would not burn the\ninnocent, and the clergy, of course, took care that the innocent, or such\nas it was their pleasure or interest to declare so, should be so warned\nbefore undergoing the ordeal, as to preserve themselves without any\ndifficulty from the fire. One mode of ordeal was to place red-hot\nploughshares on the ground at certain distances, and then, blindfolding\nthe accused person, make him walk barefooted over them. If he stepped\nregularly in the vacant spaces, avoiding the fire, he was adjudged\ninnocent; if he burned himself, he was declared guilty. As none but the\nclergy interfered with the arrangement of the ploughshares, they could\nalways calculate beforehand the result of the ordeal. To find a person\nguilty, they had only to place them at irregular distances, and the\naccused was sure to tread upon one of them. When Emma, the wife of King\nEthelred, and mother of Edward the Confessor, was accused of a guilty\nfamiliarity with Alwyn Bishop of Winchester, she cleared her character in\nthis manner. The reputation, not only of their order, but of a queen,\nbeing at stake, a verdict of guilty was not to be apprehended from any\nploughshares which priests had the heating of. This ordeal was called the\n_Judicium Dei_, and sometimes the _Vulgaris Purgatio_, and might also be\ntried by several other methods. One was to hold in the hand, unhurt, a\npiece of red-hot iron, of the weight of one, two, or three pounds. When we\nread not only that men with hard hands, but women of softer and more\ndelicate skin, could do this with impunity, we must be convinced that the\nhands were previously rubbed with some preservative, or that the\napparently hot iron was merely cold iron painted red. Another mode was to\nplunge the naked arm into a caldron of boiling water. The priests then\nenveloped it in several folds of linen and flannel, and kept the patient\nconfined within the church, and under their exclusive care, for three\ndays. If, at the end of that time, the arm appeared without a scar, the\ninnocence of the accused person was firmly established.[52]\n\n[52] Very similar to this is the fire-ordeal of the modern\nHindoos, which is thus described in Forbes's _Oriental\nMemoirs_, vol. i. c. xi.:--\"When a man, accused of a capital\ncrime, chooses to undergo the ordeal trial, he is closely\nconfined for several days; his right hand and arm are covered\nwith thick wax-cloth, tied up and sealed, in the presence of\nproper officers, to prevent deceit. In the English districts\nthe covering was always sealed with the Company's arms, and\nthe prisoner placed under an European guard. At the time\nfixed for the ordeal, a caldron of oil is placed over a fire;\nwhen it boils, a piece of money is dropped into the vessel;\nthe prisoner's arm is unsealed and washed in the presence of\nhis judges and accusers. During this part of the ceremony the\nattendant Brahmins supplicate the Deity. On receiving their\nbenediction, the accused plunges his hand into the boiling\nfluid, and takes out the coin. The arm is afterwards again\nsealed up until the time appointed for a re-examination. The\nseal is then broken; if no blemish appears, the prisoner is\ndeclared innocent; if the contrary, he suffers the punishment\ndue to his crime.\"... On this trial the accused thus\naddresses the element before plunging his hand into the\nboiling oil:--\"Thou, O fire! pervadest all things. O cause of\npurity! who givest evidence of virtue and of sin, declare the\ntruth in this my hand!\" If no juggling were practised, the\ndecisions by this ordeal would be all the same way; but as\nsome are by this means declared guilty, and others innocent,\nit is clear that the Brahmins, like the Christian priests of\nthe middle ages, practise some deception in saving those whom\nthey wish to be thought guiltless."
+    },
+    {
+      "title": "Water Ordeal and the Corsned: Class Bias and In-Group Protection",
+      "concept": "In-Group Bias in Self-Administered Tests",
+      "category": "behavioral-bias",
+      "tags": [
+        "in-group-bias",
+        "class-bias",
+        "self-dealing",
+        "psychosomatic",
+        "guilt",
+        "fear",
+        "double-standard"
+      ],
+      "synopsis": "The water ordeal was applied carelessly to the poor (accused died if guilty by sinking, or survived only to be declared guilty if they swam), while the corsned (bread-and-cheese) ordeal, reserved for clergy trying their own, was designed so no priest was ever recorded as failing it — with a footnote noting a genuine psychosomatic parallel in an Indian rice ordeal where real guilt-induced fear caused an inability to swallow.",
+      "signals": [
+        "a rule applied with little scrutiny or care to low-status/powerless defendants, where the outcome is fatal either way",
+        "a separate, self-administered test reserved for the rule-makers' own in-group with a perfect historical pass rate",
+        "genuine anxiety- or guilt-induced physiological symptoms (dry throat, inability to swallow) mistaken for or presented as supernatural proof"
+      ],
+      "psychology": "Dual standards of judgment based on group membership — harsh and indifferent for out-groups, lenient and self-protective for insiders — combined with real fear/guilt-driven physiological responses being reinterpreted as confirming evidence.",
+      "keywords": {
+        "chart": [
+          "dual-standard enforcement",
+          "in-group perfect track record",
+          "stress-induced physical tell"
+        ],
+        "news_sentiment": [
+          "double standard",
+          "self-regulation failure",
+          "insider immunity",
+          "psychosomatic guilt response"
+        ]
+      },
+      "content": "As regards the water-ordeal, the same trouble was not taken. It was a\ntrial only for the poor and humble, and, whether they sank or swam, was\nthought of very little consequence. Like the witches of more modern times,\nthe accused were thrown into a pond or river; if they sank, and were\ndrowned, their surviving friends had the consolation of knowing that they\nwere innocent; if they swam, they were guilty. In either case society was\nrid of them.\n\nBut of all the ordeals, that which the clergy reserved for themselves was\nthe one least likely to cause any member of their corps to be declared\nguilty. The most culpable monster in existence came off clear when tried\nby this method. It was called the _Corsned_, and was thus performed. A\npiece of barley bread and a piece of cheese were laid upon the altar, and\nthe accused priest, in his full canonicals, and surrounded by all the\npompous adjuncts of Roman ceremony, pronounced certain conjurations, and\nprayed with great fervency for several minutes. The burden of the prayer\nwas, that if he were guilty of the crime laid to his charge, God would\nsend his angel Gabriel to stop his throat, that he might not be able to\nswallow the bread and cheese. There is no instance upon record of a priest\nhaving been choked in this manner.[53]\n\n[53] An ordeal very like this is still practised in India.\nConsecrated rice is the article chosen, instead of bread and\ncheese. Instances are not rare in which, through the force of\nimagination, guilty persons are not able to swallow a single\ngrain. Conscious of their crime, and fearful of the\npunishment of Heaven, they feel a suffocating sensation in\ntheir throat when they attempt it, and they fall on their\nknees, and confess all that is laid to their charge. The same\nthing, no doubt, would have happened with the bread and\ncheese of the Roman Church, if it had been applied to any\nothers but ecclesiastics. The latter had too much wisdom to\nbe caught in a trap of their own setting."
+    },
+    {
+      "title": "The Chant Ordeal: Reinterpreting an Ambiguous Outcome",
+      "concept": "Ambiguous-Outcome Reinterpretation",
+      "category": "behavioral-bias",
+      "tags": [
+        "ambiguity",
+        "confirmation-bias",
+        "compromise",
+        "face-saving",
+        "ritual",
+        "dual-outcome",
+        "neutral"
+      ],
+      "synopsis": "When a fire ordeal was staged to determine whether the Gregorian or Musarabic chant was divinely favored, the result was ambiguous (one book leapt from the fire unburned, the other was later found in the ashes also unburned), and rather than declare a winner, observers reinterpreted the inconclusive result as sanctioning both, avoiding conflict.",
+      "signals": [
+        "a decisive-seeming 'test' or 'signal' meant to settle a dispute between two camps produces a mixed or unclear outcome",
+        "witnesses report the outcome in terms that flatter their own pre-existing preference",
+        "the final resolution avoids declaring either side wrong, opting instead for 'both are valid'"
+      ],
+      "psychology": "Confirmation bias combined with face-saving compromise: when an oracle or test fails to produce a clean verdict, observers construct a narrative that lets every stakeholder claim vindication rather than accept an unresolved or negative result.",
+      "keywords": {
+        "chart": [
+          "ambiguous signal reinterpreted as bullish for both sides",
+          "conflicting test outcome resolved via compromise narrative"
+        ],
+        "news_sentiment": [
+          "mixed signal spun as validation",
+          "face-saving compromise",
+          "no clear verdict",
+          "both-sides narrative"
+        ]
+      },
+      "content": "When, under Pope Gregory VII., it was debated whether the Gregorian chant\nshould be introduced into Castile, instead of the Musarabic, given by St.\nIsidore of Seville to the churches of that kingdom, very much ill feeling\nwas excited. The churches refused to receive the novelty, and it was\nproposed that the affair should be decided by a battle between two\nchampions, one chosen from each side. The clergy would not consent to a\nmode of settlement which they considered impious, but had no objection to\ntry the merits of each chant by the fire-ordeal. A great fire was\naccordingly made, and a book of the Gregorian and one of the Musarabic\nchant were thrown into it, that the flames might decide which was most\nagreeable to God by refusing to burn it. Cardinal Baronius, who says he\nwas an eye-witness of the miracle, relates, that the book of the Gregorian\nchant was no sooner laid upon the fire, than it leaped out uninjured,\nvisibly, and with a great noise. Every one present thought that the saints\nhad decided in favour of Pope Gregory. After a slight interval, the fire\nwas extinguished; but, wonderful to relate! the other book of St. Isidore\nwas found covered with ashes, but not injured in the slightest degree. The\nflames had not even warmed it. Upon this it was resolved, that both were\nalike agreeable to God, and that they should be used by turns in all the\nchurches of Seville.[54]"
+    }
+  ]
+}

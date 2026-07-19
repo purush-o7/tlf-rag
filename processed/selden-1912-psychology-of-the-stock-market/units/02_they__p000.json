@@ -1,0 +1,185 @@
+{
+  "book": "selden-1912-psychology-of-the-stock-market",
+  "chapter": "02_they",
+  "passage": 0,
+  "units": [
+    {
+      "title": "The 'Chairwarmer' Trap — Over-Distrust of Obvious News",
+      "concept": "Confirmation Bias / Motivated Reasoning",
+      "category": "behavioral-bias",
+      "tags": [
+        "bearish",
+        "bullish",
+        "neutral",
+        "psychology",
+        "confirmation-bias",
+        "overthinking",
+        "news-interpretation"
+      ],
+      "synopsis": "Because bad or good news can be read two opposite ways (a genuine trend or a professional's cover for accumulating/distributing), inexperienced traders who try to out-think 'the professional' risk falling into paranoid, paralyzing over-interpretation of every headline.",
+      "signals": [
+        "News item admits two contradictory readings (e.g. bad news = bearish situation OR cover for quiet accumulation)",
+        "Trader habitually searches for an 'ulterior motive' behind every market move or headline",
+        "Persistent suspicion of large operators (attributing petty trickery to major players) without evidence"
+      ],
+      "psychology": "The professional's habit of distrusting the obvious, taken too far, can permanently derange judgment — turning traders into cynical 'chairwarmers' who can no longer take any market fact at face value.",
+      "keywords": {
+        "chart": [
+          "news reaction reversal",
+          "false breakout on headline",
+          "failed follow-through after news"
+        ],
+        "news_sentiment": [
+          "ulterior motive market rumor",
+          "smart money accumulation on bad news",
+          "distribution disguised as bearish news"
+        ]
+      },
+      "content": "\"they\" are trying to make\na market to sell on. Bad news may indicate either a genuinely bearish\nsituation or a desire to accumulate stocks at low prices.\n\nThe inexperienced operator is therefore left very much at sea. He\nis playing with the professional's edged tools and is likely to cut\nhimself. Of what use is it for him to try to apply his reason to stock\nmarket conditions when every event may be doubly interpreted?\n\nIndeed, it is doubtful if the professional's distrust of the obvious\nis of much benefit to him in the long run. Most of us have met those\ndeplorable mental wrecks, often found among the \"chairwarmers\" in\nbrokers' offices, whose thinking machinery seems to have become\npermanently demoralized as a result of continued acrobatics. They are\nalways seeking an \"ulterior motive\" in everything. They credit—or\ndebit—Morgan and Rockefeller with the smallest and meanest trickery and\nascribe to them the most artful duplicity in matters which those \"high\nfinanciers\" wouldn't stoop to notice. The continual reversal of the\nmental engine sometimes deranges its mechanism."
+    },
+    {
+      "title": "Guard Against Inverted Reasoning When You Hold a Position",
+      "concept": "Confirmation Bias / Position Bias",
+      "category": "behavioral-bias",
+      "tags": [
+        "long",
+        "short",
+        "bias",
+        "discipline",
+        "risk",
+        "bull-news",
+        "bear-news",
+        "extremes"
+      ],
+      "synopsis": "Once a trader holds a long or short position they are no longer an unbiased judge of news, and will be tempted to twist facts to match their existing view — especially dangerous after a prolonged advance or a big break, and around news at price extremes.",
+      "signals": [
+        "Justifying continued upside after a prolonged advance using strained or overly complex reasoning",
+        "Justifying continued downside after a sharp break using strained bearish deductions",
+        "Bullish news appearing at already-high prices",
+        "Bearish news appearing at already-low prices"
+      ],
+      "psychology": "Holding a position destroys objectivity — the holder is 'greatly tempted' to interpret current events to coincide with their preconceived opinion, which Selden calls the single greatest obstacle to trading success.",
+      "keywords": {
+        "chart": [
+          "price at multi-month high with bullish headline",
+          "price at multi-month low with bearish headline",
+          "extended trend near exhaustion"
+        ],
+        "news_sentiment": [
+          "bullish news at market top",
+          "bearish news at market bottom",
+          "rationalizing losing position"
+        ]
+      },
+      "content": "Probably no better general rule can be laid down than the brief one,\n\"Stick to common sense.\" Maintain a balanced, receptive mind and avoid\nabstruse deductions. A few further suggestions may, however, be offered:\n\nIf you already have a position in the market, do not attempt to bolster\nup your failing faith by resorting to intellectual subtleties in the\ninterpretation of obvious facts. If you are long or short of the\nmarket, you are not an unprejudiced judge, and you will be greatly\ntempted to put such an interpretation upon current events as will\ncoincide with your preconceived opinion. It is hardly too much to say\nthat this is the greatest obstacle to success. The least you can do is\nto avoid inverted reasoning in support of your own position.\n\nAfter a prolonged advance, do not call inverted reasoning to your aid\nin order to prove that prices are going still higher; likewise after a\nbig break do not let your bearish deductions become too complicated. Be\nsuspicious of bull news at high prices, and of bear news at low prices."
+    },
+    {
+      "title": "News Causes Only One Price Movement — Rumor vs. Announcement",
+      "concept": "News Discounting (Buy the Rumor, Sell the News)",
+      "category": "price-action",
+      "tags": [
+        "news",
+        "rumor",
+        "anticipation",
+        "timing",
+        "discounting",
+        "neutral"
+      ],
+      "synopsis": "An item of news typically produces only a single significant price move: if the move already happened on rumor/expectation before the announcement, it is unlikely to repeat after; if the price hasn't moved yet, the announcement itself can still drive the move.",
+      "signals": [
+        "Price has already run up or down on rumors/expectations ahead of an announcement",
+        "Price is unchanged going into an announcement, leaving the news free to move it afterward"
+      ],
+      "psychology": "The market pre-prices anticipated information; once expectations are discounted, the same fact has no fresh surprise left to trade on.",
+      "keywords": {
+        "chart": [
+          "pre-announcement run-up",
+          "post-news non-reaction",
+          "sell the news reversal",
+          "buy the rumor rally"
+        ],
+        "news_sentiment": [
+          "earnings expectations priced in",
+          "rumor before official announcement",
+          "news already discounted"
+        ]
+      },
+      "content": "Bear in mind that an item of news usually causes but _one_ considerable\nmovement of prices. If the movement takes place before the news comes\nout, as a result of rumors and expectations, then it is not likely\nto be repeated after the announcement is made; but if the movement\nof prices has not preceded, then the news contributes to the general\nstrength or weakness of the situation and a movement of prices may\nfollow."
+    },
+    {
+      "title": "The Mythology of 'They' and the Fallacy of Seeking Certain Rules",
+      "concept": "'They' Theory of the Market",
+      "category": "psychology",
+      "tags": [
+        "myth",
+        "crowd-belief",
+        "uncertainty",
+        "speculation",
+        "manipulation",
+        "neutral"
+      ],
+      "synopsis": "Traders of every experience level explain price moves by invoking a vague, mythic 'They' (Morgan, Standard Oil, floor traders, pools, etc.); no single traceable controlling power actually exists, and the deeper error is seeking mathematically certain rules in a field that instead demands practical judgment.",
+      "signals": [
+        "Market commentary attributing moves to an unnamed 'They' who are 'accumulating' or 'distributing'",
+        "Wildly inconsistent answers when asking different traders who 'They' actually are",
+        "Belief in a single all-powerful controlling individual or group behind the whole market",
+        "A trader searching for a fixed 'sure thing' rule instead of analyzing each situation on its own facts"
+      ],
+      "psychology": "Belief in an omnipotent, coordinated 'They' is a crowd-wide sense-making device that persists even among successful traders; it substitutes a comforting myth for the harder work of judgment-based analysis, and the desire for mathematical certainty is itself a common cause of failure.",
+      "keywords": {
+        "chart": [
+          "unexplained accumulation before markup",
+          "unexplained distribution before markdown"
+        ],
+        "news_sentiment": [
+          "smart money theory",
+          "insiders controlling the market",
+          "who is buying this stock",
+          "market manipulation rumor"
+        ]
+      },
+      "content": "III—\"They\"\n\nIf a man entirely unfamiliar with the stock market should spend several\ndays around the Exchange listening to the conversation of all sorts of\ntraders and investors, in order to pick up information about the causes\nof price movements, the probability is that the most pressing question\nin his mind at the end of that time would be \"Who are 'They?'\"\n\nEverywhere he went he would hear about Them. In the customers' rooms\nof the fractional lot houses he would find young men trading in\nten shares and arguing learnedly as to what They were to do next.\nTape readers—experts and tyros alike—would tell him that They were\naccumulating Steel, or distributing Reading. Floor traders and members\nof the Exchange would whisper that they were told They were going to\nput the market up, or down, as the case might be. Even sedate investors\nmight inform him that, although the situation was bearish, undoubtedly\nThey would have to put the market temporarily higher in order to unload\nTheir stocks.\n\nThis \"They\" theory of the market is quite as prevalent among successful\ntraders as among beginners—probably more so. There may be room for\nargument as to why this is so, but as to the fact itself there is no\ndoubt. Whether They are a myth or a definite reality, many persons are\nmaking money by studying the market from this point of view.\n\nIf you were to go around Wall street and ask various classes of traders\nwho They are, you would get nearly as many different answers as the\nnumber of people interviewed. One would say, \"The house of Morgan\";\nanother, \"Standard Oil and associated interests\"—which is pretty broad,\nwhen you stop to think of it; another, \"The big banking interests\";\nstill another, \"Professional traders on the floor\"; a fifth, \"Pools\nin the various favorite stocks, which act more or less in concert\";\na sixth might say, \"Shrewd and successful speculators, whoever and\nwherever they are\"; while to the seventh, They may typify merely active\ntraders as a whole, whom he conceives to make prices by falling over\neach other to buy or to sell.\n\nIndeed, one writer of no small attainments as a student of market\nconditions believes that the entire phenomena of the New York stock\nmarket are under the control of some one individual, who is presumably,\nin some way or other, the representative of great associated interests.\n\nIt seems obviously impossible to trace to its source, tag and identify\nany sort of permanent controlling power. The stock markets of the\nworld move pretty much together in the broad cyclical swings, so that\nsuch a power would have to consist of a world-wide association of\ngreat financial interests, controlling all of the principal security\nmarkets. The average observer will find it difficult to masticate and\nswallow this proposition.\n\nThe effort to reduce the science of speculation and investment to\nan impossible definiteness or an ideal simplicity is, I believe,\nresponsible for many failures. A. S. Hardy, the diplomat, who was\nformerly a professor of mathematics and wrote books on quaternions,\ndifferential calculus, etc., once remarked that the study of\nmathematics is very poor mental discipline, because it does not\ncultivate the judgment. Given fixed and certain premises, your\nmathematician will follow them out to a correct conclusion; but in\npractical affairs the whole difficulty lies in selecting your premises.\n\nSo the market student of a mathematical turn of mind is always seeking\na rule or a set of rules—a \"sure thing\" as traders put it. He would not\nseek such rules for succeeding in the grocery business or the lumber\nbusiness; he would, on the contrary, analyze each situation as it arose\nand act accordingly. The stock market presents itself to my mind as a\npurely practical proposition. Scientific methods may be applied to any\nline of business, from stocks to chickens, but this is a very different\nthing from trying to reduce the fluctuations of the stock market to a\nbasis of mathematical certainty.\n\nIn discussing the identity of Them, therefore, we must be content to\ntake obvious facts as we find them without attempting to spin fine\ntheories."
+    },
+    {
+      "title": "Who 'They' Really Are — Floor Traders, Pools, and Capital Interests",
+      "concept": "Floor Trader Order Absorption and Markup",
+      "category": "price-action",
+      "tags": [
+        "accumulation",
+        "markup",
+        "floor-traders",
+        "pools",
+        "manipulation",
+        "order-flow",
+        "bullish",
+        "capital-interests"
+      ],
+      "synopsis": "In one concrete sense, 'They' are floor traders (and pools, which are just organized groups of floor traders, or individual manipulators) who quietly absorb light offerings on weakness, then test the market higher in small increments to see if outside orders follow, retreating if selling appears; in a second sense, 'They' are loosely bound capital interests (Morgan, Standard Oil, Kuhn-Loeb) who run coordinated campaigns only when the future feels assured, staying quiet during uncertain periods.",
+      "signals": [
+        "Offerings on a stock become unusually light on declines (no liquidation) and small on advances",
+        "Floor traders begin absorbing every small lot offered at a bargain, making the stock scarcer",
+        "Price is 'marked up' in small increments as traders test whether outside buy orders follow",
+        "Floor traders retreat and let price fall back if real selling appears at the higher levels",
+        "A follow-on speculative rally (e.g. several points) develops with no real change in fundamentals",
+        "Large capital interests concentrate coordinated campaigns during periods of assured economic/political outlook, and go quiet or confine themselves to individual deals when the future is in doubt"
+      ],
+      "psychology": "Floor traders act as a loose, self-interested mob rather than a coordinated army — cooperation emerges from shared interest, not binding agreement, and any 'traitor' who sells into the move can rarely be identified or punished; large capital interests behave the same way at a bigger scale, only committing to broad campaigns when conditions feel solid.",
+      "keywords": {
+        "chart": [
+          "light selling volume into decline",
+          "absorption at support",
+          "stair-step markup on thin offers",
+          "test of supply before breakout",
+          "failed markup with heavy supply"
+        ],
+        "news_sentiment": [
+          "insider pool accumulation",
+          "syndicate buying stock",
+          "Morgan Standard Oil Kuhn-Loeb market control",
+          "large interests campaign in stock"
+        ]
+      },
+      "content": "There are three senses in which this idea of \"Them\" has some foundation\nin fact. First, \"They\" may be and often are roughly conceived of as\nthe floor traders on the Stock Exchange who are directly concerned\nin making quotations, pools formed to control certain stocks, or\nindividual manipulators.\n\nFloor traders exercise an important influence on the immediate movement\nof prices. Suppose, for example, they observe that offerings of Reading\nare very light. Declines do not induce liquidation and only small\nofferings of stock are met on advances. They begin to feel that, in\nthe absence of unexpected cataclysms, Reading will not decline much.\nThe natural thing for them to do is to begin buying Reading on all soft\nspots. Whenever a few hundred shares are offered at a bargain, floor\ntraders snap up the stock.\n\nAs a result of this \"bailing out\" of the market, Reading becomes\nscarcer still, and traders, being now long, become more bullish. They\nbegin to \"mark up prices.\" This is not difficult, since they are, for\nthe time being, practically unanimous in a desire for higher prices.\nSuppose the market is 161⅛ bid, offered at 161¼. They find that only\n100 shares are for sale at ¼, and 200 are offered at ⅜. As to how\nmuch stock may be awaiting bids at ½ or higher, they cannot be sure,\nbut can generally make a shrewd guess. One or more traders take these\nofferings, of perhaps 500 shares, and make the market ½ bid. The other\nfloor traders are not willing to sell at this trifling profit, and a\nwait ensues to see whether any outside orders are attracted by the\nmovement of the price, and if so, whether they are buying or selling\norders. If a few buying orders come in, they are filled, perhaps at ⅝\nand ¾. If selling appears, the floor traders retire in good order, take\nthe offerings at lower prices, and try it again the next day or perhaps\nthe next hour. Eventually, by seizing every favorable opportunity, they\nengineer an upward move of perhaps two or three points without taking\nany more stock than they want.\n\nIf such a movement attracts a following, it may easily run ten points\nwithout any real change in the prospects of the Reading road—though\nthe prospects of the road may have had something to do with making the\nstock scarce before the movement started. On the other hand, if large\nofferings of stock are encountered at the advance, the boomlet is\nignominiously squelched and the floor traders make trifling profits or\nlosses.\n\nPools are not so common as most outsiders believe. There are many\ndifficulties and complications to be overcome before a pool can be\nformed, held together, and operated successfully, as we had ample\nopportunity to observe not long ago in the case of Hocking Coal &\nIron. But if a definite pool exists in any stock, its operations are\npractically a reproduction, on a larger scale and under a binding\nagreement, of the methods employed by floor traders over a smaller\nrange and in a mere loose and voluntary association resulting from\ntheir common interests. And the individual manipulator is only a pool\nconsisting of one person.\n\nSecond, many conceive \"Them\" as an association of powerful capitalists\nwho are running a campaign in all the important speculative stocks\nsimultaneously. It is safe to say that no such permanent and united\nassociation exists, though it would be hard to prove such a statement.\nBut there have been many times when a single great interest was\npractically in control of the market for a time, other interests being\ncontent to look on, or to participate in a small way, or to await a\nfavorable chance to take the other side.\n\nThe \"Standard Oil crowd,\" the \"Gates crowd,\" the \"Morgan interests,\"\nand Harriman and his associates, will at once occur to the reader\nas having been, at various times in the past, in sole control of\nan important general campaign. At present the great interests are\ngenerally classified into three divisions—Morgan, Standard Oil, and\nKuhn-Loeb.\n\nA definite agreement among such interests as these would be impossible,\nexcept for limited and temporary purposes. This is perhaps not so much\nbecause these high financiers couldn't trust each other, as it is\nbecause each so-called interest consists of a loosely bound aggregation\nof followers of all sorts and varieties, having only one thing in\ncommon—control of capital. Such an \"interest\" is not an army, where\nthe traitor can be court-martialed and shot; it is a mob, and has to\nbe led, not driven. True, the known traitor might be put to death,\nfinancially speaking, but in stock market operations the traitor\ncannot, as a rule, be known. Unless his operations are of unusual size,\nhe can successfully cover his tracks.\n\nFrom this second point of view, \"They\" are not always active in the\nmarket. Great campaigns can only be undertaken with safety in periods\nwhen the future is to a certain extent assured. When the future is in\ndoubt, when various confusing elements enter into the financial and\npolitical situation, leading financiers may be quite content to confine\ntheir stock market operations to individual deals, and to postpone the\ninauguration of a broad campaign until a more solid foundation exists\nfor it."
+    }
+  ]
+}

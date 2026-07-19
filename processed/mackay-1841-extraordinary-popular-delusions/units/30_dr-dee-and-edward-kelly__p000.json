@@ -1,0 +1,184 @@
+{
+  "book": "mackay-1841-extraordinary-popular-delusions",
+  "chapter": "30_dr-dee-and-edward-kelly",
+  "passage": 0,
+  "units": [
+    {
+      "title": "A Brilliant Scholar's Departure from Rigorous Method",
+      "concept": "Motivated Reasoning",
+      "category": "psychology",
+      "tags": [
+        "neutral",
+        "credulity",
+        "self-deception",
+        "occultism",
+        "reputation",
+        "historical",
+        "narrative"
+      ],
+      "synopsis": "A genuinely gifted, disciplined scholar (Dee) abandons the rigor of mathematics and 'true philosophy' for the speculative allure of alchemy, astrology, and magic, trading a durable reputation for an unfalsifiable pursuit.",
+      "signals": [
+        "A track record of real discipline/competence used to lend credibility to a later, unrelated speculative pursuit",
+        "Shift from verifiable, falsifiable methods to unfalsifiable 'secret knowledge' framed as the next level of mastery",
+        "Persecution or ridicule from peers/authorities is reinterpreted as persecution of genius rather than as a warning sign",
+        "Early flashes of real skill are used retroactively to justify continued commitment to the speculative pursuit"
+      ],
+      "psychology": "Genuine early competence creates overconfidence that expertise transfers to any domain the person turns their attention to, making them susceptible to abandoning proven method for a more seductive, unfalsifiable pursuit (the market analogue: a skilled analyst drifting from tested process into speculative 'secret system' trading).",
+      "keywords": {
+        "chart": [
+          "style drift",
+          "system abandonment",
+          "discretionary override of tested strategy"
+        ],
+        "news_sentiment": [
+          "credentialed expert turns guru",
+          "reputation-laundering",
+          "expert credulity",
+          "unfalsifiable trading system claims"
+        ]
+      },
+      "content": "# Dr. Dee And Edward Kelly.\n\nDR. DEE AND EDWARD KELLY.\n\nJohn Dee and Edward Kelly claim to be mentioned together, having been so\nlong associated in the same pursuits, and undergone so many strange\nvicissitudes in each other's society. Dee was altogether a wonderful man,\nand had he lived in an age when folly and superstition were less rife, he\nwould, with the same powers which he enjoyed, have left behind him a\nbright and enduring reputation. He was born in London in the year 1527,\nand very early manifested a love for study. At the age of fifteen he was\nsent to Cambridge, and delighted so much in his books, that he passed\nregularly eighteen hours every day among them. Of the other six, he\ndevoted four to sleep and two for refreshment. Such intense application\ndid not injure his health, and could not fail to make him one of the first\nscholars of his time. Unfortunately, however, he quitted the mathematics\nand the pursuits of true philosophy, to indulge in the unprofitable\nreveries of the occult sciences. He studied alchymy, astrology, and magic,\nand thereby rendered himself obnoxious to the authorities at Cambridge. To\navoid persecution, he was at last obliged to retire to the university of\nLouvain; the rumours of sorcery that were current respecting him rendering\nhis longer stay in England not altogether without danger. He found at\nLouvain many kindred spirits who had known Cornelius Agrippa while he\nresided among them, and by whom he was constantly entertained with the\nwondrous deeds of that great master of the hermetic mysteries. From their\nconversation he received much encouragement to continue the search for the\nphilosopher's stone, which soon began to occupy nearly all his thoughts.\n\n[Illustration: DR. DEE.]\n\nHe did not long remain on the Continent, but returned to England in 1551,\nbeing at that time in the twenty-fourth year of his age. By the influence\nof his friend Sir John Cheek, he was kindly received at the court of King\nEdward VI., and rewarded (it is difficult to say for what) with a pension\nof one hundred crowns. He continued for several years to practise in\nLondon as an astrologer; casting nativities, telling fortunes, and\npointing out lucky and unlucky days. During the reign of Queen Mary he got\ninto trouble, being suspected of heresy, and charged with attempting\nMary's life by means of enchantments. He was tried for the latter offence,\nand acquitted; but was retained in prison on the former charge, and left\nto the tender mercies of Bishop Bonner. He had a very narrow escape from\nbeing burned in Smithfield, but he somehow or other contrived to persuade\nthat fierce bigot that his orthodoxy was unimpeachable, and was set at\nliberty in 1555."
+    },
+    {
+      "title": "Reputation Buys Access to Power",
+      "concept": "Halo Effect",
+      "category": "behavioral-bias",
+      "tags": [
+        "neutral",
+        "authority-bias",
+        "reputation",
+        "patronage",
+        "elite-access",
+        "historical"
+      ],
+      "synopsis": "Once Dee acquires a reputation as a seer, the highest levels of power (the future Queen's household, the Earl of Leicester, Elizabeth herself) consult and favor him purely on the strength of that reputation, with no independent verification of his claims.",
+      "signals": [
+        "Powerful or prominent figures publicly consulting/endorsing a practitioner, which is then used by others as proof of legitimacy",
+        "Favor and access expanding faster than any verifiable track record",
+        "Personal gestures of favor (visits, gifts, physicians) treated as evidence of validity rather than of social proof"
+      ],
+      "psychology": "Association with prestige and power is read as an implicit endorsement of competence — the halo effect — encouraging others to defer to the practitioner's claims without independent scrutiny (the market analogue: a trader or fund gaining credibility because a famous name is seen following them).",
+      "keywords": {
+        "chart": [
+          "smart money following",
+          "celebrity endorsement rally"
+        ],
+        "news_sentiment": [
+          "high-profile endorsement",
+          "institutional validation",
+          "halo effect investing",
+          "guru credibility by association"
+        ]
+      },
+      "content": "On the accession of Elizabeth, a brighter day dawned upon him. During her\nretirement at Woodstock, her servants appear to have consulted him as to\nthe time of Mary's death, which circumstance no doubt first gave rise to\nthe serious charge for which he was brought to trial. They now came to\nconsult him more openly as to the fortunes of their mistress; and Robert\nDudley, the celebrated Earl of Leicester, was sent by command of the Queen\nherself to know the most auspicious day for her coronation. So great was\nthe favour he enjoyed, that, some years afterwards, Elizabeth condescended\nto pay him a visit at his house in Mortlake, to view his museum of\ncuriosities, and when he was ill, sent her own physician to attend upon\nhim."
+    },
+    {
+      "title": "The Uriel Vision: Belief That Requires Belief to Work",
+      "concept": "Confirmation Bias",
+      "category": "psychology",
+      "tags": [
+        "neutral",
+        "self-deception",
+        "confirmation-bias",
+        "unfalsifiable-claim",
+        "occultism",
+        "historical"
+      ],
+      "synopsis": "Dee's obsessive brooding produces a vivid vision of the angel Uriel, and he discovers the 'spirits' only appear when his faculties are fully concentrated on belief — a self-sealing system that cannot be disconfirmed and that he cannot even remember afterward.",
+      "signals": [
+        "A claimed phenomenon that only manifests when the observer is already fully committed/believing",
+        "Inability to independently recall or verify the content of the 'evidence' after the fact",
+        "Need to introduce a second party (Kelly) to record what the believer himself cannot corroborate",
+        "Obsessive, prolonged fixation on a desired outcome preceding the 'confirming' experience"
+      ],
+      "psychology": "Prolonged fixation on a desired belief primes the mind to produce experiences that confirm it, and building in a requirement of total belief for the 'signal' to appear makes the claim immune to disproof — the same structure as a trader who only sees a pattern 'work' when already convinced of the trade thesis.",
+      "keywords": {
+        "chart": [
+          "confirmation-only setups",
+          "pattern seen only after the fact",
+          "unfalsifiable signal"
+        ],
+        "news_sentiment": [
+          "unfalsifiable trading claims",
+          "self-fulfilling belief systems",
+          "confirmation bias in markets",
+          "cult-like conviction trading"
+        ]
+      },
+      "content": "Astrology was the means whereby he lived, and he continued to practise it\nwith great assiduity; but his heart was in alchymy. The philosopher's\nstone and the elixir of life haunted his daily thoughts and his nightly\ndreams. The Talmudic mysteries, which he had also deeply studied,\nimpressed him with the belief, that he might hold converse with spirits\nand angels, and learn from them all the mysteries of the universe. Holding\nthe same idea as the then obscure sect of the Rosicrucians, some of whom\nhe had perhaps encountered in his travels in Germany, he imagined that, by\nmeans of the philosopher's stone, he could summon these kindly spirits at\nhis will. By dint of continually brooding upon the subject, his\nimagination became so diseased, that he at last persuaded himself that an\nangel appeared to him, and promised to be his friend and companion as long\nas he lived. He relates that, one day, in November 1582, while he was\nengaged in fervent prayer, the window of his museum looking towards the\nwest suddenly glowed with a dazzling light, in the midst of which, in all\nhis glory, stood the great angel Uriel. Awe and wonder rendered him\nspeechless; but the angel smiling graciously upon him, gave him a crystal,\nof a convex form, and told him that whenever he wished to hold converse\nwith the beings of another sphere, he had only to gaze intently upon it,\nand they would appear in the crystal, and unveil to him all the secrets of\nfuturity.[41] Thus saying, the angel disappeared. Dee found from\nexperience of the crystal that it was necessary that all the faculties of\nthe soul should be concentrated upon it, otherwise the spirits did not\nappear. He also found that he could never recollect the conversations he\nhad with the angels. He therefore determined to communicate the secret to\nanother person, who might converse with the spirit while he (Dee) sat in\nanother part of the room, and took down in writing the revelations which\nthey made.\n\n[41] The \"crystal\" alluded to appears to have been a black stone,\nor piece of polished coal. The following account of it is\ngiven, in the supplement to Granger's _Biographical History_.\n\"The black stone into which Dee used to call his\nspirits was in the collection of the Earls of Peterborough,\nfrom whence it came to Lady Elizabeth Germaine. It was next\nthe property of the late Duke of Argyle, and is now Mr.\nWalpole's. It appears upon examination to be nothing more\nthan a polished piece of cannel coal; but this is what Butler\nmeans when he says,\n\n'Kelly did all his feats upon\nThe devil's looking-glass--a stone.'\"\n\n[Illustration: SHEW-STONE OF DR. DEE, IN THE BRITISH MUSEUM.]"
+    },
+    {
+      "title": "The True Believer and the Impostor: Kelly Feeds Dee's Delusion",
+      "concept": "Affinity Fraud",
+      "category": "behavioral-bias",
+      "tags": [
+        "neutral",
+        "fraud",
+        "con-artist",
+        "credulity",
+        "affinity-fraud",
+        "trust-exploitation",
+        "historical"
+      ],
+      "synopsis": "Kelly, a mutilated forger hiding his past behind a solemn disguise, pairs with the sincere but deluded Dee — the enthusiast supplies genuine belief and reputation while the impostor supplies fabricated 'evidence,' each reinforcing the other's credibility.",
+      "signals": [
+        "A sincere believer paired with a partner whose incentives reward fabricating confirming 'evidence'",
+        "Concealment of a disqualifying past (Kelly's forgery conviction) behind a costume of solemnity/authority",
+        "Convenient, on-demand production of 'proof' immediately after the believer expresses a need for validation",
+        "The written/published record of the fraud is produced and preserved as if authoritative"
+      ],
+      "psychology": "A genuine believer's credibility and reputation provide cover for an opportunist who supplies fabricated confirmation on demand — the pairing is more persuasive to outsiders than either person would be alone, because the enthusiast appears to vouch for the fraud without realizing he is being used (the market analogue: a well-meaning promoter unwittingly legitimizing a scheme run by an operator with a hidden record).",
+      "keywords": {
+        "chart": [
+          "fabricated track record",
+          "manufactured signal confirmation"
+        ],
+        "news_sentiment": [
+          "affinity fraud",
+          "con artist exploiting true believer",
+          "concealed criminal history",
+          "fabricated proof scheme",
+          "Ponzi enabler"
+        ]
+      },
+      "content": "He had at this time in his service, as his assistant, one Edward Kelly,\nwho, like himself, was crazy upon the subject of the philosopher's stone.\nThere was this difference, however, between them, that, while Dee was more\nof an enthusiast than an impostor, Kelly was more of an impostor than an\nenthusiast. In early life he was a notary, and had the misfortune to lose\nboth his ears for forgery. This mutilation, degrading enough in any man,\nwas destructive to a philosopher; Kelly, therefore, lest his wisdom should\nsuffer in the world's opinion, wore a black skull-cap, which, fitting\nclose to his head, and descending over both his cheeks, not only concealed\nhis loss, but gave him a very solemn and oracular appearance. So well did\nhe keep his secret, that even Dee, with whom he lived so many years,\nappears never to have discovered it. Kelly, with this character, was just\nthe man to carry on any piece of roguery for his own advantage, or to\nnurture the delusions of his master for the same purpose. No sooner did\nDee inform him of the visit he had received from the glorious Uriel, than\nKelly expressed such a fervour of belief, that Dee's heart glowed with\ndelight. He set about consulting his crystal forthwith, and on the 2d of\nDecember, 1581, the spirits appeared, and held a very extraordinary\ndiscourse with Kelly, which Dee took down in writing. The curious reader\nmay see this farrago of nonsense among the Harleian Mss. in the British\nMuseum. The later consultations were published in a folio volume, in 1659,\nby Dr. Meric Casaubon, under the title of _A true and faithful Relation of\nwhat passed between Dr. John Dee and some Spirits; tending, had it\nsucceeded, to a general Alteration of most States and Kingdoms in the\nWorld_.[42]\n\n[42] Lilly the astrologer, in his _Life_, written by himself,\nfrequently tells of prophecies delivered by the angels in a\nmanner similar to the angels of Dr. Dee. He says, \"The\nprophecies were not given vocally by the angels, but by\ninspection of the crystal in types and figures, or by\napparition the circular way; where, at some distance, the\nangels appear, representing by forms, shapes, and creatures,\nwhat is demanded. It is very rare, yea even in our days,\"\nquoth that wiseacre, \"for any operator or master to hear the\nangels speak articulately: when they do speak, _it is like,\nthe Irish, much in the throat_!\""
+    },
+    {
+      "title": "Fame Draws the Crowd and the Wealthy Patron",
+      "concept": "Herding Behavior",
+      "category": "behavioral-bias",
+      "tags": [
+        "neutral",
+        "herding",
+        "reputation-driven-demand",
+        "patronage",
+        "prestige-seeking",
+        "immortality-claim",
+        "historical"
+      ],
+      "synopsis": "As word of the 'spirit conversations' and a claimed elixir of immortality spreads, ordinary people flock to Dee purely on reputation, and a wealthy nobleman (Laski) seeks him out specifically because of his fame, ultimately drawing royal money into sustaining the spectacle.",
+      "signals": [
+        "Growing demand driven by word-of-mouth fame rather than by any new verified result",
+        "A prestige claim (never dying) attracting attention independent of its plausibility",
+        "A high-status outsider actively seeking out the figure specifically because of reputation, reinforcing it further",
+        "Financial support materializing from patrons/authorities to sustain the spectacle once it has social momentum"
+      ],
+      "psychology": "Once a critical mass of attention forms around a figure or claim, people are drawn in by the crowd and the story itself — extraordinary claims (immortality) and rising fame become self-reinforcing, pulling in ever more prominent and wealthy participants who lend further legitimacy and capital (the market analogue: a rising narrative or 'story stock' attracting bigger and bigger names purely because everyone else is watching it).",
+      "keywords": {
+        "chart": [
+          "reflexive rally on rising attention",
+          "narrative-driven volume spike",
+          "fear of missing out inflow"
+        ],
+        "news_sentiment": [
+          "fame-driven herding",
+          "story stock mania",
+          "prestige investor FOMO",
+          "sunk cost patronage",
+          "narrative momentum"
+        ]
+      },
+      "content": "The fame of these wondrous colloquies soon spread over the country, and\neven reached the Continent. Dee at the same time pretended to be in\npossession of the _elixir vitæ_, which he stated he had found among the\nruins of Glastonbury Abbey, in Somersetshire. People flocked from far and\nnear to his house at Mortlake to have their nativities cast, in preference\nto visiting astrologers of less renown. They also longed to see a man who,\naccording to his own account, would never die. Altogether, he carried on a\nvery profitable trade, but spent so much in drugs and metals to work out\nsome peculiar process of transmutation, that he never became rich.\n\nAbout this time there came into England a wealthy polish nobleman, named\nAlbert Laski, Count Palatine of Siradz. His object was principally, he\nsaid, to visit the court of Queen Elizabeth, the fame of whose glory and\nmagnificence had reached him in distant Poland. Elizabeth received this\nflattering stranger with the most splendid hospitality, and appointed her\nfavourite Leicester to shew him all that was worth seeing in England. He\nvisited all the curiosities of London and Westminster, and from thence\nproceeded to Oxford and Cambridge, that he might converse with some of the\ngreat scholars whose writings shed lustre upon the land of their birth. He\nwas very much disappointed at not finding Dr. Dee among them, and told the\nEarl of Leicester that he would not have gone to Oxford if he had known\nthat Dee was not there. The earl promised to introduce him to the great\nalchymist on their return to London, and the Pole was satisfied. A few\ndays afterwards, the earl and Laski being in the antechamber of the Queen,\nawaiting an audience of her majesty, Dr. Dee arrived on the same errand,\nand was introduced to the Pole.[43] An interesting conversation ensued,\nwhich ended by the stranger inviting himself to dine with the astrologer\nat his house at Mortlake. Dee returned home in some tribulation, for he\nfound he had not money enough, without pawning his plate, to entertain\nCount Laski and his retinue in a manner becoming their dignity. In this\nemergency he sent off an express to the Earl of Leicester, stating frankly\nthe embarrassment he laboured under, and praying his good offices in\nrepresenting the matter to her majesty. Elizabeth immediately sent him a\npresent of twenty pounds.\n\n[43] Albert Laski, son of Jaroslav, was Palatine of Siradz, and\nafterwards of Sendomir, and chiefly contributed to the\nelection of Henry of Valois, the Third of France, to the\nthrone of Poland, and was one of the delegates who went to\nFrance in order to announce to the new monarch his elevation\nto the sovereignty of Poland. After the deposition of Henry,\nAlbert Laski voted for Maximilian of Austria. In 1583 he\nvisited England, when Queen Elizabeth received him with great\ndistinction. The honours which were shewn him during his\nvisit to Oxford, by the especial command of the Queen, were\nequal to those rendered to sovereign princes. His\nextraordinary prodigality rendered his enormous wealth\ninsufficient to defray his expenses, and he therefore became\na zealous adept in alchymy, and took from England to Poland\nwith him two known alchymists.--Count Valerian Krasinski's\n_Historical Sketch of the Reformation in Poland_."
+    }
+  ]
+}

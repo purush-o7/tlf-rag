@@ -1,0 +1,181 @@
+{
+  "book": "mackay-1841-extraordinary-popular-delusions",
+  "chapter": "46_burns",
+  "passage": 1,
+  "units": [
+    {
+      "title": "Morbid Relic-Hunting: Criminals and Notoriety",
+      "concept": "Relic Mania",
+      "category": "behavioral-bias",
+      "tags": [
+        "bearish",
+        "capitulation",
+        "fear",
+        "greed",
+        "crowd-behavior",
+        "notoriety",
+        "scarcity"
+      ],
+      "synopsis": "Crowds attach irrational value to objects merely associated with executed criminals or notorious/extraordinary individuals, paying large premiums for items with no intrinsic worth beyond the story attached to them.",
+      "signals": [
+        "Object's price driven purely by association with a notorious or extraordinary figure, not by intrinsic utility",
+        "Emergence of an active secondary market/dealer (e.g. the executioner) profiting from supplying demand",
+        "Crowds traveling long distances or competing intensely to obtain a 'piece' of the event",
+        "Willingness to pay escalating sums (e.g. ten guineas) for disgusting or trivial physical fragments"
+      ],
+      "psychology": "Fascination with death, notoriety, and the extraordinary overrides rational valuation; possessing a fragment of a famous event lets individuals feel connected to something larger than themselves, and the resulting demand pulls in profiteers who monetize the mania.",
+      "keywords": {
+        "chart": [
+          "mania",
+          "speculative premium",
+          "cult stock",
+          "meme stock frenzy",
+          "scarcity-driven rally"
+        ],
+        "news_sentiment": [
+          "collector mania",
+          "morbid fascination",
+          "cult following",
+          "irrational premium",
+          "crowd frenzy"
+        ]
+      },
+      "content": "In earlier times, a singular superstition was attached to the hand of a\ncriminal who had suffered execution. It was thought that by merely rubbing\nthe dead hand on the body, the patient afflicted with the king's evil\nwould be instantly cured. The executioner at Newgate formerly derived no\ninconsiderable revenue from this foolish practice. The possession of the\nhand was thought to be of still greater efficacy in the cure of diseases\nand the prevention of misfortunes. In the time of Charles II., as much as\nten guineas was thought a small price for one of these disgusting relics.\n\nWhen the maniac, Thom, or Courtenay, was shot, in the spring of 1838, the\nrelic-hunters were immediately in motion to obtain a memento of so\nextraordinary an individual. His long black beard and hair, which were cut\noff by the surgeons, fell into the hands of his disciples, by whom they\nwere treasured with the utmost reverence. A lock of his hair commanded a\ngreat price, not only amongst his followers, but among the more wealthy\ninhabitants of Canterbury and its neighbourhood. The tree against which he\nfell when he was shot, was stripped of all its bark by the curious; while\na letter, with his signature to it, was paid for in gold coins; and his\nfavourite horse became as celebrated as its master. Parties of ladies and\ngentlemen went to Boughton from a distance of a hundred and fifty miles,\nto visit the scene of that fatal affray, and stroke on the back the horse\nof the \"mad knight of Malta.\" If a strict watch had not been kept over his\ngrave for months, the body would have been disinterred, and the bones\ncarried away as memorials."
+    },
+    {
+      "title": "Relics of Virtue: The Chinese Magistrate's Boots",
+      "concept": "Authority Veneration",
+      "category": "psychology",
+      "tags": [
+        "bullish",
+        "reverence",
+        "authority",
+        "institutional-trust",
+        "ritual",
+        "china-context"
+      ],
+      "synopsis": "In contrast to morbid relic-hunting, this custom shows communities ritually preserving objects to honor integrity and virtue rather than notoriety, with the symbolic act (drawing on new boots) mattering more than actual use.",
+      "signals": [
+        "Ceremonial, repeatable ritual object (new boots) substituted purely for symbolic consecration",
+        "Community-driven, sanctioned veneration rather than private profiteering",
+        "Value derived from perceived integrity/virtue of the associated person, not from morbid curiosity"
+      ],
+      "psychology": "Crowds seek tangible symbols to memorialize admired virtue and integrity in authority figures, using ritual objects as a way to institutionalize collective gratitude and trust.",
+      "keywords": {
+        "chart": [
+          "institutional trust rally",
+          "reputation premium"
+        ],
+        "news_sentiment": [
+          "reverence for integrity",
+          "symbolic honor",
+          "trusted leadership",
+          "institutional goodwill"
+        ]
+      },
+      "content": "Among the Chinese no relics are more valued than the _boots_ which have\nbeen worn by an upright magistrate. In Davis's interesting description of\nthe empire of China, we are informed, that whenever a judge of unusual\nintegrity resigns his situation, the people all congregate to do him\nhonour. If he leaves the city where he has presided, the crowd accompany\nhim from his residence to the gates, where his boots are drawn off with\ngreat ceremony, to be preserved in the hall of justice. Their place is\nimmediately supplied by a new pair, which, in their turn, are drawn off to\nmake room for others before he has worn them five minutes, it being\nconsidered sufficient to consecrate them that he should have merely drawn\nthem on."
+    },
+    {
+      "title": "Counterfeit Supply Meeting Speculative Demand: Napoleon Relics",
+      "concept": "Counterfeit Scarcity Market",
+      "category": "behavioral-bias",
+      "tags": [
+        "bearish",
+        "fraud",
+        "counterfeit",
+        "supply-demand",
+        "scarcity",
+        "greed",
+        "distribution"
+      ],
+      "synopsis": "When genuine relics (Napoleon's mulberry-tree, Waterloo table, battlefield bullets and buttons) are destroyed or exhausted, enterprising sellers manufacture counterfeits to keep supplying eager buyers, showing how persistent demand for a scarce narrative-laden asset invites fabricated supply.",
+      "signals": [
+        "Original/authentic supply of an asset is destroyed or strictly limited, yet market volume of 'genuine' items keeps growing",
+        "Presence of intermediaries (ciceroni/dealers) profiting by manufacturing fakes to match demand",
+        "Buyers valuing an item purely for its story (Napoleon, Waterloo) rather than verifiable authenticity",
+        "Warning signs urging buyers to verify authenticity before paying"
+      ],
+      "psychology": "Enduring emotional attachment to a legendary event or figure sustains demand long after genuine supply is gone; greed on the seller side and nostalgia/emotional attachment on the buyer side combine to inflate a market for essentially fabricated goods.",
+      "keywords": {
+        "chart": [
+          "counterfeit goods market",
+          "fake supply inflow",
+          "narrative-driven asset bubble",
+          "collectibles fraud"
+        ],
+        "news_sentiment": [
+          "counterfeit relics",
+          "fraudulent memorabilia",
+          "fake collectibles",
+          "buyer beware",
+          "Waterloo memorabilia fraud"
+        ]
+      },
+      "content": "Among the most favourite relics of modern times, in Europe, are\nShakspeare's mulberry-tree, Napoleon's willow, and the table at Waterloo\non which the emperor wrote his despatches. Snuff-boxes of Shakspeare's\nmulberry-tree are comparatively rare, though there are doubtless more of\nthem in the market than were ever made of the wood planted by the great\nbard. Many a piece of alien wood passes under this name. The same may be\nsaid of Napoleon's table at Waterloo. The original has long since been\ndestroyed, and a round dozen of counterfeits along with it. Many preserve\nthe simple stick of wood; others have them cut into brooches and every\nvariety of ornament; but by far the greater number prefer them as\nsnuff-boxes. In France they are made into _bonbonnières_, and are much\nesteemed by the many thousands whose cheeks still glow and whose eyes\nstill sparkle at the name of Napoleon.\n\nBullets from the field of Waterloo, and buttons from the coats of the\nsoldiers who fell in the fight, are still favourite relics in Europe. But\nthe same ingenuity which found new tables after the old one was destroyed,\nhas cast new bullets for the curious. Many a one who thinks himself the\npossessor of a bullet which aided in giving peace to the world on that\nmemorable day, is the owner of a dump, first extracted from the ore a\ndozen years afterwards. Let all lovers of genuine relics look well to\ntheir money before they part with it to the ciceroni that swarm in the\nvillage of Waterloo!"
+    },
+    {
+      "title": "Dilution of Authenticity: The St. Helena Willow",
+      "concept": "Provenance Dilution",
+      "category": "behavioral-bias",
+      "tags": [
+        "neutral",
+        "dilution",
+        "secondary-market",
+        "authenticity",
+        "propagation",
+        "distribution"
+      ],
+      "synopsis": "As original relic material (twigs from Napoleon's willow) becomes scarce, buyers accept derivative copies grown from the original as substitutes, showing how an asset's 'authenticity premium' can be diluted across generations while demand persists.",
+      "signals": [
+        "Original scarce asset propagated into many derivative copies (trees grown from original twigs)",
+        "Buyers who cannot access the original accept a derivative one step removed as a substitute",
+        "Geographic spread of derivative supply (trees planted across Europe) tracking sustained collector demand"
+      ],
+      "psychology": "When direct access to an authentic asset is foreclosed, buyers rationalize accepting a derivative connection to preserve the emotional/narrative benefit of ownership, showing demand adapting to diminishing authenticity rather than disappearing.",
+      "keywords": {
+        "chart": [
+          "derivative asset demand",
+          "dilution of scarcity premium",
+          "secondary supply expansion"
+        ],
+        "news_sentiment": [
+          "diluted authenticity",
+          "derivative memorabilia",
+          "propagated relics",
+          "substitute collectibles"
+        ]
+      },
+      "content": "Few travellers stopped at the lonely isle of St. Helena without cutting a\ntwig from the willow that drooped over the grave of Napoleon, prior to the\nremoval of the body by the government of Louis Philippe. Many of them have\nsince been planted in different parts of Europe, and have grown into trees\nas large as their parent. Relic-hunters, who are unable to procure a twig\nof the original, are content with one from these. Several of them are\ngrowing in the neighbourhood of London."
+    },
+    {
+      "title": "The Legitimate Appeal of Genuine Relics",
+      "concept": "Genuine vs Speculative Collecting",
+      "category": "psychology",
+      "tags": [
+        "neutral",
+        "reflection",
+        "authenticity",
+        "intrinsic-value",
+        "nostalgia"
+      ],
+      "synopsis": "Mackay closes by distinguishing the abuse of relic mania from the legitimate, refined appreciation of genuine historical objects, noting that even thoughtful people feel a natural pull toward authentic connections to great men or events.",
+      "signals": [
+        "Distinction drawn between 'use' (genuine appreciation) and 'abuse' (fraud/irrational mania) of an asset class",
+        "Appeal persisting even among 'thinking and refined' individuals, not just credulous crowds"
+      ],
+      "psychology": "Even rational, discerning individuals retain a natural emotional draw toward authentic connections with greatness, showing that the underlying desire for meaningful provenance is not irrational per se — only its excesses are.",
+      "keywords": {
+        "chart": [
+          "intrinsic value premium",
+          "authentic asset appreciation"
+        ],
+        "news_sentiment": [
+          "genuine collectors",
+          "provenance value",
+          "legitimate memorabilia market"
+        ]
+      },
+      "content": "But in relics, as in every thing else, there is the use and the abuse. The\nundoubted relics of great men, or great events, will always possess\nattractions for the thinking and refined. There are few who would not join\nwith Cowley in the extravagant wish introduced in his lines \"written while\nsitting in a chair made of the remains of the ship in which Sir Francis\nDrake sailed round the world:\"\n\nAnd I myself, who now love quiet too,\nAlmost as much, as any chair can do,\nWould yet a journey take\nAn old wheel of that chariot to see,\nWhich Phaeton so rashly brake."
+    }
+  ]
+}

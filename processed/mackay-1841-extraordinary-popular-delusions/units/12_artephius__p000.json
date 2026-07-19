@@ -1,0 +1,75 @@
+{
+  "book": "mackay-1841-extraordinary-popular-delusions",
+  "chapter": "12_artephius",
+  "passage": 0,
+  "units": [
+    {
+      "title": "Artephius: Fabricated Longevity and the Power of Unverified Claims",
+      "concept": "Authority Bias / Credulous Following",
+      "category": "behavioral-bias",
+      "tags": [
+        "credulity",
+        "authority-bias",
+        "deception",
+        "herd-behavior",
+        "mania",
+        "unverified-claims"
+      ],
+      "synopsis": "Artephius built influence over followers by claiming an implausible age (1025 years) and a secret identity as an ancient sage, exploiting memory and rhetorical skill to avoid ever being caught out, and reinforcing his mystique with an unfalsifiable tale of visiting the devil to find the philosopher's stone.",
+      "signals": [
+        "a figure makes an extraordinary, unverifiable claim about their own power or track record",
+        "the claim is never contradicted by the claimant because doing so would reduce their perceived authority",
+        "followers construct elaborate justifications (e.g. secret identity) to rationalize the claim",
+        "confident, detailed answers to any question are used as 'proof' of legitimacy",
+        "the story includes a dramatic, impossible-to-verify feat (descending to hell, finding the philosopher's stone) that cements believer devotion"
+      ],
+      "psychology": "Followers suspend disbelief in the face of confident, detailed storytelling and a plausible-sounding secret history; the claimant deliberately preserves ambiguity because it increases his perceived power over others — the same dynamic that lets confident market 'gurus' or promoters sustain a following on unverified claims of skill or results.",
+      "keywords": {
+        "chart": [
+          "parabolic price run with no fundamental basis",
+          "cult stock rally",
+          "meme stock mania pattern"
+        ],
+        "news_sentiment": [
+          "guru unverified track record",
+          "cult following investment scheme",
+          "charismatic promoter claims",
+          "unfalsifiable investment story"
+        ]
+      },
+      "content": "Artephius, a name noted in the annals of alchymy, was born in the early\npart of the twelfth century. He wrote two famous treatises; the one upon\nthe philosopher's stone, and the other on the art of prolonging human\nlife. In the latter he vaunts his great qualifications for instructing\nmankind on such a matter, as he was at that time in the thousand and\ntwenty-fifth year of his age! He had many disciples who believed in his\nextreme age, and who attempted to prove that he was Apollonius of Tyana,\nwho lived soon after the advent of Jesus Christ, and the particulars of\nwhose life and pretended miracles have been so fully described by\nPhilostratus. He took good care never to contradict a story which so much\nincreased the power he was desirous of wielding over his fellow-mortals.\nOn all convenient occasions, he boasted of it; and having an excellent\nmemory, a fertile imagination, and a thorough knowledge of all existing\nhistory, he was never at a loss for an answer when questioned as to the\npersonal appearance, the manners, or the character of the great men of\nantiquity. He also pretended to have found the philosopher's stone; and\nsaid that, in search of it, he had descended to hell, and seen the devil\nsitting on a throne of gold, with a legion of imps and fiends around him.\nHis works on alchymy have been translated into French, and were published\nin Paris in 1609 or 1610."
+    },
+    {
+      "title": "Alain de Lisle: A Second Instance of the Elixir Vitae Claim",
+      "concept": "Authority Bias / Credulous Following",
+      "category": "behavioral-bias",
+      "tags": [
+        "credulity",
+        "authority-bias",
+        "reputation",
+        "mania",
+        "false-cure",
+        "unverified-claims"
+      ],
+      "synopsis": "Alain de Lisle, already renowned as the 'universal doctor' for his broad learning, gained added credibility for his claimed discovery of the elixir vitae specifically because his existing reputation for genuine knowledge made an implausible claim of near-death recovery and life-extension more believable.",
+      "signals": [
+        "a person with genuine, established expertise in adjacent fields extends that credibility to an unrelated, extraordinary claim",
+        "a specific, dramatic narrative (near-death at fifty, recovery via secret discovery) is offered as evidence",
+        "the claim borrows legitimacy from other unrelated intellectual credentials (commentary on prophecies, broad learning)"
+      ],
+      "psychology": "Real expertise in one domain is used by observers to lend unwarranted credibility to an unrelated, extraordinary claim — the same halo effect that lets a track record of genuine skill in one market or asset class create unearned trust in unrelated, unverifiable claims made by the same figure.",
+      "keywords": {
+        "chart": [
+          "reputation-driven rally with no new fundamentals",
+          "halo effect price spike"
+        ],
+        "news_sentiment": [
+          "expert halo effect claims",
+          "reputation-based credibility investing",
+          "unverifiable cure or breakthrough announcement"
+        ]
+      },
+      "content": "Contemporary with Albertus Magnus was Alain de Lisle of Flanders, who was\nnamed, from his great learning, the \"universal doctor.\" He was thought to\npossess a knowledge of all the sciences, and, like Artephius, to have\ndiscovered the _elixir vitæ_. He became one of the friars of the abbey of\nCiteaux, and died in 1298, aged about one hundred and ten years. It was\nsaid of him that he was at the point of death when in his fiftieth year,\nbut that the fortunate discovery of the elixir enabled him to add sixty\nyears to his existence. He wrote a commentary on the prophecies of Merlin."
+    }
+  ]
+}

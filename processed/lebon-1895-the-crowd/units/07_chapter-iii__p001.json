@@ -1,0 +1,171 @@
+{
+  "book": "lebon-1895-the-crowd",
+  "chapter": "07_chapter-iii",
+  "passage": 1,
+  "units": [
+    {
+      "title": "Rapid Suggestion for Immediate Crowd Action",
+      "concept": "Rapid Suggestion",
+      "category": "psychology",
+      "tags": [
+        "neutral",
+        "herd-behavior",
+        "panic",
+        "suggestion",
+        "prestige-leader",
+        "short-term-catalyst",
+        "momentum"
+      ],
+      "synopsis": "To push a crowd into an immediate, dramatic act, a leader with prestige uses rapid suggestion (especially example) rather than reasoning, and only works if the crowd has already been primed by prior circumstances.",
+      "signals": [
+        "Sudden, sharp crowd/market action with no gradual build-up",
+        "A high-prestige figure or visible example precedes and triggers the move",
+        "The crowd was already 'primed' by preceding conditions before the trigger hit",
+        "Action driven by imitation of an example rather than argument or analysis"
+      ],
+      "psychology": "Crowds can be pushed into immediate, drastic action through rapid suggestion and example rather than reasoning, but this only works on a crowd already primed by prior conditions and requires the instigator to possess prestige.",
+      "keywords": {
+        "chart": [
+          "gap up",
+          "gap down",
+          "spike volume",
+          "flash rally",
+          "flash crash",
+          "panic candle"
+        ],
+        "news_sentiment": [
+          "rumor-driven rally",
+          "influencer trigger",
+          "guru call spike",
+          "breaking news spike",
+          "unverified news trading"
+        ]
+      },
+      "content": "When it is wanted to stir up a crowd for a short space of time,\nto induce it to commit an act of any nature--to pillage a palace,\nor to die in defence of a stronghold or a barricade, for\ninstance--the crowd must be acted upon by rapid suggestion, among\nwhich example is the most powerful in its effect. To attain this\nend, however, it is necessary that the crowd should have been\npreviously prepared by certain circumstances, and, above all,\nthat he who wishes to work upon it should possess the quality to\nbe studied farther on, to which I give the name of prestige."
+    },
+    {
+      "title": "Affirmation and Repetition as Belief-Formation Tools",
+      "concept": "Affirmation and Repetition (Illusory Truth)",
+      "category": "behavioral-bias",
+      "tags": [
+        "neutral",
+        "narrative",
+        "repetition",
+        "illusory-truth",
+        "media-hype",
+        "conviction-building",
+        "advertising"
+      ],
+      "synopsis": "A bare, confident assertion with no proof, repeated often enough and in the same terms, gradually implants itself in the mind and is eventually accepted as demonstrated truth, which is how advertising, propaganda and (by extension) market narratives build conviction.",
+      "signals": [
+        "A claim or thesis circulating across many outlets with no new supporting evidence",
+        "The same bullish or bearish story repeated verbatim across commentary and social media",
+        "Rising conviction/certainty about a name that tracks volume of repetition, not fundamentals",
+        "Two opposing repeated narratives coexisting, each entrenched in a different audience"
+      ],
+      "psychology": "Simple, unproven statements repeated frequently in the same form bypass conscious reasoning and lodge in the unconscious where motives for action are formed; people forget the original source and end up believing the claim itself, which explains the power of advertising, media repetition, and reputational narratives ('X is a scamp', 'Y is honest').",
+      "keywords": {
+        "chart": [
+          "heavy volume on no new news",
+          "sustained uptrend on hype",
+          "media-driven rally",
+          "narrative-led breakout"
+        ],
+        "news_sentiment": [
+          "repeated bullish narrative",
+          "hype cycle",
+          "analyst consensus repetition",
+          "stock promotion",
+          "pump narrative",
+          "echo chamber coverage"
+        ]
+      },
+      "content": "When, however, it is proposed to imbue the mind of a crowd with\nideas and beliefs--with modern social theories, for instance--the\nleaders have recourse to different expedients. The principal of\nthem are three in number and clearly defined--affirmation,\nrepetition, and contagion. Their action is somewhat slow, but\nits effects, once produced, are very lasting.\n\nAffirmation pure and simple, kept free of all reasoning and all\nproof, is one of the surest means of making an idea enter the\nmind of crowds. The conciser an affirmation is, the more\ndestitute of every appearance of proof and demonstration, the\nmore weight it carries. The religious books and the legal codes\nof all ages have always resorted to simple affirmation.\nStatesmen called upon to defend a political cause, and commercial\nmen pushing the sale of their products by means of advertising\nare acquainted with the value of affirmation.\n\nAffirmation, however, has no real influence unless it be\nconstantly repeated, and so far as possible in the same terms.\nIt was Napoleon, I believe, who said that there is only one\nfigure in rhetoric of serious importance, namely, repetition.\nThe thing affirmed comes by repetition to fix itself in the mind\nin such a way that it is accepted in the end as a demonstrated\ntruth.\n\nThe influence of repetition on crowds is comprehensible when the\npower is seen which it exercises on the most enlightened minds.\nThis power is due to the fact that the repeated statement is\nembedded in the long run in those profound regions of our\nunconscious selves in which the motives of our actions are\nforged. At the end of a certain time we have forgotten who is\nthe author of the repeated assertion, and we finish by believing\nit. To this circumstance is due the astonishing power of\nadvertisements. When we have read a hundred, a thousand, times\nthat X's chocolate is the best, we imagine we have heard it said\nin many quarters, and we end by acquiring the certitude that such\nis the fact. When we have read a thousand times that Y's flour\nhas cured the most illustrious persons of the most obstinate\nmaladies, we are tempted at last to try it when suffering from an\nillness of a similar kind. If we always read in the same papers\nthat A is an arrant scamp and B a most honest man we finish by\nbeing convinced that this is the truth, unless, indeed, we are\ngiven to reading another paper of the contrary opinion, in which\nthe two qualifications are reversed. Affirmation and repetition\nare alone powerful enough to combat each other."
+    },
+    {
+      "title": "Contagion and Imitation Across the Crowd",
+      "concept": "Contagion / Herd Imitation",
+      "category": "behavioral-bias",
+      "tags": [
+        "herding",
+        "contagion",
+        "panic",
+        "fomo",
+        "imitation",
+        "fashion",
+        "cross-market-spread",
+        "social-proof"
+      ],
+      "synopsis": "Once a repeated affirmation gains unanimity it becomes a 'current of opinion' spread by contagion, which propagates emotions and beliefs through a crowd like a microbe, drives imitation of a small number of visible leaders (fashion), can jump across distance without physical contact, and ultimately spreads from the general populace up into the elite classes regardless of self-interest.",
+      "signals": [
+        "Panic selling or euphoric buying spreading rapidly across correlated assets, sectors, or markets with no fresh fundamental cause",
+        "A trade or trend catching on because 'everyone is doing it' rather than independent analysis (fashion/momentum chasing)",
+        "A shock in one market or single name cascading into a broader multi-market selloff or rally without direct contact between participants",
+        "Sentiment/positioning shifting first among retail/'popular' participants and later dragging in sophisticated ('higher class') participants",
+        "Only a small number of visible leaders/trends being imitated, with a mass of followers who never reason independently"
+      ],
+      "psychology": "Emotions, beliefs, and behaviors spread crowd-to-crowd almost like a contagious disease, even from a distance and without proximity; individuals imitate a small number of visible leaders or trends because imitation is effortless and imitating true outliers is too hard, so contagion is guided by example, not argument. This force is strong enough to override personal interest and eventually pulls in the very people who will end up its victims, and beliefs that begin among ordinary participants often end up dominating the highest, most sophisticated strata.",
+      "keywords": {
+        "chart": [
+          "sector-wide selloff",
+          "correlated breakdown",
+          "broad market panic",
+          "melt-up across indices",
+          "cross-asset contagion",
+          "cascading stop-outs"
+        ],
+        "news_sentiment": [
+          "market panic spreading",
+          "contagion risk",
+          "herd selling",
+          "fomo buying",
+          "copycat trading",
+          "sentiment spillover",
+          "global selloff contagion",
+          "smart money follows retail"
+        ]
+      },
+      "content": "When an affirmation has been sufficiently repeated and there is\nunanimity in this repetition--as has occurred in the case of\ncertain famous financial undertakings rich enough to purchase\nevery assistance-- what is called a current of opinion is formed\nand the powerful mechanism of contagion intervenes. Ideas,\nsentiments, emotions, and beliefs possess in crowds a contagious\npower as intense as that of microbes. This phenomenon is very\nnatural, since it is observed even in animals when they are\ntogether in number. Should a horse in a stable take to biting\nhis manger the other horses in the stable will imitate him. A\npanic that has seized on a few sheep will soon extend to the\nwhole flock. In the case of men collected in a crowd all\nemotions are very rapidly contagious, which explains the\nsuddenness of panics. Brain disorders, like madness, are\nthemselves contagious. The frequency of madness among doctors\nwho are specialists for the mad is notorious. Indeed, forms of\nmadness have recently been cited--agoraphobia, for\ninstance--which are communicable from men to animals.\n\nFor individuals to succumb to contagion their simultaneous\npresence on the same spot is not indispensable. The action of\ncontagion may be felt from a distance under the influence of\nevents which give all minds an individual trend and the\ncharacteristics peculiar to crowds. This is especially the case\nwhen men's minds have been prepared to undergo the influence in\nquestion by those remote factors of which I have made a study\nabove. An example in point is the revolutionary movement of\n1848, which, after breaking out in Paris, spread rapidly over a\ngreat part of Europe and shook a number of thrones.\n\nImitation, to which so much influence is attributed in social\nphenomena, is in reality a mere effect of contagion. Having\nshown its influence elsewhere, I shall confine myself to\nreproducing what I said on the subject fifteen years ago. My\nremarks have since been developed by other writers in recent\npublications.\n\n\"Man, like animals, has a natural tendency to imitation.\nImitation is a necessity for him, provided always that the\nimitation is quite easy. It is this necessity that makes the\ninfluence of what is called fashion so powerful. Whether in the\nmatter of opinions, ideas, literary manifestations, or merely of\ndress, how many persons are bold enough to run counter to the\nfashion? It is by examples not by arguments that crowds are\nguided. At every period there exists a small number of\nindividualities which react upon the remainder and are imitated\nby the unconscious mass. It is needful however, that these\nindividualities should not be in too pronounced disagreement with\nreceived ideas. Were they so, to imitate them would be too\ndifficult and their influence would be nil. For this very reason\nmen who are too superior to their epoch are generally without\ninfluence upon it. The line of separation is too strongly\nmarked. For the same reason too Europeans, in spite of all the\nadvantages of their civilisation, have so insignificant an\ninfluence on Eastern people; they differ from them to too great\nan extent.\n\n\"The dual action of the past and of reciprocal imitation renders,\nin the long run, all the men of the same country and the same\nperiod so alike that even in the case of individuals who would\nseem destined to escape this double influence, such as\nphilosophers, learned men, and men of letters, thought and style\nhave a family air which enables the age to which they belong to\nbe immediately recognised. It is not necessary to talk for long\nwith an individual to attain to a thorough knowledge of what he\nreads, of his habitual occupations, and of the surroundings amid\nwhich he lives.\"[17]\n\n[17] Gustave le Bon, \"L'Homme et les Societes,\" vol. ii. p. 116.\n1881.\n\nContagion is so powerful that it forces upon individuals not only\ncertain opinions, but certain modes of feeling as well.\nContagion is the cause of the contempt in which, at a given\nperiod, certain works are held--the example of \"Tannhauser\" may\nbe cited--which, a few years later, for the same reason are\nadmired by those who were foremost in criticising them.\n\nThe opinions and beliefs of crowds are specially propagated by\ncontagion, but never by reasoning. The conceptions at present\nrife among the working classes have been acquired at the\npublic-house as the result of affirmation, repetition, and\ncontagion, and indeed the mode of creation of the beliefs of\ncrowds of every age has scarcely been different. Renan justly\ninstitutes a comparison between the first founders of\nChristianity and \"the socialist working men spreading their ideas\nfrom public-house to public-house\"; while Voltaire had already\nobserved in connection with the Christian religion that \"for more\nthan a hundred years it was only embraced by the vilest\nriff-raff.\"\n\nIt will be noted that in cases analogous to those I have just\ncited, contagion, after having been at work among the popular\nclasses, has spread to the higher classes of society. This is\nwhat we see happening at the present day with regard to the\nsocialist doctrines which are beginning to be held by those who\nwill yet be their first victims. Contagion is so powerful a\nforce that even the sentiment of personal interest disappears\nunder its action.\n\nThis is the explanation of the fact that every opinion adopted by\nthe populace always ends in implanting itself with great vigour\nin the highest social strata, however obvious be the absurdity of\nthe triumphant opinion. This reaction of the lower upon the\nhigher social classes is the more curious, owing to the\ncircumstance that the beliefs of the crowd always have their\norigin to a greater or less extent in some higher idea, which has\noften remained without influence in the sphere in which it was\nevolved. Leaders and agitators, subjugated by this higher idea,\ntake hold of it, distort it and create a sect which distorts it\nafresh, and then propagates it amongst the masses, who carry the\nprocess of deformation still further. Become a popular truth the\nidea returns, as it were, to its source and exerts an influence\non the upper classes of a nation. In the long run it is\nintelligence that shapes the destiny of the world, but very\nindirectly. The philosophers who evolve ideas have long since\nreturned to dust, when, as the result of the process I have just\ndescribed, the fruit of their reflection ends by triumphing."
+    },
+    {
+      "title": "Prestige: Acquired vs Personal Authority",
+      "concept": "Prestige (Acquired vs Personal)",
+      "category": "psychology",
+      "tags": [
+        "authority",
+        "prestige",
+        "influencer",
+        "credibility",
+        "acquired-prestige",
+        "personal-prestige",
+        "leadership",
+        "neutral"
+      ],
+      "synopsis": "Prestige is a mysterious, hypnotic form of domination that a person, work, or idea exerts over the crowd's mind, paralysing critical judgment; it splits into 'acquired prestige' (from name, fortune, reputation) and 'personal prestige' (an intrinsic quality that can exist independent of reputation or fortune).",
+      "signals": [
+        "Market moves that follow a big-name investor's, official's, or celebrity's statement despite no new fundamental information",
+        "An asset re-rated mainly because of the reputation of whoever is backing or endorsing it (acquired prestige)",
+        "A figure whose market influence rests purely on personal charisma or conviction, independent of formal track record or wealth (personal prestige)",
+        "Crowd acceptance of a view without demand for proof, simply because of who stated it"
+      ],
+      "psychology": "Prestige entirely paralyses the audience's critical faculty and fills them with astonishment and respect, akin to hypnotic fascination; it is the mainspring of all authority, whether held by gods, kings, ideas, or the dead who inspire neither fear nor direct admiration yet still command it.",
+      "keywords": {
+        "chart": [
+          "guru-driven move",
+          "star-fund-manager buy",
+          "celebrity investor rally",
+          "authority-driven breakout"
+        ],
+        "news_sentiment": [
+          "billionaire investor endorsement",
+          "central banker statement",
+          "star analyst upgrade",
+          "whale wallet move",
+          "insider prestige buying",
+          "influencer-driven rally"
+        ]
+      },
+      "content": "3. PRESTIGE\n\nGreat power is given to ideas propagated by affirmation,\nrepetition, and contagion by the circumstance that they acquire\nin time that mysterious force known as prestige.\n\nWhatever has been a ruling power in the world, whether it be\nideas or men, has in the main enforced its authority by means of\nthat irresistible force expressed by the word \"prestige.\" The\nterm is one whose meaning is grasped by everybody, but the word\nis employed in ways too different for it to be easy to define it.\nPrestige may involve such sentiments as admiration or fear.\nOccasionally even these sentiments are its basis, but it can\nperfectly well exist without them. The greatest measure of\nprestige is possessed by the dead, by beings, that is, of whom we\ndo not stand in fear--by Alexander, Caesar, Mahomet, and Buddha,\nfor example. On the other hand, there are fictive beings whom we\ndo not admire--the monstrous divinities of the subterranean\ntemples of India, for instance--but who strike us nevertheless as\nendowed with a great prestige.\n\nPrestige in reality is a sort of domination exercised on our mind\nby an individual, a work, or an idea. This domination entirely\nparalyses our critical faculty, and fills our soul with\nastonishment and respect. The sentiment provoked is\ninexplicable, like all sentiments, but it would appear to be of\nthe same kind as the fascination to which a magnetised person is\nsubjected. Prestige is the mainspring of all authority. Neither\ngods, kings, nor women have ever reigned without it.\n\nThe various kinds of prestige may be grouped under two principal\nheads: acquired prestige and personal prestige. Acquired\nprestige is that resulting from name, fortune, and reputation.\nIt may be independent of personal prestige. Personal prestige,\non the contrary, is something essentially peculiar to the\nindividual; it may coexist with reputation, glory, and fortune,\nor be strengthened by them, but it is perfectly capable of\nexisting in their absence."
+    }
+  ]
+}

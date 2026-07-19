@@ -1,0 +1,137 @@
+{
+  "book": "mackay-1841-extraordinary-popular-delusions",
+  "chapter": "41_present-state-of-alchymy",
+  "passage": 6,
+  "units": [
+    {
+      "title": "The Self-Fulfilling Prophecy of Antiochus Tibertus",
+      "concept": "Confirmation Bias (Retrospective Prophecy)",
+      "category": "behavioral-bias",
+      "tags": [
+        "confirmation-bias",
+        "hindsight-bias",
+        "narrative-fallacy",
+        "crowd-belief",
+        "neutral",
+        "prophecy"
+      ],
+      "synopsis": "An astrologer's dire prophecies for himself, his friend, and his patron all appeared to come true, but Mackay notes the tale only circulated widely after the events had already occurred, undermining it as proof of astrology's validity.",
+      "signals": [
+        "a prediction whose fulfillment is only publicized or 'discovered' after the outcome is already known",
+        "vague or dire forecasts retroactively mapped onto specific real events",
+        "a chain of unrelated misfortunes stitched into one coherent, dramatic narrative after the fact"
+      ],
+      "psychology": "The crowd's hunger for proof that prediction is possible makes it accept a tidy story confirming a forecaster's power, without scrutinizing whether the prophecy was actually recorded before the outcome (hindsight bias, narrative fallacy, confirmation bias).",
+      "keywords": {
+        "chart": [
+          "hindsight bias market calls",
+          "fabricated prediction track record",
+          "guru forecast verification timeline"
+        ],
+        "news_sentiment": [
+          "analyst predicted crash after the fact",
+          "hindsight bias trading gurus",
+          "fabricated forecast claims debunked"
+        ]
+      },
+      "content": "A much more remarkable story is told of an astrologer who lived in Romagna\nin the fifteenth century, and whose name was Antiochus Tibertus.[61] At\nthat time nearly all the petty sovereigns of Italy retained such men in\ntheir service; and Tibertus, having studied the mathematics with great\nsuccess at Paris, and delivered many predictions, some of which, for\nguesses, were not deficient in shrewdness, was taken into the household of\nPandolfo di Malatesta, the sovereign of Rimini. His reputation was so\ngreat, that his study was continually thronged either with visitors who\nwere persons of distinction, or with clients who came to him for advice;\nand in a short time he acquired a considerable fortune. Notwithstanding\nall these advantages, he passed his life miserably, and ended it on the\nscaffold. The following story afterwards got into circulation, and has\nbeen often triumphantly cited by succeeding astrologers as an irrefragable\nproof of the truth of their science. It was said that, long before he\ndied, he uttered three remarkable prophecies--one relating to himself,\nanother to his friend, and the third to his patron, Pandolfo di Malatesta.\nThe first delivered was that relating to his friend Guido di Bogni, one of\nthe greatest captains of the time. Guido was exceedingly desirous to know\nhis fortune, and so importuned Tibertus, that the latter consulted the\nstars and the lines on his palm to satisfy him. He afterwards told him\nwith a sorrowful face, that, according to all the rules of astrology and\npalmistry, he should be falsely suspected by his best friend, and should\nlose his life in consequence. Guido then asked the astrologer if he could\nforetell his own fate; upon which Tibertus again consulted the stars, and\nfound that it was decreed from all eternity that he should end his days on\nthe scaffold. Malatesta, when he heard these predictions, so unlikely, to\nall present appearance, to prove true, desired his astrologer to predict\nhis fate also, and to hide nothing from him, however unfavourable it might\nbe. Tibertus complied, and told his patron, at that time one of the most\nflourishing and powerful princes of Italy, that he should suffer great\nwant, and die at last like a beggar in the common hospital of Bologna. And\nso it happened in all three cases. Guido di Bogni was accused by his own\nfather-in-law, the Count di Bentivoglio, of a treasonable design to\ndeliver up the city of Rimini to the papal forces, and was assassinated\nafterwards, by order of the tyrant Malatesta, as he sat at the\nsupper-table, to which he had been invited in all apparent friendship. The\nastrologer was at the same time thrown into prison, as being concerned in\nthe treason of his friend. He attempted to escape, and had succeeded in\nletting himself down from his dungeon-window into a moat, when he was\ndiscovered by the sentinels. This being reported to Malatesta, he gave\norders for his execution on the following morning.\n\n[61] _Les Anecdotes de Florence, ou l'Histoire secrète de la\nMaison di Medicis_, p. 318.\n\nMalatesta had, at this time, no remembrance of the prophecy; and his own\nfate gave him no uneasiness; but events were silently working its\nfulfilment. A conspiracy had been formed, though Guido di Bogni was\ninnocent of it, to deliver up Rimini to the pope; and all the necessary\nmeasures having been taken, the city was seized by the Count de\nValentinois. In the confusion, Malatesta had barely time to escape from\nhis palace in disguise. He was pursued from place to place by his enemies,\nabandoned by all his former friends, and, finally, by his own children. He\nat last fell ill of a languishing disease, at Bologna; and, nobody caring\nto afford him shelter, he was carried to the hospital, where he died. The\nonly thing that detracts from the interest of this remarkable story is the\nfact, that the prophecy was made after the event."
+    },
+    {
+      "title": "Flattering Forecasts: The Horoscope of Louis XIV",
+      "concept": "Self-Serving / Incentive-Biased Forecasting",
+      "category": "behavioral-bias",
+      "tags": [
+        "self-serving-bias",
+        "vague-forecast",
+        "incentive-conflict",
+        "flattery",
+        "bullish-bias",
+        "court-astrology"
+      ],
+      "synopsis": "A court astrologer, financially and socially dependent on royal favor, produced a vague but uniformly glowing prediction for the newborn prince — the only kind of forecast he could safely give.",
+      "signals": [
+        "forecaster is financially or socially dependent on the party being forecast about",
+        "prediction phrased vaguely enough to be unfalsifiable and to fit almost any outcome",
+        "uniformly favorable tone regardless of genuine uncertainty"
+      ],
+      "psychology": "Incentive-driven optimism bias: forecasters beholden to patrons, employers, or an audience they serve systematically skew predictions toward favorable, non-committal outcomes rather than honest uncertainty.",
+      "keywords": {
+        "chart": [
+          "sell-side analyst optimism bias",
+          "conflicted research bullish skew"
+        ],
+        "news_sentiment": [
+          "analyst price target inflation",
+          "sell-side conflict of interest bias",
+          "paid research bullish bias"
+        ]
+      },
+      "content": "For some weeks before the birth of Louis XIV., an astrologer from Germany,\nwho had been sent for by the Marshal de Bassompierre and other noblemen of\nthe court, had taken up his residence in the palace, to be ready, at a\nmoment's notice, to draw the horoscope of the future sovereign of France.\nWhen the queen was taken in labour, he was ushered into a contiguous\napartment, that he might receive notice of the very instant the child was\nborn. The result of his observations were the three words, _diu, durè,\nfeliciter_; meaning, that the new-born prince should live and reign long,\nwith much labour, and with great glory. No prediction less favourable\ncould have been expected from an astrologer, who had his bread to get, and\nwho was at the same time a courtier. A medal was afterwards struck in\ncommemoration of the event; upon one side of which was figured the\nnativity of the prince, representing him as driving the chariot of Apollo,\nwith the inscription \"Ortus solis Gallici,\"--the rising of the Gallic sun."
+    },
+    {
+      "title": "Kepler's Confession: Forecasting to Pay the Bills",
+      "concept": "Mercenary / Demand-Driven Forecasting",
+      "category": "behavioral-bias",
+      "tags": [
+        "incentive-bias",
+        "paid-forecasts",
+        "conflict-of-interest",
+        "admission-of-bias",
+        "skepticism",
+        "neutral"
+      ],
+      "synopsis": "Kepler privately dismissed his own astrological forecasts as 'worthless conjectures' yet kept producing them, admitting he depended on the public's appetite for future-knowledge to earn his living.",
+      "signals": [
+        "a forecaster privately disclaims the validity of forecasts they publicly sell",
+        "continued production of speculative forecasts driven by audience demand rather than genuine predictive edge",
+        "explicit admission that the 'science' subsidizes a more legitimate discipline (astrology funding astronomy)"
+      ],
+      "psychology": "Even a rigorous, skeptical mind rationalizes producing speculative forecasts when there is commercial demand for certainty — the market for prediction persists because people pay to have their appetite for certainty satisfied, not because the forecasts are reliable.",
+      "keywords": {
+        "chart": [
+          "market forecaster track record accuracy",
+          "paid prediction service disclaimers"
+        ],
+        "news_sentiment": [
+          "market pundit admits guessing",
+          "forecasting industry paid to predict",
+          "demand for market certainty"
+        ]
+      },
+      "content": "The best excuse ever made for astrology was that offered by the great\nastronomer, Kepler, himself an unwilling practiser of the art.\n\nHe had many applications from his friends to cast nativities for them, and\ngenerally gave a positive refusal to such as he was not afraid of\noffending by his frankness. In other cases he accommodated himself to the\nprevailing delusion. In sending a copy of his _Ephemerides_ to Professor\nGerlach, he wrote, that _they were nothing but worthless conjectures_; but\nhe was obliged to devote himself to them, or he would have starved. \"Ye\noverwise philosophers,\" he exclaimed, in his _Tertius Interveniens_; \"ye\ncensure this daughter of astronomy beyond her deserts! _Know ye not that\nshe must support her mother by her charms?_ The scanty reward of an\nastronomer would not provide him with bread, if men did not entertain\nhopes of reading the future in the heavens.\""
+    },
+    {
+      "title": "The Universal Appetite for Divination",
+      "concept": "Demand for Certainty about the Future",
+      "category": "psychology",
+      "tags": [
+        "fear-of-uncertainty",
+        "crowd-belief",
+        "superstition",
+        "pseudo-science",
+        "fortune-telling",
+        "general"
+      ],
+      "synopsis": "Mackay surveys necromancy, geomancy, augury, and dozens of unrelated divination methods (cards, palms, tea-cups, and Gaule's exhaustive list) practiced across every era and culture, illustrating humanity's persistent hunger to know the future regardless of any method's actual validity.",
+      "signals": [
+        "proliferation of many competing, mutually contradictory methods all claiming to predict the same class of outcomes",
+        "practices persisting or spreading despite official condemnation, punishment, or lack of evidence",
+        "ordinary people, not just professionals, resorting to informal fortune-telling for everyday decisions"
+      ],
+      "psychology": "Discomfort with uncertainty drives sustained crowd demand for any method, however baseless, that promises foreknowledge of the future — a root behavioral driver behind speculative manias and the market's perennial appetite for forecasts, indicators, and 'systems' that promise to reveal what is coming.",
+      "keywords": {
+        "chart": [
+          "technical indicator proliferation",
+          "chart pattern pseudo-science skepticism",
+          "overreliance on prediction systems"
+        ],
+        "news_sentiment": [
+          "investor demand for market forecasts",
+          "crowd psychology and uncertainty",
+          "market prediction industry"
+        ]
+      },
+      "content": "NECROMANCY was, next to astrology, the pretended science most resorted to,\nby those who wished to pry into the future. The earliest instance upon\nrecord is that of the witch of Endor and the spirit of Samuel. Nearly all\nthe nations of antiquity believed in the possibility of summoning departed\nghosts to disclose the awful secrets that God made clear to the\ndisembodied. Many passages in allusion to this subject will at once\nsuggest themselves to the classical reader; but this art was never carried\non openly in any country. All governments looked upon it as a crime of the\ndeepest dye. While astrology was encouraged, and its professors courted\nand rewarded, necromancers were universally condemned to the stake or the\ngallows. Roger Bacon, Albertus Magnus, Arnold of Villeneuve, and many\nothers, were accused by the public opinion of many centuries, of meddling\nin these unhallowed matters. So deep-rooted has always been the popular\ndelusion with respect to accusations of this kind, that no crime was ever\ndisproved with such toil and difficulty. That it met great encouragement,\nnevertheless, is evident from the vast numbers of pretenders to it; who,\nin spite of the danger, have existed in all ages and countries.\n\nGEOMANCY, or the art of foretelling the future by means of lines and\ncircles, and other mathematical figures drawn on the earth, is still\nextensively practised in Asiatic countries, but is almost unknown in\nEurope.\n\nAUGURY, from the flight or entrails of birds, so favourite a study among\nthe Romans, is, in like manner, exploded in Europe. Its most assiduous\nprofessors, at the present day, are the abominable Thugs of India.\n\nDIVINATION, of which there are many kinds, boasts a more enduring\nreputation. It has held an empire over the minds of men from the earliest\nperiods of recorded history, and is, in all probability, coeval with time\nitself. It was practised alike by the Jews, the Egyptians, the Chaldeans,\nthe Persians, the Greeks, and the Romans; is equally known to all modern\nnations, in every part of the world; and is not unfamiliar to the\nuntutored tribes that roam in the wilds of Africa and America. Divination,\nas practised in civilised Europe at the present day, is chiefly from\ncards, the tea-cup, and the lines on the palm of the hand. Gipsies alone\nmake a profession of it; but there are thousands and tens of thousands of\nhumble families in which the good-wife, and even the good-man, resort to\nthe grounds at the bottom of their tea-cups, to know whether the next\nharvest will be abundant, or their sow bring forth a numerous litter; and\nin which the young maidens look to the same place to know when they are to\nbe married, and whether the man of their choice is to be dark or fair,\nrich or poor, kind or cruel. Divination by cards, so great a favourite\namong the moderns, is, of course, a modern science; as cards do not yet\nboast an antiquity of much more than four hundred years. Divination by the\npalm, so confidently believed in by half the village lasses in Europe, is\nof older date, and seems to have been known to the Egyptians in the time\nof the patriarchs; as well as divination by the cup, which, as we are\ninformed in Genesis, was practised by Joseph. Divination by the rod was\nalso practised by the Egyptians. In comparatively recent times, it was\npretended that by this means hidden treasures could be discovered. It now\nappears to be altogether exploded in Europe. Onomancy, or the foretelling\na man's fate by the letters of his name, and the various transpositions of\nwhich they are capable, is a more modern sort of divination; but it\nreckons comparatively few believers.\n\nThe following list of the various species of divination formerly in use,\nis given by Gaule in his _Magastromancer_, and quoted in Hone's\n_Year-Book_, p. 1517.\n\n_Stereomancy_, or divining by the elements.\n_Aeromancy_, or divining by the air.\n_Pyromancy_, by fire,\n_Hydromancy_, by water.\n_Geomancy_, by earth.\n_Theomancy_, pretending to divine by the revelation of the Spirit,\nand by the Scriptures, or word of God.\n_Demonomancy_, by the aid of devils and evil spirits.\n_Idolomancy_, by idols, images, and figures.\n_Psychomancy_, by the soul, affections, or dispositions of men.\n_Anthropomancy_, by the entrails of human beings.\n_Theriomancy_, by beasts.\n_Ornithomancy_, by birds.\n_Ichthyomancy_, by fishes.\n_Botanomancy_, by herbs.\n_Lithomancy_, by stones.\n_Kleromancy_, by lots.\n_Oneiromancy_, by dreams.\n_Onomancy_, by names.\n_Arithmancy_, by numbers.\n_Logarithmancy_, by logarithms.\n_Sternomancy_, by the marks from the breast to the belly.\n_Gastromancy_, by the sound of, or marks upon the belly.\n_Omphalomancy_, by the navel.\n_Chiromancy_, by the hands.\n_Podomancy_, by the feet.\n_Onchyomancy_, by the nails.\n_Cephaleonomancy_, by asses' heads.\n_Tephromancy_, by ashes.\n_Kapnomancy_, by smoke.\n_Knissomancy_, by the burning of incense.\n_Ceromancy_, by the melting of wax.\n_Lecanomancy_, by basins of water.\n_Katoptromancy_, by looking-glasses.\n_Chartomancy_, by writing in papers, and by Valentines.\n_Macharomancy_, by knives and swords.\n_Crystallomancy_, by crystals.\n_Dactylomancy_, by rings.\n_Koskinomancy_, by sieves.\n_Axinomancy_, by saws.\n_Chalcomancy_, by vessels of brass, or other metal.\n_Spatilomancy_, by skins, bones, &c.\n_Astromancy_, by stars.\n_Sciomancy_, by shadows.\n_Astragalomancy_, by dice.\n_Oinomancy_, by the lees of wine.\n_Sycomancy_, by figs.\n_Tyromancy_, by cheese.\n_Alphitomancy_, by meal, flour, or bran.\n_Krithomancy_, by corn or grain.\n_Alectromancy_, by cocks.\n_Gyromancy_, by circles.\n_Lampadomancy_, by candles and lamps."
+    }
+  ]
+}

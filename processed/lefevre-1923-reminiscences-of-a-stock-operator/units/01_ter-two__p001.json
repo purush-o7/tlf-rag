@@ -1,0 +1,118 @@
+{
+  "book": "lefevre-1923-reminiscences-of-a-stock-operator",
+  "chapter": "01_ter-two",
+  "passage": 1,
+  "units": [
+    {
+      "title": "Bucket Shops Ban Consistently Winning Traders",
+      "concept": null,
+      "category": "psychology",
+      "tags": [
+        "bucket-shop",
+        "house-edge",
+        "zero-sum",
+        "sucker-psychology",
+        "market-structure",
+        "neutral",
+        "historical"
+      ],
+      "synopsis": "Bucket shop operators run a zero-sum book against a crowd of 'suckers' and will bar or blacklist any customer who wins too consistently, since a skilled trader taking money out threatens the house's entire business model.",
+      "signals": [
+        "A counterparty limiting size or banning a client after a short run of large profitable trades",
+        "Operator explicitly stating they profit from customer losses (\"coppering suckers' bets\")",
+        "Sudden refusal of orders shortly after the account starts winning consistently"
+      ],
+      "psychology": "The house depends on the crowd's losses to survive; a trader who consistently wins is treated as an existential threat rather than a valued customer, revealing that bucket shops (unlike real exchanges) bet against their own clients rather than merely executing orders for them.",
+      "keywords": {
+        "chart": [
+          "counterparty risk",
+          "broker restricts trading after wins",
+          "account limited after profitable streak"
+        ],
+        "news_sentiment": [
+          "bucket shop",
+          "broker banning winning traders",
+          "platform restricts profitable accounts",
+          "conflict of interest market maker against client"
+        ]
+      },
+      "content": "\"D'yeh see them?\" he asked me.\n\n\"See what?\"\n\n\"Them guys. Take a look at 'em, kid. There's three\nhundred of 'em! Three hundred suckers! They feed me\nand my family. See? Three hundred suckers! Then yeh\ncome in, and in two days yeh cop more than I get out of\nthe three hundred in two weeks. That ain't business, kid—\nnot for me! I ain't got nothin' agin yeh. Yer welcome to\nwhat ye've got. But yeh don't any more. There ain't any\nhere for yeh!\"\n\nWhy, I-\n\n\"That's all. I seen yeh come in day before yesterday, and I\ndidn't like yer looks. On the level, I didn't. I spotted yeh\nfor a ringer. I called in that jackass there\"—he pointed to\nthe guilty clerk—\"and asked what you'd done; and when\nhe told me I said to him: 'I don't like that guy's looks. He's\na ringer!' And that piece of cheese says: 'Ringer my eye,\nboss! His name is Horace Kent, and he's a rah-rah boy\nplaying at being used to long pants. He's all right!' Well, I\nlet him have his way. That blankety-blank cost me twenty-\neight hundred dollars. I don't grudge it yeh, my boy. But\nthe safe is locked for yeh.\"\n\n\"Look here—\" I began.\n\n\"You look here, Livingston,\" he said. \"I've heard all about\nyeh. I make my money coppering suckers' bets, and yeh\ndon't belong here. I aim to be a sport and yer welcome to\nwhat yeh pried off'n us. But more of that would make me\na sucker, now that I know who yeh are. So toddle along,\nsonny!\""
+    },
+    {
+      "title": "The Bank-Statement Shakeout / Stop-Hunt Reaction",
+      "concept": "Shakeout",
+      "category": "price-action",
+      "tags": [
+        "bearish",
+        "shakeout",
+        "stop-hunt",
+        "stop-loss",
+        "reaction",
+        "weak-longs",
+        "last-half-hour",
+        "short-covering"
+      ],
+      "synopsis": "Ahead of an expected weak bank statement, large 'big room' traders use the news as public cover to hammer heavily-public stocks in the final half hour, deliberately triggering stop-losses of weak margined longs before a short-covering rally.",
+      "signals": [
+        "Anticipated negative macro/news catalyst (e.g., a declining bank surplus reserve) used as a public 'excuse' for aggressive selling",
+        "Sharp reaction concentrated in the stocks the public has been most actively trading/holding long",
+        "Selling pressure clustered in the last half hour of the session",
+        "A rally on short covering shortly after the engineered low",
+        "Heaviest hammering directed at stocks where retail/customer accounts are most heavily long"
+      ],
+      "psychology": "Large traders exploit predictable crowd behavior and thinly-placed stop-losses around a known news catalyst, deliberately engineering a decline to flush out weak, over-leveraged longs before reversing and covering into the resulting rally — catching the public on both the long and short side.",
+      "keywords": {
+        "chart": [
+          "late-day reversal",
+          "stop hunt",
+          "last half hour selloff",
+          "short covering rally",
+          "high volume reversal near close"
+        ],
+        "news_sentiment": [
+          "bank reserve decline",
+          "weak bank statement reaction",
+          "margin call selling",
+          "stop-loss cascade",
+          "short covering rally"
+        ]
+      },
+      "content": "He did. It seems Teller was already doing a big\nbusiness and would take all he could get. This was on\nFriday. The market had been going up all that week—this\nwas twenty years ago, remember—and it was a cinch the\nbank statement on Saturday would show a big decrease in\nthe surplus reserve. That would give the conventional\nexcuse to the big room traders to jump on the market and\ntry to shake out some of the weak commission-house\naccounts. There would be the usual reactions in the last\nhalf hour of the trading, particularly in stocks in which the\npublic had been the most active. Those, of course, also\nwould be the very stocks that Teller's customers would be\nmost heavily long of, and the shop might be glad to see\nsome short selling in them. There is nothing so nice as\ncatching the suckers both ways; and nothing so easy—with\none-point margins."
+    },
+    {
+      "title": "Scaling Position Size to Avoid Detection",
+      "concept": null,
+      "category": "risk",
+      "tags": [
+        "position-sizing",
+        "risk-management",
+        "stealth",
+        "scaling-in",
+        "counterparty-limit",
+        "neutral",
+        "margin"
+      ],
+      "synopsis": "Facing a counterparty likely to cut him off once his skill became apparent, the trader weighed starting small and scaling up against plunging in immediately, ultimately leaning toward scattering smaller trades first so as not to tip off the house before he could establish size.",
+      "signals": [
+        "Counterparty (broker/bucket shop) capable of restricting or banning trading if it suspects informed or skilled flow",
+        "Uncertainty over how many trading days or how much size will be permitted before being cut off",
+        "Deciding to split an intended large position into smaller, less conspicuous trades",
+        "Weighing 'start small and build' versus 'plunge immediately' based on how fast the counterparty is likely to react"
+      ],
+      "psychology": "Awareness that being identified as a consistent winner invites restriction, so the trader deliberately masks size and conviction early on in order to preserve access before revealing his full position.",
+      "keywords": {
+        "chart": [
+          "position scaling",
+          "order splitting",
+          "iceberg order behavior"
+        ],
+        "news_sentiment": [
+          "broker restricts large orders",
+          "trading account flagged for size",
+          "order flow detection by market maker"
+        ]
+      },
+      "content": "I wondered whether it would be wise to start moderately\nand work up to a thousand shares or to begin with a\nplunge, on the theory that I might not be able to trade\nmore than one day. They get wise mighty quick when\nthey're losing and I did want to buy one thousand B.R.T. I\nwas sure I could take four or five points out of it. But if\nthey got suspicious or if too many customers were long\nof that stock they might not let me trade at all. I thought\nperhaps I'd better scatter my trades at first and begin\nsmall."
+    }
+  ]
+}

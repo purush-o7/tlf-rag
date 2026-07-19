@@ -1,0 +1,82 @@
+{
+  "book": "mackay-1841-extraordinary-popular-delusions",
+  "chapter": "04_preface",
+  "passage": 0,
+  "units": [
+    {
+      "title": "The Madness of Crowds: Collective Delusions Through History",
+      "concept": "Madness of Crowds",
+      "category": "psychology",
+      "tags": [
+        "herd-behavior",
+        "mass-psychology",
+        "delusion",
+        "contagion",
+        "neutral",
+        "historical",
+        "group-think"
+      ],
+      "synopsis": "Nations and communities, like individuals, periodically fall into collective seasons of excitement and delusion, fixating simultaneously on one object or belief until a newer folly displaces it.",
+      "signals": [
+        "A large population suddenly fixates on a single object, cause, or belief",
+        "Uniform, simultaneous adoption of a conviction across all social ranks ('from its highest to its lowest members')",
+        "The delusion persists until attention is diverted by a newer, more captivating folly",
+        "Behavior that would normally be seen as abhorrent becomes fashionable or normalized while the delusion holds"
+      ],
+      "psychology": "Crowds abandon individual judgment and become simultaneously possessed by a single idea or fear (military glory, religious zeal, witchcraft, alchemy, murder-by-poison, duelling, omens), acting in ways no individual would sanction alone, until the collective mood shifts to a new object of fixation.",
+      "keywords": {
+        "chart": [
+          "blow-off top",
+          "narrative-driven rally",
+          "sector mania",
+          "crowd extreme sentiment"
+        ],
+        "news_sentiment": [
+          "mass hysteria",
+          "crowd psychology",
+          "collective delusion",
+          "herd mentality",
+          "social contagion"
+        ]
+      },
+      "content": "In reading the history of nations, we find that, like individuals, they have their whims and their peculiarities; their seasons of excitement and recklessness, when they care not what they do. We find that whole communities suddenly fix their minds upon one object, and go mad in its pursuit; that millions of people become simultaneously impressed with one delusion, and run after it, till their attention is caught by some new folly more captivating than the first. We see one nation suddenly seized, from its highest to its lowest members, with a fierce desire of military glory; another as suddenly becoming crazed upon a religious scruple; and neither of them recovering its senses until it has shed rivers of blood and sowed a harvest of groans and tears, to be reaped by its posterity. At an early age in the annals of Europe its population lost their wits about the sepulchre of Jesus, and crowded in frenzied multitudes to the Holy Land; another age went mad for fear of the devil, and offered up hundreds of thousands of victims to the delusion of witchcraft. At another time, the many became crazed on the subject of the philosopher's stone, and committed follies till then unheard of in the pursuit. It was once thought a venial offence, in very many countries of Europe, to destroy an enemy by slow poison. Persons who would have revolted at the idea of stabbing a man to the heart, drugged his pottage without scruple. Ladies of gentle birth and manners caught the contagion of murder, until poisoning, under their auspices, became quite fashionable. Some delusions, though notorious to all the world, have subsisted for ages, flourishing as widely among civilised and polished nations as among the early barbarians with whom they originated,--that of duelling, for instance, and the belief in omens and divination of the future, which seem to defy the progress of knowledge to eradicate them entirely from the popular mind."
+    },
+    {
+      "title": "Financial Manias and the Slow, Individual Recovery from Herd Madness",
+      "concept": "Herd Behavior / Speculative Mania",
+      "category": "behavioral-bias",
+      "tags": [
+        "herd-behavior",
+        "mania",
+        "greed",
+        "speculation",
+        "capitulation",
+        "general",
+        "bullish"
+      ],
+      "synopsis": "Money and speculation are recurring triggers for mass delusion: entire nations can turn from sober caution to desperate gambling on a piece of paper, and while crowds go mad together, individuals only regain rational judgment slowly and separately.",
+      "signals": [
+        "A previously cautious or 'sober' population abruptly embraces reckless, all-in speculation",
+        "Collective willingness to risk substantial wealth on a single speculative instrument (e.g., paper certificates, shares)",
+        "Unwind/recovery from the mania happens gradually and asynchronously across individuals rather than all at once"
+      ],
+      "psychology": "Greed and imitation drive crowds to abandon prudence simultaneously and speculate recklessly together ('men think in herds... go mad in herds'), but because rational judgment returns to each person individually rather than collectively, market recoveries from mania are slow and staggered, not synchronized.",
+      "keywords": {
+        "chart": [
+          "speculative bubble",
+          "market top",
+          "capitulation",
+          "irrational exuberance rally"
+        ],
+        "news_sentiment": [
+          "speculative mania",
+          "investor herd behavior",
+          "market euphoria",
+          "bubble psychology",
+          "irrational exuberance"
+        ]
+      },
+      "content": "Money, again, has often been a cause of the delusion of multitudes. Sober nations have all at once become desperate gamblers, and risked almost their existence upon the turn of a piece of paper. To trace the history of the most prominent of these delusions is the object of the present pages. Men, it has been well said, think in herds; it will be seen that they go mad in herds, while they only recover their senses slowly, and one by one."
+    }
+  ]
+}

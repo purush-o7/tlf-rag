@@ -1,0 +1,131 @@
+{
+  "book": "lefevre-1923-reminiscences-of-a-stock-operator",
+  "chapter": "02_er-three",
+  "passage": 3,
+  "units": [
+    {
+      "title": "Skinning the Skinners — Wash-Trade Manipulation of Bucket Shops",
+      "concept": "Wash Trading / Tape Manipulation",
+      "category": "price-action",
+      "tags": [
+        "manipulation",
+        "tape-reading",
+        "wash-trade",
+        "bucket-shop",
+        "fictitious-price",
+        "neutral",
+        "historical"
+      ],
+      "synopsis": "Livingston exploits crooked bucket-shop brokers by placing simultaneous buy orders with five bucket shops and a small genuine sell order on the real Exchange, moving the printed tape price and profiting on the spread when he reverses the trade.",
+      "signals": [
+        "an inactive, 'water-logged' former speculative favorite chosen so the play looks unsuspicious",
+        "simultaneous buy orders placed across multiple bucket-shop brokers before a new quotation prints",
+        "a small genuine order sent to a real exchange house demanding urgent execution to move the printed tape price",
+        "reversing the position (buying back or selling) once the tape has moved in the desired direction"
+      ],
+      "psychology": "Bucket shops profit because customers never actually own the stock, so their price feed is simply the tape itself; exploiting their reliance on the printed price turns their own business model against them. Crooked brokers who get caught cheating simply forgive the customer and carry on, since retaining the account matters more to them than pride.",
+      "keywords": {
+        "chart": [
+          "thin volume price spike",
+          "tape manipulation pattern",
+          "wash trade signature",
+          "low float single print"
+        ],
+        "news_sentiment": [
+          "historical stock market manipulation",
+          "bucket shops early 1900s wash trading",
+          "tape manipulation regulatory history"
+        ]
+      },
+      "content": "Several times they tried to double-cross me with the old\ntricks. They caught me a couple of times because I wasn't\nlooking. They always did that when I had taken no more\nthan my usual line. I accused them of being short sports\nor worse, but they denied it and it ended by my going\nback to trading as usual. The beauty of doing business\nwith a crook is that he always forgives you for catching\nhim, so long as you don't stop doing business with him.\nIt's all right as far as he is concerned. He is willing to meet\nyou more than half-way. Magnanimous souls!\n\nWell, I made up my mind that I couldn't afford to have the\nnormal rate of increase of my stake impaired by crooks'\ntricks, so I decided to teach them a lesson. I picked out\nsome stock that after having been a speculative favorite\nhad become inactive. Water-logged. If I had taken one\nthat never had been active they would have suspected\nmy play. I gave out buying orders on this stock to my five\nbucketeering brokers. When the orders were taken and\nthey were waiting for the next quotation to come out on\nthe tape I sent in an order through my Stock Exchange\nhouse to sell a hundred shares of that particular stock at\nthe market. I urgently asked for quick action. Well, you\ncan imagine what happened when the selling order got\nto the floor of the Exchange; a dull inactive stock that a\ncommission house with out-of-town connections wanted\nto sell in a hurry. Somebody got cheap stock. But the\ntransaction as it would be printed on the tape was the\nprice that I would pay on my five buying orders. I was\nlong on balance four hundred shares of that stock at a\nlow figure. The wire house asked me what I'd heard, and I\nsaid I had a tip on it. Just before the close of the market I\nsent an order to my reputable house to buy back that\nhundred shares, and not waste any time; that I didn't\nwant to be short under any circumstances; and I didn't\ncare what they paid. So they wired to New York and the\norder to buy that hundred quick resulted in a sharp\nadvance. I of course had put in selling orders for the five\nhundred shares that my friends had bucketed. It worked\nvery satisfactorily.\n\nStill, they didn't mend their ways, and so I worked that\ntrick on them several times. I did not dare punish them as\nseverely as they deserved, seldom more than a point or\ntwo on a hundred shares. But it helped to swell my little\nhoard that I was saving for my next Wall Street venture. I\nsometimes varied the process by selling some stock\nshort, without overdoing it. I was satisfied with my six or\neight hundred clear for each crack."
+    },
+    {
+      "title": "The Ten-Point Swing and the Broker's Reputation Risk",
+      "concept": "Reputation Risk of Welshing on a Winning Customer",
+      "category": "psychology",
+      "tags": [
+        "reputation",
+        "broker-risk",
+        "dispute",
+        "bucket-shop",
+        "distribution",
+        "neutral"
+      ],
+      "synopsis": "When the wash-trade trick unexpectedly produces a ten-point swing, the bucket-shop manager tries to refuse payment by claiming the market was 'fictitious,' but Livingston forces payment by pointing out that a broker who lets a customer win and then refuses to pay destroys his own credibility far more than any fraud allegation could.",
+      "signals": [
+        "a manipulated or thin market producing a payout far larger than the trader expected",
+        "a broker disputing a winning trade by alleging a 'fictitious' or rigged market",
+        "the asymmetry between a broker's tolerance for being called sharp versus being called a welsher"
+      ],
+      "psychology": "For a broker, being seen as shrewd is acceptable, but developing a reputation for not paying winners is fatal to the business — losing money at a broker's is a common, forgiven event, but a broker who withholds a customer's winnings destroys trust in the whole enterprise.",
+      "keywords": {
+        "chart": [],
+        "news_sentiment": [
+          "broker reputation risk",
+          "counterparty default on winning trade",
+          "bucket shop fraud disputes"
+        ]
+      },
+      "content": "One day the stunt worked so well that it went far beyond\nall calculations for a ten-point swing. I wasn't looking for\nit. As a matter of fact it so happened that I had two\nhundred shares instead of my usual hundred at one\nbroker's, though only a hundred in the four other shops.\nThat was too much of a good thing—for them. They were\nsore as pups about it and they began to say things over\nthe wires. So I went and saw the manager, the same man\nwho had been so anxious to get my account, and so\nforgiving every time I caught him trying to put something\nover on me. He talked pretty big for a man in his position.\n\n\"That was a fictitious market for that stock, and we won't\npay you a damned cent!\" he swore.\n\n\"It wasn't a fictitious market when you accepted my order\nto buy. You let me in then, all right, and now you've got to\nlet me out. You can't get around that for fairness, can\nyou?\"\n\n\"Yes, I can!\" he yelled. \"I can prove that somebody put up\na job.\"\n\n\"Who put up a job?\" I asked.\n\n\"Somebody!\"\n\n\"Who did they put it up on?\" I asked.\n\n\"Some friends of yours were in it as sure as pop,\" he said.\n\nBut I told him, \"You know very well that I play a lone hand.\nEverybody in this town knows that. They've known it ever\nsince I started trading in stocks. Now I want to give you\nsome friendly advice: you just send and get that money\nfor me. I don't want to be disagreeable. Just do what I tell\nyou.\"\n\n\"I won't pay it. It was a rigged-up transaction,\" he yelled.\n\nI got tired of his talk. So I told him: \"You'll pay it to me\nright now and here.\"\n\nWell, he blustered a little more and accused me flatly of\nbeing the guilty thimblerigger; but he finally forked over\nthe cash. The others were not so rambunctious. In one\noffice the manager had been studying these inactive-\nstock plays of mine and when he got my order he actually\nbought the stock for me and then some for himself in the\nLittle Board, and he made some money. These fellows\ndidn't mind being sued by customers on charges of\nfraud, as they generally had a good technical legal\ndefense ready. But they were afraid I'd attach the\nfurniture—the money in the bank I couldn't because they\ntook care not to have any funds exposed to that danger.\n\nIt would not hurt them to be known as pretty sharp, but\nto get a reputation for welshing was fatal. For a customer\nto lose money at his broker's is no rare event. But for a\ncustomer to make money and then not get it is the worst\ncrime on the speculators' statute books.\n\nI got my money from all; but that ten-point jump put an\nend to the pleasing pastime of skinning skinners. They\nwere on the lookout for the little trick that they\nthemselves had used to defraud hundreds of poor\ncustomers. I went back to my regular trading; but the\nmarket wasn't always right for my system—that is, limited\nas I was by the size of the orders they would take, I\ncouldn't make a killing."
+    },
+    {
+      "title": "The New Haven Bucket Shop and the Overconfident Orator",
+      "concept": "Underestimating the Opponent / Overconfidence Bias",
+      "category": "behavioral-bias",
+      "tags": [
+        "overconfidence",
+        "misjudgment",
+        "bucket-shop",
+        "deception",
+        "reveal",
+        "neutral"
+      ],
+      "synopsis": "A theatrical bucket-shop manager assumes Livingston and his friend are naive Yale students ripe for fleecing, only to be cleaned out through conservative, systematic trading — illustrating how misjudging an opponent's skill leads to costly overconfidence.",
+      "signals": [
+        "a counterparty projecting confidence and grandiosity based on superficial appearances (age, dress, manner)",
+        "trading conservatively at first and increasing size only as profits accumulate",
+        "a target's demeanor shifting from bravado to shocked silence once losses mount"
+      ],
+      "psychology": "The manager's pride was wounded not by the money lost but by being fooled — he had built an identity around reading and exploiting naive customers, and being outplayed by the very type he thought he understood shattered his self-image more than the financial loss did.",
+      "keywords": {
+        "chart": [],
+        "news_sentiment": [
+          "overconfidence bias trading",
+          "underestimating counterparty risk",
+          "con artist outsmarted"
+        ]
+      },
+      "content": "I had been at it over a year, during which I used every\ndevice that I could think of to make money trading in\nthose wire houses. I had lived very comfortably, bought\nan automobile and didn't limit myself about my expenses.\nI had to make a stake, but I also had to live while I was\ndoing it. If my position on the market was right I couldn't\nspend as much as I made, so that I'd always be saving\nsome. If I was wrong I didn't make any money and\ntherefore couldn't spend. As I said, I had saved up a fair-\nsized roll, and there wasn't so much money to be made in\nthe five wire houses; so I decided to return to New York.\n\nI had my own automobile and I invited a friend of mine\nwho also was a trader to motor to New York with me. He\naccepted and we started. We stopped at New Haven for\ndinner. At the hotel I met an old trading acquaintance,\nand among other things he told me there was a shop in\ntown that had a wire and was doing a pretty good\nbusiness.\n\nWe left the hotel on our way to New York, but I drove by\nthe street where the bucket shop was to see what the\noutside looked like. We found it and couldn't resist the\ntemptation to stop and have a look at the inside. It wasn't\nvery sumptuous, but the old blackboard was there, and\nthe customers, and the game was on.\n\nThe manager was a chap who looked as if he had been an\nactor or a stump speaker. He was very impressive. He'd\nsay good morning as though he had discovered the\nmorning's goodness after ten years of searching for it\nwith a microscope and was making you a present of the\ndiscovery as well as of the sky, the sun and the firm's\nbank roll. He saw us come up in the sporty-looking\nautomobile, and as both of us were young and careless—I\ndon't suppose I looked twenty—he naturally concluded\nwe were a couple of Yale boys. I didn't tell him we\nweren't. He didn't give me a chance, but began delivering\na speech. He was very glad to see us. Would we have a\ncomfortable seat? The market, we would find, was\nphilanthropically inclined that morning; in fact, clamoring\nto increase the supply of collegiate pocket money, of\nwhich no intelligent undergraduate ever had a sufficiency\nsince the dawn of historic time. But here and now, by the\nbeneficence of the ticker, a small initial investment would\nreturn thousands. More pocket money than anybody\ncould spend was what the stock market yearned to yield.\n\nWell, I thought it would be a pity not to do as the nice\nman of the bucket shop was so anxious to have us do, so\nI told him I would do as he wished, because I had heard\nthat lots of people made lots of money in the stock\nmarket.\n\nI began to trade, very conservatively, but increasing the\nline as I won. My friend followed me.\n\nWe stayed overnight in New Haven and the next morning\nfound us at the hospitable shop at five minutes to ten.\n\nThe orator was glad to see us, thinking his turn would\ncome that day. But I cleaned up within a few dollars of\nfifteen hundred. The next morning when we dropped in\non the great orator, and handed him an order to sell five\nhundred Sugar he hesitated, but finally accepted it—in\nsilence! The stock broke over a point and I closed out and\ngave him the ticket. There was exactly five hundred\ndollars coming to me in profits, and my five hundred\ndollar margin. He took twenty fifties from the safe,\ncounted them three times very slowly, then he counted\nthem again in front of me. It looked as if his fingers were\nsweating mucilage the way the notes seemed to stick to\nhim, but finally he handed the money to me. He folded\nhis arms, bit his lower lip, kept it bit, and stared at the top\nof a window behind me.\n\nI told him I'd like to sell two hundred Steel. But he never\nstirred. He didn't hear me. I repeated my wish, only I\nmade it three hundred shares. He turned his head. I\nwaited for the speech. But all he did was to look at me.\nThen he smacked his lips and swallowed—as if he was\ngoing to start an attack on fifty years of political misrule\nby the unspeakable grafters of the opposition.\n\nFinally he waved his hand toward the yellow-backs in my\nhand and said, \"Take away that bauble!\"\n\n\"Take away what?\" I said. I hadn't quite understood what\nhe was driving at.\n\n\"Where are you going, student?\" He spoke very\nimpressively.\n\n\"New York,\" I told him.\n\n\"That's right,\" he said, nodding about twenty times. \"That\nis ex-actly right. You are going away from here all right,\nbecause now I know two things—two, student! I know\nwhat you are not, and I know what you are. Yes! Yes! Yes!\"\n\n\"Is that so?\" I said very politely.\n\n\"Yes. You two—\" He paused; and then he stopped being\nin Congress and snarled: \"You two are the biggest sharks\nin the United States of America! Students? Ye-eh! You\nmust be Freshmen! Ye-eh!\"\n\nWe left him talking to himself. He probably didn't mind\nthe money so much. No professional gambler does. It's all\nin the game and the luck's bound to turn. It was his being\nfooled in us that hurt his pride."
+    },
+    {
+      "title": "Losing Everything Teaches What Not to Do",
+      "concept": "Learning From Losses / Trading In and Out of Season",
+      "category": "psychology",
+      "tags": [
+        "discipline",
+        "loss",
+        "learning",
+        "system-trading",
+        "gambling",
+        "neutral",
+        "risk-management"
+      ],
+      "synopsis": "Livingston reflects that his repeated stake losses came from 'trading out of season' — gambling instead of following his tested system — and argues that total loss is the most effective teacher of what not to do, which is the necessary first step to learning how to win.",
+      "signals": [
+        "trading outside one's proven system out of impatience or hope rather than analysis",
+        "hoping to win versus knowing one 'ought to win on form'",
+        "reviewing past losses to identify the specific, knowable cause rather than attributing them to bad luck"
+      ],
+      "psychology": "The desire to always be active in the market tempts a trader to abandon a working system and gamble instead; only the full pain of losing everything forces genuine, lasting behavioral correction, converting theoretical remedies into practiced discipline.",
+      "keywords": {
+        "chart": [],
+        "news_sentiment": [
+          "trading discipline lessons",
+          "learning from trading losses",
+          "system trading versus gambling"
+        ]
+      },
+      "content": "That is how I came back to Wall Street for a third attempt.\nI had been studying, of course, trying to locate the exact\ntrouble with my system that had been responsible for my\ndefeats in A. R. Fullerton & Co.'s office. I was twenty when\nI made my first ten thousand, and I lost that. But I knew\nhow and why—because I traded out of season all the\ntime; because when I couldn't play according to my\nsystem, which was based on study and experience, I\nwent in and gambled. I hoped to win, instead of knowing\nthat I ought to win on form. When I was about twenty-two\nI ran up my stake to fifty thousand dollars; I lost it on May\nninth. But I knew exactly why and how. It was the laggard\ntape and the unprecedented violence of the movements\nthat awful day. But I didn't know why I had lost after my\nreturn from St. Louis or after the May ninth panic. I had\ntheories—that is, remedies for some of the faults that I\nthought I found in my play. But I needed actual practice.\n\nThere is nothing like losing all you have in the world for\nteaching you what not to do. And when you know what\nnot to do in order not to lose money, you begin to learn\nwhat to do in order to win. Did you get that? You begin to\nlearn!"
+    }
+  ]
+}

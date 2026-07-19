@@ -1,0 +1,146 @@
+{
+  "book": "mackay-1841-extraordinary-popular-delusions",
+  "chapter": "45_relics",
+  "passage": 16,
+  "units": [
+    {
+      "title": "Fading Popular Enthusiasm Despite Institutional Efforts to Revive It",
+      "concept": null,
+      "category": "psychology",
+      "tags": [
+        "neutral",
+        "exhaustion",
+        "sentiment-cycle",
+        "blow-off",
+        "crowd-psychology",
+        "fatigue"
+      ],
+      "synopsis": "Mass enthusiasm for the Crusades faded and could not be reignited by authority figures, though it flared briefly one last time before dying out permanently — illustrating that a crowd's fervor has a finite lifespan regardless of promotional effort.",
+      "signals": [
+        "repeated promotional efforts by authority figures fail to revive flagging enthusiasm",
+        "a brief, final resurgence of intensity occurs just before the trend permanently expires",
+        "declining participation despite continued institutional backing"
+      ],
+      "psychology": "Crowd enthusiasm cannot be manufactured indefinitely by those in power; once genuine popular fervor is spent, even a strong final flare-up signals terminal exhaustion rather than renewal.",
+      "keywords": {
+        "chart": [
+          "blow-off top",
+          "exhaustion move",
+          "declining momentum",
+          "final rally before collapse",
+          "waning volume"
+        ],
+        "news_sentiment": [
+          "waning public interest",
+          "calls for renewed campaign fail",
+          "sentiment fatigue",
+          "last gasp rally"
+        ]
+      },
+      "content": "The flame of popular enthusiasm now burned pale indeed, and all the\nefforts of popes and potentates were insufficient to rekindle it. At last,\nafter flickering unsteadily, like a lamp expiring in the socket, it burned\nup brightly for one final instant, and was extinguished for ever."
+    },
+    {
+      "title": "Promoters Push a Scheme for Self-Interest, Ignoring Feasibility",
+      "concept": null,
+      "category": "behavioral-bias",
+      "tags": [
+        "neutral",
+        "vested-interest",
+        "promotion",
+        "self-interest",
+        "fundamentals-ignored",
+        "hype"
+      ],
+      "synopsis": "Popes backed the Crusades not for their stated cause but to preserve their own authority, and so never questioned whether a campaign was actually likely to succeed, well-timed, or adequately funded.",
+      "signals": [
+        "a scheme's backers benefit from its promotion regardless of its outcome",
+        "no due diligence on timing, resources, or probability of success before promotion",
+        "leadership's real motive (retaining influence over followers) differs from the stated goal"
+      ],
+      "psychology": "Those with power promote speculative ventures to secure their own influence over followers, remaining indifferent to whether the venture can succeed or whether participants can actually bear the cost.",
+      "keywords": {
+        "chart": [
+          "pump without fundamentals",
+          "insider-driven promotion",
+          "unsupported rally"
+        ],
+        "news_sentiment": [
+          "officials push new campaign despite doubts",
+          "backers ignore feasibility",
+          "self-serving promotion",
+          "vested interests behind the rally"
+        ]
+      },
+      "content": "Each succeeding pope, however much he may have differed from his\npredecessors on other points, zealously agreed in one, that of maintaining\nby every possible means the papal ascendency. No scheme was so likely to\naid in this endeavour as the Crusades. As long as they could persuade the\nkings and nobles of Europe to fight and die in Syria, their own sway was\nsecured over the minds of men at home. Such being their object, they never\ninquired whether a Crusade was or was not likely to be successful, whether\nthe time were well or ill chosen, or whether men and money could be\nprocured in sufficient abundance."
+    },
+    {
+      "title": "Contagious Herd Enthusiasm at the Tournament",
+      "concept": "Herd Behavior",
+      "category": "behavioral-bias",
+      "tags": [
+        "bullish",
+        "herd-behavior",
+        "bandwagon",
+        "social-proof",
+        "fomo",
+        "crowd"
+      ],
+      "synopsis": "A single eloquent appeal to a captive, high-status crowd triggered one prominent noble's public commitment, after which enthusiasm spread almost universally with very few holdouts.",
+      "signals": [
+        "an influential speaker seizes an opportune moment when a crowd is already gathered",
+        "one high-status individual commits publicly first, easily excited and impulsive",
+        "mass follow-through occurs rapidly, with only a small fraction declining to join"
+      ],
+      "psychology": "Public commitment by a prestigious early mover triggers rapid herd-following through social proof; in a crowd, refusing to join what nearly everyone else has embraced becomes socially very difficult.",
+      "keywords": {
+        "chart": [
+          "rapid volume surge",
+          "crowd buying",
+          "broad participation breakout",
+          "sudden mass entry"
+        ],
+        "news_sentiment": [
+          "viral call to action",
+          "high-profile endorsement triggers rush",
+          "near-universal participation",
+          "fear of missing out"
+        ]
+      },
+      "content": "Chance favoured him to a degree he did not himself expect, for\nhe had in general found but few proselytes, and those few but cold in the\ncause. Theobald count of Champagne had instituted a grand tournament, to\nwhich he had invited all the nobles from far and near. Upwards of two\nthousand knights were present with their retainers, besides a vast\nconcourse of people to witness the sports. In the midst of the festivities\nFoulque arrived upon the spot, and conceiving the opportunity to be a\nfavourable one, he addressed the multitude in eloquent language, and\npassionately called upon them to enrol themselves for the new Crusade. The\nCount de Champagne, young, ardent, and easily excited, received the cross\nat his hands. The enthusiasm spread rapidly. Charles count of Blois\nfollowed the example, and of the two thousand knights present, scarcely\none hundred and fifty refused. The popular phrensy seemed on the point of\nbreaking out as in the days of yore. The Count of Flanders, the Count of\nBar, the Duke of Burgundy, and the Marquis of Montferrat, brought all\ntheir vassals to swell the train, and in a very short space of time an\neffective army was on foot and ready to march to Palestine."
+    },
+    {
+      "title": "Confidence Breeds Victory, Fear Breeds Paralysis at Constantinople",
+      "concept": null,
+      "category": "psychology",
+      "tags": [
+        "bullish",
+        "bearish",
+        "confidence",
+        "fear",
+        "conviction",
+        "paralysis"
+      ],
+      "synopsis": "The attacking Crusaders, certain of success, divided the spoils in advance and won; the defending Greeks, despite vastly superior resources and more at stake, were paralyzed by dread and failed to act.",
+      "signals": [
+        "the aggressive party plans post-success details (dividing spoils) as if failure is unthinkable",
+        "the defending party, despite superior numbers and resources, fails to mount an adequate response",
+        "outcome diverges sharply from what raw resource comparison would predict, driven by conviction versus dread"
+      ],
+      "psychology": "Unshakeable conviction on one side can become self-fulfilling, while dread and foreboding on the other side immobilizes even a materially stronger party, so the psychological state of each side outweighs the raw balance of resources.",
+      "keywords": {
+        "chart": [
+          "conviction breakout",
+          "failure to defend key level despite strength",
+          "seller paralysis",
+          "buyer confidence overwhelming resistance"
+        ],
+        "news_sentiment": [
+          "overwhelming confidence among one side",
+          "fear and indecision despite advantage",
+          "one party certain of the outcome"
+        ]
+      },
+      "content": "War to the knife was now declared between the Greeks and the Franks; and\nearly in the spring of the year 1204, preparations were commenced for an\nassault upon Constantinople. The French and Venetians entered into a\ntreaty for the division of the spoils among their soldiery; for so\nconfident were they of success, that failure never once entered into their\ncalculations. This confidence led them on to victory; while the Greeks,\ncowardly as treacherous people always are, were paralysed by a foreboding\nof evil. It has been a matter of astonishment to all historians, that\nMurzuphlis, with the reputation for courage which he had acquired, and the\nimmense resources at his disposal, took no better measures to repel the\nonset of the Crusaders. Their numbers were as a mere handful in comparison\nwith those which he could have brought against them; and if they had the\nhopes of plunder to lead them on, the Greeks had their homes to fight for,\nand their very existence as a nation to protect."
+    }
+  ]
+}

@@ -1,0 +1,185 @@
+{
+  "book": "wyckoff-1910-studies-in-tape-reading",
+  "chapter": "00_library-of-the-university-of-california",
+  "passage": 2,
+  "units": [
+    {
+      "title": "Trading in Points, Not Dollars — Capital Requirements",
+      "concept": "Position Sizing and Capital Allocation",
+      "category": "risk",
+      "tags": [
+        "risk-management",
+        "capital",
+        "position-sizing",
+        "neutral",
+        "equities",
+        "money-management"
+      ],
+      "synopsis": "Wyckoff advises traders to measure their performance in points gained/lost rather than dollars, and recommends allocating $1,000 of capital per ten-share lot to absorb an expected string of early losses.",
+      "signals": [
+        "Track net points gained vs. lost over months rather than dollar P&L",
+        "Trade in round lots (minimum ten shares) to avoid careless execution from lots too small",
+        "Allocate roughly $1,000 in capital per ten-share lot traded",
+        "This allowance covers up to ~90 points of losses over profits before capital is exhausted"
+      ],
+      "psychology": "Focusing on dollars invites emotional attachment to money won or lost; focusing on points keeps the trader analytical and detached, treating trading like a game of skill (compared to a billiardist out-pointing an opponent) rather than a search for quick riches.",
+      "keywords": {
+        "chart": [
+          "position sizing",
+          "round lot trading",
+          "capital per trade",
+          "point-based performance tracking"
+        ],
+        "news_sentiment": [
+          "risk management",
+          "trading capital requirements",
+          "money management rules"
+        ]
+      },
+      "content": "be measured by the number of points\nprofit over points lost. For all practi-\ncal purposes, therefore, we might trade\nin one-share lots, were there no objec-\ntion on the part of our broker, and if\nthis quantity were not so absurdly small\nas to invite careless executions. Ten\nshares is really the smallest quantity\nthat should be considered, but we men-\ntion one share simply to impress upon\nour readers that in studying Tape Read-\ning, better keep in mind that you are\nplaying for points, not dollars. The dol-\nlars will come along fast enough if you\ncan make more points net than you lose.\nThe professional billiardist playing for\na stake aims to out-point his antagonist.\nAfter trading for a few months do not\nconsider the dollars you are ahead or\nbehind, but analyze the record in points.\nIn this way your progress may be stud-\nied.\n\nAs the initial losses in trading are like-\nly to be heavy, and as the estimated\ncapital must be a more or less arbitrary\namount, we should say that units of\n$1,000 would be necessary for each ten-\nshare lot traded in at the beginning.\nThis allows for 90 points more losses\nthan profits, and still leaves margin\nwith which to proceed. Some people\nwill secure a footing with less capital;\nothers may be obliged to put up several\nunits of $1,000 each before they begin\nto show profits ; still others will spend a\nfortune (large or small) without making"
+    },
+    {
+      "title": "Causes of Trading Failure: Over-Trading and Incompetence",
+      "concept": "Over-Trading",
+      "category": "risk",
+      "tags": [
+        "overtrading",
+        "risk-management",
+        "failure",
+        "bearish-self-sabotage",
+        "psychology",
+        "capital-preservation"
+      ],
+      "synopsis": "Citing R. G. Dun & Co.'s statistics, Wyckoff identifies lack of capital (usually caused by over-trading) and incompetence as the chief causes of speculative failure, illustrating with the example of a trader who increases size after losses instead of reducing it, and closes with a checklist of prerequisites for attempting tape reading as a profession.",
+      "signals": [
+        "Trader fails to scale down position size as capital shrinks after losses",
+        "Trader risks remaining capital on a larger trade in a 'last desperate effort to recoup'",
+        "Inability to answer basic technical questions about the tape despite years in the market",
+        "Reliance on tips and gossip rather than technical/scientific knowledge",
+        "Self-assess: technical knowledge, risk capital of $1,000+, full-time availability, financial independence from trading profits"
+      ],
+      "psychology": "Overtrading stems from the gambler's urge to 'recoup' losses by increasing risk rather than reducing it; incompetence persists because ignorant traders attribute failure to bad luck or lack of capital rather than lack of skill, and money-worry/over-anxiety destroys the clear-headedness needed to trade well.",
+      "keywords": {
+        "chart": [
+          "overtrading",
+          "position size after losses",
+          "margin depletion"
+        ],
+        "news_sentiment": [
+          "causes of trading failure",
+          "overtrading financial suicide",
+          "commercial failure statistics",
+          "speculator psychology"
+        ]
+      },
+      "content": "Preliminary Suggestions\n\nit pay, or meeting with any encourage-\nment.\n\nLook over R. G. Dun & Co.'s Causes\nof Commercial Failures, as recently\ntabulated in this magazine, and you will\nfind the chief causes to be: (i) Lack of\ncapital, and (2) Incompetence.\n\nLack of capital in Wall Street opera-\ntions can usually be traced to over-tra-\nding. This bears out the epigram\n\"Over-trading is financial suicide.\" It\nmay mean too large a quantity of stock\nin the initial operations, or if the trader\nloses money, he may not reduce the\nsize of his trade to- correspond with\nthe shrinkage in his capital.\n\nTo make our point clear: A man\nstarts trading in 100-share lots on 20\npoints margin. After a series of losses\nhe finds that he has only $200 remain-\ning. This is still 20 points on ten shares,\nbut does he reduce his orders? No. He\nrisks the $200 on a 50 or 100-share trade\nin a last desperate effort to recoup.\nAfter being wiped out he tells his friends\nhow he \"could have made money if he\nhad had more capital. \"\n\nIncompetence really deserves first\nplace in the list. Supreme ignorance\nis the predominant feature of both Wall\nStreet lamb and seasoned speculator. It\nis surprising how many people stay\nin the Street year after year, acquiring\nnothing more, apparently,- than a keen\nscent for tips and gossip. Ask them a\ntechnical question that smacks of scien-\ntific knowledge of the tape, and they\nare unable to reply.\n\nSuch folks are there for one of\ntwo reasons : They have either been\n\"lucky\" or their margins are replenished\nfrom some source outside of Wall\nStreet.\n\nThe proportion of commercial fail-\nures due to Lack of Capital or Incom-\npetence is about 60 per cent. Call the\nformer by its Wall Street cognomen —\nOvertrading — and the percentage of\nstock market disasters traceable thereto\nwould be about 90.\n\nSuccess is only for the few, and the\nproblem is to ascertain, with the mini-\nmum expenditure of time and money,\nwhether you are fitted for the work.\n\nThese, in a nutshell, are the vital ques-\ntions up to this point:\n\nHave you technical knowledge of\nthe market and the factors which move\nit?\n\nHave you $1,000 or more which you\ncan afford to lose in an effort to\ndemonstrate your ability at Tape\nReading ?\n\nCan you devote your entire time and\nattention to the study and the practice\nof this science ?\n\nAre you so fixed financially that you\nare not dependent upon your possible\nprofits, and so that you will not suffer\nif none are forthcoming now or later?\n\n—24 —\n\nBrokers\n\nPreliminary Suggestions\n\nThere is no sense in mincing words\nover this matter, nor in holding out\nfalse encouragement to people who are\nlooking for an easy, drop-a-penny-in-\nthe-slot way of making money. Tape\nReading is hard work, hence those who\nare mentally^ lazy need not apply.\n\nNor should anyone to whom it will\nmean worry as to where his bread and\nbutter is coming from. Money-worry\nis not conducive to clear-headedness.\nOver-anxiety upsets the equilibrium of\na trader more than anything else. So\nif you cannot afford the time and money, S^fi^0*\nand have not the necessary supply of\npatience, better wait. Start right or\nnot at all."
+    },
+    {
+      "title": "Choosing a Broker for Tape Reading",
+      "concept": null,
+      "category": "general",
+      "tags": [
+        "broker-selection",
+        "execution-quality",
+        "order-flow",
+        "neutral",
+        "equities",
+        "stop-orders"
+      ],
+      "synopsis": "Wyckoff recommends choosing a small, unhurried brokerage house over a large, busy one, because a small house's staff can give personal attention to order execution and relay real-time crowd information that can meaningfully improve fill quality.",
+      "signals": [
+        "Broker offers close attention to orders plus quick bid/ask and depth information",
+        "Broker can verbally relay what the trading crowd is doing at a given moment",
+        "Small house with one exchange member, an office partner, and only one or two employees",
+        "Ticker located within calling distance of a direct telephone line to the floor/order clerk",
+        "Example: broker holds a stop-order execution when bids clearly outweigh offers at the stop price, catching a rally instead of selling into weakness"
+      ],
+      "psychology": "",
+      "keywords": {
+        "chart": [
+          "order execution",
+          "stop order handling",
+          "broker order flow"
+        ],
+        "news_sentiment": [
+          "brokerage selection",
+          "execution quality",
+          "specialist order handling"
+        ]
+      },
+      "content": "Having decided to proceed, the trader\nwho is equal to the foregoing circum-\nstances finds himself asking, \"Where\nshall I trade?\"\n\nThe choice of a broker is an im-\nportant matter to the Tape Reader. He\nshould find one especially equipped for\nthe work: who can give close attention\nto his orders, furnish quick bid and\nasked prices, and other technical infor-\nmation, such as the quantities wanted\nand offered at different levels, etc. The\nbroker most to be desired should never\nhave so much business on hand that he\ncannot furnish the trader with a verbal\nflashlight of what the crowd in this or\nthat stock is doing, at any particular\nmoment. This is important, for at times\nit will be money in the pocket to know\njust in what momentary position one\nstock or the market stands. The broker\nwho is not over-burdened with business\ncan give this service; he can also de-\nvote time and care to the execution of\norders.\n\nLet me give an instance of how this\nworks out in practice: You are long ioo\nUnion, with a stop-order just under the\nmarket price; a dip comes and ioo\nan3 Order shares sells at your stop price — say 164.\nYour careful, and not too busy broker\nstands in the crowd. He observes that\nseveral thousand shares are bid for at\n164 and only a few hundred offered at\nthe price. He does not sell the stock,\nbut waits to see if it won't rally. It\ndoes rally. You are given a new lease of\nlife. This handling of the order may\nbenefit you $50, $100 or several hun-\ndred dollars in each instance, and is an\nadvantage to be sought when choosing\na broker.\n\nThe house which transacts an active\ncommission business for a large clientele\nis unable to give this service. Its stop-\norders and other orders not \"close to\nthe market,\" must be given to Special-\nists, and the press of business is such\nthat it cannot devote especial attention\nto the orders of any one client. Hence,\nit would seem that our Tape Reader had\nbetter search for a small commission\nhouse which has one New York Stock\nExchange member, an office partner and\nonly one or two employees.\n\nThe number of clerks is a good in-\ndex to the amount of business done.\nTheir fewness is not a reflection on\nthe strength, standing, or brokerage\nability of the house. Some people are Small House\ngood brokers and have ample capital, Best\nbut they do not understand the science\nof business getting.\n\nIn a small house, such as we have de-\nscribed, the Tape Reader is less likely\nto be bothered by a gallery of traders,\nwith their diverse and loud-spoken opin-\nions. In other words, he will be left\nmore or less to himself and be free to\nconcentrate upon his task.\n\nThe ticker should be within calling\ndistance of the telephone to the Stock\nExchange. Some brokers have a way\nof making you or a clerk walk a mile\nto give an order. Every step means de-\nlay. The elapse of a few seconds may\nresult in a lost market or opportunity.\nIf you are in a small private room away\nfrom the order desk, there should be a\nspecial telephone connecting you with\nthe order clerk. .Ponderous, ice-wagon\nmethods won't go in Tape Reading."
+    },
+    {
+      "title": "Market Orders vs. Limited Orders and the Lag Between Tape and Execution",
+      "concept": "Slippage and Order Type Bias",
+      "category": "behavioral-bias",
+      "tags": [
+        "market-order",
+        "limit-order",
+        "slippage",
+        "execution-lag",
+        "greed",
+        "neutral",
+        "tape-reading"
+      ],
+      "synopsis": "Because there is an inherent time lag (roughly 1.5 minutes) between a tape price and actual execution, Wyckoff argues traders should give market orders rather than limit orders, and criticizes the common but irrational refusal of traders to pay a fractional amount more than their target price.",
+      "signals": [
+        "Tape reporting lag of up to ~30 seconds between floor execution and tape print",
+        "Additional ~1 minute for broker to enter the crowd and report back",
+        "Price may move a fraction against or in favor of the trader during this lag",
+        "Trader gives a limited order (e.g. 'buy at 164 only') and refuses to pay 1/8 or 1/4 more",
+        "Rationalization that brokers/insiders 'conspired' to raise the price fractionally"
+      ],
+      "psychology": "Traders irrationally treat a fractional price difference as evidence of manipulation against them ('this band of robbers'), letting ego and suspicion override the original logic for the trade — if a stock was a good buy at 164, it remains a good buy at 164⅛; refusing execution over a trivial fraction is a self-defeating form of loss aversion/spite that costs more opportunities than it saves.",
+      "keywords": {
+        "chart": [
+          "market order vs limit order",
+          "execution slippage",
+          "tape lag"
+        ],
+        "news_sentiment": [
+          "order execution delay",
+          "limit order behavior",
+          "trader irrationality slippage"
+        ]
+      },
+      "content": "Orders should generally be given \"at\nthe market.\" We make this statement\nas a result of long experience and ob-\nservation, and believe we can demon-\nstrate the advisability of it.\n\nThe process of reporting transactions\non the tape, as recently set forth in\nthese pages, consumes from five seconds\nto say five minutes, depending upon the\n\nactivity of the market. For argument's\nsake, let us consider that the average\ninterval between the time a sale takes\nplace on the floor and the report ap-\npears on the tape is half a minute.\nGiving Orders A market order in an active stock is\nusually executed and reported to the\ncustomer in about two minutes. Half\nthis time is consumed in putting your\nbroker into the crowd with the order in\nhand; the other half in writing out and\ntransmitting the report. Hence, when\nUnion Pacific comes 164 on the tape\nand you instantly decide to buy it, the\nperiod of time between your decision\nand the execution of your order is as\nfollows :\n\nMinutes.\nThe tape is behind the market . . y\nTime elapsed before broker can ex-\necute the order 1\n\niy2\n\nIt will therefore be seen that your de-\ncision is based on a price which prevail-\ned half a minute ago, and that you must\npurchase if you will, at the price at\nwhich the stock stands one minute hence.\n\nThis might happen between your de-\ncision and the execution of your order:\n\nup 164. %. y. y8. y. y. y. 164,\n\nand yours might be the last hundred.\nWhen the report arrived you could not\nswear that it was bought at 164 before\nor after it touched 164^2. Or you\n\nmight get it at 16434, even though it\nwas 164 when you gave the order, and\nwhen the report was handed to you.\n\nJust as often the opposite will take\nplace — the stock will go in your favor.\nIn fact, the thing averages up in the\nlong run, so that traders who do not\ngive market orders are hurting their own\nchances.\n\nAn infinite number of traders, seeing Limited\nUnion Pacific at 164, will say: Orders\n\n\"Buy me a hundred at 164.\"\n\nThe broker who is not too busy will\ngo into the crowd, and, finding the stock\nat i64}i@/4 wiU report back to the of-\nfice that \"Union is % bid.\"\n\nThe trader gives his broker no credit\nfor this service; instead, he considers it .\na sign that his broker, the floor traders\nand the insiders have all conspired to\nmake him pay %. per cent, higher for\nhis 100 shares, so he replies:\n\n\"Let it stand at 164. If they don't\ngive it to me at that, I won't buy it at\nall.\"\n\nHow foolish! Yet characteristic of\nthe style of reasoning used by the pub-\nlic. His argument is that the stock, for\ngood and sufficient reasons, is a splendid\npurchase at 164. At 164^ or J4 these\nreasons are completely nullified; the\nstock becomes dear, or he cares more to\nfoil the plans of this \"band of robbers\"\nthan for a possible profit.\n\nIf a stock is cheap at 164 it's cheap at\n164 %.\n\nIf you can't trust your broker, get an-\nother.\n\nIf you think the law of supply and\ndemand is altered to catch your $25,\nbetter reorganize your thinkery.\n\nWere you on the floor you could prob-\nably buy at 164 the minute it touched\nthat figure, but of this there is no cer-\ntainty. You would, however, be 1^2\nminutes nearer to the market. Your\ncommission charges would also be prac-\ntically eliminated. Therefore, if you\nhave seventy or eighty thousand dol-\nlars lying around the house which you\ndo not especially need, buy a seat. If\nyou have not, cease the uproar.\n\nA Tape Reader who deserves the\nname, makes money in spite of commis-\nsions, taxes and delays."
+    },
+    {
+      "title": "Arthur Livermore: A Disciplined Tape Reader's Success",
+      "concept": null,
+      "category": "psychology",
+      "tags": [
+        "discipline",
+        "tape-reading",
+        "short-selling",
+        "bearish",
+        "1907-panic",
+        "conviction",
+        "risk-management"
+      ],
+      "synopsis": "Wyckoff cites Arthur Livermore as an example of a disciplined tape reader who traded purely off tape signals, closed positions daily, and used leveraged conviction (pledging his automobile for margin) to build a massive short position ahead of the 1907 panic, netting a million dollars.",
+      "signals": [
+        "Traded solely based on tape signals, without outside opinions",
+        "Closed out all positions before three o'clock daily (no overnight risk)",
+        "Achieved profitable trades roughly three out of five times",
+        "Raised additional capital (via asset-backed loan) to press a high-conviction bear position ahead of anticipated panic",
+        "Scaled position (short 70,000 shares of Union Pacific) using accumulated trading profits as additional margin"
+      ],
+      "psychology": "Illustrates the payoff of discipline, focus, and conviction: emotional detachment (closing out daily, ignoring outside noise) combined with willingness to size up aggressively when conviction and evidence (anticipated panic) align, rather than diversifying attention or hedging half-heartedly.",
+      "keywords": {
+        "chart": [
+          "1907 panic short position",
+          "Union Pacific 1907",
+          "intraday close discipline"
+        ],
+        "news_sentiment": [
+          "1907 stock market panic",
+          "Arthur Livermore trader",
+          "short selling before crash"
+        ]
+      },
+      "content": "Arthur\nLivermore\n\nTape Reading\n\nArthur Livermore used to trade sole-\nly on what the tape told him, closing\nout everything before three o'clock. He\ntraded from an office and paid the reg-\nular commissions, yet three trades out\nof five showed profits. Having made\na fortune, he invested it in bonds and\ngave them all to his wife. Anticipating\nthe 1907 panic, he put his $13,000 auto-\nmobile up for a loan of $5,000, and with\nthis capital started to play the bear side,\nusing his profits as additional margin.\nAt one time he was short 70,000 shares\nof Union Pacific. His whole line was\ncovered on one of the panic days, and\nhis net profits were a million dol-\nlars!"
+    }
+  ]
+}

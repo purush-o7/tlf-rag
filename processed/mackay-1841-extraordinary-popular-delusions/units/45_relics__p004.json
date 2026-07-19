@@ -1,0 +1,116 @@
+{
+  "book": "mackay-1841-extraordinary-popular-delusions",
+  "chapter": "45_relics",
+  "passage": 4,
+  "units": [
+    {
+      "title": "Crowd Indiscipline Despite Safety and Support",
+      "concept": "Mob Indiscipline",
+      "category": "psychology",
+      "tags": [
+        "psychology",
+        "crowd-behavior",
+        "greed",
+        "indiscipline",
+        "distribution",
+        "neutral",
+        "historical"
+      ],
+      "synopsis": "Even after suffering catastrophic losses and being generously sheltered by an ally, an undisciplined crowd cannot restrain its impulses toward looting and destruction, alienating the very benefactor supporting it.",
+      "signals": [
+        "group behavior remains reckless or exploitative even after receiving aid or improved conditions",
+        "no single authority figure, however respected, can restrain the crowd once its passions are loosed",
+        "petty destructive acts (vandalism, theft) continue despite there being no material need",
+        "a benefactor's goodwill erodes into lasting hostility due to repeated abuse of trust"
+      ],
+      "psychology": "A crowd freed from immediate danger and generously provided for still cannot restrain its appetite for plunder; gratitude and self-interest are overridden by ingrained habits of greed and lawlessness, and no single leader — however respected — can control the group's passions once released.",
+      "keywords": {
+        "chart": [
+          "failed consolidation",
+          "range breakdown despite support",
+          "overextension after rally"
+        ],
+        "news_sentiment": [
+          "greed",
+          "overconfidence",
+          "mob mentality",
+          "risk complacency"
+        ]
+      },
+      "content": "It might have been expected that the sad reverses they had undergone would have taught his followers common prudence; but, unhappily for them, their turbulence and love of plunder was not to be restrained. Although they were surrounded by friends, by whom all their wants were liberally supplied, they could not refrain from rapine. In vain the Hermit exhorted them to tranquillity; he possessed no more power over them, in subduing their passions, than the obscurest soldier of the host. They set fire to several public buildings in Constantinople out of pure mischief, and stripped the lead from the roofs of the churches, which they afterwards sold for old metal in the purlieus of the city. From this time may be dated the aversion which the Emperor Alexius entertained for the Crusaders, and which was afterwards manifested in all his actions, even when he had to deal with the chivalrous and more honourable armies which arrived after the Hermit. He seems to have imagined that the Turks themselves were enemies less formidable to his power than these outpourings of the refuse of Europe: he soon found a pretext to hurry them into Asia Minor."
+    },
+    {
+      "title": "Leader Overruled by an Impatient Crowd",
+      "concept": "Herd Pressure Overriding Prudent Leadership",
+      "category": "behavioral-bias",
+      "tags": [
+        "behavioral-bias",
+        "fomo",
+        "herd-behavior",
+        "peer-pressure",
+        "overconfidence",
+        "risk-management",
+        "bearish"
+      ],
+      "synopsis": "A prudent leader's call for caution is overridden by an impatient crowd demanding immediate action, forcing him to lead an unprepared advance that ends in near-total destruction.",
+      "signals": [
+        "a cautious, experienced leader advises delay pending better conditions or reinforcements",
+        "the group publicly voices dissatisfaction and threatens to act without the leader",
+        "the leader capitulates to group pressure against his own judgment",
+        "the resulting rash, unprepared action ends in severe, disproportionate losses"
+      ],
+      "psychology": "The crowd's impatience and desire for immediate action override the calculated caution of its most competent leader; social pressure and the threat of being left behind force even a prudent commander to abandon sound judgment and follow the mob into a fight it is not prepared to win.",
+      "keywords": {
+        "chart": [
+          "premature breakout",
+          "false breakout",
+          "chase entry"
+        ],
+        "news_sentiment": [
+          "fomo",
+          "herd behavior",
+          "peer pressure",
+          "impatience"
+        ]
+      },
+      "content": "Walter the Pennyless and his multitude met as miserable a fate. On the news of the disasters of Exorogorgon, they demanded to be led instantly against the Turks. Walter, who only wanted good soldiers to have made a good general, was cooler of head, and saw all the dangers of such a step. His force was wholly insufficient to make any decisive movement in a country where the enemy was so much superior, and where, in case of defeat, he had no secure position to fall back upon; and he therefore expressed his opinion against advancing until the arrival of reinforcements. This prudent counsel found no favour: the army loudly expressed their dissatisfaction at their chief, and prepared to march forward without him. Upon this, the brave Walter put himself at their head, and rushed to destruction. Proceeding towards Nice, the modern Isnik, he was intercepted by the army of the sultan: a fierce battle ensued, in which the Turks made fearful havoc; out of twenty-five thousand Christians, twenty-two thousand were slain, and among them Gautier himself, who fell pierced by seven mortal wounds. The remaining three thousand retreated upon Civitot, where they entrenched themselves."
+    },
+    {
+      "title": "Sudden Panic at the Moment of Victory",
+      "concept": "Panic Reversal at the Peak",
+      "category": "psychology",
+      "tags": [
+        "panic",
+        "capitulation",
+        "reversal",
+        "fear",
+        "crowd-behavior",
+        "bearish",
+        "climax"
+      ],
+      "synopsis": "At the height of apparent victory, a crowd is suddenly gripped by inexplicable panic and routs itself, turning triumph into catastrophic slaughter.",
+      "signals": [
+        "the crowd achieves an apparent breakthrough or success (e.g., a breach in the walls)",
+        "fear appears suddenly with no identifiable external trigger",
+        "the group abandons its position and tools and flees in disorder",
+        "opponents or adverse forces exploit the panic to inflict maximum damage"
+      ],
+      "psychology": "At the very peak of apparent triumph, a crowd's confidence can dissolve instantly and without identifiable cause, flipping into blind terror; the same collective energy that carried them to victory turns into a self-reinforcing stampede that destroys them.",
+      "keywords": {
+        "chart": [
+          "blow-off top",
+          "reversal at breakout",
+          "capitulation candle",
+          "climax reversal"
+        ],
+        "news_sentiment": [
+          "panic selling",
+          "unexplained sell-off",
+          "fear contagion",
+          "capitulation"
+        ]
+      },
+      "content": "It was at Mersburg, on the Danube, that the greatest slaughter took place,--a slaughter so great as to amount almost to extermination. The Hungarians for a while disputed the passage of the river, but the Crusaders forced their way across, and attacking the city with the blind courage of madness, succeeded in making a breach in the walls. At this moment of victory an unaccountable fear came over them. Throwing down their arms, they fled panic-stricken, no one knew why, and no one knew whither. The Hungarians followed, sword in hand, and cut them down without remorse, and in such numbers, that the stream of the Danube is said to have been choked up by their unburied bodies."
+    }
+  ]
+}

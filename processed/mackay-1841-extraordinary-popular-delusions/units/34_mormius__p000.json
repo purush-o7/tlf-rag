@@ -1,0 +1,65 @@
+{
+  "book": "mackay-1841-extraordinary-popular-delusions",
+  "chapter": "34_mormius",
+  "passage": 0,
+  "units": [
+    {
+      "title": "Mormius's Philosopher's-Stone Pitch and the States-General's Refusal",
+      "concept": null,
+      "category": "behavioral-bias",
+      "tags": [
+        "greed",
+        "scheme",
+        "skepticism",
+        "promise-of-riches",
+        "alchemy",
+        "institutional-rejection",
+        "17th-century"
+      ],
+      "synopsis": "A self-proclaimed alchemist tried to convince Holland's governing body to back a scheme promising national riches through the philosopher's stone and 'elementary spirits'; the authorities wisely declined to engage with the unfounded claim.",
+      "signals": [
+        "grandiose promise of effortless or supernatural wealth generation",
+        "appeal to a government or authority for legitimacy/audience",
+        "refusal of the promoter to submit to scrutiny, resorting instead to self-published claims after rejection",
+        "governing body declining to engage rather than investigating or debating the claim"
+      ],
+      "psychology": "The promoter's unwavering confidence in an unproven, almost magical mechanism for wealth contrasts with the prudent skepticism of the deciding authority, illustrating how sound institutional judgment can resist seductive promises of easy riches.",
+      "keywords": {
+        "chart": [],
+        "news_sentiment": [
+          "get-rich-quick scheme",
+          "unrealistic investment promises",
+          "regulatory rejection of scheme",
+          "fraudulent wealth scheme"
+        ]
+      },
+      "content": "Peter Mormius, a notorious alchymist and contemporary of Böhmen,\nendeavoured, in 1630, to introduce the Rosicrucian philosophy into\nHolland. He applied to the States-General to grant him a public audience,\nthat he might explain the tenets of the sect, and disclose a plan for\nrendering Holland the happiest and richest country on the earth, by means\nof the philosopher's stone and the service of the elementary spirits. The\nStates-General wisely resolved to have nothing to do with him. He\nthereupon determined to shame them by printing his book, which he did at\nLeyden the same year. It was entitled _The Book of the most Hidden Secrets\nof Nature_, and was divided into three parts; the first treating of\n\"perpetual motion;\" the second of the \"transmutation of metals;\" and the\nthird of the \"universal medicine.\" He also published some German works\nupon the Rosicrucian philosophy, at Frankfort, in 1617."
+    },
+    {
+      "title": "The Lasting Cultural Legacy of a Debunked Doctrine",
+      "concept": null,
+      "category": "general",
+      "tags": [
+        "legacy",
+        "folklore",
+        "literature",
+        "belief-systems",
+        "cultural-influence",
+        "neutral",
+        "byproduct"
+      ],
+      "synopsis": "Although Rosicrucian doctrine was baseless, the imagery it produced (sylphs, undines, gnomes, salamanders) inspired centuries of poetry and fiction across England, France, and Germany, showing that a discredited belief system can still leave valuable, lasting byproducts.",
+      "signals": [],
+      "psychology": "Shows how a compelling but factually unfounded narrative can generate genuine and enduring secondary value, a reminder that the fallout of a debunked delusion isn't always pure loss.",
+      "keywords": {
+        "chart": [],
+        "news_sentiment": [
+          "legacy of discredited theories",
+          "positive byproducts of speculative manias",
+          "cultural residue of bubbles"
+        ]
+      },
+      "content": "Poetry and romance are deeply indebted to the Rosicrucians for many a\ngraceful creation. The literature of England, France, and Germany contains\nhundreds of sweet fictions, whose machinery has been borrowed from their\nday-dreams. The \"delicate Ariel\" of Shakspeare stands pre-eminent among\nthe number. From the same source Pope drew the airy tenants of Belinda's\ndressing-room, in his charming _Rape of the Lock_; and La Motte Fouqué,\nthe beautiful and capricious water-nymph Undine, around whom he has thrown\nmore grace and loveliness, and for whose imaginary woes he has excited\nmore sympathy, than ever were bestowed on a supernatural being. Sir Walter\nScott also endowed the White Lady of Avenel with many of the attributes of\nthe undines or water-sprites. German romance and lyrical poetry teem with\nallusions to sylphs, gnomes, undines, and salamanders; and the French have\nnot been behind in substituting them, in works of fiction, for the more\ncumbrous mythology of Greece and Rome. The sylphs, more especially, have\nbeen the favourites of the bards, and have become so familiar to the\npopular mind as to be, in a manner, confounded with that other race of\nideal beings, the fairies, who can boast of an antiquity much more\nvenerable in the annals of superstition. Having these obligations to the\nRosicrucians, no lover of poetry can wish, however absurd they were, that\nsuch a sect of philosophers had never existed."
+    }
+  ]
+}

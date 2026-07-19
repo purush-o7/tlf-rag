@@ -1,0 +1,189 @@
+{
+  "book": "nelson-1903-abc-of-stock-speculation",
+  "chapter": "04_chapter-x",
+  "passage": 0,
+  "units": [
+    {
+      "title": "Stop Orders Are Unwise for the Value-Based Semi-Investor",
+      "concept": "Stop-Loss Order",
+      "category": "risk",
+      "tags": [
+        "neutral",
+        "trend-following",
+        "margin",
+        "value-investing",
+        "long-term",
+        "position-trading"
+      ],
+      "synopsis": "Nelson argues stop orders should not be used by a semi-investor trading on ample margin who buys intrinsically cheap stock in line with the market's primary rising trend, since the position is meant to be held for months regardless of temporary fluctuation.",
+      "signals": [
+        "market averages show a rising primary period (Dow's Theory)",
+        "stock earning an abnormal percentage on its market value (intrinsically cheap)",
+        "purchase made on a temporary setback within the larger uptrend",
+        "trader carrying ~50 per cent margin, intending to hold for months",
+        "goal is convergence of price to underlying value, not quick trading profit"
+      ],
+      "psychology": "Confidence comes from value and trend alignment rather than short-term price action, so a mechanical stop is unnecessary and would only force an early exit from a position with a sound long-term thesis.",
+      "keywords": {
+        "chart": [
+          "primary trend",
+          "temporary reaction",
+          "long-term position",
+          "margin level"
+        ],
+        "news_sentiment": [
+          "undervalued stock",
+          "earnings yield",
+          "intrinsic value",
+          "bull market phase"
+        ]
+      },
+      "content": "A correspondent inquires: \"My brokers advise me to protect my transactions by stop orders. It seems to me that stop orders may be good for brokers by giving them commissions, but they make customers take unnecessary losses. Do you advise speculators to give stop orders?\"\n\nProof on this point is afforded by taking a large number of fluctuations and seeing how the average works out. We believe that for the margin trader, and especially the trader who operates rather more largely than he ought on the margin that he has, stop orders are wise. There are, however, many qualifications which should be kept in mind.\n\nIf a man is trading as a semi-investor, using 50 per cent, margin, depending on values for his profit and operating in harmony with the main tendency of the market, we do not think a stop order desirable. To explain this a little more fully: Suppose the movement of averages shows that the market is in a rising period, such periods usually covering several years with only temporary reversals in direction. Suppose that an operator finds that a certain stock is earning an abnormal percentage on its market value, or, in other words, is intrinsically cheap. Suppose on the occasion of a temporary setback this stock is bought to be carried for months if necessary until the price has risen to approximately the level of the value. A stop order is folly in a case of this kind with anything like fair margin."
+    },
+    {
+      "title": "The 2-Point Stop Rule for the In-and-Out Trader",
+      "concept": "Stop-Loss Order",
+      "category": "risk",
+      "tags": [
+        "bearish",
+        "stop-loss",
+        "short-term",
+        "speculation",
+        "margin",
+        "confirmation"
+      ],
+      "synopsis": "For a trader with limited margin who moves in and out of stocks on impressions or tips rather than on value, Nelson recommends placing a stop about 2 points from the entry price, since an unexplained adverse move of that size signals the original tip or read was wrong.",
+      "signals": [
+        "small margin (a few thousand dollars) used for short-term, non-value-based trading",
+        "position entered on tips/impressions rather than fundamental analysis",
+        "stock moves against the position by roughly 2 points with no obvious good reason",
+        "absence of trend or news justification for the adverse move"
+      ],
+      "psychology": "A quick, unexplained loss is treated as evidence the premise for the trade was mistaken, so exiting fast avoids compounding a bad decision.",
+      "keywords": {
+        "chart": [
+          "2 point stop",
+          "entry price",
+          "adverse move",
+          "short-term trade"
+        ],
+        "news_sentiment": [
+          "stock tip reliability",
+          "unexplained decline",
+          "no news justification"
+        ]
+      },
+      "content": "But, suppose a trader, having a margin of two or three thousand dollars, wants to trade in and out of stocks without regard to values, but being governed by points or by impressions of what the general market is going to do. Experience has shown that such a trader will, in the end, profit by putting a stop order about 2 points from the price at which he goes in. If there is advice that a stock is going up and it instead goes down 3 points without some obviously good reason for such a decline, the advice was not good, and the quicker the speculator lets go the better."
+    },
+    {
+      "title": "Loss Aversion: Accepting Small Losses but Freezing on Large Ones",
+      "concept": "Loss Aversion",
+      "category": "behavioral-bias",
+      "tags": [
+        "fear",
+        "loss-aversion",
+        "averaging-down",
+        "capitulation",
+        "psychology",
+        "risk-management"
+      ],
+      "synopsis": "Nelson observes that traders readily dismiss a small 2-point loss but panic and accept a much larger loss later, often rationalizing a continued hold or even averaging down after a decline has already grown severe.",
+      "signals": [
+        "trader ignores or explains away an initial small loss instead of exiting",
+        "vow to 'see the transaction through' after a small loss turns into holding through a much larger decline",
+        "urge to average a purchase after a stock has already moved against the position by 10 points",
+        "eventual trading capital exhausted by one oversized loss rather than many small ones"
+      ],
+      "psychology": "The human mind readily tolerates a small loss but becomes fearful and paralyzed as losses grow, leading to the reverse of sound risk management — small losses are cut too readily in isolation, while large losses are allowed to run because facing them fully feels unbearable.",
+      "keywords": {
+        "chart": [
+          "drawdown",
+          "10 point decline",
+          "averaging down",
+          "capital depletion"
+        ],
+        "news_sentiment": [
+          "trader sentiment",
+          "panic selling",
+          "holding losing position",
+          "margin call risk"
+        ]
+      },
+      "content": "It often happens that when a stock moves two points it moves more, and it is a peculiarity of the human mind to disregard a small loss, but to get frightened and take a large loss just when wisdom would call for averaging a purchase.\n\nThousands of traders have said at two points loss that they would see that particular transaction through if the stock went to nothing, only to decide after it had declined ten points that there was good reason for believing that it would decline ten more and acting accordingly. The experience of most traders is that the small losses occasioned by stop orders have a tendency to check their trading with a small aggregate loss, while the practice of letting a loss run not infrequently makes a loss so large that trading comes to an end because the speculator has no more money."
+    },
+    {
+      "title": "\"Cut Losses Short, Let Profits Run\" and the Long-Hold Path to Great Fortunes",
+      "concept": "Cut Your Losses Short, Let Your Profits Run",
+      "category": "psychology",
+      "tags": [
+        "bullish",
+        "long-term",
+        "conviction",
+        "trend-following",
+        "margin",
+        "risk-management"
+      ],
+      "synopsis": "The classic maxim of cutting losses and letting profits run is endorsed by most great operators, but Nelson notes that the largest stock fortunes were actually made not by frequent stop-order trading but by conviction holders who bought heavily into a clear long-term prosperity trend and held for months or years.",
+      "signals": [
+        "stock bought heavily (paid in full or heavily margined) based on a clear view of a coming prosperity trend",
+        "position held for months or years rather than traded in and out",
+        "historical example: stocks buyable around 20 and later sold above 80 (often above par) within the 1896-onward period",
+        "such broad, multi-year opportunities are infrequent but some undervalued-relative-to-value stocks are usually identifiable"
+      ],
+      "psychology": "Great operators who endorsed stop orders did so from observing undercapitalized traders, not from their own practice; the biggest gains came from clear-eyed conviction and patience through a multi-year trend rather than mechanical loss-cutting.",
+      "keywords": {
+        "chart": [
+          "multi-year uptrend",
+          "buy and hold",
+          "heavily margined position",
+          "1896 bull market"
+        ],
+        "news_sentiment": [
+          "prosperity outlook",
+          "great fortunes in stocks",
+          "long-term conviction investing"
+        ]
+      },
+      "content": "The maxim \"let your profits run, but cut your losses short\" has received the approval of most of the great stock operators. The authorship of the maxim has been credited to a dozen people, and most of them would have been willing to father it, although the great fortunes in stocks have not usually been made by people who give stop orders. Their opinions that stop orders were wise was based on their observation of people who tried to trade with insufficient capital, to whom stop orders especially apply.\n\nThe great profits in stocks have almost invariably been made by people who saw the tendency of events clearly, and who then bought a large amount of stock which they thought certain to get the results of great increase in prosperity. Such stock has either been paid for outright or very heavily margined, and then it has been held for months or years until great profits accrued.\n\nTake the opportunities that have occurred in the last six years, or since 1896. Any one of from twenty to forty stocks could have been bought around 20 and sold above 80, and in at least half the cases above par, within that time. Such great opportunities do not come every year, but there are few times when some stocks cannot be pointed out as being lower in price than in value and as entitled to advance."
+    },
+    {
+      "title": "Practical Mechanics and Limits of Stop Orders",
+      "concept": "Stop-Loss Order",
+      "category": "risk",
+      "tags": [
+        "neutral",
+        "stop-order",
+        "execution",
+        "short-covering",
+        "liquidity",
+        "market-mechanics"
+      ],
+      "synopsis": "Nelson explains that a stop order becomes a market order once triggered (so fill price can slip below the stop), that stops are useful for reactions, out-of-town clients, and protecting short sellers from squeeze rallies, but are dangerous or unsuitable in thinly traded stocks where the execution price cannot be predicted.",
+      "signals": [
+        "buying just as a short-term reaction begins, expecting a quick 5-6 point setback with recovery",
+        "client is out-of-town and cannot be reached quickly to adjust an order",
+        "short position at risk from a scare-driven rapid short-covering rally after a considerable decline",
+        "stop order becomes an order to sell/buy immediately at best price once the stop price is touched, which may be below (or above) the stated stop",
+        "liquid, actively traded stock (e.g., Union Pacific) executes close to the stop price except in panics",
+        "thinly traded stock (e.g., Lackawanna, Chicago & Eastern Illinois, some industrials) can execute far from the stop price"
+      ],
+      "psychology": "Traders relying on stops must understand the order becomes an unconditional market order once triggered, and that a scare among short-sellers can itself create violent, profit-erasing rallies.",
+      "keywords": {
+        "chart": [
+          "stop order execution",
+          "short covering rally",
+          "thin market",
+          "reaction low",
+          "out-of-town order"
+        ],
+        "news_sentiment": [
+          "short squeeze",
+          "market liquidity",
+          "panic decline",
+          "brokerage execution risk"
+        ]
+      },
+      "content": "In a close speculative sense, a stop order is often useful. Stocks may be bought just when a reaction is setting in. In this case, it is frequently wise to take a quick loss on the theory that the reaction is likely to be 5 or 6 points, and that the stock can be recovered with a net saving of two or three points. A stop order is of use to out-of-town customers, because sometimes the market moves a good deal before a broker can communicate with his client and get an order to act. Stop orders are often valuable on the short side of the market, because a scare of shorts after considerable decline sometimes brings a very rapid rise, which runs away with all the profits that have accrued.\n\nCustomers who give stop orders should, however, understand exactly what they mean. A customer who, being long of Union Pacific at 105, should give an order to stop at 103, would in effect be saying to the broker: \"Whenever Union Pacific sells at 103, sell my stock immediately at the best price obtainable.\"\n\nIf the best price obtainable were 102 or even 101, the broker would still be within his rights in executing the order. Hence, in giving stop orders, thought should be taken as to the size of the market in the stock. In Union Pacific, for instance, a stop order ought to be executed within % or 14 per cent, of the stop order price, except in cases of panic, but a stop order in Lackawanna or Chicago & Eastern Illinois or in some industrial stock would be very dangerous, because no approximate idea could be formed as to what price would have to be accepted.\n\nStop orders should not be given in any case in stocks of very limited market. In other stocks, their value will be found to depend largely upon the methods employed by the trader himself."
+    }
+  ]
+}

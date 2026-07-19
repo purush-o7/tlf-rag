@@ -1,0 +1,39 @@
+{
+  "book": "nelson-1903-abc-of-stock-speculation",
+  "chapter": "14_chapter-xxvi",
+  "passage": 1,
+  "units": [
+    {
+      "title": "Tipsters and the Gullibility of Tip-Buyers",
+      "concept": "Market Tipster Fallacy",
+      "category": "psychology",
+      "tags": [
+        "neutral",
+        "tipster",
+        "fraud",
+        "gullibility",
+        "sentiment",
+        "equities",
+        "retail-investor"
+      ],
+      "synopsis": "The passage criticizes paid tipsters ('cheerful humbugs') who profit handsomely from selling baseless market opinions, noting that the demand for such tips reflects poorly on buyers' intelligence, while professional Wall Street holds tipsters in contempt.",
+      "signals": [
+        "Presence of paid tip-sheet writers or market letter authors profiting from opinions regardless of accuracy",
+        "Widespread buyer demand for tips despite lack of substantiated value",
+        "Professional/insider disdain for tipster commentary"
+      ],
+      "psychology": "Buyers of tips seek an easy edge or certainty in an uncertain market, revealing a susceptibility to confident-sounding but unfounded claims; professionals recognize this as exploitable credulity and view it with contempt.",
+      "keywords": {
+        "chart": [],
+        "news_sentiment": [
+          "tip sheet",
+          "stock tipster",
+          "market newsletter fraud",
+          "unfounded stock tips",
+          "retail investor gullibility"
+        ]
+      },
+      "content": "The cheerful humbug responsible for the above views\ndisposes of his typewritten opinions for in round figures\nabout $22,000 a year. That buyers are to be found for\nthe product of the tipsters does not speak well for the\nintelligence of the buyers. Wall Street regards them with\nimpatience and contempt and would suppress them if it\ncould."
+    }
+  ]
+}

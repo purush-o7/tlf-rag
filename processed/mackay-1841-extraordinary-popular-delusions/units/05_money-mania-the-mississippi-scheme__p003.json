@@ -1,0 +1,158 @@
+{
+  "book": "mackay-1841-extraordinary-popular-delusions",
+  "chapter": "05_money-mania-the-mississippi-scheme",
+  "passage": 3,
+  "units": [
+    {
+      "title": "The Place Vendôme and Hôtel de Soissons: Speculation as Public Spectacle",
+      "concept": "Herd Mania / Speculative Frenzy",
+      "category": "behavioral-bias",
+      "tags": [
+        "euphoria",
+        "mania",
+        "herd-behavior",
+        "greed",
+        "crowd-psychology",
+        "bubble",
+        "neutral",
+        "historical"
+      ],
+      "synopsis": "As Law's stock-jobbing crowd grew too large to contain, trading migrated into ever more elaborate public venues (Place Vendôme, then the gardens of the Hôtel de Soissons), turning speculation into a fairground spectacle that eclipsed ordinary social life and spawned an entire economy of rent-seekers profiting off the frenzy itself.",
+      "signals": [
+        "ordinary public spaces converted into de facto trading floors",
+        "ancillary businesses (booths, refreshments, gambling tables) springing up around a speculative craze",
+        "landlords/intermediaries earning outsized 'toll' income simply from proximity to the mania",
+        "a speculative venue becoming the fashionable place to be seen, drawing both serious traders and idle onlookers",
+        "authorities restricting or formalizing where trading may occur once informal crowds become unmanageable"
+      ],
+      "psychology": "Public, visible participation in a speculative craze becomes self-reinforcing: the spectacle itself attracts more participants (both genuine speculators and idle spectators), while those positioned to service the crowd (landlords, vendors) extract steady profit from the mania without taking on its risk.",
+      "keywords": {
+        "chart": [
+          "parabolic price rally",
+          "volume surge on bubble stocks",
+          "blow-off top",
+          "speculative volume spike"
+        ],
+        "news_sentiment": [
+          "market mania",
+          "speculative frenzy",
+          "everyone is buying",
+          "retail trading frenzy",
+          "crowded trade",
+          "asset bubble"
+        ]
+      },
+      "content": "Law, finding the inconvenience of his residence, removed to the Place\nVendôme, whither the crowd of _agioteurs_ followed him. That spacious\nsquare soon became as thronged as the Rue de Quincampoix: from morning to\nnight it presented the appearance of a fair. Booths and tents were erected\nfor the transaction of business and the sale of refreshments, and gamblers\nwith their roulette tables stationed themselves in the very middle of the\nplace, and reaped a golden, or rather a paper, harvest from the throng.\nThe boulevards and public gardens were forsaken; parties of pleasure took\ntheir walks in preference in the Place Vendôme, which became the\nfashionable lounge of the idle, as well as the general rendezvous of the\nbusy. The noise was so great all day, that the chancellor, whose court was\nsituated in the square, complained to the regent and the municipality,\nthat he could not hear the advocates. Law, when applied to, expressed his\nwillingness to aid in the removal of the nuisance, and for this purpose\nentered into a treaty with the Prince de Carignan for the Hôtel de\nSoissons, which had a garden of several acres in the rear. A bargain was\nconcluded, by which Law became the purchaser of the hotel at an enormous\nprice, the prince reserving to himself the magnificent gardens as a new\nsource of profit. They contained some fine statues and several fountains,\nand were altogether laid out with much taste. As soon as Law was installed\nin his new abode, an edict was published, forbidding all persons to buy or\nsell stock any where but in the gardens of the Hôtel de Soissons. In the\nmidst, among the trees, about five hundred small tents and pavilions were\nerected, for the convenience of the stock-jobbers. Their various colours,\nthe gay ribands and banners which floated from them, the busy crowds which\npassed continually in and out--the incessant hum of voices, the noise, the\nmusic, and the strange mixture of business and pleasure on the\ncountenances of the throng, all combined to give the place an air of\nenchantment that quite enraptured the Parisians. The Prince de Carignan\nmade enormous profits while the delusion lasted. Each tent was let at the\nrate of five hundred livres a month; and, as there were at least five\nhundred of them, his monthly revenue from this source alone must have\namounted to 250,000 livres, or upwards of 10,000l. sterling.\n\n[Illustration: HOTEL DE SOISSONS.]"
+    },
+    {
+      "title": "Villars' Failed Rebuke and the Skeptics Who Succumbed",
+      "concept": "Social Proof / Contagion of Speculation",
+      "category": "psychology",
+      "tags": [
+        "contagion",
+        "denial",
+        "social-proof",
+        "fomo",
+        "greed",
+        "neutral",
+        "historical"
+      ],
+      "synopsis": "A respected critic who publicly denounced the speculative mania was mocked into silence, and two self-professed rational skeptics who prided themselves on standing apart from the craze were each caught buying shares themselves days later — illustrating that during a mania, public criticism is punished and even the most self-aware observers are not immune to joining in.",
+      "signals": [
+        "public criticism of a popular speculative craze being met with ridicule rather than reflection",
+        "commentators or respected figures who condemn a mania in public, then are later found participating in it privately",
+        "self-professed rational or skeptical investors quietly capitulating and buying into the very trend they mocked",
+        "growing social cost to expressing contrarian views out loud while a mania is in full swing"
+      ],
+      "psychology": "Mania is socially self-protective: dissent is drowned out by ridicule from participants, and the pull of the crowd is strong enough that even intelligent people who believe themselves immune eventually rationalize joining in, then feel too embarrassed to admit it even to a like-minded friend.",
+      "keywords": {
+        "chart": [
+          "price continuing higher despite bearish commentary",
+          "contrarian call failing during a mania phase"
+        ],
+        "news_sentiment": [
+          "market skeptics capitulating",
+          "bears throwing in the towel",
+          "even smart money is buying",
+          "fomo among professionals",
+          "contrarian ridiculed"
+        ]
+      },
+      "content": "The honest old soldier, Marshal Villars, was so vexed to see the folly\nwhich had smitten his countrymen, that he never could speak with temper on\nthe subject. Passing one day through the Place Vendôme in his carriage,\nthe choleric gentleman was so annoyed at the infatuation of the people,\nthat he abruptly ordered his coachman to stop, and, putting his head out\nof the carriage window, harangued them for full half an hour on their\n\"disgusting avarice.\" This was not a very wise proceeding on his part.\nHisses and shouts of laughter resounded from every side, and jokes without\nnumber were aimed at him. There being at last strong symptoms that\nsomething more tangible was flying through the air in the direction of his\nhead, the marshal was glad to drive on. He never again repeated the\nexperiment.\n\nTwo sober, quiet, and philosophic men of letters, M. de la Motte and the\nAbbé Terrason, congratulated each other, that they, at least, were free\nfrom this strange infatuation. A few days afterwards, as the worthy abbé\nwas coming out of the Hôtel de Soissons, whither he had gone to buy shares\nin the Mississippi, whom should he see but his friend La Motte entering\nfor the same purpose. \"Ha!\" said the abbé smiling, \"is that _you_?\" \"Yes,\"\nsaid La Motte, pushing past him as fast as he was able; \"and can that be\n_you_?\" The next time the two scholars met, they talked of philosophy, of\nscience, and of religion, but neither had courage for a long time to\nbreathe one syllable about the Mississippi. At last, when it was\nmentioned, they agreed that a man ought never to swear against his doing\nany one thing, and that there was no sort of extravagance of which even a\nwise man was not capable."
+    },
+    {
+      "title": "Elites Groveling for Allocation: Access to Law as a Status Scramble",
+      "concept": "FOMO (Fear of Missing Out)",
+      "category": "behavioral-bias",
+      "tags": [
+        "fomo",
+        "greed",
+        "status-seeking",
+        "distribution",
+        "euphoria",
+        "neutral",
+        "historical"
+      ],
+      "synopsis": "As Law's stock became the object of universal desire, the highest-ranking nobility abandoned court protocol to beg for shares, enduring hours-long waits and bribing servants, while some resorted to elaborate staged stratagems (feigned carriage accidents, false fire alarms) purely to gain personal access to him and secure an allocation.",
+      "signals": [
+        "high-status or normally disciplined participants abandoning their own norms of conduct to chase an in-demand allocation",
+        "gatekeepers to a hot offering being bribed or besieged for access",
+        "elaborate, disproportionate schemes devised purely to jump the queue for shares",
+        "everyone, regardless of rank or expertise, wanting 'in' on the same instrument at the same time",
+        "a single individual or gatekeeper becoming the de facto arbiter of who gets allocated a hot issue"
+      ],
+      "psychology": "When a speculative instrument becomes universally desired, the fear of being excluded overrides ordinary social restraint and rational cost-benefit judgment — status, dignity, and time are all sacrificed for a chance at participation, and access itself becomes as prized as the asset.",
+      "keywords": {
+        "chart": [
+          "oversubscribed ipo",
+          "hot stock allocation",
+          "gap up on heavy demand"
+        ],
+        "news_sentiment": [
+          "ipo oversubscribed",
+          "everyone wants in",
+          "shares in high demand",
+          "hot offering",
+          "scramble for allocation",
+          "fear of missing out"
+        ]
+      },
+      "content": "During this time, Law, the new Plutus, had become all at once the most\nimportant personage of the state. The ante-chambers of the regent were\nforsaken by the courtiers, Peers, judges, and bishops thronged to the\nHôtel de Soissons; officers of the army and navy, ladies of title and\nfashion, and every one to whom hereditary rank or public employ gave a\nclaim to precedence, were to be found waiting in his ante-chambers to beg\nfor a portion of his India stock. Law was so pestered that he was unable\nto see one-tenth part of the applicants, and every manoeuvre that\ningenuity could suggest was employed to gain access to him. Peers, whose\ndignity would have been outraged if the regent had made them wait half an\nhour for an interview, were content to wait six hours for the chance of\nseeing Monsieur Law. Enormous fees were paid to his servants, if they\nwould merely announce their names. Ladies of rank employed the\nblandishments of their smiles for the same object; but many of them came\nday after day for a fortnight before they could obtain an audience. When\nLaw accepted an invitation, he was sometimes so surrounded by ladies, all\nasking to have their names put down in his lists as shareholders in the\nnew stock, that, in spite of his well-known and habitual gallantry, he was\nobliged to tear himself away _par force_. The most ludicrous stratagems\nwere employed to have an opportunity of speaking to him. One lady, who had\nstriven in vain during several days, gave up in despair all attempts to\nsee him at his own house, but ordered her coachman to keep a strict watch\nwhenever she was out in her carriage, and if he saw Mr. Law coming, to\ndrive against a post and upset her. The coachman promised obedience, and\nfor three days the lady was driven incessantly through the town, praying\ninwardly for the opportunity to be overturned. At last she espied Mr. Law,\nand, pulling the string, called out to the coachman, \"Upset us now! for\nGod's sake, upset us now!\" The coachman drove against a post, the lady\nscreamed, the coach was overturned, and Law, who had seen the _accident_,\nhastened to the spot to render assistance. The cunning dame was led into\nthe Hôtel de Soissons, where she soon thought it advisable to recover from\nher fright, and, after apologising to Mr. Law, confessed her stratagem.\nLaw smiled, and entered the lady in his books as the purchaser of a\nquantity of India stock. Another story is told of a Madame de Boucha, who,\nknowing that Mr. Law was at dinner at a certain house, proceeded thither\nin her carriage, and gave the alarm of fire. The company started from\ntable, and Law among the rest; but, seeing one lady making all haste into\nthe house towards him, while every body else was scampering away, he\nsuspected the trick, and ran off in another direction.\n\n[Illustration]\n\nMany other anecdotes are related, which even though they may be a little\nexaggerated, are nevertheless worth preserving, as shewing the spirit of\nthat singular period.[7] The regent was one day mentioning, in the\npresence of D'Argenson, the Abbé Dubois, and some other persons, that he\nwas desirous of deputing some lady, of the rank at least of a duchess, to\nattend upon his daughter at Modena; \"but,\" added he, \"I do not exactly\nknow where to find one.\" \"No!\" replied one, in affected surprise; \"I can\ntell you where to find every duchess in France: you have only to go to Mr.\nLaw's; you will see them every one in his ante-chamber.\"\n\n[7] The curious reader may find an anecdote of the eagerness of\nthe French ladies to retain Law in their company, which will\nmake him blush or smile according as he happens to be very\nmodest or the reverse. It is related in the _Letters of Madame\nCharlotte Elizabeth de Bavière, Duchess of Orleans_, vol. ii.\np. 274."
+    },
+    {
+      "title": "M. de Chirac: The Market Invading Everyday Thought",
+      "concept": null,
+      "category": "psychology",
+      "tags": [
+        "obsession",
+        "anxiety",
+        "fear",
+        "drawdown",
+        "neutral",
+        "historical",
+        "individual-stock"
+      ],
+      "synopsis": "A physician who had bought stock at a bad price and watched it keep falling became so mentally consumed by his losing position that, while taking a patient's pulse, he unconsciously blurted out his anxiety about the falling stock, terrifying the patient into thinking she was dying.",
+      "signals": [
+        "an investor's private financial anxiety leaking involuntarily into unrelated conversation or professional conduct",
+        "a losing position dominating a person's attention to the point of distraction from other responsibilities",
+        "language/phrases about a falling market becoming reflexive even outside a trading context"
+      ],
+      "psychology": "A significant, ongoing loss can occupy the mind so completely that it intrudes on unrelated thought and behavior, showing how anxiety over an open losing position can override professional focus and rational compartmentalization.",
+      "keywords": {
+        "chart": [
+          "falling stock price",
+          "position underwater",
+          "declining price trend"
+        ],
+        "news_sentiment": [
+          "investors anxious about falling stocks",
+          "losses weighing on investors",
+          "stock market stress",
+          "panic over declining shares"
+        ]
+      },
+      "content": "M. de Chirac, a celebrated physician, had bought stock at an unlucky\nperiod, and was very anxious to sell out. Stock, however, continued to\nfall for two or three days, much to his alarm. His mind was filled with\nthe subject, when he was suddenly called upon to attend a lady who\nimagined herself unwell. He arrived, was shewn up stairs, and felt the\nlady's pulse. \"It falls! it falls! good God! it falls continually!\" said\nhe musingly, while the lady looked up in his face all anxiety for his\nopinion. \"Oh, M. de Chirac,\" said she, starting to her feet and ringing\nthe bell for assistance; \"I am dying! I am dying! it falls! it falls! it\nfalls!\" \"What falls?\" inquired the doctor in amazement. \"My pulse! my\npulse!\" said the lady; \"I must be dying.\" \"Calm your apprehensions, my\ndear madam,\" said M. de Chirac; \"I was speaking of the stocks. The truth\nis, I have been a great loser, and my mind is so disturbed, I hardly know\nwhat I have been saying.\""
+    }
+  ]
+}

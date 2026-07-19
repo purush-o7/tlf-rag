@@ -1,0 +1,190 @@
+{
+  "book": "nelson-1903-abc-of-stock-speculation",
+  "chapter": "15_chapter-xxvil",
+  "passage": 0,
+  "units": [
+    {
+      "title": "Laws Absolute: Risk Discipline Rules",
+      "concept": "Risk of Ruin Management",
+      "category": "risk",
+      "tags": [
+        "risk-management",
+        "overtrading",
+        "position-sizing",
+        "neutral",
+        "capital-preservation",
+        "discipline"
+      ],
+      "synopsis": "A set of non-negotiable rules for speculators: never overtrade beyond capital, never instantly reverse a position ('doubling up'), act promptly at the first sign of danger, and reduce position size whenever doubtful.",
+      "signals": [
+        "Position size disproportionate to capital",
+        "Impulse to instantly flip from long to short (or vice versa) on the same information",
+        "Hesitation or inability to sleep due to an open position",
+        "Being among the last to react to visible danger signs in the market"
+      ],
+      "psychology": "Oversized positions cause fear-driven, unnerved decision-making that destroys judgment; reversing a position wholesale invites a second wrong decision and full demoralization if the reversal itself proves incorrect.",
+      "keywords": {
+        "chart": [
+          "position sizing",
+          "stop loss",
+          "reversal whipsaw",
+          "drawdown"
+        ],
+        "news_sentiment": [
+          "overtrading risk",
+          "leverage warning",
+          "margin call",
+          "risk management rules"
+        ]
+      },
+      "content": "'Laws absolute. Never overtrade. To take an interest-\nlarger than the capital justifies is to invite disaster. With\nsuch an interest, a fleutuation in the market unnerves the\noperator, and his judgment becomes worthless.\n\n1. Never 'double up\"; that is, never completely and\nat once reverse a position. Being \"long,\" for instance, do\nnot \"sell out\" and go as much \"short.\" This may occa-\nsionally succeed, but is very hazardous, for should the\nmarket begin again to advance, the mind reverts to itg\noriginal opinion and the speculator \"covers up\" and \"goes\nlong\" again. Should this last change be wrong, complete\ndemoralization ensues. The change in the original posi-\ntion should have been made moderately, cautiously, thus\nkeeping the judgment clear and preserving the balance of\nmind.\n\n2. \"Run quick\" or not at all ; that is to say, act prompt-\nly at the first aproach of danger, but failing to do this\nuntil others see the danger hold on or close out part of the\n\"interest.\"\n\n3. Another rule is, when doubtful reduce the amount\nof the interest ; for either the mind is not satisfied with the\nposition taken, or the interest is too large for safety. One\nman told another that he could not sleep on account of his\nposition in the market; his friend judiciously and lacon-\nically replied: \"Sell down to a sleeping point.\""
+    },
+    {
+      "title": "Pyramiding: Averaging Up vs. Averaging Down",
+      "concept": "Pyramiding",
+      "category": "risk",
+      "tags": [
+        "pyramiding",
+        "averaging-down",
+        "averaging-up",
+        "bullish",
+        "trend-following",
+        "position-building"
+      ],
+      "synopsis": "Averaging up (adding cautiously to a winning position as the market advances) is favored over averaging down (adding to a losing position on declines), since the latter usually works but occasionally leads to ruinous losses in a permanently declining market, while pyramiding keeps initial risk small with large potential profit.",
+      "signals": [
+        "Adding to a position only as price moves favorably, in small increments",
+        "Market reacting back toward the average cost after a pyramided entry",
+        "A permanently trending (advancing or declining) market versus one that mean-reverts",
+        "Best applied when an important advance or decline is anticipated"
+      ],
+      "psychology": "Averaging down feels safe because it usually works (reaction saves the trade), which breeds overconfidence until a permanent trend reversal produces a catastrophic, demoralizing loss; averaging up requires discipline to hold through reactions to the average price without losing courage.",
+      "keywords": {
+        "chart": [
+          "pyramiding entries",
+          "scaling in",
+          "trend continuation",
+          "average price pullback"
+        ],
+        "news_sentiment": [
+          "averaging down risk",
+          "scaling into a trend",
+          "pyramid trading strategy"
+        ]
+      },
+      "content": "Eules conditional. These rules are subject to modifi-\ncation, according to the circumstances, individuality and\ntemperament of the speculator.\n\n1. It is better to \"average up\"*than to \"average down.''\nThis opinion is contrary to the one commonly held and\nacted upon; it being the practice to buy and on a decline\nbuy more. This reduces the average. Probably four\ntimes out of five this method will result in striking a re-\naction in the market that will prevent loss, but the fifth\ntime, meeting with a permanently declining market, the\noperator loses his head and closes out, making a heavy\nloss — a loss so great as to bring complete demoralization,\noften ruin.\n\nBut \"buying up\" is the reverse of the method just ex-\nplained ; that is to say, buying at first moderately and as\nthe market advances adding slowly and cautiously to the\n\"line.\" This is a way of speculating that requires great\ncare and watchfulness, for the market will often (prob-\nably four times out of five) react to the point of \"average.\"\nHere lies the danger. Failure to close out at the point of\naverage destroys the safety of the whole operation. Occa-\nsionally (probably four times out of five) a permanently\n*Pyramiding.\nadvancing market is met with and a big profit secured.\nIn snch an operation the original risk is small, the danger\nat no time great, and when successful the profit is large.\nThis method should only be employed when an important\nadvance or decline is expected, and with a moderate capi-\ntal can be undertaken with comparative safety."
+    },
+    {
+      "title": "Buying Down: The Investor's Temperament",
+      "concept": null,
+      "category": "psychology",
+      "tags": [
+        "accumulation",
+        "bearish-entry",
+        "depression",
+        "investing-vs-speculating",
+        "patience",
+        "contrarian"
+      ],
+      "synopsis": "'Buying down' (adding to a position as it falls) is described as ruinous for most speculators but can work for a distinct class of patient investors who buy small amounts during depressed markets, intending to hold through fluctuations for a general business revival.",
+      "signals": [
+        "Adding to positions during a market decline",
+        "Small position sizes relative to capital ('long purse')",
+        "Entry timed to periods of general business depression",
+        "Long holding horizon unaffected by short-term fluctuations"
+      ],
+      "psychology": "Strong nerve and ample capital paradoxically increase the danger of staying in a losing position too long; the successful 'buy down' practitioners succeed not through nerve but through good judgment, patience, and an investing (not speculating) mindset.",
+      "keywords": {
+        "chart": [
+          "buying the dip",
+          "accumulation zone",
+          "market depression low",
+          "value buying"
+        ],
+        "news_sentiment": [
+          "business revival",
+          "economic depression bottom",
+          "long-term investor accumulation"
+        ]
+      },
+      "content": "2. To \"buy down\" requires a long purse and a strong\nnerve, and ruin often overtakes those who have both nerve\nand money. The stronger the nerve the more probability\nof staying too long. There is, however, a class of success-\nful operators who \"buy down\" and hold on. They deal in\nrelatively small amounts. Entering the market pru-\ndently with the determination of holding on for a long\nperiod, they are not disturbed by its fluctuations. They\nare men of good judgment, who buy in times of depression\nto hold for a general revival of business — an investing\nrather than a speculating class."
+    },
+    {
+      "title": "Cut Losses, Let Profits Run; Reading Public Opinion",
+      "concept": "Cut Losses Short, Let Profits Run",
+      "category": "psychology",
+      "tags": [
+        "loss-aversion",
+        "cut-losses",
+        "public-opinion",
+        "contrarian",
+        "sentiment",
+        "discipline"
+      ],
+      "synopsis": "The trader should size positions within capital limits, always cut losses and let profits run in proportion, and treat public opinion carefully — being cautious when trading with the crowd's strong current and bold when trading against it, up to the point of loss of confidence.",
+      "signals": [
+        "Refusal to accept a loss combined with eagerness to take small profits",
+        "A strong, widely-followed speculative current ('too much company')",
+        "Market sentiment reaching wavering or loss-of-confidence extremes",
+        "Trading with vs. against the prevailing crowd position"
+      ],
+      "psychology": "Inability to accept losses while being too eager to lock in small profits is a fatal, ruinous bias (loss aversion / disposition effect); going with an overwhelming crowd is dangerous because sentiment can reverse suddenly and 'rend' the late-joining trader, while going against it requires caution until the crowd's confidence itself breaks.",
+      "keywords": {
+        "chart": [
+          "stop-loss discipline",
+          "trailing profits",
+          "crowded trade",
+          "sentiment extreme"
+        ],
+        "news_sentiment": [
+          "public opinion overwhelming",
+          "crowd sentiment reversal",
+          "market pulse",
+          "consensus trade risk"
+        ]
+      },
+      "content": "3. In all ordinary circumstances my advice would be\nto buy at once an amount that is within the proper limits\nof capital, etc., \"selling out\" at a loss or profit, according\nto judgment. The rule is to stop losses and let profits run.\nIf small profits are taken, then small losses should be\ntaken. Not to have the courage to accept a loss and to be\ntoo eager to take a profit, is fatal. It is the ruin of many.\n\n4. Public opinion is not to be ignored. A strong spec-\nulative current is for the time being overwhelming, and\nshould be closely watched. The rule is, to act cautiously\nwith public opinion, against it, boldly. To so go with the\nmarket even when the basis is a good one, is dangerous.\nIt may at any time turn and rend you. Every speculator\nknows the danger of too much \"company.\" It is equally\nnecessary to exercise caution in going against the market.\nThis caution should be continued to the point of wavering\n— of loss of confidence — when the market should be boldly\nencountered to the full extent of strength, nerve and capi-\ntal. The market has a pulse, on which the hand of the\noperator should be placed as that of the physician on the\nwrist of the patient. This pulse-beat must be the guide\nwhen and how to act."
+    },
+    {
+      "title": "Market Cycle Extremes, Chance, and Mental Clarity",
+      "concept": null,
+      "category": "trend-framework",
+      "tags": [
+        "quiet-market",
+        "panic",
+        "capitulation",
+        "distribution",
+        "uncertainty",
+        "conviction",
+        "bearish",
+        "bullish"
+      ],
+      "synopsis": "Quiet, weak markets tend to develop into declines worth selling, and once a decline runs through semi-panic to panic it should be bought freely; conversely a quiet, firm market that turns active and excited should be sold with confidence. Chance must be allowed for alongside general (not overly statistical) information, and all action must flow from a clear, undivided mind reserved for decisive moments.",
+      "signals": [
+        "Quiet and weak market conditions (early-stage distribution/decline setup)",
+        "Progression from quiet/weak to active/declining to semi-panic or panic (buy signal)",
+        "Progression from quiet/firm to active/strong to excitement (sell signal)",
+        "Over-reliance on statistics without a comprehensive view",
+        "Half-formed conviction — a cue to stay out ('when in doubt, do nothing')"
+      ],
+      "psychology": "Markets swing between quiet apathy and excited extremes (fear culminating in panic, greed culminating in excitement), and the disciplined operator reads this pulse rather than statistics alone, acting only from full conviction and keeping mental reserves for the decisive moment rather than being swept up in the crowd's emotional stages.",
+      "keywords": {
+        "chart": [
+          "capitulation panic low",
+          "distribution top",
+          "quiet consolidation",
+          "volatility expansion",
+          "excitement blow-off"
+        ],
+        "news_sentiment": [
+          "market panic",
+          "investor excitement",
+          "low volume consolidation",
+          "capitulation selling",
+          "euphoria top"
+        ]
+      },
+      "content": "5. Quiet, weak marTcets are good marhets to sell. They\nordinarily develop into declining markets. But when a\nmarket has gone through the stages of quiet and weak to\nactive and declining, then on to semi-panic or panic, it\nshould he hought freely. When, vice versa, a quiet and\nfirm market develops into activity and strength, then into\nexcitement, it should be sold with great confidence.\n\n6. In forming an opinion of the market the element\nof chance ought not to be omitted. There is a doctrine\nof chances — Napoleon, in his campaign, allowed a margin\nfor chances — for the accidents that come in to destroy or\nmodify the best calculation. Calculation must measure\nthe incalculable. In the \"reproof of chance lies the true\nproof of men.\" It is better to act on general than special\ninformation (it is not so misleading), viz.: the state of\nthe country, the condition of the crops, manufactures,\netc. Statistics are valuable, hut they must be kept subord-\ninate to a comprehensive view of the whole situation.\nThose who confine themselves too closely to statistics are\npoor guides. \"There is nothing,\" said Canning, \"so falla-\ncious as facts except figures.\" ''When in doubt do noth-\ning.\" Don't enter the market on half conviction; wait till\nthe convictions are full matured.\n\n7. I have written to little purpose unless I have left\nthe impression that the fundamental principle that lies\nat the base of all speculation is this: Act so as to keep the\nmind clear, its judgment trustworthy. A reserve force\nshould therefore be maintained and kept for supreme mo-\nments, when the full strength of the whole man should be\nput on the stroke delivered."
+    }
+  ]
+}

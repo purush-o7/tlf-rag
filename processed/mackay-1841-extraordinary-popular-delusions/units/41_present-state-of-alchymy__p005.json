@@ -1,0 +1,174 @@
+{
+  "book": "mackay-1841-extraordinary-popular-delusions",
+  "chapter": "41_present-state-of-alchymy",
+  "passage": 5,
+  "units": [
+    {
+      "title": "Authority Bias: Elites Consulting Astrologers in Times of Crisis",
+      "concept": "Authority Bias / Herd Trust in Confident Experts",
+      "category": "behavioral-bias",
+      "tags": [
+        "neutral",
+        "authority-bias",
+        "herd-behavior",
+        "uncertainty",
+        "crowd-psychology",
+        "expert-worship"
+      ],
+      "synopsis": "During the upheaval of the English Civil War, even generals and Parliament openly consulted the astrologer William Lilly, showing how uncertainty pushes even sophisticated decision-makers to seek out confident authority figures rather than rely on their own judgment.",
+      "signals": [
+        "high-status figures (military leaders, legislators) publicly endorsing a forecaster",
+        "demand for confident predictions spikes during war, political upheaval, or crisis",
+        "a forecaster's claims spread through the ranks (soldiers repeating predictions to boost morale) rather than being independently verified"
+      ],
+      "psychology": "In periods of high uncertainty, people—including powerful and educated ones—gravitate toward anyone who projects confidence about the future, substituting that person's certainty for their own analysis.",
+      "keywords": {
+        "chart": [
+          "guru price call",
+          "analyst conviction rating",
+          "influencer target price"
+        ],
+        "news_sentiment": [
+          "expert forecast credibility",
+          "high-profile endorsement",
+          "market guru prediction",
+          "confidence in uncertain times"
+        ]
+      },
+      "content": "In Lilly's _Memoirs of his Life and Times_, there are many notices of the\ninferior quacks who then abounded, and upon whom he pretended to look down\nwith supreme contempt; not because they were astrologers, but because they\ndebased that noble art by taking fees for the recovery of stolen property.\nFrom Butler's _Hudibras_, and its curious notes, we may learn what immense\nnumbers of these fellows lived upon the credulity of mankind in that age\nof witchcraft and diablerie. Even in our day, how great is the reputation\nenjoyed by the almanac-makers, who assume the name of Francis Moore! But\nin the time of Charles I. and the Commonwealth the most learned, the most\nnoble, and the most conspicuous characters did not hesitate to consult\nastrologers in the most open manner. Lilly, whom Butler has immortalised\nunder the name of Sydrophel, relates, that he proposed to write a work\ncalled _An Introduction to Astrology_, in which he would satisfy the whole\nkingdom of the lawfulness of that art. Many of the soldiers were for it,\nhe says, and many of the Independent party, and abundance of worthy men in\nthe House of Commons, his assured friends, and able to take his part\nagainst the Presbyterians, who would have silenced his predictions if they\ncould. He afterwards carried his plan into execution, and when his book\nwas published, went with another astrologer named Booker to the\nheadquarters of the parliamentary army at Windsor, where they were\nwelcomed and feasted in the garden where General Fairfax lodged. They were\nafterwards introduced to the general, who received them very kindly, and\nmade allusion to some of their predictions. He hoped their art was lawful\nand agreeable to God's word; but he did not understand it himself. He did\nnot doubt, however, that the two astrologers feared God, and therefore he\nhad a good opinion of them. Lilly assured him that the art of astrology\nwas quite consonant to the Scriptures; and confidently predicted from his\nknowledge of the stars, that the parliamentary army would overthrow all\nits enemies. In Oliver's Protectorate, this quack informs us that he wrote\nfreely enough. He became an Independent, and all the soldiery were his\nfriends. When he went to Scotland, he saw a soldier standing in front of\nthe army with a book of prophecies in his hand, exclaiming to the several\ncompanies as they passed by him, \"Lo! hear what Lilly saith: you are in\nthis month promised victory! Fight it out, brave boys! and then read that\nmonth's prediction!\""
+    },
+    {
+      "title": "Confirmation Bias: Retrofitting a Vague Prophecy to a Known Event",
+      "concept": "Confirmation Bias / Hindsight Bias",
+      "category": "behavioral-bias",
+      "tags": [
+        "neutral",
+        "confirmation-bias",
+        "hindsight-bias",
+        "vague-signals",
+        "retrofitting",
+        "deception"
+      ],
+      "synopsis": "After the Great Fire of London, Lilly was hauled before Parliament over an old symbolic engraving; he admitted he had not actually foreseen the fire, yet his cryptic 'dreadful dead man' verse was later reverse-engineered to fit the unrelated rise of General Monk and Charles II.",
+      "signals": [
+        "a claim is only 'confirmed' after the outcome is already known",
+        "symbolic or ambiguous language is stretched, letter by letter, to match a specific known outcome",
+        "direct forward-looking questions ('did you foresee X?') are answered evasively, yet the forecaster still keeps credit for foresight"
+      ],
+      "psychology": "Once an outcome is known, people work backward to find 'evidence' it was predicted, mistaking after-the-fact pattern-matching for genuine predictive skill; the forecaster's own vagueness makes this retrofitting easy.",
+      "keywords": {
+        "chart": [
+          "retroactive support level",
+          "cherry-picked pattern match",
+          "after-the-fact target hit"
+        ],
+        "news_sentiment": [
+          "prediction track record claims",
+          "forecaster credited after event",
+          "hindsight bias in market calls"
+        ]
+      },
+      "content": "After the great fire of London, which Lilly said he had foretold, he was\nsent for by the committee of the House of Commons appointed to inquire\ninto the causes of the calamity. In his _Monarchy or no Monarchy_,\npublished in 1651, he had inserted an hieroglyphical plate representing on\none side persons in winding-sheets digging graves; and on the other a\nlarge city in flames. After the great fire, some sapient member of the\nlegislature bethought him of Lilly's book, and having mentioned it in the\nhouse, it was agreed that the astrologer should be summoned. Lilly\nattended accordingly, when Sir Robert Brook told him the reason of his\nsummons, and called upon him to declare what he knew. This was a rare\nopportunity for the vainglorious Lilly to vaunt his abilities; and he\nbegan a long speech in praise of himself and his pretended science. He\nsaid that, after the execution of Charles I., he was extremely desirous to\nknow what might from that time forth happen to the parliament and to the\nnation in general. He therefore consulted the stars, and satisfied\nhimself. The result of his judgment he put into emblems and hieroglyphics,\nwithout any commentary, so that the true meaning might be concealed from\nthe vulgar, and made manifest only to the wise; imitating in this the\nexample of many wise philosophers who had done the like.\n\n\"Did you foresee the year of the fire?\" said a member. \"No,\" quoth Lilly,\n\"nor was I desirous. Of that I made no scrutiny.\" After some further\nparley, the house found they could make nothing of the astrologer, and\ndismissed him with great civility.\n\nOne specimen of the explanation of a prophecy given by Lilly, and related\nby him with much complacency, will be sufficient to shew the sort of trash\nby which he imposed upon the million. \"In the year 1588,\" says he, \"there\nwas a prophecy printed in Greek characters, exactly deciphering the long\ntroubles of the English nation from 1641 to 1660.\" And it ended thus: \"And\nafter him shall come a dreadful dead man, and with him a royal G, of the\nbest blood in the world; and he shall have the crown, and shall set\nEngland on the right way, and put out all heresies.\" The following is the\nexplanation of this oracular absurdity:\n\n\"_Monkery being extinguished above eighty or ninety years, and the Lord\nGeneral's name being Monk, is the dead man. The royal G or C [it is gamma\nin the Greek, intending C in the Latin, being the third letter in the\nalphabet] is Charles II., who for his extraction may be said to be of the\nbest blood of the world._\""
+    },
+    {
+      "title": "Social Proof Cascade: Royal Patronage Manufacturing Credibility",
+      "concept": "Social Proof / Authority Cascade",
+      "category": "behavioral-bias",
+      "tags": [
+        "neutral",
+        "social-proof",
+        "elite-endorsement",
+        "authority-cascade",
+        "patronage",
+        "crowd-psychology"
+      ],
+      "synopsis": "Astrologers such as Nostradamus built enormous public reputations largely because kings and queens (Louis XI, Catherine de Medicis, Henry II, Charles IX) openly patronized them, letting elite endorsement cascade down into broad public credibility regardless of any actual track record.",
+      "signals": [
+        "a practitioner's reputation rests mainly on high-status clientele rather than demonstrated results",
+        "rulers or prominent figures publicly consult a forecaster before major decisions",
+        "visitors travel from distant places specifically because of who else already believes"
+      ],
+      "psychology": "People infer validity from association with power and status ('if the king believes it, it must be true'), letting elite endorsement substitute for independent verification of the underlying claim.",
+      "keywords": {
+        "chart": [
+          "institutional buying signal",
+          "smart money following",
+          "whale wallet tracking"
+        ],
+        "news_sentiment": [
+          "celebrity investor endorsement",
+          "hedge fund position disclosed",
+          "insider following",
+          "elite patronage of forecaster"
+        ]
+      },
+      "content": "In France and Germany astrologers met even more encouragement than they\nreceived in England. In very early ages Charlemagne and his successors\nfulminated their wrath against them in common with sorcerers. Louis XI.,\nthat most superstitious of men, entertained great numbers of them at his\ncourt; and Catherine de Medicis, that most superstitious of women, hardly\never undertook any affair of importance without consulting them. She\nchiefly favoured her own countrymen; and during the time she governed\nFrance, the land was overrun by Italian conjurors, necromancers, and\nfortune-tellers of every kind. But the chief astrologer of that day,\nbeyond all doubt, was the celebrated Nostradamus, physician to her\nhusband, King Henry II. He was born in 1503 at the town of St. Remi, in\nProvence, where his father was a notary. He did not acquire much fame till\nhe was past his fiftieth year, when his famous _Centuries_, a collection\nof verses, written in obscure and almost unintelligible language, began to\nexcite attention. They were so much spoken of in 1556, that Henry II.\nresolved to attach so skilful a man to his service, and appointed him his\nphysician. In a biographical notice of him, prefixed to the edition of his\n_Vraies Centuries_, published at Amsterdam in 1668, we are informed that\nhe often discoursed with his royal master on the secrets of futurity, and\nreceived many great presents as his reward, besides his usual allowance\nfor medical attendance. After the death of Henry he retired to his native\nplace, where Charles IX. paid him a visit in 1564; and was so impressed\nwith veneration for his wondrous knowledge of the things that were to be,\nnot in France only, but in the whole world for hundreds of years to come,\nthat he made him a counsellor of state and his own physician, besides\ntreating him in other matters with a royal liberality. \"In fine,\"\ncontinues his biographer, \"I should be too prolix were I to tell all the\nhonours conferred upon him, and all the great nobles and learned men that\narrived at his house from the very ends of the earth, to see and converse\nwith him as if he had been an oracle. Many strangers, in fact, came to\nFrance for no other purpose than to consult him.\""
+    },
+    {
+      "title": "Elastic Predictions: Nostradamus and the Illusion of Prophetic Accuracy",
+      "concept": "Elastic / Vague Forecasting Bias",
+      "category": "behavioral-bias",
+      "tags": [
+        "neutral",
+        "vague-predictions",
+        "elastic-language",
+        "confirmation-bias",
+        "pattern-matching",
+        "long-timeframe"
+      ],
+      "synopsis": "Nostradamus's obscure quatrains were so unspecific in time and place that believers could always find some later event to match them, illustrating how deliberately ambiguous forecasts sustain a reputation for accuracy across centuries.",
+      "signals": [
+        "forecasts broad enough in time and place to fit many possible future events",
+        "believers actively search for a matching event rather than the forecast specifying one in advance",
+        "a single vague forecast is reused to 'explain' multiple unrelated later events"
+      ],
+      "psychology": "Ambiguity is mistaken for depth; when a prediction is vague enough, the mind supplies the specific match after the fact and experiences false confidence that genuine foresight occurred.",
+      "keywords": {
+        "chart": [
+          "vague price target range",
+          "broad forecast band",
+          "wide-range prophecy"
+        ],
+        "news_sentiment": [
+          "ambiguous analyst forecast",
+          "prophecy fits any outcome",
+          "market pundit vague call",
+          "reinterpreted prediction"
+        ]
+      },
+      "content": "[Illustration: NOSTRADAMUS.--FROM THE FRONTISPIECE TO A COLLECTION OF HIS\nPROPHECIES, PUBLISHED AT AMSTERDAM, A.D. 1666.]\n\nThe prophecies of Nostradamus consist of upwards of a thousand stanzas,\neach of four lines, and are to the full as obscure as the oracles of old.\nThey take so great a latitude, both as to time and space, that they are\nalmost sure to be fulfilled somewhere or other in the course of a few\ncenturies. A little ingenuity, like that evinced by Lilly in his\nexplanation about General Monk and the dreadful dead man, might easily\nmake events to fit some of them.[58]\n\n[58] Let us try. In his second century, prediction 66, he says:\n\n\"From great dangers the captive is escaped.\nA little time, great fortune changed.\nIn the palace the people are caught.\nBy good augury the city is besieged.\"\n\n\"What is this,\" a believer might exclaim, \"but the escape of\nNapoleon from Elba--his changed fortune, and the occupation\nof Paris by the allied armies?\"\n\nLet us try again. In his third century, prediction 98, he\nsays:\n\n\"Two royal brothers will make fierce war on each other;\nSo mortal shall be the strife between them,\nThat each one shall occupy a fort against the other;\nFor their reign and life shall be the quarrel.\"\n\nSome Lillius Redivivus would find no difficulty in this\nprediction. To use a vulgar phrase, it is as clear as a\npikestaff. Had not the astrologer in view Don Miguel and Don\nPedro when he penned this stanza, so much less obscure and\noracular than the rest?\n\nHe is to this day extremely popular in France and the Walloon country of\nBelgium, where old farmer-wives consult him with great confidence and\nassiduity."
+    },
+    {
+      "title": "Self-Fulfilling Prophecy: The Astrologer and Prince Alexander's Murder",
+      "concept": "Self-Fulfilling Prophecy",
+      "category": "behavioral-bias",
+      "tags": [
+        "neutral",
+        "self-fulfilling-prophecy",
+        "specific-prediction",
+        "suspicion",
+        "historical"
+      ],
+      "synopsis": "An astrologer's prediction of Prince Alexander di Medicis's death was so precise about the killer's identity that the astrologer was suspected of engineering the very outcome he had forecast, showing how a sufficiently detailed prediction can shape the actions of those who hear it.",
+      "signals": [
+        "a prediction is unusually specific about a future actor or event, beyond what plausible foresight would allow",
+        "the forecast's fulfillment coincides suspiciously well with details only an insider could know",
+        "the prediction may have been used deliberately to warn or influence, rather than purely to foresee"
+      ],
+      "psychology": "When a prophecy is specific enough, believers and involved parties may unconsciously (or deliberately) act to bring it about, blurring the line between genuine prediction and manufactured outcome.",
+      "keywords": {
+        "chart": [
+          "widely watched support resistance level",
+          "self-fulfilling breakout level",
+          "crowd-anchored price target"
+        ],
+        "news_sentiment": [
+          "popular technical level cited widely",
+          "market moves on well-known forecast",
+          "prediction shapes outcome"
+        ]
+      },
+      "content": "Catherine di Medicis was not the only member of her illustrious house who\nentertained astrologers. At the beginning of the fifteenth century there\nwas a man, named Basil, residing in Florence, who was noted over all Italy\nfor his skill in piercing the darkness of futurity. It is said that he\nforetold to Cosmo di Medicis, then a private citizen, that he would attain\nhigh dignity, inasmuch as the ascendant of his nativity was adorned with\nthe same propitious aspects as those of Augustus Cæsar and the Emperor\nCharles V.[59] Another astrologer foretold the death of Prince Alexander\ndi Medicis; and so very minute and particular was he in all the\ncircumstances, that he was suspected of being chiefly instrumental in\nfulfilling his own prophecy--a very common resource with these fellows to\nkeep up their credit. He foretold confidently that the prince should die\nby the hand of his own familiar friend, a person of a slender habit of\nbody, a small face, a swarthy complexion, and of most remarkable\ntaciturnity. So it afterwards happened, Alexander having been murdered in\nhis chamber by his cousin Lorenzo, who corresponded exactly with the above\ndescription.[60] The author of _Hermippus Redivivus_, in relating this\nstory, inclines to the belief that the astrologer was guiltless of any\nparticipation in the crime, but was employed by some friend of Prince\nAlexander to warn him of his danger."
+    }
+  ]
+}

@@ -1,0 +1,153 @@
+{
+  "book": "mackay-1841-extraordinary-popular-delusions",
+  "chapter": "37_jean-delisle",
+  "passage": 1,
+  "units": [
+    {
+      "title": "The Convinced Believer's Elaborate Defense of a Fraud",
+      "concept": "Confirmation Bias / Motivated Reasoning",
+      "category": "behavioral-bias",
+      "tags": [
+        "confirmation-bias",
+        "motivated-reasoning",
+        "credulity",
+        "fraud",
+        "testimony",
+        "greed",
+        "advocacy",
+        "neutral"
+      ],
+      "synopsis": "A once-skeptical bishop, after witnessing staged demonstrations of alchemical transmutation, becomes the alchemist's most zealous defender, methodically explaining away every red flag—criminal suspicion, ignored royal safe-conducts, repeated missed deadlines—rather than questioning the underlying premise.",
+      "signals": [
+        "third-party 'expert' validation (jewellers, goldsmiths) cited to legitimize an extraordinary claim",
+        "each individual red flag is rebutted in isolation, never weighed together as a pattern",
+        "advocate has personal reputation/credibility staked on the claim being true",
+        "appeals for leniency or 'indulgence' toward the claimant's faults because the payoff is too valuable to abandon",
+        "escalating personal investigation (summoning the person, posting guards to watch his hands) still fails to produce genuine skepticism once belief has taken hold"
+      ],
+      "psychology": "Once initial skepticism is overcome by seemingly compelling evidence, the believer's own reasoning shifts from independent judge to advocate, rationalizing every anomaly to protect the conclusion already reached—the same mechanism that keeps investors holding a story stock through mounting red flags.",
+      "keywords": {
+        "chart": [
+          "parabolic rally",
+          "story stock",
+          "pump and dump",
+          "repeated failure to deliver on guidance"
+        ],
+        "news_sentiment": [
+          "insider testimonials defending a company",
+          "analyst upgrades despite red flags",
+          "management explaining away delayed results",
+          "promoter credibility claims"
+        ]
+      },
+      "content": "\"There are two things about the Sieur Delisle which, in my opinion, should\nbe examined without prejudice: the one relates to his secret; the other,\nto his person; that is to say, whether his transmutations are real, and\nwhether his conduct has been regular. As regards the secret of the\nphilosopher's stone, I deemed it impossible, for a long time; and for more\nthan three years I was more mistrustful of the pretensions of this Sieur\nDelisle than of any other person. During this period I afforded him no\ncountenance; I even aided a person, who was highly recommended to me by an\ninfluential family of this province, to prosecute Delisle for some offence\nor other which it was alleged he had committed. But this person, in his\nanger against him, having told me that he had himself been several times\nthe bearer of gold and silver to the goldsmiths of Nice, Aix, and Avignon,\nwhich had been transmuted by Delisle from lead and iron, I began to waver\na little in my opinions respecting him. I afterwards met Delisle at the\nhouse of one of my friends. To please me, the family asked Delisle to\noperate before me, to which he immediately consented. I offered him some\niron nails, which he changed into silver in the chimney-place before six\nor seven credible witnesses. I took the nails thus transmuted, and sent\nthem by my almoner to Imbert, the jeweller of Aix, who, having subjected\nthem to the necessary trial, returned them to me, saying they were very\ngood silver. Still, however, I was not quite satisfied. M. de\nPontchartrain having hinted to me, two years previously, that I should do\na thing agreeable to his majesty if I examined into this business of\nDelisle, I resolved to do so now. I therefore summoned the alchymist to\ncome to me at Castellane. He came; and I had him escorted by eight or ten\nvigilant men, to whom I had given notice to watch his hands strictly.\nBefore all of us he changed two pieces of lead into gold and silver. I\nsent them both to M. de Pontchartrain; and he afterwards informed me by a\nletter, now lying before me, that he had shewn them to the most\nexperienced goldsmiths of Paris, who unanimously pronounced them to be\ngold and silver of the very purest quality, and without alloy. My former\nbad opinion of Delisle was now indeed shaken. It was much more so when he\nperformed transmutation five or six times before me at Senés, and made me\nperform it myself before him without his putting his hand to any thing.\nYou have seen, sir, the letter of my nephew, the Père Berard, of the\nOratoire at Paris, on the experiment that he performed at Castellane, and\nthe truth of which I hereby attest. Another nephew of mine, the Sieur\nBourget, who was here three weeks ago, performed the same experiment in my\npresence, and will detail all the circumstances to you personally at\nParis. A hundred persons in my diocese have been witnesses of these\nthings. I confess to you, sir, that, after the testimony of so many\nspectators and so many goldsmiths, and after the repeatedly successful\nexperiments that I saw performed, all my prejudices vanished. My reason\nwas convinced by my eyes; and the phantoms of impossibility which I had\nconjured up were dissipated by the work of my own hands.\n\n\"It now only remains for me to speak to you on the subject of his person\nand conduct. Three suspicions have been excited against him: the first,\nthat he was implicated in some criminal proceeding at Cisteron, and that\nhe falsified the coin of the realm; the second, that the king sent him two\nsafe-conducts without effect; and the third, that he still delays going to\ncourt to operate before the king. You may see, sir, that I do not hide or\navoid any thing. As regards the business at Cisteron, the Sieur Delisle\nhas repeatedly assured me that there was nothing against him which could\nreasonably draw him within the pale of justice, and that he had never\ncarried on any calling injurious to the king's service. It was true that,\nsix or seven years ago, he had been to Cisteron to gather herbs necessary\nfor his powder, and that he had lodged at the house of one Pelouse, whom\nhe thought an honest man. Pelouse was accused of clipping Louis-d'ors; and\nas he had lodged with him, he was suspected of being his accomplice. This\nmere suspicion, without any proof whatever, had caused him to be condemned\nfor contumacy; a common case enough with judges, who always proceed with\nmuch rigour against those who are absent. During my own sojourn at Aix, it\nwas well known that a man, named André Aluys, had spread about reports\ninjurious to the character of Delisle, because he hoped thereby to avoid\npaying him a sum of forty _Louis_ that he owed him. But permit me, sir, to\ngo further, and to add that, even if there were well-founded suspicions\nagainst Delisle, we should look with some little indulgence on the faults\nof a man who possesses a secret so useful to the state. As regards the two\nsafe-conducts sent him by the king, I think I can answer certainly that it\nwas through no fault of his that he paid so little attention to them. His\nyear, strictly speaking, consists only of the four summer months; and when\nby any means he is prevented from making the proper use of them, he loses\na whole year. Thus the first safe-conduct became useless by the irruption\nof the Duke of Savoy in 1707 and the second had hardly been obtained, at\nthe end of June 1708, when the said Delisle was insulted by a party of\narmed men, pretending to act under the authority of the Count de Grignan,\nto whom he wrote several letters of complaint, without receiving any\nanswer, or promise that his safety would be attended to. What I have now\ntold you, sir, removes the third objection, and is the reason why, at the\npresent time, he cannot go to Paris to the king, in fulfilment of his\npromises made two years ago. Two, or even three, summers have been lost to\nhim, owing to the continual inquietude he has laboured under. He has, in\nconsequence, been unable to work, and has not collected a sufficient\nquantity of his oil and powder, or brought what he has got to the\nnecessary degree of perfection. For this reason also he could not give the\nSieur de Bourget the portion he promised him for your inspection. If the\nother day he changed some lead into gold with a few grains of his powder,\nthey were assuredly all he had; for he told me that such was the fact long\nbefore he knew my nephew was coming. Even if he had preserved this small\nquantity to operate before the king, I am sure that, on second thoughts,\nhe would never have adventured with so little; because the slightest\nobstacles in the metals (their being too hard or too soft, which is only\ndiscovered in operating,) would have caused him to be looked upon as an\nimpostor, if, in case his first powder had proved ineffectual, he had not\nbeen possessed of more to renew the experiment and surmount the\ndifficulty.\n\n\"Permit me, sir, in conclusion, to repeat, that such an artist as this\nshould not be driven to the last extremity, nor forced to seek an asylum\noffered to him in other countries, but which he has despised, as much from\nhis own inclinations as from the advice I have given him. You risk nothing\nin giving him a little time, and in hurrying him you may lose a great\ndeal. The genuineness of his gold can no longer be doubted, after the\ntestimony of so many jewellers of Aix, Lyons, and Paris in its favour. As\nit is not his fault that the previous safe-conducts sent to him have been\nof no service, it will be necessary to send him another; for the success\nof which I will be answerable, if you will confide the matter to me, and\ntrust to my zeal for the service of his majesty, to whom I pray you to\ncommunicate this letter, that I may be spared the just reproaches he might\none day heap upon me if he remained ignorant of the facts I have now\nwritten to you. Assure him, if you please, that, if you send me such a\nsafe-conduct, I will oblige the Sieur Delisle to depose with me such\nprecious pledges of his fidelity as shall enable me to be responsible\nmyself to the king. These are my sentiments, and I submit them to your\nsuperior knowledge; and have the honour to remain, with much respect, &c.\n\n\"+ JOHN BISHOP OF SENES.\n\n\"To M. Desmarets, Minister of State, and Comptroller-General of the\nFinances, at Paris.\""
+    },
+    {
+      "title": "Narrator's Verdict: Anxious to Deceive Himself",
+      "concept": "Motivated Reasoning / Escalation of Commitment",
+      "category": "psychology",
+      "tags": [
+        "motivated-reasoning",
+        "escalation-of-commitment",
+        "self-deception",
+        "authority-bias",
+        "greed",
+        "neutral"
+      ],
+      "synopsis": "Mackay observes that once the bishop's initial distrust was overcome, he became more eager to deceive himself than the con man was to deceive him, and this contagious conviction spread upward until it swayed the king and his minister.",
+      "signals": [
+        "a former skeptic becomes a fiercer advocate than an original true believer",
+        "the advocate takes personal ownership of the claimant's case ('made the case... his own')",
+        "high-status decision-makers (king, minister) act on a subordinate's enthusiasm rather than independent verification",
+        "credibility cascades upward through a hierarchy of trust instead of each layer checking the facts itself"
+      ],
+      "psychology": "Self-deception accelerates once the first wall of doubt falls—the convert defends the belief more fiercely than a native believer would, and that fervor cascades up a chain of authority, each level trusting the level below instead of verifying directly.",
+      "keywords": {
+        "chart": [
+          "momentum chasing",
+          "herding into a decided narrative",
+          "cascading buy recommendations"
+        ],
+        "news_sentiment": [
+          "fund managers citing peer conviction",
+          "authority endorsement without independent audit",
+          "institutional buy-in cascading from one convert"
+        ]
+      },
+      "content": "That Delisle was no ordinary impostor, but a man of consummate cunning and\naddress, is very evident from this letter. The bishop was fairly taken in\nby his clever legerdemain, and when once his first distrust was conquered,\nappeared as anxious to deceive himself as even Delisle could have wished.\nHis faith was so abundant that he made the case of his _protégé_ his own,\nand would not suffer the breath of suspicion to be directed against him.\nBoth Louis and his minister appear to have been dazzled by the brilliant\nhopes he had excited, and a third pass, or safe-conduct, was immediately\nsent to the alchymist, with a command from the king that he should\nforthwith present himself at Versailles, and make public trial of his oil\nand powder."
+    },
+    {
+      "title": "Evading the Real Test: Delisle's Refusal to Perform Before the King",
+      "concept": "Avoidance of Verification (Fraud Red Flag)",
+      "category": "behavioral-bias",
+      "tags": [
+        "red-flag",
+        "avoidance-of-scrutiny",
+        "fraud",
+        "delay-tactics",
+        "excuse-making",
+        "reputation-risk",
+        "bearish"
+      ],
+      "synopsis": "The alchemist repeatedly postpones the one demonstration that would subject him to rigorous, high-stakes scrutiny, preferring the safety of provincial flattery to the risk of certain detection at court.",
+      "signals": [
+        "repeated postponement of the definitive, high-scrutiny test",
+        "comfort operating in low-scrutiny settings where reputation is easy to maintain",
+        "recurring, shifting excuses (insufficient powder, poor sun exposure) reappear each time a deadline nears",
+        "an enabler/sponsor's patience runs out and forces an escalation (a lettre de cachet / forced reckoning)"
+      ],
+      "psychology": "A claim or scheme that consistently dodges the moment of rigorous, independent verification—while thriving on flattery and low-scrutiny credibility—signals that it cannot survive real scrutiny; fear of certain detection outweighs any stated willingness to prove the case.",
+      "keywords": {
+        "chart": [
+          "company repeatedly delaying audited financials",
+          "management avoiding analyst Q&A",
+          "promoter refusing due diligence"
+        ],
+        "news_sentiment": [
+          "delayed earnings release",
+          "management no-show at investor day",
+          "serial guidance postponement",
+          "refusal of third-party audit"
+        ]
+      },
+      "content": "But this did not suit the plans of Delisle. In the provinces\nhe was regarded as a man of no small importance; the servile flattery that\nawaited him wherever he went was so grateful to his mind that he could not\nwillingly relinquish it, and run upon certain detection at the court of\nthe monarch. Upon one pretext or another he delayed his journey,\nnotwithstanding the earnest solicitations of his good friend the bishop.\nThe latter had given his word to the minister, and pledged his honour that\nhe would induce Delisle to go, and he began to be alarmed when he found he\ncould not subdue the obstinacy of that individual. For more than two years\nhe continued to remonstrate with him, and was always met by some excuse,\nthat there was not sufficient powder, or that it had not been long enough\nexposed to the rays of the sun. At last his patience was exhausted; and\nfearful that he might suffer in the royal estimation by longer delay, he\nwrote to the king for a _lettre de cachet_, in virtue of which the\nalchymist was seized at the castle of La Palu, in the month of June 1711,\nand carried off to be imprisoned in the Bastille."
+    },
+    {
+      "title": "Greed Turns Lethal: The Plot Against the Alchemist",
+      "concept": "Mania's Endgame / Greed-Driven Betrayal",
+      "category": "psychology",
+      "tags": [
+        "greed",
+        "mania-endgame",
+        "betrayal",
+        "fraud-collapse",
+        "capitulation",
+        "violence",
+        "bearish"
+      ],
+      "synopsis": "Even the guards escorting the arrested alchemist believe in his mythical power enough to conspire to rob and murder him for the 'philosopher's stone,' showing how a delusion can survive—and turn violent—even as the scheme collapses and its central figure is destroyed.",
+      "signals": [
+        "belief in the mythical payoff persists even among those tasked with arresting/punishing the fraudster",
+        "greed for the imagined 'secret' or asset overrides duty, law, or self-interest",
+        "the scheme's collapse is accompanied by violence or betrayal rather than an orderly unwinding",
+        "the central figure is physically or financially destroyed once the mania ends"
+      ],
+      "psychology": "Belief in a mythical source of easy wealth can outlive rational suspicion of the person peddling it—captors who should be most skeptical instead try to seize the imagined prize for themselves, showing how greed can persist and turn destructive even as a scheme visibly unravels.",
+      "keywords": {
+        "chart": [
+          "blow-off top",
+          "final capitulation",
+          "collapse after mania",
+          "fraud unraveling"
+        ],
+        "news_sentiment": [
+          "fraud arrest news",
+          "scheme collapse and legal proceedings",
+          "insiders turning on each other as a scheme unwinds",
+          "founder arrested amid fraud allegations"
+        ]
+      },
+      "content": "The gendarmes were aware that their prisoner was supposed to be the lucky\npossessor of the philosopher's stone, and on the road they conspired to\nrob and murder him. One of them pretended to be touched with pity for the\nmisfortunes of the philosopher, and offered to give him an opportunity of\nescape whenever he could divert the attention of his companions. Delisle\nwas profuse in his thanks, little dreaming of the snare that was laid for\nhim. His treacherous friend gave notice of the success of the stratagem so\nfar; and it was agreed that Delisle should be allowed to struggle with and\noverthrow one of them while the rest were at some distance. They were then\nto pursue him and shoot him through the heart; and after robbing the\ncorpse of the philosopher's stone, convey it to Paris on a cart, and tell\nM. Desmarets that the prisoner had attempted to escape, and would have\nsucceeded if they had not fired after him and shot him through the body.\nAt a convenient place the scheme was executed. On a given signal from the\nfriendly gendarme, Delisle fled, while another gendarme took aim and shot\nhim through the thigh. Some peasants arriving at the instant, they were\nprevented from killing him as they intended, and he was transported to\nParis, maimed and bleeding. He was thrown into a dungeon in the Bastille,\nand obstinately tore away the bandages which the surgeons applied to his\nwound. He never afterwards rose from his bed."
+    }
+  ]
+}

@@ -1,0 +1,148 @@
+{
+  "book": "mackay-1841-extraordinary-popular-delusions",
+  "chapter": "40_cagliostro",
+  "passage": 1,
+  "units": [
+    {
+      "title": "The Illusion of Predictive Skill in Lottery Numbers",
+      "concept": "Illusion of Control / Hot-Hand Fallacy",
+      "category": "behavioral-bias",
+      "tags": [
+        "greed",
+        "overconfidence",
+        "superstition",
+        "gambling",
+        "confirmation-bias",
+        "streak",
+        "neutral"
+      ],
+      "synopsis": "A short run of correct lottery-number predictions convinced desperate gamblers that Cagliostro possessed genuine occult skill, causing them to escalate their bets and their dependence on him even though he himself had no confidence in the method.",
+      "signals": [
+        "A forecaster or system delivers a few correct calls in a row",
+        "Followers increase position size or conviction after each successive win",
+        "Demands for more 'signals' intensify as wins accumulate",
+        "The source's own confidence is lower than the followers' (Cagliostro 'had no confidence in its truth')"
+      ],
+      "psychology": "Random short-term success is misattributed to skill (illusion of control), producing overconfidence and escalating commitment to a source of 'edge' that was never demonstrated to be real.",
+      "keywords": {
+        "chart": [
+          "winning streak",
+          "random walk mistaken for skill",
+          "overconfidence after wins"
+        ],
+        "news_sentiment": [
+          "guru prediction track record",
+          "hot hand fallacy",
+          "analyst lucky streak",
+          "lottery number prediction scheme"
+        ]
+      },
+      "content": "Superstitious like all desperate gamesters, Scot had often tried magical\nand cabalistic numbers, in the hope of discovering lucky numbers in the\nlottery or at the roulette-tables. He had in his possession a cabalistic\nmanuscript, containing various arithmetical combinations of the kind,\nwhich he submitted to Cagliostro, with an urgent request that he would\nselect a number. Cagliostro took the manuscript and studied it, but, as he\nhimself informs us, with no confidence in its truth. He, however,\npredicted twenty as the successful number for the 6th of November\nfollowing. Scot ventured a small sum upon this number out of the two\nhundred pounds he had borrowed, and won. Cagliostro, incited by this\nsuccess, prognosticated number twenty-five for the next drawing. Scot\ntried again, and won a hundred guineas. The numbers fifty-five and\nfifty-seven were announced with equal success for the 18th of the same\nmonth, to the no small astonishment and delight of Cagliostro, who\nthereupon resolved to try fortune for himself, and not for others. To all\nthe entreaties of Scot and his lady that he would predict more numbers for\nthem, he turned a deaf ear, even while he still thought him a lord and a\nman of honour; but when he discovered that he was a mere swindler, and the\npretended Lady Scot an artful woman of the town, he closed his door upon\nthem and on all their gang."
+    },
+    {
+      "title": "Backlash Against the Withheld Oracle",
+      "concept": "Entitlement and Persecution When a Tipster Cuts Off Followers",
+      "category": "psychology",
+      "tags": [
+        "greed",
+        "betrayal",
+        "desperation",
+        "bearish",
+        "crowd-behavior",
+        "legal-risk",
+        "neutral"
+      ],
+      "synopsis": "When Cagliostro stopped supplying winning numbers, his former devotees moved from flattery and bribery to fraud accusations, theft, arrest, and threats of violence, showing how dependency on an easy-gain source curdles into hostility once the flow of tips stops.",
+      "signals": [
+        "Followers who profited from a tipster escalate to begging, bribing, and threatening when the tips stop",
+        "A single further concession (one more 'lucky number') reignites the cycle of dependence",
+        "Loss of access to the source triggers lawsuits, fraud/witchcraft-style accusations, and even physical threats",
+        "The dependents' own overextended lifestyle (living beyond their winnings) drives escalating pressure on the source"
+      ],
+      "psychology": "Entitlement born of past unearned gains; when the perceived edge dries up, dependents rationalize aggressive, coercive, or vindictive action rather than accept that earlier wins were luck, not skill.",
+      "keywords": {
+        "chart": [],
+        "news_sentiment": [
+          "guru backlash after tips stop",
+          "tipster fraud lawsuit",
+          "followers turn on advisor",
+          "coercion for trading signals"
+        ]
+      },
+      "content": "Having complete faith in the supernatural powers of the count, they were\nin the deepest distress at having lost his countenance. They tried by\nevery means their ingenuity could suggest to propitiate him again. They\nimplored, they threatened, and endeavoured to bribe him; but all was vain.\nCagliostro would neither see nor correspond with them. In the mean time\nthey lived extravagantly, and in the hope of future, exhausted all their\npresent gains. They were reduced to the last extremity, when Miss Fry\nobtained access to the countess, and received a guinea from her on the\nrepresentation that she was starving. Miss Fry, not contented with this,\nbegged her to intercede with her husband, that for the last time he would\npoint out a lucky number in the lottery. The countess promised to exert\nher influence; and Cagliostro, thus entreated, named the number eight, at\nthe same time reiterating his determination to have no more to do with any\nof them. By an extraordinary hazard, which filled Cagliostro with surprise\nand pleasure, number eight was the greatest prize in the lottery. Miss Fry\nand her associates cleared fifteen hundred guineas by the adventure, and\nbecame more than ever convinced of the occult powers of Cagliostro, and\nstrengthened in their determination never to quit him until they had made\ntheir fortunes. Out of the proceeds Miss Fry bought a handsome necklace at\na pawnbroker's for ninety guineas. She then ordered a richly-chased gold\nbox, having two compartments, to be made at a jeweller's, and putting the\nnecklace in the one, filled the other with a fine aromatic snuff. She then\nsought another interview with Madame di Cagliostro, and urged her to\naccept the box as a small token of her esteem and gratitude, without\nmentioning the valuable necklace that was concealed in it. Madame di\nCagliostro accepted the present, and was from that hour exposed to the\nmost incessant persecution from all the confederates--Blavary, Vitellini,\nand the pretended Lord and Lady Scot. They flattered themselves they had\nregained their lost footing in the house, and came day after day to know\nlucky numbers in the lottery, sometimes forcing themselves up the stairs,\nand into the count's laboratory, in spite of the efforts of the servants\nto prevent them. Cagliostro, exasperated at their pertinacity, threatened\nto call in the assistance of the magistrates, and taking Miss Fry by the\nshoulders, pushed her into the street.\n\nFrom that time may be dated the misfortunes of Cagliostro. Miss Fry, at\nthe instigation of her paramour, determined on vengeance. Her first act\nwas to swear a debt of two hundred pounds against Cagliostro, and to cause\nhim to be arrested for that sum. While he was in custody in a\nsponging-house, Scot, accompanied by a low attorney, broke into his\nlaboratory, and carried off a small box, containing, as they believed, the\npowder of transmutation, and a number of cabalistic manuscripts and\ntreatises upon alchymy. They also brought an action against him for the\nrecovery of the necklace; and Miss Fry accused both him and his countess\nof sorcery and witchcraft, and of foretelling numbers in the lottery by\nthe aid of the Devil. This latter charge was actually heard before Mr.\nJustice Miller. The action of trover for the necklace was tried before the\nLord Chief Justice of the Common Pleas, who recommended the parties to\nsubmit to arbitration. In the mean time Cagliostro remained in prison for\nseveral weeks, till having procured bail, he was liberated. He was soon\nafter waited upon by an attorney named Reynolds, also deep in the plot,\nwho offered to compromise all the actions upon certain conditions. Scot,\nwho had accompanied him, concealed himself behind the door, and suddenly\nrushing out, presented a pistol at the heart of Cagliostro, swearing he\nwould shoot him instantly, if he would not tell him truly the art of\npredicting lucky numbers and of transmuting metals. Reynolds pretending to\nbe very angry, disarmed his accomplice, and entreated the count to satisfy\nthem by fair means, and disclose his secrets, promising that if he would\ndo so, they would discharge all the actions, and offer him no further\nmolestation. Cagliostro replied, that threats and entreaties were alike\nuseless; that he knew no secrets; and that the powder of transmutation of\nwhich they had robbed him, was of no value to any body but himself. He\noffered, however, if they would discharge the actions, and return the\npowder and the manuscripts, to forgive them all the money they had\nswindled him out of. These conditions were refused; and Scot and Reynolds\ndeparted, swearing vengeance against him.\n\nCagliostro appears to have been quite ignorant of the forms of law in\nEngland, and to have been without a friend to advise him as to the best\ncourse he should pursue. While he was conversing with his countess on the\ndifficulties that beset them, one of his bail called, and invited him to\nride in a hackney coach to the house of a person who would see him\nrighted. Cagliostro consented, and was driven to the King's Bench prison,\nwhere his friend left him. He did not discover for several hours that he\nwas a prisoner, or, in fact, understand the process of being surrendered\nby one's bail.\n\nHe regained his liberty in a few weeks; and the arbitrators between him\nand Miss Fry made their award against him. He was ordered to pay the two\nhundred pounds she had sworn against him, and to restore the necklace and\ngold box which had been presented to the countess. Cagliostro was so\ndisgusted, that he determined to quit England. His pretensions, besides,\nhad been unmercifully exposed by a Frenchman, named Morande, the editor of\nthe _Courrier de l'Europe_, published in London. To add to his distress,\nhe was recognised in Westminster Hall as Joseph Balsamo, the swindler of\nPalermo. Such a complication of disgrace was not to be borne. He and his\ncountess packed up their small effects, and left England with no more than\nfifty pounds, out of the three thousand they had brought with them."
+    },
+    {
+      "title": "Speculative Mania for the Elixir of Life in Strasbourg",
+      "concept": "Herd Behavior / Hype-Driven Demand",
+      "category": "behavioral-bias",
+      "tags": [
+        "greed",
+        "fomo",
+        "herd-behavior",
+        "mania",
+        "bullish",
+        "imagination-effect",
+        "neutral"
+      ],
+      "synopsis": "After recovering their fortunes on the Continent, Cagliostro and his wife's charisma, ostentatious generosity, and an unverified 'elixir of life' triggered a townwide rush to buy in Strasbourg, with desire and social proof driving demand rather than evidence.",
+      "signals": [
+        "A charismatic figure arrives with a reputation preceding them and stages lavish, trust-building hospitality",
+        "An unverified miracle product is offered, targeted at a strong underlying desire (youth, beauty, longevity)",
+        "Anecdotal 'cures' and testimonials spread and are taken as proof, astonishing even trained observers",
+        "Crowds across social groups (old, young, rich, poor) all rush to buy the same story simultaneously",
+        "Charisma and appearance of the promoter reinforce the narrative independent of the product's real merit"
+      ],
+      "psychology": "Placebo/imagination effect combined with social proof and fear-of-missing-out; visible wealth and generosity signal legitimacy, and the crowd suspends skepticism when a narrative satisfies a powerful desire.",
+      "keywords": {
+        "chart": [
+          "parabolic demand surge",
+          "hype-driven rally",
+          "unverified product mania"
+        ],
+        "news_sentiment": [
+          "miracle cure hype",
+          "placebo effect testimonials",
+          "speculative mania new product",
+          "crowd psychology fad buying"
+        ]
+      },
+      "content": "They first proceeded to Brussels, where fortune was more auspicious. They\nsold considerable quantities of the elixir of life, performed many cures,\nand recruited their finances. They then took their course through Germany\nto Russia, and always with the same success. Gold flowed into their\ncoffers faster than they could count it. They quite forgot all the woes\nthey had endured in England, and learned to be more circumspect in the\nchoice of their acquaintance.\n\nIn the year 1780, they made their appearance in Strasbourg. Their fame had\nreached that city before them. They took a magnificent hotel, and invited\nall the principal persons of the place to their table. Their wealth\nappeared to be boundless, and their hospitality equal to it. Both the\ncount and countess acted as physicians, and gave money, advice, and\nmedicine to all the necessitous and suffering of the town. Many of the\ncures they performed astonished those regular practitioners who did not\nmake sufficient allowance for the wonderful influence of imagination in\ncertain cases. The countess, who at this time was not more than\nfive-and-twenty, and all radiant with grace, beauty, and cheerfulness,\nspoke openly of her eldest son as a fine young man of eight-and-twenty,\nwho had been for some years a captain in the Dutch service. The trick\nsucceeded to admiration. All the ugly old women in Strasbourg, and for\nmiles around, thronged the saloon of the countess to purchase the liquid\nwhich was to make them as blooming as their daughters; the young women\ncame in equal abundance, that they might preserve their charms, and when\ntwice as old as Ninon de l'Enclos, be more captivating than she; while men\nwere not wanting who were fools enough to imagine that they might keep off\nthe inevitable stroke of the grim foe by a few drops of the same\nincomparable elixir. The countess, sooth to say, looked like an\nincarnation of immortal loveliness, a very goddess of youth and beauty;\nand it is possible that the crowds of young men and old, who at all\nconvenient seasons haunted the perfumed chambers of this enchantress, were\nattracted less by their belief in her occult powers than from admiration\nof her languishing bright eyes and sparkling conversation. But amid all\nthe incense that was offered at her shrine, Madame di Cagliostro was ever\nfaithful to her spouse. She encouraged hopes, it is true, but she never\nrealised them; she excited admiration, yet kept it within bounds; and made\nmen her slaves, without ever granting a favour of which the vainest might\nboast."
+    },
+    {
+      "title": "The Fickleness of Crowds: From Idolatry to Denunciation",
+      "concept": "Sentiment Reversal After Euphoria",
+      "category": "psychology",
+      "tags": [
+        "bearish",
+        "sentiment-shift",
+        "distribution",
+        "fear",
+        "reversal",
+        "crowd-behavior",
+        "neutral"
+      ],
+      "synopsis": "The same Strasbourg public that had idolized Cagliostro as a benefactor and healer soon turned to calling him the Antichrist, a spy, and a swindler, showing how quickly euphoric crowd sentiment inverts into suspicion once the initial excitement fades.",
+      "signals": [
+        "An initial phase of near-universal admiration and uncritical acceptance of a figure or story",
+        "A cooling-off period in which people 'begin to reason with themselves' and feel embarrassed by their own earlier enthusiasm",
+        "The narrative flips to extreme negative accusations (fraud, malicious intent) without any new disqualifying evidence",
+        "The figure/asset ultimately withdraws or is abandoned once the reputational reversal takes hold"
+      ],
+      "psychology": "Crowd euphoria is unstable; once the emotional high fades, self-consciousness about having been swept up produces an equally extreme negative overcorrection — a shame-driven backlash rather than a reasoned reassessment.",
+      "keywords": {
+        "chart": [
+          "sentiment reversal",
+          "topping pattern after euphoria",
+          "distribution phase following mania"
+        ],
+        "news_sentiment": [
+          "public backlash after hype",
+          "sentiment flip bullish to bearish",
+          "reputation collapse",
+          "crowd turns on former darling"
+        ]
+      },
+      "content": "In this city they made the acquaintance of many eminent persons, and,\namong others, of the Cardinal Prince de Rohan, who was destined afterwards\nto exercise so untoward an influence over their fate. The cardinal, who\nseems to have had great faith in him as a philosopher, persuaded him to\nvisit Paris in his company, which he did, but remained only thirteen days.\nHe preferred the society of Strasbourg, and returned thither with the\nintention of fixing his residence far from the capital. But he soon found\nthat the first excitement of his arrival had passed away. People began to\nreason with themselves, and to be ashamed of their own admiration. The\npopulace, among whom he had lavished his charity with a bountiful hand,\naccused him of being the Antichrist, the Wandering Jew, the man of\nfourteen hundred years of age, a demon in human shape, sent to lure the\nignorant to their destruction; while the more opulent and better informed\ncalled him a spy in the pay of foreign governments, an agent of the\npolice, a swindler, and a man of evil life. The outcry grew at last so\nstrong, that he deemed it prudent to try his fortune elsewhere."
+    }
+  ]
+}

@@ -1,0 +1,137 @@
+{
+  "book": "hamilton-1922-stock-market-barometer",
+  "chapter": "06_chapter-vii",
+  "passage": 1,
+  "units": [
+    {
+      "title": "The Amateur Gambler's Bad-Loser Psychology",
+      "concept": "Amateur Speculator Bias",
+      "category": "psychology",
+      "tags": [
+        "bearish-on-self",
+        "fear",
+        "blame",
+        "amateur",
+        "loss-aversion",
+        "neutral",
+        "general-market"
+      ],
+      "synopsis": "The uninformed 'gutter' speculator competes against trained professional and institutional minds without realizing it, and when he loses he becomes a bad loser who publicly denounces the market as a 'gambling hell' rather than reassess his own approach.",
+      "signals": [],
+      "psychology": "Loss is externalized as the market's fault rather than a failure of preparation or method; the amateur assumes the market is 'made by him or people like him' when in fact it reflects informed, studied opinion.",
+      "keywords": {
+        "chart": [],
+        "news_sentiment": [
+          "retail speculator sentiment",
+          "small trader complaints",
+          "market blamed as rigged",
+          "amateur trader losses"
+        ]
+      },
+      "content": "But the little gambler who takes the gutter view of\nWall Street pits his wits against trained minds, not\nmerely those of the speculators and the professional\ntraders on the floor of the Stock Exchange, but the\nminds of men whose business requires them to study\nbusiness conditions. This kind of gambler is a bad\nloser, and is often highly articulate. He, or those\ndependent upon him, is lucky if he receives such a\nlesson at his first venture that he confines his future\nrelation with Wall Street to denouncing it as a gam-\nbling hell. It would be all that if the stock market were\nmade by him or people like him. To the everlasting\ncredit of the country, we may confidently assume that\nit is not."
+    },
+    {
+      "title": "Jay Gould's Value-Based Testing and Quick Loss-Cutting",
+      "concept": "Testing the Market / Cutting Losses Quickly",
+      "category": "risk",
+      "tags": [
+        "bullish",
+        "bearish",
+        "position-testing",
+        "loss-cutting",
+        "objectivity",
+        "swing",
+        "equities"
+      ],
+      "synopsis": "Jay Gould based positions on his assessment of underlying value, then bought enough stock to test whether the public response confirmed his read; if the market disagreed he took small losses without hesitation to step back and reconsider objectively, a discipline a talented but narrow-minded broker failed to recognize as skill.",
+      "signals": [
+        "Take an initial position sized to test whether public/market response confirms an expected value re-rating",
+        "If price action does not confirm the thesis, exit with a small loss (a point or so) rather than holding",
+        "Step back to reconsider the position from a detached, objective point of view after a loss"
+      ],
+      "psychology": "Skilled speculation tolerates frequent small losses as the cost of testing a hypothesis about value; an untrained observer (the broker) mistook this high loss-frequency for poor judgment, unable to see that consistent testing and quick exits were the source of Gould's edge, not a flaw.",
+      "keywords": {
+        "chart": [
+          "failed breakout",
+          "quick stop-out",
+          "test of resistance",
+          "position pyramiding"
+        ],
+        "news_sentiment": [
+          "insider or large trader accumulation test",
+          "public response to value re-rating",
+          "Jay Gould market view"
+        ]
+      },
+      "content": "Charles H. Dow, who knew Jay Gould well and\nenjoyed his confidence as much as any newspaper man\nof the time, largely because of his incorruptible inde-\npendence, says in one of his editorials that Gould\nbased his position in the stock market primarily on\nvalues. He tested that market with purchases of\nsufficient stock to show whether there was a public\nresponse — ^whether he had correcdy foreseen the public\nappreciation of values which he thought he had recog«\nnized. If the response was not what he expected he\nwould not hesitate to take loss after loss of a point or\nso, in order to reconsider his position from a detached\npoint of view. Some years ago there was a pathetic\nderelict in New Street, one of the unlovely fringe of\nany speculative market, who could truthfully say that\nhe had once been offered a partnership by Jay Gould.\nI have missed his face in recent years, but not a great\nmany years ago he was a promising young member of\nthe Stock Exchange. His execution of orders on the\nfloor was remarkably good. It is a difficult and exact-\ning task. It requires about that combination of in-\nstantaneous judgment and action which would mark a\nstar player in big-league baseball.\n\nTo this broker a number of Jay Gould's orders were\nentrusted. No broker, it is needless to say, saw all of\nthem. Gould was so pleased with the way his business\nwas done that he sent for the young man and offered\nhim a limited partnership. To Mr. Gould's surprise,\nit was refused. The broker actually said: \"Mr.\nGould, I have executed a great many of your orders\nand you seem to me to make more losses than profits.\nThat is not a business I want to share.\" He could not\nsee that his vision was restricted to only one side of\nGould's many-sided activities. Opportunity knocked\nat his door — tried to kick it in — ^but the young man\nshowed that he could do only one thing well. His\nadministrative judgment would have been worthless,\nas indeed it afterwards proved, for he drifted out of\nthe Stock Exchange into New Street and from there,\nI suppose, into oblivion. Tnily^ many are called but\nfew are chosen."
+    },
+    {
+      "title": "The Intelligent Trader: Discipline Over Gambling Instinct",
+      "concept": "Cut Losses Short, Let Profits Run",
+      "category": "psychology",
+      "tags": [
+        "risk-management",
+        "discipline",
+        "loss-cutting",
+        "profit-running",
+        "bullish",
+        "position-sizing",
+        "equities"
+      ],
+      "synopsis": "Contrasts the amateur who holds losers and takes small profits with the disciplined professional speculator who cuts losses fast and lets winners run; illustrated by a scholarly trader who selected stocks on analyzed value, traded well within his means, and consistently exited losing positions to regain objectivity.",
+      "signals": [
+        "Amateur pattern to avoid: holding on to losing positions while taking small profits on winners",
+        "Professional pattern to emulate: run quickly (exit) when the market disagrees with the thesis, regardless of conviction",
+        "Select stocks based on analyzed value, not tips or gambling impulse",
+        "Trade well within one's financial means",
+        "Take a defined small loss (e.g., two points on a position) without hesitation when the market moves against the position",
+        "Step outside the position to regain objective judgment after a loss"
+      ],
+      "psychology": "The amateur's fear of realizing a loss and eagerness to bank a small win (loss aversion / disposition effect) is precisely inverted by the skilled trader, who treats being wrong as information requiring an immediate, unemotional exit and views caution and readiness to admit error as the core of long-run success.",
+      "keywords": {
+        "chart": [
+          "cut losses short",
+          "let profits run",
+          "stop-loss exit",
+          "position sizing"
+        ],
+        "news_sentiment": [
+          "disciplined trader profile",
+          "speculator risk management",
+          "bull market accumulation by informed trader"
+        ]
+      },
+      "content": "Rare talent of any kind commands great rewards\nfor the reason that it is rare. The amateur who re-\ngards the market as a gamble starts wrong. He holds\non when he is losing and takes small profits, to his\ncontinuing regret, when the market is going his way.\nThe speculators he envies, those he charges with\ncogging the dice and marking the cards, exactly reverse\nhis process. However strong their conviction may be\nthey run quickly when the market does not agree with\nthem or justify the inferences they have drawn. They\nmay be, as Gould often was, too far ahead of the mar-\nket. One of the most intelligent men I ever met in\nWall Street, not long dead, was a former teacher and\na fine classical scholar, whose hobby was collecting\nrare coins but whose business was speculation. He\nsaved no market turns or broker's commissions by part-\nnership in a Stock Exchange house. He was just a\nspeculator, sitting before a customers' board or near\na stock ticker. And yet that man, by judgment, study,\nnerve tempered by caution and, above all, a readiness\nto see his error quickly, never made less than $30,000\na year; dying at a good age, leaving a comfortable for-\ntune and a collection of rare coins which brought excel-\nlent prices.\n\nHe would select his stocks on analyzed value and\nstudy the market movement. He would buy with con^\nfidence but always well within his means. He would\ntake a two-point loss on a thousand shares of stock\nwithout hesitation if the market did not move his\nway. When that discouragement happened he said\nthat he could not form a correct judgment unless he\ngot out and took an objective view. He had originally\nabout the capital which would have been necessary to\npay for the education of a doctor or a lawyer, or to\nstart them in business. He gave his undivided but by\nno means selfish attention to what he had made his\nbusiness. He was always long of stocks early in a bull\nmarket, and in its last stages he generally made a trip\nto Europe to add to his collection of coins. He was\nno solitary instance. 1 could name others like him.\nBut I am not advising any man to speculate, even if he\nhas the moral stamina to comply with the same exact-\ning requirements. If you have a business that you\nlike, one which keeps you comfortably with a margin\nfor the unforeseen, why speculate in stocks? I don't."
+    },
+    {
+      "title": "The Dial of the Boiler: Economic Function of the Professional Speculator",
+      "concept": "Stock Market as Economic Barometer",
+      "category": "general",
+      "tags": [
+        "barometer",
+        "distribution",
+        "capital-flow",
+        "professional-speculator",
+        "neutral",
+        "macro",
+        "wall-street"
+      ],
+      "synopsis": "Defends the professional speculator as economically necessary, comparing Wall Street to a power house and the speculator to a pressure gauge or safety valve that signals when economic 'steam pressure' is too high, with distribution of capital framed as being as important as production.",
+      "signals": [
+        "Recognize the professional speculator's trading activity as a pressure-gauge/safety-valve function for capital markets, not mere gambling",
+        "Distribution of capital via the Stock Exchange is a distinct, necessary economic function alongside production"
+      ],
+      "psychology": "Public resentment of speculators' wealth ('envy and not for emulation') is framed as a dangerous doctrine that misunderstands the useful, dependable economic role the professional speculator performs regardless of personal motive.",
+      "keywords": {
+        "chart": [],
+        "news_sentiment": [
+          "role of speculators in markets",
+          "capital distribution economics",
+          "criticism of Wall Street wealth",
+          "market as economic barometer"
+        ]
+      },
+      "content": "Some intelligent and many irrelevant questions have\nbeen put since these discussions began, and one of them,\nwhich has something of both qualities, disputes the\neconomic necessity for the professional speculator. 1\nam not to be drawn into a discussion of academic eco-\nnomics and still less into one of abstract ethical ques-\ntions. I am describing the stock market barometer as\nit is and the great and useful service it performs. It\nis necessary, therefore, to explain its by no means com-\nplicated machinery. It is neither as simple as the\ncrude three-foot tube with its column of mercury nor\nso ccmiplex as the highly perfected aneroid instrument.\nThe question whether I would be willing myself to dis-\ncharge the functions of a professional speculator is\nbeside the point. We dp not need to go back to the\nformal logic of the Greeks twenty-four centuries ago\nto know that there can be no argument on matters\nof taste.\n\nEvery bit as important as production is distribution,\nand distribution of capital is the greatest function of\nWall Street. The professional speculator is no more\nsuperfluous than the pressure gauge of the steam-heat-\ning plant in your cellar. Wall Street is the great\nfinancial power house of the country, and it is indis-\npensably necessary to know when the steam pressure is\nbecoming more than the boilers can stand. It is im-\nportant here to avoid getting our metaphors mixed,\nbut the safety valve will occur to anybody. The stock\nmarket is all that and more; and the professional\nspeculator, however ignoble or material his motives\nmay be, is a useful and highly dependable part of that\nmachinery. That he may grow rich in the process is\nneither here nor there, unless we are to adopt the bol-\nshevist doctrine that personal wealth is wicked. There\nis another doctrine, held by many who would resent\nthe epithet of bolshevism, which is in any country much\nmore dangerous. It holds wealth, with the power it\nbrings, as a thkig for envy and not for emulation ; that\nif we cannot legislate everybody rich it is demonstrably\npossible to legislate everybody poor. One short way\nto that end would be to eliminate the Stock Exchange\naltogether. But so long as it exists it is our business to\nunderstand it. Perhaps in so doing we may develop\nuseful suggestions for improving the barometer and\nextending its usefulness."
+    }
+  ]
+}

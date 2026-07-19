@@ -1,0 +1,177 @@
+{
+  "book": "mackay-1841-extraordinary-popular-delusions",
+  "chapter": "05_money-mania-the-mississippi-scheme",
+  "passage": 5,
+  "units": [
+    {
+      "title": "The Cult of John Law",
+      "concept": "Halo Effect / Guru Worship",
+      "category": "psychology",
+      "tags": [
+        "bullish",
+        "mania",
+        "adulation",
+        "euphoria",
+        "herd-behavior",
+        "market-guru"
+      ],
+      "synopsis": "At the peak of the Mississippi Bubble, the public lavished worship and status on John Law personally, showing how a raging bull market elevates its architect into a near-infallible figure even as he remained personally composed.",
+      "signals": [
+        "widespread public and elite adulation directed at a single market figure",
+        "nobility and high society courting favor from a financier",
+        "contrast between public frenzy around the figure and his own calm, unaffected demeanor"
+      ],
+      "psychology": "Crowd hero-worship and status-seeking around a perceived market genius, mistaking a run of recent success for infallibility.",
+      "keywords": {
+        "chart": [
+          "market euphoria",
+          "bull market peak",
+          "sentiment extremes"
+        ],
+        "news_sentiment": [
+          "investor guru worship",
+          "cult following of trader",
+          "excessive optimism",
+          "mania sentiment indicators"
+        ]
+      },
+      "content": "Law himself, the magician whose wand had wrought so surprising a change, shared, of course, in the general prosperity. His wife and daughter were courted by the highest nobility, and their alliance sought by the heirs of ducal and princely houses. He bought two splendid estates in different parts of France, and entered into a negotiation with the family of the Duke de Sully for the purchase of the marquisate of Rosny. His religion being an obstacle to his advancement, the regent promised, if he would publicly conform to the Catholic faith, to make him comptroller-general of the finances. Law, who had no more real religion than any other professed gambler, readily agreed, and was confirmed by the Abbé de Tencin in the cathedral of Melun, in presence of a great crowd of spectators. On the following day he was elected honorary churchwarden of the parish of St. Roch, upon which occasion he made it a present of the sum of five hundred thousand livres. His charities, always magnificent, were not always so ostentatious. He gave away great sums privately, and no tale of real distress ever reached his ears in vain.\n\nAt this time he was by far the most influential person of the state. The Duke of Orleans had so much confidence in his sagacity and the success of his plans, that he always consulted him upon every matter of moment. He was by no means unduly elevated by his prosperity, but remained the same simple, affable, sensible man that he had shewn himself in adversity. His gallantry, which was always delightful to the fair objects of it, was of a nature so kind, so gentlemanly, and so respectful, that not even a lover could have taken offence at it. If upon any occasion he shewed any symptoms of haughtiness, it was to the cringing nobles who lavished their adulation upon him till it became fulsome. He often took pleasure in seeing how long he could make them dance attendance upon him for a single favour. To such of his own countrymen as by chance visited Paris, and sought an interview with him, he was, on the contrary, all politeness and attention. When Archibald Campbell, Earl of Islay, and afterwards Duke of Argyle, called upon him in the Place Vendôme, he had to pass through an ante-chamber crowded with persons of the first distinction, all anxious to see the great financier, and have their names put down as first on the list of some new subscription. Law himself was quietly sitting in his library, writing a letter to the gardener at his paternal estate of Lauriston about the planting of some cabbages! The earl stayed for a considerable time, played a game of piquet with his countryman, and left him, charmed with his ease, good sense, and good breeding."
+    },
+    {
+      "title": "Windfall Fortunes and the Wealth Effect",
+      "concept": "Wealth Effect",
+      "category": "behavioral-bias",
+      "tags": [
+        "bullish",
+        "greed",
+        "euphoria",
+        "windfall-gains",
+        "conspicuous-consumption",
+        "mania"
+      ],
+      "synopsis": "Nobles who speculated successfully in Mississippi stock converted their paper gains into lavish real-world spending, and their visible fortunes in turn fed the crowd's worship of the scheme's architect.",
+      "signals": [
+        "speculative profits being converted into large discretionary purchases such as estates and livestock",
+        "rising public adulation tracking rising asset prices",
+        "crowds forming around and following perceived winners of the boom"
+      ],
+      "psychology": "The wealth effect combined with social proof: seeing others' windfalls turn into visible luxury reinforces the crowd's belief in the scheme and drives further participation.",
+      "keywords": {
+        "chart": [
+          "speculative bull run",
+          "asset price mania",
+          "wealth effect"
+        ],
+        "news_sentiment": [
+          "speculators get rich",
+          "windfall profits",
+          "conspicuous consumption boom",
+          "asset bubble spending"
+        ]
+      },
+      "content": "Among the nobles who, by means of the public credulity at this time, gained sums sufficient to repair their ruined fortunes, may be mentioned the names of the Dukes de Bourbon, de Guiche, de la Force, de Chaulnes, and d'Antin; the Marechal d'Estrées; the Princes de Rohan, de Poix, and de Léon. The Duke de Bourbon, son of Louis XIV. by Madame de Montespan, was peculiarly fortunate in his speculations in Mississippi paper. He rebuilt the royal residence of Chantilly in a style of unwonted magnificence; and being passionately fond of horses, he erected a range of stables, which were long renowned throughout Europe, and imported a hundred and fifty of the finest racers from England to improve the breed in France. He bought a large extent of country in Picardy, and became possessed of nearly all the valuable lands lying between the Oise and the Somme.\n\nWhen fortunes such as these were gained, it is no wonder that Law should have been almost worshipped by the mercurial population. Never was monarch more flattered than he was. All the small poets and littérateurs of the day poured floods of adulation upon him. According to them, he was the saviour of the country, the tutelary divinity of France; wit was in all his words, goodness in all his looks, and wisdom in all his actions. So great a crowd followed his carriage whenever he went abroad, that the regent sent him a troop of horse as his permanent escort to clear the streets before him."
+    },
+    {
+      "title": "The Luxury Spending Spree and the Regent's Diamond",
+      "concept": "Conspicuous Consumption during a Mania",
+      "category": "behavioral-bias",
+      "tags": [
+        "bullish",
+        "greed",
+        "luxury-spending",
+        "euphoria",
+        "top-signal",
+        "mania"
+      ],
+      "synopsis": "Paper wealth from the Mississippi scheme fueled a Paris-wide luxury spending spree, epitomized by the regent abandoning his own stated fiscal principles to buy an enormous diamond with public money.",
+      "signals": [
+        "a sudden surge in demand for luxury and non-productive goods financed by speculative profits",
+        "even fiscally cautious figures abandoning stated principles to chase status purchases",
+        "public pressure and social alarm mobilized to justify an extravagant purchase"
+      ],
+      "psychology": "Greed and status-seeking override stated values once speculative wealth makes extravagance feel affordable and normal — a marker of late-stage euphoria in a mania.",
+      "keywords": {
+        "chart": [
+          "luxury spending surge",
+          "late-stage bull market indicators"
+        ],
+        "news_sentiment": [
+          "luxury goods demand spike",
+          "asset bubble excess spending",
+          "wealth flaunting mania"
+        ]
+      },
+      "content": "It was remarked at this time that Paris had never before been so full of objects of elegance and luxury. Statues, pictures, and tapestries were imported in great quantities from foreign countries, and found a ready market. All those pretty trifles in the way of furniture and ornament which the French excel in manufacturing were no longer the exclusive playthings of the aristocracy, but were to be found in abundance in the houses of traders and the middle classes in general. Jewellery of the most costly description was brought to Paris as the most favourable mart; among the rest, the famous diamond bought by the regent, and called by his name, and which long adorned the crown of France. It was purchased for the sum of two millions of livres, under circumstances which shew that the regent was not so great a gainer as some of his subjects by the impetus which trade had received. When the diamond was first offered to him, he refused to buy it, although he desired above all things to possess it, alleging as his reason, that his duty to the country he governed would not allow him to spend so large a sum of the public money for a mere jewel. This valid and honourable excuse threw all the ladies of the court into alarm, and nothing was heard for some days but expressions of regret that so rare a gem should be allowed to go out of France, no private individual being rich enough to buy it. The regent was continually importuned about it, but all in vain, until the Duke de St. Simon, who with all his ability was something of a twaddler, undertook the weighty business. His entreaties being seconded by Law, the good-natured regent gave his consent, leaving to Law's ingenuity to find the means to pay for it. The owner took security for the payment of the sum of two millions of livres within a stated period, receiving in the mean time the interest of five per cent upon that amount, and being allowed, besides, all the valuable clippings of the gem. St. Simon, in his Memoirs, relates with no little complacency his share in this transaction. After describing the diamond to be as large as a greengage, of a form nearly round, perfectly white, and without flaw, and weighing more than five hundred grains, he concludes with a chuckle, by telling the world \"that he takes great credit to himself for having induced the regent to make so illustrious a purchase.\" In other words, he was proud that he had induced him to sacrifice his duty, and buy a bauble for himself at an extravagant price out of the public money."
+    },
+    {
+      "title": "Unlimited Paper Money and the Ice Palace",
+      "concept": "Overconfident Credit Expansion / Fragile Bubble",
+      "category": "risk",
+      "tags": [
+        "bearish",
+        "overconfidence",
+        "leverage",
+        "bubble",
+        "warning-ignored",
+        "systemic-risk"
+      ],
+      "synopsis": "Authorities dismissed parliament's warnings and kept expanding the paper money supply on the reasoning that past success guaranteed future success — a system Mackay likens to a beautiful but fragile ice palace doomed to collapse the moment confidence wavered.",
+      "signals": [
+        "escalating issuance or leverage justified by 'it worked before, so more will work even better'",
+        "explicit warnings from credible institutions dismissed by decision-makers",
+        "asset price sustained only by continuous new money or credit inflow rather than fundamentals"
+      ],
+      "psychology": "Overconfidence bias — assuming a mechanism that worked at one scale will keep working at ever-larger scale, and ignoring explicit warnings because recent results seemed to validate the approach.",
+      "keywords": {
+        "chart": [
+          "parabolic price rise",
+          "bubble expansion",
+          "credit-fueled rally",
+          "blow-off top"
+        ],
+        "news_sentiment": [
+          "money supply expansion warnings",
+          "regulators ignore bubble risk",
+          "unsustainable credit growth",
+          "systemic fragility"
+        ]
+      },
+      "content": "Thus the system continued to flourish till the commencement of the year 1720. The warnings of the parliament, that too great a creation of paper money would, sooner or later, bring the country to bankruptcy, were disregarded. The regent, who knew nothing whatever of the philosophy of finance, thought that a system which had produced such good effects could never be carried to excess. If five hundred millions of paper had been of such advantage, five hundred millions additional would be of still greater advantage. This was the grand error of the regent, and which Law did not attempt to dispel. The extraordinary avidity of the people kept up the delusion; and the higher the price of Indian and Mississippi stock, the more billets de banque were issued to keep pace with it. The edifice thus reared might not unaptly be compared to the gorgeous palace erected by Potemkin, that princely barbarian of Russia, to surprise and please his imperial mistress: huge blocks of ice were piled one upon another; ionic pillars, of chastest workmanship, in ice, formed a noble portico; and a dome, of the same material, shone in the sun, which had just strength enough to gild, but not to melt it. It glittered afar, like a palace of crystals and diamonds; but there came one warm breeze from the south, and the stately building dissolved away, till none were able even to gather up the fragments. So with Law and his paper system. No sooner did the breath of popular mistrust blow steadily upon it, than it fell to ruins, and none could raise it up again."
+    },
+    {
+      "title": "Cracks Appear: Smart Money Quietly Exits",
+      "concept": "Smart Money Distribution / Insider Exit before Collapse",
+      "category": "reversal",
+      "tags": [
+        "bearish",
+        "distribution",
+        "capitulation-precursor",
+        "insider-selling",
+        "smart-money",
+        "top-signal"
+      ],
+      "synopsis": "Before the Mississippi Bubble's collapse, a slighted insider's demand for specie exposed the system's first crack, and shrewd operators quietly began converting paper notes into hard specie and smuggling wealth abroad rather than trust prices could rise forever.",
+      "signals": [
+        "a large, conspicuous redemption or withdrawal request that authorities suppress rather than address the underlying issue",
+        "sophisticated operators quietly and gradually converting an inflated paper asset into hard, portable value (specie, jewels)",
+        "secrecy, disguise, or smuggling used to move capital out of the system ahead of a broader move"
+      ],
+      "psychology": "Distrust spreads first among the most sophisticated participants, who act quietly to avoid tipping off the crowd or the authorities, recognizing that prices cannot rise indefinitely — a precursor to broader capitulation.",
+      "keywords": {
+        "chart": [
+          "distribution phase",
+          "smart money selling",
+          "insider exit before crash",
+          "quiet volume divergence"
+        ],
+        "news_sentiment": [
+          "insiders cashing out",
+          "capital flight",
+          "quiet redemption surge",
+          "confidence cracks before crash"
+        ]
+      },
+      "content": "The first slight alarm that was occasioned was early in 1720. The Prince de Conti, offended that Law should have denied him fresh shares in India stock, at his own price, sent to his bank to demand payment in specie of so enormous a quantity of notes, that three wagons were required for its transport. Law complained to the regent, and urged on his attention the mischief that would be done, if such an example found many imitators. The regent was but too well aware of it, and, sending for the Prince de Conti, ordered him, under penalty of his high displeasure, to refund to the bank two-thirds of the specie which he had withdrawn from it. The prince was forced to obey the despotic mandate. Happily for Law's credit, De Conti was an unpopular man: every body condemned his meanness and cupidity, and agreed that Law had been hardly treated. It is strange, however, that so narrow an escape should not have made both Law and the regent more anxious to restrict their issues. Others were soon found who imitated, from motives of distrust, the example which had been set by De Conti in revenge. The more acute stockjobbers imagined justly that prices could not continue to rise for ever. Bourdon and La Richardière, renowned for their extensive operations in the funds, quietly and in small quantities at a time, converted their notes into specie, and sent it away to foreign countries. They also bought as much as they could conveniently carry of plate and expensive jewellery, and sent it secretly away to England or to Holland. Vermalet, a jobber, who sniffed the coming storm, procured gold and silver coin to the amount of nearly a million of livres, which he packed in a farmer's cart, and covered over with hay and cow-dung. He then disguised himself in the dirty smock-frock, or blouse, of a peasant, and drove his precious load in safety into Belgium. From thence he soon found means to transport it to Amsterdam."
+    }
+  ]
+}

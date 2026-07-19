@@ -1,0 +1,89 @@
+{
+  "book": "lebon-1895-the-crowd",
+  "chapter": "02_chapter-ii",
+  "passage": 0,
+  "units": [
+    {
+      "title": "Crowd Impulsiveness, Mobility, and Irritability",
+      "concept": "Herd Mentality / Crowd Impulsiveness",
+      "category": "psychology",
+      "tags": [
+        "herd-behavior",
+        "panic",
+        "euphoria",
+        "sentiment-extremes",
+        "volatility",
+        "crowd-psychology",
+        "neutral"
+      ],
+      "synopsis": "Crowds react to external stimuli without the moderating influence of individual reason, swinging rapidly between extreme emotional states with no sustained conviction — a direct analogue to market participants panicking or turning euphoric in unison.",
+      "signals": [
+        "sudden, unprovoked swings in collective sentiment following an external trigger",
+        "absence of restraint at emotional extremes (capitulation or blow-off behavior)",
+        "rapid reversal from fear to greed or vice versa within a short span",
+        "frenzied reaction when an expected outcome is blocked or contradicted",
+        "short-lived, non-durable conviction despite intense short-term intensity"
+      ],
+      "psychology": "A crowd is governed by unconscious, reflexive impulses rather than reasoned judgment; the individual's normal capacity to resist temptation dissolves once merged into the group, amplified by a feeling of anonymous, numerical power that makes destructive or extreme acts feel possible and consequence-free.",
+      "keywords": {
+        "chart": [
+          "v-shaped reversal",
+          "volatility spike",
+          "blow-off top",
+          "capitulation candle",
+          "sentiment extremes"
+        ],
+        "news_sentiment": [
+          "market panic",
+          "euphoria",
+          "herd mentality",
+          "crowd psychology",
+          "fear and greed index",
+          "risk-off risk-on"
+        ]
+      },
+      "content": "1. IMPULSIVENESS, MOBILITY, AND IRRITABILITY OF CROWDS.\n\nWhen studying the fundamental characteristics of a crowd we\nstated that it is guided almost exclusively by unconscious\nmotives. Its acts are far more under the influence of the spinal\ncord than of the brain. In this respect a crowd is closely akin\nto quite primitive beings. The acts performed may be perfect so\nfar as their execution is concerned, but as they are not directed\nby the brain, the individual conducts himself according as the\nexciting causes to which he is submitted may happen to decide. A\ncrowd is at the mercy of all external exciting causes, and\nreflects their incessant variations. It is the slave of the\nimpulses which it receives. The isolated individual may be\nsubmitted to the same exciting causes as the man in a crowd, but\nas his brain shows him the inadvisability of yielding to them, he\nrefrains from yielding. This truth may be physiologically\nexpressed by saying that the isolated individual possesses the\ncapacity of dominating his reflex actions, while a crowd is\ndevoid of this capacity.\n\nThe varying impulses to which crowds obey may be, according to\ntheir exciting causes, generous or cruel, heroic or cowardly, but\nthey will always be so imperious that the interest of the\nindividual, even the interest of self-preservation, will not\ndominate them. The exciting causes that may act on crowds being\nso varied, and crowds always obeying them, crowds are in\nconsequence extremely mobile. This explains how it is that we\nsee them pass in a moment from the most bloodthirsty ferocity to\nthe most extreme generosity and heroism. A crowd may easily\nenact the part of an executioner, but not less easily that of a\nmartyr. It is crowds that have furnished the torrents of blood\nrequisite for the triumph of every belief. It is not necessary\nto go back to the heroic ages to see what crowds are capable of\nin this latter direction. They are never sparing of their life\nin an insurrection, and not long since a general,[2] becoming\nsuddenly popular, might easily have found a hundred thousand men\nready to sacrifice their lives for his cause had he demanded it.\n\n[2] General Boulanger.\n\nAny display of premeditation by crowds is in consequence out of\nthe question. They may be animated in succession by the most\ncontrary sentiments, but they will always be under the influence\nof the exciting causes of the moment. They are like the leaves\nwhich a tempest whirls up and scatters in every direction and\nthen allows to fall. When studying later on certain\nrevolutionary crowds we shall give some examples of the\nvariability of their sentiments.\n\nThis mobility of crowds renders them very difficult to govern,\nespecially when a measure of public authority has fallen into\ntheir hands. Did not the necessities of everyday life constitute\na sort of invisible regulator of existence, it would scarcely be\npossible for democracies to last. Still, though the wishes of\ncrowds are frenzied they are not durable. Crowds are as\nincapable of willing as of thinking for any length of time.\n\nA crowd is not merely impulsive and mobile. Like a savage, it is\nnot prepared to admit that anything can come between its desire\nand the realisation of its desire. It is the less capable of\nunderstanding such an intervention, in consequence of the feeling\nof irresistible power given it by its numerical strength. The\nnotion of impossibility disappears for the individual in a crowd.\nAn isolated individual knows well enough that alone he cannot set\nfire to a palace or loot a shop, and should he be tempted to do\nso, he will easily resist the temptation. Making part of a\ncrowd, he is conscious of the power given him by number, and it\nis sufficient to suggest to him ideas of murder or pillage for\nhim to yield immediately to temptation. An unexpected obstacle\nwill be destroyed with frenzied rage. Did the human organism\nallow of the perpetuity of furious passion, it might be said that\nthe normal condition of a crowd baulked in its wishes is just\nsuch a state of furious passion.\n\nThe fundamental characteristics of the race, which constitute the\nunvarying source from which all our sentiments spring, always\nexert an influence on the irritability of crowds, their\nimpulsiveness and their mobility, as on all the popular\nsentiments we shall have to study. All crowds are doubtless\nalways irritable and impulsive, but with great variations of\ndegree. For instance, the difference between a Latin and an\nAnglo-Saxon crowd is striking. The most recent facts in French\nhistory throw a vivid light on this point. The mere publication,\ntwenty-five years ago, of a telegram, relating an insult supposed\nto have been offered an ambassador, was sufficient to determine\nan explosion of fury, whence followed immediately a terrible war.\nSome years later the telegraphic announcement of an insignificant\nreverse at Langson provoked a fresh explosion which brought about\nthe instantaneous overthrow of the government. At the same\nmoment a much more serious reverse undergone by the English\nexpedition to Khartoum produced only a slight emotion in England,\nand no ministry was overturned. Crowds are everywhere\ndistinguished by feminine characteristics, but Latin crowds are\nthe most feminine of all. Whoever trusts in them may rapidly\nattain a lofty destiny, but to do so is to be perpetually\nskirting the brink of a Tarpeian rock, with the certainty of one\nday being precipitated from it."
+    },
+    {
+      "title": "Crowd Suggestibility and Credulity",
+      "concept": "Crowd Suggestibility / Rumor Contagion",
+      "category": "behavioral-bias",
+      "tags": [
+        "rumor",
+        "contagion",
+        "credulity",
+        "narrative-driven",
+        "herd-behavior",
+        "sentiment-shift",
+        "fomo"
+      ],
+      "synopsis": "Crowds are highly open to suggestion and accept even improbable stories as fact once contagion spreads a single idea through the group, which explains how a market narrative or rumor can rapidly and uniformly reshape collective sentiment.",
+      "signals": [
+        "a single narrative or rumor spreading uniformly across participants without independent verification",
+        "state of 'expectant attention' (elevated anticipation) preceding a fast, coordinated sentiment shift",
+        "acceptance of improbable or exaggerated stories/news as fact during high-attention periods",
+        "identical interpretation of an event converging across otherwise diverse participants",
+        "distortion or exaggeration of an event's facts as it circulates through the crowd"
+      ],
+      "psychology": "A crowd in a state of expectant attention is primed for suggestion; the first idea voiced implants itself by contagion in all present, and because the crowd 'thinks in images' rather than reasons, it cannot distinguish the subjective distortions of its imagination from objective fact — so improbable legends are accepted and spread as though real.",
+      "keywords": {
+        "chart": [
+          "gap up on rumor",
+          "news-driven spike",
+          "volume surge on headline",
+          "unverified breakout"
+        ],
+        "news_sentiment": [
+          "rumor",
+          "market narrative",
+          "contagion",
+          "unverified news market impact",
+          "crowd credulity",
+          "herd sentiment shift",
+          "fake news market reaction"
+        ]
+      },
+      "content": "2. THE SUGGESTIBILITY AND CREDULITY OF CROWDS.\n\nWhen defining crowds, we said that one of their general\ncharacteristics was an excessive suggestibility, and we have\nshown to what an extent suggestions are contagious in every human\nagglomeration; a fact which explains the rapid turning of the\nsentiments of a crowd in a definite direction. However\nindifferent it may be supposed, a crowd, as a rule, is in a state\nof expectant attention, which renders suggestion easy. The first\nsuggestion formulated which arises implants itself immediately by\na process of contagion in the brains of all assembled, and the\nidentical bent of the sentiments of the crowd is immediately an\naccomplished fact.\n\nAs is the case with all persons under the influence of\nsuggestion, the idea which has entered the brain tends to\ntransform itself into an act. Whether the act is that of setting\nfire to a palace, or involves self-sacrifice, a crowd lends\nitself to it with equal facility. All will depend on the nature\nof the exciting cause, and no longer, as in the case of the\nisolated individual, on the relations existing between the act\nsuggested and the sum total of the reasons which may be urged\nagainst its realisation.\n\nIn consequence, a crowd perpetually hovering on the borderland of\nunconsciousness, readily yielding to all suggestions, having all\nthe violence of feeling peculiar to beings who cannot appeal to\nthe influence of reason, deprived of all critical faculty, cannot\nbe otherwise than excessively credulous. The improbable does not\nexist for a crowd, and it is necessary to bear this circumstance\nwell in mind to understand the facility with which are created\nand propagated the most improbable legends and stories.[3]\n\n[3] Persons who went through the siege of Paris saw numerous\nexamples of this credulity of crowds. A candle alight in an\nupper story was immediately looked upon as a signal given the\nbesiegers, although it was evident, after a moment of reflection,\nthat it was utterly impossible to catch sight of the light of the\ncandle at a distance of several miles.\n\nThe creation of the legends which so easily obtain circulation in\ncrowds is not solely the consequence of their extreme credulity.\nIt is also the result of the prodigious perversions that events\nundergo in the imagination of a throng. The simplest event that\ncomes under the observation of a crowd is soon totally\ntransformed. A crowd thinks in images, and the image itself\nimmediately calls up a series of other images, having no logical\nconnection with the first. We can easily conceive this state by\nthinking of the fantastic succession of ideas to which we are\nsometimes led by calling up in our minds any fact. Our reason\nshows us the incoherence there is in these images, but a crowd is\nalmost blind to this truth, and confuses with the real event what\nthe deforming action of its imagination has superimposed thereon.\nA crowd scarcely distinguishes between the subjective and the\nobjective. It accepts as real the images evoked in its mind,\nthough they most often have only a very distant relation with the\nobserved fact.\n\nThe ways in which a crowd perverts any event of which it is a\nwitness ought, it would seem, to be innumerable and unlike each\nother, since the individuals composing the gathering are of very\ndifferent temperaments. But this is not the case. As the result\nof contagion the perversions are of the same kind, and take the\nsame shape in the case of all the assembled individuals."
+    }
+  ]
+}

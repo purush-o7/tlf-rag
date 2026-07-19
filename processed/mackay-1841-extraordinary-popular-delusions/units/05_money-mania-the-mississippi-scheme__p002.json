@@ -1,0 +1,130 @@
+{
+  "book": "mackay-1841-extraordinary-popular-delusions",
+  "chapter": "05_money-mania-the-mississippi-scheme",
+  "passage": 2,
+  "units": [
+    {
+      "title": "Unchecked Paper Money Issuance and the Political Backlash",
+      "concept": "Unbacked Currency Expansion / Overissuance Risk",
+      "category": "risk",
+      "tags": [
+        "bearish",
+        "debasement",
+        "overissuance",
+        "systemic-risk",
+        "regulatory-conflict",
+        "paper-currency",
+        "france",
+        "18th-century"
+      ],
+      "synopsis": "Emboldened by early success, the regent came to believe paper money could fully replace metallic currency and, once Law's bank was nationalized, flooded France with notes far beyond any prior limit, triggering parliamentary opposition and a political crisis around Law himself.",
+      "signals": [
+        "issuer's early success breeds belief that a speculative instrument can fully replace sound backing",
+        "note/credit issuance suddenly expands far past previously self-imposed limits (60 million to 1,000 million livres)",
+        "officials abandon their own previously stated risk principles once external pressure or ambition takes over",
+        "regulatory or judicial bodies (parliament) escalate opposition through repeated decrees and countermeasures",
+        "attempts to manipulate currency composition (old coin + notes exchanged for more new coin) to mask underlying debasement",
+        "political retaliation against the architect of the system (threats of trial, arrest of opposition leaders)"
+      ],
+      "psychology": "Success in a limited, controlled experiment (Law's original bank) created overconfidence in the regent, who then discarded the very safeguard Law had proclaimed essential — that unbacked issuance was fatal — illustrating how early wins breed the hubris that removes risk discipline just when stakes are highest.",
+      "keywords": {
+        "chart": [
+          "money supply expansion",
+          "credit issuance spike",
+          "currency devaluation",
+          "central bank overissue"
+        ],
+        "news_sentiment": [
+          "paper money overissuance",
+          "currency debasement",
+          "regulatory crackdown",
+          "sovereign credit crisis",
+          "political opposition to monetary policy"
+        ]
+      },
+      "content": "The regent appears to have been utterly astonished at his success, and gradually to have conceived the idea that paper, which could so aid a metallic currency, could entirely supersede it. Upon this fundamental error he afterwards acted. In the mean time, Law commenced the famous project which has handed his name down to posterity. He proposed to the regent (who could refuse him nothing) to establish a company that should have the exclusive privilege of trading to the great river Mississippi and the province of Louisiana, on its western bank. The country was supposed to abound in the precious metals; and the company, supported by the profits of their exclusive commerce, were to be the sole farmers of the taxes and sole coiners of money. Letters patent were issued, incorporating the company, in August 1717. The capital was divided into two hundred thousand shares of five hundred livres each, the whole of which might be paid in _billets d'état_, at their nominal value, although worth no more than a hundred and sixty livres in the market.\n\nIt was now that the frenzy of speculating began to seize upon the nation. Law's bank had effected so much good, that any promises for the future which he thought proper to make were readily believed. The regent every day conferred new privileges upon the fortunate projector. The bank obtained the monopoly of the sale of tobacco, the sole right of refinage of gold and silver, and was finally erected into the Royal Bank of France. Amid the intoxication of success, both Law and the regent forgot the maxim so loudly proclaimed by the former, that a banker deserved death who made issues of paper without the necessary funds to provide for them. As soon as the bank, from a private, became a public institution, the regent caused a fabrication of notes to the amount of one thousand millions of livres. This was the first departure from sound principles, and one for which Law is not justly blameable. While the affairs of the bank were under his control, the issues had never exceeded sixty millions. Whether Law opposed the inordinate increase is not known; but as it took place as soon as the bank was made a royal establishment, it is but fair to lay the blame of the change of system upon the regent.\n\nLaw found that he lived under a despotic government; but he was not yet aware of the pernicious influence which such a government could exercise upon so delicate a framework as that of credit. He discovered it afterwards to his cost, but in the meantime suffered himself to be impelled by the regent into courses which his own reason must have disapproved. With a weakness most culpable, he lent his aid in inundating the country with paper money, which, based upon no solid foundation, was sure to fall, sooner or later. The extraordinary present fortune dazzled his eyes, and prevented him from seeing the evil day that would burst over his head, when once, from any cause or other, the alarm was sounded. The parliament were from the first jealous of his influence as a foreigner, and had, besides, their misgivings as to the safety of his projects. As his influence extended, their animosity increased. D'Aguesseau, the chancellor, was unceremoniously dismissed by the regent for his opposition to the vast increase of paper money, and the constant depreciation of the gold and silver coin of the realm. This only served to augment the enmity of the parliament, and when D'Argenson, a man devoted to the interests of the regent, was appointed to the vacant chancellorship, and made at the same time minister of finance, they became more violent than ever. The first measure of the new minister caused a further depreciation of the coin. In order to extinguish the _billets d'état_, it was ordered that persons bringing to the mint four thousand livres in specie and one thousand livres in _billets d'état_, should receive back coin to the amount of five thousand livres. D'Argenson plumed himself mightily upon thus creating five thousand new and smaller livres out of the four thousand old and larger ones, being too ignorant of the true principles of trade and credit to be aware of the immense injury he was inflicting upon both.\n\nThe parliament saw at once the impolicy and danger of such a system, and made repeated remonstrances to the regent. The latter refused to entertain their petitions, when the parliament, by a bold and very unusual stretch of authority, commanded that no money should be received in payment but that of the old standard. The regent summoned a _lit de justice_, and annulled the decree. The parliament resisted, and issued another. Again the regent exercised his privilege, and annulled it, till the parliament, stung to fiercer opposition, passed another decree, dated August 12th, 1718, by which they forbade the bank of Law to have any concern, either direct or indirect, in the administration of the revenue; and prohibited all foreigners, under heavy penalties, from interfering, either in their own names, or in that of others, in the management of the finances of the state. The parliament considered Law to be the author of all the evil, and some of the councillors, in the virulence of their enmity, proposed that he should be brought to trial, and, if found guilty, be hung at the gates of the Palais de Justice.\n\n[Illustration: PALAIS ROYAL FROM THE GARDEN.]\n\nLaw, in great alarm, fled to the Palais Royal, and threw himself on the protection of the regent, praying that measures might be taken to reduce the parliament to obedience. The regent had nothing so much at heart, both on that account and because of the disputes that had arisen relative to the legitimation of the Duke of Maine and the Count of Thoulouse, the sons of the late king. The parliament was ultimately overawed by the arrest of their president and two of the councillors, who were sent to distant prisons."
+    },
+    {
+      "title": "Monopoly Grants and the Promise of Extravagant Dividends Fuel Share Demand",
+      "concept": "Speculative Mania Driven by Privilege Announcements and Dividend Promises",
+      "category": "psychology",
+      "tags": [
+        "bullish",
+        "speculation",
+        "monopoly",
+        "dividend-promise",
+        "mania",
+        "greed",
+        "equity",
+        "oversubscription"
+      ],
+      "synopsis": "Once political danger passed, Law's Mississippi Company was granted ever-wider trade monopolies and promised a dividend equal to roughly 120% profit on the nominal share price, unleashing a nationwide rush for the newly issued shares that vastly outstripped supply.",
+      "signals": [
+        "company granted sweeping new exclusive privileges/monopolies in quick succession",
+        "management promises extravagant forward dividends disconnected from proven current earnings",
+        "share price rises steadily on the strength of announced privileges rather than realized profits",
+        "new share issues are massively oversubscribed (300,000 applications for 50,000 shares)",
+        "regulators/government use popular enthusiasm opportunistically (issuing more shares to retire national debt)",
+        "demand is described as exceeding official supply by multiples if allowed"
+      ],
+      "psychology": "A 'vision so splendid' of guaranteed, outsized returns overwhelms rational scrutiny; the public's hope of 'boundless wealth' makes them treat monopoly announcements and dividend promises as near-certainties, driving indiscriminate buying regardless of the shares' nominal versus real backing value.",
+      "keywords": {
+        "chart": [
+          "ipo oversubscription",
+          "share price rally on announcement",
+          "monopoly grant catalyst",
+          "new issue demand spike"
+        ],
+        "news_sentiment": [
+          "exclusive trading rights granted",
+          "dividend guidance raised",
+          "oversubscribed offering",
+          "speculative rush",
+          "national debt refinancing via equity"
+        ]
+      },
+      "content": "Thus the first cloud upon Law's prospects blew over: freed from apprehension of personal danger, he devoted his attention to his famous Mississippi project, the shares of which were rapidly rising, in spite of the parliament. At the commencement of the year 1719, an edict was published, granting to the Mississippi Company the exclusive privilege of trading to the East Indies, China, and the South Seas, and to all the possessions of the French East India Company, established by Colbert. The Company, in consequence of this great increase of their business, assumed, as more appropriate, the title of Company of the Indies, and created fifty thousand new shares. The prospects now held out by Law were most magnificent. He promised a yearly dividend of two hundred livres upon each share of five hundred, which, as the shares were paid for in _billets d'état_ at their nominal value, but worth only 100 livres, was at the rate of about 120 per cent profit.\n\n[Illustration: LAW'S HOUSE; RUE DE QUINCAMPOIX.]\n\nThe public enthusiasm, which had been so long rising, could not resist a vision so splendid. At least three hundred thousand applications were made for the fifty thousand new shares, and Law's house in the Rue de Quincampoix was beset from morning to night by the eager applicants. As it was impossible to satisfy them all, it was several weeks before a list of the fortunate new stockholders could be made out, during which time the public impatience rose to a pitch of frenzy. Dukes, marquises, counts, with their duchesses, marchionesses, and countesses, waited in the streets for hours every day before Mr. Law's door to know the result. At last, to avoid the jostling of the plebeian crowd, which, to the number of thousands, filled the whole thoroughfare, they took apartments in the adjoining houses, that they might be continually near the temple whence the new Plutus was diffusing wealth. Every day the value of the old shares increased, and the fresh applications, induced by the golden dreams of the whole nation, became so numerous that it was deemed advisable to create no less than three hundred thousand new shares, at five thousand livres each, in order that the regent might take advantage of the popular enthusiasm to pay off the national debt. For this purpose, the sum of fifteen hundred millions of livres was necessary. Such was the eagerness of the nation, that thrice the sum would have been subscribed if the government had authorised it."
+    },
+    {
+      "title": "Street-Level Frenzy: Crowds, Opportunism, and Disorder at Peak Speculation",
+      "concept": "Peak-Mania Crowd Behavior",
+      "category": "behavioral-bias",
+      "tags": [
+        "bullish",
+        "euphoria",
+        "crowd-behavior",
+        "blow-off-top",
+        "opportunism",
+        "retail-participation",
+        "distribution",
+        "capitulation-precursor"
+      ],
+      "synopsis": "As Mississippi share speculation reached its height, virtually every class of society was buying or selling stock, the Rue de Quincampoix became a chaotic marketplace where ordinary rents and side-services multiplied ten-to-sixteen-fold, and the swelling crowds of speculators and opportunists brought crime and disorder requiring military policing.",
+      "signals": [
+        "near-universal participation across social classes ('not a person of note... who was not engaged in buying or selling stock')",
+        "ancillary rents/prices near the speculative venue spike many multiples above normal (a thousand livres of rent yielding twelve to sixteen thousand)",
+        "ordinary bystanders find ways to profit merely from proximity to the frenzy (a cobbler renting his stall, a hunchback renting his back as a writing-desk)",
+        "the speculative crowd draws a secondary crowd of spectators, thieves, and 'immoral characters'",
+        "frequent accidents, riots, and disturbances requiring troops to clear the venue",
+        "narrow, physically overwhelmed venues serving as the epicenter of trading activity"
+      ],
+      "psychology": "When speculation becomes a public spectacle drawing in the aristocracy, commoners, criminals, and mere onlookers alike, it signals a mania in its most extreme, self-reinforcing phase, where the object of speculation is almost secondary to the collective excitement and opportunism it generates.",
+      "keywords": {
+        "chart": [
+          "blow-off top",
+          "volume climax",
+          "broadening retail participation",
+          "parabolic move"
+        ],
+        "news_sentiment": [
+          "trading frenzy",
+          "speculative mania peak",
+          "crowd euphoria",
+          "market disorder",
+          "everyone is buying stocks"
+        ]
+      },
+      "content": "Law was now at the zenith of his prosperity, and the people were rapidly approaching the zenith of their infatuation. The highest and the lowest classes were alike filled with a vision of boundless wealth. There was not a person of note among the aristocracy, with the exception of the Duke of St. Simon and Marshal Villars, who was not engaged in buying or selling stock. People of every age and sex and condition in life speculated in the rise and fall of the Mississippi bonds. The Rue de Quincampoix was the grand resort of the jobbers, and it being a narrow, inconvenient street, accidents continually occurred in it, from the tremendous pressure of the crowd. Houses in it, worth, in ordinary times, a thousand livres of yearly rent, yielded as much as twelve or sixteen thousand. A cobbler, who had a stall in it, gained about two hundred livres a day by letting it out, and furnishing writing materials to brokers and their clients. The story goes, that a hunchbacked man who stood in the street gained considerable sums by lending his hump as a writing-desk to the eager speculators! The great concourse of persons who assembled to do business brought a still greater concourse of spectators. These again drew all the thieves and immoral characters of Paris to the spot, and constant riots and disturbances took place. At nightfall, it was often found necessary to send a troop of soldiers to clear the street.\n\n[Illustration: THE HUNCHBACK.]"
+    }
+  ]
+}

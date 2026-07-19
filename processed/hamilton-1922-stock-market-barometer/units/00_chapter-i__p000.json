@@ -1,0 +1,195 @@
+{
+  "book": "hamilton-1922-stock-market-barometer",
+  "chapter": "00_chapter-i",
+  "passage": 0,
+  "units": [
+    {
+      "title": "The Cycle Theory of Panics and Prosperity",
+      "concept": "Cycle Theory",
+      "category": "psychology",
+      "tags": [
+        "cycle",
+        "panic",
+        "prosperity",
+        "boom-bust",
+        "human-nature",
+        "long-term",
+        "general-market"
+      ],
+      "synopsis": "Historical panics recur at irregular but roughly decade-plus intervals, and this apparent cycle is rooted not in mystical or astronomical causes (like sunspots) but in human nature's tendency to swing from excess to repentance and back.",
+      "signals": [
+        "Recurrence of panic dates roughly every ten to fourteen years, with intervals tending to lengthen",
+        "Period of readjustment and reorganization following a panic (e.g., railroad reorganizations after 1893)",
+        "Gradual shift from quiet business to speculative excess, then collapse when 'the strain of the chain is on its weakest link'",
+        "Rising money rates, inflated wages, and extended speculation late in the cycle",
+        "Post-collapse signs: unemployment, rising savings-bank deposits, absence of adventure capital"
+      ],
+      "psychology": "Prosperity breeds excess and overconfidence; the resulting collapse breeds caution, thrift, and slow rebuilding, which in turn sows the seeds of the next boom — a self-repeating cycle of greed followed by fear and retrenchment.",
+      "keywords": {
+        "chart": [
+          "long-term cycle",
+          "boom bust cycle",
+          "secular market cycle",
+          "panic dates",
+          "primary trend reversal"
+        ],
+        "news_sentiment": [
+          "market panic",
+          "economic depression",
+          "speculative excess",
+          "credit tightening",
+          "recession cycle"
+        ]
+      },
+      "content": "AN English economist whose unaffected humanity always made him remarkably readable, the late William Stanley Jevons, propounded the theory of a connection between commercial panics and spots on the sun. He gave a series of dates from the beginning of the seventeenth century, showing an apparent coincidence between the two phenomena. It is entirely human and likable that he belittled a rather ugly commercial squeeze of two centuries ago because there were not then a justifying number of spots on the sun. Writing in the New York Times early in 1905, in comment on the Jevons theory, I said that while Wall Street in its heart believed in a cycle of panic and prosperity, it did not care if there were enough spots on the sun to make a straight flush. Youth is temerarious and irreverent. Perhaps it would have been more polite to say that the accidental periodic association proved nothing, like the exact coincidence of presidential elections with leap years.\n\nCycles and the Poets\n\nMany teachers of economics, and many business men without pretension even to the more modest title of student, have a profound and reasonable faith in a cycle in the affairs of men. It does not need an understanding of the Einstein theory of relativity to see that the world cannot possibly progress in a straight line in its moral development. The movement would be at least more likely to resemble the journey of our satellite around the sun, which, with all its planetary attendants, is moving toward the constellation of Vega. Certainly the poets believe in the cycle theory. There is a wonderful passage in Byron's \"Childe Harold\" which, to do it justice, should be read from the preceding apostrophe to Metella's Tower. This was Byron's cycle:\n\n\"Here is the moral of all human tales,\n'Tis but the same rehearsal of the past;\nFirst freedom and then glory; when that fails\nWealth, vice, corruption, barbarism at last,\nAnd history, with all her volumes vast,\nHath but one page.\"\n\nThere seems to be a cycle of panics and of times of prosperity. Anyone with a working knowledge of modern history could recite our panic dates — 1837, 1857, 1866 (Overend-Gurney panic in London), 1873, 1884, 1893, 1907, if he might well hesitate to add the deflation year of 1920. Panics, at least, show a variable interval between them, from ten to fourteen years, with the intervals apparently tending to grow longer. In a subsequent chapter we shall analyze this cycle theory to test its possible usefulness.\n\nPeriodicity\n\nBut the pragmatic basis for the theory, a working hypothesis if nothing more, lies in human nature itself. Prosperity will drive men to excess, and repentance for the consequence of those excesses will produce a corresponding depression. Following the dark hour of absolute panic, labor will be thankful for what it can get and will save slowly out of smaller wages, while capital will be content with small profits and quick returns. There will be a period of readjustment like that which saw the reorganization of most of the American railroads after the panic of 1893. Presently we wake up to find that our income is in excess of our expenditure, that money is cheap, that the spirit of adventure is in the air. We proceed from dull or quiet business times to real activity. This gradually develops into extended speculation, with high money rates, inflated wages and other familiar symptoms. After a period of years of good times the strain of the chain is on its weakest link. There is a collapse like that of 1907, a depression foreshadowed in the stock market and in the price of commodities, followed by extensive unemployment, often an actual increase in savings-bank deposits, but a complete absence of money available for adventure."
+    },
+    {
+      "title": "The Need for an Impartial Barometer",
+      "concept": null,
+      "category": "trend-framework",
+      "tags": [
+        "barometer",
+        "stock-averages",
+        "dow-jones",
+        "objectivity",
+        "prediction",
+        "long-term",
+        "index"
+      ],
+      "synopsis": "Because human sentiment and imagination distort business judgment, an impartial, unemotional tool is needed to forecast conditions — Hamilton argues the recorded stock exchange price averages, kept by Dow-Jones for decades, serve as the best such barometer.",
+      "signals": [
+        "Persistent, long-running recorded average of prices (Dow-Jones averages) as the tracked instrument",
+        "Averages predict future conditions ('bad weather') even when there is no present outward sign of trouble"
+      ],
+      "psychology": "Human forecasting is corrupted by imagination, optimism, and pessimism; a soulless, remorseless numerical average is trusted precisely because it has no stake or bias in the outcome.",
+      "keywords": {
+        "chart": [
+          "dow jones industrial average",
+          "dow jones rail average",
+          "price index",
+          "market average trend"
+        ],
+        "news_sentiment": [
+          "market forecast",
+          "business barometer",
+          "economic indicator",
+          "wall street journal averages"
+        ]
+      },
+      "content": "Read over Byron's lines again and see if the parallel is not suggestive. What would discussion of business be worth if we could not bring at least a little of the poet's imagination into it? But unfortunately crises are brought about by too much imagination. What we need are soulless barometers, price indexes and averages to tell us where we are going and what we may expect. The best, because the most impartial, the most remorseless of these barometers, is the recorded average of prices in the stock exchange. With varying constituents and, in earlier years, with a smaller number of securities, but continuously these have been kept by the Dow-Jones news service for thirty years or more.\n\nThere is a method of reading them which has been fruitful of results, although the reading has on occasion displeased both the optimist and the pessimist. A barometer predicts bad weather, without a present cloud in the sky. It is useless to take an axe to it merely because a flood of rain will destroy the crop of cabbages in poor Mrs. Brown's backyard. It has been my lot to discuss these averages in print for many years past, on the tested theory of the late Charles H. Dow, the founder of The Wall Street Journal. It might not be becoming to say how constantly helpful the analysis of the price movement proved. But one who ventures on that discussion, who reads that barometer, learns to keep in mind the natural indignation against himself for the destruction of Mrs. Brown's cabbages."
+    },
+    {
+      "title": "Dow's Theory: Three Simultaneous Market Movements",
+      "concept": "Dow Theory - Three Movements",
+      "category": "trend-framework",
+      "tags": [
+        "dow-theory",
+        "primary-trend",
+        "secondary-reaction",
+        "daily-fluctuation",
+        "bull-market",
+        "bear-market",
+        "long-term"
+      ],
+      "synopsis": "Dow's theory holds that the stock market simultaneously exhibits three movements: the primary (major) trend lasting a year or more, secondary movements (sharp counter-trend rallies or reactions within the primary trend), and the underlying day-to-day fluctuations.",
+      "signals": [
+        "Primary bull or bear market persisting for a year or longer",
+        "Secondary movements: sharp rallies within a primary bear market, or sharp reactions within a primary bull market",
+        "Divergence between industrial and railroad groups during secondary moves (one group recovering/declining faster than the other)",
+        "Day-to-day underlying fluctuations distinct from primary/secondary trends",
+        "Individual stocks can move contrary to the averages, so the averages are unreliable for single-stock speculation"
+      ],
+      "psychology": "The market's broader trend reflects collective sentiment build-up and release over long periods, while sharp secondary counter-moves reflect temporary emotional overreactions (fear in a bull market, hope in a bear market) that do not overturn the dominant trend.",
+      "keywords": {
+        "chart": [
+          "primary trend",
+          "secondary reaction",
+          "bull market bear market",
+          "industrials vs rails divergence",
+          "counter-trend rally"
+        ],
+        "news_sentiment": [
+          "market rally",
+          "bear market decline",
+          "sector divergence railroads industrials",
+          "government ownership railroads 1919"
+        ]
+      },
+      "content": "Dow's theory is fundamentally simple. He showed that there are, simultaneously, three movements in progress in the stock market. The major is the primary movement, like the bull market which set in with the re-election of McKinley in 1900 and culminated in September, 1902, checked but not stopped by the famous stock market panic consequent on the Northern Pacific corner in 1901; or the primary bear market which developed about October, 1919, culminating June-August, 1921.\n\nIt will be shown that this primary movement tends to run over a period of at least a year and is generally much longer. Coincident with it, or in the course of it, is Dow's secondary movement, represented by sharp rallies in a primary bear market and sharp reactions in a primary bull market. A striking example of the latter would be the break in stocks on May 9, 1901. In like secondary movements the industrial group (taken separately from the railroads) may recover much more sharply than the railroads, or the railroads may lead, and it need hardly be said that the twenty active railroad stocks and the twenty industrials, moving together, will not advance point for point with each other even in the primary movement. In the long advance which preceded the bear market beginning October, 1919, the railroads worked lower and were comparatively inactive and neglected, obviously because at that time they were, through government ownership and guaranty, practically out of the speculative field and not exercising a normal influence on the speculative barometer. Under the resumption of private ownership they will tend to regain much of their old significance.\n\nConcurrently with the primary and secondary movement of the market, and constant throughout, there obviously was, as Dow pointed out, the underlying fluctuation from day to day. It must here be said that the average is deceptive for speculation in individual stocks. What would have happened to a speculator who believed that a secondary reaction was due in May, 1901, as foreshadowed by the averages, if of all the stocks to sell short on that belief he had chosen Northern Pacific? Some traders did, and they were lucky if they covered at sixty-five points loss."
+    },
+    {
+      "title": "\"Making a Line\": Averages Confirmation and the Breakout Signal",
+      "concept": "Making a Line / Accumulation-Distribution",
+      "category": "trend-framework",
+      "tags": [
+        "accumulation",
+        "distribution",
+        "breakout",
+        "confirmation",
+        "line",
+        "bullish",
+        "bearish",
+        "railroads-industrials"
+      ],
+      "synopsis": "When both the industrial and railroad averages trade sideways within a narrow range for weeks, this 'making a line' signals accumulation or distribution; a breakout above the range's high is strongly bullish, while a breakdown below the range's low signals a coming decline, and Dow theory holds the two averages must corroborate each other for a signal to be valid.",
+      "signals": [
+        "Both averages confined to a narrow trading range for a number of weeks ('making a line')",
+        "The two averages (industrials and railroads) moving in agreement/confirmation during primary and secondary movements",
+        "Breakout: both averages rise above the high point of the line — strongly bullish, may be a secondary rally in a bear market or start of a primary bull move",
+        "Breakdown: both averages fall through the lower level of the line — signals 'saturation point,' precipitating a secondary bear move or a new primary downward movement",
+        "Consistency check: newer 20-stock industrial average tracked back and found to coincide with the original 12-stock average's historical fluctuations"
+      ],
+      "psychology": "A prolonged sideways range represents a quiet tug-of-war between accumulation (informed buying) and distribution (informed selling); the eventual break in either direction reveals which side has won and unleashes the pent-up move, likened to meteorological saturation followed by precipitation.",
+      "keywords": {
+        "chart": [
+          "trading range breakout",
+          "sideways consolidation",
+          "line formation",
+          "range high low breakout",
+          "dual average confirmation dow theory"
+        ],
+        "news_sentiment": [
+          "accumulation distribution phase",
+          "market consolidation range",
+          "breakout confirmation dow jones"
+        ]
+      },
+      "content": "Dow's theory in practice develops many implications. One of the best tested of them is that the two averages corroborate each other, and that there is never a primary movement, rarely a secondary movement, where they do not agree. Scrutiny of the average figures will show that there are periods where the fluctuations for a number of weeks are within a narrow range; as, for instance, where the industrials do not sell below seventy or above seventy-four, and the railroads above seventy-seven or below seventy-three. This is technically called \"making a line,\" and experience shows that it indicates a period either of distribution or of accumulation. When the two averages rise above the high point of the line, the indication is strongly bullish. It may mean a secondary rally in a bear market; it meant, in 1921, the inauguration of a primary bull movement, extending into 1922.\n\nIf, however, the two averages break through the lower level, it is obvious that the market for stocks has reached what meteorologists would call \"saturation point.\" Precipitation follows — a secondary bear movement in a bull market, or the inception of a primary downward movement like that which developed in October, 1919. After the closing of the Stock Exchange, in 1914, the number of industrials, chosen for comparison was raised from twelve to twenty and it seemed as if the averages would be upset, especially as spectacular movements in stocks such as General Electric made the fluctuations in the industrials far more impressive than those in the railroads. But students of the averages have carried the twenty chosen stocks back and have found that the fluctuations of the twenty in the previous years, almost from day to day, coincided with the recorded fluctuations of the twelve stocks originally chosen."
+    },
+    {
+      "title": "The Market Discounts Everything: Aggregate Knowledge in Price",
+      "concept": "Market Discounting Mechanism",
+      "category": "psychology",
+      "tags": [
+        "efficient-market",
+        "discounting",
+        "aggregate-knowledge",
+        "sentiment",
+        "neutral",
+        "insider-information",
+        "long-term"
+      ],
+      "synopsis": "The price movement of the averages already reflects the combined knowledge, hopes, beliefs, and expectations of all market participants, making it superior to methods that layer in extraneous data like volume or commodity indexes; even inside information is worthless without knowing how the market will react to it.",
+      "signals": [
+        "Attempts to improve on the averages by adding volume of sales or commodity index numbers have not stood the test of time",
+        "Price already incorporates all known and anticipated factors, similar to how a barometer accounts for everything affecting weather",
+        "Having 'inside information' is distinct from knowing how stocks will actually react to it"
+      ],
+      "psychology": "The market price is the 'bloodless verdict' of the aggregate crowd — it sifts down everyone's knowledge, hope, belief, and anticipation into a single impartial number, which is why even well-informed insiders can be consistently wrong about market direction.",
+      "keywords": {
+        "chart": [
+          "dow jones industrial average",
+          "market price discounting",
+          "volume overlay comparison"
+        ],
+        "news_sentiment": [
+          "market efficiency",
+          "insider information wall street",
+          "aggregate market sentiment",
+          "bloodless verdict market place"
+        ]
+      },
+      "content": "The Dow-Jones average is still standard, although it has been extensively imitated. There have been various ways of reading it; but nothing has stood the test which has been applied to Dow's theory. The weakness of every other method is that extraneous matters are taken in, from their tempting relevance. There have been unnecessary attempts to combine the volume of sales and to read the average with reference to commodity index numbers. But it must be obvious that the averages have already taken those things into account, just as the barometer considers everything which affects the weather. The price movement represents the aggregate knowledge of Wall Street and, above all, its aggregate knowledge of coming events.\n\nNobody in Wall Street knows everything. I have known what used to be called the \"Standard Oil crowd,\" in the days of Henry H. Rogers, consistently wrong on the stock market for years together. It is one thing to have \"inside information\" and another thing to know how stocks will act upon it. The market represents everything everybody knows, hopes, believes, anticipates, with all that knowledge sifted down to what Senator Dolliver once called, in quoting a Wall Street Journal editorial in the United States Senate, the bloodless verdict of the market place."
+    }
+  ]
+}

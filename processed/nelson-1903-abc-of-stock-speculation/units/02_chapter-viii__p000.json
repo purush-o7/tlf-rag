@@ -1,0 +1,123 @@
+{
+  "book": "nelson-1903-abc-of-stock-speculation",
+  "chapter": "02_chapter-viii",
+  "passage": 0,
+  "units": [
+    {
+      "title": "Dow's Theory of Three Market Movements",
+      "concept": "Dow Theory - Three Trends",
+      "category": "trend-framework",
+      "tags": [
+        "bullish",
+        "bearish",
+        "neutral",
+        "trend",
+        "primary-trend",
+        "secondary-reaction",
+        "daily-fluctuation",
+        "multi-timeframe"
+      ],
+      "synopsis": "The market moves simultaneously on three interlocking timeframes — a daily fluctuation, a secondary swing of roughly ten to sixty days, and a primary swing lasting four to six years — and traders must judge each in relation to the others rather than treating a single day's move as self-contained.",
+      "signals": [
+        "Daily price variation driven by local, short-term buying/selling balance",
+        "Secondary movement lasting roughly 10 to 60 days, averaging 30-40 days",
+        "Primary (great) swing lasting four to six years",
+        "If the main move is up, look for relapses (secondary reactions) as buying opportunities",
+        "If the main move is down, look for rallies as selling opportunities"
+      ],
+      "psychology": "Novice observers mistake a single day's price change for a complete, self-contained event, missing that it is nested within larger secondary and primary swings; understanding the layered structure prevents misreading short-term noise as a trend change.",
+      "keywords": {
+        "chart": [
+          "primary trend",
+          "secondary reaction",
+          "daily fluctuation",
+          "multi-timeframe analysis",
+          "swing structure"
+        ],
+        "news_sentiment": [
+          "Dow Theory",
+          "market trend confirmation",
+          "bull market bear market cycle"
+        ]
+      },
+      "content": "* Swings Within Swings.\n\nA correspondent asks: \"For some time you have been\nwriting rather bullish on the immediate market, yet a\nlittle bearish in a larger sense. How do you make this\nconsistent ?^'\n\nWe get this question in one form or another rather fre-\nquently. It denotes a lack of familiarity with fluctua-\ntions in prices when viewed over considerable periods.\nMany people seem to think that the change in prices in\nany one day is complete in itself and bears no relation to\nlarger movements which may be under way. This is\nnot so.\n\nNothing is more certain than that the market has three\nwell defined movements which fit into each other. The\nfirst is the daily variation due to local causes and the bal-\nance of buying or selling at that particular time. The\nsecondary movement covers a period ranging from ten\ndays to sixty days, averaging probably between thirty and\nforty days. The third move is the great swing covering\nfrom four to six j'cars.\n\nIn thinking about the market, it is necessary to think\nwith reference to each of these periods in order to take\nadvantage of opportunities. If the main move is up, re-\nlapses are speculators' opportunities, but if the main move\nis down, rallies furnish these opportunities."
+    },
+    {
+      "title": "Defining Bull and Bear Periods by Swing Highs and Lows",
+      "concept": "Dow Theory - Higher Highs / Lower Lows",
+      "category": "trend-framework",
+      "tags": [
+        "bullish",
+        "bearish",
+        "trend-definition",
+        "swing-high",
+        "swing-low",
+        "risk",
+        "stop-orders"
+      ],
+      "synopsis": "A bull period persists as long as each successive high exceeds the previous high, and a bear period persists as long as each successive low falls below the previous low; traders should generally avoid taking losses against the prevailing period and should weigh stock value, primary direction, and secondary swing position before acting.",
+      "signals": [
+        "Bull period: average of one high point exceeds previous high points",
+        "Bear period: low point becomes lower than previous low points",
+        "Difficulty distinguishing a genuine trend change from an unusually pronounced secondary movement",
+        "Three-step process: assess the stock's value, determine the main trend direction, then locate the position of the secondary swing"
+      ],
+      "psychology": "Operators are tempted to hold losing positions against the main trend or to mistake a sharp secondary move for a full trend reversal; disciplined reference to swing-high/swing-low structure guards against both errors.",
+      "keywords": {
+        "chart": [
+          "higher highs higher lows",
+          "lower highs lower lows",
+          "trend reversal confirmation",
+          "swing point analysis"
+        ],
+        "news_sentiment": [
+          "bull market definition",
+          "bear market definition",
+          "trend change signal"
+        ]
+      },
+      "content": "Losses should not generally be taken on the long side\nin a bull period. Nor should they generally be taken on\nthe short side in a bear period. It is a bull period as long\nas the average of one high point exceeds that of previous\nhigh points. It is a bear period when the low point be-\ncomes lower than the previous low points. It is often diffi-\ncult to judge whether the end of an advance has come\nbecause the movement of prices is that which would occur\nif the main tendency had changed. Yet, it may only be\nan unusually pronounced secondary movement.\n\nThe first thing for any operator to consider is the value\nof the stock in which he proposes to trade. The second is\nto determine the direction of the main movement of\nprices. We know of nothing more instructive on this\npoint than the course of prices as printed daily.* The\nthird thing is to determine the position of the secondary\nswing."
+    },
+    {
+      "title": "Buying Secondary Reactions in a Bull Market — Union Pacific Example",
+      "concept": "Buying the Dip in a Primary Uptrend",
+      "category": "continuation",
+      "tags": [
+        "bullish",
+        "pullback",
+        "accumulation",
+        "scaling-in",
+        "stop-order",
+        "secondary-reaction",
+        "single-stock",
+        "bull-market"
+      ],
+      "synopsis": "In a confirmed bull market, a stock's decline during a secondary reaction (e.g., Union Pacific falling from 108 to 98) presents a scaled buying opportunity, with further buying on continued decline or on a clear advancing tendency, followed by placing stop orders after a partial recovery; the same approach works in a bear market but with smaller expected profits.",
+      "signals": [
+        "Stock in a confirmed primary bull market",
+        "Price declines in sympathy with the general market without special negative news (e.g., 108 to 98, a 10-point decline)",
+        "Begin buying a partial position at the reaction low",
+        "Add more on further decline or on a well-defined advancing tendency",
+        "Expect a bull-market recovery of more than 5 points, often a full 10 points, after a 10-point decline",
+        "Begin considering stop orders after roughly a 5-point recovery",
+        "In a bear market, apply the same method but take smaller profits due to the risk of weak spots breaking the rally"
+      ],
+      "psychology": "Confidence to buy into a reaction comes from having already established the primary trend is up and the decline lacks a fundamental cause; the trader scales in progressively rather than committing all at once, managing risk with stops once the market proves the reaction is over.",
+      "keywords": {
+        "chart": [
+          "secondary reaction pullback",
+          "scale-in buying",
+          "stop order placement",
+          "recovery from decline",
+          "bull market retracement"
+        ],
+        "news_sentiment": [
+          "Union Pacific stock 1903",
+          "railroad stock bull market",
+          "market reaction no negative news"
+        ]
+      },
+      "content": "Assume for instance that the stock selected was Union\nPacific; that the course of prices afforded clear evidence\nof a bull market under way; that the high point in Union\nPacific thirty days ago was 108 ; that the price had slowly\ndeclined in sympathy with the market and without special\nnew features to 98. The chances would be in favor of\nbuying a part of the line wanted at that price with the\nintention of buying a little more if the stock had further\ndecline or if the price showed a well defined advancing\ntendency. It would then be wise to watch the general\nmarket and wait for an advance.\n\nA 10-point decline under such conditions would be al-\nmost certain to bring in a bull market more than 5 points\nrecovery and full 10 points would not be unreasonable;\nhence if the general market maintained a good tone, it\nwould be wise to wait for 5 points and then begin to think\nabout stoj) orders.\n\nEven in a bear market, this method of trading will\nusually be found safe, although the profit taken should be\nless because of the liability of weak spots breaking out\nand checking the general rise."
+    }
+  ]
+}

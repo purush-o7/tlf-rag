@@ -1,0 +1,192 @@
+{
+  "book": "hamilton-1922-stock-market-barometer",
+  "chapter": "03_chapter-iv",
+  "passage": 0,
+  "units": [
+    {
+      "title": "Dow's Theory of Three Concurrent Market Movements",
+      "concept": "Dow Theory - Three Movements",
+      "category": "trend-framework",
+      "tags": [
+        "dow-theory",
+        "trend",
+        "primary-trend",
+        "secondary-reaction",
+        "daily-fluctuation",
+        "neutral",
+        "multi-timeframe"
+      ],
+      "synopsis": "Dow held that the market simultaneously exhibits three movements — the daily fluctuation, the secondary swing of weeks to months, and the main movement lasting years — a framework later used to construct a business barometer.",
+      "signals": [
+        "Distinguish narrow day-to-day movement from the short swing (two weeks to a month or more)",
+        "Distinguish both of the above from the main movement (Dow's estimate: at least four years)",
+        "The main movement's actual duration can run much shorter than the assumed four years",
+        "A bull market Dow called mature at sixteen months in fact continued to run until the following September"
+      ],
+      "psychology": "Recognizing which of the three concurrent movements is dominant prevents mistaking a secondary correction for a reversal of the main trend, or vice versa; in its final stage a major swing 'discounts possibilities only,' running ahead of underlying values.",
+      "keywords": {
+        "chart": [
+          "primary trend",
+          "secondary reaction",
+          "daily fluctuation",
+          "multi-year swing"
+        ],
+        "news_sentiment": [
+          "dow theory",
+          "market barometer",
+          "primary bull market",
+          "secondary swing"
+        ]
+      },
+      "content": "WE have seen in past discussions of Dow's theory of the stock-market price movement that the essence of it could be summed up in three sentences. In an editorial published December 19, 1900, he says, in The Wall Street Journal :\n\n\"The market 1$ always to be considered as having three move-ments, all going on at the same time. The first is the narrow movement from day to day. The second is the short swing, running from two weeks to a month or more; the third is the main movement, covering at least four years in its duration.\"\n\nIt has already been shown that his third and main movement may complete itself in much less than Dow's assumed four years, and also how an attempt to divide the ten-year period of the panic cycle theory into a bear and bull market of approximately five years each led to an unconscious exaggeration. That, however, is immaterial. Dow had successfully formulated a theory of the market movements of the highest value, and had synchronized those movements so that those who came after him could construct a business barometer.\n\nOn January 4, 1902, Dow replies to a pertinent question... The correspondent asks him, 'For some time you have been writing rather bullish on the immediate market, yet a little bearish in a larger sense. How do you make this consistent?\" Dow's reply was, of course, that he was bullish after the secondary swing but that he did not think, in view of stock values from earnings of record, that a bull market which had then been operative sixteen months could run much further. It was a curious contraction, incidentally, of his own minimum four-year estimate, but that major upward swing as a matter of fact ran until the following September. It may be said that such a swing always outruns values. In its final stage it is discounting possibilities only."
+    },
+    {
+      "title": "Dow's Bull/Bear Definition and the Accumulation/Distribution 'Line'",
+      "concept": "Line (Accumulation/Distribution)",
+      "category": "trend-framework",
+      "tags": [
+        "accumulation",
+        "distribution",
+        "line",
+        "bull-market",
+        "bear-market",
+        "double-top",
+        "double-bottom",
+        "neutral"
+      ],
+      "synopsis": "Dow defined bull and bear periods by successive higher highs or lower lows, and noted that a narrow trading 'line' in the averages over a recognized period implies accumulation or distribution, useful for judging whether the main trend persists or a secondary move is ending.",
+      "signals": [
+        "Bull period: average of one high point exceeds previous high points",
+        "Bear period: low point becomes lower than previous low points",
+        "Difficulty distinguishing a genuine trend change from an unusually pronounced secondary movement",
+        "A narrow, extended horizontal 'line' in the averages signals a period of accumulation or distribution"
+      ],
+      "psychology": "Traders struggle to tell whether a reversal marks a real change in the main tendency or merely a large secondary correction; the 'line' concept helps resolve this by revealing quiet, sustained accumulation or distribution happening beneath a flat surface.",
+      "keywords": {
+        "chart": [
+          "higher highs and higher lows",
+          "lower lows",
+          "sideways range",
+          "horizontal line",
+          "consolidation"
+        ],
+        "news_sentiment": [
+          "bull market bear market definition",
+          "accumulation phase",
+          "distribution phase"
+        ]
+      },
+      "content": "In the same editorial Dow goes on to give a useful definition from which legitimate inferences may drawn. He says:\n\n\"It is a bull period as long as the average of one high point exceeds that of previous high points. It is a bear period when the low point becomes lower than the previous low points. It is often difficult to judge whether the end of an advance has come because the movement of prices is that which would occur if the main tendency had changed. Yet, it may only be an unusually pronounced secondary movement.\"\n\nThis passage contains, by implication, both the idea of \"double tops\" and \"double bottoms\" (which I frankly confess I have not found essential or greatly useful) and the idea of a \"line,\" as shown in the narrow fluctuation of the averages over a recognized period, necessarily one either of accumulation or distribution. This has been found to be of the greatest service in showing the further persistence of the main movement, or the possible termination of the secondary movement, so apt to be mistaken for the initiation of a new major trend. I shall, in a later chapter, analyze such a \"line,\" made in the stock market in 1914."
+    },
+    {
+      "title": "Double Tops and the Book Method for Spotting Accumulation/Distribution",
+      "concept": "Double Top / Double Bottom",
+      "category": "reversal",
+      "tags": [
+        "double-top",
+        "double-bottom",
+        "reversal",
+        "accumulation",
+        "distribution",
+        "horizontal-line",
+        "individual-stock"
+      ],
+      "synopsis": "Individual stocks sometimes trade in a narrow horizontal price line while being quietly accumulated or distributed, and separately, a stock that tops, dips, rallies back near the high, and then recedes again (a double top) tends to decline further — though Hamilton notes both patterns show many exceptions.",
+      "signals": [
+        "An active stock stays within a narrow range (e.g. about two points) long enough to form a long horizontal price line",
+        "Such a horizontal line suggests the stock has been accumulated or distributed, prompting others to buy or sell alongside",
+        "Price reaches a top, has a moderate decline, then returns near the highest figures",
+        "If price recedes again after that retest, it is liable to decline some distance further",
+        "Traders relying on this theory alone encounter many exceptions and unsignaled moves"
+      ],
+      "psychology": "A quiet horizontal range reflects informed buyers or sellers absorbing supply or demand without moving price, while a failed retest of a prior high reflects exhausted demand at that level.",
+      "keywords": {
+        "chart": [
+          "double top",
+          "double bottom",
+          "horizontal consolidation line",
+          "retest of high",
+          "narrow trading range"
+        ],
+        "news_sentiment": [
+          "double top pattern",
+          "stock accumulation",
+          "stock distribution",
+          "insider buying insider selling"
+        ]
+      },
+      "content": "He speaks first of individual stocks :\n\n\"There is what is called the book method. Prices arc set down, giving each change of one point as it occurs, forming thereby lines having a general horizontal direction but running into diagonals as the market moves up and down. There come times when a stock with a good degree of activity will stay within a narrow range of prices, say two points, until there has formed quite a long horizontal line of these figures. The formation of such a line sometimes suggests that stock has been accumulated or distributed, and this leads other people to buy or sell at the same time. Records of this kind kept for the last fifteen years seem to support the theory that the manipulation necessary to acquire stock is oftentimes detected in this way.\n\n\"Another method is what is called the theory of double tops. Records of trading show that in many cases when a stock reaches top it will have a moderate decline and then go back again to near the highest figures. If after such a move, the price again recedes, it is liable to decline some distance.\n\n\"Those, however, who attempt to trade on this theory alone find a good many exceptions and a good many times when signals are not given.\""
+    },
+    {
+      "title": "Theory of Averages — A Flawed Balancing System",
+      "concept": "Theory of Averages",
+      "category": "behavioral-bias",
+      "tags": [
+        "mean-reversion",
+        "gamblers-fallacy",
+        "averages",
+        "neutral",
+        "flawed-system",
+        "short-swing"
+      ],
+      "synopsis": "Some traders believed advancing and declining days must balance out over time and traded expecting reversion after a run in one direction, but Dow noted small swings are nested within larger swings, so this assumption frequently fails.",
+      "signals": [
+        "A series of advancing days is expected to be balanced by an equal series of declining days",
+        "Small swings are always part of larger swings, undermining the equality assumption",
+        "Long swings or extraordinarily long runs of advance or decline can occur that fit the theory only on a long timescale",
+        "Such extended runs upset any trading plan based on expecting short, balancing swings"
+      ],
+      "psychology": "Reflects a gambler's-fallacy-like belief that outcomes must even out in the short run, ignoring that short-term price moves are nested within, not independent of, larger primary swings.",
+      "keywords": {
+        "chart": [
+          "consecutive advancing days",
+          "consecutive declining days",
+          "streak reversal"
+        ],
+        "news_sentiment": [
+          "mean reversion fallacy",
+          "gamblers fallacy trading",
+          "theory of averages"
+        ]
+      },
+      "content": "\"There arc those who trade on the theory of averages. It is true that in a considerable period of time the market has about as many days of advance as it has of decline. If there come a series of days of advance, there will almost surely come the balancing days of decline.\n\n\"The trouble with this system is that the small swings are always part of the larger swings, and while the tendency of events equally liable to happen is always toward equality, it is also true that every combination possible is liable to occur, and there frequently come long swings, or, in the case of stock trading, an extraordinary number of days of advance or decline which fit properly into the theory when regarded on a long scale, but which are calculated to upset any operations based on the expectation of a series of short swings.\""
+    },
+    {
+      "title": "Law of Action and Reaction — Secondary Reactions of Three-Eighths",
+      "concept": "Law of Action and Reaction",
+      "category": "trend-framework",
+      "tags": [
+        "secondary-reaction",
+        "retracement",
+        "three-eighths",
+        "pullback",
+        "bullish",
+        "bearish",
+        "primary-trend"
+      ],
+      "synopsis": "Dow's more practicable theory holds that a primary price movement tends to be followed by a secondary move in the opposite direction of at least three-eighths of the primary move, regardless of how large that primary move is.",
+      "signals": [
+        "Measure the size of the primary advance or decline in points",
+        "Expect a countertrend reaction of at least roughly three-eighths of that primary move",
+        "Example: a 10-point advance is likely to see a relapse of 4 points or more",
+        "Example: a 20-point advance will not infrequently bring a decline of 8 points or more",
+        "The ratio is described as holding regardless of how far the primary advance goes"
+      ],
+      "psychology": "Reflects the natural ebb of buying or selling pressure and profit-taking after a sustained directional move, producing a proportional countertrend reaction before the primary trend can resume.",
+      "keywords": {
+        "chart": [
+          "retracement level",
+          "three-eighths retracement",
+          "pullback after rally",
+          "relapse after advance"
+        ],
+        "news_sentiment": [
+          "technical retracement ratio",
+          "secondary reaction",
+          "pullback after rally"
+        ]
+      },
+      "content": "\"A much more practicable theory is that founded on the law of action and reaction. It seems to be a fact that a primary movement in the market will generally have a secondary movement in the opposite direction of at least three-eighths of the primary movement. If a stock advances ten points, it is very likely to have a relapse of four points or more. The law seems to hold good no matter how far the advance goes. A rise of twenty points will not infrequently bring a decline of eight points or more.\""
+    }
+  ]
+}

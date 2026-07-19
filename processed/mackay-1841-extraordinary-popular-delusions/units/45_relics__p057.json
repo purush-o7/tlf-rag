@@ -1,0 +1,171 @@
+{
+  "book": "mackay-1841-extraordinary-popular-delusions",
+  "chapter": "45_relics",
+  "passage": 57,
+  "units": [
+    {
+      "title": "Stage Glorification of Criminals Breeding Real Imitators",
+      "concept": null,
+      "category": "psychology",
+      "tags": [
+        "psychology",
+        "imitation",
+        "contagion",
+        "crowd-behavior",
+        "mania",
+        "narrative",
+        "media-hype",
+        "copycat"
+      ],
+      "synopsis": "Popular stage dramatizations that romanticize criminals can directly incite real audience members to imitate the glamorized behavior, as shown by a documented rise in actual thefts and robberies following celebrated plays.",
+      "signals": [
+        "a surge of copycat behavior coinciding with a widely popular dramatized story",
+        "official records (e.g. a magistrate's) showing an uptick in the imitated activity after the cultural phenomenon",
+        "young or impressionable people abandoning ordinary life to chase a romanticized role",
+        "disillusionment/losses once imitators experience the real (unglamorized) consequences"
+      ],
+      "psychology": "The crowd conflates a romanticized fictional success with achievable reality, so susceptible individuals (especially the young) imitate the glamorized deviance until real consequences intervene.",
+      "keywords": {
+        "chart": [
+          "hype-driven rally",
+          "meme-stock mania",
+          "copycat buying surge",
+          "narrative-driven spike"
+        ],
+        "news_sentiment": [
+          "viral story driving imitation",
+          "cultural phenomenon fueling behavior",
+          "celebrity or media glamorization",
+          "reports of copycat activity increasing"
+        ]
+      },
+      "content": "_The Beggar's Opera_, in our own country, is another instance of the\nadmiration that thieves excite upon the stage. Of the extraordinary\nsuccess of this piece, when first produced, the following account is given\nin the notes to _The Dunciad_, and quoted by Johnson in his _Lives of the\nPoets_: \"This piece was received with greater applause than was ever\nknown. Besides being acted in London sixty-three days without\ninterruption, and renewed the next season with equal applause, it spread\ninto all the great towns of England; was played in many places to the\nthirtieth and fortieth time; at Bath and Bristol, &c. fifty. It made its\nprogress into Wales, Scotland, and Ireland, where it was performed\ntwenty-four days successively. The ladies carried about with them the\nfavourite songs of it in fans, and houses were furnished with it in\nscreens. The fame of it was not confined to the author only. The person\nwho acted Polly, till then obscure, became all at once the favourite of\nthe town;[50] her pictures were engraved and sold in great numbers; her\nlife written, books of letters and verses to her published, and pamphlets\nmade even of her sayings and jests. Furthermore, it drove out of England,\nfor that season, the Italian Opera, which had carried all before it for\nten years.\" Dr. Johnson, in his life of the author, says, that Herring,\nafterwards Archbishop of Canterbury, censured the opera, as giving\nencouragement, not only to vice, but to crimes, by making the highwayman\nthe hero, and dismissing him at last unpunished; and adds, that it was\neven said, that after the exhibition the gangs of robbers were evidently\nmultiplied. The Doctor doubts the assertion, giving as his reason that\nhighwaymen and housebreakers seldom frequent the playhouse, and that it\nwas not possible for any one to imagine that he might rob with safety,\nbecause he saw Macheath reprieved upon the stage. But if Johnson had\nwished to be convinced, he might very easily have discovered that\nhighwaymen and housebreakers did frequent the theatre, and that nothing\nwas more probable than that a laughable representation of successful\nvillany should induce the young and the already vicious to imitate it.\nBesides, there is the weighty authority of Sir John Fielding, the chief\nmagistrate of Bow Street, who asserted positively, and proved his\nassertion by the records of his office, that the number of thieves was\ngreatly increased at the time when that opera was so popular.\n\n[50] Lavinia Fenton, afterwards Duchess of Bolton.\n\nWe have another instance of the same result much nearer our own times.\nSchiller's _Räuber_, that wonderful play, written by a green youth,\nperverted the taste and imagination of all the young men in Germany. An\naccomplished critic of our own country (Hazlitt), speaking of this play,\nsays it was the first he ever read, and such was the effect it produced on\nhim, that \"it stunned him, like a blow.\" After the lapse of\nfive-and-twenty years, he could not forget it; it was still, to use his\nown words, \"an old dweller in the chambers of his brain,\" and he had not\neven then recovered enough from it to describe how it was. The\nhigh-minded, metaphysical thief, its hero, was so warmly admired, that\nseveral raw students, longing to imitate a character they thought so\nnoble, actually abandoned their homes and their colleges, and betook\nthemselves to the forests and the wilds to levy contributions upon\ntravellers. They thought they would, like Moor, plunder the rich, and\ndeliver eloquent soliloquies to the setting sun or the rising moon;\nrelieve the poor when they met them, and drink flasks of Rhenish with\ntheir free companions in rugged mountain passes, or in tents in the\nthicknesses of the forests. But a little experience wonderfully cooled\ntheir courage; they found that real, everyday robbers were very unlike the\nconventional banditti of the stage, and that three months in prison, with\nbread and water for their fare, and damp straw to lie upon, was very well\nto read about by their own firesides, but not very agreeable to undergo in\ntheir own proper persons."
+    },
+    {
+      "title": "Degree of Harm Scales with Medium and Audience",
+      "concept": null,
+      "category": "behavioral-bias",
+      "tags": [
+        "medium-effect",
+        "audience-class",
+        "dramatization",
+        "contagion-intensity",
+        "poetry-vs-stage",
+        "penny-theatres"
+      ],
+      "synopsis": "The intensity of crowd imitation depends on how vividly a narrative is dramatized (mere verse vs. full stage performance with scenery and music) and on the audience's social conditions, with poorer, idle audiences at penny theatres most susceptible to imitating crime.",
+      "signals": [
+        "compare purely verbal/poetic admiration (low behavioral follow-through) against fully dramatized spectacle (high follow-through)",
+        "audience composition skewed toward idle, impressionable, or economically desperate groups",
+        "repeated re-staging of real recent events (e.g. a notorious crime) purely for entertainment"
+      ],
+      "psychology": "Vivid sensory dramatization combined with an audience already predisposed to deviance compounds imitation risk, whereas purely verbal or poetic admiration rarely converts to action.",
+      "keywords": {
+        "chart": [
+          "retail-driven speculative frenzy",
+          "low-quality participant surge"
+        ],
+        "news_sentiment": [
+          "tabloid or sensationalized coverage",
+          "content targeting vulnerable or unsophisticated audiences",
+          "dramatized retelling of real events"
+        ]
+      },
+      "content": "Lord Byron, with his soliloquising, high-souled thieves, has, in a slight\ndegree, perverted the taste of the juvenile rhymers of his country. As\nyet, however, they have shewn more good sense than their fellows of\nGermany, and have not taken to the woods or the highways. Much as they\nadmire Conrad the Corsair, they will not go to sea, and hoist the black\nflag for him. By words only, and not by deeds, they testify their\nadmiration, and deluge the periodicals and music-shops of the land with\nverses describing pirates' and bandits' brides, and robber adventures of\nevery kind.\n\nBut it is the playwright who does most harm; and Byron has fewer sins of\nthis nature to answer for than Gay or Schiller. With the aid of scenery,\nfine dresses and music, and the very false notions they convey, they\nvitiate the public taste, not knowing,\n\n\"Vulgaires rimeurs!\nQuelle force ont les arts pour demolir les moeurs.\"\n\nIn the penny theatres that abound in the poor and populous districts of\nLondon, and which are chiefly frequented by striplings of idle and\ndissolute habits, tales of thieves and murderers are more admired, and\ndraw more crowded audiences, than any other species of representation.\nThere the footpad, the burglar, and the highwayman are portrayed in their\nnatural colours, and give pleasant lessons in crime to their delighted\nlisteners. There the deepest tragedy and the broadest farce are\nrepresented in the career of the murderer and the thief, and are applauded\nin proportion to their depth and their breadth. There, whenever a crime of\nunusual atrocity is committed, it is brought out afresh, with all its\ndisgusting incidents copied from the life, for the amusement of those who\nwill one day become its imitators."
+    },
+    {
+      "title": "Reading About Rogues Rarely Incites Imitation",
+      "concept": null,
+      "category": "behavioral-bias",
+      "tags": [
+        "fiction",
+        "low-risk-admiration",
+        "contrast",
+        "imaginative-engagement",
+        "no-imitation"
+      ],
+      "synopsis": "Unlike staged drama, merely reading fictional or poetic accounts of famous outlaws satisfies audience fascination without translating into real imitation, since the engagement stays imaginative rather than experiential.",
+      "signals": [
+        "widespread public fascination with a rogue's story expressed only through reading or discussion, not action",
+        "no corresponding rise in the imitated behavior despite the narrative's popularity"
+      ],
+      "psychology": "Passive imaginative consumption of a narrative can channel admiration harmlessly, in contrast to immersive spectacle that primes actual behavioral imitation.",
+      "keywords": {
+        "chart": [
+          "speculative interest without capital deployed",
+          "talk without follow-through"
+        ],
+        "news_sentiment": [
+          "curiosity or fascination coverage",
+          "no reported increase in copycat activity"
+        ]
+      },
+      "content": "With the mere reader the case is widely different; and most people have a\npartiality for knowing the adventures of noted rogues. Even in fiction\nthey are delightful: witness the eventful story of Gil Blas de Santillane,\nand of that great rascal Don Guzman d'Alfarache. Here there is no fear of\nimitation. Poets, too, without doing mischief, may sing of such heroes\nwhen they please, wakening our sympathies for the sad fate of Jemmy\nDawson, or Gilderoy, or Macpherson the Dauntless; or celebrating in\nundying verse the wrongs and the revenge of the great thief of Scotland,\nRob Roy. If, by the music of their sweet rhymes, they can convince the\nworld that such heroes are but mistaken philosophers, born a few ages too\nlate, and having both a theoretical and practical love for\n\n\"The good old rule, the simple plan,\nThat they should take who have the power,\nThat they should keep who can;\"\n\nthe world may perhaps become wiser, and consent to some better\ndistribution of its good things, by means of which thieves may become\nreconciled to the age, and the age to them. The probability, however,\nseems to be, that the charmers will charm in vain, charm they ever so\nwisely."
+    },
+    {
+      "title": "Trial by Combat: Crowd Belief That Might Makes Right",
+      "concept": "Trial by Combat (Judicial Duel)",
+      "category": "general",
+      "tags": [
+        "might-makes-right",
+        "crowd-belief",
+        "primitive-justice",
+        "institutionalization",
+        "legal-spread",
+        "superstition"
+      ],
+      "synopsis": "Early European societies resolved unprovable disputes through single combat, on the crowd-wide belief that divine favor and victory would fall to whoever's cause was just, and the practice spread and became codified into law across centuries.",
+      "signals": [
+        "disputes settled by contest or combat rather than evidence",
+        "legal codification of a superstitious belief (e.g. victory equals divine judgment)",
+        "a practice spreading from one ruler's law across a wider empire",
+        "narrowing of eligible participants over time (exemptions for women, the sick, the elderly, clergy)"
+      ],
+      "psychology": "A warrior culture's crowd equates courage and victory with moral and legal righteousness, so an unproven accusation is settled by physical contest rather than facts, and cowardice is read as evidence of other vices, including treachery.",
+      "keywords": {
+        "chart": [
+          "survivorship taken as validation",
+          "winner-takes-all resolution of a disputed claim"
+        ],
+        "news_sentiment": [
+          "appeal to force or dominance as proof of legitimacy",
+          "codified superstition written into law",
+          "historical precedent of trial by combat"
+        ]
+      },
+      "content": "There was an ancient sage philosopher,\nWho swore the world, as he could prove,\nWas mad of fighting.--_Hudibras_.\n\nMost writers, in accounting for the origin of duelling, derive it from the\nwarlike habits of those barbarous nations who overran Europe in the early\ncenturies of the Christian era, and who knew no mode so effectual for\nsettling their differences as the point of the sword. In fact, duelling,\ntaken in its primitive and broadest sense, means nothing more than\ncombating, and is the universal resort of all wild animals, including man,\nto gain or defend their possessions, or avenge their insults. Two dogs who\ntear each other for a bone, or two bantams fighting on a dunghill for the\nlove of some beautiful hen, or two fools on Wimbledon Common, shooting at\neach other to satisfy the laws of offended honour, stand on the same\nfooting in this respect, and are each and all mere duellists. As\ncivilisation advanced, the best-informed men naturally grew ashamed of\nsuch a mode of adjusting disputes, and the promulgation of some sort of\nlaws for obtaining redress for injuries was the consequence. Still there\nwere many cases in which the allegations of an accuser could not be\nrebutted by any positive proof on the part of the accused; and in all\nthese, which must have been exceedingly numerous in the early stages of\nEuropean society, the combat was resorted to. From its decision there was\nno appeal. God was supposed to nerve the arm of the combatant whose cause\nwas just, and to grant him the victory over his opponent. As Montesquieu\nwell remarks,[51] this belief was not unnatural among a people just\nemerging from barbarism. Their manners being wholly warlike, the man\ndeficient in courage, the prime virtue of his fellows, was not\nunreasonably suspected of other vices besides cowardice, which is\ngenerally found to be co-existent with treachery. He, therefore, who\nshewed himself most valiant in the encounter was absolved by public\nopinion from any crime with which he might be charged. As a necessary\nconsequence, society would have been reduced to its original elements, if\nthe men of thought, as distinguished from the men of action, had not\ndevised some means for taming the unruly passions of their fellows. With\nthis view, governments commenced by restricting within the narrowest\npossible limits the cases in which it was lawful to prove or deny guilt by\nthe single combat. By the law of Gondebaldus king of the Burgundians,\npassed in the year 501, the proof by combat was allowed in all legal\nproceedings in lieu of swearing. In the time of Charlemagne, the\nBurgundian practice had spread over the empire of the Francs, and not only\nthe suitors for justice, but the witnesses, and even the judges, were\nobliged to defend their cause, their evidence, or their decision at the\npoint of the sword. Louis the Debonnaire, his successor, endeavoured to\nremedy the growing evil by permitting the duel only in appeals of felony,\nin civil cases, or issue joined in a writ of right, and in cases of the\ncourt of chivalry, or attacks upon a man's knighthood. None were exempt\nfrom these trials but women, the sick and the maimed, and persons under\nfifteen or above sixty years of age. Ecclesiastics were allowed to produce\nchampions in their stead. This practice in the course of time extended to\nall trials of civil and criminal cases, which had to be decided by battle.\n\n[51] _Esprit des Loix_, liv. xxviii. chap. xvii."
+    },
+    {
+      "title": "Institutional Pushback Curbs an Entrenched Crowd Practice",
+      "concept": null,
+      "category": "behavioral-bias",
+      "tags": [
+        "institutional-intervention",
+        "regulatory-curb",
+        "excommunication",
+        "entrenched-practice",
+        "top-down-correction",
+        "unintended-loophole"
+      ],
+      "synopsis": "The clergy opposed dueling as irrational and destructive, using church councils to excommunicate participants and spectators and to threaten rulers who tolerated it, illustrating how an outside institution can push back against an entrenched, crowd-sanctioned but irrational practice, though the remedy can backfire.",
+      "signals": [
+        "an authority (church, regulator) formally condemns a widespread accepted practice",
+        "penalties extended not just to direct participants but to enablers, spectators, or rulers who tolerate it",
+        "the intervention's design creates an unintended loophole that can prolong the very practice it targets"
+      ],
+      "psychology": "Institutions with moral or regulatory authority attempt top-down correction of a self-reinforcing crowd behavior, though poorly designed sanctions can be undermined by the very incentives they create.",
+      "keywords": {
+        "chart": [
+          "regulatory crackdown reversal",
+          "enforcement-driven unwind"
+        ],
+        "news_sentiment": [
+          "regulator condemns market practice",
+          "sanctions extended to participants and enablers",
+          "loophole undermines a crackdown"
+        ]
+      },
+      "content": "The clergy, whose dominion was an intellectual one, never approved of a\nsystem of jurisprudence which tended so much to bring all things under the\nrule of the strongest arm. From the first they set their faces against\nduelling, and endeavoured, as far as the prejudices of their age would\nallow them, to curb the warlike spirit, so alien from the principles of\nreligion. In the Council of Valentia, and afterwards in the Council of\nTrent, they excommunicated all persons engaged in duelling; and not only\nthem, but even the assistants and spectators, declaring the custom to be\nhellish and detestable, and introduced by the devil for the destruction\nboth of body and soul. They added also, that princes who connived at duels\nshould be deprived of all temporal power, jurisdiction, and dominion over\nthe places where they had permitted them to be fought. It will be seen\nhereafter that this clause only encouraged the practice which it was\nintended to prevent."
+    }
+  ]
+}

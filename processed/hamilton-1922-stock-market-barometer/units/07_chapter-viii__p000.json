@@ -1,0 +1,183 @@
+{
+  "book": "hamilton-1922-stock-market-barometer",
+  "chapter": "07_chapter-viii",
+  "passage": 0,
+  "units": [
+    {
+      "title": "Manipulation Confined to Secondary and Daily Movements",
+      "concept": "Dow Theory — Primary, Secondary, and Daily Movements",
+      "category": "trend-framework",
+      "tags": [
+        "dow-theory",
+        "manipulation",
+        "secondary-reaction",
+        "daily-fluctuation",
+        "bullish",
+        "bearish",
+        "individual-stocks",
+        "primary-trend"
+      ],
+      "synopsis": "Manipulation cannot meaningfully affect the primary bull or bear market as reflected in the averages, but individual stocks or small groups can be manipulated during secondary reactions/rallies or daily fluctuations, as seen in professional 'scalping' raids on a leading issue.",
+      "signals": [
+        "A concentrated raid on a single leading/bellwether issue within a group, rather than broad-based movement",
+        "Sharp temporary moves in an individual stock or small group during a secondary swing that are not confirmed by the broad averages",
+        "Shake-outs of weak holders or forced short-covering concentrated in one name"
+      ],
+      "psychology": "Manipulators exploit weak holders' fear and short-sellers' need to cover during secondary swings, but cannot overpower the broad, aggregate forces that drive the primary trend.",
+      "keywords": {
+        "chart": [
+          "averages diverging from individual stock",
+          "secondary reaction",
+          "daily fluctuation",
+          "leading issue spike"
+        ],
+        "news_sentiment": [
+          "stock manipulation",
+          "short squeeze",
+          "bear raid",
+          "pool operation"
+        ]
+      },
+      "content": "IT has been shown that, for all practical purposes, manipulation has, and can have, no real effect in the main or primary movement of the stock market, as reflected in the averages. In a primary bull or bear market the actuating forces are above and beyond manipulation. But in the other movements of Dow's theory, a secondary reaction in a bull market or the corresponding secondary rally in a bear market, or in the third movement (the daily fluctuation) which goes on all the time, there is room for manipulation, but only in individual stocks, or in small groups, with a well-recognized leading issue. A raid upon the oil group, or upon the bear account in it, with special attention to Mexican Petroleum, may easily have a striking temporary effect. It shakes out some weak holders or it forces a few bears to cover, as the case may be. This sort of professional \"scalping\" is often in evidence in a secondary swing — for good reasons."
+    },
+    {
+      "title": "The Professional Exploits Overextended Markets; The Gambler Follows Tips",
+      "concept": "Overbought/Oversold Sentiment Extremes",
+      "category": "behavioral-bias",
+      "tags": [
+        "overbought",
+        "oversold",
+        "tips",
+        "hunches",
+        "short-covering",
+        "loan-crowd",
+        "backwardation",
+        "retail-speculator"
+      ],
+      "synopsis": "Every primary market tends to overrun itself until 'too much company' crowds the bull side or too many shorts crowd the bear side (signaled by a loan-crowd premium), giving professionals the chance to buy an oversold market or test an overbought one, while uninformed small speculators trading on tips and hunches without study consistently lose.",
+      "signals": [
+        "A crowded bull consensus with excessive speculative buying ('too much company on the bull side')",
+        "A crowded short position evidenced by a premium ('backwardation') to borrow stock in the loan crowd",
+        "Professional buying into an oversold market, or 'testing sales' against a market that has been bought too aggressively"
+      ],
+      "psychology": "The crowd's tendency to overrun a trend, either excess bulls or excess shorts, creates the professional's opportunity; the small gambler acts on secondhand tips and hunches without study, unable to distinguish good information from bad, and predictably loses.",
+      "keywords": {
+        "chart": [
+          "extended trend",
+          "crowded long positioning",
+          "short interest spike",
+          "loan crowd premium"
+        ],
+        "news_sentiment": [
+          "short interest data",
+          "bull sentiment extreme",
+          "stock loan rate premium",
+          "retail speculation tips"
+        ]
+      },
+      "content": "Every primary market, bull or bear, tends to overrun itself. As the traders say, there gets to be too much company on the bull side; or conversely, the \"loan crowd\" shows that too many shorts are borrowing stocks. There is even a premium for lending them, corresponding to what is called a \"backwardation\" in London. This is the professional's chance. He buys in a market which is oversold or, with testing sales, he tries out the strength of a market which has been bought not wisely but too well. The small speculator, and more particularly the small gambler, suffers at the hands of the professional. He is a follower of \"tips\" and \"hunches.\" He has made no real study of the things in which he trades. He takes his information without discrimination at second hand, lacking the ability to distinguish good from bad. He has no business in the market, in the first place, and it could get along very well without him. It is a great mistake to suppose that it is he, or people like him, who keep the Stock Exchange houses in business. Every one of these will tell you that their customers are becoming better informed all the time. Of course if ignorant people will sit in a game requiring expert knowledge, against others who understand the game perfectly, they can blame their losses on no one but themselves. They do, in fact, audibly blame Wall Street. A substantial part of the time of most brokers is consumed in protecting people from themselves. It is a thankless job. A fool and his money are soon parted."
+    },
+    {
+      "title": "Speculation Is Not Zero-Sum; Losers Blame Wall Street",
+      "concept": "Loss Aversion and Blame Externalization",
+      "category": "behavioral-bias",
+      "tags": [
+        "loss-aversion",
+        "weak-holders",
+        "blame",
+        "rationalization",
+        "bull-market",
+        "secondary-reaction",
+        "scapegoating"
+      ],
+      "synopsis": "In a bull market losses are not required for others' gains — weak holders shaken out in secondary reactions merely miss part of their profits, while late buyers chasing possibilities without regard to value get hurt at the top; unsuccessful speculators typically blame 'Wall Street,' specialists, and floor traders instead of their own lack of study.",
+      "signals": [
+        "Weak holders selling out during a secondary reaction, missing further upside",
+        "Late-stage buying driven by hope of finding a greater fool rather than by underlying value",
+        "Public rhetoric blaming brokers, specialists, or floor traders for personal trading losses"
+      ],
+      "psychology": "Losing speculators externalize blame onto the market's mechanics or its professionals rather than recognizing their own lack of preparation; loss aversion and ego protection drive the search for a scapegoat instead of self-examination.",
+      "keywords": {
+        "chart": [
+          "secondary reaction shakeout",
+          "blow-off top buying climax"
+        ],
+        "news_sentiment": [
+          "blaming wall street",
+          "retail investor losses",
+          "speculator complaints",
+          "market scapegoat"
+        ]
+      },
+      "content": "But it must be obvious that this is no part of the main current of speculation. It bears about the same relation to that current that the daily fluctuation does to the primary market movement. There are, of course, varying degrees of knowledge, but it is a vital mistake to suppose that speculation in stocks (for the rise at least) is a sort of gamble in which no one can win unless there is an equivalent loss by somebody else. There need be no such loss in a bull market. The weak holders who are shaken out in the secondary reactions miss a part of their profits; and, in the culmination of such a movement, a great many people who have lost sight of values and are buying on possibilities only, with the latent hope that they may unload on somebody more covetous than themselves, are apt to get hurt.\n\nSo far as blaming Wall Street is concerned, it seems to have become a case of giving a dog a bad name and hanging him. The defaulting bank employee usually pleads something of the kind. All his transactions and contracts are matters of record; but how seldom the court asks him for an exact statement of his speculative account. He says nothing about fast women and slow horses, or the many other devious ways of spending other people's money. He pleads that he was \"robbed in Wall Street,\" and sentimental people take him back to their hearts, registering horror at the temptations of the wicked financial district, whose simplest functions they have not been at the pains to understand.\n\nA small and unsuccessful speculator, chagrined at his inability to make money in the stock market but failing to understand the real reason, picks up a vocabulary of technical phrases which is apt to delude people who know even less of the stock market than himself. He is fond of denouncing the \"specialist\" and the \"floor trader.\" He classes them with the croupiers of a gambling house, and says that they are not even as respectable as that because their dealer's chance is extortionately larger. To take the floor trader first, it may be pointed out that his small but real advantage only stands him in good stead against the novice who is trying to snatch quick profits in an active market by the merest guessing. No competent broker encourages the outsider to do anything of the kind, and the brokers of my fairly exhaustive acquaintance in Wall Street do their best to get rid of a customer who is apt to be a liability rather than an asset, and is always a nuisance."
+    },
+    {
+      "title": "The Floor Trader's Bid-Ask Edge and the Danger of Bucket Shops",
+      "concept": "Market Turn (Bid-Ask Spread) Advantage",
+      "category": "general",
+      "tags": [
+        "bid-ask-spread",
+        "market-turn",
+        "floor-trader",
+        "commission",
+        "bucket-shop",
+        "microstructure",
+        "execution-cost"
+      ],
+      "synopsis": "A floor trader profits from the small 'market turn' (bid-ask spread, roughly a quarter point) plus zero commission, an edge outside speculators cannot overcome once commissions and the spread are added; illegitimate 'bucket shops,' which never actually execute trades, exploit this same structural disadvantage to fleece a constant stream of new customers.",
+      "signals": [
+        "A persistent bid-ask spread ('market turn') of roughly a quarter of one per cent on an active stock",
+        "An outside trader attempting to scalp small quick profits despite paying commission both ways plus the spread",
+        "An unregulated 'bucketing' operation offering trades that are never actually executed in the market"
+      ],
+      "psychology": "The floor trader's structural cost advantage makes short-term scalping a losing proposition for outsiders; bucket shops prey on speculators' overconfidence in guessing short-term price turns by offering them odds stacked heavily against them.",
+      "keywords": {
+        "chart": [
+          "bid ask spread",
+          "tick size",
+          "quick scalp trade"
+        ],
+        "news_sentiment": [
+          "bucket shop fraud",
+          "stock exchange floor trader rules",
+          "brokerage commission structure"
+        ]
+      },
+      "content": "There is no intention here to write a textbook on the practice of Wall Street and the Stock Exchange. There are excellent books covering that field. All that is necessary is to make sufficiently clear the mechanics of our barometer, and especially those things which may be assumed, rightly or wrongly, to influence it. It is sufficient to say, therefore, that a \"floor trader\" is necessarily a member of the Stock Exchange, and is usually a partner in a brokerage house. He unaffectedly operates for himself. He pays himself no commission, and he is at an advantage over the outside speculator in the matter of the market turn, which is, of course, the difference between the bid and asked price in the market. The more active the stock the closer this turn is, but it may be averaged at a quarter of one per cent. Assuming that the price of United States Steel common is 90⅛ bid and 90¼ asked, the customer who gives an order to sell cannot expect to get better than 90⅛, while, if he wishes to buy, he must pay 90¼. The floor trader can often save this turn or part of it for himself — not, of course, against a customer. He may be able to deal at 90⅛ or even to sell at the asked price. Whatever he does has its effect in the daily fluctuation. In practice it means that the floor trader can afford to trade for a quick turn where the outsider cannot. In daily custom the trader goes home at the close with his book even, not hesitating to take an occasional loss, or glad to come out even.\n\n\"Bucketing\"\n\nIt is obvious then that the floor trader, snatching a turn of a point or so, has an advantage. If the customer tried to do it he would have the broker's commissions of a legal eighth per cent each way against him, with the market turn of a quarter per cent; so that, as a mere gamble, he would be betting heavy odds on an even-money chance. A \"bucket shop\" would encourage him to do that, because the keeper of such an establishment works on the theory of new customers all the time, fleecing them as thoroughly as possible while he has the chance. None of his orders is really executed in the stock market; so that he himself pockets this extortionate dealer's chance. But we are considering the Stock Exchange itself, and its speculative market as a trade barometer. Bucketing is no part of the Stock Exchange's business, and the police can stop it elsewhere — if they choose."
+    },
+    {
+      "title": "Value-Based Customers Endure; Specialists Operate on Honor",
+      "concept": null,
+      "category": "general",
+      "tags": [
+        "value-investing",
+        "margin",
+        "buy-and-hold",
+        "specialist",
+        "stop-loss-order",
+        "reputation",
+        "honor-system"
+      ],
+      "synopsis": "Customers who buy on sound value with adequate margin and hold for the long term become satisfied lifelong clients, refuting the notion that outsiders inevitably lose; successful traders stay quiet while losers talk too much, and specialists on the floor — who hold confidential stop-loss orders and trade purely on verbal honor — have every incentive to protect their reputation rather than abuse their position.",
+      "signals": [
+        "Customer buying with ample margin or paying outright, based on studied value rather than tips",
+        "Long-tenured brokerage relationships (years to decades) as evidence of client satisfaction",
+        "A specialist holding stop-loss orders below the market in an issue, with floor transactions executed purely by word of mouth"
+      ],
+      "psychology": "Discretion and quiet confidence mark the successful speculator, while the unsuccessful compulsively discuss and rationalize their losses; specialists' entire livelihood depends on an honor system, making the mere suspicion of abusing confidential order information self-defeating.",
+      "keywords": {
+        "chart": [
+          "stop-loss order cluster below market",
+          "long-term accumulation"
+        ],
+        "news_sentiment": [
+          "specialist system integrity",
+          "stop-loss order abuse allegations",
+          "brokerage client retention",
+          "value investing long-term hold"
+        ]
+      },
+      "content": "Commission both ways and the market turn do not amount to much if the customer is buying on values, with ample margin, or with the ability to pay for his stock outright, together with the tested belief that the stock he has bought bids fair to look attractive at much higher figures. He is the sort of customer the Stock Exchange houses strive to serve. A house which was in continuous business since 1870 has recently changed its name. It had at least one customer who had been on the books for fifty years, and many for twenty years and longer. This does not look as if the outsider always lost money in Wall Street, or as if the conditions of business made losses inevitable.\n\nA brokerage house, like any other business, works to get new clients all the time, exactly as a paper or magazine works to get new subscribers. But the experienced broker will tell you that while advertising methods will bring the customers, nothing but disinterested service will keep them. I have often noticed that the really successful man in Wall Street is curiously inarticulate. Experience has taught him to keep his tongue between his teeth, and he is not at all communicative. The unsuccessful seem to be unable to keep their losses to themselves, in most cases, and it is usually found that they are thus articulate from a radical defect in character. They habitually do too much talking and too little thinking.\n\nNo Apology Offered or Required\n\nThis is not an apology for the stock market. Our old friend, our unwilling stepfather, George III, was not renowned for his wit. But when he was offered the dedication of Bishop Watson's celebrated Apology for the Bible he asked if the Bible needed an apology? Let us, therefore, content ourselves with merely explaining that part of the mechanism of the stock market which should be understood for a full comprehension of the nature and usefulness of the barometer of the country's business.\n\n\"Specialists\" in particular stocks, corresponding in a way to the \"jobber,\" or more nearly the \"dealer\" in the London Stock Exchange, the brokers on the floor who limit their transactions to one or two active issues and are entrusted with orders in those issues by other brokerage houses, are little understood and much vilified. It is falsely assumed that they habitually, or at least occasionally, abuse their confidential position. The specialist has \"stop-loss\" selling orders in a number of stocks at a point or so below the market price, from brokers instructed to limit their customers' losses in the event of an unexpected decline. It is suggested that the specialist, for his own advantage, brings about that decline. The answer is that even the suspicion of such dealing would cost him his business and his reputation. It recently cost a member his seat on the Exchange, the only instance I recall.\n\nTransactions on the floor are by word of mouth, without the passage of a written contract or even the presence of witnesses. The honor of the parties is absolute, and I can hardly recall a case where it was called in question. There must necessarily be occasional misunderstandings, but these are referred for adjustment in the usual way. The specialist could not stay in business if he did not have the interests of the brokers who employ him as much at heart as any other agent in a like position. His very living and standing in business depend upon it."
+    }
+  ]
+}

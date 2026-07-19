@@ -1,0 +1,180 @@
+{
+  "book": "hamilton-1922-stock-market-barometer",
+  "chapter": "18_chapter-xix",
+  "passage": 0,
+  "units": [
+    {
+      "title": "Manufactured Demand: The Amalgamated Copper 'Oversubscription' Fraud",
+      "concept": "Pump and Dump",
+      "category": "behavioral-bias",
+      "tags": [
+        "manipulation",
+        "ipo",
+        "oversubscription",
+        "greed",
+        "distribution",
+        "fraud",
+        "equity",
+        "bullish-narrative"
+      ],
+      "synopsis": "Promoters of Amalgamated Copper's 1899 flotation spread false claims that the $75,000,000 issue was 'five times oversubscribed' to create an illusion of overwhelming demand, even as the stock traded at a steep discount within weeks, exposing the flotation as a manufactured-demand fraud.",
+      "signals": [
+        "reports of extreme multiple oversubscription on a new issue",
+        "stock trading at a heavy discount to issue price within weeks of a supposedly successful offering",
+        "capital raised far exceeding the honest value of underlying assets being acquired",
+        "a major, reputable bank sponsoring a dubious flotation to lend it credibility"
+      ],
+      "psychology": "Promoters exploit the crowd's fear of missing out by publicizing fabricated demand figures, banking on the public's tendency to chase what appears to be a wildly popular offering rather than question the underlying value.",
+      "keywords": {
+        "chart": [
+          "post-ipo price decline",
+          "new issue discount to offer price",
+          "low float pump"
+        ],
+        "news_sentiment": [
+          "oversubscribed ipo",
+          "blind pool flotation",
+          "promoter distribution",
+          "overcapitalized issue"
+        ]
+      },
+      "content": "T has been shown in previous discussions how rela-\ntively unimportant stock market manipulation is.\nBut history presents some striking instances of manip-\nulation, and much was possible in the Wall Street of\ntwo decades back which would not be feasible or toler-\nated to-day. It would not, for instance, be within the\nbounds of possibility to manipulate either the Steel\nstocks or Amalgamated Copper for distribution to-day\nas they were undoubtedly manipulated by James R.\nKeene twenty-one years ago. These two stocks are\nmerely offered for example, and it is not to be assumed\nthat I am placing them on a parity. There was an\narrogant impudence about the distribution of Amalga-\nmated Copper which makes me hot all over, even now.\nI remember that I criticized it, with all the freedom the\nlaw (and Charles H. Dow) allowed, at the time it\nwas in progress.\n\nConceived in Sin\n\nThe Amalgamated Copper Company was conceived\nin sin and born under similar auspices. It was offered\nfor subscription with a capital of $75,000,000 early\nIn 1899, and the subscription books closed on May 4th\nof that year. A number of ''newspapers,'* of a kind\nnow happily defunct, reported that the stock had been\n\"five times oversubscribed I\" It did not sound prob-\nable, with the stock selling at a heavy discount in less\nthan a month. The general stock market was on the\ndown grade then. It did not turn until the summer of\nthe following year. Of all the contemporary com-\nments on that disreputable exploit those of the Boston\nNews Bureau, which flatly refused to be humbugged,\nwere about the most vitriolic. Here is one of them,\npublished less than a month after the fivefold \"over-\nsubscription.\" On June i, 1899, the Boston News\nBureau said:\n\n\"The drop in Amalgamated Copper stock which was the\nfeature of the trading in outside securities yesterday, was par-\nticularly appropriate at this time when the general railway\nlist is on the down grade. Many shrewd observers in Wall\nStreet contend that the formation of the Amalgamated Copper\nCompany was the red flag which warned conservative investors\nand speculators away from the security market; that a blind\npool calling for a capital of $75,000,000 should be oversub-\nscribed five times was an indication to the better element of\nspeculators that the public lost its head and the crash would\nnot be far distant.\n\n\"One of the worst features of the whole case is that the\nNational City Bank, which is the largest institution of its kind\nin this country, should have stood sponsor for such a transac-\ntion,\" etc., etc.\n\nAmalgamated Copper\n\nIt will be seen that, in spite of all the flubdub circu-\nlated about \"oversubscription,\" the flotation had been\na failure. The Boston News Bureau continued to com-\nment upon *\"Thc Amalgamated Fiasco,'' \"Promises\ntnd Predictions Against Realities,\" \"The Humor and\nPathos of Copper Promises,\" in an acridly humorous\nvein. In the same month of June there were rumors\nthat control of the Anaconda company had been pur-\nchased by the organizers of Amalgamated Copper,\nfor something like $45 a share, though it was quoted\nat $70 a share by the time Amalgamated was floated,\nand was said to be going into the new Amalgamated\ncompany at $100 a share. The same Boston article\npoints out that the $75,000,000 capital of Amalga-\nmated Copper should have been sufficient to pay for\nthe entire capital of the constituent companies,\nalthough only a control, presumably 51 per cent, was\ndeclared to have been acquired. The whole transac-\ntion was so raw that in the better Wall Street of to-day\nit seems almost unbelievable."
+    },
+    {
+      "title": "Distribution Needs a Willing Buyer: Steel vs. Copper",
+      "concept": null,
+      "category": "psychology",
+      "tags": [
+        "distribution",
+        "public-demand",
+        "fundamentals",
+        "contrast",
+        "insider-selling",
+        "bullish",
+        "bearish"
+      ],
+      "synopsis": "Hamilton contrasts Keene's distribution of U.S. Steel — a stock the public genuinely wanted, backed by real and growing earnings — with Amalgamated Copper, which had no organic demand and had to be forced onto an unwilling market, arguing that skillful distribution is far harder when underlying demand for the stock is not real.",
+      "signals": [
+        "genuine, growing earnings/surplus supporting a 'watered' capitalization versus none",
+        "a public that already wants to own the stock versus one that must be talked into it",
+        "comparing the relative ease of distributing two superficially similar manipulated flotations"
+      ],
+      "psychology": "Distribution is effortless when the crowd already desires the asset for legitimate reasons; when public demand is absent, the operator must manufacture desire artificially, which is a far more difficult and cynical exercise than simply meeting an existing appetite.",
+      "keywords": {
+        "chart": [
+          "distribution into strength",
+          "insider selling with rising earnings",
+          "forced distribution low demand"
+        ],
+        "news_sentiment": [
+          "earnings surplus growth",
+          "book value versus offer price",
+          "capitalization water claims"
+        ]
+      },
+      "content": "In the latter part of 1904, three years after the\nmanipulated distribution of the stock by James R.\nKeene had taken place, that eminent operator wrote\na letter, which became public, in which he admitted\nthat he distributed, \"for the account of Henry H.\nRogers and associates,\" $22,000,000 of Amalgamated\nCopper (two hundred and twenty thousand shares) at\nprices ranging from ninety to ninety-six. In that letter\nhe indicated the period of distribution with sufficient\nclearness. In the following January I published, in\nThs: Wall Street Journal, an analysis of what he had\nilonei as shown by the recorded sales, under the title\nof \"A Study in Manipulation.\" That analysis did not\ndeal with the ethical question. You cannot say much\nabout the ethics of people who seem to have none. By\ntaking the sales of Amalgamated Copper stock, as\nrecorded on the ticker, together with the names of the\nbrokers executing orders as reported from the Stock\nExchange, and by comparing periods of activity it\nseemed possible to dot Mr. Keene's \"i*s\" and cross\nhis \"t's.\"\n\nIt had the result of making me some enemies in\nWall Street, although, to do James R. Keene justice,\nI do not think he was one of them. I have said before\nthat we were never intimate. But he made oppor-\ntunities to see me at various times after that analysis\nwas published, and nothing I could say seemed to con-\nvince him that I had not had some illicit access to his\nbooks. As he put it, \"Somebody must have leaked.\"\nThe Wall Street of that time, and the nature of his\nown business, made Keene habitually suspicious. His\nmentality was incomplete in the respect that he found\nit hard to believe a simple truth where it depended\nupon the unsupported word of anybody. Really great\nmen, and some children, know when to believe — and\nwhom. Keene was not a great man.\n\nA Difference Between Steel and Copper\n\nLeaving all questions of ethics apart, there was\nprobably nothing more ably done in its day than the\ndistribution of Amalgamated Copper in the stock\nmarket. Keene's handling of United States Steel com-\nmon and preferred will remain an example of con-\nsummate generalship. But in that instance he had the\nenormous advantage of a public which wanted the\nstock he had to sell. It is not true that there was much\nreal \"water\" in the capitalization of Steel. What was\ncalled watered capital was only intelligently antici-\npated growth. United States Steel was floated in\n1901, and three years afterwards was showing a well-\nestablished surplus of 4.9 per cent on the common\nstock sold to the public at fifty, which surplus had been\nmore than doubled by 1905. In an earlier article I\nhave pointed out the genuine book value of the\nstock now.\n\nBut Amalgamated Copper was an utterly different\nproposition. As a work of art the distribution, com-\npared with that of Steel, bears about the relation of\na Meissonier to one of the heroic battle pictures of De\nNeuville. Keene, in his subsequent statement, said\nthat he was reluctant to take the matter in hand. It\nwas not that he had to create a market, as in the case\nof United States Steel conunon and preferred; he had\nto begin his distribution in a market which others had\ndone their stupid best to spoil."
+    },
+    {
+      "title": "Insiders Forced to Buy Their Own Stock: Reluctant Accumulation",
+      "concept": null,
+      "category": "volume",
+      "tags": [
+        "accumulation",
+        "insider-buying",
+        "tape-reading",
+        "volume",
+        "fluctuation-range",
+        "bullish-setup"
+      ],
+      "synopsis": "By tallying recorded ticker sales and price fluctuation ranges over successive weeks in December 1900–January 1901, Hamilton shows that Amalgamated Copper insiders were quietly and reluctantly accumulating stock originally sold to the public, since a general bull market meant outside subscribers were dumping shares back on them.",
+      "signals": [
+        "heavy sales volume without the price making sustained new highs",
+        "a stock unable to hold gains despite a strong prevailing bull market elsewhere",
+        "comparing weekly/period sales totals and price ranges to infer who is really doing the buying"
+      ],
+      "psychology": "Insiders 'accumulating much against their will' shows that even manipulators can be trapped absorbing supply they don't want, while press gossip about 'inside buying' is technically true but misleadingly framed as bullish confirmation rather than forced absorption.",
+      "keywords": {
+        "chart": [
+          "volume climax without breakout",
+          "period-over-period sales comparison",
+          "stock lagging a broad bull market"
+        ],
+        "news_sentiment": [
+          "inside buying rumors",
+          "standard oil crowd accumulating",
+          "court circular gossip"
+        ]
+      },
+      "content": "On analysis of the sales, the first significant period\nseems to be that between December 3, 1900, and about\nthe middle of January, 1901. Taking advantage of\nthe general bull movement which set in shortly before\nthe second election of McKinley, such members of the\npublic as had really subscribed for Amalgamated Cop-\nper originally were unloading on the promoters of the\nenterprise. Certain \"court circulars\" of the time were\ntalking boldly of \"inside buying.\" They were right for\nonce. Insiders were buying because they could not help\nthemselves. They were \"accumulating,\" much against\ntheir will, to judge from the downward movement of\nthe stock. With a knowledge of the backs of the cards\nas well as the faces, the \"Standard Oil crowd\" which\nhatched the company could not conceal their crude and\nclumsy methods. We may here recapitulate the move-\nments and total sales during this period:\nThe opening price December 3, 1900, was 96\n\nSales from December 3d to December\n13th were *..... 160,000\n\nThe fluctuation in that period was from 96 to 90J4\nSales from December 14, 1900, to Jan-\nuary II, 1901, were 295,000\n\nThe fluctuation in that period was from 89 J4 to 96\nWith all this stimulation the closing price on Jan-\nuary II, 1901, was only 91 J^."
+    },
+    {
+      "title": "The Shakeout: Breaking the Market to Disguise Accumulation Before Markup",
+      "concept": "Shakeout",
+      "category": "price-action",
+      "tags": [
+        "shakeout",
+        "bear-raid",
+        "markup",
+        "bullish-reversal",
+        "volume",
+        "disguise",
+        "breakout-prep"
+      ],
+      "synopsis": "Before marking Amalgamated Copper up for public distribution, Keene deliberately hammered the price down on heavy volume, letting gossip paint him as a short-seller, so as to shake out weak holders and hide his true accumulation/markup intentions ahead of the McKinley-era bull advance from the 90s to 128.",
+      "signals": [
+        "a heavy-volume price hammering that pushes a stock to new lows just before a major advance",
+        "market gossip or rumor suggesting the big operator is bearish or short right before a reversal",
+        "narrowing fluctuation and a firmer closing price after the initial hammering, signaling absorption",
+        "price action decoupled from a strong broader bull market context"
+      ],
+      "psychology": "The operator profits by making the crowd believe the opposite of his real position — stimulating fear and short-selling chatter to shake out weak longs cheaply — before riding a genuine bull movement he did not create but positioned himself to exploit.",
+      "keywords": {
+        "chart": [
+          "shakeout before breakout",
+          "high volume down move before uptrend",
+          "false short rumor reversal"
+        ],
+        "news_sentiment": [
+          "operator short rumors",
+          "stock hammered down",
+          "insider raid gossip"
+        ]
+      },
+      "content": "Keene*s First Appearance\n\nKeene*s first appearance seems to have been made\nthen, and he was much too clever not to see that it\nwould be necessary to break the market for the stock\nbefore he put it to a level which would attract the\nspeculative public. The next record is:\nOpening price January 12, 1901 . • . • 91\n\nSales from January 12th to January\n19th • • 70,000\n\nFluctuation in that period from 9254 to 90 J^\n\nClosing price January 19th 90 J4\n\nSales from January 20th to January\n26th 88,000\n\nFluctuation in that period from 92 to 83^\n\nClosing price January 26th 89\n\nThis closing price of January 26th is a tribute to\nKeene's ability. It was a much more real price than\nthe ninety-six momentarily established by the fatuous\n\"insiders\" in the previous December. The beginning\nof Keene's operations is characteristic. There were\ntransactions averaging from twenty thousand to thirty\nthousand shares daily in the third week of January,\n1901, when, on the 20th of the month, the price was\nhammered to eighty-six, fluctuated between 83^ and\n89 on the following day, and tended to settle dowi>\nstolidly at 88j4 on the day after. The gossip obtain-\nable at the time was beneath contempt from a news\npoint of view, but was well calculated to stimulate the\navarice of the public. Everything tended to show\nthat, if Keene was in the market at all, he was raiding\nthe stock for a turn on the bear side. It is not ven*\nturing too far to say that he had previously taken no\ntrouble to cover up his tracks, in order to create exactly\nthat impression.\n\nWhat a Major Bull Swing Made Possible\n\nBut the McKinley boom in the broadening market\nwas well under way. Stocks were in that great swing,.\n80 violently interrupted, but not terminated, by the\nNorthern Pacific comer and. panic of the following\nMay. Nothing could have suited Keene better than\nto have it believed that he was short of a ''Standard\nOil stock.** He admits to hainng sold all the stock\nof the Rogers pool, at prices from ninety to ninety-\nsix, shortly before the advance to one hundred and\ntwenty-eight That advance did not take place until\nthe middle of the following April, but early in March\nthe stock was already selling well above par. I\nassumed, when writing in 1905, that Keene meant that\nthe $22,000,000 of stock was not credited to Rogers\nand his friends at one average price, but perhaps in\na series of large blocks of stock averaging from ninety\nto ninety-six, after allowing for the cost of manipula-\ntion. Some of it was, of course, sold much higher,\nbut we have already seen that some of it was sold\nbelow eighty-four."
+    },
+    {
+      "title": "Letting a Winning Position Ride: Light-Volume Consolidation After Markup",
+      "concept": null,
+      "category": "continuation",
+      "tags": [
+        "continuation",
+        "consolidation",
+        "light-volume",
+        "trend-riding",
+        "patience",
+        "bullish"
+      ],
+      "synopsis": "Once the market had turned in his favor, Keene stopped pressing the stock and let it 'take care of itself' with only occasional bullish stimulus, producing a narrow-range, lighter-volume consolidation near the higher end of the range before the next advance.",
+      "signals": [
+        "narrowing price fluctuation range after an initial advance",
+        "noticeably lighter transaction volume compared to the prior aggressive phase",
+        "price settling and holding near the upper end of a recent range",
+        "occasional deliberate rumor or news stimulus to keep bullish sentiment alive"
+      ],
+      "psychology": "Skilled operators avoid over-forcing a market that is already moving in their favor, understanding that patience and minimal interference preserve gains and set up the next leg, rather than risking a reversal by pushing too hard.",
+      "keywords": {
+        "chart": [
+          "low volume consolidation after uptrend",
+          "narrow range base before continuation",
+          "tight range flag pattern"
+        ],
+        "news_sentiment": [
+          "bullish sentiment stimulus",
+          "operator not pressing the tape",
+          "quiet accumulation phase"
+        ]
+      },
+      "content": "Keene^s Second Stage\n\nKeene was not the man to press the market when\nit was going his way, and there followed a period\nwhere the stock was judiciously allowed to take care\nof itself, with occasional stimulus to cultivate bullish\nsentiment. Transactions were in relatively light vol-\nume. In the next period the extreme fluctuation was\nless than five points, but it is noteworthy that the\nhigher figure was the prevailing price when we see\nKeene^s hand again:\n\nSales January 26th to February 23d. • 110,000\n\nFluctuation in that period. ••• 92^ to 87^"
+    }
+  ]
+}
