@@ -1,0 +1,144 @@
+{
+  "book": "sebi-securities-market-booklet",
+  "chapter": "04_complaint",
+  "passage": 0,
+  "units": [
+    {
+      "title": "Arbitration Mechanism for Investor-Broker Disputes",
+      "concept": "Arbitration Mechanism",
+      "category": "india-context",
+      "tags": [
+        "dispute-resolution",
+        "stock-broker",
+        "investor-protection",
+        "exchange",
+        "grievance",
+        "neutral",
+        "regulatory"
+      ],
+      "synopsis": "Arbitration is a quasi-judicial dispute settlement process available through stock exchanges when a complaint between an investor and stock broker is not resolved satisfactorily via the exchange's regular complaint resolution process.",
+      "signals": [
+        "Complaint not resolved by broker or exchange complaint process",
+        "Either party opts for the arbitration route",
+        "Investor service centre and exchange websites list fees, charges and process details"
+      ],
+      "psychology": "",
+      "keywords": {
+        "chart": [],
+        "news_sentiment": [
+          "SEBI arbitration mechanism",
+          "stock exchange investor arbitration",
+          "broker dispute resolution India"
+        ]
+      },
+      "content": "COMPLAINT\nPage 26\nInformation about Unclaimed Shares/ Unpaid Dividend Amount - IEPF\nArbitration Mechanism\n31\nArbitration refers to a quasi-judicial process of\nsettlement of disputes between Stock Broker and\ninvestor. When one of the parties feels that the\ncomplaint has not been resolved satisfactorily\neither by the other party or through the complaint\nresolution process of the Exchange, the parties\nmay choose the route of arbitration process\navailable with Stock Exchange.\nFor further information regarding the list of\ninvestor service centres, process of arbitration\nand fees and charges involved, you may visit the\nwebsites of respective stock exchanges."
+    },
+    {
+      "title": "Investor Education and Protection Fund (IEPF) for Unclaimed Shares/Dividends",
+      "concept": "Investor Education and Protection Fund (IEPF)",
+      "category": "india-context",
+      "tags": [
+        "iepf",
+        "unclaimed-shares",
+        "unpaid-dividend",
+        "investor-protection",
+        "neutral",
+        "regulatory",
+        "demat"
+      ],
+      "synopsis": "Dividends and shares unpaid or unclaimed for seven consecutive years are transferred to the IEPF Authority, a statutory body under the Companies Act, 2013, from which investors can claim refunds.",
+      "signals": [
+        "Dividend or shares remain unclaimed for seven consecutive years",
+        "Company transfers such amounts/shares to IEPF Authority",
+        "Investor submits a claim to IEPF Authority to recover unpaid dividend or unclaimed shares"
+      ],
+      "psychology": "",
+      "keywords": {
+        "chart": [],
+        "news_sentiment": [
+          "IEPF unclaimed shares",
+          "IEPF unpaid dividend refund",
+          "Investor Education and Protection Fund India"
+        ]
+      },
+      "content": "Investor Education and Protection Fund (IEPF)\nhas been established under Section 125 of\nCompanies Act, 2013 and for promotion of\ninvestors’ awareness and protection of the\ninterests of investors. IEPF Authority is a statutory\nbody, constituted under the provisions of\nCompanies Act, 2013.\nAll dividends and Shares which remain unpaid or\nunclaimed for seven consecutive years, are\ntransferred by respective companies to Investor\nEducation and Protection Fund Authority (IEPF).\nInvestor or his representatives need to submit\ntheir claim to IEPF Authority to receive unpaid\ndividend and/or unclaimed shares.\nFor more details, investors can visit\nhttp://www.iepf.gov.in/IEPF/refund.html\nPage 27"
+    },
+    {
+      "title": "Do's for Investing/Trading in the Securities Market",
+      "concept": null,
+      "category": "risk",
+      "tags": [
+        "best-practices",
+        "risk-management",
+        "kyc",
+        "demat",
+        "contract-note",
+        "neutral",
+        "compliance"
+      ],
+      "synopsis": "A checklist of prudent practices investors should follow, including using registered advisors, verifying contract notes, tracking portfolios, keeping records, transacting via banking channels, and periodically settling accounts.",
+      "signals": [
+        "Consult SEBI-registered Investment Advisor",
+        "Insist on valid contract note/confirmation memo within 24 hours",
+        "Track demat account and portfolio regularly",
+        "Read documents before signing; note all charges/fees/brokerage",
+        "Keep records of signed documents, statements, contract notes, payments",
+        "Pay only through banking channels, never cash",
+        "Keep contact details (mobile, email, address) updated with broker/DP",
+        "Use nomination facility",
+        "Periodically settle running accounts (every 30/90 days) and review them",
+        "Check daily SMS/email from exchange on trades, and monthly statements on funds/securities balances"
+      ],
+      "psychology": "Encourages disciplined, diligence-driven investor behaviour to reduce exposure to fraud, errors, and unmonitored risk.",
+      "keywords": {
+        "chart": [],
+        "news_sentiment": [
+          "SEBI investor dos and don'ts",
+          "demat account safety tips",
+          "contract note verification India"
+        ]
+      },
+      "content": "`\n`\nAnnexures\nANNEXURE – I\n(Do's and Don'ts for investing / trading in securities market)\n32\nYou may consult with a SEBI registered Investment Advisor for your investment needs in\nsecurities market\nInvest in a scheme/product depending upon your investment objective and risk appetite.\nInsist on a valid contract note/ confirmation memo for trades done within 24 hours of the\ntransaction. Keep track of your portfolio in your demat account on a regular basis.\nRead all the documents carefully before signing them.\nYou should carefully note all the charges/ fees/ brokerage that are applicable on your accounts\nand keep a record of the same.\nKeep a record of documents signed, account statements, contract notes received and\npayments made.\nPeriodically review your financial needs / goals and review the portfolio to ensure that the same\nare possible to achieve.\nAlways pay for your transactions using banking channel, i.e. no dealing in cash.\nAlways keep your information updated. Inform your stock broker / depository participant\nwhenever there is change in your address or bank details or email ID or mobile number. Since\nSIM cards now have the feature of getting ported to different service providers, investors may\nkeep single mobile numbers attached with their respective accounts. (Mobile number is the key\nto all important transactions.)\nAvail nomination facility for all your investments. Multiple nominations are allowed in demat\naccount.\nGet your running accounts settled periodically (once in 30 / 90 days, as opted by you).\nPage 28\nKeep a regular check of your running account.\nExamine and review your trading account periodically.\nRegular checking of daily SMS and email from Exchange regarding trades done on that day.\nRegular checking of Monthly SMS and email from Exchange regarding funds and securities\nbalances of the investors maintained with the Trading Member."
+    },
+    {
+      "title": "Don'ts for Investing/Trading in the Securities Market",
+      "concept": null,
+      "category": "risk",
+      "tags": [
+        "fraud-prevention",
+        "dabba-trading",
+        "ponzi-scheme",
+        "risk-management",
+        "bearish-warning",
+        "compliance",
+        "neutral"
+      ],
+      "synopsis": "A checklist of practices investors should avoid, including borrowing to invest, dealing with unregistered intermediaries, signing blank forms, issuing general power of attorney, engaging in illegal Dabba Trading, acting on hot tips, and falling for Ponzi schemes.",
+      "signals": [
+        "Avoid borrowing money for investment",
+        "Avoid unregistered brokers/intermediaries",
+        "Never pay more than agreed brokerage/charges",
+        "Never sign undocumented agreements or blank forms/DIS",
+        "Avoid issuing general (non-specific) power of attorney to broker/DP",
+        "File written complaints promptly in case of disputes",
+        "Avoid Dabba Trading (illegal off-exchange trading)",
+        "Avoid acting on unsolicited hot tips; report tip touts to SEBI",
+        "Never share online account passwords; change passwords frequently",
+        "Avoid Ponzi schemes, unregistered chit funds, unregistered collective investment/deposit schemes",
+        "Strike off blank spaces in KYC documents",
+        "Avoid digital contracts if unfamiliar with computers"
+      ],
+      "psychology": "Warns against behavioural traps such as trust in unverified tips, greed-driven off-market or illegal schemes, and complacency in documentation that exposes investors to fraud.",
+      "keywords": {
+        "chart": [],
+        "news_sentiment": [
+          "Dabba trading illegal India",
+          "SEBI Ponzi scheme warning",
+          "unregistered investment advisor fraud",
+          "hot tips stock market fraud"
+        ]
+      },
+      "content": "Don’t borrow money for investment.\n\nDon't deal with unregistered brokers / other unregistered intermediaries.\nDon’t pay more than the agreed brokerage/charges to the intermediary.\nDon't execute any document with any intermediary without fully understanding its terms and\nconditions.\nDon’t sign any blank form or Delivery Instruction Slips.\nDon’t issue general power of attorney (PoA) in favour of the Stock Broker/ Depository\nParticipant. Exercise due diligence by issuing a very specific one, if you want to issue a PoA.\nIn case of disputes, file written complaint to intermediary/ Stock Exchange/SEBI within a\nreasonable time.\nDabba Trading is illegal. Even if it appears that you are saving on costs, do not indulge in Dabba\nTrading as it offers no benefits of safe and guaranteed trades done on Stock Exchanges.\nDo not rely on making your investment decisions on hot tips as a person who wants to offload\nsecurities which may not be marketable may be indulging in it. Disseminating hot tips is also an\nillegal activity which should be reported to SEBI.\nNever share your password for online account with anyone. Do change the passwords\nfrequently.\nDon’t fall prey to Ponzi schemes, unregistered chit funds, unregistered collective investment or\nunregistered deposit schemes.\nDon't forget to strike off blank spaces in your KYC documents.\nDon't opt for digital contracts, if you're not familiar with computers.\nPage 29"
+    }
+  ]
+}

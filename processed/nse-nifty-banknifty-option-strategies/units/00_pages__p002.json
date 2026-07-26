@@ -1,0 +1,185 @@
+{
+  "book": "nse-nifty-banknifty-option-strategies",
+  "chapter": "00_pages",
+  "passage": 2,
+  "units": [
+    {
+      "title": "Bear Call Spread on Bank Nifty",
+      "concept": "Bear Call Spread",
+      "category": "options",
+      "tags": [
+        "bearish",
+        "options",
+        "credit-spread",
+        "bank-nifty",
+        "itm-call",
+        "otm-call",
+        "capped-risk"
+      ],
+      "synopsis": "A mildly bearish, defined-risk strategy built by selling an ITM call and buying an OTM call, capping both maximum profit (net premium received) and maximum loss (strike difference minus net premium).",
+      "signals": [
+        "Sell 1 ITM call option",
+        "Buy 1 OTM call option at a higher strike",
+        "Breakeven = short call strike + net premium received",
+        "Max profit when underlying falls and both calls expire unexercised",
+        "Max loss when underlying rises and both calls are exercised"
+      ],
+      "psychology": "Reflects a moderate, not extreme, bearish conviction — the trader wants to profit from a decline but hedges against being wrong on an unexpected rally by capping upside loss, trading away unlimited profit potential for reduced risk.",
+      "keywords": {
+        "chart": [
+          "bear call spread payoff diagram",
+          "Bank Nifty ITM OTM call strikes",
+          "credit spread breakeven"
+        ],
+        "news_sentiment": [
+          "Bank Nifty mildly bearish outlook",
+          "range-bound to lower Bank Nifty forecast"
+        ]
+      },
+      "content": "[25 Sell ITM Call Strike Price Call Premium Break Even Bank Nifty 8900 8800 500 8900 Example: Sell 1 ITM Call Option and ]\nThis page (page 11 of the NSE options-strategy booklet) presents the \"Bearish Strategy: Call Spread\" (a bear call spread on Bank Nifty). The market view is mildly bearish, built by selling an ITM call and simultaneously buying an OTM call to cap risk against an unexpected rally; risk is limited to the difference between the two strike prices minus the net premium received, while reward is capped at the net premium received. Breakeven equals the short call's strike price plus net premium received; max profit occurs when Bank Nifty falls and both options expire unexercised, and max loss occurs when Bank Nifty rises and both options get exercised. The worked numeric example (lot size 1 contract = 25) uses Bank Nifty spot at 8900: sell the 8800 ITM call for a premium of 500, buy the 9000 OTM call for a premium of 400, giving a breakeven of 8900. A payoff table across expiry spot prices (8500, 8700, 8900, 9100, 9300) shows the ITM call-sold payoff (12500, 12500, 10000, 5000, 0), the OTM call-bought payoff (-10000, -10000, -10000, -7500, -2500), and the resulting net payoff (2500, 2500, 0, -2500, -2500), confirming the capped profit of 2500 and capped loss of 2500. [FIGURE — payoff diagram: x-axis Bank Nifty price from 8200 to 9600; y-axis profit/loss in ₹ from -20000 to 15000; three lines — the call-sold payoff (green dashed, downward step), the call-bought payoff (red dashed, upward step), and the net payoff (solid blue line) — illustrating the classic bear call spread shape: flat positive plateau at low prices, sloping through the breakeven near 8900, and flattening into a capped loss at higher prices.]"
+    },
+    {
+      "title": "Bear Put Spread on Bank Nifty",
+      "concept": "Bear Put Spread",
+      "category": "options",
+      "tags": [
+        "bearish",
+        "options",
+        "debit-spread",
+        "bank-nifty",
+        "itm-put",
+        "otm-put",
+        "defined-risk"
+      ],
+      "synopsis": "A moderately bearish, defined-risk strategy built by buying an ITM put and selling an OTM put, which lowers net cost and breakeven versus an outright put purchase while capping both profit and loss.",
+      "signals": [
+        "Buy 1 ITM put option",
+        "Sell 1 OTM put option at a lower strike",
+        "Breakeven = long put strike − net premium paid",
+        "Max profit when underlying falls and both puts are exercised",
+        "Max loss when underlying rises and both puts expire unexercised"
+      ],
+      "psychology": "The trader is bearish enough to pay for downside exposure but wants to reduce the cost of a plain put purchase, accepting a capped profit in exchange for a cheaper, lower-breakeven entry.",
+      "keywords": {
+        "chart": [
+          "bear put spread payoff diagram",
+          "Bank Nifty ITM OTM put strikes",
+          "debit spread breakeven"
+        ],
+        "news_sentiment": [
+          "Bank Nifty moderately bearish outlook",
+          "expected decline Bank Nifty"
+        ]
+      },
+      "content": "[25 Buy ITM Call Strike Price Puf Premium Break Even Bank Nifty 8900 9100 500 9000 Example: Buy 1 ITM Put Option and Sell]\nThis page (numbered 24-25, section \"12\") presents the Bearish Strategy: Put Spread (also called a bear put spread) on Bank Nifty options. The market view is moderately bearish; the strategy is built by buying an ITM Put and simultaneously selling an OTM Put, which reduces net cost and lowers the breakeven versus a plain ITM Put purchase. Risk is limited to the net premium paid, reward is limited to the difference between the two strike prices minus net premium paid, breakeven equals the long put's strike minus net premium paid; max profit occurs when Bank Nifty falls and both options are exercised, max loss occurs when Bank Nifty rises and both options expire unexercised. A worked numeric example (lot size 1 contract = 25) uses spot price 8900, buys the ITM Put at strike 9100 for a premium of 500, sells the OTM Put at strike 8800 for a premium of 400, giving a breakeven of 9000. A payoff table shows net pay-off at various expiry levels: at 8600 the long put pays 0 and short put costs 5000 net profit 5000; at 8800 net is 5000; at 9000 net is 0 (breakeven); at 9200 net is -2500; at 9400 net is -2500 (capped max loss). [FIGURE — chart plotting Bank Nifty price (x-axis, ~8200-9600) against profit/loss in rupees (y-axis, -20000 to 15000), showing three lines: the long ITM put payoff (rising step as price falls, capping around 10000), the short OTM put payoff (falling step as price falls, bottoming around -12500 to -15000), and the net payoff line forming the classic bear put spread \"step\" shape — flat capped profit (~5000) below the lower strike, sloping down through the breakeven around 9000, and flat capped loss (~-2500) above the upper strike.] The page teaches how combining a long ITM put with a short OTM put creates a defined-risk, defined-reward bearish spread cheaper than an outright put purchase."
+    },
+    {
+      "title": "Protective Call / Synthetic Long Put on Bank Nifty",
+      "concept": "Synthetic Long Put",
+      "category": "options",
+      "tags": [
+        "bearish",
+        "options",
+        "synthetic",
+        "futures",
+        "protective-call",
+        "bank-nifty",
+        "hedge"
+      ],
+      "synopsis": "A bearish strategy for a trader short on Bank Nifty futures who buys a call to protect against an unexpected rally, replicating the risk-reward profile of a long put.",
+      "signals": [
+        "Sell Bank Nifty futures",
+        "Buy a call option to cap upside risk",
+        "Breakeven = futures price − call premium",
+        "Unlimited reward as futures decline",
+        "Max loss limited to (call strike − futures price + premium) when price rises and call is exercised"
+      ],
+      "psychology": "The trader holds a bearish conviction expressed through a short futures position but hedges the tail risk of being wrong, buying insurance (the call) against an adverse rally rather than abandoning the bearish trade.",
+      "keywords": {
+        "chart": [
+          "synthetic long put payoff",
+          "short futures long call Bank Nifty",
+          "protective call diagram"
+        ],
+        "news_sentiment": [
+          "Bank Nifty bearish futures positioning",
+          "hedged short Bank Nifty outlook"
+        ]
+      },
+      "content": "[25 Buy Call Strike Price Call Premium Break Even Bank Nifty 8900 8900 200 8700 Example: Buy 1 ITM Put Option and Sell 1 ]\nThis page (labeled #13, pages 26-27) presents the \"Bearish Strategy: Protective Call / Synthetic Long Put\" — a strategy for a trader who is bearish on Bank Nifty but wants downside protection against an unexpected rise. It is built by selling Bank Nifty futures and buying a call option to protect against upside risk; risk is limited to (Call strike price − Futures price + Premium), reward is unlimited (as futures decline), breakeven is Futures price minus Call premium, profit occurs when Bank Nifty falls and the call goes unexercised, and max loss occurs when Bank Nifty rises and the call is exercised. A worked numeric example uses Future Price ₹8900, Buy Call Strike Price ₹8900, Call Premium ₹200, giving a Break Even of ₹8700 (lot size 1 contract = 25). A payoff table lists Bank Nifty expiry levels (8300, 8500, 8700, 8900, 9100) against Pay-off on Futures (15000, 10000, 5000, 0, -5000), Pay-off from Call bought (-5000 flat until 8900, then 0 at 9100), and Net Pay-off (10000, 5000, 0, -5000, -5000) — showing profit capped growth downward and loss capped at -5000 upward. [FIGURE — line chart plotting Profit/Loss (₹, y-axis, -20000 to 20000) against Bank Nifty price (x-axis, ~8200-9600), with three series: a dotted green line for \"Payoff from Futures Sold\" (sloping steeply downward as price rises), a dotted red line for \"Payoff from Call Brought\" (flat negative then rising after the strike), and a solid blue \"Net Payoff\" line forming a kinked, capped-loss/uncapped-downside-profit shape typical of a synthetic long put.] The page teaches how combining a short futures position with a long call replicates the risk-reward profile of a long put option."
+    },
+    {
+      "title": "Covered Put on Bank Nifty",
+      "concept": "Covered Put",
+      "category": "options",
+      "tags": [
+        "bearish",
+        "neutral",
+        "options",
+        "futures",
+        "covered-put",
+        "bank-nifty",
+        "unlimited-risk"
+      ],
+      "synopsis": "A neutral-to-bearish premium-collection strategy built by selling futures and selling an OTM put simultaneously, offering limited, capped-near-breakeven profit but unlimited upside risk if the market rises.",
+      "signals": [
+        "Sell 1 futures contract",
+        "Sell 1 OTM put option",
+        "Breakeven = futures price + premium received",
+        "Max profit when underlying falls and the put is exercised against the seller",
+        "Unlimited loss exposure if underlying rises, since the short futures leg is uncovered"
+      ],
+      "psychology": "Reflects a trader confident enough in a flat-to-down market to collect premium on both legs, but the strategy exposes them to unlimited upside risk if that conviction is wrong — a classic case of underestimating tail risk in a premium-selling position.",
+      "keywords": {
+        "chart": [
+          "covered put payoff diagram",
+          "short futures short put Bank Nifty",
+          "premium selling strategy"
+        ],
+        "news_sentiment": [
+          "Bank Nifty neutral to bearish view",
+          "range-bound Bank Nifty forecast"
+        ]
+      },
+      "content": "[25 Put Call Strike Price Put Premium Break Even Bank Nifty 8900 8800 200 9100 Example: Sell 1 Futures and Sell 1 Put Opt]\nThis page presents Strategy #14, the \"Bearish Strategy: Covered Put,\" on Bank Nifty. The market view is neutral to bearish, and the strategy is built by selling 1 futures contract and simultaneously selling 1 OTM put option to collect premium; risk is unlimited, reward equals futures price minus strike price plus put premium received, and breakeven is futures price plus premium received. Max profit occurs when Bank Nifty falls and the put is exercised against the seller; max loss occurs when Bank Nifty rises and the put expires worthless (unexercised), leaving the short futures leg exposed to unlimited upside losses. The worked example uses a lot size of 25, futures price ₹8900, put strike ₹8800, put premium ₹200, giving a breakeven of ₹9100. A payoff table across Bank Nifty expiry levels (8500 to 9500) shows futures payoff ranging from +10000 (at 8500) down to -15000 (at 9500), put-sold payoff ranging from -2500 (at 8500) up to a capped +5000 (from 8900 upward), and net payoff sloping from +7500 at 8500 down to -10000 at 9500, crossing zero near 9100. [FIGURE — line chart (Bank Nifty on x-axis, Profit/Loss ₹ on y-axis, spanning roughly 8200 to 9600 and -20000 to 20000) plots three series — a green dashed declining line for futures sold, a red dashed line for the put sold that flattens near breakeven, and a solid blue \"Net Payoff\" line that stays flat/capped up to about 8900-9100 then declines linearly — illustrating the strategy's limited upside (capped profit near breakeven) paired with unlimited downside risk as Bank Nifty rises.]"
+    },
+    {
+      "title": "Long and Short Straddle on Bank Nifty",
+      "concept": "Straddle",
+      "category": "options",
+      "tags": [
+        "neutral",
+        "options",
+        "volatility",
+        "long-straddle",
+        "short-straddle",
+        "bank-nifty",
+        "at-the-money"
+      ],
+      "synopsis": "Two mirror-image, direction-agnostic strategies on Bank Nifty using an at-the-money call and put at the same strike: a long straddle bets on a large move in either direction with risk capped to premium paid, while a short straddle bets on low volatility and collects premium but carries unlimited risk if the market moves sharply.",
+      "signals": [
+        "Long straddle: buy 1 call and 1 put at the same strike, risk limited to total premium paid, unlimited reward either direction",
+        "Short straddle: sell 1 call and 1 put at the same strike, reward limited to premium received, unlimited risk either direction",
+        "Upper BEP = strike + net premium; Lower BEP = strike − net premium",
+        "Long straddle max loss at expiry exactly at the strike; short straddle max profit at expiry exactly at the strike",
+        "Payoff shape: V-shaped (long straddle) vs. inverted-V/tent shape (short straddle)"
+      ],
+      "psychology": "The long straddle reflects a trader expecting a large, uncertain-direction move (e.g. around an event) and is willing to pay premium for that optionality; the short straddle reflects the opposite conviction — expecting quiet, range-bound price action — and is willing to accept unlimited risk to collect premium, a bet that can backfire sharply if volatility spikes.",
+      "keywords": {
+        "chart": [
+          "long straddle payoff diagram",
+          "short straddle payoff diagram",
+          "at-the-money call put Bank Nifty",
+          "volatility breakout"
+        ],
+        "news_sentiment": [
+          "Bank Nifty volatility expectations",
+          "event risk Bank Nifty",
+          "implied volatility Bank Nifty",
+          "range-bound low volatility Bank Nifty"
+        ]
+      },
+      "content": "[25 Call and Put Strike Price Call Premium Lower BEP Bank Nifty 8900 9000 100 8700 Example: Buy 1 Call and Buy 1 Put Opti]\nThis page (page 15 of the booklet) presents the \"Neutral Strategy: Long Straddle\" using Bank Nifty options. The market view is that Bank Nifty will experience significant volatility (direction-agnostic), and the strategy is built by buying a call and buying a put at the same strike price — here both at strike 9000, with the spot at 8900, a call premium of ₹100 and a put premium of ₹200. Risk is limited to the total premium paid (₹300 combined), while reward is unlimited in either direction; breakeven has two points — the Upper BEP = strike of long call + net premium paid = 9000 + 300 = 9300, and the Lower BEP = strike of long put − net premium paid = 9000 − 300 = 8700. Profit occurs when at least one leg (call or put) moves deep enough in-the-money to exceed the combined premium, while max loss (the full ₹300 premium, i.e. ₹7500 per lot given lot size 25) occurs if Bank Nifty expires exactly at 9000, where neither option has intrinsic value. A payoff table walks through expiry prices from 8300 to 10000, showing call payoff, put payoff, and net payoff (e.g., at 8300 net payoff is ₹10000; at 9000 net payoff is −₹7500; at 10000 net payoff is ₹17500), demonstrating the classic symmetric \"V-shaped\" (or checkmark) long-straddle profit/loss curve [FIGURE — plotted with lines for Call Payoff, Put Payoff, and Net Payoff against Bank Nifty price on the x-axis and Profit/Loss (₹) on the y-axis, dipping to its lowest point (max loss) at the 9000 strike and rising steeply on both sides beyond the breakeven points]. The page teaches how a long straddle profits from a large price move in either direction while capping downside risk to the premium paid.\n\n[25 Call and Put Strike Price Call Premium Lower BEP Bank Nifty 8900 9000 100 8700 Example: Buy 1 Call and Buy 1 Put Opti]\nThis page (numbered 16, pages 32-33) presents the \"Neutral Strategy: Short Straddle\" on Bank Nifty. It is built by selling a call and selling a put at the same strike price, used when the trader expects very little volatility in Bank Nifty; risk is unlimited while reward is limited to the premium received. The breakeven points are: Upper BEP = strike of short call + net premium received, and Lower BEP = strike of short put − net premium received; maximum profit occurs when neither option is exercised (price stays between the breakevens), and losses occur once either option is exercised (price moves beyond a breakeven). A worked numeric example uses Bank Nifty spot price 8900, with call and put strike 9000, call premium ₹100, put premium ₹200, giving Lower BEP 8700 and Upper BEP 9300 (lot size: 1 contract = 25). A payoff table lists net payoff at various expiry levels: at 8000 the payoff is -17500, at 8400 it's -7500, at 8700 it's 0 (lower breakeven), at 9000 (the strike) it peaks at +7500, at 9300 it's back to 0 (upper breakeven), at 9600 it's -7500, and at 10000 it's -17500, combining \"Pay-off from Call brought\" (short call payoff) and \"Pay-off from Put sold\" (short put payoff) columns. [FIGURE — payoff diagram plotting Bank Nifty price (8200-9600) on the x-axis against profit/loss (-20000 to 10000) on the y-axis, showing three lines — Payoff from Call Sold, Payoff from Put Sold, and Net Payoff — where the net payoff line forms an inverted \"V\" (tent) shape peaking near the 9000 strike and declining symmetrically on both sides, illustrating the classic short straddle risk/reward profile that profits only in a narrow range around the strike.]"
+    }
+  ]
+}

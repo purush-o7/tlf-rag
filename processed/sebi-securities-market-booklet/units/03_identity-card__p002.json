@@ -1,0 +1,170 @@
+{
+  "book": "sebi-securities-market-booklet",
+  "chapter": "03_identity-card",
+  "passage": 2,
+  "units": [
+    {
+      "title": "Exchange Traded Funds (ETF) — Structure and Trading",
+      "concept": "Exchange Traded Funds (ETF)",
+      "category": "india-context",
+      "tags": [
+        "etf",
+        "index-fund",
+        "liquidity",
+        "mutual-fund",
+        "neutral",
+        "instrument",
+        "nav"
+      ],
+      "synopsis": "Explains what an ETF is — a security tracking an index, commodity, bonds, or basket of assets — and how it differs from a regular mutual fund by trading like a stock on the exchange with pricing tied to underlying NAV.",
+      "signals": [
+        "Fund tracks an index (e.g. Sensex, Nifty), commodity, bonds, or asset basket",
+        "Traded on exchange like a common stock, with intraday price movement",
+        "Price driven by net asset value of underlying assets",
+        "Typically higher daily liquidity and lower fees than mutual fund schemes"
+      ],
+      "psychology": "",
+      "keywords": {
+        "chart": [
+          "ETF",
+          "Nifty ETF",
+          "Sensex ETF",
+          "index fund",
+          "NAV"
+        ],
+        "news_sentiment": [
+          "exchange traded fund",
+          "ETF liquidity",
+          "index tracking fund",
+          "ETF vs mutual fund"
+        ]
+      },
+      "content": "An Exchange traded fund (ETF) is a security that\ntracks an index, commodity, bonds, or a basket of\nassets like an index fund and is traded in the\nsecurities market. In simple words, ETFs are\nfunds that track indices such as Sensex, Nifty,\netc. When you buy units of an ETF, you actually\nbuy units of a portfolio that tracks the\nperformance of the index. ETFs just reflect the\nperformance of the index they track.\nUnlike regular mutual funds, ETFs trade like a common stock on the stock exchange and the price\nof an ETF changes as per the trading in the market takes place. The trading value of an ETF\ndepends on the net asset value of the underlying asstes that it represents. ETFs, generally, have\nhigher daily liquidity and lower fees than mutual fund schemes.\nExchange Traded Funds (ETF)\n28"
+    },
+    {
+      "title": "Risk-o-meter Risk Classification",
+      "concept": "Risk-o-meter",
+      "category": "risk",
+      "tags": [
+        "risk",
+        "mutual-fund",
+        "disclosure",
+        "neutral",
+        "classification",
+        "monthly"
+      ],
+      "synopsis": "Describes the six-tier Risk-o-meter scale (Low to Very High) used to classify principal risk of mutual fund schemes, and the disclosure requirement for AMCs to publish it monthly.",
+      "signals": [
+        "Scheme labelled Low, Low to Moderate, Moderate, Moderately High, High, or Very High",
+        "Risk-o-meter re-evaluated every month",
+        "AMCs must disclose it with portfolio disclosure on their website and AMFI website within 10 days of month close"
+      ],
+      "psychology": "",
+      "keywords": {
+        "chart": [
+          "risk-o-meter",
+          "mutual fund risk rating"
+        ],
+        "news_sentiment": [
+          "risk-o-meter",
+          "AMFI risk disclosure",
+          "mutual fund principal risk",
+          "SEBI risk classification"
+        ]
+      },
+      "content": "a) Low: Principal at low risk\nb) Low to Moderate: Principal at moderately low risk\nc) Moderate: Principal at moderate risk\nd) Moderately High: Principal at moderately high risk\ne) High: Principal at high risk\nf) Very High: Principal at very high risk\n- Risk-o-meter is evaluated on a monthly basis.\n- Mutual Funds/ AMCs shall disclose the Risk-o-meter along with portfolio disclosure for all their\nschemes on their respective websites and on AMFI website within 10 days from close of each\nmonth."
+    },
+    {
+      "title": "Caution Against Distributor Incentives",
+      "concept": null,
+      "category": "behavioral-bias",
+      "tags": [
+        "bias",
+        "incentive",
+        "mutual-fund",
+        "neutral",
+        "informed-decision",
+        "distributor"
+      ],
+      "synopsis": "Warns investors not to let commissions or gifts from agents/distributors influence scheme selection, and to instead evaluate the fund's track record objectively.",
+      "signals": [
+        "Distributor/agent offering gifts or pushing a scheme aggressively",
+        "Decision based on incentive rather than fund track record"
+      ],
+      "psychology": "Investors can be swayed by reciprocity and short-term incentives offered by agents, leading to decisions that favor the distributor over the investor's own objective interests rather than sound, informed evaluation.",
+      "keywords": {
+        "chart": [],
+        "news_sentiment": [
+          "mutual fund distributor commission",
+          "agent incentive bias",
+          "investor protection SEBI",
+          "conflict of interest mutual fund"
+        ]
+      },
+      "content": "Investors should not be carried away by commission/gifts given by agents/distributors for\ninvesting in a particular scheme. On the other hand they must consider the track record of the\nmutual fund and should take objective and informed decisions.\nPage 25"
+    },
+    {
+      "title": "SCORES — SEBI Complaints Redress System",
+      "concept": "SCORES (SEBI Complaints Redress System)",
+      "category": "india-context",
+      "tags": [
+        "grievance",
+        "sebi",
+        "complaint",
+        "neutral",
+        "regulatory",
+        "investor-protection"
+      ],
+      "synopsis": "Describes SCORES, SEBI's web-based centralized grievance redressal system (with mobile app and toll-free helplines) that lets investors lodge, follow up, and track complaints online.",
+      "signals": [
+        "Complaint remains unresolved after approaching the intermediary/exchange",
+        "Investor lodges complaint via scores.gov.in or the SCORES mobile app",
+        "SEBI toll-free helplines 1800 22 7575 / 1800 266 7575 available for guidance"
+      ],
+      "psychology": "",
+      "keywords": {
+        "chart": [],
+        "news_sentiment": [
+          "SCORES SEBI",
+          "SEBI complaints redress system",
+          "investor grievance portal",
+          "scores.gov.in"
+        ]
+      },
+      "content": "Grievance Redressal in Securities Market\nIf you are still not satisfied with the redressal, you\nmay lodge a complaint with SEBI through a web\nbased centralized grievance redressal called\nSCORES (SEBI Complaints Redress System). The\naddress of the SCORES portal is\nhttp://scores.gov.in. Investors can also lodge\ntheir complaints using the SCORES mobile App\nwhile is available on Android and iOS platforms.\nTo know more about SCORES, you may call SEBI\nToll-Free helpline numbers - 1800 22 7575,\n1800 266 7575. SCORES enables you to lodge\nyour complaint, follow up and track the status of\nredressal of the complaint(s) online, at any time\nand from anywhere.\nSEBI Complaints Redress System (SCORES)\n29"
+    },
+    {
+      "title": "Investor Services Cell and Stock Exchange Grievance Mechanisms",
+      "concept": "Investor Grievance Redressal Mechanism",
+      "category": "india-context",
+      "tags": [
+        "grievance",
+        "exchange",
+        "nse",
+        "bse",
+        "arbitration",
+        "neutral",
+        "investor-protection"
+      ],
+      "synopsis": "Explains the escalation path for securities market complaints — first to the intermediary/company, then to the Stock Exchange or Depository via panels like IGRP (NSE) and IGRC (BSE/MSE), supported by regional Investor Service Centers.",
+      "signals": [
+        "First approach the concerned intermediary or listed company with a complaint",
+        "If unresolved, escalate to the Stock Exchange or Depository against the broker/company",
+        "NSE's Investor Grievance Resolution Panel (IGRP) or BSE/MSE's Investor Grievance Redressal Committee (IGRC) handles quasi-judicial arbitration",
+        "Regional Investor Service Centers available across the country"
+      ],
+      "psychology": "",
+      "keywords": {
+        "chart": [],
+        "news_sentiment": [
+          "IGRP NSE",
+          "IGRC BSE",
+          "investor service cell",
+          "stock exchange grievance redressal",
+          "arbitration securities market"
+        ]
+      },
+      "content": "Investor Services Cells cater to the needs of\ninvestors by resolving the queries of investors,\nresolution of investor complaints and by\nproviding the Arbitration mechanism for\nquasi-judicial settlement of disputes.\nThe Stock Exchanges facilitate the redressal of the grievances of the investors through Investor\nGrievance Resolution Panel (IGRP) at NSE and Investor Grievance Redressal Committee (IGRC) at\nBSE Ltd and MSE.\nInvestor Services Cell of Stock Exchange\n30\nIn case of any complaint related to the securities market, you may first approach the concerned\nintermediary or company. The concerned intermediary or company shall facilitate your complaint\nredressal. In case the grievance remains unresolved, you may approach the concerned Stock\nExchange or Depository against your stock broker or listed company.\nIn order to facilitate the convenience to the investors in redressing their grievances, these\nExchanges have their Investor Service Centers at the various regions spread across the\ncountry. The detailed lists of these centers are available on the websites of these\nExchanges."
+    }
+  ]
+}

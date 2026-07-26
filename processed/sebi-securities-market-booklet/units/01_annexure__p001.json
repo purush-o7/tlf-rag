@@ -1,0 +1,137 @@
+{
+  "book": "sebi-securities-market-booklet",
+  "chapter": "01_annexure",
+  "passage": 1,
+  "units": [
+    {
+      "title": "Depositories and Market Intermediaries",
+      "concept": null,
+      "category": "india-context",
+      "tags": [
+        "neutral",
+        "demat",
+        "nsdl",
+        "cdsl",
+        "intermediaries",
+        "sebi-registration",
+        "equities"
+      ],
+      "synopsis": "Explains the role of depositories (NSDL, CDSL) and their Depository Participants in holding securities electronically, and lists the market intermediaries (brokers, DPs, merchant bankers, RTAs) that must be SEBI-registered to operate.",
+      "signals": [
+        "Check whether a DP is registered under NSDL or CDSL",
+        "Verify an intermediary's SEBI registration via sebi.gov.in before dealing with them",
+        "Confirm demat account is opened through a registered DP"
+      ],
+      "psychology": "",
+      "keywords": {
+        "chart": [],
+        "news_sentiment": [
+          "NSDL",
+          "CDSL",
+          "SEBI registered intermediary",
+          "depository participant",
+          "demat account regulation"
+        ]
+      },
+      "content": "Depositories: Depositories are institutions that hold\nsecurities of investors in dematerialized / electronic form\nand provide demat services to the investors through their\nDepository Participants (DP). There are two depositories\nin our country namely, National Securities Depository\nLimited (NSDL) and Central Depository Services (India)\nLimited (CDSL). Under each Depository, there are\nregistered Depository Participants (DPs) (like branches of\nbanks), which provide various services to the investors\nlike opening and maintaining of a Demat account,\ndematerialization of shares, etc.\nMarket Intermediaries are important participants in the\nsmooth functioning of the primary and the secondary\nmarkets. These market intermediaries support the\nprocess of executing orders for buying or selling of\nsecurities, dealing in securities and providing information\nrelevant to the trading of securities. Some important\nintermediaries are stock brokers, depository participants,\nmerchant bankers, share and transfer agents, registrars,\netc. All such intermediaries are registered with SEBI and\nare required to abide by the prescribed norms to protect\nthe investors. A list of SEBI recognized market\nintermediaries may be accessed on the following link:\nhttps://www.sebi.gov.in."
+    },
+    {
+      "title": "Basics of Investing: Goals, Risk Appetite and Informed Decisions",
+      "concept": null,
+      "category": "general",
+      "tags": [
+        "neutral",
+        "risk-appetite",
+        "investment-goals",
+        "due-diligence",
+        "long-term",
+        "equities"
+      ],
+      "synopsis": "Before investing, an investor should define goals, risk appetite, investment amount and time horizon, avoid unsolicited advice from unregistered advisers, and read company disclosures before buying shares.",
+      "signals": [
+        "Risk appetite and ability to take risk relative to age and goals",
+        "Amount to invest and intended time horizon are decided upfront",
+        "Company disclosures on promoters, project and financial details reviewed via stock exchange websites",
+        "Adviser is checked against SEBI's registered Investment Adviser list before acting on advice"
+      ],
+      "psychology": "Encourages deliberate, goal-driven decision-making over impulsive investing, and caution/skepticism toward unsolicited tips from unregistered sources.",
+      "keywords": {
+        "chart": [],
+        "news_sentiment": [
+          "SEBI registered investment adviser",
+          "unsolicited investment advice warning",
+          "company disclosures",
+          "investor education SEBI"
+        ]
+      },
+      "content": "Before you start investing in securities market, you need\nto understand and identify your investment goals,\nobjectives and risk appetite (the extent up to which you\nare willing to take risk). Every investment decision should\nreflect your needs and requirements and should be as\nper your desired preferences. For example, whether you\nare willing to invest in safe products which give steady\nreturns or if you want to take slightly higher risk and invest\nin products which may give you higher returns. Every\ninvestment comes with the risk of change in the inherent\nvalue of that investment. For example, investment in\nshares of automobile industry will attract the risk\nattached with the automobile industry (sales may go up or\ndown or one brand of cars may be sold more than other\nbrand, etc.)\nOnce you have decided your goals and identified your risk\nappetite, please decide the amount you want to invest\nand the time period over which you want to invest. The\nability to take risk differs from investor to investor and\ncould be dependent on the goals as well as the age of the\ninvestor.\nHowever, investors should exercise caution against unsolicited investment advice from\nunregistered investment advisers. For details, you may refer Annexure-III of this booklet.\nThe investors should also be well informed about their\nrights, responsibilities, Do's and Don'ts of investing and\nthese documents are available on the website/s of SEBI\nand stock exchanges and depositories. The Do's and\nDon'ts' of investing in securities market are also attached\nin the Annexure-I of this booklet. In addition to the same,\nthe rights and obligations of investors are attached in the\nAnnexure-II of this booklet.\nInvestors should make informed decision before investing\nin the shares of a company. They should carefully read all\nthe information related to the company such as\ndisclosures related to the company, its promoters, the\nproject details, financial details, etc. These details can be\nfound on the websites of the stock exchanges.\nFor investing in securities market, investors may also\napproach any SEBI registered Investment Adviser. A list of\nSEBI registered Investment Adviser(s) may be found on\nthe following link:\nhttps://www.sebi.gov.in."
+    },
+    {
+      "title": "Key Risks in Investing in Securities Market",
+      "concept": null,
+      "category": "risk",
+      "tags": [
+        "neutral",
+        "liquidity-risk",
+        "systematic-risk",
+        "unsystematic-risk",
+        "inflation-risk",
+        "volatility",
+        "currency-risk"
+      ],
+      "synopsis": "Enumerates the main categories of risk an investor faces in securities markets — liquidity, market/systematic, unsystematic, business, inflation, volatility, and currency risk — each defined by its distinct source.",
+      "signals": [
+        "Liquidity risk: inability to buy/sell an investment quickly",
+        "Market/Systematic risk: driven by factors affecting the overall economy or market",
+        "Unsystematic risk: tied to a specific company or industry",
+        "Business risk: company operations disrupted by unfavorable operational, market or financial conditions",
+        "Inflation risk: purchasing power of future cash flows eroded by inflation",
+        "Volatility risk: stock prices fluctuating over time",
+        "Currency risk: losses from fluctuating foreign exchange rates on foreign-currency investments"
+      ],
+      "psychology": "",
+      "keywords": {
+        "chart": [],
+        "news_sentiment": [
+          "market volatility",
+          "inflation impact on returns",
+          "currency exchange rate risk",
+          "systematic vs unsystematic risk",
+          "liquidity crunch stocks"
+        ]
+      },
+      "content": "Key Risks in Investing in Securities Market\nLiquidity risk: Liquidity risk arises when an investment can't be bought or sold\nquickly enough.\nMarket risk or Systematic Risk: It refers to the risk faced by investments due to\nfactors affecting the overall performance of securities and general economy of the\ncountry.\nUnsystematic Risk: Unsystematic risk can be described as the risk attached with a\nparticular company or industry.\nBusiness Risk: It refers to the risk that a business of a company might be affected\nor may stop its operations due to any unfavorable operational, market or financial\nsituation.\nInflation risk: Inflation risk is also called as purchasing power risk. It is defined as\nthe chance that the cash flows from an investment would lose their value in future\nbecause of a decline in its purchasing power due to inflation.\nVolatility Risk: Volatility risk arises as the Companies' stock prices may fluctuate\nover time.\nCurrency Risk: It refers to the potential risk of loss from fluctuating foreign\nexchange rates that an investor may face when he has invested in foreign currency\nor made foreign-currency-traded investments."
+    },
+    {
+      "title": "Risk Mitigation via Asset Allocation and Account Opening Prerequisites",
+      "concept": "Asset Allocation",
+      "category": "risk",
+      "tags": [
+        "neutral",
+        "diversification",
+        "asset-allocation",
+        "trading-account",
+        "kyc",
+        "demat",
+        "equities"
+      ],
+      "synopsis": "Describes asset allocation/diversification across companies and asset classes as a way to mitigate risk, and outlines the accounts (bank, trading) and KYC documentation an investor needs before trading equities.",
+      "signals": [
+        "Portfolio diversified across multiple companies and asset classes",
+        "Trading/broking account opened with a SEBI registered stock broker of a recognized exchange",
+        "Account Opening Form and signed KYC documents submitted to open a trading account"
+      ],
+      "psychology": "Diversification as a deliberate strategy against concentration risk, rather than reacting emotionally to single-stock or single-sector swings.",
+      "keywords": {
+        "chart": [],
+        "news_sentiment": [
+          "asset allocation strategy",
+          "portfolio diversification",
+          "trading account KYC",
+          "demat account opening process"
+        ]
+      },
+      "content": "The investors can try to mitigate risk by different means. Asset allocation is one strategy through\nwhich an investor can mitigate risk by diversifying their investments into various companies and\nasset classes.\nA) Bank account.\nB) Trading account or broking account with a SEBI registered stock broker of a recognized Stock\nExchange. This account is used to buy and sell securities on the Stock Exchanges. To open a\ntrading account, you have to fill ACCOUNT OPENING FORM and submit the signed Know Your Client\n(KYC) documents.\nIn order to invest in equity shares, an investor needs to open three accounts namely:"
+    }
+  ]
+}

@@ -1,0 +1,151 @@
+{
+  "book": "sebi-securities-market-booklet",
+  "chapter": "01_annexure",
+  "passage": 0,
+  "units": [
+    {
+      "title": "Regulatory Framework for the Indian Securities Market",
+      "concept": "Securities Market Regulatory Framework",
+      "category": "india-context",
+      "tags": [
+        "regulation",
+        "sebi",
+        "india",
+        "legal-framework",
+        "neutral",
+        "investor-protection"
+      ],
+      "synopsis": "SEBI, established under the SEBI Act 1992, regulates India's securities market alongside three other key legislations covering company issuances, stock exchange transactions, and demat ownership.",
+      "signals": [
+        "SEBI Act, 1992 — investor protection, market development, and regulation mandate",
+        "Companies Act, 2013 — governs issuance, allotment, transfer of securities",
+        "Securities Contracts (Regulation) Act, 1956 — governs stock exchange transactions",
+        "Depositories Act, 1996 — governs electronic (demat) ownership transfer"
+      ],
+      "psychology": "",
+      "keywords": {
+        "chart": [],
+        "news_sentiment": [
+          "SEBI regulation",
+          "SEBI Act 1992",
+          "Companies Act 2013 securities",
+          "Securities Contracts Regulation Act",
+          "Depositories Act 1996"
+        ]
+      },
+      "content": "The regulation of buying, selling and dealing in securities such as shares of a company, units of mutual funds, Derivatives, etc. and stock exchanges, commodity derivative exchanges and depositories comes within the purview of Securities and Exchange Board of India (SEBI) in terms of SEBI Act, 1992 (SEBI Act) and various SEBI regulations/ circulars/ guidelines/ directives.\nSEBI was established on April 12, 1992 in accordance with the provisions of the SEBI Act. The mandate of SEBI is to protect the interests of investors in securities and to promote the development of, and to regulate the securities market and for matters connected therewith or incidental thereto.\nAt present, the four main legislations governing \"the securities market\" are:\nA) The SEBI Act, 1992, which empowers SEBI with statutory powers for (i) protecting the interests of investors in securities, (ii) promoting development of the securities market, and (iii) regulating the securities market.\nB) The Companies Act, 2013, which provides regulations for issuance, allotment and transfer of securities, and related matters in public issues of securities;\nC) The Securities Contracts (Regulation) Act, 1956, which provides for recognition and regulation of transactions in securities in a Stock Exchange.\nD) The Depositories Act, 1996, which provides for electronic maintenance and transfer of ownership of dematerialized (demat) shares."
+    },
+    {
+      "title": "Types of Securities: Equity, Debt, Derivatives, and Mutual Funds",
+      "concept": "Securities Classification",
+      "category": "india-context",
+      "tags": [
+        "equity",
+        "debt",
+        "derivatives",
+        "mutual-funds",
+        "neutral",
+        "instrument"
+      ],
+      "synopsis": "Defines the four core categories of securities traded in the market — equity shares (ownership), debt securities (loans repaid with interest), derivatives (value derived from another asset), and mutual funds (pooled investment vehicles).",
+      "signals": [
+        "Equity shares confer ownership, dividends, and voting rights",
+        "Debt securities (bonds/debentures) pay interest/coupons and repay principal at maturity, secured or unsecured",
+        "Derivatives (futures, options) derive value from an underlying asset",
+        "Mutual funds pool investor money into shares, bonds, and money market instruments"
+      ],
+      "psychology": "",
+      "keywords": {
+        "chart": [
+          "equity shares",
+          "bonds",
+          "debentures",
+          "futures",
+          "options",
+          "mutual funds"
+        ],
+        "news_sentiment": [
+          "equity vs debt securities",
+          "derivatives futures options India",
+          "mutual fund basics"
+        ]
+      },
+      "content": "A. Equity Shares or commonly called as shares, represent a share of ownership in a company. An investor who invests in shares of a company is called a shareholder, and is entitled to receive all corporate benefits, like dividends, out of the profits of the company. The investor is also entitled to receive the right to cast a vote with regard to the decision making process of the company at General meeting of the company.\nB. Debt Securities represent money that is borrowed by the company / institution from an investor and must be repaid to the investor. Debt securities are also called as debentures or bonds. An investor who invests in debt securities is entitled to receive payment of interest/coupons and repayment of principal (i.e. the money invested). Debt Securities are issued for a fixed term, at the end of which the securities can be redeemed by the issuer of securities. Debt securities can be secured (backed by collateral) or unsecured.\nC. Derivatives are financial instruments whose value depends upon the value of another asset such as shares, debt securities, commodities, etc. The main types of exchange traded derivatives are futures and options.\nD. Mutual Funds are type of financial instruments made up of a pool of money collected from many investors. These funds/ mutual funds, then, invest in securities such as shares, bonds, money market instruments and other assets."
+    },
+    {
+      "title": "Primary Market and Secondary Market: Structure and Types of Issues",
+      "concept": "Primary Market Issuance (IPO, FPO, Rights, Bonus, Preferential)",
+      "category": "india-context",
+      "tags": [
+        "primary-market",
+        "secondary-market",
+        "ipo",
+        "fpo",
+        "rights-issue",
+        "bonus-issue",
+        "india"
+      ],
+      "synopsis": "Explains the two interdependent segments of the securities market — the primary market where companies raise fresh capital via IPOs, FPOs, rights, bonus, and preferential issues, and the secondary market where already-issued securities are traded on stock exchanges.",
+      "signals": [
+        "Primary market: fresh issue (funds go to company) vs offer for sale (funds go to selling shareholders)",
+        "IPO: first public offer of shares by a company",
+        "FPO: fresh issue by a company that has already completed an IPO",
+        "Preferential issue: shares issued to an identified set of investors (promoters, strategic investors, employees)",
+        "Rights issue: existing shareholders offered new shares proportional to existing holding",
+        "Bonus issue: additional shares issued to existing shareholders at no cost, proportional to holding",
+        "Draft red herring prospectus/draft prospectus filed with SEBI before a public issue",
+        "Securities listed on a recognized stock exchange within six working days of issue closure",
+        "Secondary market has Cash Market and Derivatives Market segments"
+      ],
+      "psychology": "",
+      "keywords": {
+        "chart": [
+          "IPO listing",
+          "FPO",
+          "rights issue",
+          "bonus issue",
+          "preferential allotment"
+        ],
+        "news_sentiment": [
+          "IPO India",
+          "FPO follow-on public offer",
+          "rights issue announcement",
+          "bonus share issue",
+          "draft red herring prospectus SEBI"
+        ]
+      },
+      "content": "Securities market has two interdependent and inseparable segments, which are mentioned as below:\nPrimary Market — Objective: To raise funds. Includes issuance of new Securities through IPO, i.e. Initial Public Offer.\nSecondary Market — Objective: Capital Appreciation. Includes the further trading of securities already offered to the public.\nSecurities Market is a place where companies can raise funds by issuing securities such as equity shares, debt securities, etc. to the investors (public) and also is a place where investors can buy or sell various securities (shares, bonds, etc.). Once the shares (or securities) are issued to the public, the company is required to list the shares (or securities) on the recognized stock exchanges. Securities Market is thus a part of the Capital Market.\nThe primary function of the securities market is to enable allocation of savings from investors to those who need it. This is done when investors make investments in securities of companies / entities which are in need of funds. The investors are entitled to get benefits like interest, dividend, capital appreciation, bonus shares, etc. Such investments contribute to the economic development of the country.\nPrimary Market: This market is also called as the new issues market where company / institutions raise funds (capital) from public by issuing new securities (shares, debentures, bonds, etc.).\nThere are two major types of issuers of securities: Corporate Entities (companies) which mainly issue equity instruments (shares) and debt instruments (bonds, debentures, etc.); Government (Central as well as State) which issues debt securities (dated securities and treasury bills).\nThe types of issues made in Primary Market are:\nPublic Issue 1 — i. Initial Public Offer (IPO): An IPO is where first public offer of shares is made by a company. Securities are issued to general public and anyone can subscribe to them. Public issue of equity shares can be categorized as follows: - Fresh Issue of shares where new shares are issued by the company to the public investors. In this kind of an issue, the funds of investors will go to the company to be used for the purpose for which the issue is made. - Offer for Sale where existing shareholders such as promoters or financial institutions or any other person offer their holding to the public. In this kind of an issue, the funds of the investors will go to such sellers of the shares and not to the company.\nii. Follow on Public Offer (FPO): It is made by an issuer/ company that has already done an IPO in the past and is making a fresh issue of securities to the public.\nPreferential Issue 2 — In this mode of issue, securities are issued to an identified set of investors like promoters, strategic investors, employees, etc.\nRights Issue 3 — When the Company gives its existing shareholders the right to subscribe to newly issued shares, in proportion to their existing shareholding, it is called a rights issue.\nBonus Issue 4 — When the existing shareholders of a company are issued additional shares, in proportion to their existing shareholding and without any additional cost, then it is called a bonus issue.\nIn order to raise funds from public, companies need to file an offer document with SEBI which is called as the draft red herring prospectus or the draft prospectus. The prospectus contains details like the history of the company, details of the promoters, business model, financial history of the company, risks in that business, purpose for which the money is being raised, terms of issue and such other information that will help an investor to make an informed decision on investment in the shares of that company. The securities which are issued in primary market are listed on a recognized Stock Exchange in less than six (06) working days from the date of the closure of the issue. The shares are then listed on the recognized stock exchanges, where further trading of the shares takes place.\nThe shares allotted by the company are credited in the Demat account of the investor which is maintained with a Depository through a SEBI registered Depository Participant (DP). An investor can sell the shares on the stock exchanges through a SEBI registered Stock broker and receive the money.\nSecondary market: Once the securities are issued in the primary market, they get listed on the Stock Exchanges and the investors can buy or sell these listed securities through those Stock Exchanges. Stock Exchanges have two main segments - Cash Market segment and the Derivatives Market segment."
+    },
+    {
+      "title": "Market Infrastructure Institutions: Stock Exchanges and Clearing Corporations",
+      "concept": "Market Infrastructure Institutions (MIIs)",
+      "category": "india-context",
+      "tags": [
+        "market-infrastructure",
+        "stock-exchange",
+        "clearing-corporation",
+        "depository",
+        "india",
+        "neutral"
+      ],
+      "synopsis": "Describes the institutions (Stock Exchanges, Depositories, and Clearing Corporations) that provide the infrastructure for issuing, buying, and settling securities transactions in India.",
+      "signals": [
+        "Stock Exchanges provide nation-wide computerized screen-based trading via registered stock brokers at market-determined prices",
+        "Major nation-wide exchanges: BSE, NSE, and Metropolitan Stock Exchange of India (MSE)",
+        "Clearing Corporations guarantee settlement — buyer receives securities, seller receives money",
+        "SEBI maintains lists of registered MIIs and recognized stock exchanges"
+      ],
+      "psychology": "",
+      "keywords": {
+        "chart": [],
+        "news_sentiment": [
+          "BSE NSE MSE",
+          "clearing corporation settlement guarantee",
+          "SEBI market infrastructure institutions",
+          "depository participant India"
+        ]
+      },
+      "content": "Market Infrastructure Institutions: The infrastructure to facilitate the transactions in securities market (viz. issue, purchase and sale of securities) is provided by Stock Exchanges, Depositories and Clearing Corporations. These institutions are known as Market Infrastructure Institutions (MIIs). A list of SEBI registered market infrastructure institutions (MIIs) is available on the link: https://www.sebi.gov.in/intermediaries.html.\nThe Stock Exchanges provide a nation-wide computerized screen based trading platform to facilitate buying and selling of securities, through their registered stock brokers and at market determined prices, in a fair manner. The list of SEBI recognized stock exchanges in India is available on the link: https://www.sebi.gov.in/stock-exchanges.html.\nThe major nation-wide stock exchanges are BSE Limited (BSE), National Stock Exchange of India Limited (NSE) and Metropolitan Stock Exchange of India Limited (MSE).\nClearing Corporations: The main function of Clearing Corporations is to guarantee the settlement of trades executed on the Stock Exchanges. In other words, Clearing corporations guarantee that every buyer will get the securities which are bought by him and every seller of securities will get money for the securities sold by him."
+    }
+  ]
+}

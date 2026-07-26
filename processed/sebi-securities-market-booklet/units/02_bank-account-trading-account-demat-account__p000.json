@@ -1,0 +1,70 @@
+{
+  "book": "sebi-securities-market-booklet",
+  "chapter": "02_bank-account-trading-account-demat-account",
+  "passage": 0,
+  "units": [
+    {
+      "title": "Account Opening Procedure Checklist",
+      "concept": null,
+      "category": "india-context",
+      "tags": [
+        "account-opening",
+        "regulatory",
+        "broker",
+        "kyc",
+        "documentation",
+        "neutral"
+      ],
+      "synopsis": "Outlines investor precautions and steps to follow when opening a bank, trading, or demat account, including noting charges, selecting trading segments, authorizations, and contact details.",
+      "signals": [
+        "Signature provided indicating exchange trading preferences",
+        "Record of all applicable charges/fees/brokerage",
+        "Segment selection (cash, F&O, currency derivatives, etc.)",
+        "Specific authorization given for Running Account facility or Power of Attorney",
+        "Email address and mobile number provided on account opening form",
+        "Copy of account opening form retained by investor"
+      ],
+      "psychology": "",
+      "keywords": {
+        "chart": [],
+        "news_sentiment": [
+          "SEBI account opening rules",
+          "demat account KYC",
+          "brokerage charges disclosure",
+          "power of attorney stock broker"
+        ]
+      },
+      "content": "Procedure for opening an account: Know Your Client (KYC) process\nYou should put your signatures while indicating preferences for trading in different\nexchanges.\nYou should carefully note all the charges/ fees/ brokerage that are applicable on your\naccounts and keep a record of the same.\nIdentify the segments in which you would like to trade (cash, F&O, Currency Derivative or\nany other segments). Trading in derivatives requires understanding of the derivative\nproducts.\nIn case you want to avail additional facilities namely Running Account facility, execution of\nPower of Attorney, etc., you will have to give specific authorization to the stock broker in\norder to avoid any dispute in the future.\nYou should provide your email address and mobile number in the account opening form.\nThe broker and stock exchanges use these contact details to keep you updated on the\ntrading updates that are important for you to know.\nYou should always demand and take a copy of the account opening form for your records."
+    },
+    {
+      "title": "KYC Requirement and Process",
+      "concept": "Know Your Client (KYC)",
+      "category": "india-context",
+      "tags": [
+        "kyc",
+        "regulatory",
+        "demat",
+        "identity-verification",
+        "one-time-process",
+        "neutral"
+      ],
+      "synopsis": "Explains that KYC is legally mandatory under the Prevention of Money Laundering Act, 2002 for opening Demat/Trading/Bank accounts, requiring Officially Valid Documents, and that it results in a portable KYC Identification Number (KIN).",
+      "signals": [
+        "Submission of Officially Valid Documents (OVDs) as proof of identity and address (PAN, Aadhaar, Passport, Voter ID, Driving license)",
+        "Generation of a unique KYC Identification Number (KIN) communicated via SMS/Email",
+        "KYC treated as a one-time process valid across all intermediaries"
+      ],
+      "psychology": "",
+      "keywords": {
+        "chart": [],
+        "news_sentiment": [
+          "KYC Identification Number",
+          "Prevention of Money Laundering Act KYC",
+          "Officially Valid Documents SEBI",
+          "KYC portability securities market"
+        ]
+      },
+      "content": "While opening of Demat/ Trading/ Bank Account, you have to submit Know Your Client (KYC)\ndocuments. Let us understand what KYC means and why is it compulsory?\nKYC is mandatory under the Prevention of Money\nLaundering Act, 2002 and Rules framed thereunder.\nWhile opening of Demat / Trading/ Bank account, client\nhave to submit Officially Valid Documents (OVDs) as\nproof of identity and proof of address and these\ndocuments form a part of the KYC requirements. An\ninvestor can establish his identity and address through\nrelevant supporting prescribed documents such as PAN\ncard / UIDAI-Aadhar/ Passport/ Voter ID card/ Driving\nlicense, etc. Once the KYC form is submitted, a unique\nKYC Identification Number (KIN) is generated and\ncommunicated to the client by SMS/ Email. KYC is a\none-time process and is valid across all the\nintermediaries. You need not undergo the same process\nagain while opening an account with another\nintermediary in securities market."
+    }
+  ]
+}

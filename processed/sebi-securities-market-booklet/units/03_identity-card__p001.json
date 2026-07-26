@@ -1,0 +1,177 @@
+{
+  "book": "sebi-securities-market-booklet",
+  "chapter": "03_identity-card",
+  "passage": 1,
+  "units": [
+    {
+      "title": "Investor Alerts, Contract Notes, Order Records, Running Account & Trade Verification",
+      "concept": null,
+      "category": "india-context",
+      "tags": [
+        "broker-investor",
+        "record-keeping",
+        "contract-note",
+        "running-account",
+        "trade-verification",
+        "sms-alerts",
+        "regulatory",
+        "equity"
+      ],
+      "synopsis": "Describes the safeguards investors can use to track and verify broker activity — SMS/email alerts, contract notes, evidence of order placement, running account authorization, and the exchange trade verification tool.",
+      "signals": [
+        "SMS/email alerts enabled by keeping mobile number and email ID updated with broker and depository participant",
+        "Contract note issued within 24 hours of trade execution",
+        "Cross-checking personal order records against the contract note",
+        "Broker maintains evidence of client order placement (physical record, call recording, email, internet log, SMS log, or other verifiable record)",
+        "Running Account authorization is voluntary, dated, and revocable, with settlement at least once every 30/90 days",
+        "Trade Verification module on exchange websites, with data available on T+1 day"
+      ],
+      "psychology": "Encourages investor vigilance and diligence in reconciling records, since disputes are resolved based on documented evidence rather than assumption.",
+      "keywords": {
+        "chart": [],
+        "news_sentiment": [
+          "SEBI contract note rules",
+          "running account authorization broker",
+          "trade verification exchange website",
+          "stock broker client order record"
+        ]
+      },
+      "content": "Investors can opt for SMS and email alerts facility\nthrough which they shall receive free of cost SMS\nand email alerts for any trading/ transaction\nactivity that would happen in their trading and\ndemat account. In order to avail this facility,\ninvestors should ensure that their mobile\nnumbers and email IDs are shared and regularly\nupdated with their stock brokers and depository\nparticipants.\nSMS and Email Alerts to Investors\n18\n- Contract note shall be issued by the stock broker within 24 hours of the execution of the\ntrade. In case of any discrepancy in the contract note, investor should immediately take up\nthe matter with the stock broker.\n- Always cross check the records maintained by you, while placing orders in the market, with\nthe details mentioned in the Contract Note. In case of any discrepancy, contact your broker\nimmediately.\nWord of caution:\npreserved by the investor for future references. These have huge importance, especially if any\ndispute arises later.\nRecord of client order:\nStock brokers are required to execute trades of clients only after\nkeeping evidence of the client placing such order, which could\nbe, inter alia, in the form of:\na. Physical record written and signed by client,\nb. Telephone recording,\nc. Email from authorized email ID,\nd. Log for internet transactions,\ne. Record of messages through mobile phones,\nf. Any other legally verifiable record.\nPage 19\nIn normal course, settlement of a transaction\n(buy/sell) by a broker has to be done within 24\nhours of pay-out of funds / securities. However, if\nyou regularly trade in shares on the stock\nexchange, you may specifically authorize the\nstock broker to maintain a Running Account\nwhereby your shares or funds, as the case may\nbe, would be kept in a separate account with the\nstock broker.\nRunning Account facilitates ease of carrying out\ntransactions in securities whereby the shares or\nfunds kept in the running account with the stock\nbroker are adjusted towards the settlement\nobligations of the future transactions.\nRunning Account Authorization\n19\nTrade Verification module on the websites of\nexchanges is a very simple tool to verify the\ntrades executed in your account. The data on the\ntrades would be available on T+1 day.\nTrade Verification\n20\nRunning Account authorization is voluntary and useful for the investors who frequently buy\nand sell securities. Running Account authorization shall be dated and revocable at any time.\nThe actual settlement of the funds and securities shall be done by the broker, at least once in\n30 days / 90 days as opted by the investors (client).\nPage 20"
+    },
+    {
+      "title": "Margin Money and Early Pay-in",
+      "concept": "Margin Requirement",
+      "category": "risk",
+      "tags": [
+        "margin",
+        "risk-management",
+        "early-pay-in",
+        "clearing-corporation",
+        "pledge",
+        "equity",
+        "settlement"
+      ],
+      "synopsis": "Explains what margin money is, why exchanges and clearing corporations require it before trade execution, and the early pay-in facility that exempts investors from posting margin.",
+      "signals": [
+        "Margin collected by broker before executing a trade on investor's behalf",
+        "Margin can be cash, securities, or cash equivalents (FDs, bank guarantee, MF units, govt securities, T-bills in demat form)",
+        "Since September 01, 2020, securities margin must be provided via pledge to broker's specially designated demat account",
+        "Early pay-in facility: delivering funds/shares to broker before the pay-in date to gain exemption from margin"
+      ],
+      "psychology": "Margin exists to mitigate counterparty risk of non-payment or non-delivery, protecting the settlement system from investor default.",
+      "keywords": {
+        "chart": [],
+        "news_sentiment": [
+          "SEBI margin pledge rules",
+          "early pay-in facility",
+          "margin money stock broker",
+          "securities margin September 2020"
+        ]
+      },
+      "content": "The margin money is prescribed by exchanges /\nClearing Corporations and collected from\ninvestors by brokers before executing a trade on\ntheir behalf. The margin money is collected to\nmitigate the risk of non- payment of funds for buy\ntrades or non-delivery of securities for sell trades\nby an investor. Margin can be provide in the form\nof cash or securities or cash equivalent i.e. fixed\ndeposits, bank guarantee, units of mutual funds,\ngovernment securities, and treasury bills in\ndemat form etc.\nWith effect from September 01, 2020 investors (client) can provide margin in the form of\n“securities” only by pledging the securities in favour of specially designated demat account of\nstock broker.\nEarly Pay-in: In case investor wants to avail exemption from payment of margin, investor may use\n“early pay-in” facility where payment of funds / delivery of shares shall be made to the broker\nbefore the pay-in date or as per time/date specified by the broker.\nWhat is Margin money?\n21"
+    },
+    {
+      "title": "Account Statements and Consolidated Account Statement (CAS)",
+      "concept": null,
+      "category": "india-context",
+      "tags": [
+        "statement-of-account",
+        "cas",
+        "disclosure",
+        "demat",
+        "reporting",
+        "investor-protection"
+      ],
+      "synopsis": "Covers the periodic reports investors are entitled to from brokers and depositories, including the annual statement of balance and the monthly Consolidated Account Statement across mutual funds and demat holdings.",
+      "signals": [
+        "Free periodic (monthly/quarterly) reports from brokers and depositories on transactions",
+        "Alerts on registered mobile/email regarding account transactions",
+        "Annual statement of balance of funds and securities as on 31st March from stock broker",
+        "CAS combines mutual fund and demat security transactions in one monthly statement",
+        "PAN card must be updated with broker/depository participant to receive CAS"
+      ],
+      "psychology": "Reinforces that investors should proactively verify they are receiving expected disclosures and escalate to the entity or SEBI's helpline if statements are missing or unclear.",
+      "keywords": {
+        "chart": [],
+        "news_sentiment": [
+          "consolidated account statement CAS",
+          "statement of account stock broker",
+          "SEBI investor helpline",
+          "PAN update depository participant"
+        ]
+      },
+      "content": "You are entitled to receive reports such as\nmonthly report, quarterly report, etc., free of cost,\non a regular basis from brokers and depositories\nregarding the transactions done by you.\nDepositories and Stock Exchanges, will inform\nyou on your registered mobile number or email id\nregarding the transactions in your accounts.\nIf you do not understand the message, clarify the matter with the Bank, Depository, Depository\nParticipant, your Stock Exchange, broker, or call SEBI’s toll free helpline for guidance. Always keep\nyour contact details updated with the intermediaries so that you receive alerts and account\nstatements on a timely basis. In case you do not receive such a report, you must raise the matter\nwith relevant entities.\nStatement of Account from Stock Broker and Depository Participants\n22\nYou are entitled to receive a statement of balance of Funds and Securities as on 31st March\nof every year from your stock broker.\nPage 21\nConsolidated Account Statement (CAS) is a\nsingle/ combined account statement which\nshows the details of transactions made by an\ninvestor during a month across all Mutual Funds\nand also other securities held in the demat\naccount(s). In order to get your CAS, you should\nupdate your PAN card number with your stock\nbroker/ depository participant.\nConsolidated Account Statement (CAS)\n23"
+    },
+    {
+      "title": "Derivatives Market: Futures and Options",
+      "concept": "Futures and Options (F&O)",
+      "category": "options",
+      "tags": [
+        "derivatives",
+        "futures",
+        "options",
+        "hedging",
+        "call-option",
+        "put-option",
+        "risk-management",
+        "speculation"
+      ],
+      "synopsis": "Introduces derivatives as instruments deriving value from an underlying asset, primarily used for hedging, and explains the basic structure of futures and options contracts.",
+      "signals": [
+        "Underlying can be equity, commodity, or currency",
+        "Market participants: hedgers, speculators, arbitrageurs",
+        "Futures contract: standardized exchange-traded agreement to buy/sell at a predetermined price on a future date",
+        "Options contract: buyer has the right but not the obligation to exercise at a pre-determined date and price, for a premium",
+        "Call option = right to buy underlying; put option = right to sell underlying",
+        "Explicitly flagged as high-risk products mainly for hedging, not recommended for retail investors"
+      ],
+      "psychology": "Hedgers seek to offset adverse price-movement risk, while speculators and arbitrageurs take on risk in pursuit of profit from price differences or forecasts.",
+      "keywords": {
+        "chart": [],
+        "news_sentiment": [
+          "F&O segment India",
+          "futures contract underlying",
+          "call option put option basics",
+          "derivatives hedging speculation arbitrage"
+        ]
+      },
+      "content": "Derivatives refers to the financial instruments\nwhich derive their value from an underlying\nsecurity or financial instrument. The underlying\nproducts can be equity, commodity, currency, etc.\nDerivatives are primarily used by investors for\nhedging their position and minimizing the price\nrisk. Hedging is basically a risk management\nstrategy in which the investors invest in the\ninstruments strategically to offset the risk of any\nadverse price movements.\nThe players in derivatives may be hedgers, speculators and arbitrageurs and different roles may\nbe played in different situations.\nFutures and Options, or commonly called as F&O segment, are an essential part of the derivatives\nsegment of the securities market. Futures and options are two different types of derivatives.\nA futures contract is a standardized exchange traded contract to buy or sell an underlying product\nat a predetermined price on a future date.\nAn options contract refers to the financial instrument which gives the buyer of the option the right\nbut not the obligation to exercise the option at a pre-determined date and price. A call option gives\none the right to buy the underlying security and a put option gives one the right to sell the\nunderlying security. Investors are charged a premium when they buy an options contract.\nDerivatives Market\n24\nPlease note that derivatives are high risk products and mainly used for hedging purposes. This\nis not recommended for retail investors."
+    },
+    {
+      "title": "Mutual Funds: Overview, Categorization, and How to Invest",
+      "concept": "Mutual Fund Categorization",
+      "category": "india-context",
+      "tags": [
+        "mutual-funds",
+        "sip",
+        "swp",
+        "stp",
+        "risk-o-meter",
+        "kyc",
+        "categorization",
+        "equity-debt-hybrid"
+      ],
+      "synopsis": "Explains what a mutual fund is, SEBI's five broad categories of schemes, the risk-o-meter labelling requirement, and the practical steps (KYC, application, SIP/SWP/STP) to invest in one.",
+      "signals": [
+        "Mutual fund pools money from many investors into stocks, bonds, money-market instruments, or a combination",
+        "Must be registered with SEBI before launching any scheme",
+        "Five broad categories: Equity, Debt, Hybrid, Solution Oriented, and Other Schemes (e.g., Index/Sectoral funds)",
+        "Schemes labelled per risk level on a risk-o-meter as per SEBI guidelines",
+        "Investor must complete KYC (physical or e-KYC via Aadhaar/PAN) before investing",
+        "Application requires name, address, units applied for, and bank account details to prevent fraudulent encashment",
+        "SIP, SWP, and STP offer fixed-interval investment, withdrawal, or transfer between schemes as alternatives to lumpsum investing"
+      ],
+      "psychology": "Categorization by risk appetite (risk-averse, moderate, aggressive) helps match investor temperament and goals to an appropriate scheme rather than reacting to short-term market moves.",
+      "keywords": {
+        "chart": [],
+        "news_sentiment": [
+          "mutual fund categorization SEBI",
+          "risk-o-meter mutual fund",
+          "SIP SWP STP",
+          "mutual fund KYC Aadhaar PAN"
+        ]
+      },
+      "content": "Mutual Funds and ETFs\nA mutual fund pools in money from many\ninvestors and invests the money in stocks,\nbonds, short-term money-market instruments,\nother securities or assets, or some combination\nof these investments. All mutual funds are\nrequired to be registered with SEBI before they\nlaunch any scheme. Mutual funds can also be\nsegregated in different categories based on the\nobjectives of the mutual fund scheme. The\nschemes are designed to keep in mind the needs\nof various types of investors - risk averse\ninvestors (basically a conservative Investor who\ndoes not want to take high risk), moderate\ninvestors (investors who can take some amount\nof risk) and aggressive investors (investors who\nare willing to take higher risk in search of higher\nreturns).\nMutual Funds\n25\nA Equity Schemes: Mutual funds which principally invest in stocks/ equities.\nB Debt Schemes: Mutual funds which principally invest in fixed income securities like\nbonds and treasury bills.\nC Hybrid Schemes: Mutual funds which invest in two or more asset classes such as\nequities, fixed income, cash, etc.\nD Solution Oriented Schemes: Mutual fund schemes which make their investments as\nper the goals of individuals like retirement and child planning, etc.\nE Other Schemes: All other schemes like Index Funds, Sectoral funds, etc.\nCategorization of mutual funds: Mutual funds are now broadly categorized into five types of schemes\nmentioned as below:\nPage 23\nHow to invest in Mutual Funds?\nProduct Labelling of Mutual Funds\nMutual funds normally come out with an advertisement in newspapers publishing the date of\nlaunch of the new schemes. Investors can also contact the agents and distributors of mutual funds\nwho are spread all over the country for necessary information and application forms. While\ninvesting in mutual funds, the investors will first have to complete their KYC process. An investor\ncan either do a physical KYC at the branch of the fund or at the registrar office. Alternatively, an\nindividual can also do e-KYC using his Aadhaar card and his PAN card number.\nOnce the KYC process is complete, the investor then has to decide upon the scheme that he wants\nto invest in. This decision is based on the risk appetite and financial goals. When the investor has\nshortlisted the mutual fund scheme, he will have to fill up the necessary application forms for\ninvesting in those respective schemes. Forms can be deposited with mutual funds through the\nagents and distributors who provide such services or directly with the MF. While filling up the\napplication form, an investor must mention clearly his name, address, number of units applied for\nand such other information as required in the application form. He must give his bank account\nnumber so as to avoid any fraudulent encashment of any cheque/ draft issued by the mutual fund\nat a later date for the purpose of dividend or repurchase. Any changes in the address, bank\naccount number, etc. at a later date should be informed to the mutual fund immediately. In order\nto further ease out the investment procedure for the investors, Mutual Funds offer the following\noptions in addition to the lumpsum investment:\nAs per SEBI guidelines, mutual fund schemes are to be labelled\naccording to the level of risk involved and the same is to be\ndepicted on the risk-o-meter. The risk-o-meter with different\nlabels of risk is depicted as below:\nSystematic Investment Plans: Facility to invest fixed amounts in a particular\nscheme at regular intervals.\nSystematic Withdrawal Plans: Facility to withdraw fixed amounts from a particular\nscheme at regular intervals.\nSystematic Transfer Plans: Facility to transfer funds from one scheme to another at\nregular intervals.\nPage 24"
+    }
+  ]
+}

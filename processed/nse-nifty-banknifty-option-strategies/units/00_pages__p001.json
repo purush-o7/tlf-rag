@@ -1,0 +1,192 @@
+{
+  "book": "nse-nifty-banknifty-option-strategies",
+  "chapter": "00_pages",
+  "passage": 1,
+  "units": [
+    {
+      "title": "Synthetic Call: Long Future + Protective Put",
+      "concept": "Synthetic Call",
+      "category": "options",
+      "tags": [
+        "bullish",
+        "futures",
+        "put-option",
+        "hedge",
+        "breakeven",
+        "synthetic",
+        "bank-nifty",
+        "capped-risk"
+      ],
+      "synopsis": "Buying a Bank Nifty future and simultaneously buying a protective put creates a synthetic long call: capped downside risk with unlimited upside, suited to a conservatively bullish view.",
+      "signals": [
+        "existing or new long future combined with a purchased put (often OTM)",
+        "breakeven = future price + put premium",
+        "max risk = future price + put premium - put strike (capped)",
+        "reward unlimited on the upside",
+        "profit when underlying rises; max loss when underlying falls and put is exercised"
+      ],
+      "psychology": "The trader is directionally bullish but wants insurance against an unexpected decline, willingly paying a premium to floor losses while preserving unlimited upside — a risk-averse hedge layered onto a bullish conviction.",
+      "keywords": {
+        "chart": [
+          "Bank Nifty futures long",
+          "protective put payoff",
+          "synthetic long call diagram",
+          "breakeven crossover",
+          "capped downside unlimited upside"
+        ],
+        "news_sentiment": [
+          "Bank Nifty bullish outlook",
+          "hedging long futures with puts",
+          "protective put demand"
+        ]
+      },
+      "content": "[25 Strike Price Premium Break Even Bank Nifty 8900 8800 200 9100 Example: Buy 1 Future and 1 Put Option* Future Price Pa]\nThis page presents Strategy #5, the \"Synthetic Call\" (also called protective put on a future), a conservatively bullish Bank Nifty strategy built by buying 1 Bank Nifty future and simultaneously buying 1 put option to protect against an unexpected decline. In the worked example (lot size 25 per contract), the future is bought at ₹8900, a put with strike ₹8800 is purchased for a premium of ₹200, giving a breakeven of ₹9100 (future price + put premium) and max risk limited to Future Price + Put Premium − Put Strike (i.e., capped downside), while reward is unlimited on the upside; profit occurs when Bank Nifty rises, and max loss occurs if Bank Nifty falls and the put is exercised. A payoff table shows Bank Nifty expiry levels of 8600, 8800, 9100, 9200, and 9500 with corresponding futures-long payoffs (-7500, -2500, 5000, 7500, 15000), put-bought payoffs (0, -5000, -5000, -5000, -5000), and net payoffs (-7500, -7500, 0, 2500, 10000) — confirming breakeven at 9100. The accompanying chart plots Bank Nifty spot on the x-axis (ranging roughly 8400 to 8600+) against Profit/Loss in ₹ on the y-axis (-20000 to 15000), with three lines: a green dashed line for Futures Long payoff (rising linearly), a red dashed line for Put Brought payoff (capped/flat downside protection that phases out), and a solid blue Net Payoff line showing the combined synthetic-call shape — flat/limited loss below the strike and unlimited linear gain above breakeven, mimicking a long call's risk-reward profile."
+    },
+    {
+      "title": "Covered Call and Collar on Long Futures",
+      "concept": null,
+      "category": "options",
+      "tags": [
+        "bullish",
+        "futures",
+        "call-option",
+        "premium-income",
+        "breakeven",
+        "hedge",
+        "bank-nifty",
+        "capped-upside"
+      ],
+      "synopsis": "Two related overlays on an existing long-futures position: selling an OTM call for income (covered call, moderately bullish, uncapped downside) or adding a protective put as well (collar, conservatively bullish, both profit and loss capped).",
+      "signals": [
+        "existing long future + sold OTM call = covered call; add a purchased OTM put = collar",
+        "covered call breakeven = future price paid - premium received; reward capped at strike - future price + premium",
+        "collar breakeven = future price - call premium + put premium; both max profit and max loss are limited",
+        "covered call: unlimited risk if underlying falls (only offset by premium); collar: downside floored by the put"
+      ],
+      "psychology": "Reflects a trader who is only moderately (not strongly) bullish and wants to monetize a stagnant/slow-rising view by selling upside potential for premium; adding the put (collar) shows a shift toward capital preservation, willing to sacrifice further upside to lock in gains and limit downside on an existing position.",
+      "keywords": {
+        "chart": [
+          "covered call on futures payoff",
+          "collar payoff diagram",
+          "capped profit capped loss",
+          "long futures with short call",
+          "protective collar breakeven"
+        ],
+        "news_sentiment": [
+          "premium income strategies moderately bullish",
+          "collar hedging existing futures position",
+          "range-bound Bank Nifty outlook"
+        ]
+      },
+      "content": "[25 Future Price Strike Price Break Even Bank Nifty 8900 8900 9100 8700 Example: Exisiting 1 Long Future and Sell 1 OTM C]\nThis page (numbered 6, \"Bullish Strategy: Covered Call with Futures\") from the NSE options-strategy guide explains a moderately bullish strategy built by holding an existing long futures position and selling one out-of-the-money (OTM) call option to earn premium income. It lays out the standard fields: view (moderately bullish on an existing long future), strategy (sell OTM call), risk (unlimited if Bank Nifty falls, offset only by the premium received), reward (limited, capped at strike price minus future price paid plus premium received), breakeven (future price paid minus premium received), max profit condition (Bank Nifty rises and the call gets exercised), and loss condition (Bank Nifty falls). The worked numeric example uses Bank Nifty spot/future price 8900, strike price 9100, premium ₹200, giving a breakeven of 8700, with a lot size of 1 contract = 25. A payoff table across expiry prices 8500–8900 shows: at 8500, futures payoff -10000 and call-sold payoff +5000 for a net of -5000; at 8600, -7500 and +5000 net -2500; at 8700, -5000 and +5000 net 0 (breakeven); at 8800, -2500 and +5000 net +2500; at 8900, 0 and +5000 net +5000. The accompanying chart plots Bank Nifty price (x-axis, ~8200–9600) against Profit/Loss in ₹ (y-axis, -20000 to 15000), with three lines: a rising green dashed line for \"Payoff from Futures Long\" (unlimited upside/downside), a flat red dashed line at +5000 for \"Payoff from Call Sold\" until it turns down steeply past the strike (capped premium gain, unlimited loss if price rises far), and a solid blue \"Net Payoff\" line that rises linearly with the futures position up to the 9100 strike where the sold call caps further gains, flattening out around 10000. The page teaches that this covered-call-on-futures strategy generates limited, capped income while retaining full downside risk from the long futures leg, making it suitable when a moderate (not strong) upward move is expected.\n\n[25 Put Strike Price Put Premium Break Even Bank Nifty 8900 8800 150 8850 Example: Buy 1 Future and 1 Put Option Contract]\nThis page presents strategy #7, the \"Collar\" (also called a protective collar or fence), an NSE Bank Nifty options-strategy fact sheet with a conservatively bullish market view. It is built by combining three legs: buying 1 Bank Nifty futures contract (bought at 8900), buying 1 OTM put option (strike 8800, premium ₹150) to insure downside, and selling 1 OTM call option (strike 9000, premium ₹200) to partly finance the cost of the put; lot size is 25 per contract. Both max profit and max loss are limited (capped), with breakeven calculated as futures purchase price minus call premium plus put premium, giving 8850 in this example. The worked payoff table shows net payoff at various expiry spot levels: at 8600 the net payoff is -1250, at 8800 it's -1250, at 8850 (breakeven) it's 0, and at both 9000 and 9300 it caps out at +3750, illustrating that losses are floored below 8850 and gains are capped above 9000. The accompanying payoff diagram plots Bank Nifty spot price (x-axis, ~8200–9700) against profit/loss in rupees (y-axis, -20000 to 25000), with separate dashed lines for the futures-long payoff (diagonal rising), the put-bought payoff (kinked, protecting downside), and the call-sold payoff (kinked, capping upside), plus a solid \"Net Payoff\" line that is flat-then-rising-then-flat, forming the classic collar shape. The page teaches when to use a collar: to lock in gains/limit downside on an existing bullish futures position while sacrificing some upside, with max profit realized if Bank Nifty rises and the call is exercised, and max loss occurring if Bank Nifty falls and the put is exercised."
+    },
+    {
+      "title": "Long Combo: Synthetic Bullish Position via Options",
+      "concept": "Long Combo",
+      "category": "options",
+      "tags": [
+        "bullish",
+        "call-option",
+        "put-option",
+        "synthetic",
+        "breakeven",
+        "unlimited-risk",
+        "bank-nifty"
+      ],
+      "synopsis": "Selling an OTM put and buying an OTM call creates a synthetic long (Long Combo) with unlimited risk and unlimited reward, offering a cheaper bullish exposure than an outright long call.",
+      "signals": [
+        "sell OTM put + buy OTM call simultaneously",
+        "breakeven = call strike + net premium",
+        "profits when underlying rises above breakeven; losses when underlying falls and the sold put is exercised",
+        "net payoff line is roughly linear/diagonal, crossing zero at breakeven"
+      ],
+      "psychology": "The trader wants full bullish, near-linear upside exposure like owning the underlying but at lower upfront cost, accepting uncapped downside risk (from the short put) as the tradeoff for cheaper entry — a leveraged conviction bet rather than a hedged one.",
+      "keywords": {
+        "chart": [
+          "long combo payoff",
+          "synthetic long futures via options",
+          "sold put bought call",
+          "breakeven diagonal payoff"
+        ],
+        "news_sentiment": [
+          "synthetic long Bank Nifty options",
+          "low-cost bullish options strategy",
+          "unlimited risk bullish combo"
+        ]
+      },
+      "content": "[25 Put Strike Price Put Premium Break Even Bank Nifty 8900 8800 300 9100 Example: Sell 1 OTM Put Option and Buy 1 OTM Ca]\nThis page presents strategy #8, the \"Long Combo\" — a bullish options strategy on Bank Nifty, built by selling an OTM put and buying an OTM call (a synthetic long-like position). It is defined as having unlimited risk and unlimited reward, with breakeven at the call strike plus net premium; it profits when Bank Nifty rises and the call is exercised, and loses when Bank Nifty falls and the sold put is exercised. The worked numeric example uses a Bank Nifty spot price of 8900, a put strike of 8800 with premium 300, a call strike of 9000 with premium 400, giving a breakeven of 9100 (lot size 25 per contract). A payoff table shows net pay-off at expiry across spot levels: at 8700 the payoff is -5000, at 8900 it's -2500, at 9100 it's 0 (breakeven), at 9300 it's +5000, and at 9500 it's +10000, derived from the put-sold and call-bought legs individually (e.g., at 9100 put-sold pay-off is 7500 and call-bought pay-off is -7500). The accompanying line chart plots profit/loss (₹) on the y-axis against Bank Nifty price (8000–9700) on the x-axis, showing three lines — payoff from put sold (green dashed, flat positive then dropping), payoff from call brought (red dashed, flat negative then rising), and the net payoff (solid blue diagonal line) — illustrating the characteristic combo shape: a nearly linear line crossing zero at the 9100 breakeven, sloping up to the right (bullish) with theoretically unlimited gain above and large loss below. The page teaches how the Long Combo strategy is structured, priced, and visualized to express a bullish view with lower upfront cost than buying a call outright, at the expense of uncapped downside risk."
+    },
+    {
+      "title": "Bearish Strategy: Long Put",
+      "concept": "Long Put",
+      "category": "options",
+      "tags": [
+        "bearish",
+        "put-option",
+        "breakeven",
+        "limited-risk",
+        "unlimited-reward",
+        "bank-nifty",
+        "single-leg"
+      ],
+      "synopsis": "Buying a single put option offers a bearish trader limited risk (the premium paid) and theoretically unlimited reward as the underlying falls toward zero.",
+      "signals": [
+        "single-leg purchase of a put option",
+        "breakeven = strike price - premium",
+        "max loss = premium paid, occurring when underlying rises and option expires unexercised",
+        "profit rises as underlying falls below breakeven"
+      ],
+      "psychology": "The trader holds a clear bearish conviction and prefers a defined, small, known loss (the premium) in exchange for large potential gains if the decline plays out — a leveraged bet on downside without the unlimited risk of shorting the underlying outright.",
+      "keywords": {
+        "chart": [
+          "long put payoff diagram",
+          "bearish options strategy",
+          "premium paid capped loss",
+          "breakeven downward sloping line"
+        ],
+        "news_sentiment": [
+          "bearish Bank Nifty outlook",
+          "buying puts to hedge or speculate on decline",
+          "downside protection options"
+        ]
+      },
+      "content": "[25 Strike Price Premium Break Even Bank Nifty 8900 8800 400 8400 Example: Buy 1 Put Option* Spot Price Pay-off from Pay-]\nThis page presents Strategy #9, \"Bearish Strategy: Long Put,\" a single-leg options position built by buying one put option on Bank Nifty, used when the trader holds a bearish view on the index. It is constructed by simply buying a put; risk is limited to the premium paid, reward is theoretically unlimited (since Bank Nifty can fall to zero), and the breakeven point equals Strike Price minus Premium. The strategy profits when Bank Nifty falls and the option is exercised, and incurs the maximum loss (just the premium) when Bank Nifty rises and the option expires unexercised. The worked example uses a spot price of ₹8900, strike price of ₹8800, premium of ₹400 (lot size: 1 contract = 25), giving a breakeven of ₹8400. A payoff table lists net payoff at expiry across spot levels 8000 to 9000: at 8000 the payoff is ₹10000, at 8200 it's ₹5000, at 8400 (breakeven) it's ₹0, at 8600 it's -₹5000, and at 8800 and 9000 it flattens at the maximum loss of -₹10000 (the premium paid for 25 units × 400). The accompanying line chart plots this \"Payoff from Put Brought\" against Bank Nifty spot values from 8000 to 9100 on the x-axis and profit/loss (₹15000 to -₹20000) on the y-axis, showing the characteristic long-put shape: a steep downward-sloping diagonal line from high profit at low spot prices, crossing zero at the breakeven (~8400), then flattening horizontally at the capped loss level (-₹10000) as spot rises above the strike — illustrating unlimited upside if the underlying falls and strictly limited downside if it doesn't."
+    },
+    {
+      "title": "Bearish Strategy: Short Call (Naked Call)",
+      "concept": "Short Call",
+      "category": "options",
+      "tags": [
+        "bearish",
+        "call-option",
+        "breakeven",
+        "unlimited-risk",
+        "limited-reward",
+        "bank-nifty",
+        "single-leg"
+      ],
+      "synopsis": "Selling a call option without an offsetting position (naked call) generates premium income capped as the maximum profit, but exposes the seller to unlimited risk if the underlying rises, expressing a very bearish view.",
+      "signals": [
+        "single-leg sale of a call option with no underlying/futures hedge",
+        "breakeven = strike price + premium received",
+        "max profit = premium received, when underlying falls and option expires unexercised",
+        "losses grow unbounded as underlying rises above breakeven; inverted hockey-stick payoff shape"
+      ],
+      "psychology": "The seller holds a strongly bearish conviction and is willing to collect a fixed, capped premium in exchange for taking on theoretically unlimited risk — a high-confidence, high-risk bet against upside, vulnerable to being punished sharply if the bearish view is wrong.",
+      "keywords": {
+        "chart": [
+          "short call payoff diagram",
+          "naked call inverted hockey stick",
+          "unlimited risk options",
+          "premium received capped profit"
+        ],
+        "news_sentiment": [
+          "very bearish Bank Nifty view",
+          "naked call selling risk",
+          "unlimited risk options strategies warning"
+        ]
+      },
+      "content": "[25 Strike Price Break Even Bank Nifty 8900 8800 9300 Example: Sell 1 Call Option* Spot Price Premium Pay-off Exercise Pa]\nThis page presents Strategy #10, \"Bearish Strategy: Short Call\" (also called Sell Call/Naked Call), a single-leg options strategy for a very bearish view on Bank Nifty, constructed by selling one call option; it carries unlimited risk, reward limited to the premium received, breakeven at Strike Price + Premium, maximum profit when Bank Nifty falls and the option expires unexercised, and losses when Bank Nifty rises and the option is exercised. The worked example sells 1 Bank Nifty call with spot at 8900, strike price 8800, premium received 500 (lot size 25 per contract), giving a breakeven of 9300. A payoff table shows Bank Nifty expiry levels of 8800, 9000, 9200, 9400, and 9600 against a constant premium payoff of 12500, exercise payoff of 0, -2500, -10000, -15000, -20000 respectively, yielding net payoffs of 12500, 10000, 2500, -2500, and -7500 — illustrating that profit is capped at 12500 (the premium received) while losses grow unbounded as spot rises. The accompanying \"Payoff from Call Sold\" line chart plots Bank Nifty spot price (x-axis, roughly 8400 to 9800) against profit/loss in rupees (y-axis, -20000 to 15000), showing a flat line at +12500-15000 profit up to the strike (~8800), then a straight downward-sloping line past the strike as losses increase linearly with rising spot price, visually confirming the classic short-call payoff kink at the strike price. The page teaches how a short (naked) call is structured, its risk/reward asymmetry, and how to read its inverted-hockey-stick payoff diagram."
+    }
+  ]
+}

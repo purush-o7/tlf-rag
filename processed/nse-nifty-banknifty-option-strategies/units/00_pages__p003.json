@@ -1,0 +1,196 @@
+{
+  "book": "nse-nifty-banknifty-option-strategies",
+  "chapter": "00_pages",
+  "passage": 3,
+  "units": [
+    {
+      "title": "Long Strangle & Short Strangle: Neutral Volatility Strategies (Bank Nifty)",
+      "concept": "Strangle (Long & Short)",
+      "category": "options",
+      "tags": [
+        "neutral",
+        "volatility",
+        "otm",
+        "breakeven",
+        "bank-nifty",
+        "unlimited-reward",
+        "limited-loss",
+        "premium"
+      ],
+      "synopsis": "Presents the Long Strangle (buy OTM call + buy OTM put, betting on a big move in either direction with capped risk and unlimited reward) and its mirror-image counterpart the Short Strangle (sell OTM call + sell OTM put, betting on low volatility with capped reward and unlimited risk), each with a Bank Nifty worked example, breakeven formulas, payoff table, and payoff diagram.",
+      "signals": [
+        "Trader expects a large directional move but is unsure which way (favors long strangle)",
+        "Trader expects minimal price movement / range-bound market (favors short strangle)",
+        "OTM call and OTM put bought/sold at different strikes around current spot",
+        "Upper BEP = call strike + net premium; Lower BEP = put strike − net premium",
+        "Spot expiring between the two strikes → max loss (long) or max profit (short)",
+        "Spot expiring beyond either breakeven → profit (long) or loss (short)"
+      ],
+      "psychology": "Long strangle reflects anticipation of a volatility spike or big surprise move without conviction on direction (uncertainty/anticipation); short strangle reflects confidence that the market will stay calm and range-bound, collecting premium from complacency, but exposes the seller to unlimited risk if that complacency is wrong.",
+      "keywords": {
+        "chart": [
+          "bank nifty long strangle payoff",
+          "bank nifty short strangle payoff",
+          "OTM call OTM put strangle",
+          "V-shaped payoff options",
+          "inverted-V payoff options"
+        ],
+        "news_sentiment": [
+          "bank nifty implied volatility",
+          "bank nifty event volatility expectation",
+          "market range-bound sentiment",
+          "options premium collection sentiment"
+        ]
+      },
+      "content": "[25 Call Strike Price Call Premium Lower BEP Bank Nifty 8900 9000 200 8500 Example: Buy 1 Call and Buy 1 Put Option at di]\nThis page presents strategy #17, the \"Neutral Strategy: Long Strangle,\" on Bank Nifty options. The market view is that Bank Nifty will experience significant volatility (direction-agnostic), and it is built by buying a slightly out-of-the-money call and buying a slightly out-of-the-money put at different strikes; risk is limited to the total premium paid, while reward is unlimited, profit occurs when either leg gets exercised, and max loss occurs only if neither option is exercised (spot expires between the strikes). The worked example uses Bank Nifty spot at 8900, buying the 9000 call for a premium of ₹200 and the 8800 put for a premium of ₹100, with lot size 1 contract = 25; this gives an upper breakeven point (BEP) of 9300 (call strike + net premium) and a lower BEP of 8500 (put strike − net premium). A payoff table shows net pay-off at various expiry levels: at 8000 → ₹12500, 8300 → ₹5000, 8500 → ₹0, 9000 → −₹7500 (near max loss zone), 9300 → ₹0, 9500 → ₹5000, and 9800 → ₹12500, illustrating the classic \"V-shaped\" strangle payoff with losses capped in the middle band (around 8500–9300) and unlimited gains as price moves further away in either direction. Below the table is a payoff diagram plotting Bank Nifty price (x-axis, ~8000–9800) against profit/loss in ₹ (y-axis, −20000 to 15000), with three lines: payoff from the call bought (green dashed), payoff from the put bought (red dashed), and the net payoff (solid blue), which dips to its lowest point in the middle range and rises steeply on both tails, visually confirming the limited-loss/unlimited-profit strangle structure. The page teaches readers how to construct and evaluate a long strangle as a volatility (non-directional) options strategy, including its breakeven formulas and expected payoff behavior.\n\n[25 Call Strike Price Call Premium Lower BEP Bank Nifty 8900 9000 200 8500 Example: Sell 1 Call and Sell 1 Put Option at ]\nThis page (page 18 of the booklet) presents the \"Short Strangle\" as a neutral options strategy for Bank Nifty, used when the trader expects very little volatility: it's built by selling an OTM call and selling an OTM put at different strikes, carrying unlimited risk but reward limited to the total premium collected, with breakevens at Upper BEP = call strike + net premium and Lower BEP = put strike − net premium; max profit occurs when both options expire unexercised (spot stays between the strikes), while loss occurs if either option gets exercised (spot moves beyond a breakeven). The worked numeric example uses Bank Nifty spot at 8900, sells the 9000 call for premium 200 and sells the 8800 put for premium 100, giving Upper BEP = 9300 and Lower BEP = 8500 (lot size 25 per contract). A payoff table across expiry prices from 8000 to 9800 shows, e.g., at 8500 net payoff = 0 (lower breakeven), at 9000 (between strikes) net payoff = 7500 (near-max profit), at 9300 net payoff = 0 (upper breakeven), and losses widening symmetrically outside that range (e.g., -12500 at both 8000 and 9800). The accompanying chart plots Bank Nifty price on the x-axis (roughly 8200–9800) against profit/loss in rupees on the y-axis, showing the put-sold payoff line sloping down-right, the call-sold payoff line sloping down-left, and the net payoff line forming an inverted-V-like tent shape peaking flat between the two strikes (8800–9000) and declining steeply beyond the 8500/9300 breakevens — visually confirming the strategy's capped profit plateau and open-ended loss tails on both sides."
+    },
+    {
+      "title": "Long Call Butterfly: Neutral-on-Direction, Bearish-on-Volatility Strategy",
+      "concept": "Long Call Butterfly",
+      "category": "options",
+      "tags": [
+        "neutral",
+        "bearish-volatility",
+        "atm",
+        "itm",
+        "otm",
+        "tent-shaped",
+        "limited-risk",
+        "bank-nifty"
+      ],
+      "synopsis": "Explains the Long Call Butterfly (sell 2 ATM calls, buy 1 ITM call, buy 1 OTM call) as a low-volatility, range-bound strategy with limited risk and limited reward, illustrated with a Bank Nifty worked example and tent-shaped payoff.",
+      "signals": [
+        "Trader expects Bank Nifty to stay near the ATM strike at expiry with low volatility",
+        "Sell 2 ATM calls, buy 1 ITM call, buy 1 OTM call (three-strike, four-leg structure)",
+        "Upper BEP = higher strike − net premium; Lower BEP = lower strike + net premium",
+        "Max profit when ITM call is exercised and others are not (spot near ATM strike)",
+        "Max loss when either all options are exercised or none are (spot far from ATM strike)"
+      ],
+      "psychology": "Reflects conviction that the underlying will pin near a specific level at expiry and volatility will contract, so the trader pays a small net debit to profit from stability rather than movement, accepting a capped payout in exchange for capped risk.",
+      "keywords": {
+        "chart": [
+          "bank nifty long call butterfly payoff",
+          "tent-shaped options payoff",
+          "ATM ITM OTM call butterfly"
+        ],
+        "news_sentiment": [
+          "bank nifty low volatility expectation",
+          "bank nifty range-bound outlook",
+          "expiry pinning sentiment"
+        ]
+      },
+      "content": "[Bank Nifty 8900Spot Price 25 8900Sell ATM Call Strike 300* 2Call Premium 8700Buy ITM Call Strike 500Call Premium 9100Buy]\nThis page (numbered 19, spanning book pages 38-39) presents the \"Neutral Strategy: Long Call Butterfly\" options strategy for Bank Nifty. The market view is neutral on direction but bearish on volatility, and it is built by selling 2 ATM calls, buying 1 ITM call, and buying 1 OTM call (a three-strike, four-leg butterfly). Risk (max loss) is limited to the net premium paid, while reward is limited to the difference between adjacent strikes minus the net premium debit; the upper breakeven equals the higher strike minus net premium, and the lower breakeven equals the lower strike plus net premium — profit occurs when the ITM call is exercised and the others are not, while max loss occurs when either all options are exercised or none are. A worked numeric example uses Bank Nifty spot at 8900 (lot size 25): sell the 8900 ATM call for premium ₹300 (×2 lots), buy the 8700 ITM call for premium ₹500, and buy the 9100 OTM call for premium ₹200, giving an upper BEP of 9000 and lower BEP of 8800. A payoff table lists Bank Nifty expiry values from 8600 to 9200 with corresponding payoffs from the ITM call bought, the 2 ATM calls sold, the OTM call bought, and the net payoff — e.g., at 8900 (spot) net payoff is ₹2500 (the peak), while at 8600, 8700, and 9200 the net payoff is -₹2500, and it is 0 at 8800 and 9000, confirming the characteristic tent/butterfly-shaped payoff. Below the table is a line chart plotting Bank Nifty levels (8400–9400) on the x-axis against profit/loss (₹, from -20000 to 20000) on the y-axis, with four series (payoff from ITM call brought, payoff from 2 ATM calls sold, payoff from OTM call brought, and net payoff), visually showing the net payoff line rising to a peak near 8900-9000 and declining symmetrically on either side, illustrating the limited-risk, limited-reward, range-bound nature of the long call butterfly."
+    },
+    {
+      "title": "Short Call Butterfly: Neutral-on-Direction, Bullish-on-Volatility Strategy",
+      "concept": "Short Call Butterfly",
+      "category": "options",
+      "tags": [
+        "neutral",
+        "bullish-volatility",
+        "atm",
+        "itm",
+        "otm",
+        "m-shaped",
+        "limited-reward",
+        "bank-nifty"
+      ],
+      "synopsis": "Explains the Short Call Butterfly (sell 1 ITM call, buy 2 ATM calls, sell 1 OTM call) as the mirror image of the long call butterfly, used when expecting a breakout in volatility, with a Bank Nifty worked example and inverted-W/M-shaped payoff.",
+      "signals": [
+        "Trader expects Bank Nifty to move away from the ATM strike (rising volatility)",
+        "Sell 1 ITM call, buy 2 ATM calls, sell 1 OTM call",
+        "Upper BEP = higher strike − net premium; Lower BEP = lower strike + net premium",
+        "Max loss when ITM call is exercised alone (spot pins near ATM strike)",
+        "Max profit when all options are exercised or none are (spot moves well away from ATM strike)"
+      ],
+      "psychology": "Reflects the opposite conviction of the long butterfly: the trader expects the underlying to break away from the current pinning level, collecting a small net premium upfront and profiting from an expansion in movement rather than stability.",
+      "keywords": {
+        "chart": [
+          "bank nifty short call butterfly payoff",
+          "inverted W butterfly payoff",
+          "ATM ITM OTM call structure"
+        ],
+        "news_sentiment": [
+          "bank nifty breakout expectation",
+          "bank nifty rising volatility sentiment",
+          "expiry breakout outlook"
+        ]
+      },
+      "content": "[Bank Nifty 8900Spot Price 25 8900Buy ATM Call Strike 300* 2Call Premium 8800Sell ITM Call Strike 500Call Premium 9100Sel]\nThis page (page 20 of the booklet) presents the \"Neutral Strategy: Short Call Butterfly\" on Bank Nifty. Market view: neutral on direction but bullish on volatility. Structure: sell 1 ITM call (strike 8800, premium ₹500), buy 2 ATM calls (strike 8900, premium ₹300 each, i.e., 300*2), and sell 1 OTM call (strike 9100, premium ₹200), with spot at 8900 and lot size 25 (1 contract = 25 units). Upper breakeven point (BEP) is 9000 and lower BEP is 8800, per the formulas: Upper BEP = higher strike − net premium, Lower BEP = lower strike + net premium. Risk (max loss) is limited to the difference between adjacent strikes minus net premium received, occurring when the ITM call is exercised and the others are not; reward (max profit) is limited to the net premium received, occurring when all options are exercised or none are exercised. A payoff table lists net payoff across Bank Nifty expiry levels from 8600 to 9200: e.g., at 8600/8700 net payoff is +2500, at 8800 it's 0, at 8900 it's -2500 (the worst point, matching the ITM-exercised-alone loss scenario), at 9000 it's 0, at 9100 it's +2500, and at 9200 it's +2500, broken down by contributions from the 2 ATM calls bought, the 1 ITM call sold, and the 1 OTM call sold. The accompanying payoff diagram plots profit/loss (₹, y-axis, -20000 to 15000) against Bank Nifty price at expiry (x-axis, 8400 to 9400), showing dashed lines for the ITM call sold, ATM calls bought, and OTM call sold, plus a solid \"Net Payoff\" line forming the characteristic inverted-W / M-shaped butterfly payoff with a dip (loss) centered near the ATM strike and profit plateaus on both wings. The page teaches how a short call butterfly is constructed and priced, and how its symmetric limited-risk/limited-reward payoff arises from combining ITM, ATM, and OTM call legs."
+    },
+    {
+      "title": "Long Call Condor: Range-Bound Neutral Strategy with Four Strikes",
+      "concept": "Long Call Condor",
+      "category": "options",
+      "tags": [
+        "neutral",
+        "range-bound",
+        "four-leg",
+        "itm",
+        "otm",
+        "trapezoid-shaped",
+        "limited-risk",
+        "bank-nifty"
+      ],
+      "synopsis": "Describes the Long Call Condor (buy ITM call A, sell ITM call B, sell OTM call C, buy OTM call D) as a low-cost, defined-risk/defined-reward strategy that profits when the underlying settles within a middle range, shown with a Bank Nifty worked example and trapezoid payoff.",
+      "signals": [
+        "Trader expects Bank Nifty to remain range-bound at expiry",
+        "Four legs across strikes A < B < C < D: buy ITM A, sell ITM B, sell OTM C, buy OTM D",
+        "Max profit when spot settles between strikes B and C",
+        "Max loss when all options are exercised or none are exercised (spot beyond A or D)",
+        "Payoff forms a flat-bottomed trapezoid: negative at tails, small positive plateau in the middle"
+      ],
+      "psychology": "Reflects a strong conviction in a range-bound market, trading a lower cost of entry (versus a butterfly) for a wider but shallower profit plateau, accepting small, capped losses at both extremes if the range view is wrong.",
+      "keywords": {
+        "chart": [
+          "bank nifty long call condor payoff",
+          "trapezoid options payoff",
+          "four-strike call condor structure"
+        ],
+        "news_sentiment": [
+          "bank nifty range-bound sentiment",
+          "bank nifty low volatility outlook",
+          "sideways market expectation"
+        ]
+      },
+      "content": "[Bank Nifty 25 Bank Nifty 8900 8700 580 8800 520 9000 420 9100 380 9080 8720 8400 8600 8720 8800 9000 9080 9200 9400 -145]\nThis page (numbered 21, spanning pages 42–43) presents the \"Neutral Strategy: Long Call Condor\" using Bank Nifty options as the worked example. The strategy view is a range-bound market, built with four legs on Bank Nifty (spot 8900, lot size 25): Buy 1 ITM Call at strike \"A\" 8700 (premium 580), Sell 1 ITM Call at strike \"B\" 8800 (premium 520), Sell 1 OTM Call at strike \"C\" 9000 (premium 420), and Buy 1 OTM Call at strike \"D\" 9100 (premium 380), giving an upper breakeven of 9080 and lower breakeven of 8720. Risk (max loss) is limited to the difference between the lower strike spread and the higher strike spread less net premium paid, occurring when all options are exercised or none are exercised; reward (max profit) is limited and occurs when Bank Nifty settles between strikes \"B\" and \"C\" (i.e., between 8800 and 9000), where options A and B are exercised. A payoff table lists net pay-off at various expiry levels of Bank Nifty (8400 through 9400), showing individual leg payoffs from A, B, C, D and the combined net payoff — e.g., at 8720 net payoff is 0, at 8800 it's 2000 (near max profit plateau), at 9080 it's 0, and losses of -500 appear at the tails (8400, 8600, 9200, 9400). The accompanying payoff diagram plots Bank Nifty price (x-axis, 8400–9600) against profit/loss in rupees (y-axis, -20000 to 15000), showing dashed lines for each leg's payoff (A brought, B sold, C sold, D brought) and a solid navy \"Net Payoff\" line that traces a flat-bottomed trapezoid shape — flat/negative at both tails, rising to a flat plateau of small positive profit between the middle strikes, characteristic of the condor's capped-profit, capped-loss, low-cost neutral structure."
+    },
+    {
+      "title": "Short Call Condor: Breakout Strategy with Uncertain Direction",
+      "concept": "Short Call Condor",
+      "category": "options",
+      "tags": [
+        "neutral",
+        "breakout",
+        "four-leg",
+        "itm",
+        "otm",
+        "m-shaped",
+        "limited-risk",
+        "bank-nifty"
+      ],
+      "synopsis": "Describes the Short Call Condor (sell ITM call A, buy ITM call B, buy OTM call C, sell OTM call D), used when a breakout beyond the current trading range is expected but direction is uncertain, with a Bank Nifty worked example and inverted-condor payoff.",
+      "signals": [
+        "Trader expects Bank Nifty to break out of its current range but is unsure of direction",
+        "Four legs across strikes A < B < C < D: sell ITM A, buy ITM B, buy OTM C, sell OTM D",
+        "Max loss when spot settles between strikes B and C (breakout view fails)",
+        "Max profit when all options are exercised or all expire worthless (spot moves above D or below A)",
+        "Payoff stays flat/slightly negative in the middle and turns modestly positive at the tails"
+      ],
+      "psychology": "Reflects anticipation of an imminent volatility expansion or breakout without a directional view, trading a capped, modest reward for a defined, capped risk if the range instead holds.",
+      "keywords": {
+        "chart": [
+          "bank nifty short call condor payoff",
+          "inverted condor payoff",
+          "four-strike breakout call structure"
+        ],
+        "news_sentiment": [
+          "bank nifty breakout expectation",
+          "bank nifty range compression before move",
+          "volatility expansion sentiment"
+        ]
+      },
+      "content": "[8900 8700 580 8800 520 9000 420 9100 380 9080 8720 Bank Nifty Bank Nifty 25 8400 8600 8720 8800 9000 9080 9200 9400 1450]\nThis page (module 22 of an NSE options-strategy guide) presents the \"Neutral Strategy: Short Call Condor,\" used when the trader expects Bank Nifty to break out of its current trading range but is unsure of the direction. The strategy is built with four legs on Bank Nifty (spot 8900, lot size 1 contract = 25 units): sell 1 ITM call at strike 8700 (premium 580, \"A\"), buy 1 ITM call at strike 8800 (premium 520, \"B\"), buy 1 OTM call at strike 9000 (premium 420, \"C\"), and sell 1 OTM call at strike 9100 (premium 380, \"D\"), giving an upper breakeven of 9080 and lower breakeven of 8720. Both max profit and max loss are limited: maximum loss occurs if the price settles between strikes B and C (8800–9000), while maximum profit occurs if all options are exercised or all expire worthless (i.e., price moves above D or below A). The payoff table lists net payoff at various expiry prices from 8400 to 9400, showing 500 at 8400, dropping to -2000 between 8800–9000, back to 0 at 9080, and 500 again at 9200–9400, confirming the M-shaped (or W-inverted) neutral condor profile. The accompanying payoff diagram plots Bank Nifty price (8400–9600) on the x-axis against profit/loss (-20000 to 20000) on the y-axis, with dashed lines for each individual leg (A sold, B bought, C bought, D sold) and a solid navy line for the net payoff, which stays flat and slightly negative in the middle range and turns modestly positive at the tails. The page teaches how combining two bought and two sold calls at four different strikes creates a defined-risk, defined-reward \"condor\" spread that profits from a breakout beyond a defined range while capping losses if price stays range-bound in the middle."
+    }
+  ]
+}

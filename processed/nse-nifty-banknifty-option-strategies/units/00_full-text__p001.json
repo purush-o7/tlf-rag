@@ -1,0 +1,189 @@
+{
+  "book": "nse-nifty-banknifty-option-strategies",
+  "chapter": "00_full-text",
+  "passage": 1,
+  "units": [
+    {
+      "title": "Single-Leg Option Payoffs (Long Call, Short Put, Long Put, Short Call)",
+      "concept": "Single-Leg Option Payoff Diagrams",
+      "category": "options",
+      "tags": [
+        "bullish",
+        "bearish",
+        "long-call",
+        "short-put",
+        "long-put",
+        "short-call",
+        "expiry",
+        "bank-nifty"
+      ],
+      "synopsis": "Shows the profit/loss payoff diagrams and break-even conditions for the four basic single-leg Bank Nifty option positions: long call, short put, long put, and short call.",
+      "signals": [
+        "Strike price and premium stated against current Bank Nifty spot",
+        "Explicit profit/loss condition relative to close vs strike price on expiry",
+        "Break-even point marked on the payoff chart",
+        "Net payoff plateaus flat below/above strike showing capped loss for buyers or capped gain for sellers"
+      ],
+      "psychology": "Long call and short put reflect bullish conviction, with the option buyer accepting a defined premium cost for unlimited upside while the put seller collects premium betting the index will not fall; long put and short call reflect bearish or neutral-to-bearish views, with sellers accepting theoretically unlimited risk in exchange for limited premium income.",
+      "keywords": {
+        "chart": [
+          "Bank Nifty long call payoff",
+          "Bank Nifty short put payoff",
+          "long put payoff diagram",
+          "short call payoff diagram",
+          "option breakeven chart"
+        ],
+        "news_sentiment": [
+          "Bank Nifty options outlook",
+          "bullish bearish options positioning",
+          "Nifty option premium levels"
+        ]
+      },
+      "content": "Bank Nifty\nProfit, when: Bank Nifty closes above the\nstrike price on expiry\nLoss, when: Bank Nifty closes below the\nstrike price on expiry\nBank Nifty\n25\n8900\n8800\n500\n9300\nBank Nifty\n-12500 0 -12500\n-12500 2500 -10000\n-12500 10000 - 2500\n-12500 15000 2500\n8800\n9000\n9200\n9400\n9600 -12500 20000 7500\n15000\n10000\n0\n5000\n-5000\n-10000\n-15000\n-20000\n8400\n8500\n8600\n8700\n8800\n8900\n9000\n9100\n9200\n9300\n9400\n9500\n9600\n9700\n9800\nPayoff from Call Brought\nBank NIfty\n\nBullish on Bank Nifty\nProfit, when: Bank Nifty does not go down and\noption expires unexercised\nLoss, when: Bank Nifty goes down and option\nexercised\n15000\n10000\n0\n5000\n-5000\n-10000\n-15000\n-20000\n8000\n8100\n8200\n8300\n8400\n8500\n8600\n8700\n8800\n8900\n9000\n9100\nPayoff from Put Sold\nBank NIfty\n\n25\nStrike Price\nPremium\nBreak Even\nBank Nifty 8900\n8800\n400\n8400\nExample: Buy 1 Put Option*\nSpot Price\nPay-off from Pay-off fromBank Nifty\n8000\n8200\n8400\n8600\n8800\n-10000\n-10000\n-10000\n-10000\n-10000\n20000\n15000\n10000\n5000\n0\n10000\n5000\n0\n-5000\n-10000\n9000 -10000 0 -10000\n15000\n10000\n0\n5000\n-5000\n-10000\n-15000\n-20000\n8000\n8100\n8200\n8300\n8400\n8500\n8600\n8700\n8800\n8900\n9000\nPayoff from Put Brought\nBank Nifty\n9100\n\n25\nStrike Price\nBreak Even\nBank Nifty 8900\n8800\n9300\nExample: Sell 1 Call Option*\nSpot Price\nPremium\nPay-off\nExercise\nPay-off\nBank Nifty\n8800\n9000\n9200\n9400\n9600\n12500\n12500\n12500\n12500\n12500\n0\n-2500\n-10000\n-15000\n-20000\n12500\n10000\n2500\n-2500\n-7500\nPremium 500\n15000\n10000\n0\n5000\n-5000\n-10000\n-15000\n-20000\n8400\n8500\n8600\n8700\n8800\n8900\n9000\n9100\n9200\n9300\nPayoff from Call Sold\nBank Nifty\n9400\n9500\n9600\n9700\n9800"
+    },
+    {
+      "title": "Vertical Spreads (Bear Call, Bull Put, Bear Put and reverse combinations)",
+      "concept": "Vertical Spread (Bull/Bear Call and Put Spreads)",
+      "category": "options",
+      "tags": [
+        "bearish",
+        "bullish",
+        "vertical-spread",
+        "itm",
+        "otm",
+        "credit-spread",
+        "debit-spread",
+        "bank-nifty"
+      ],
+      "synopsis": "Illustrates vertical spreads built from an ITM and an OTM call or put (bear call spread, bull put spread, and their reverse combinations) that cap both maximum profit and maximum loss between two strikes.",
+      "signals": [
+        "Two strikes quoted together, one ITM and one OTM",
+        "Net premium debit or credit disclosed for the combined position",
+        "Single break-even point between the two strikes",
+        "Net payoff chart flattens into plateaus beyond both strikes instead of continuing linearly"
+      ],
+      "psychology": "Traders use these spreads to express a moderately bullish or bearish view while reducing net premium outlay or receipt versus a naked option, deliberately trading away unlimited upside or downside for a defined, narrower risk-reward range.",
+      "keywords": {
+        "chart": [
+          "bear call spread payoff",
+          "bull put spread payoff",
+          "bear put spread payoff",
+          "Bank Nifty vertical spread",
+          "ITM OTM call spread"
+        ],
+        "news_sentiment": [
+          "Bank Nifty range-bound outlook",
+          "moderately bullish bearish options strategy"
+        ]
+      },
+      "content": "Bank Nifty\n25\n8900\n8800\n400\n8400\nBank Nifty\n8000\n8200\n8400\n8600\n8800\nExample: Sell 1 Call Option*\n9000\n10000\n10000\n10000\n10000\n10000\n10000\n-20000\n-15000\n-10000\n-5000\n0\n0\n10000\n5000\n0\n5000\n10000\n10000\nPay-off from\nITM Call brought\nPay-off from\nOTM Call Sold\nBank Nifty\n8500\n8200\n8400\n8600\n8800\n-12500\n-12500\n-10000\n-5000\n0\n10000\n10000\n10000\n7500\n2500\n-2500\n-2500\n0\n2500\n2500\n25\nITM Call Strike Price\nCall Premium\nOTM Call Strike Price\nCall Premium\nBreak Even\nBank Nifty 8900\n8700\n500\n9000\n400\n8900\n15000\n10000\n0\n5000\n-5000\n-10000\n-15000\n-20000\n8200\n8300\n8400\n8500\n8600\n8700\n8800\n8900\n9000\n9100\n9200\n9300\nNet Payoff\nBank NIfty\n9400\n9500\n9600\nPayoff from Call Sold\nPayoff from Call Brought\n\nPay-off from\nPut sold\nPay-off from\nPut purchase\nBank Nifty\n8600\n8800\n9000\n9200\n9400\n0\n5000\n10000\n12500\n12500\n-5000\n-10000\n-10000\n-10000\n-10000\n-5000\n-5000\n0\n2500\n2500\n25\nSell OTM Put Strike Price\nPut Premium\nBuy OTM Put Call Strike Price\nPut Premium\nBreak Even\nBank Nifty 8900\n8800\n500\n8500\n400\n9000\nExample: Buy 1 ITM Call Option and Sell 1 OTM Call Option*\n15000\n10000\n0\n5000\n-5000\n-10000\n-15000\n-20000\n8200\n8300\n8400\n8500\n8600\n8700\n8800\n8900\n9000\n9100\n9200\n9300\nNet Payoff\nBank NIfty\n9400\nPayoff from Put Brought\nPayoff from Put Sold\n\n25\nSell ITM Call Strike Price\nCall Premium\nBreak Even\nBank Nifty 8900\n8800\n500\n8900\nExample: Sell 1 ITM Call Option and Buy 1 OTM Call Option*\nSpot Price\n9000\nCall Premium 400\nBuy OTM Call Strike Price\nPay-off from\nITM Call Sold\nPay-off from\nOTM Call Brought\nBank Nifty\n8500\n8700\n8900\n9100\n9300\n12500\n12500\n10000\n5000\n0\n-10000\n-10000\n-10000\n-7500\n-2500\n2500\n2500\n0\n-2500\n-2500\n15000\n10000\n0\n5000\n-5000\n-10000\n-15000\n-20000\n8300\n8400\n8500\n8600\n8700\n8800\n8900\n9000\n9100\n9200\n9300\nNet Payoff\nBank Nifty\n9400\nPayoff from Call Brought\nPayoff from Call Sold\n9500\n9600\n8200\n\n25\nBuy ITM Call Strike Price\nPuf Premium\nBreak Even\nBank Nifty 8900\n9100\n500\n9000\nExample: Buy 1 ITM Put Option and Sell 1 OTM Put Option*\nSpot Price\n8800\nPut Premium 400\nSell OTM Put Strike Price\nPay-off from\nITM Put brought\nPay-off from\nOTM Put sold\nBank Nifty\n8600\n8800\n9000\n9200\n9400\n0\n-5000\n-10000\n-12500\n-12500\n5000\n10000\n10000\n10000\n10000\n5000\n5000\n0\n-2500\n-2500\n15000\n10000\n0\n5000\n-5000\n-10000\n-15000\n-20000\n8300\n8400\n8500\n8600\n8700\n8800\n8900\n9000\n9100\n9200\n9300\nNet Payoff\nBank Nifty\n9400\nPayoff from Put Sold\nPayoff from Put Brought\n9500\n9600\n8200"
+    },
+    {
+      "title": "Futures-Linked Option Combinations (Protective Put, Covered Call, Collar, Synthetic Positions)",
+      "concept": "Futures-Linked Option Combinations (Protective Put, Covered Call, Collar, Risk Reversal)",
+      "category": "options",
+      "tags": [
+        "hedging",
+        "futures",
+        "protective-put",
+        "covered-call",
+        "collar",
+        "synthetic",
+        "bank-nifty"
+      ],
+      "synopsis": "Covers strategies that combine an existing futures position with options — protective put, covered call, collar, and synthetic risk-reversal combinations — used to hedge or reshape the payoff of a futures holding.",
+      "signals": [
+        "Existing long or short futures position explicitly stated",
+        "Option strike and premium added on top of the futures leg",
+        "Net payoff shown as a floored (protective put), capped (covered call), or floored-and-capped (collar) version of the plain futures payoff line"
+      ],
+      "psychology": "Reflects hedging rather than pure speculation: a directional futures holder pays a premium (protective put) or gives up some upside (covered call, collar) specifically to limit downside risk, showing risk-averse position management around an existing exposure.",
+      "keywords": {
+        "chart": [
+          "protective put payoff",
+          "covered call futures payoff",
+          "collar strategy Bank Nifty",
+          "synthetic put call futures",
+          "risk reversal payoff"
+        ],
+        "news_sentiment": [
+          "Bank Nifty futures hedging",
+          "options collar strategy news",
+          "risk reversal Bank Nifty"
+        ]
+      },
+      "content": "25\nStrike Price\nPremium\nBreak Even\nBank Nifty 8900\n8800\n200\n9100\nExample: Buy 1 Future and 1 Put Option*\nFuture Price\nPay-off from\nFutures Long\nPay-off from\nPut option\nbrought\nBank Nifty\n8600\n8800\n9100\n9200\n9500\n-7500\n-2500\n5000\n7500\n15000\n0\n-5000\n-5000\n-5000\n-5000\n-7500\n-7500\n0\n2500\n10000\n15000\n10000\n0\n5000\n-5000\n-10000\n-15000\n-20000\n8400\n8500\n8600\n8700\n8800\n8900\n9000\n9100\n9200\n9300\n9400\n9500\nNet Payoff\nBank NIfty\n9600\nPayoff from Put Brought\nPayoff from Futures Long\n\n25\nFuture Price\nStrike Price\nBreak Even\nBank Nifty 8900\n8900\n9100\n8700\nExample: Exisiting 1 Long Future and Sell 1 OTM Call Option*\nSpot Price\nPay-off from\nFutures Long\nPay-off from\nCall sold\nBank Nifty\n8500\n8600\n8700\n8800\n8900\n-10000\n-7500\n-5000\n-2500\n0\n5000\n5000\n5000\n5000\n5000\n-5000\n-2500\n0\n2500\n5000\nPremium 200\n15000\n10000\n0\n5000\n-5000\n-10000\n-15000\n-20000\n8200\n8300\n8400\n8500\n8600\n8700\n8800\n8900\n9000\n9100\n9200\n9300\nNet Payoff\nBank Nifty\n9400\nPayoff from Call Sold\nPayoff from Futures Long\n9500\n9600\n\n25\nPut Strike Price\nPut Premium\nBreak Even\nBank Nifty 8900\n8800\n150\n8850\nExample: Buy 1 Future and 1 Put Option Contract\nand Sell 1 Call Option Contract*\nCall Strike Price 9000\nCall Premium 200\nFuture Price\nPay-off from\nFutures Long\nBank Nifty\n8600\n8800\n8850\n9000\n9300\n-7500\n-2500\n-1250\n2500\n10000\n1250\n-3750\n-3750\n-3750\n-3750\n-1250\n-1250\n0\n3750\n3750\nPay-off from\nCall sold\nPay-off from\nPut brought\n5000\n5000\n5000\n2500\n-2500\n15000\n10000\n0\n5000\n-5000\n-10000\n-15000\n-20000\n8200\n8300\n8400\n8500\n8600\n8700\n8800\n8900\n9000\n9100\n9200\n9300\nNet Payoff\nBank Nifty\n9400\nPayoff from Put Brought\nPayoff from Futures Long\n9500\n9600\n9700\n20000\n25000\nPayoff from Call Sold\n\n25\nPut Strike Price\nPut Premium\nBreak Even\nBank Nifty 8900\n8800\n300\n9100\nExample: Sell 1 OTM Put Option and Buy 1 OTM Call Option*\nSpot Price\nPay-off from\nPut sold\nPay-off from\nCall brought\nBank Nifty\n8700\n8900\n9100\n9300\n9500\n5000\n7500\n7500\n7500\n7500\n-10000\n-10000\n-7500\n-2500\n2500\n-5000\n-2500\n0\n5000\n10000\n9000\nCall Premium 400\nCall Strike Price\n15000\n10000\n0\n5000\n-5000\n-10000\n-15000\n-20000\n8300\n8400\n8500\n8600\n8700\n8800\n8900\n9000\n9100\n9200\n9300\nNet Payoff\nBank Nifty\n9400\nPayoff from Call Brought\nPayoff from Put Sold\n9500\n9600\n9700\n20000\n\n25\nBuy Call Strike Price\nCall Premium\nBreak Even\nBank Nifty 8900\n8900\n200\n8700\nExample: Buy 1 ITM Put Option and Sell 1 OTM Put Option*\nFuture Price\nPay-off on\nFutures\nPay-off from\nCall brought\nBank Nifty\n8300\n8500\n8700\n8900\n9100\n15000\n10000\n5000\n0\n-5000\n-5000\n-5000\n-5000\n-5000\n0\n10000\n5000\n0\n-5000\n-5000\n15000\n10000\n0\n5000\n-5000\n-10000\n-15000\n-20000\n8300\n8400\n8500\n8600\n8700\n8800\n8900\n9000\n9100\n9200\n9300\nNet Payoff\nBank Nifty\n9400\nPayoff from Call Brought\nPayoff from Futures Sold\n9500\n9600\n8200\n20000\n\n25\nPut Call Strike Price\nPut Premium\nBreak Even\nBank Nifty 8900\n8800\n200\n9100\nExample: Sell 1 Futures and Sell 1 Put Option*\nFuture Price\nPay-off from\nFutures\nPay-off from\nPut sold\nBank Nifty\n8500\n8700\n8900\n9100\n9300\n10000\n5000\n0\n-5000\n-10000\n-2500\n2500\n5000\n5000\n5000\n7500\n7500\n5000\n0\n-5000\n15000\n10000\n0\n5000\n-5000\n-10000\n-15000\n-20000\n8300\n8400\n8500\n8600\n8700\n8800\n8900\n9000\n9100\n9200\n9300\nNet Payoff\nBank Nifty\n9400\nPayoff from Put Sold\nPayoff from Futures Sold\n9500\n9600\n8200\n20000\n9500 -15000 5000 -10000"
+    },
+    {
+      "title": "Straddle and Strangle Strategies (Long/Short)",
+      "concept": "Straddle and Strangle",
+      "category": "options",
+      "tags": [
+        "volatility",
+        "straddle",
+        "strangle",
+        "neutral",
+        "breakout",
+        "bank-nifty"
+      ],
+      "synopsis": "Presents long and short straddle (call and put at the same strike) and long and short strangle (call and put at different strikes) payoff diagrams, used to position for or against a large price move.",
+      "signals": [
+        "Call and put strikes quoted together — identical for a straddle, different for a strangle",
+        "Combined premium of both legs disclosed",
+        "Upper and lower break-even points marked",
+        "Net payoff is V-shaped (long positions) or inverted-V/flat-topped (short positions)"
+      ],
+      "psychology": "Long straddle/strangle buyers expect a large move and rising volatility regardless of direction, often ahead of an anticipated event; short straddle/strangle sellers bet on range-bound, low-volatility conditions and collect premium, accepting large potential losses if the index moves sharply.",
+      "keywords": {
+        "chart": [
+          "long straddle payoff",
+          "short straddle payoff",
+          "long strangle payoff",
+          "short strangle payoff",
+          "Bank Nifty volatility strategy"
+        ],
+        "news_sentiment": [
+          "Bank Nifty volatility event",
+          "implied volatility Bank Nifty",
+          "range bound vs breakout Bank Nifty"
+        ]
+      },
+      "content": "25\nCall and Put Strike Price\nCall Premium\nLower BEP\nBank Nifty 8900\n9000\n100\n8700\nExample: Buy 1 Call and Buy 1 Put Option at same strike\nSpot Price\n200\nUpper BEP 9300\nPut Premium\nPay-off from\nCall brought\nPay-off from\nPut sold\nBank Nifty\n8300\n8500\n8700\n9000\n9300\n-2500\n-2500\n-2500\n-2500\n5000\n12500\n7500\n2500\n-5000\n-5000\n10000\n5000\n0.00\n-7500\n0.00\n15000\n10000\n0\n5000\n-5000\n-10000\n-15000\n-20000\n8300\n8400\n8500\n8600\n8700\n8800\n8900\n9000\n9100\n9200\n9300\nNet Payoff\nBank Nifty\n9400\nPayoff from Put Brought\nPayoff from Call Brought\n9500\n9600\n8200\n9600 12500 -5000 7500\n10000 22500 -5000 17500\n20000\n\n25\nCall and Put Strike Price\nCall Premium\nLower BEP\nBank Nifty 8900\n9000\n100\n8700\nExample: Buy 1 Call and Buy 1 Put Option at same strike\nSpot Price\n200\nUpper BEP 9300\nPut Premium\nPay-off from\nCall brought\nPay-off from\nPut sold\nBank Nifty\n8000\n8400\n8700\n9000\n9300\n2500\n2500\n2500\n2500\n-5000\n-20000\n-10000\n-2500\n5000\n5000\n-17500\n-7500\n0\n7500\n0\n9600 -12500 5000 -7500\n10000 -22500 5000 -17500\n10000\n0\n5000\n-5000\n-10000\n-15000\n-20000\n8300\n8400\n8500\n8600\n8700\n8800\n8900\n9000\n9100\n9200\n9300\nNet Payoff\nBank Nifty\n9400\nPayoff from Put Sold\nPayoff from Call Sold\n9500\n9600\n8200\n\n25\nCall Strike Price\nCall Premium\nLower BEP\nBank Nifty 8900\n9000\n200\n8500\nExample: Buy 1 Call and Buy 1 Put Option at different strike\nSpot Price\n8800\nUpper BEP 9300\nPut Strike Price\nPay-off from\nCall purchase\nPay-off from\nPut purchase\nBank Nifty\n8000\n8300\n8500\n9000\n9300\n-5000\n-5000\n-5000\n-5000\n2500\n17500\n10000\n5000\n-2500\n-2500\n12500\n5000\n0\n-7500\n0\n9500 7500 -2500 5000\n9800 15000 -2500 12500\n10000\n0\n5000\n-5000\n-10000\n-15000\n-20000\n8300\n8400\n8500\n8600\n8700\n8800\n8900\n9000\n9100\n9200\n9300\nNet Payoff\nBank Nifty\n9400\nPayoff from Put brought\nPayoff from Call brought\n9500\n9600\n8200\nPut Premium 100\n15000\n\n25\nCall Strike Price\nCall Premium\nLower BEP\nBank Nifty 8900\n9000\n200\n8500\nExample: Sell 1 Call and Sell 1 Put Option at different strike\nSpot Price\n8800\nUpper BEP 9300\nPut Strike Price\nPay-off from\nCall sold\nPay-off from\nPut sold\nBank Nifty\n8000\n8300\n8500\n9000\n9300\n5000\n5000\n5000\n5000\n-2500\n-17500\n-10000\n-5000\n2500\n2500\n-12500\n-5000\n0\n7500\n0\n9500 -7500 2500 -5000\n9800 -15000 2500 -12500\n10000\n0\n5000\n-5000\n-10000\n-15000\n-20000\n8300\n8400\n8500\n8600\n8700\n8800\n8900\n9000\n9100\n9200\n9300\nNet Payoff\nBank Nifty\n9400\nPayoff from Put brought\nPayoff from Call brought\n9500\n9600\n8200\nPut Premium 100\n15000"
+    },
+    {
+      "title": "Butterfly Spread and Iron Condor Strategies",
+      "concept": "Butterfly Spread and Iron Condor",
+      "category": "options",
+      "tags": [
+        "neutral",
+        "butterfly",
+        "iron-condor",
+        "multi-leg",
+        "range-bound",
+        "bank-nifty"
+      ],
+      "synopsis": "Describes multi-leg, limited-risk limited-reward strategies — long and short call butterflies and iron condor combinations of calls and puts at multiple strikes — designed to profit when the index stays within a defined range.",
+      "signals": [
+        "Three or four strikes involved: ITM/ATM/OTM call legs for a butterfly, or two call strikes plus two put strikes for an iron condor",
+        "Net premium paid or received across all legs disclosed",
+        "Maximum profit and maximum loss are both capped",
+        "Net payoff chart is flat-topped or flat-bottomed between the inner strikes, tapering off beyond the outer strikes"
+      ],
+      "psychology": "Reflects a view that price will stay confined within a range into expiry; sellers of the body (short butterfly wings, iron condor) collect premium betting on low realized volatility, while buyers pay a smaller premium for a defined-range bet, both accepting strictly limited profit and loss in exchange for lower cost/risk than a straddle.",
+      "keywords": {
+        "chart": [
+          "long call butterfly payoff",
+          "short call butterfly payoff",
+          "iron condor payoff Bank Nifty",
+          "multi-leg option strategy"
+        ],
+        "news_sentiment": [
+          "Bank Nifty range trading",
+          "low volatility options strategy",
+          "iron condor market outlook"
+        ]
+      },
+      "content": "Bank Nifty 8900Spot Price\n25\n8900Sell ATM Call Strike\n300* 2Call Premium\n8700Buy ITM Call Strike\n500Call Premium\n9100Buy OTM Call Strike\n200Call Premium\n9000Upper BEP\n8800Lower BEP\nPay-off from\n1 ITM Call\nbrought\nPay-off from\n2 ATM Calls\nSold\nBank Nifty Pay-off from\n1 OTM Call\nbrought\n8600 -12500 15000 -5000 -2500\n8700 -12500 15000 -5000 -2500\n8800 -10000 15000 -5000 0\n8900\n9000\n9100\n9200\n-7500\n-5000\n-2500\n0\n15000\n10000\n5000\n0\n-5000\n-5000\n-5000\n-2500\n2500\n0\n-2500\n-2500\n10000\n0\n5000\n-5000\n-10000\n-15000\n-20000\n8400\n8500\n8600\n8700\n8800\n8900\n9000\n9100\n9200\n9300\nNet Payoff\nBank Nifty\n9400\nPayoff from 1 OTM Call Brought\nPayoff from 2 ATM Calls Sold\n15000\n20000 Payoff from 1 ITM Call Brought\n\nBank Nifty 8900Spot Price\n25\n8900Buy ATM Call Strike\n300* 2Call Premium\n8800Sell ITM Call Strike\n500Call Premium\n9100Sell OTM Call Strike\n200Call Premium\n9000Upper BEP\n8800Lower BEP\nBank Nifty\n8600 12500 -15000 5000 2500\n8700 12500 -15000 5000 2500\n8800 10000 -15000 5000 0\n8900\n9000\n9100\n9200\n7500\n5000\n2500\n0\n-15000\n-10000\n-5000\n0\n5000\n5000\n5000\n2500\n-2500\n0\n2500\n2500\n10000\n0\n5000\n-5000\n-10000\n-15000\n-20000\n8400\n8500\n8600\n8700\n8800\n8900\n9000\n9100\n9200\n9300\nNet Payoff\nBank Nifty\n9400\nPayoff from 1 OTM Call Sold\nPayoff from 2 ATM Calls Brought\n15000\nPayoff from 1 ITM Call Sold\n\nBank Nifty\n25\nBank Nifty\n8900\n8700\n580\n8800\n520\n9000\n420\n9100\n380\n9080\n8720\n8400\n8600\n8720\n8800\n9000\n9080\n9200\n9400\n-14500\n-14500\n-14000\n-12000\n-7000\n-5000\n-2000\n3000\n13000\n13000\n13000\n13000\n8000\n6000\n3000\n-2000\n10500\n10500\n10500\n10500\n10500\n8500\n5500\n500\n-9500\n-9500\n-9500\n-9500\n-9500\n-9500\n-7000\n-2000\n-500\n-500\n0\n2000\n2000\n0\n-500\n-500\n10000\n0\n5000\n-5000\n-10000\n-15000\n-20000\n8400\n8500\n8600\n8700\n8800\n8900\n9000\n9100\n9200\n9300\nBank Nifty\n9400\n15000\n9500\n9600\nNet Payoff\nPayoff from \"D\" Brought\nPayoff from \"C\" Sold\nPayoff from \"B\" Sold\nPayoff from \"A\" Brought\n\n8900\n8700\n580\n8800\n520\n9000\n420\n9100\n380\n9080\n8720\nBank Nifty\nBank Nifty\n25\n8400\n8600\n8720\n8800\n9000\n9080\n9200\n9400\n14500\n14500\n14000\n12000\n7000\n5000\n2000\n-3000\n-13000\n-13000\n-13000\n-13000\n-8000\n-6000\n-3000\n2000\n-10500\n-10500\n-10500\n-10500\n-10500\n-8500\n-5500\n-500\n9500\n9500\n9500\n9500\n9500\n9500\n7000\n2000\n500\n500\n0\n-2000\n-2000\n0\n500\n500\n10000\n0\n5000\n-5000\n-10000\n-15000\n-20000\n8400\n8500\n8600\n8700\n8800\n8900\n9000\n9100\n9200\n9300\nBank Nifty\n9400\n15000\n9500\n9600\nNet Payoff\nPayoff from \"D\" Sold\nPayoff from \"C\" Brought\nPayoff from \"B\" Brought\nPayoff from \"A\" Sold20000\n\nExample: Buy 1 Call Strike 8800, Sell 1 Call Strike 9200, Buy 1\nPut Strike 9200 & Sell Put Strike 8800*\n400\n8900\n250\n500\n350\nBank Nifty\n25\nBank Nifty\n8700\n8800\n8900\n9000\n9100\n9200\n9300\n9400\n-10000\n-10000\n-7500\n-5000\n-2500\n0.00\n2500\n5000\n6250\n6250\n6250\n6250\n6250\n6250\n3750\n1250\n0\n-2500\n-5000\n-7500\n-10000\n-12500\n-12500\n-12500\n6250\n8750\n8750\n8750\n8750\n8750\n8750\n8750\n2500\n2500\n2500\n2500\n2500\n2500\n2500\n2500\nbrought brought\n12500\n7500\n2500\n-7500\n-12500\n84008200 8600 8800 9000 9200 9400 9600\nNet Payoff\nPayoff from Put Sold\nPayoff from Put Brought\nPayoff from Call Sold\nPayoff from Call Brought\nBank Nifty\n\nbrought brought\n8400\n8600\n8800\n9000\n9200\n9400\n9600\n13000\n13000\n13000\n8000\n3000\n-2000\n-7000\n-7500\n-7500\n-7500\n-7500\n-7500\n-2500\n2500\n-4000\n1000\n6000\n11000\n16000\n16000\n16000\n1000\n-4000\n-9000\n-9000\n-9000\n-9000\n-9000\n2500\n2500\n2500\n2500\n2500\n2500\n2500\n8900\n523\n302\n638\n362\n8800\n9200\n9200\n8800\nBank Nifty\n25\nBank Nifty\n9800\nBank Nifty\nNet Payoff\nPayoff from Put Brought\nPayoff from Put Sold\nPayoff from Call Brought\nPayoff from Call Sold\n12000\n16000\n8000\n4000\n0\n-12000\n-16000\n-8000\n-4000\n0\n84008200 8600 8800 9000 9200 9400 9600"
+    }
+  ]
+}

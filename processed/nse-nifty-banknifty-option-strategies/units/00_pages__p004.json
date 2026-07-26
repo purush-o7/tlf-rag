@@ -1,0 +1,106 @@
+{
+  "book": "nse-nifty-banknifty-option-strategies",
+  "chapter": "00_pages",
+  "passage": 4,
+  "units": [
+    {
+      "title": "Long Box (Conversion) — Risk-Free Arbitrage via Combined Synthetic Long/Short",
+      "concept": "Long Box / Conversion",
+      "category": "options",
+      "tags": [
+        "neutral",
+        "arbitrage",
+        "four-leg",
+        "synthetic-position",
+        "bank-nifty",
+        "fixed-profit",
+        "options-strategy"
+      ],
+      "synopsis": "The Long Box (Conversion) is a four-leg, market-neutral options strategy that combines a synthetic long and synthetic short across two strikes to lock in a fixed, riskless profit regardless of where the underlying settles.",
+      "signals": [
+        "Buy call at lower strike A, sell call at higher strike B",
+        "Buy put at strike B, sell put at strike A",
+        "Net payoff across all expiry prices sums to the same constant value",
+        "Individual leg P&L lines diverge/crisscross while net payoff line stays flat and horizontal on the chart",
+        "Structure is priced when call and put spreads are inconsistent with theoretical (B−A) width"
+      ],
+      "psychology": "Not a directional or crowd-sentiment play; it exploits temporary mispricing between calls and puts rather than betting on trader sentiment or price direction.",
+      "keywords": {
+        "chart": [
+          "long box strategy payoff",
+          "conversion arbitrage options",
+          "bank nifty call put spread flat payoff",
+          "synthetic long short options"
+        ],
+        "news_sentiment": [
+          "options arbitrage mispricing",
+          "bank nifty options pricing inefficiency",
+          "box spread arbitrage NSE"
+        ]
+      },
+      "content": "[Example: Buy 1 Call Strike 8800, Sell 1 Call Strike 9200, Buy 1 Put Strike 9200 & Sell Put Strike 8800* 400 8900 250 500]\nThis page presents strategy #23, the \"Neutral Strategy: Long Box or Conversion,\" a market-neutral, arbitrage-style options strategy used to exploit temporary mispricing between calls and puts rather than to bet on direction. It is built with four legs: buy a call at strike \"A,\" sell a call at strike \"B,\" buy a put at strike \"B,\" and sell a put at strike \"A,\" where B > A; the worked example uses Bank Nifty with A = 8800 and B = 9200 (call strike 8800 bought at premium ₹400, call strike 9200 sold at ₹250, put strike 9200 bought at ₹500, put strike 8800 sold at ₹350), lot size 25, spot price 8900. Because the position combines a synthetic long and synthetic short across the same two strikes, the payoff is completely flat regardless of price movement — the risk is described as \"None, no effect of price change\" and max loss is \"no effect of price change,\" meaning the outcome doesn't vary with the underlying. The reward is fixed and locked in upfront, equal to (B − A) − net premium debit, and this fixed profit is realized \"always,\" i.e., at every possible expiry price. The payoff table lists Bank Nifty expiry prices from 8700 to 9400 with payoff contributions from call-bought, call-sold, put-bought, and put-sold legs, and in every row the net payoff sums to a constant ₹2500 (except a slight table anomaly at 9300 where individual legs shift but net stays 2500). The accompanying chart plots Profit/Loss (₹, y-axis, from -12500 to 12500) against Bank Nifty price (x-axis, 8200 to 9600), showing four diagonal/kinked dashed lines for the individual call-bought, call-sold, put-bought, and put-sold legs that crisscross and offset each other, while the solid \"Net Payoff\" line remains a flat horizontal line near 2500 across the entire price range, visually confirming the risk-free, fixed-profit nature of the box/conversion structure. The page teaches that a long box (or conversion) is a pure arbitrage play: its value comes not from predicting Bank Nifty direction but from locking in a riskless profit when the combined call and put spreads are priced inconsistently with their theoretical (B−A) width."
+    },
+    {
+      "title": "Short Box (Conversion) — Mirror Arbitrage Strategy with Fixed, Guaranteed Reward",
+      "concept": "Short Box / Conversion",
+      "category": "options",
+      "tags": [
+        "neutral",
+        "arbitrage",
+        "four-leg",
+        "synthetic-position",
+        "bank-nifty",
+        "fixed-profit",
+        "options-strategy"
+      ],
+      "synopsis": "The Short Box (Conversion) is the mirror-image four-leg strategy to the Long Box — selling calls/buying puts at strike A and buying calls/selling puts at strike B — producing a hedged position with zero price-change exposure and a guaranteed fixed payoff.",
+      "signals": [
+        "Sell call at strike A, buy call at strike B",
+        "Buy put at strike A, sell put at strike B",
+        "Individual leg payoffs vary widely across strikes but net payoff column stays constant across all expiry prices",
+        "Chart shows diverging/crossing dashed individual-leg lines against a flat, low, constant 'Net Payoff' line",
+        "Max profit achieved 'Always', max loss occurs 'Never'"
+      ],
+      "psychology": "Not directional or sentiment-driven; it is a pure arbitrage play on option mispricing rather than a bet on volatility or price movement.",
+      "keywords": {
+        "chart": [
+          "short box strategy payoff",
+          "conversion arbitrage options",
+          "bank nifty box spread hedge",
+          "synthetic short options fixed payoff"
+        ],
+        "news_sentiment": [
+          "options arbitrage mispricing",
+          "bank nifty options pricing inefficiency",
+          "box spread arbitrage NSE"
+        ]
+      },
+      "content": "[brought brought 8400 8600 8800 9000 9200 9400 9600 13000 13000 13000 8000 3000 -2000 -7000 -7500 -7500 -7500 -7500 -7500]\nThis page presents the \"Short Box or Conversion\" neutral options strategy from an NSE options-strategy guide, used to exploit temporary option mis-pricing in the market with essentially no directional risk. The strategy is built with four legs on Bank Nifty: sell 1 Call at strike \"A\" (45, i.e., 8800), buy 1 Call at strike \"B\" (50, i.e., 9200), buy 1 Put at strike \"A\" (8800), and sell 1 Put at strike \"B\" (9200), where B>A, with lot size 1 contract = 25; the numeric example uses Bank Nifty spot at 8900, with call premium 523 (8800 strike) and 302 (9200 strike), and put premium 638 (9200 strike) and 362 (8800 strike). Because the position combines a synthetic long and synthetic short at different strikes, risk is stated as \"None – no effect of price change\" and reward is fixed, calculated as (B-A) minus net premium credit, so maximum profit is achieved \"Always\" and maximum loss occurs \"Never,\" regardless of price movement. A payoff table lists Bank Nifty expiry prices from 8400 to 9600 with individual leg payoffs (call sold, call bought, put sold, put bought) that vary widely (e.g., call sold payoff of 13000 at low strikes dropping to -7000 at 9600, call bought payoff moving from -7500 to 2500, put sold and put bought payoffs shifting oppositely), but the Net Payoff column is constant at 2500 across every strike level, confirming the position is fully hedged. The accompanying chart plots Profit/Loss (₹) on the y-axis against Bank Nifty price (8200–9800) on the x-axis, showing four diverging/crossing dashed lines for the individual leg payoffs (call sold, call brought, put sold, put brought) that offset each other, while the \"Net Payoff\" line is drawn flat and horizontal at a small constant positive value, visually demonstrating the strategy's price-neutral, arbitrage-like fixed profit outcome. The page teaches that this box/conversion strategy locks in a guaranteed fixed reward with zero exposure to underlying price changes, making it a pure arbitrage play on option mispricing rather than a directional or volatility bet."
+    },
+    {
+      "title": "Options Glossary — Core Terminology (ATM, ITM, OTM, Premium, Strike, Synthetic Position, etc.)",
+      "concept": null,
+      "category": "options",
+      "tags": [
+        "glossary",
+        "terminology",
+        "definitions",
+        "neutral",
+        "reference",
+        "options-basics"
+      ],
+      "synopsis": "A back-matter glossary defining foundational options terms used throughout the booklet, including moneyness (ATM/ITM/OTM), premium, strike price, synthetic positions, time decay, and volatility.",
+      "signals": [],
+      "psychology": "",
+      "keywords": {
+        "chart": [],
+        "news_sentiment": [
+          "options terminology explainer",
+          "NSE options glossary",
+          "options moneyness ATM ITM OTM definition"
+        ]
+      },
+      "content": "[page 27]\nThis page is the book's back-matter \"Glossary\" spread (paired with a blank \"Notes\" page bearing the NSE logo), not a payoff diagram — it defines core options terminology used throughout the publication. It is page 50 (printed page number) of the book. Definitions given include: At-the-money (ATM) — strike equals the underlying's market price; Break-Even Point (BEP) — the price at which a strategy yields neither profit nor loss; Call — a contract giving the holder the right to buy the underlying at a fixed price for a set period; In-the-money (ITM) — for a call, strike below market price, for a put, strike above market price; Long position — being a net holder in an options series; Out-of-the-money (OTM) — for a call, strike above market price, for a put, strike below market price; Premium — the price a buyer pays a seller/writer for the option contract, set by market supply and demand; Put — a contract giving the holder the right to sell the underlying at a fixed price for a set period; Strike/exercise price — the stated price at which the underlying may be bought (call) or sold (put) upon exercise; Synthetic position — a combination of two or more instruments replicating the risk/reward profile of a single-instrument strategy; Time decay/erosion — the reduction in an option's time value as expiry approaches; and Volatility — the fluctuation in the underlying's market price, mathematically the annualized standard deviation of returns. The right-hand \"Notes\" page is simply a blank ruled page with the NSE (National Stock Exchange of India) logo, intended for reader annotations, with no additional content."
+    }
+  ]
+}

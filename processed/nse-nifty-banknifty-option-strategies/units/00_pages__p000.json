@@ -1,0 +1,145 @@
+{
+  "book": "nse-nifty-banknifty-option-strategies",
+  "chapter": "00_pages",
+  "passage": 0,
+  "units": [
+    {
+      "title": "Long Call – Bullish Strategy on Bank Nifty",
+      "concept": "Long Call",
+      "category": "options",
+      "tags": [
+        "bullish",
+        "options",
+        "long-call",
+        "breakeven",
+        "payoff",
+        "bank-nifty",
+        "unlimited-reward"
+      ],
+      "synopsis": "Buying a Bank Nifty call option to express a strongly bullish view, with risk capped at the premium paid and unlimited upside as the index rises above the breakeven.",
+      "signals": [
+        "spot closes above the strike price at expiry",
+        "breakeven = strike price + premium paid",
+        "flat payoff line at max loss (premium × lot size) below the strike",
+        "linear rising payoff above breakeven with no upper cap"
+      ],
+      "psychology": "Reflects strong bullish conviction — the buyer is willing to pay a premium for leveraged, unlimited upside while capping downside risk to that premium, similar to buying insurance on a rally.",
+      "keywords": {
+        "chart": [
+          "Bank Nifty long call payoff",
+          "hockey stick payoff diagram",
+          "call option breakeven chart"
+        ],
+        "news_sentiment": [
+          "Bank Nifty bullish outlook",
+          "bank nifty rally forecast",
+          "banking sector upside"
+        ]
+      },
+      "content": "[Bank Nifty Profit, when: Bank Nifty closes above the strike price on expiry Loss, when: Bank Nifty closes below the stri]\nThis page presents the \"Long Call\" bullish options strategy on Bank Nifty (strategy #1), illustrated with a worked numeric example and payoff chart. The setup: buy 1 Bank Nifty call option with spot price ₹8900, strike price ₹8800, premium ₹500, breakeven at ₹9300, lot size 1 contract = 25 units, giving a total premium cost of 25×500 = ₹12,500 (the max risk). A payoff table shows net pay-off at various expiry levels: at 8800 or below, net pay-off is -12500 (max loss, premium lost); at 9000 it's -10000; at 9200 it's -2500; at 9400 it turns positive to +2500; and at 9600 it's +7500, showing profit grows linearly as Bank Nifty rises above the breakeven of 9300. The accompanying line chart (\"Payoff from Call Brought\") plots Bank Nifty spot price on expiry (x-axis, 8400 to 9800) against profit/loss in ₹ (y-axis, -20000 to 15000), showing a flat line at -12500 up to the strike (8800), then a straight upward-sloping line crossing zero near 9300 (breakeven) and rising unbounded thereafter — the classic hockey-stick long call payoff. The page teaches that a long call is used when very bullish on Bank Nifty, has risk limited to the premium paid, unlimited reward potential, profits when Bank Nifty closes above the strike on expiry, and loses (capped at the premium) when it closes below the strike."
+    },
+    {
+      "title": "Short Put – Bullish Premium-Collection Strategy on Bank Nifty",
+      "concept": "Short Put",
+      "category": "options",
+      "tags": [
+        "bullish",
+        "options",
+        "short-put",
+        "premium-collection",
+        "unlimited-risk",
+        "bank-nifty"
+      ],
+      "synopsis": "Selling a Bank Nifty put option to profit from the index staying flat or rising, earning limited premium income but exposing the seller to unlimited downside risk if the index falls.",
+      "signals": [
+        "index stays flat or rises, put expires unexercised (max profit = premium received)",
+        "breakeven = strike price − premium received",
+        "index falls below strike, put is exercised against the seller, losses grow as spot falls further",
+        "payoff chart shows rising diagonal loss below strike flattening into a profit plateau above it"
+      ],
+      "psychology": "The seller is confident the index will not fall and is willing to take on large, uncapped downside risk in exchange for a limited premium — akin to selling insurance against a decline they don't expect.",
+      "keywords": {
+        "chart": [
+          "Bank Nifty short put payoff",
+          "sell put option payoff diagram",
+          "put writing chart"
+        ],
+        "news_sentiment": [
+          "Bank Nifty support level",
+          "bank nifty downside risk",
+          "banking sector floor"
+        ]
+      },
+      "content": "[Bullish on Bank Nifty Profit, when: Bank Nifty does not go down and option expires unexercised Loss, when: Bank Nifty go]\nThis page presents \"Bullish Strategy 2: Short Put\" (Sell Put Option) on Bank Nifty. The strategy view is bullish: it's built by selling one put option, with unlimited risk, reward limited to the premium received, and breakeven at strike price minus premium; profit occurs when Bank Nifty stays flat or rises so the put expires unexercised, while loss occurs when Bank Nifty falls and the put is exercised against the seller. A worked example (lot size 25, 1 contract) shows Bank Nifty spot at ₹8900, strike price ₹8800, premium ₹400, giving a breakeven of ₹8400. A payoff table lists Bank Nifty expiry prices from 8000 to 9000 against a constant premium payoff of ₹10000, an exercise payoff ranging from -₹20000 (at 8000) up to ₹0 (at 8800-9000), and net payoff ranging from ₹10000 (max profit, when Bank Nifty ≥ strike 8800) down to ₹0 at 8400 (breakeven); the net payoff values given are 10000, 5000, 0, 5000, 10000, 10000 for spot prices 8000, 8200, 8400, 8600, 8800, 9000 respectively (net payoff = premium + exercise payoff), confirming max loss grows below 8400 and max profit of ₹10000 is capped above 8800. The accompanying line chart, \"Payoff from Put Sold,\" plots Bank Nifty price (x-axis, 8000–9100) against Profit/Loss in ₹ (y-axis, -20000 to 15000), showing the classic short-put payoff: a rising diagonal loss line below the strike that flattens into a flat ₹10000 profit plateau above the strike/breakeven zone. The page teaches how a short put is constructed and its capped-profit/uncapped-loss risk profile for a bullish view on Bank Nifty."
+    },
+    {
+      "title": "Bull Call Spread – Moderately Bullish Defined-Risk Strategy",
+      "concept": "Bull Call Spread",
+      "category": "options",
+      "tags": [
+        "bullish",
+        "options",
+        "spread",
+        "defined-risk",
+        "defined-reward",
+        "bank-nifty",
+        "itm",
+        "otm"
+      ],
+      "synopsis": "Buying an ITM call and selling an OTM call on Bank Nifty to lower net cost and breakeven versus a plain long call, producing a defined-risk, defined-reward moderately bullish position.",
+      "signals": [
+        "max profit when Bank Nifty closes above the higher (sold) strike at expiry",
+        "max loss when Bank Nifty closes below the lower (bought) strike at expiry",
+        "breakeven = purchased call's strike + net premium paid",
+        "net payoff chart forms a staircase: flat at max loss, linear rise through breakeven, flat at max profit"
+      ],
+      "psychology": "Reflects a moderately (not aggressively) bullish view — the trader sacrifices some unlimited upside by selling the OTM call in exchange for a cheaper entry and defined risk, favoring cost efficiency over maximum reward.",
+      "keywords": {
+        "chart": [
+          "bull call spread payoff",
+          "Bank Nifty ITM OTM call spread",
+          "staircase payoff diagram"
+        ],
+        "news_sentiment": [
+          "Bank Nifty moderate bullish view",
+          "banking sector steady gains outlook"
+        ]
+      },
+      "content": "[Pay-off from ITM Call brought Pay-off from OTM Call Sold Bank Nifty 8500 8200 8400 8600 8800 -12500 -12500 -10000 -5000 ]\nThis page presents Strategy 3, the \"Bullish Call Spread\" (also called a bull call spread), an NSE options strategy for a moderately bullish view on Bank Nifty, built by buying an ITM call and simultaneously selling an OTM call to reduce net cost and lower the breakeven versus a plain long call. Risk is limited to the net premium paid, reward is capped at the difference between the two strike prices minus net premium paid, breakeven equals the purchased call's strike plus net premium paid, max profit occurs when both options are exercised (Bank Nifty above the higher strike), and max loss occurs when both expire unexercised (Bank Nifty below the lower strike). The worked example (lot size 25) buys the 8700 ITM call for a premium of ₹500 and sells the 9000 OTM call for a premium of ₹400, with Bank Nifty spot at 8900, yielding a breakeven of 8900. A payoff table across expiry levels 8500, 8200, 8400, 8600, and 8800 shows net payoffs of -2500, -2500, 0, 2500, and 2500 respectively, illustrating the capped loss (-2500, i.e. net premium × lot size) and capped gain (2500) structure. The accompanying chart plots Bank Nifty spot price (x-axis, ~8200–9600) against profit/loss in rupees (y-axis, -20000 to 15000), with three lines: the long ITM call payoff (rising diagonal from deep negative losses), the short OTM call payoff (declining diagonal capped on the upside losses), and the resulting Net Payoff line, which is flat at the max loss for low prices, rises linearly through the breakeven zone, and flattens again at max profit for high prices — the classic bull call spread \"staircase\" shape. The page teaches how combining a long ITM call with a short OTM call creates a defined-risk, defined-reward bullish position cheaper than an outright call purchase."
+    },
+    {
+      "title": "Bull Put Spread – Moderately Bullish Credit Strategy",
+      "concept": "Bull Put Spread",
+      "category": "options",
+      "tags": [
+        "bullish",
+        "options",
+        "spread",
+        "credit-strategy",
+        "defined-risk",
+        "bank-nifty",
+        "otm"
+      ],
+      "synopsis": "Selling an OTM put and buying a further OTM put on Bank Nifty for downside protection, creating a net-credit position with capped risk and capped reward for a moderately bullish view.",
+      "signals": [
+        "max profit when both puts expire unexercised (Bank Nifty stays above short put strike)",
+        "max loss when both puts are exercised (Bank Nifty falls below long put strike)",
+        "breakeven = short put's strike price − net premium received",
+        "net payoff chart dips to a flat capped loss below the strikes and rises to a flat capped profit above them"
+      ],
+      "psychology": "Represents a moderately bullish stance where the trader collects a net credit for taking on limited downside risk, buying a cheaper further OTM put purely as protection rather than to profit from it.",
+      "keywords": {
+        "chart": [
+          "bull put spread payoff",
+          "Bank Nifty put credit spread",
+          "net payoff diagram put sold put purchase"
+        ],
+        "news_sentiment": [
+          "Bank Nifty moderate bullish view",
+          "bank nifty support downside protection"
+        ]
+      },
+      "content": "[Pay-off from Put sold Pay-off from Put purchase Bank Nifty 8600 8800 9000 9200 9400 0 5000 10000 12500 12500 -5000 -1000]\nThis page presents Strategy #4, \"Bullish Strategy: Put Spread\" (a bull put spread), from an NSE Bank Nifty options-strategy guide. It states the market view as moderately bullish on Bank Nifty, built by selling an OTM put and buying a further OTM put for downside protection; risk is limited to the difference between the two strikes minus net premium received, reward is limited to the net premium received, and breakeven equals the short put's strike price minus net premium received; max profit occurs when both options expire unexercised, max loss when both are exercised. A worked example (lot size 25) sells the 8800 OTM put for a premium of ₹500 and buys the 8500 OTM put for a premium of ₹400, giving spot price ₹8900 and breakeven at ₹9000. A payoff table shows net payoff at expiry across Bank Nifty levels: at 8600 the payoff from put sold is 0, from put purchase is -5000, net -5000; at 8800, 5000/-10000/-5000; at 9000, 10000/-10000/0; at 9200, 12500/-10000/2500; and at 9400, 12500/-10000/2500, illustrating that losses are capped at -5000 on the downside and gains capped at 2500 on the upside. The accompanying chart plots Profit (₹) on the y-axis (from -20000 to 15000) against Bank Nifty price on the x-axis (8200 to 9400), with three lines — a green dashed \"Payoff from Put Sold\" sloping down-to-up, a red dashed \"Payoff from Put Brought\" sloping the opposite way and flattening, and a solid blue \"Net Payoff\" line that dips to a flat -5000 loss below the strikes and rises to a flat +2500 profit above them, visually confirming the defined-risk, defined-reward, moderately bullish shape of a bull put spread."
+    }
+  ]
+}

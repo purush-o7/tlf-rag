@@ -1,0 +1,166 @@
+{
+  "book": "sebi-securities-market-booklet",
+  "chapter": "03_identity-card",
+  "passage": 0,
+  "units": [
+    {
+      "title": "Basic Services Demat Account (BSDA) and e-KYC Account Opening",
+      "concept": null,
+      "category": "india-context",
+      "tags": [
+        "demat-account",
+        "bsda",
+        "e-kyc",
+        "kyc",
+        "aadhaar",
+        "account-opening",
+        "retail-investor",
+        "neutral"
+      ],
+      "synopsis": "Describes the Basic Services Demat Account (BSDA), a low/no-AMC demat account for individuals with a single demat account and holdings below prescribed value slabs, and outlines the paperless e-KYC account-opening process via Aadhaar/DigiLocker.",
+      "signals": [
+        "Investor holds only one demat account across all depositories",
+        "Non-debt securities holding value up to Rs.50,000 = No AMC; Rs.50,001-2,00,000 = up to Rs.100 AMC",
+        "Debt securities holding value up to Rs.1,00,000 = No AMC; Rs.1,00,001-2,00,000 = up to Rs.100 AMC",
+        "e-KYC completed via UIDAI-Aadhaar or DigiLocker",
+        "Online form fill, scanned POA/POI documents, video-call IPV, digital signature"
+      ],
+      "psychology": "",
+      "keywords": {
+        "chart": [],
+        "news_sentiment": [
+          "BSDA SEBI circular",
+          "demat account AMC charges",
+          "e-KYC Aadhaar DigiLocker account opening"
+        ]
+      },
+      "content": "Basic Services Demat Account (BSDA):\nBasic Services Demat Account is the demat account facility which is provided to individuals who\nhave only one demat account (across all depositories) and the value of the holdings doesn’t\nexceed Rs.2 lakhs each for non-debt securities (like equities) and debt securities, at any point of\ntime.\nThe Annual Maintenance charges (AMC) structure for BSDA is as mentioned below:\nBasic Services Demat Account (BSDA)\n9\nSecurity Type Slabs Value of Holdings Charges\nFor Non -\nDebt Securities\nUp to Rs. 50,000/- No AMC\nRs. 50,001 to Rs. 2,00,000/- Up to Rs. 100/-\nUp to Rs. 1,00,000/- No AMC\nRs. 1,00,001 to Rs. 2,00,000/- Up to Rs. 100/-For Debt Securities\ne-KYC\nInvestors can complete KYC process using e-KYC facility using UIDAI - Aadhaar/ Digi Locker.\nFill the account opening details/ form online in the Stock Broker’s website.\nSubmit scanned images of the mandatory documents/POA (Proof of address) /\nPOI(Proof of Identity).\nComplete IPV (In Person Verification) process over video call.\nDigitally Sign the document.\nAccount gets activated.\n- Ensure that you read and understand all the documents before signing.\n- Do not sign any blank document.\n- Always refer to the Do’s and Don’ts mentioned in the Annexure of the account opening kit.\n- Ensure to register YOUR mobile number and email address with the bank, depository\nparticipant and stock broker to receive SMS and email alerts regarding transactions in your\naccount.\nTips"
+    },
+    {
+      "title": "3-in-1 Account and Power of Attorney (POA)",
+      "concept": null,
+      "category": "india-context",
+      "tags": [
+        "power-of-attorney",
+        "poa",
+        "3-in-1-account",
+        "demat-account",
+        "trading-account",
+        "broker-authorization",
+        "neutral"
+      ],
+      "synopsis": "Explains the '3-in-1' account (bank + demat + trading account combined) and the optional Power of Attorney an investor may grant a broker/DP to operate the demat and bank account for pay-in/pay-out of shares and funds.",
+      "signals": [
+        "Bank + demat + trading account opened together or separately",
+        "PoA executed in favour of stock broker/depository participant per SEBI guidelines",
+        "Signing PoA is optional/voluntary and revocable at any time",
+        "Unauthorized transfer under PoA should be escalated to broker, then Depository/Exchange"
+      ],
+      "psychology": "",
+      "keywords": {
+        "chart": [],
+        "news_sentiment": [
+          "SEBI power of attorney guidelines",
+          "3-in-1 account bank demat trading",
+          "PoA misuse broker complaint"
+        ]
+      },
+      "content": "Power of Attorney\n10\nPlease check the website of SEBI or the respective Depository for the latest rules in this regard.\nA combination of the above mentioned three accounts (i.e. a bank account, a demat account and\na trading account) is often referred to as the “3-in-1” account. The investors may either open the\nabove mentioned three accounts separately with different depository participant/ broker/\ninstitution or they may also approach a single depository participant/ broker / institution who\nprovides the facility of opening of all the three accounts together.\nThe list of SEBI registered stock brokers and depository participants may be obtained from SEBI’s\nofficial website (www.sebi.gov.in) or from the websites of the respective Stock Exchanges or\ndepositories.\nPower of Attorney is a document of high\nimportance as it is capable of giving your rights\nand access over your accounts and money to\nsomebody else. In securities market, a client may\nexecute the power of attorney (PoA) in favour of\nthe stock broker and/or depository participant to\nauthorize them to operate his demat and bank\naccount to facilitate the delivery of shares and\npay-in/ pay-out of funds. A specific Power of\nAttorney (PoA), as per the guidelines of SEBI, may\nbe executed by the client in favour of the stock\nbroker / depository participant.\nAs per SEBI guidelines, it is not mandatory to sign and issue a power of attorney. Signing of Power\nof Attorney is purely optional and voluntary – if you find that signing power of attorney is useful for\nyou, you may sign it. You can also revoke the Power of Attorney at any point of time.\nIn case any transfer of shares is done by your stock broker in your account, for any reason other\nthan those that are authorized by you under POA, you should immediately take up the matter with\nyour stock broker. In case no response is received from them or you are not satisfied with the\nresponse, you should immediately take up the matter with the Depository/Exchange.\nPOA\nIn case you wish to execute a Power of\nAttorney (PoA) in favour of the Stock Broker /\nDepository Participant, please refer to the\nguidelines issued by SEBI/ Stock Exchanges/\nDepositories available at their respective\nofficial websites.\nGuidelines\nhttps://www.sebi.gov.in/"
+    },
+    {
+      "title": "Nomination Facility in Demat and Mutual Fund Accounts",
+      "concept": null,
+      "category": "india-context",
+      "tags": [
+        "nomination",
+        "demat-account",
+        "mutual-fund",
+        "succession",
+        "death-of-investor",
+        "neutral"
+      ],
+      "synopsis": "Describes the nomination facility that lets an investor designate a person to claim securities or mutual fund redemption proceeds in the event of the investor's death.",
+      "signals": [
+        "Nominee named at the demat account/mutual fund folio level",
+        "Nominee can claim securities or redemption proceeds on investor's death"
+      ],
+      "psychology": "",
+      "keywords": {
+        "chart": [],
+        "news_sentiment": [
+          "demat account nomination rules SEBI",
+          "mutual fund nomination death of investor"
+        ]
+      },
+      "content": "Nomination\n11\nNomination is a facility that enables an individual investor\nto nominate a person, who can claim the securities held\nby him/ her in their demat accounts or the redemption\nproceeds thereof (in respect of mutual fund units) in the\nevent of death of the investor."
+    },
+    {
+      "title": "Investing Through the Primary Market: IPO Application, ASBA and UPI",
+      "concept": null,
+      "category": "india-context",
+      "tags": [
+        "primary-market",
+        "ipo",
+        "asba",
+        "upi",
+        "application-form",
+        "demat-credit",
+        "listing",
+        "neutral"
+      ],
+      "synopsis": "Explains how investors apply for shares in a public issue (IPO), how allotment and demat crediting/listing work within six working days of closure, and how ASBA and UPI block funds until allotment without needing a physical cheque.",
+      "signals": [
+        "Application form filled with bank and demat account details during public issue window",
+        "Shares allotted per SEBI rules, credited to demat account",
+        "Listing occurs within six working days of issue closure",
+        "ASBA blocks funds in investor's bank account until allotment; interest continues to accrue; no refund needed if unallotted",
+        "UPI usable as payment mechanism for IPO applications",
+        "Securities transferable only in demat form (post April 1, 2019), except inheritance/succession transmission"
+      ],
+      "psychology": "Word of caution against investing purely on market sentiment rather than company fundamentals",
+      "keywords": {
+        "chart": [],
+        "news_sentiment": [
+          "IPO ASBA process SEBI",
+          "UPI IPO application",
+          "IPO allotment listing timeline India"
+        ]
+      },
+      "content": "Investment through Primary Market\n12\nWhen an issuer company issues shares to the general\npublic through public offer, you can apply for the shares\nby submitting the necessary application form. For\nissuance of securities, the issuer company has to follow\ncertain rules, regulations, etc. Shares will be allotted as\nper the prescribed Rules & regulations. The shares\nallotted will be credited in the applicant’s Demat Account\nmaintained with DP. Allotment of securities will be made\nin demat form and investors have a choice of\nsubsequently getting them converted to physical shares.\nOn closure of public issue, within six (06) working days of\nclosure of the issue, shares allotted are listed on the\nrecognized Stock Exchanges where further trading of the\nshares takes place.\nPlease Note:\nAs per latest SEBI guidelines, you can opt to hold securities such as share certificates in\nphysical form or Demat form. However, with effect from April 01, 2019, securities can be\ntransferred only if the same are held in Demat form. It is therefore advisable to open a demat\naccount and hold all the securities in demat form. This rule is not applicable if the shares are\nto be transmitted to their legal heirs by way of inheritance or succession.\nHow do I invest in Securities Market?\nYou can buy shares of a Company directly from\nthe company during the public offer/ issue by\nfilling up an application form and making\npayment during the period when the public issue\nis open for issue to the public. In the application\nform, you have to fill your details such as name,\naddress, number of shares applied for, bank\naccount details, demat account in which shares\nare to be credited, etc.\nInvestors who are interested in investing in that\nIPO may then apply for the same through\nApplication Supported by Blocked Amount (ASBA)\nand also by using Unified Payment Interface (UPI)\nas a payment mechanism (mentioned later in the\nbooklet in detail). Investors will then have to fill\nup the application form and apply for allocation\nof shares to them as per their preference. The\nmoney for the shares for which the investor has\napplied, then gets blocked in the bank account of\nthe investor. The entire process of listing of an\nIPO takes six (06) working days after the closure\nof the issue. The investors to whom the shares\nare issued, get the shares in their demat account\nand the funds for the same get debited from their\nbank account. In case the shares aren’t\nallocated, the funds blocked in the applicant\ninvestor’s bank account gets released for further\nutilization.\nProcess of investing in Primary Market\n13\nApplication Form\n6 Days\n- Read carefully the prospectus/ red herring prospectus/ offer document of the company\nbefore making investment in shares of a company.\n- Take due care about the price and quantity of shares while applying for the shares in the\npublic issue.\n- Keep a note of the price at which you applied for shares.\n- Don’t invest on the basis of market sentiments, rather analyze about the company and its\nfinancials and invest smartly.\nWord of caution:\nInvestors can now apply for securities in IPOs\nthrough ASBA. In ASBA, money to the extent of\nprice of the shares for which the investor has\napplied, is blocked, but it remains in your\naccount till allotment. Upon allotment of shares,\netc., requisite amount is debited from your\naccount. Blocked amount continues to earn\ninterest and there is no requirement of refund in\ncase of non-allotment. Thus, instead of actually\nsending a cheque for applying in IPOs you can\nnow apply through Application Supported by\nBlocked Amount (ASBA) which is facilitated by\ncertain branches of collecting banks. List of\nthese banks is available on the website of SEBI.\nInvestors can now invest in IPOs by using Unified\nPayment Interface (UPI) as a payment\nmechanism. The process of investing using UPI is\nexplained at Annexure-IV.\nApplication Supported by Blocked Amount (ASBA)\n14"
+    },
+    {
+      "title": "Investing Through the Secondary Market: Trading, T+2 Settlement and Contract Notes",
+      "concept": null,
+      "category": "india-context",
+      "tags": [
+        "secondary-market",
+        "trading",
+        "settlement-cycle",
+        "t+2",
+        "pay-in",
+        "pay-out",
+        "contract-note",
+        "neutral"
+      ],
+      "synopsis": "Describes how investors place buy/sell orders through a broker on the stock exchange, the T+2 rolling settlement cycle with pay-in/pay-out days, and the Contract Note as legal evidence of each trade.",
+      "signals": [
+        "Orders placed via online trading app, mobile app, phone, physical visit, or Authorized Person",
+        "Trading occurs on all days except weekends and exchange holidays",
+        "Buyer funds broker before pay-in day; seller delivers shares to broker's demat account before pay-in day",
+        "Settlement is T+2 rolling since April 1, 2003 (trade day + 2 working days)",
+        "Pay-in = broker to clearing corporation; Pay-out = clearing corporation to broker",
+        "Contract Note issued (physical or digitally signed/encrypted electronic) with trade details: securities, price, time, brokerage"
+      ],
+      "psychology": "Word of caution emphasizes keeping adequate funds/securities before pay-in to avoid penalties and losses from settlement shortfalls",
+      "keywords": {
+        "chart": [],
+        "news_sentiment": [
+          "T+2 settlement cycle India stock exchange",
+          "contract note SEBI rules",
+          "pay-in pay-out day meaning"
+        ]
+      },
+      "content": "Investment through Secondary Market\n15\nOnce you have opened a trading/ broking\naccount with a stock broker of a recognized Stock\nExchange, you can buy or sell shares of a\ncompany through the stock broker at the stock\nexchange. You can place the order for purchase\nor sale of securities through your broker using the\nonline trading account by visiting broker’s\nwebsite, mobile trading app of broker, through\nthe phone using Call & Trade facility, by physically\nvisiting the broker’s office or through Authorized\nPersons of stock brokers.\nTrading on the Stock Exchanges takes place on\nall days of the week (except Saturdays, Sundays\nand holidays declared by the Stock Exchanges).\nIn case of purchase of shares, you are required to\nmake payment to the bank account of your stock\nbroker prior to the pay-in day for the relevant\nsettlement (preferably immediately after\nreceiving confirmation from the broker that your\npurchase order is successfully executed).\nSimilarly, in case of sale of shares, you are\nrequired to deliver the shares to the demat\naccount of broker prior to the pay-in day for the\nrelevant settlement.\nWhat is the pay-in day and pay-out day? Pay-in day is the day when the brokers shall make\npayment or delivery of securities to the clearing corporation of the exchange. Pay-out day is the day\nwhen the clearing corporation makes payment or delivery of securities to the broker. Settlement\ncycle is on a T+2 rolling settlement basis w.e.f. April 01, 2003 (where T stands for the trade day).\nFor example, the trades executed on a Monday are typically settled on the following Wednesday\nTrading days and Trading & Settlement Cycle\n16\n- Buying or selling of shares should be done only through a SEBI registered stock broker or\nAuthorized Person.\n- Always keep a record of the orders placed by you to the broker, while trading in secondary\nmarket.\nWord of caution:\nModes of placement of Order:\nMobile Trading\nApp\nPlace orders on\nPhone\nOnline Trading\nApp\nPhysical Order\nwith Broker\nBuy Stocks at\nthe Exchange\n(considering 2 working days from the trade day). Stock Exchanges ensure that the pay-in and\npay-out of funds and securities are carried out on T+2 day.\nPay-in of funds/ securities refers to the transfer of funds/\nsecurities from brokers account to the exchange’s account.\nPay-out: Pay-out of funds/securities refers to transfer of\nfunds/securities from Exchange account to Broker account.\nA Contract Note is an evidence of the trade done\nby the stock broker. It is a legal document which\ncontains details of the transaction such as\nsecurities bought/ sold, traded price, time of\ntrade, brokerage, etc. Contract Notes can be\nissued in physical form or in electronic form. In\ncase you opt for an electronic contract note, a\nspecific authorization needs to be given to the\nstock broker along with the details of your email\nID. Such electronic contract notes shall be\ndigitally signed, encrypted and can’t be\ntampered. Such contract notes should be\nContract Note\n17\n- Always ensure that you keep adequate funds/ securities in your bank/ demat account,\nrespectively, before the date of pay-in of the settlement cycle of the trade.\n- Non-availability of sufficient funds/ securities for settlement may lead to levy of penalty\nand further losses for the investor.\nWord of caution:"
+    }
+  ]
+}

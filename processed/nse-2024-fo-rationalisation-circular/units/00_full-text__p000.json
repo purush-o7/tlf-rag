@@ -1,0 +1,80 @@
+{
+  "book": "nse-2024-fo-rationalisation-circular",
+  "chapter": "00_full-text",
+  "passage": 0,
+  "units": [
+    {
+      "title": "SEBI/NSE Rule: One Weekly-Expiry Index Per Exchange",
+      "concept": "Weekly Expiry Rationalisation (SEBI 2024/132)",
+      "category": "india-context",
+      "tags": [
+        "neutral",
+        "expiry",
+        "regulatory",
+        "discontinuation",
+        "index-options",
+        "weekly",
+        "nifty"
+      ],
+      "synopsis": "SEBI mandated that each exchange may offer weekly-expiry derivatives on only one benchmark index, effective November 20, 2024; NSE designated the Nifty 50 (NIFTY) as its sole weekly-expiry index.",
+      "signals": [
+        "Regulatory circular referencing SEBI/HO/MRD/TPD-1/P/CIR/2024/132",
+        "Announcement restricting weekly index derivatives to a single benchmark index per exchange",
+        "NIFTY confirmed as the retained weekly-expiry index on NSE"
+      ],
+      "psychology": "",
+      "keywords": {
+        "chart": [
+          "nifty weekly options",
+          "index options open interest shift",
+          "weekly expiry volume concentration"
+        ],
+        "news_sentiment": [
+          "SEBI equity index derivatives framework",
+          "weekly expiry rationalisation",
+          "NSE circular 2024/132",
+          "single weekly index rule"
+        ]
+      },
+      "content": "Discontinuation of weekly Derivatives contracts on BANKNIFTY, MIDCPNIFTY and FINNIFTY index\nThis is in continuation to SEBI circular reference no. SEBI/HO/MRD/TPD -1/P/CIR/2024/132 and\nExchange circular download ref no: NSE/FAOP/64314 dated October 01, 2024 , on measures to\nstrengthen equity index derivatives framework for increased investor protection and market stability.\nAs mentioned in the SEBI circular, each Exchange may provide derivatives contracts for only one of its\nbenchmark index with weekly expiry and shall be effective from November 20, 2024., i.e. from this date\nweekly derivatives contracts would only be available on one benchmark index for each Exchange.\nAccordingly, Exchange will continue to make weekly index options available only on the Nifty 50 Index\n(NIFTY)."
+    },
+    {
+      "title": "Last Trading Dates for Discontinued BANKNIFTY/MIDCPNIFTY/FINNIFTY Weekly Options",
+      "concept": null,
+      "category": "india-context",
+      "tags": [
+        "bearish",
+        "expiry",
+        "discontinuation",
+        "banknifty",
+        "midcpnifty",
+        "finnifty",
+        "weekly",
+        "options"
+      ],
+      "synopsis": "NSE specified the final weekly options expiry/last trading dates for BANKNIFTY, MIDCPNIFTY and FINNIFTY, after which no new weekly contracts on these indices will be generated, and instructed members to update contract and spread files accordingly.",
+      "signals": [
+        "BANKNIFTY last weekly expiry: November 13, 2024",
+        "MIDCPNIFTY last weekly expiry: November 18, 2024",
+        "FINNIFTY last weekly expiry: November 19, 2024",
+        "No new weekly contracts generated beyond these dates",
+        "Updated contract.gz / MII contract and spread files required before trading"
+      ],
+      "psychology": "",
+      "keywords": {
+        "chart": [
+          "banknifty options open interest decline",
+          "finnifty last expiry",
+          "midcpnifty weekly contract expiry"
+        ],
+        "news_sentiment": [
+          "banknifty weekly options discontinued",
+          "finnifty last trading date",
+          "midcpnifty last expiry NSE",
+          "NSE contract file update circular"
+        ]
+      },
+      "content": "Further weekly index option contracts shall be discontinued in the below mentioned 3 indices. The last\ntrading date and the last weekly index option expiry available for these indices shall be as follows:\nSr Index Name Symbol Last Expiry Date /Last Trading Date\n1 Nifty Bank BANKNIFTY November 13, 2024\n2 Nifty Midcap Select MIDCPNIFTY November 18, 2024\n3 Nifty Financial Services FINNIFTY November 19, 2024\nNo new weekly index option contracts will be generated with expiry date beyond the last expiry date for\nthe respective index as mentioned above.\nMembers are requested to take a note of the above and are advised to load the updated contract.gz / MII\ncontract (NSE_FO_contract_ddmmyyyy.csv.gz) and spread (NSE_FO_spdcontract_ddmmyyyy.csv.gz)\nfiles on the trading application before trading."
+    }
+  ]
+}
