@@ -7,6 +7,8 @@ The query is embedded with the same provider the corpus was embedded with (confi
 
 from __future__ import annotations
 
+import uuid
+
 from sqlalchemy import select
 
 from app.core.db_engine import db_manager
@@ -16,19 +18,21 @@ from app.services.rag.retrieval.base import Hit
 
 
 class DenseRetriever:
-    def __init__(self, *, provider: str | None, model: str | None) -> None:
+    def __init__(self, *, provider: str | None, model: str | None, tenant_id: uuid.UUID | None) -> None:
         self._provider = provider
         self._model = model
+        self._tenant_id = tenant_id
 
     async def search(self, query: str, *, k: int, min_score: float) -> list[Hit]:
         if not query.strip():
             return []
-        qvec = await embedding_service.embed_query(query, provider=self._provider, model=self._model)
+        qvec = await embedding_service.embed_query(
+            query, provider=self._provider, model=self._model, tenant_id=self._tenant_id)
         distance = BookChunk.embedding.cosine_distance(qvec)
         stmt = (
             select(
                 BookChunk.id, BookChunk.document_id, BookChunk.title, BookChunk.synopsis,
-                BookChunk.concepts, BookChunk.content, BookSection.text.label("parent_text"),
+                BookChunk.concept, BookChunk.tags, BookChunk.content, BookSection.text.label("parent_text"),
                 BookSection.chapter, BookDocument.title.label("book_title"),
                 BookDocument.author, BookDocument.published_year, distance.label("distance"),
             )
@@ -46,7 +50,8 @@ class DenseRetriever:
             Hit(
                 unit_id=str(r.id), document_id=str(r.document_id),
                 score=round(1 - float(r.distance), 4), title=r.title, synopsis=r.synopsis,
-                concepts=r.concepts or [], content=r.content, parent_text=r.parent_text or r.content,
+                concepts=(r.tags or ([r.concept] if r.concept else [])), content=r.content,
+                parent_text=r.parent_text or r.content,
                 book_title=r.book_title, author=r.author, era=r.published_year, chapter=r.chapter,
             )
             for r in rows

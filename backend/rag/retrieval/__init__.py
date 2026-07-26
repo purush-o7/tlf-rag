@@ -3,5 +3,6 @@
 ``book_retrieval_strategy``. ``search_books`` is the single entry point."""
 
 from app.services.rag.retrieval.service import search_books
+from app.services.rag.retrieval.tools import retrieve_concepts, retrieve_tags
 
-__all__ = ["search_books"]
+__all__ = ["search_books", "retrieve_tags", "retrieve_concepts"]

@@ -34,7 +34,7 @@ class SparseRetriever:
         stmt = (
             select(
                 BookChunk.id, BookChunk.document_id, BookChunk.title, BookChunk.synopsis,
-                BookChunk.concepts, BookChunk.content, BookSection.text.label("parent_text"),
+                BookChunk.concept, BookChunk.tags, BookChunk.content, BookSection.text.label("parent_text"),
                 BookSection.chapter, BookDocument.title.label("book_title"),
                 BookDocument.author, BookDocument.published_year, rank.label("rank"),
             )
@@ -53,7 +53,8 @@ class SparseRetriever:
             Hit(
                 unit_id=str(r.id), document_id=str(r.document_id),
                 score=round(float(r.rank), 6), title=r.title, synopsis=r.synopsis,
-                concepts=r.concepts or [], content=r.content, parent_text=r.parent_text or r.content,
+                concepts=(r.tags or ([r.concept] if r.concept else [])), content=r.content,
+                parent_text=r.parent_text or r.content,
                 book_title=r.book_title, author=r.author, era=r.published_year, chapter=r.chapter,
             )
             for r in rows
