@@ -1,0 +1,108 @@
+# Book catalog — keyed by raw filename. Merged with a raw/ scan by pipeline/catalog.py.
+# dimensions: coverage tags A..M (see COVERAGE.md). figures: heavy|light|none (Phase 1.5 hint).
+
+# ---- public domain (full-text ingestible) --------------------------------
+lebon-1895-the-crowd.txt:
+  title: "The Crowd: A Study of the Popular Mind"
+  author: "Gustave Le Bon"
+  year: 1895
+  source: gutenberg
+  license: public-domain
+  dimensions: [A, C]
+  figures: none
+
+mackay-1841-extraordinary-popular-delusions.txt:
+  title: "Extraordinary Popular Delusions and the Madness of Crowds"
+  author: "Charles Mackay"
+  year: 1841
+  source: gutenberg
+  license: public-domain
+  dimensions: [A]
+  figures: none
+
+selden-1912-psychology-of-the-stock-market.txt:
+  title: "Psychology of the Stock Market"
+  author: "G. C. Selden"
+  year: 1912
+  source: gutenberg
+  license: public-domain
+  dimensions: [A, C, D]
+  figures: none
+
+lefevre-1923-reminiscences-of-a-stock-operator.txt:
+  title: "Reminiscences of a Stock Operator"
+  author: "Edwin Lefèvre"
+  year: 1923
+  source: archive.org
+  license: public-domain
+  dimensions: [A, B, D, G]
+  figures: none
+
+wyckoff-1910-studies-in-tape-reading.txt:
+  title: "Studies in Tape Reading"
+  author: "Richard D. Wyckoff"
+  year: 1910
+  source: archive.org
+  license: public-domain
+  dimensions: [G, H, A, I]
+  figures: light
+
+hamilton-1922-stock-market-barometer.txt:
+  title: "The Stock Market Barometer"
+  author: "William Peter Hamilton"
+  year: 1922
+  source: archive.org
+  license: public-domain
+  dimensions: [I, D]
+  figures: none
+
+nelson-1903-abc-of-stock-speculation.txt:
+  title: "The ABC of Stock Speculation"
+  author: "S. A. Nelson"
+  year: 1903
+  source: archive.org
+  license: public-domain
+  dimensions: [I, A, B]
+  figures: none
+
+# ---- official / free (regulator & exchange, freely distributable) — gap-fill, downloaded 2026-07-25 ----
+nse-nifty-banknifty-option-strategies.pdf:
+  title: "Nifty & Bank Nifty Option Strategies Booklet"
+  author: "National Stock Exchange of India (NSE)"
+  year: 2024
+  source: nse-official
+  license: official-free
+  dimensions: [L, M]
+  figures: all
+  note: "payoff diagrams + worked examples on the actual Indian index option contracts; content is in UNLABELED vector charts → figures:all (describe every page)"
+
+sebi-securities-market-booklet.pdf:
+  title: "Securities Market (Investor Education Booklet)"
+  author: "Securities and Exchange Board of India (SEBI)"
+  year: 2023
+  source: sebi-official
+  license: official-free
+  dimensions: [M, K, L]
+  figures: light
+  note: "Indian securities market structure, derivatives basics, investor protection"
+
+sebi-2024-index-derivatives-circular-mirror.pdf:
+  title: "Measures to Strengthen Equity Index Derivatives Framework (Circular SEBI/HO/MRD/TPD-1/P/CIR/2024/132)"
+  author: "Securities and Exchange Board of India (SEBI)"
+  year: 2024
+  source: sebi-official
+  license: official-free
+  dimensions: [M, L]
+  figures: none
+  note: "the 2024 F&O regime change — one weekly expiry/exchange, bigger lots, upfront premium, STT/margin; the current India F&O mechanics"
+
+nse-2024-fo-rationalisation-circular.pdf:
+  title: "F&O Weekly Expiry Rationalisation Circular (NSE implementation of SEBI 2024/132)"
+  author: "National Stock Exchange of India (NSE)"
+  year: 2024
+  source: nse-official
+  license: official-free
+  dimensions: [M, L]
+  figures: none
+  note: "NSE contract/expiry specifics implementing the SEBI framework"
+
