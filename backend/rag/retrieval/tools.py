@@ -67,6 +67,12 @@ async def _log_attribution(*, query: str, lens, tags, k: int, purpose: str,
     retrieval, and it is written AFTER the payload is built so it cannot alter what the model sees."""
     from app.models.central.book import RagRetrievalLog
     try:
+        # Per-chunk detail: what the retrieved unit ACTUALLY carries, so we can ask whether a
+        # lens/tag-routed query landed on matching material or merely on nearby vectors.
+        chunks = [{"chunk_id": str(r.id), "lens": r.lens,
+                   "tags": list(r.chunk_tags or [])[:12],
+                   "rank": i, "distance": round(float(getattr(r, "d", 0) or 0), 4)}
+                  for i, r in enumerate(picked)]
         agg: dict = {}
         for rank, r in enumerate(picked):
             did = str(getattr(r, "document_id", "") or "")
@@ -84,7 +90,8 @@ async def _log_attribution(*, query: str, lens, tags, k: int, purpose: str,
                 purpose=purpose, query=(query or "")[:500], lens=lens,
                 tags={"tags": list(tags)} if tags else None,
                 k=k, candidates=candidates, returned=len(picked),
-                books=sorted(agg.values(), key=lambda x: x["best_rank"]) or None))
+                books=sorted(agg.values(), key=lambda x: x["best_rank"]) or None,
+                chunks={"items": chunks} or None))
             await s.commit()
     except Exception as exc:  # noqa: BLE001
         logger.info("rag attribution log skipped: %s", exc)
@@ -124,6 +131,7 @@ async def retrieve_concepts(
     stmt = (
         select(BookChunk.id, BookChunk.concept, BookChunk.content, BookChunk.lens,
                BookChunk.document_id, BookDocument.title.label("book_title"),
+               BookChunk.tags.label("chunk_tags"),
                BookSection.text.label("parent_text"), dist.label("d"))
         .join(BookSection, BookChunk.section_id == BookSection.id, isouter=True)
         .join(BookDocument, BookChunk.document_id == BookDocument.id)
