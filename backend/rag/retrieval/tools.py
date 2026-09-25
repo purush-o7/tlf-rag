@@ -6,9 +6,10 @@ They do NOT frame or decide *what* to retrieve; the caller passes a query (plus 
 
 - ``retrieve_tags``     — nearest canonical concepts from ``knowledge.tag_vocab`` (vocabulary
   resolution: "what does the corpus call this?", optionally within one lens).
-- ``retrieve_concepts`` — nearest concept-units from ``knowledge.book_chunks``. If ``tags`` are
-  supplied, the query vector is enriched with their centroid (the validated enriched-query trick),
-  so the AI can first resolve tags, then pass them here for a sharper pull.
+- ``retrieve_concepts`` — nearest concept-units from ``knowledge.book_chunks``. It can blend the
+  tag centroid into the query vector, but ``enrich`` now defaults to 0.0 because that MEASURED WORSE
+  on every lens (see below); tags still matter — they are what the caller resolves a situation into,
+  and they are recorded for attribution.
 
 Both embed the query with the corpus's own model (voyage-4-large, 1024-dim) so the vectors are
 comparable, and read the shared global corpus. The embedding key is the operator-global key.
@@ -99,19 +100,32 @@ async def _log_attribution(*, query: str, lens, tags, k: int, purpose: str,
 
 async def retrieve_concepts(
     query: str, *, lens: str | None = None, tags: list[str] | None = None, k: int = 6,
-    enrich: float = 0.5, purpose: str = "unknown",
+    # enrich=0.0: tag-centroid blending measured WORSE on all 10 lenses, monotonically, on a
+    # 99-pair per-lens gold set (scripts/tune_retrieval.py, research/data/goldset/). MRR at
+    # enrich 0.0 -> 2.0: trend-framework 1.000 -> 0.778, india-context 0.833 -> 0.300,
+    # price-action 0.800 -> 0.600. Flat below 0.5 (cos(blended, original) = 0.95, so it was
+    # near-inert at the old default) and harmful above. Kept as a parameter, not deleted, so the
+    # finding stays falsifiable — raise it only against a fresh sweep.
+    enrich: float = 0.0, purpose: str = "unknown",
 ) -> list[dict]:
-    """Semantic search over the book concept-units, now on the FULL retrieval quality bar:
-    tag-centroid query enrichment (unique to this path) → a relevance FLOOR (so an off-topic query
-    returns nothing, not k nearest-but-irrelevant chunks) → a wide candidate pull → a Voyage
-    cross-encoder RERANK down to k → dedup, each carrying its small-to-big parent context. Optional
-    ``lens`` filter. Degrades gracefully: no Voyage key ⇒ keep the floored dense order."""
+    """Semantic search over the book concept-units: a relevance FLOOR (so an off-topic query returns
+    nothing, not k nearest-but-irrelevant chunks) → a wide candidate pull → a Voyage cross-encoder
+    RERANK down to k → dedup, each carrying its small-to-big parent context. Degrades gracefully: no
+    Voyage key ⇒ keep the floored dense order.
+
+    ``lens`` filters to one shelf. **Leave it None.** Measured on the per-lens gold set it hurt 8 of
+    10 lenses — trader-psychology -0.400 MRR, behavioral-bias -0.350, trend-framework -0.333 — and
+    helped only chart-pattern (+0.150, n=10). Hard-filtering discards a better chunk sitting on a
+    neighbouring shelf, and the reranker already handles topical drift. No production caller passes
+    it, which is correct; it stays for a caller that genuinely wants one shelf only."""
     q = (query or "").strip()
     if not q:
         return []
     qvec = [float(x) for x in await _embed(q)]
 
-    if tags:
+    # Skip the centroid fetch entirely at enrich<=0 — it would load the tag vectors only to
+    # multiply them by zero. `tags` still flows through to _log_attribution either way.
+    if tags and enrich > 0:
         async with db_manager.get_session() as s:
             tvecs = (await s.execute(
                 select(TagVocab.embedding).where(TagVocab.canonical.in_(list(tags))))).scalars().all()
