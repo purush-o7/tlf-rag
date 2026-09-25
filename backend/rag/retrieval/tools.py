@@ -11,37 +11,39 @@ They do NOT frame or decide *what* to retrieve; the caller passes a query (plus 
   so the AI can first resolve tags, then pass them here for a sharper pull.
 
 Both embed the query with the corpus's own model (voyage-4-large, 1024-dim) so the vectors are
-comparable, and read the shared global corpus (no ``tenant_id``); ``tenant_id`` only selects the
-embedding key (BYOK).
+comparable, and read the shared global corpus. The embedding key is the operator-global key.
 """
 
 from __future__ import annotations
 
-import uuid
+from sqlalchemy import select, text
 
-from sqlalchemy import select
+import logging
 
 from app.core.db_engine import db_manager
 from app.core.settings import settings
-from app.models.central.book import BookChunk, BookDocument
+from app.models.central.book import BookChunk, BookDocument, BookSection
 from app.models.central.knowledge_vocab import TagVocab
 from app.services.embeddings.service import embedding_service
+from app.services.rag.retrieval.rerank import rerank_scores
+
+logger = logging.getLogger(__name__)
 
 
-async def _embed(query: str, tenant_id: uuid.UUID | None) -> list[float]:
+async def _embed(query: str) -> list[float]:
     return await embedding_service.embed_query(
         query, provider=settings.book_embedding_provider,
-        model=settings.book_embedding_model, tenant_id=tenant_id)
+        model=settings.book_embedding_model)
 
 
 async def retrieve_tags(
-    query: str, *, lens: str | None = None, k: int = 8, tenant_id: uuid.UUID | None = None,
+    query: str, *, lens: str | None = None, k: int = 8,
 ) -> list[dict]:
     """Resolve the nearest canonical tags for a phrase (optionally restricted to one lens)."""
     q = (query or "").strip()
     if not q:
         return []
-    qvec = await _embed(q, tenant_id)
+    qvec = await _embed(q)
     dist = TagVocab.embedding.cosine_distance(qvec)
     stmt = select(TagVocab.canonical, TagVocab.lens, dist.label("d"))
     if lens:
@@ -52,16 +54,55 @@ async def retrieve_tags(
     return [{"tag": r.canonical, "lens": r.lens, "score": round(1 - float(r.d), 4)} for r in rows]
 
 
+# Per-chunk content backstop — concept-units are already distilled, so this rarely binds; it just
+# caps a pathologically long unit from dominating the tool result.
+_MAX_CONTENT_CHARS = 1200
+_MAX_CONTEXT_CHARS = 900   # small-to-big parent section, tightly capped so context doesn't bloat tokens
+_EF_SEARCH = 100          # widen HNSW's candidate list before the floor+rerank (default 40 caps recall)
+
+
+async def _log_attribution(*, query: str, lens, tags, k: int, purpose: str,
+                           candidates: int, picked: list) -> None:
+    """Record which books the surviving chunks came from. Best-effort: telemetry must never break a
+    retrieval, and it is written AFTER the payload is built so it cannot alter what the model sees."""
+    from app.models.central.book import RagRetrievalLog
+    try:
+        agg: dict = {}
+        for rank, r in enumerate(picked):
+            did = str(getattr(r, "document_id", "") or "")
+            if not did:
+                continue
+            b = agg.setdefault(did, {"document_id": did,
+                                     "title": getattr(r, "book_title", None),
+                                     "chunks": 0, "best_rank": rank,
+                                     "best_distance": float(getattr(r, "d", 0) or 0)})
+            b["chunks"] += 1
+            b["best_rank"] = min(b["best_rank"], rank)
+            b["best_distance"] = min(b["best_distance"], float(getattr(r, "d", 0) or 0))
+        async with db_manager.get_session() as s:
+            s.add(RagRetrievalLog(
+                purpose=purpose, query=(query or "")[:500], lens=lens,
+                tags={"tags": list(tags)} if tags else None,
+                k=k, candidates=candidates, returned=len(picked),
+                books=sorted(agg.values(), key=lambda x: x["best_rank"]) or None))
+            await s.commit()
+    except Exception as exc:  # noqa: BLE001
+        logger.info("rag attribution log skipped: %s", exc)
+
+
 async def retrieve_concepts(
-    query: str, *, lens: str | None = None, tags: list[str] | None = None, k: int = 10,
-    enrich: float = 0.5, tenant_id: uuid.UUID | None = None,
+    query: str, *, lens: str | None = None, tags: list[str] | None = None, k: int = 6,
+    enrich: float = 0.5, purpose: str = "unknown",
 ) -> list[dict]:
-    """Semantic search over the book concept-units. If ``tags`` are given, the query vector is
-    enriched with their centroid before searching. Optional ``lens`` filter."""
+    """Semantic search over the book concept-units, now on the FULL retrieval quality bar:
+    tag-centroid query enrichment (unique to this path) → a relevance FLOOR (so an off-topic query
+    returns nothing, not k nearest-but-irrelevant chunks) → a wide candidate pull → a Voyage
+    cross-encoder RERANK down to k → dedup, each carrying its small-to-big parent context. Optional
+    ``lens`` filter. Degrades gracefully: no Voyage key ⇒ keep the floored dense order."""
     q = (query or "").strip()
     if not q:
         return []
-    qvec = [float(x) for x in await _embed(q, tenant_id)]
+    qvec = [float(x) for x in await _embed(q)]
 
     if tags:
         async with db_manager.get_session() as s:
@@ -75,22 +116,58 @@ async def retrieve_concepts(
     norm = sum(x * x for x in qvec) ** 0.5
     qv = [x / norm for x in qvec] if norm else qvec
 
+    floor = float(settings.book_min_score)
+    candidate_k = max(k * 4, int(settings.book_rerank_candidate_k))
     dist = BookChunk.embedding.cosine_distance(qv)
+    # Pull a WIDE, floored candidate set with the parent section (small-to-big); BookDocument gates
+    # ready/non-deleted status only. The floor drops anything below the similarity bar up front.
     stmt = (
-        select(BookChunk.concept, BookChunk.content, BookChunk.tags, BookChunk.lens,
-               BookDocument.title.label("book_title"), BookDocument.author,
-               BookDocument.published_year, dist.label("d"))
+        select(BookChunk.id, BookChunk.concept, BookChunk.content, BookChunk.lens,
+               BookChunk.document_id, BookDocument.title.label("book_title"),
+               BookSection.text.label("parent_text"), dist.label("d"))
+        .join(BookSection, BookChunk.section_id == BookSection.id, isouter=True)
         .join(BookDocument, BookChunk.document_id == BookDocument.id)
         .where(BookDocument.status == "ready", BookDocument.deleted_at.is_(None))
     )
     if lens:
         stmt = stmt.where(BookChunk.lens == lens)
-    stmt = stmt.order_by(dist).limit(k)
+    if floor > 0:  # similarity ≥ floor ⟺ cosine_distance ≤ 1 - floor
+        stmt = stmt.where(dist <= 1 - floor)
+    stmt = stmt.order_by(dist).limit(candidate_k)
     async with db_manager.get_session() as s:
+        try:
+            await s.execute(text(f"SET LOCAL hnsw.ef_search = {_EF_SEARCH}"))
+        except Exception:  # noqa: BLE001 — recall tuning only; never fail the query on it
+            pass
         rows = (await s.execute(stmt)).all()
-    return [
-        {"concept": r.concept, "content": r.content, "tags": r.tags or [], "lens": r.lens,
-         "book_title": r.book_title, "author": r.author, "era": r.published_year,
-         "score": round(1 - float(r.d), 4)}
-        for r in rows
-    ]
+    if not rows:
+        return []
+
+    # Stage 2 — cross-encoder rerank the floored candidates down to k by true (query, unit) relevance
+    # (the dense stage is only approximate). Reranks against the ORIGINAL query text; on no key / API
+    # error rerank_scores returns [] and we keep the floored dense order.
+    order = await rerank_scores(q, [(r.content or "") for r in rows], top_k=k)
+    picked = [rows[i] for i, _ in order if 0 <= i < len(rows)] if order else list(rows[:k])
+
+    # Deliberately lean: NO book_title/author/era/score (the concepts are the engine's own reasoning
+    # material, not quotable sources — synthesise, never cite). Dedup by unit, cap the unit content,
+    # and attach the parent section as `context` only when it genuinely extends the unit.
+    seen: set[str] = set()
+    out: list[dict] = []
+    contrib: list = []          # the rows that actually reach the answer — what we attribute
+    for r in picked:
+        uid = str(r.id)
+        if uid in seen:
+            continue
+        seen.add(uid)
+        item = {"concept": r.concept, "content": (r.content or "")[:_MAX_CONTENT_CHARS], "lens": r.lens}
+        parent = r.parent_text or ""
+        if parent and parent != (r.content or ""):
+            item["context"] = parent[:_MAX_CONTEXT_CHARS]
+        out.append(item)
+        contrib.append(r)
+        if len(out) >= k:
+            break
+    await _log_attribution(query=q, lens=lens, tags=tags, k=k, purpose=purpose,
+                           candidates=len(rows), picked=contrib)
+    return out
