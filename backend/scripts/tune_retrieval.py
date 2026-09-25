@@ -85,8 +85,14 @@ async def build_goldsets(lenses: list[str]) -> dict[str, list]:
     return out
 
 
-async def run_variant(gold, *, enrich: float, use_lens: bool, k: int = 5):
-    """Replay the production path (embed -> optional tag centroid -> floor -> rerank) per setting."""
+async def run_variant(gold, *, enrich: float, use_lens=False, k: int = 5, timing: dict | None = None):
+    """Replay the production path (embed -> optional tag centroid -> floor -> rerank) per setting.
+
+    ``use_lens`` is False | "inferred" | "oracle" (True == "inferred", kept for older callers).
+    The oracle arm answers the question a plain A/B cannot: is a lens filter harmful *in principle*,
+    or only because the lens has to be GUESSED? Oracle filters on the pair's known-true lens — an
+    upper bound no runtime inference can beat.
+    """
     from app.core.settings import settings
     from app.models.central.book import BookChunk, BookDocument, BookSection
     from app.models.central.knowledge_vocab import TagVocab
@@ -100,12 +106,15 @@ async def run_variant(gold, *, enrich: float, use_lens: bool, k: int = 5):
         if q not in _EMB:                       # identical across every variant — compute once
             _EMB[q] = [float(x) for x in await _embed(q)]
         qvec = list(_EMB[q])
+        mode = "inferred" if use_lens is True else (use_lens or "off")
         lens = None
-        if enrich > 0 or use_lens:
+        if mode == "oracle":
+            lens = getattr(g, "lens", None)
+        if enrich > 0 or mode == "inferred":
             if q not in _TAGS:
                 _TAGS[q] = await retrieve_tags(q, k=8)
             tags = _TAGS[q]
-            if use_lens and tags:                       # dominant lens, only when the vote is clear
+            if mode == "inferred" and tags:              # dominant lens, only when the vote is clear
                 c = Counter(t["lens"] for t in tags if t.get("lens"))
                 if c:
                     top, n = c.most_common(1)[0]
@@ -135,12 +144,17 @@ async def run_variant(gold, *, enrich: float, use_lens: bool, k: int = 5):
         if floor > 0:
             stmt = stmt.where(dist <= 1 - floor)
         stmt = stmt.order_by(dist).limit(max(k * 4, int(settings.book_rerank_candidate_k)))
+        import time as _t
+        _t0 = _t.perf_counter()
         async with db_manager.get_session() as s:
             try:
                 await s.execute(text(f"SET LOCAL hnsw.ef_search = {_EF_SEARCH}"))
             except Exception:
                 pass
             rows = (await s.execute(stmt)).all()
+        if timing is not None:
+            timing.setdefault("dense_ms", []).append((_t.perf_counter() - _t0) * 1000)
+            timing.setdefault("candidates", []).append(len(rows))
         if not rows:
             continue
         order = await rerank_scores(q, [(r.content or "") for r in rows], top_k=k)

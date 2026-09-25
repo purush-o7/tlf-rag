@@ -99,7 +99,7 @@ async def _log_attribution(*, query: str, lens, tags, k: int, purpose: str,
 
 
 async def retrieve_concepts(
-    query: str, *, lens: str | None = None, tags: list[str] | None = None, k: int = 6,
+    query: str, *, lens: "str | list[str] | None" = None, tags: list[str] | None = None, k: int = 6,
     # enrich=0.0: tag-centroid blending measured WORSE on all 10 lenses, monotonically, on a
     # 99-pair per-lens gold set (scripts/tune_retrieval.py, research/data/goldset/). MRR at
     # enrich 0.0 -> 2.0: trend-framework 1.000 -> 0.778, india-context 0.833 -> 0.300,
@@ -108,16 +108,26 @@ async def retrieve_concepts(
     # finding stays falsifiable — raise it only against a fresh sweep.
     enrich: float = 0.0, purpose: str = "unknown",
 ) -> list[dict]:
-    """Semantic search over the book concept-units: a relevance FLOOR (so an off-topic query returns
-    nothing, not k nearest-but-irrelevant chunks) → a wide candidate pull → a Voyage cross-encoder
-    RERANK down to k → dedup, each carrying its small-to-big parent context. Degrades gracefully: no
-    Voyage key ⇒ keep the floored dense order.
+    """Semantic search over the book concept-units: an optional lens restriction → a relevance FLOOR
+    (so an off-topic query returns nothing, not k nearest-but-irrelevant chunks) → a wide candidate
+    pull → a Voyage cross-encoder RERANK down to k → dedup, each carrying its small-to-big parent
+    context. Degrades gracefully: no Voyage key ⇒ keep the floored dense order.
 
-    ``lens`` filters to one shelf. **Leave it None.** Measured on the per-lens gold set it hurt 8 of
-    10 lenses — trader-psychology -0.400 MRR, behavioral-bias -0.350, trend-framework -0.333 — and
-    helped only chart-pattern (+0.150, n=10). Hard-filtering discards a better chunk sitting on a
-    neighbouring shelf, and the reranker already handles topical drift. No production caller passes
-    it, which is correct; it stays for a caller that genuinely wants one shelf only."""
+    ``lens`` takes one shelf name or a list of them. **Pass it when the caller KNOWS which shelves it
+    wants; never pass a guess.** Measured on the 99-pair per-lens gold set:
+
+        lens filter      recall@5    MRR   top-1   dense stage
+        off                 0.929  0.862   0.808       70.0 ms
+        inferred (tags)     0.697  0.662   0.626       45.8 ms
+        oracle (true)       0.949  0.918   0.889       15.3 ms
+
+    Filtering on the right lens is both MORE accurate (+0.056 MRR) and 4.6x faster. Filtering on an
+    inferred lens is far worse (-0.200) — and all of that gap is the cost of guessing (+0.256 oracle
+    vs inferred), because deriving the lens from a tag vote is only 29% correct, 24% outright wrong and
+    46% abstaining, and a wrong guess HARD-EXCLUDES the right chunk with no way to recover it.
+
+    So: analyze()'s legs pass their declared intent (the risk leg asks for risk material — that is
+    knowledge, not inference). Nothing infers a lens at runtime."""
     q = (query or "").strip()
     if not q:
         return []
@@ -152,7 +162,10 @@ async def retrieve_concepts(
         .where(BookDocument.status == "ready", BookDocument.deleted_at.is_(None))
     )
     if lens:
-        stmt = stmt.where(BookChunk.lens == lens)
+        # one shelf or several — a set keeps the speed/accuracy win without over-narrowing when a
+        # caller legitimately spans neighbours (risk theory and behavioural bias, say).
+        shelves = [lens] if isinstance(lens, str) else list(lens)
+        stmt = stmt.where(BookChunk.lens.in_(shelves))
     if floor > 0:  # similarity ≥ floor ⟺ cosine_distance ≤ 1 - floor
         stmt = stmt.where(dist <= 1 - floor)
     stmt = stmt.order_by(dist).limit(candidate_k)
