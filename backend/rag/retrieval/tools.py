@@ -88,14 +88,24 @@ async def _log_attribution(*, query: str, lens, tags, k: int, purpose: str,
             b["best_distance"] = min(b["best_distance"], float(getattr(r, "d", 0) or 0))
         async with db_manager.get_session() as s:
             s.add(RagRetrievalLog(
-                purpose=purpose, query=(query or "")[:500], lens=lens,
+                # `lens` may now be a LIST of shelves; the column is String(40). Joining keeps the
+                # attribution readable and joinable. Passing the raw list made asyncpg reject every
+                # attribution write ("expected str, got list") from d69ee17 until this was caught in
+                # the logs — silently, because this whole function is best-effort.
+                purpose=purpose, query=(query or "")[:500],
+                # Capped at the column width: a 7-shelf join is ~85 chars and would fail the same
+                # way, just later. The COMPLETE per-chunk lenses live in chunks.items[].lens (JSONB),
+                # so this column only carries a coarse label for grouping.
+                lens=((",".join(lens)[:40] if isinstance(lens, (list, tuple)) else lens) or None),
                 tags={"tags": list(tags)} if tags else None,
                 k=k, candidates=candidates, returned=len(picked),
                 books=sorted(agg.values(), key=lambda x: x["best_rank"]) or None,
                 chunks={"items": chunks} or None))
             await s.commit()
     except Exception as exc:  # noqa: BLE001
-        logger.info("rag attribution log skipped: %s", exc)
+        # WARNING, not INFO: this is the corpus-contribution telemetry, and a silent INFO let a
+        # type regression run for two days unnoticed.
+        logger.warning("rag attribution log skipped: %s", exc)
 
 
 async def retrieve_concepts(
