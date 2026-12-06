@@ -52,11 +52,15 @@ python -m scripts.run_eval --multifacet   # writes docs/EVAL.md and data/eval/re
 
 TLF claims one thing: asked one plain question, it gathers what a full analysis needs from several angles, where a basic RAG retrieves once on the question's wording. The eval tests that claim first.
 
-1. **Multi-facet questions (the main test).** There are 60 questions, each one message a trader might send, such as "Infosys is down 11% on the tariff news and every strategist on TV says something different. How should I think about this?". Each is built from three passages in different lenses, so a full answer needs all three angles. Every method gets the same single question.
-   - Retrieval is graded against a pooled answer key: Claude grades the top 10 of every method 0/1/2 per angle.
-   - The scores are α-nDCG@10 (it marks down repeating one angle), how many angles the top 10 covers, and whether all three are there.
-   - Each method's top 8 then feed the `/ask` prompt. The answers are judged for angle coverage, groundedness and depth, plus a blind A/B preference run in both orders.
-   - TLF is framed 3 times per question, and its scores are the mean of the 3 runs.
+1. **Multi-facet questions (the main test).** There are 60 questions, each one message a trader might send, such as "Infosys is down 11% on the tariff news and every strategist on TV says something different. How should I think about this?". Each is built from three passages in different lenses, so a full analysis needs all three angles. Every method gets the same single question.
+   - **The answer key.** The top 10 of every method are pooled. Claude reads each pooled passage in full and grades it 0/1/2 for overall usefulness to the question (aspects outside the three angles count) and 0/1/2 for each angle. A sample of 200 passages is graded twice to check that the grades are consistent.
+   - **The scores.**
+     - **nDCG@10**: are these the most relevant passages, best first?
+     - **α-nDCG@10**: relevance plus spread across the three angles.
+     - **Angles covered** and **all 3**: how many of the three angles the top 10 covers.
+     - **P@10**: the share of the top 10 that is useful.
+   - **Framing variance.** TLF is framed 3 times per question, and its scores are the mean of the 3 runs.
+   - **Viewer.** [docs/eval_viewer.html](docs/eval_viewer.html) shows every question with each method's top 10 and every grade. Open it locally, for example with `python -m http.server -d docs`.
 2. **Scenarios:** 38 situational questions. A judge grades whether the top 12 covered the expected concepts.
 3. **Gold set (lookup):** one question per sampled unit, answered by that one unit. It measures finding a passage from a paraphrase, which a single dense query does best, and is not what TLF is for.
 
@@ -68,51 +72,40 @@ TLF runs in two framing styles:
 - **`tlf`** (blind) frames the question from the lens names and hints only.
 - **`tlf-tags`** reads the knowledge map first: every tag in each lens, with its passage count. It then writes its search questions per lens in the corpus's own vocabulary (see [PIPELINE.md](docs/PIPELINE.md#4-query-tlf-retrieval)).
 
-**Retrieval on multi-facet questions.** The table shows mean scores with 95% CIs. "Angles covered" is the share of a question's three angles that have a fully relevant passage in the top 10. "All 3 angles" is the share of questions where all three do.
+**Retrieval on multi-facet questions** (means over 60 questions, with 95% CIs):
 
-| method | α-nDCG@10 | angles covered | all 3 angles |
+| method | nDCG@10 | α-nDCG@10 | angles covered | all 3 angles | P@10 ≥ 1 |
+|---|---|---|---|---|---|
+| bm25 | 0.223 | 0.327 | 0.178 | 0.017 | 0.47 |
+| dense | 0.590 [0.552–0.627] | 0.650 | 0.578 | 0.183 | 0.89 |
+| hybrid | 0.451 [0.419–0.486] | 0.547 | 0.483 | 0.100 | 0.76 |
+| dense + rerank | 0.675 [0.635–0.713] | 0.684 | 0.667 | 0.367 | 0.92 |
+| hybrid + rerank | 0.624 [0.589–0.660] | 0.669 | 0.594 | 0.217 | 0.86 |
+| tlf (blind) | 0.584 [0.547–0.621] | 0.599 | 0.593 | 0.178 | 0.86 |
+| tlf (blind) + rerank | 0.686 [0.642–0.726] | 0.662 | **0.706** | **0.372** | 0.91 |
+| **tlf-tags** | 0.699 [0.668–0.730] | 0.682 | 0.657 | 0.322 | **0.96** |
+| **tlf-tags + rerank** | **0.724** [0.685–0.761] | **0.697** | 0.700 | 0.356 | 0.95 |
+
+The paired differences below are per-question differences on the same 60 questions, with bootstrap 95% CIs. An interval that excludes 0 is a real difference at this sample size.
+
+| comparison | nDCG@10 | α-nDCG@10 | angles covered |
 |---|---|---|---|
-| dense | 0.568 [0.530–0.609] | 0.461 | 0.083 |
-| hybrid | 0.513 [0.474–0.550] | 0.417 | 0.067 |
-| dense + rerank | 0.664 [0.626–0.702] | 0.617 | 0.267 |
-| hybrid + rerank | 0.647 [0.605–0.686] | 0.517 | 0.117 |
-| tlf (blind) | 0.570 [0.535–0.606] | 0.569 | 0.133 |
-| tlf (blind) + rerank | 0.655 [0.615–0.692] | **0.661** | **0.322** |
-| **tlf-tags** | 0.659 [0.628–0.690] | 0.631 | 0.244 |
-| **tlf-tags + rerank** | **0.683** [0.649–0.718] | 0.644 | 0.289 |
-
-**Answers to the same questions.** Answer coverage is the share of the angles each answer covers. A preference score of 0.5 is a tie; above 0.5 means the judge preferred the first method.
-
-| method | answer coverage [95% CI] | grounded /5 | depth /5 |
-|---|---|---|---|
-| dense | 0.567 [0.522–0.611] | 4.25 | 3.03 |
-| hybrid + rerank | 0.575 [0.533–0.617] | 4.23 | 3.07 |
-| tlf (blind) | 0.539 [0.497–0.583] | 4.32 | 2.92 |
-| tlf (blind) + rerank | **0.594** [0.550–0.636] | 4.30 | 3.00 |
-| tlf-tags + rerank | 0.558 [0.522–0.600] | 4.25 | 3.00 |
-
-| blind preference | score [95% CI] | won both orders / lost both / split |
-|---|---|---|
-| tlf-tags + rerank vs hybrid + rerank | 0.525 [0.417–0.642] | 26 / 23 / 11 |
-| tlf-tags + rerank vs tlf (blind) + rerank | 0.550 [0.442–0.658] | 26 / 20 / 14 |
-| tlf (blind) + rerank vs hybrid + rerank | 0.517 [0.408–0.617] | 22 / 20 / 18 |
-| tlf (blind) vs hybrid + rerank | 0.367 [0.267–0.475] | 15 / 31 / 14 |
+| tlf-tags + rerank vs dense + rerank | **+0.049** [+0.015, +0.085] | +0.013 [−0.012, +0.041] | +0.033 [−0.024, +0.087] |
+| tlf-tags + rerank vs hybrid + rerank | **+0.100** [+0.067, +0.134] | +0.028 [−0.002, +0.057] | **+0.106** [+0.041, +0.170] |
+| tlf-tags vs tlf (blind) | **+0.116** [+0.085, +0.145] | **+0.083** [+0.046, +0.122] | **+0.065** [+0.009, +0.119] |
+| tlf-tags vs tlf-tags without the tag list | +0.011 [−0.004, +0.027] | +0.008 [−0.011, +0.026] | +0.007 [−0.022, +0.037] |
 
 What the numbers say, as measured:
 
-- **Showing Claude the tags works.**
-  - Writing the search questions from the knowledge map lifts TLF's α-nDCG from 0.570 to 0.659 (+0.089, CI +0.052 to +0.127), and it covers more angles (+0.063).
-  - Without any rerank, tlf-tags already matches the reranked baselines.
-  - tlf-tags + rerank has the best α-nDCG of every method. It beats hybrid + rerank (+0.036, CI +0.005 to +0.066) and covers more angles than it (+0.128). Its lead over dense + rerank (+0.019) is not yet clear of the noise.
-  - The precision of its top 10 rises to 0.90, against 0.80 for blind TLF.
-- **The gain comes from the wording, not the tag list.** Turning off the list that ranks passages by their chosen tags changes α-nDCG by only 0.010, which is within the noise. Claude named only real tags (0% dropped), and it marks about 2.6 angles per question as not in the books.
-- **Blind TLF + rerank still finds all three angles most often** (32% of questions, against 29% for tlf-tags + rerank). Its retrieval is wider, while tlf-tags' is more precise.
-- **The answers are still statistically tied.**
-  - tlf-tags + rerank's answers are preferred about as often as hybrid + rerank's (0.525) and blind TLF + rerank's (0.550). Neither result is clear of the noise.
-  - Its answer coverage (0.558) is no higher, slightly below blind TLF + rerank (−0.036, CI −0.072 to +0.003).
-  - Better retrieval is not yet turning into better answers. The answer step, which puts the top 8 into one flat prompt, is the next thing to test.
-- **The vector tag enrichment in blind TLF hurts,** as on the gold set (+0.030 α-nDCG with it off). Trimming lenses does not help.
-- **Lookup and scenarios were not re-run for tlf-tags.** Dense + rerank and hybrid + rerank lead single-passage lookup (MRR 0.971, against blind TLF's 0.395), and the scenarios are statistically tied.
+- **tlf-tags + rerank retrieves the most relevant passages of any method.** On nDCG@10 it beats the strongest baseline, dense + rerank, by +0.049, and hybrid + rerank by +0.100. Both intervals exclude 0.
+- **Without any rerank, tlf-tags already beats both reranked baselines on nDCG.** It is at 0.699, against 0.675 and 0.624. 96% of its top 10 is useful, the highest share of any method.
+- **The knowledge map is what makes the difference.** Writing the search questions from the tags lifts TLF by +0.116 nDCG and +0.083 α-nDCG over blind framing. The tag list adds nothing measurable (+0.011); the gain comes from the wording.
+- **Angle coverage is close between the top methods.**
+  - Blind TLF + rerank covers the most angles (0.706), tlf-tags + rerank 0.700, dense + rerank 0.667.
+  - Against dense + rerank, the gaps in angle coverage and α-nDCG are within the noise. Against hybrid + rerank, tlf-tags + rerank covers clearly more (+0.106).
+- **The grades are consistent.** On a second grading of 200 passages, the overall grade matched exactly 77% of the time and was always within one, a weighted kappa of 0.73. The angle grades matched 87% of the time, a kappa of 0.81.
+- **The answer-level results come from the earlier run and are unchanged.** Answers from tlf-tags + rerank and from hybrid + rerank were preferred about equally often (0.525). Answers were not re-run under the new grading.
+- **Lookup and scenarios are unchanged and were not run for tlf-tags.** Dense + rerank and hybrid + rerank lead single-passage lookup (MRR 0.971, against blind TLF's 0.395). The scenarios are statistically tied.
 
 These numbers were produced with the Claude calls (question writing, framing, answers, judges) run through the Claude Code CLI on the same model. `docs/EVAL.md` records this.
 
