@@ -10,6 +10,22 @@ TLF-RAG builds a deduplicated tag vocabulary over the corpus and groups the tags
 
 The corpus is **11 openly licensed books and documents about markets and speculation**: 7 public-domain classics (Le Bon, Mackay, Selden, Lefèvre, Wyckoff, Hamilton, Nelson) and 4 free investor-education and circular documents from India's market regulator and exchange (SEBI, NSE). The pipeline has dissected them into **1,576 concept units** and **892 canonical tags** across 15 lenses. See [data/SOURCES.md](data/SOURCES.md).
 
+## What it looks like
+
+**Search.** Asked one plain question, tag-aware TLF picks the lenses that matter and weighs them 1–5. For each lens it writes search questions in the corpus's own vocabulary, chosen from the tags it was shown (each with its passage count). It also lists what the books do not cover.
+
+![TLF search: lenses, weights, per-lens questions and the tags each one used](docs/screenshots/search-framing.png)
+
+**Cited answer.** `/ask` answers from the retrieved passages and cites each one as `[n]`. The full page with all ten sources is in [search-full.png](docs/screenshots/search-full.png).
+
+![A cited answer built from the fused sources](docs/screenshots/answer.png)
+
+**Eval viewer.** [docs/eval_viewer.html](docs/eval_viewer.html) shows each of the 60 eval questions with its three angles, how tlf-tags framed it, and the graded top 10 of any four methods side by side.
+
+![Eval viewer: a question, its three angles and the tlf-tags framing](docs/screenshots/eval-viewer.png)
+
+![Eval viewer: the graded top 10 of four methods side by side](docs/screenshots/eval-viewer-rankings.png)
+
 ## Stack
 
 - **FastAPI** in pure Python, with everything **in memory**: no database, no Redis. The index is a NumPy matrix plus a pure-Python BM25.
@@ -44,35 +60,61 @@ All responses use the `{success, message, data}` envelope. Errors come back as `
 
 Interactive docs are served at `/docs`.
 
-## Measuring it
+## Results
 
-```bash
-python -m scripts.run_eval --multifacet   # writes docs/EVAL.md and data/eval/results.json
-```
+Measured on 2026-12-06 with `claude-opus-5-5` and `voyage-4-large`, over 1,576 units. TLF runs in two framing styles:
 
-TLF claims one thing: asked one plain question, it gathers what a full analysis needs from several angles, where a basic RAG retrieves once on the question's wording. The eval tests that claim first.
-
-1. **Multi-facet questions (the main test).** There are 60 questions, each one message a trader might send, such as "Infosys is down 11% on the tariff news and every strategist on TV says something different. How should I think about this?". Each is built from three passages in different lenses, so a full analysis needs all three angles. Every method gets the same single question.
-   - **The answer key.** The top 10 of every method are pooled. Claude reads each pooled passage in full and grades it 0/1/2 for overall usefulness to the question (aspects outside the three angles count) and 0/1/2 for each angle. A sample of 200 passages is graded twice to check that the grades are consistent.
-   - **The scores.**
-     - **nDCG@10**: are these the most relevant passages, best first?
-     - **α-nDCG@10**: relevance plus spread across the three angles.
-     - **Angles covered** and **all 3**: how many of the three angles the top 10 covers.
-     - **P@10**: the share of the top 10 that is useful.
-   - **Framing variance.** TLF is framed 3 times per question, and its scores are the mean of the 3 runs.
-   - **Viewer.** [docs/eval_viewer.html](docs/eval_viewer.html) shows every question with each method's top 10 and every grade. Open it locally, for example with `python -m http.server -d docs`.
-2. **Scenarios:** 38 situational questions. A judge grades whether the top 12 covered the expected concepts.
-3. **Gold set (lookup):** one question per sampled unit, answered by that one unit. It measures finding a passage from a paraphrase, which a single dense query does best, and is not what TLF is for.
-
-Every Claude call is cached in `data/eval/` and committed, so a re-run reproduces these numbers without paying again. Full results are in [docs/EVAL.md](docs/EVAL.md).
-
-### Results (2026-12-06, `claude-opus-5-5`, 1,576 units)
-
-TLF runs in two framing styles:
 - **`tlf`** (blind) frames the question from the lens names and hints only.
 - **`tlf-tags`** reads the knowledge map first: every tag in each lens, with its passage count. It then writes its search questions per lens in the corpus's own vocabulary (see [PIPELINE.md](docs/PIPELINE.md#4-query-tlf-retrieval)).
 
-**Retrieval on multi-facet questions** (means over 60 questions, with 95% CIs):
+### At a glance
+
+| test | metric | best TLF | best baseline | verdict |
+|---|---|---|---|---|
+| Multi-facet retrieval | nDCG@10 | **0.724** tlf-tags + rerank | 0.675 dense + rerank | **TLF ahead**, +0.049 [+0.015, +0.085] |
+| Multi-facet retrieval | α-nDCG@10 | **0.697** tlf-tags + rerank | 0.684 dense + rerank | tied, +0.013 [−0.012, +0.041] |
+| Multi-facet retrieval | angles covered | **0.706** tlf + rerank | 0.667 dense + rerank | tied (tlf-tags + rerank: +0.033 [−0.024, +0.087]) |
+| Multi-facet retrieval | P@10 ≥ 1 | **0.96** tlf-tags | 0.92 dense + rerank | TLF higher (no paired test) |
+| Multi-facet answers (earlier run) | blind preference | 0.525 tlf-tags + rerank | hybrid + rerank | tied |
+| Scenarios | judge relevance, 0–5 | 2.32 tlf | **2.47** hybrid + rerank | tied |
+| Single-passage lookup | MRR@10 | 0.719 tlf + rerank | **0.971** dense + rerank | baseline ahead (not TLF's task) |
+
+A verdict is "ahead" only when the 95% interval of the paired difference excludes 0.
+
+### The three tests
+
+| test | size | what it checks |
+|---|---|---|
+| **Multi-facet questions** (the main test) | 60 questions | One plain message a trader might send, built from three passages in three different lenses, so a full analysis needs all three angles. Every method gets the same single question. |
+| **Scenarios** | 38 situations | A judge scores how relevant the top 12 are, 0–5. Written for an earlier, larger corpus, so low scores often mean the topic is not in these books. |
+| **Lookup (gold set)** | 171 questions | Each is a paraphrase of one passage, and that passage is the only right answer. This is what a single dense query does best; it is not what TLF is for. |
+
+### How the multi-facet answer key is built
+
+1. Every method's top 10 for a question is pooled.
+2. Claude reads each pooled passage in full and grades it twice over: **overall** usefulness to the question, 0/1/2 (aspects outside the three angles count), and **per angle**, 0/1/2 for each of the three.
+3. A sample of 200 passages is graded a second time to check consistency. The overall grade matched exactly 77% of the time and was always within one (weighted kappa 0.73). The angle grades matched 87% of the time (kappa 0.81).
+
+### The metrics
+
+All are computed on each method's top 10 and averaged over the 60 questions.
+
+| metric | question it answers | how it is computed |
+|---|---|---|
+| **nDCG@10** | Are these the most useful passages, best first? | Overall grade as gain 2^g − 1 (a 2 is worth three 1s), discounted by log2(rank + 1), divided by the best possible top 10 from the graded pool. |
+| **α-nDCG@10** | Useful *and* spread across the three angles? | Like nDCG, but on the angle grades. Each time an angle is already covered higher up, its next gain is halved (α = 0.5), so ten passages on one angle score less than a mix. |
+| **angles covered** | How many of the three angles does the top 10 reach? | Share of the 3 angles with at least one passage graded 2 on that angle. |
+| **all 3 angles** | Does it reach every angle? | Share of questions where all three angles are covered. |
+| **P@10 ≥ 1** | How much of the top 10 is useful at all? | Share of the top 10 with an overall grade of at least 1. |
+
+Two rules keep the comparisons honest:
+
+- **Framing variance.** TLF frames each question 3 times, and its scores are the mean of the 3 runs.
+- **Confidence intervals.** Intervals are 95% bootstrap intervals over questions. Comparisons use paired bootstrap on per-question differences.
+
+### Multi-facet retrieval
+
+Means over 60 questions, with 95% CIs on nDCG@10:
 
 | method | nDCG@10 | α-nDCG@10 | angles covered | all 3 angles | P@10 ≥ 1 |
 |---|---|---|---|---|---|
@@ -86,7 +128,7 @@ TLF runs in two framing styles:
 | **tlf-tags** | 0.699 [0.668–0.730] | 0.682 | 0.657 | 0.322 | **0.96** |
 | **tlf-tags + rerank** | **0.724** [0.685–0.761] | **0.697** | 0.700 | 0.356 | 0.95 |
 
-The paired differences below are per-question differences on the same 60 questions, with bootstrap 95% CIs. An interval that excludes 0 is a real difference at this sample size.
+**Paired differences** (same 60 questions, bootstrap 95% CIs). An interval that excludes 0 is a real difference at this sample size.
 
 | comparison | nDCG@10 | α-nDCG@10 | angles covered |
 |---|---|---|---|
@@ -95,19 +137,48 @@ The paired differences below are per-question differences on the same 60 questio
 | tlf-tags vs tlf (blind) | **+0.116** [+0.085, +0.145] | **+0.083** [+0.046, +0.122] | **+0.065** [+0.009, +0.119] |
 | tlf-tags vs tlf-tags without the tag list | +0.011 [−0.004, +0.027] | +0.008 [−0.011, +0.026] | +0.007 [−0.022, +0.037] |
 
-What the numbers say, as measured:
+**What this shows:**
 
-- **tlf-tags + rerank retrieves the most relevant passages of any method.** On nDCG@10 it beats the strongest baseline, dense + rerank, by +0.049, and hybrid + rerank by +0.100. Both intervals exclude 0.
-- **Without any rerank, tlf-tags already beats both reranked baselines on nDCG.** It is at 0.699, against 0.675 and 0.624. 96% of its top 10 is useful, the highest share of any method.
-- **The knowledge map is what makes the difference.** Writing the search questions from the tags lifts TLF by +0.116 nDCG and +0.083 α-nDCG over blind framing. The tag list adds nothing measurable (+0.011); the gain comes from the wording.
-- **Angle coverage is close between the top methods.**
-  - Blind TLF + rerank covers the most angles (0.706), tlf-tags + rerank 0.700, dense + rerank 0.667.
-  - Against dense + rerank, the gaps in angle coverage and α-nDCG are within the noise. Against hybrid + rerank, tlf-tags + rerank covers clearly more (+0.106).
-- **The grades are consistent.** On a second grading of 200 passages, the overall grade matched exactly 77% of the time and was always within one, a weighted kappa of 0.73. The angle grades matched 87% of the time, a kappa of 0.81.
-- **The answer-level results come from the earlier run and are unchanged.** Answers from tlf-tags + rerank and from hybrid + rerank were preferred about equally often (0.525). Answers were not re-run under the new grading.
-- **Lookup and scenarios are unchanged and were not run for tlf-tags.** Dense + rerank and hybrid + rerank lead single-passage lookup (MRR 0.971, against blind TLF's 0.395). The scenarios are statistically tied.
+- **tlf-tags + rerank finds the most useful passages.** It beats dense + rerank by +0.049 nDCG@10 and hybrid + rerank by +0.100.
+- **Even without rerank, tlf-tags beats both reranked baselines on nDCG** (0.699, against 0.675 and 0.624). 96% of its top 10 is useful, the highest share of any method.
+- **The knowledge map is what makes the difference.** Writing the search questions from the tags lifts TLF by +0.116 nDCG over blind framing. Ranking by the chosen tags adds nothing measurable (+0.011); the gain comes from the wording.
+- **Angle coverage is close at the top.** Against dense + rerank, the gaps in angles covered and α-nDCG are within the noise. Against hybrid + rerank, tlf-tags + rerank covers clearly more (+0.106).
 
-These numbers were produced with the Claude calls (question writing, framing, answers, judges) run through the Claude Code CLI on the same model. `docs/EVAL.md` records this.
+### Answers (earlier run)
+
+Each method's top 8 went into the `/ask` prompt. A judge scored each answer's coverage of the three angles, and a blind judge picked the better of two answers in both orders. These were not re-run under the new grading.
+
+| comparison | preference for the first | 95% CI |
+|---|---|---|
+| tlf-tags + rerank vs hybrid + rerank | 0.525 | 0.417–0.642 |
+| tlf-tags + rerank vs tlf + rerank | 0.550 | 0.442–0.658 |
+| tlf + rerank vs hybrid + rerank | 0.517 | 0.408–0.617 |
+
+All three are statistically tied: better retrieval has not yet shown up as a clearly better answer.
+
+### Scenarios and lookup
+
+These were not run for tlf-tags.
+
+| method | scenarios: relevance 0–5 | lookup: MRR@10 | lookup: R@10 |
+|---|---|---|---|
+| dense | 2.13 | 0.905 | 0.994 |
+| hybrid | 2.08 | 0.773 | 0.959 |
+| tlf | 2.32 | 0.395 | 0.637 |
+| dense + rerank | — | **0.971** | **1.000** |
+| hybrid + rerank | **2.47** | **0.971** | **1.000** |
+| tlf + rerank | 2.29 | 0.719 | 0.737 |
+
+The scenarios are statistically tied. On lookup, a single dense query wins, as expected: TLF spreads its top 10 across angles, so the one paraphrased passage gets less room.
+
+### Reproducing
+
+```bash
+python -m scripts.run_eval --multifacet   # writes docs/EVAL.md and data/eval/results.json
+python -m scripts.build_viewer            # rebuilds docs/eval_viewer.html from the cache
+```
+
+Every Claude call is cached in `data/eval/` and committed, so a re-run reproduces these numbers without paying again. The full tables, per-axis and per-book breakdowns, and cost are in [docs/EVAL.md](docs/EVAL.md). These numbers were produced with the Claude calls (question writing, framing, answers, judges) run through the Claude Code CLI on the same model; `docs/EVAL.md` records this.
 
 ## Layout
 
@@ -120,12 +191,12 @@ app/
     tags/          the 15 lenses, vocabulary normalisation, LLM taxonomy
     retrieval/     index, bm25, frame (LLM lens framing), lens_fusion, fusion (weighted RRF), service, /search
     answer/        cited answers, /ask
-    eval/          gold set, scenarios, judge, metrics, harness
+    eval/          multi-facet set, gold set, scenarios, judges, metrics, harnesses, viewer
   web/             index.html + app.js
-scripts/           build_index, build_tags, run_eval
+scripts/           build_index, build_tags, run_eval, build_viewer
 tests/             pytest, offline (fake Voyage + fake Claude)
 data/              catalog.yaml, raw/ (public-domain texts), processed/ (units), tags/
-docs/              PIPELINE.md, EVAL.md, history/
+docs/              PIPELINE.md, EVAL.md, eval_viewer.html, screenshots/, history/
 ```
 
 `lint-imports` enforces the layering: `main > eval > answer > retrieval > tags > corpus > integrations > core`.
