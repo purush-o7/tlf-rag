@@ -27,6 +27,7 @@ SYSTEM = (
 )
 
 _CITE = re.compile(r"\[(\d+)\]")
+SOURCE_CHARS = 2500          # characters of each source passage the answer model sees
 
 
 @dataclass
@@ -54,8 +55,12 @@ class AnswerService:
     async def answer(self, question: str, *, mode: str = "tlf", k: int = 8,
                      rerank: bool = True) -> Answer:
         result = await self.retrieval.search(question, mode=mode, k=k, rerank=rerank)
+        return await self.compose(question, result)
+
+    async def compose(self, question: str, result: SearchResult) -> Answer:
+        """Write the cited answer from an existing retrieval result (the eval passes its own)."""
         start = time.perf_counter()
-        prompt = (f"SOURCES:\n{_source_block(self.retrieval.index, result, 2500)}\n\n"
+        prompt = (f"SOURCES:\n{_source_block(self.retrieval.index, result, SOURCE_CHARS)}\n\n"
                   f"QUESTION:\n\"\"\"\n{question}\n\"\"\"")
         text = await self.llm.text(prompt, system=SYSTEM, effort=self.s.answer_effort, max_tokens=16000)
         cited = sorted({int(m) for m in _CITE.findall(text) if 1 <= int(m) <= len(result.hits)})

@@ -9,6 +9,8 @@ For each lens the FRAME step chose:
   4. take the top `pool` units by cosine over the whole corpus (semantic, so the pool stays focused
      however big the vocabulary grows).
 Then fuse the per-lens lists with weighted RRF, the weights blending the LLM's importance with uniform.
+With `query_lane` > 0, a plain dense list on the raw query joins the fusion with that share of the
+weight (the lenses share the rest), so a framing that drifts from the question cannot lose it entirely.
 """
 
 from __future__ import annotations
@@ -19,6 +21,9 @@ import numpy as np
 
 from app.modules.retrieval.fusion import lens_weights, rrf, top
 from app.modules.retrieval.index import CorpusIndex
+
+
+QUERY_LANE = "query"
 
 
 @dataclass
@@ -37,7 +42,8 @@ def _unit(v: np.ndarray) -> np.ndarray:
 
 def lens_fusion(index: CorpusIndex, framing: dict[str, dict], phrase_vecs: dict[str, np.ndarray], *,
                 pool: int, k_out: int, k_rrf: int, tilt: float, enrich: float, dedup: float,
-                k_tags: int) -> tuple[list[tuple[int, float, str]], list[LensTrace]]:
+                k_tags: int, query_vec: np.ndarray | None = None,
+                query_lane: float = 0.0) -> tuple[list[tuple[int, float, str]], list[LensTrace]]:
     """Returns ([(unit row, fused score, top lens)], per-lens trace)."""
     ranked: dict[str, list[int]] = {}
     resolved: dict[str, list[tuple[str, float]]] = {}
@@ -56,9 +62,13 @@ def lens_fusion(index: CorpusIndex, framing: dict[str, dict], phrase_vecs: dict[
         ranked[lens] = [int(i) for i in np.argsort(-sims)[:pool]]
 
     weights = lens_weights({l: framing[l]["weight"] for l in ranked}, tilt)
-    scores, best = rrf(ranked, weights, k_rrf)
-    out = [(d, scores[d], best[d]) for d in top(scores, k_out)]
     trace = [LensTrace(lens=l, phrase=framing[l]["phrase"], weight=framing[l]["weight"],
                        share=weights[l], resolved=resolved[l])
              for l in sorted(ranked, key=lambda l: -weights[l])]
+    if query_vec is not None and query_lane > 0:
+        weights = {l: w * (1.0 - query_lane) for l, w in weights.items()}
+        weights[QUERY_LANE] = query_lane
+        ranked[QUERY_LANE] = [int(i) for i in np.argsort(-(index.unit_mat @ _unit(query_vec)))[:pool]]
+    scores, best = rrf(ranked, weights, k_rrf)
+    out = [(d, scores[d], best[d]) for d in top(scores, k_out)]
     return out, trace

@@ -11,6 +11,7 @@ from app.core.settings import Settings
 from app.integrations.embeddings import Voyage
 from app.integrations.llm import AsyncLLM
 from app.modules.retrieval.frame import frame as frame_query
+from app.modules.retrieval.frame import trim
 from app.modules.retrieval.fusion import rrf, top
 from app.modules.retrieval.index import CorpusIndex
 from app.modules.retrieval.lens_fusion import LensTrace, lens_fusion
@@ -100,15 +101,20 @@ class RetrievalService:
                     framing = await frame_query(query, self.llm, self.s.frame_effort)
             if not framing:                               # nothing framed: fall back to dense
                 return await self.search(query, mode="dense", k=k, rerank=rerank)
+            framing = trim(framing, self.s.max_lenses, self.s.min_lens_weight)
+            lane = self.s.query_lane > 0
             with timer("embed"):
                 names = list(framing)
-                vecs = await self.voyage.embed([framing[n]["phrase"] for n in names], input_type="query")
+                texts = [framing[n]["phrase"] for n in names] + ([query] if lane else [])
+                vecs = await self.voyage.embed(texts, input_type="query")
                 phrase_vecs = dict(zip(names, vecs))
+                query_vec = vecs[-1] if lane else None
             with timer("fuse"):
                 fused, lenses = lens_fusion(
                     self.index, framing, phrase_vecs, pool=self.s.pool, k_out=depth,
                     k_rrf=self.s.k_rrf, tilt=self.s.tilt, enrich=self.s.enrich,
-                    dedup=self.s.dedup, k_tags=self.s.k_tags)
+                    dedup=self.s.dedup, k_tags=self.s.k_tags, query_vec=query_vec,
+                    query_lane=self.s.query_lane)
                 ranked = [Hit(d, s, lens) for d, s, lens in fused]
 
         if rerank and ranked:

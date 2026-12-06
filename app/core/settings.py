@@ -43,6 +43,9 @@ class Settings(BaseSettings):
     enrich: float = 0.5        # how far resolved tags pull the lens query
     dedup: float = 0.95        # drop resolved tags this similar to one already kept
     k_tags: int = 8            # canonical tags resolved per lens
+    max_lenses: int = 0        # keep only the N heaviest framed lenses (0 = all); an eval ablation
+    min_lens_weight: int = 1   # drop framed lenses below this weight; an eval ablation
+    query_lane: float = 0.0    # fusion share for a lane retrieving on the raw query (0 = off)
     min_tag_freq: int = 2      # tags used by fewer units are noise for resolution
     hybrid_k_rrf: int = 60     # RRF constant for dense + BM25
     rerank_pool: int = 30      # candidates handed to the reranker

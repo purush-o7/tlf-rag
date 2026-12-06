@@ -63,6 +63,18 @@ def parse(data: dict) -> dict[str, dict]:
     return out
 
 
+def trim(framing: dict[str, dict], max_lenses: int = 0, min_weight: int = 1) -> dict[str, dict]:
+    """Drop lenses below `min_weight`, then keep the `max_lenses` heaviest (0 = no cap).
+
+    Never returns empty when the input was not: the heaviest lens always survives.
+    """
+    order = sorted(framing, key=lambda l: -framing[l]["weight"])
+    kept = [l for l in order if framing[l]["weight"] >= min_weight] or order[:1]
+    if max_lenses > 0:
+        kept = kept[:max_lenses]
+    return {l: framing[l] for l in framing if l in kept}
+
+
 async def frame(query: str, llm: AsyncLLM, effort: str = "low") -> dict[str, dict]:
     return parse(await llm.json(build_prompt(query), SCHEMA, system=SYSTEM, effort=effort,
                                 max_tokens=8000))
