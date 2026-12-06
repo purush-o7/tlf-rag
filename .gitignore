@@ -6,10 +6,9 @@ __pycache__/
 *.pyc
 .venv/
 .pytest_cache/
-# caches and build outputs (rebuilt by scripts)
+# caches (rebuilt by scripts); data/index/ is committed so a clone starts without embedding the corpus
 cache/
 data/cache/
-data/index/
 *.log
 # copyrighted sources never enter this repo; official PDFs are downloaded, not redistributed
 data/raw/user-supplied/

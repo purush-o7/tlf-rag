@@ -9,7 +9,7 @@ pip install -r requirements-dev.txt     # + requirements-ingest.txt to re-run in
 python -m app                           # serve on :8000 (builds/loads the index at start-up)
 pytest -q                               # offline: fake Voyage + fake Claude, no keys needed
 lint-imports                            # layer contract; must pass before every commit
-python -m scripts.build_index           # embed units + tags (cached), save data/index/
+python -m scripts.build_index           # embed units + tags (cached), save data/index/ (committed)
 python -m scripts.build_tags --llm      # rebuild the tag vocabulary + lenses
 python -m scripts.run_eval --multifacet # multi-facet + scenarios + gold set -> docs/EVAL.md
 python -m scripts.build_viewer          # docs/eval_viewer.html from the cached multi-facet eval

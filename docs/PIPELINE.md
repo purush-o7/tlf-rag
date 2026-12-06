@@ -45,7 +45,7 @@ The index holds everything in memory:
 - a tag matrix (892 × 1024) with each tag's lens
 - a pure-Python Okapi BM25 over `concept + tags + synopsis + content`
 
-Voyage vectors are cached per text under `data/cache/embeddings/`, keyed by `sha256(provider, model, input_type, text)`. The built matrices are saved to `data/index/`, and the saved copy is used only while the unit ids, model and vocabulary still match.
+Voyage vectors are cached per text under `data/cache/embeddings/`, keyed by `sha256(provider, model, input_type, text)`. The built matrices are saved to `data/index/`, which is committed so a clone starts without embedding anything. The saved copy is used only while the unit ids, model and vocabulary still match.
 
 ## 4. Query: TLF retrieval
 

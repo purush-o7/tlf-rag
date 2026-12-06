@@ -39,11 +39,16 @@ The corpus is **11 openly licensed books and documents about markets and specula
 python -m venv .venv && source .venv/bin/activate
 pip install -r requirements-dev.txt
 cp .env.example .env          # set ANTHROPIC_API_KEY and VOYAGE_API_KEY
-python -m scripts.build_index # embeds 1,576 units + tags once (cached under data/cache)
 python -m app                 # http://localhost:8000
 ```
 
-If you skip `build_index`, the first start builds the index instead. Building it is the only step that embeds the corpus, which costs a few cents of Voyage usage, once. After that, `bm25` makes no API calls, `dense`/`hybrid` embed only the query, and `tlf` and `/ask` also call Claude.
+The embedded index is committed in `data/index/` (`voyage-4-large`, 1,576 units and 892 tags, about 10 MB), so the app starts without embedding the corpus and loads it with no API keys at all.
+
+- `bm25` makes no API calls.
+- `dense` and `hybrid` embed only the query (Voyage).
+- `tlf` and `/ask` also call Claude.
+
+The saved index is used only while the unit ids, tag vocabulary and model still match. If you change the units or tags, run `python -m scripts.build_index` to re-embed (a few cents of Voyage usage, cached under `data/cache/`); otherwise the first start rebuilds it.
 
 ## API
 
