@@ -11,7 +11,7 @@ pytest -q                               # offline: fake Voyage + fake Claude, no
 lint-imports                            # layer contract; must pass before every commit
 python -m scripts.build_index           # embed units + tags (cached), save data/index/
 python -m scripts.build_tags --llm      # rebuild the tag vocabulary + lenses
-python -m scripts.run_eval              # gold set + scenarios -> docs/EVAL.md
+python -m scripts.run_eval --multifacet # multi-facet + scenarios + gold set -> docs/EVAL.md
 python -m app.modules.corpus.ingest.cli list|run|figures|dissect|status
 ```
 
@@ -19,7 +19,7 @@ python -m app.modules.corpus.ingest.cli list|run|figures|dissect|status
 
 ```
 app.main                   entry point: app factory, lifespan (loads the index), routers, /health, the page
-app.modules.eval           gold set, scenarios, judge, metrics, harness   (offline measurement)
+app.modules.eval           multi-facet set, gold set, scenarios, judges, metrics, harnesses   (offline measurement)
 app.modules.answer         cited answers over retrieval
 app.modules.retrieval      index, bm25, frame, lens_fusion, fusion, service
 app.modules.tags           lenses, vocabulary, normalisation, taxonomy
@@ -37,7 +37,7 @@ A layer may import the layers below it, never the ones above. `.importlinter` en
 | An HTTP endpoint | `app/modules/<m>/api/<action>.py`, one endpoint per file with its request/response schemas in the same file, included by the module's `router.py` |
 | Logic shared by endpoints, scripts or other modules | a named logic file in the module (`service.py`, `lens_fusion.py`, …) |
 | A call to an external API | `app/integrations/<system>/` |
-| A new retrieval mode | `retrieval/service.py` (`MODES` + one branch). Add it to the eval variants in `eval/harness.py` |
+| A new retrieval mode | `retrieval/service.py` (`MODES` + one branch). Add it to the eval variants in `eval/harness.py` and `eval/multifacet_harness.py` |
 | A lens | `tags/lenses.py`, then rebuild the tags (`build_tags --llm`) and the index |
 | A book | its file in `data/raw/<licence>/` plus an entry in `data/catalog.yaml`; then run ingest `run`, `dissect`, `build_tags` and `build_index`. **Open licences only.** Record it in `data/SOURCES.md` |
 | An offline job | `scripts/<name>.py`, run as `python -m scripts.<name>` |

@@ -1,4 +1,4 @@
-"""Ranking metrics for queries with a set of relevant ids."""
+"""Ranking metrics: single-answer lookup (recall, MRR, nDCG) and multi-facet coverage (alpha-nDCG)."""
 
 from __future__ import annotations
 
@@ -52,3 +52,84 @@ def bootstrap_ci(values: list[float], *, iters: int = 2000, seed: int = 7) -> tu
     n = len(values)
     means = sorted(statistics.fmean(rng.choices(values, k=n)) for _ in range(iters))
     return means[int(iters * 0.025)], means[int(iters * 0.975)]
+
+
+# --- multi-facet metrics: `grades` maps unit id -> [grade 0-2 per facet]; unjudged units count as 0 ---
+
+def _gain(g: int) -> float:
+    return g / 2.0
+
+
+def alpha_ndcg(ranked: list[str], grades: dict[str, list[int]], n_facets: int, *, k: int = 10,
+               alpha: float = 0.5) -> float:
+    """nDCG where a facet's gain decays by (1 - alpha) each time an earlier result already covered it.
+
+    Rewards a top-k that covers every facet over one that repeats the strongest facet. The ideal
+    ranking is built greedily from all judged units, the usual approximation.
+    """
+    def dcg(order: list[str]) -> float:
+        seen = [0] * n_facets
+        total = 0.0
+        for i, d in enumerate(order[:k]):
+            g = grades.get(d, [0] * n_facets)
+            total += sum(_gain(g[f]) * (1 - alpha) ** seen[f] for f in range(n_facets)) / math.log2(i + 2)
+            for f in range(n_facets):
+                seen[f] += g[f] > 0
+        return total
+
+    pool, ideal, seen = dict(grades), [], [0] * n_facets
+    for _ in range(min(k, len(pool))):
+        best = max(pool, key=lambda d: (sum(_gain(pool[d][f]) * (1 - alpha) ** seen[f]
+                                            for f in range(n_facets)), d))
+        ideal.append(best)
+        for f in range(n_facets):
+            seen[f] += pool[best][f] > 0
+        del pool[best]
+    best_dcg = dcg(ideal)
+    return dcg(ranked) / best_dcg if best_dcg else 0.0
+
+
+def facet_stats(ranked: list[str], grades: dict[str, list[int]], n_facets: int, *,
+                k: int = 10) -> dict[str, float]:
+    """Coverage of the facets by the top k.
+
+    facet_recall: share of facets with a fully relevant (grade 2) unit in the top k.
+    all_facets: 1 if every facet has one, else 0.
+    facet_rr: mean over facets of 1 / rank of its first grade-2 unit (0 if none).
+    precision: share of the top k that is relevant (grade >= 1) to some facet.
+    redundancy: share of the relevant top-k units that add no facet not already covered above them.
+    """
+    top = ranked[:k]
+    first = [0] * n_facets
+    covered: set[int] = set()
+    relevant = repeat = 0
+    for i, d in enumerate(top, 1):
+        g = grades.get(d, [0] * n_facets)
+        for f in range(n_facets):
+            if g[f] == 2 and not first[f]:
+                first[f] = i
+        hits = {f for f in range(n_facets) if g[f] > 0}
+        if hits:
+            relevant += 1
+            if hits <= covered:
+                repeat += 1
+            covered |= hits
+    found = sum(1 for r in first if r)
+    return {"facet_recall": found / n_facets,
+            "all_facets": float(found == n_facets),
+            "facet_rr": sum(1.0 / r for r in first if r) / n_facets,
+            "precision": relevant / len(top) if top else 0.0,
+            "redundancy": repeat / relevant if relevant else 0.0}
+
+
+def paired_bootstrap(a: list[float], b: list[float], *, iters: int = 2000,
+                     seed: int = 7) -> dict[str, float]:
+    """Mean of a - b over paired items, its 95% interval, and the share of resamples where a > b."""
+    diffs = [x - y for x, y in zip(a, b)]
+    if not diffs:
+        return {"diff": 0.0, "lo": 0.0, "hi": 0.0, "p_better": 0.0}
+    rng = random.Random(seed)
+    n = len(diffs)
+    means = sorted(statistics.fmean(rng.choices(diffs, k=n)) for _ in range(iters))
+    return {"diff": statistics.fmean(diffs), "lo": means[int(iters * 0.025)],
+            "hi": means[int(iters * 0.975)], "p_better": sum(m > 0 for m in means) / iters}

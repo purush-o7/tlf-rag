@@ -69,7 +69,7 @@ class FramingCache:
         self.path.write_text(json.dumps(self.data, indent=1, sort_keys=True, ensure_ascii=False))
 
 
-def _service(base: RetrievalService, v: Variant) -> RetrievalService:
+def service_for(base: RetrievalService, v: Variant) -> RetrievalService:
     if not v.overrides:
         return base
     return RetrievalService(base.index, base.voyage, base.llm, base.s.model_copy(update=v.overrides))
@@ -97,7 +97,7 @@ async def run_goldset(base: RetrievalService, goldset: list[dict], cache: Framin
     ids = [u.id for u in base.index.units]
     out = {}
     for v in variants:
-        svc = _service(base, v)
+        svc = service_for(base, v)
         rows = []
         for g in goldset:
             fr = cache.data.get(g["question"]) if v.mode == "tlf" else None
@@ -125,7 +125,7 @@ async def run_scenarios(base: RetrievalService, cache: FramingCache, variants=SC
     sem = asyncio.Semaphore(concurrency)
     results: dict[str, list[dict]] = {}
     for v in variants:
-        svc = _service(base, v)
+        svc = service_for(base, v)
 
         async def one(sc):
             fr = cache.data.get(sc["situation"]) if v.mode == "tlf" else None
@@ -149,18 +149,13 @@ def _f(x: float) -> str:
     return f"{x:.3f}"
 
 
-def report(settings: Settings, corpus: dict, goldset_n: int, gold: dict, scen: dict | None,
-           frame_ms: list[float], cost: dict) -> str:
-    L = ["# Evaluation", "",
-         f"Corpus: {corpus['books']} books, {corpus['units']:,} concept units, {corpus['tags']} canonical "
-         f"tags. Embeddings `{settings.embed_model}`, reranker `{settings.rerank_model}`, "
-         f"LLM `{settings.llm_model}` (framing effort `{settings.frame_effort}`, judge effort "
-         f"`{settings.judge_effort}`).", "",
-         "Reproduce: `python -m scripts.run_eval` (framings and the goldset are cached in `data/eval/`).",
-         "", "## 1. Goldset retrieval", "",
+def _gold_section(num: int, goldset_n: int, gold: dict, frame_ms: list[float]) -> list[str]:
+    L = [f"## {num}. Single-unit lookup (goldset)", "",
          f"{goldset_n} questions, one per sampled unit, written by the LLM without the unit's wording "
          "(`app/modules/eval/goldset.py`). The answer is that one unit, so strict recall is a lower "
-         "bound: a near-duplicate unit from another book counts as a miss.", "",
+         "bound: a near-duplicate unit from another book counts as a miss. This tests finding one "
+         "passage from a paraphrase of it, where a single dense query is at its best; it is not the "
+         "task TLF is built for.", "",
          "| variant | R@1 | R@5 | R@10 | MRR@10 | MRR 95% CI | nDCG@10 | p50 ms | p95 ms |",
          "|---|---|---|---|---|---|---|---|---|"]
     for name, s in gold.items():
@@ -179,41 +174,65 @@ def report(settings: Settings, corpus: dict, goldset_n: int, gold: dict, scen: d
           "|---|" + "---|" * len(names)]
     for b in books:
         L.append(f"| {b} | " + " | ".join(f"{gold[n]['by_book_mrr'].get(b, 0):.3f}" for n in names) + " |")
+    return L
 
+
+def _scenario_section(num: int, scen: dict) -> list[str]:
+    L = [f"## {num}. Scenarios (LLM judge)", "",
+         f"{len(SCENARIOS)} plain-language market situations (`app/modules/eval/scenarios.py`). The "
+         "judge scores each retrieved set (top 12) 0-5. The scenarios were written for a 44-book "
+         "corpus with chart, candlestick, options and futures books, so low scores on those axes "
+         "mostly measure what the open corpus lacks.", "",
+         "| variant | mean relevance | 95% CI |", "|---|---|---|"]
+    for name, rs in scen.items():
+        rel = [r["relevance"] for r in rs]
+        lo, hi = bootstrap_ci([float(x) for x in rel])
+        L.append(f"| {name} | {statistics.fmean(rel):.2f} | {lo:.2f}–{hi:.2f} |")
+    axes = sorted({r["axis"] for r in next(iter(scen.values()))})
+    names = list(scen)
+    L += ["", "### Mean relevance by axis", "", "| axis | n | " + " | ".join(names) + " |",
+          "|---|---|" + "---|" * len(names)]
+    for a in axes:
+        n = sum(1 for r in next(iter(scen.values())) if r["axis"] == a)
+        cells = [f"{statistics.fmean(r['relevance'] for r in scen[x] if r['axis'] == a):.2f}"
+                 for x in names]
+        L.append(f"| {a} | {n} | " + " | ".join(cells) + " |")
+    best = max(scen, key=lambda n: statistics.fmean(r["relevance"] for r in scen[n]))
+    gaps: dict[str, dict[str, list]] = {"corpus": defaultdict(list), "retrieval": defaultdict(list)}
+    for r in scen[best]:
+        for m in r["missing"]:
+            gaps[m["gap"]][m["concept"].lower()].append(r["id"])
+    L += ["", f"### Gaps under `{best}`", "",
+          "Corpus gaps (the concept is not in the books): "
+          + ", ".join(f"{c} ({len(ids)})" for c, ids in
+                      sorted(gaps["corpus"].items(), key=lambda kv: -len(kv[1]))[:25]) + ".", "",
+          "Retrieval gaps (in the books, not surfaced): "
+          + (", ".join(f"{c} ({len(ids)})" for c, ids in
+                       sorted(gaps["retrieval"].items(), key=lambda kv: -len(kv[1]))[:25]) or "none")
+          + "."]
+    return L
+
+
+def report(settings: Settings, corpus: dict, goldset_n: int, gold: dict, scen: dict | None,
+           frame_ms: list[float], cost: dict, multifacet: list[str] | None = None) -> str:
+    """Leads with what TLF is for (multi-facet answers, then their retrieval), then the scenarios,
+    then single-unit lookup. `multifacet` is the markdown from `multifacet_harness.report_sections`."""
+    L = ["# Evaluation", "",
+         f"Corpus: {corpus['books']} books, {corpus['units']:,} concept units, {corpus['tags']} canonical "
+         f"tags. Embeddings `{settings.embed_model}`, reranker `{settings.rerank_model}`, "
+         f"LLM `{settings.llm_model}` (framing effort `{settings.frame_effort}`, judge effort "
+         f"`{settings.judge_effort}`, answer effort `{settings.answer_effort}`).", "",
+         "Reproduce: `python -m scripts.run_eval --multifacet`. Questions, framings, grades, answers and "
+         "judgments are cached in `data/eval/`, so a re-run only re-scores.", ""]
+    num = 1
+    if multifacet:
+        L += multifacet + [""]
+        num = 3
     if scen:
-        L += ["", "## 2. Scenarios (LLM judge)", "",
-              f"{len(SCENARIOS)} plain-language market situations (`app/modules/eval/scenarios.py`). The "
-              "judge scores each retrieved set (top 12) 0-5. The scenarios were written for a 44-book "
-              "corpus with chart, candlestick, options and futures books, so low scores on those axes "
-              "mostly measure what the open corpus lacks.", "",
-              "| variant | mean relevance | 95% CI |", "|---|---|---|"]
-        for name, rs in scen.items():
-            rel = [r["relevance"] for r in rs]
-            lo, hi = bootstrap_ci([float(x) for x in rel])
-            L.append(f"| {name} | {statistics.fmean(rel):.2f} | {lo:.2f}–{hi:.2f} |")
-        axes = sorted({r["axis"] for r in next(iter(scen.values()))})
-        names = list(scen)
-        L += ["", "### Mean relevance by axis", "", "| axis | n | " + " | ".join(names) + " |",
-              "|---|---|" + "---|" * len(names)]
-        for a in axes:
-            n = sum(1 for r in next(iter(scen.values())) if r["axis"] == a)
-            cells = [f"{statistics.fmean(r['relevance'] for r in scen[x] if r['axis'] == a):.2f}"
-                     for x in names]
-            L.append(f"| {a} | {n} | " + " | ".join(cells) + " |")
-        best = max(scen, key=lambda n: statistics.fmean(r["relevance"] for r in scen[n]))
-        gaps: dict[str, dict[str, list]] = {"corpus": defaultdict(list), "retrieval": defaultdict(list)}
-        for r in scen[best]:
-            for m in r["missing"]:
-                gaps[m["gap"]][m["concept"].lower()].append(r["id"])
-        L += ["", f"### Gaps under `{best}`", "",
-              "Corpus gaps (the concept is not in the books): "
-              + ", ".join(f"{c} ({len(ids)})" for c, ids in
-                          sorted(gaps["corpus"].items(), key=lambda kv: -len(kv[1]))[:25]) + ".", "",
-              "Retrieval gaps (in the books, not surfaced): "
-              + (", ".join(f"{c} ({len(ids)})" for c, ids in
-                           sorted(gaps["retrieval"].items(), key=lambda kv: -len(kv[1]))[:25]) or "none")
-              + "."]
+        L += _scenario_section(num, scen) + [""]
+        num += 1
+    L += _gold_section(num, goldset_n, gold, frame_ms)
     L += ["", "## Cost of this run", "",
           f"{cost.get('calls', 0)} LLM calls, {cost.get('input_tokens', 0):,} input and "
-          f"{cost.get('output_tokens', 0):,} output tokens (cached framings and goldset not re-billed)."]
+          f"{cost.get('output_tokens', 0):,} output tokens (cached stages are not re-billed)."]
     return "\n".join(L) + "\n"

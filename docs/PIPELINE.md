@@ -65,6 +65,8 @@ question ──► FRAME (Claude, JSON schema)        {lens: {phrase, weight 1�
          ──► (optional) Voyage rerank-2.5 over the top 30
 ```
 
+Three settings exist for the eval's ablations and are off by default: `max_lenses` keeps only the N heaviest lenses, `min_lens_weight` drops lenses weighted below it, and `query_lane` adds a plain dense list on the raw question to the fusion with that share of the weight.
+
 Each hit records the lens that contributed most to it. The response carries a per-lens trace (phrase, weight, share and resolved tags), which the UI shows.
 
 The baselines use the same index:
@@ -86,11 +88,22 @@ The top-k units (8 by default) are numbered and passed to Claude. The instructio
 
 ## 6. Eval
 
-Code: `app/modules/eval/`. Script: `python -m scripts.run_eval`. Results: [EVAL.md](EVAL.md).
+Code: `app/modules/eval/`. Script: `python -m scripts.run_eval --multifacet`. Results: [EVAL.md](EVAL.md).
 
-- **Gold set:** 160 units are sampled, stratified so each book has at least 5. Claude writes one question per unit that only that unit answers. The metrics are Recall@1/5/10, MRR and nDCG@10, with bootstrap 95% CIs and p50/p95 latency.
-- **Ablations:** `tlf (no tag enrichment)` sets enrich=0, which isolates what the tag vocabulary adds over plain per-lens phrasing.
-- **Scenarios:** 38 situational questions, each with expected concepts. A Claude judge grades whether the top-10 covers them. A corpus-coverage check flags expectations that the corpus cannot meet.
+The report is ordered by what TLF claims to do.
+
+- **Multi-facet questions** (`multifacet.py`, `multifacet_harness.py`): this is the main test. Each question is one plain message a trader might send ("…what does this mean?"). It is built from three passages in different lenses, so a full answer needs all three angles. The steps:
+  - Claude picks an anchor passage plus two candidates from other lenses, writes the situation without the passages' wording, and states what a good analysis needs from each angle (the facets).
+  - Every method gets the same single question. The top 10 of every variant and every framing run are pooled, and Claude grades each pooled unit 0/1/2 against each facet.
+  - Retrieval is scored by α-nDCG@10 (a facet's gain halves each time it repeats), facet recall, all-facets@10, facet RR, precision and redundancy. TLF is framed 3 times per question and reported as the mean and the spread.
+  - Answers come from each method's top 8 with the `/ask` prompt. They are judged for facet coverage, groundedness (the judge sees the sources exactly as the answer model did) and depth.
+  - A blind pairwise judge then picks the better of two answers, labelled A and B, in both orders.
+  - Comparisons use a paired bootstrap over the same questions.
+- **Ablations:** `tlf (no tag enrichment)` (enrich=0), the top 3 or 4 lenses only, lenses weighted 2+ only, and the raw-query lane.
+- **Scenarios:** 38 situational questions, each with expected concepts. A Claude judge grades whether the top 12 covers them, and a corpus-coverage check flags expectations the corpus cannot meet.
+- **Gold set (lookup):** 160 units are sampled, stratified so each book has at least 5, and Claude writes one question per unit. The metrics are Recall@1/5/10, MRR and nDCG@10. This measures finding one passage from a paraphrase of it, which is not what TLF is built for, and it favours a single dense query.
+
+Every stage caches to `data/eval/`, so a stopped run resumes and a re-run only re-scores.
 
 ## Claude API usage
 
@@ -98,7 +111,8 @@ Code: `app/modules/eval/`. Script: `python -m scripts.run_eval`. Results: [EVAL.
 |---|---|---|
 | FRAME | low | JSON schema (lens enum) |
 | Answer | medium | text |
-| Judge, gold questions, taxonomy | low | JSON schema |
+| Judges (scenario, relevance grades, answer, pairwise), gold questions, taxonomy | low | JSON schema |
+| Multi-facet question writing | medium | JSON schema |
 | Dissect, figure descriptions (ingest) | n/a | text |
 
 Every call goes to `claude-opus-5-5` with adaptive thinking. Server-side fallbacks are on by default (`LLM_FALLBACKS`). A refusal raises `UpstreamError` (HTTP 502) instead of returning partial text.
