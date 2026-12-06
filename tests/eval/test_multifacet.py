@@ -80,6 +80,12 @@ class ScriptedLLM:
             return {"facets": [2, 1, 0], "grounded": 4, "depth": 3, "note": "ok"}
         if schema is answer_judge.PAIR_SCHEMA:
             return {"winner": "A", "reason": "first"}
+        if schema is frame.TAGGED_SCHEMA:
+            return {"lenses": [{"lens": "crowd-psychology", "weight": 5, "tags": ["mania", "bubble"],
+                                "questions": ["how does a speculative mania form", "why bubbles end in panic"]},
+                               {"lens": "risk", "weight": 2, "tags": ["stop-loss"],
+                                "questions": ["when to cut a losing position"]}],
+                    "not_covered": ["tariff policy"]}
         return {"lenses": [{"lens": "crowd-psychology", "phrase": "crowd mania panic", "weight": 5},
                            {"lens": "risk", "phrase": "stop loss sizing", "weight": 2}]}
 
@@ -107,6 +113,10 @@ async def test_run_multifacet_end_to_end_offline_and_resumes_from_cache(index, s
         for j, f in enumerate(q["facets"]):
             assert qrels[q["id"]][f["seed"]][j] == 2
     assert res["retrieval"]["tlf"]["runs"] == 2 and res["retrieval"]["dense"]["runs"] == 1
+    assert res["retrieval"]["tlf-tags"]["runs"] == 2
+    assert res["framing_tags"]["questions_per_lens"] == pytest.approx(1.5)
+    assert res["framing_tags"]["not_covered_examples"] == ["tariff policy"]
+    assert (tmp_path / "framings_tags_r1.json").exists()
     assert res["answers"]["tlf"]["coverage"] == pytest.approx(0.5)
     assert res["pairwise"]["tlf vs dense"]["score"] == pytest.approx(0.5)    # A wins both orders: split
     assert "Multi-facet questions: answers" in "\n".join(mfh.report_sections(res))

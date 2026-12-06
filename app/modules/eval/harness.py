@@ -19,7 +19,7 @@ from app.core.settings import Settings
 from app.modules.eval.judge import corpus_blobs, corpus_hits, judge
 from app.modules.eval.metrics import bootstrap_ci, reciprocal_rank, summarize
 from app.modules.eval.scenarios import SCENARIOS
-from app.modules.retrieval.frame import frame
+from app.modules.retrieval.frame import frame, frame_tagged
 from app.modules.retrieval.service import RetrievalService
 
 
@@ -52,21 +52,34 @@ SCENARIO_VARIANTS = [
 
 
 class FramingCache:
-    def __init__(self, path: Path):
-        self.path = path
+    """Framings per query, on disk. `tagged` caches tag-aware framings (and their `not_covered` lists,
+    in a sibling file) instead of blind ones."""
+
+    def __init__(self, path: Path, *, tagged: bool = False):
+        self.path, self.tagged = path, tagged
         self.data: dict[str, dict] = json.loads(path.read_text()) if path.exists() else {}
+        self.gaps_path = path.with_name(path.stem + "_not_covered.json")
+        self.not_covered: dict[str, list[str]] = (json.loads(self.gaps_path.read_text())
+                                                  if tagged and self.gaps_path.exists() else {})
         self.frame_ms: list[float] = []
 
     async def get(self, query: str, svc: RetrievalService) -> dict:
         if query not in self.data:
             t = time.perf_counter()
-            self.data[query] = await frame(query, svc.llm, svc.s.frame_effort)
+            if self.tagged:
+                self.data[query], self.not_covered[query] = await frame_tagged(
+                    query, svc.index, svc.llm, svc.s.frame_effort)
+            else:
+                self.data[query] = await frame(query, svc.llm, svc.s.frame_effort)
             self.frame_ms.append((time.perf_counter() - t) * 1000)
         return self.data[query]
 
     def save(self) -> None:
         self.path.parent.mkdir(parents=True, exist_ok=True)
         self.path.write_text(json.dumps(self.data, indent=1, sort_keys=True, ensure_ascii=False))
+        if self.tagged:
+            self.gaps_path.write_text(json.dumps(self.not_covered, indent=1, sort_keys=True,
+                                                 ensure_ascii=False))
 
 
 def service_for(base: RetrievalService, v: Variant) -> RetrievalService:
@@ -88,7 +101,8 @@ async def prepare_framings(base: RetrievalService, queries: list[str], cache: Fr
     await asyncio.gather(*(one(q) for q in todo))
     cache.save()
     # warm the phrase embeddings so per-query latency is retrieval, not first-time Voyage calls
-    phrases = [d["phrase"] for q in queries for d in cache.data.get(q, {}).values()]
+    phrases = [p for q in queries for d in cache.data.get(q, {}).values()
+               for p in d.get("questions", [d["phrase"]])]
     await base.voyage.embed(phrases + list(dict.fromkeys(queries)), input_type="query")
 
 

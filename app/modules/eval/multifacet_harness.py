@@ -6,6 +6,8 @@ stops the run (re-run to fill the gaps) rather than reporting numbers over a par
 
 Framing is run `runs` times per question (separate caches), because TLF's retrieval depends on one LLM
 call whose output varies; baselines are deterministic and run once. Answers use framing run 0.
+Blind and tag-aware framings (`tag_framing`) have separate caches, so adding one style never re-runs
+the other.
 """
 
 from __future__ import annotations
@@ -13,6 +15,7 @@ from __future__ import annotations
 import asyncio
 import json
 import statistics
+from collections import Counter
 from pathlib import Path
 
 from app.modules.answer.service import AnswerService
@@ -35,11 +38,18 @@ MF_VARIANTS = [
     Variant("tlf, top 4 lenses", "tlf", overrides={"max_lenses": 4}),
     Variant("tlf, lenses weighted 2+", "tlf", overrides={"min_lens_weight": 2}),
     Variant("tlf + query lane", "tlf", overrides={"query_lane": 0.25}),
+    Variant("tlf-tags", "tlf", overrides={"tag_framing": True}),
+    Variant("tlf-tags, no tag lane", "tlf", overrides={"tag_framing": True, "tag_lane": False}),
+    Variant("tlf-tags + rerank", "tlf", rerank=True, overrides={"tag_framing": True}),
 ]
-ANSWER_VARIANTS = ["dense", "hybrid + rerank", "tlf", "tlf + rerank"]
-PAIRS = [("tlf", "hybrid + rerank"), ("tlf + rerank", "hybrid + rerank"), ("tlf", "dense")]
-COMPARE = [("tlf", "dense"), ("tlf", "hybrid + rerank"), ("tlf + rerank", "hybrid + rerank")]
+ANSWER_VARIANTS = ["dense", "hybrid + rerank", "tlf", "tlf + rerank", "tlf-tags + rerank"]
+PAIRS = [("tlf", "hybrid + rerank"), ("tlf + rerank", "hybrid + rerank"), ("tlf", "dense"),
+         ("tlf-tags + rerank", "hybrid + rerank"), ("tlf-tags + rerank", "tlf + rerank")]
+COMPARE = [("tlf", "dense"), ("tlf", "hybrid + rerank"), ("tlf + rerank", "hybrid + rerank"),
+           ("tlf-tags + rerank", "hybrid + rerank"), ("tlf-tags + rerank", "tlf + rerank")]
 RETRIEVAL_COMPARE = COMPARE + [("tlf + rerank", "dense + rerank"),
+                               ("tlf-tags + rerank", "dense + rerank"),
+                               ("tlf-tags", "tlf"), ("tlf-tags", "tlf-tags, no tag lane"),
                                ("tlf (no tag enrichment)", "tlf")]
 RETRIEVAL_METRICS = ["alpha_ndcg", "facet_recall", "all_facets", "facet_rr", "precision", "redundancy"]
 
@@ -94,10 +104,15 @@ async def run_multifacet(base: RetrievalService, out_dir: Path, *, n: int = 60, 
     log(f"questions: {len(questions)} usable")
     situations = [q["situation"] for q in questions]
 
-    # 2. framings, `runs` independent passes
-    caches = [FramingCache(out_dir / f"framings_r{r}.json") for r in range(runs)]
-    for cache in caches:
+    # 2. framings, `runs` independent passes per style (blind / tag-aware), each cached on its own
+    blind = [FramingCache(out_dir / f"framings_r{r}.json") for r in range(runs)]
+    tagged = [FramingCache(out_dir / f"framings_tags_r{r}.json", tagged=True) for r in range(runs)]
+    styles = {service_for(base, v).s.tag_framing for v in MF_VARIANTS if v.mode == "tlf"}
+    for cache in (blind if False in styles else []) + (tagged if True in styles else []):
         await prepare_framings(base, situations, cache, concurrency=concurrency, log=log)
+
+    def caches_for(v: Variant) -> list[FramingCache]:
+        return tagged if service_for(base, v).s.tag_framing else blind
 
     # 3. retrieval: variant -> run -> question id -> ranked unit ids
     rankings: dict[str, list[dict[str, list[str]]]] = {}
@@ -108,7 +123,7 @@ async def run_multifacet(base: RetrievalService, out_dir: Path, *, n: int = 60, 
             ranked: dict[str, list[str]] = {}
 
             async def search(q, svc=svc, v=v, r=r, ranked=ranked):
-                fr = caches[r].data.get(q["situation"]) if v.mode == "tlf" else None
+                fr = caches_for(v)[r].data.get(q["situation"]) if v.mode == "tlf" else None
                 res = await svc.search(q["situation"], mode=v.mode, k=k, rerank=v.rerank, framing=fr)
                 ranked[q["id"]] = [ids[h.row] for h in res.hits]
 
@@ -172,7 +187,7 @@ async def run_multifacet(base: RetrievalService, out_dir: Path, *, n: int = 60, 
         q, name = job
         v = variants[name]
         svc = service_for(base, v)
-        fr = caches[0].data.get(q["situation"]) if v.mode == "tlf" else None
+        fr = caches_for(v)[0].data.get(q["situation"]) if v.mode == "tlf" else None
         res = await svc.search(q["situation"], mode=v.mode, k=answer_k, rerank=v.rerank, framing=fr)
         a = await AnswerService(svc, llm, base.s).compose(q["situation"], res)
         answers.data[f"{q['id']}|{name}"] = {"text": a.text, "sources": [ids[h.row] for h in res.hits],
@@ -216,7 +231,8 @@ async def run_multifacet(base: RetrievalService, out_dir: Path, *, n: int = 60, 
     pairs.save()
 
     return {"n": len(questions), "runs": runs, "k": k, "answer_k": answer_k,
-            "framing": framing_stats(caches, situations),
+            "framing": framing_stats(blind, situations),
+            "framing_tags": framing_stats(tagged, situations) if True in styles else None,
             "retrieval": retrieval, "compare": compare,
             "answers": answer_summary(questions, judged.data),
             "pairwise": pair_summary(questions, pairs.data),
@@ -241,8 +257,19 @@ def framing_stats(caches: list[FramingCache], situations: list[str]) -> dict:
             for j in range(i + 1, len(runs)):
                 u = runs[i] | runs[j]
                 jac.append(len(runs[i] & runs[j]) / len(u) if u else 1.0)
-    return {"lenses_mean": _mean(sizes), "lenses_max": max(sizes, default=0),
-            "run_agreement": _mean(jac) if jac else None}
+    out = {"lenses_mean": _mean(sizes), "lenses_max": max(sizes, default=0),
+           "run_agreement": _mean(jac) if jac else None}
+    entries = [d for c in caches for s in situations for d in c.data.get(s, {}).values()]
+    if entries and all("questions" in d for d in entries):
+        kept = sum(len(d["tags"]) for d in entries)
+        dropped = sum(d.get("dropped_tags", 0) for d in entries)
+        gaps = [g for c in caches for s in situations for g in c.not_covered.get(s, [])]
+        out.update({"questions_per_lens": _mean(len(d["questions"]) for d in entries),
+                    "tags_per_lens": _mean(len(d["tags"]) for d in entries),
+                    "invalid_tag_share": dropped / (kept + dropped) if kept + dropped else 0.0,
+                    "not_covered_per_question": len(gaps) / (len(situations) * len(caches)),
+                    "not_covered_examples": [g for g, _ in Counter(g.lower() for g in gaps).most_common(20)]})
+    return out
 
 
 def answer_summary(questions: list[dict], judged: dict) -> dict:
@@ -255,7 +282,8 @@ def answer_summary(questions: list[dict], judged: dict) -> dict:
                      "grounded": _mean(r["grounded"] for r in rows),
                      "depth": _mean(r["depth"] for r in rows), "per_q": cov}
     for a, b in COMPARE:
-        out[f"{a} vs {b}"] = paired_bootstrap(out[a]["per_q"], out[b]["per_q"])
+        if a in out and b in out:
+            out[f"{a} vs {b}"] = paired_bootstrap(out[a]["per_q"], out[b]["per_q"])
     return out
 
 
@@ -297,7 +325,7 @@ def report_sections(mfr: dict, first: int = 1) -> list[str]:
          "grounded and depth are 0-5.", "",
          "| variant | coverage | 95% CI | all facets | grounded | depth |", "|---|---|---|---|---|---|"]
     ans = mfr["answers"]
-    for name in ANSWER_VARIANTS:
+    for name in (n for n in ANSWER_VARIANTS if n in ans):
         a = ans[name]
         lo, hi = a["coverage_ci"]
         L.append(f"| {name} | {_f(a['coverage'])} | {lo:.3f}–{hi:.3f} | {_f(a['all_facets'])} | "
@@ -305,6 +333,8 @@ def report_sections(mfr: dict, first: int = 1) -> list[str]:
     L += ["", "Paired difference in coverage (same questions, bootstrap):", "",
           "| comparison | mean diff | 95% CI | P(first better) |", "|---|---|---|---|"]
     for a, b in COMPARE:
+        if f"{a} vs {b}" not in ans:
+            continue
         c = ans[f"{a} vs {b}"]
         L.append(f"| {a} vs {b} | {c['diff']:+.3f} | {c['lo']:+.3f} to {c['hi']:+.3f} | "
                  f"{c['p_better']:.2f} |")
@@ -332,7 +362,18 @@ def report_sections(mfr: dict, first: int = 1) -> list[str]:
           f"TLF variants are the mean over {runs} framing runs (framing is an LLM call and varies); the "
           f"spread column gives the lowest and highest run. Framings averaged {fs['lenses_mean']:.1f} "
           f"lenses (max {fs['lenses_max']}); the lens sets of two runs of the same question overlap "
-          f"{agree} (Jaccard).", "",
+          f"{agree} (Jaccard).", ""]
+    ft = mfr.get("framing_tags")
+    if ft:
+        tagree = f"{ft['run_agreement']:.2f}" if ft["run_agreement"] is not None else "n/a"
+        L += ["`tlf-tags` variants use the tag-aware framing: Claude reads the knowledge map (every tag "
+              "in each lens with its passage count) and writes search questions per lens in the corpus's "
+              f"vocabulary. It chose {ft['lenses_mean']:.1f} lenses on average (lens-set overlap across "
+              f"runs {tagree}), {ft['questions_per_lens']:.1f} questions and {ft['tags_per_lens']:.1f} "
+              f"tags per lens; {ft['invalid_tag_share']:.1%} of the tags it named were not in the map and "
+              f"were dropped. It flagged {ft['not_covered_per_question']:.1f} angles per question as not "
+              "covered, e.g. " + ", ".join(ft["not_covered_examples"][:8]) + ".", ""]
+    L += [
           "| variant | α-nDCG@10 | 95% CI | run spread | facet recall | all facets | facet RR | "
           "precision | redundancy |", "|---|---|---|---|---|---|---|---|---|"]
     for name, s in mfr["retrieval"].items():
