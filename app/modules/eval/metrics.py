@@ -96,30 +96,35 @@ def facet_stats(ranked: list[str], grades: dict[str, list[int]], n_facets: int, 
     facet_recall: share of facets with a fully relevant (grade 2) unit in the top k.
     all_facets: 1 if every facet has one, else 0.
     facet_rr: mean over facets of 1 / rank of its first grade-2 unit (0 if none).
-    precision: share of the top k that is relevant (grade >= 1) to some facet.
-    redundancy: share of the relevant top-k units that add no facet not already covered above them.
     """
-    top = ranked[:k]
     first = [0] * n_facets
-    covered: set[int] = set()
-    relevant = repeat = 0
-    for i, d in enumerate(top, 1):
+    for i, d in enumerate(ranked[:k], 1):
         g = grades.get(d, [0] * n_facets)
         for f in range(n_facets):
             if g[f] == 2 and not first[f]:
                 first[f] = i
-        hits = {f for f in range(n_facets) if g[f] > 0}
-        if hits:
-            relevant += 1
-            if hits <= covered:
-                repeat += 1
-            covered |= hits
     found = sum(1 for r in first if r)
     return {"facet_recall": found / n_facets,
             "all_facets": float(found == n_facets),
-            "facet_rr": sum(1.0 / r for r in first if r) / n_facets,
-            "precision": relevant / len(top) if top else 0.0,
-            "redundancy": repeat / relevant if relevant else 0.0}
+            "facet_rr": sum(1.0 / r for r in first if r) / n_facets}
+
+
+def graded_ndcg(ranked: list[str], rel: dict[str, int], *, k: int = 10) -> float:
+    """nDCG with graded relevance (gain 2^g - 1, so a 2 is worth three 1s); unjudged units count 0.
+
+    The ideal is the k best grades among all judged units for the query.
+    """
+    def dcg(gains: list[int]) -> float:
+        return sum((2 ** g - 1) / math.log2(i + 2) for i, g in enumerate(gains[:k]))
+
+    ideal = dcg(sorted(rel.values(), reverse=True))
+    return dcg([rel.get(d, 0) for d in ranked]) / ideal if ideal else 0.0
+
+
+def precision_at(ranked: list[str], rel: dict[str, int], *, k: int = 10, min_grade: int = 1) -> float:
+    """Share of the top k graded at least `min_grade`."""
+    top = ranked[:k]
+    return sum(rel.get(d, 0) >= min_grade for d in top) / len(top) if top else 0.0
 
 
 def paired_bootstrap(a: list[float], b: list[float], *, iters: int = 2000,

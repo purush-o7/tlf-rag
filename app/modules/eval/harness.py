@@ -228,7 +228,8 @@ def _scenario_section(num: int, scen: dict) -> list[str]:
 
 
 def report(settings: Settings, corpus: dict, goldset_n: int, gold: dict, scen: dict | None,
-           frame_ms: list[float], cost: dict, multifacet: list[str] | None = None) -> str:
+           frame_ms: list[float], cost: dict, multifacet: list[str] | None = None,
+           usage_log: list[dict] | None = None) -> str:
     """Leads with what TLF is for (multi-facet answers, then their retrieval), then the scenarios,
     then single-unit lookup. `multifacet` is the markdown from `multifacet_harness.report_sections`."""
     L = ["# Evaluation", "",
@@ -246,7 +247,11 @@ def report(settings: Settings, corpus: dict, goldset_n: int, gold: dict, scen: d
         L += _scenario_section(num, scen) + [""]
         num += 1
     L += _gold_section(num, goldset_n, gold, frame_ms)
-    L += ["", "## Cost of this run", "",
-          f"{cost.get('calls', 0)} LLM calls, {cost.get('input_tokens', 0):,} input and "
-          f"{cost.get('output_tokens', 0):,} output tokens (cached stages are not re-billed)."]
+    L += ["", "## Cost", "",
+          "LLM usage of each run that made calls (cached stages are never re-billed, so a re-score "
+          "costs nothing but Voyage):", "", "| date | what ran | calls | input tokens | output tokens |",
+          "|---|---|---|---|---|"]
+    for u in usage_log or [{"date": "this run", "note": "", **cost}]:
+        L.append(f"| {u['date']} | {u.get('note', '')} | {u.get('calls', 0):,} | "
+                 f"{u.get('input_tokens', 0):,} | {u.get('output_tokens', 0):,} |")
     return "\n".join(L) + "\n"

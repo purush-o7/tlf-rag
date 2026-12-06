@@ -11,9 +11,10 @@ Building a question:
      message a trader would send, without the passages' wording, and states what a good analysis
      needs from each of the three angles (the FACETS).
 
-Judging relevance: the top results of every method are pooled and the LLM grades each pooled unit
-against each facet 0/1/2, so no method's own notion of similarity defines the answer key (the seed
-units are graded 2 for their own facet).
+Judging relevance: the top results of every method are pooled and the LLM reads each pooled unit in full
+(the same text an answer would see) and grades it 0/1/2 for the situation OVERALL and against each
+facet, so no method's own notion of similarity defines the answer key. The overall grade credits a
+passage useful for an aspect outside the three facets. The seed units are graded 2 for their own facet.
 """
 
 from __future__ import annotations
@@ -25,6 +26,7 @@ from collections import Counter
 import numpy as np
 
 from app.integrations.llm import AsyncLLM
+from app.modules.answer.service import SOURCE_CHARS
 from app.modules.corpus.store import Unit
 from app.modules.retrieval.index import CorpusIndex
 
@@ -60,8 +62,9 @@ GRADE_SCHEMA = {
             "items": {
                 "type": "object",
                 "properties": {"n": {"type": "integer"},
+                               "overall": {"type": "integer"},
                                "f": {"type": "array", "items": {"type": "integer"}}},
-                "required": ["n", "f"],
+                "required": ["n", "overall", "f"],
                 "additionalProperties": False,
             },
         }
@@ -185,24 +188,35 @@ async def generate(index: CorpusIndex, llm: AsyncLLM, anchors: list[int], done: 
 
 def grade_prompt(question: dict, units: list[Unit]) -> str:
     facets = "\n".join(f"F{j + 1} ({f['lens']}): {f['need']}" for j, f in enumerate(question["facets"]))
-    blocks = "\n\n".join(f"[{n}] {_passage(u, 500)}" for n, u in enumerate(units, 1))
+    blocks = "\n\n".join(f"[{n}] {_passage(u, SOURCE_CHARS)}" for n, u in enumerate(units, 1))
     return (
         f"SITUATION:\n\"\"\"\n{question['situation']}\n\"\"\"\n\n"
-        f"A good analysis of this situation needs these facets:\n{facets}\n\n"
+        f"Angles a full analysis of this situation covers:\n{facets}\n\n"
         f"PASSAGES:\n{blocks}\n\n"
-        f"For every passage give `f`: {len(question['facets'])} integers, one per facet in order:\n"
-        "  2 = the passage directly teaches what this facet needs (an analyst would cite it for it);\n"
-        "  1 = related and partly useful for this facet;\n"
-        "  0 = not useful for this facet.\n"
-        "Judge each passage on its own merits; old examples count when the idea transfers. "
-        "Return one item per passage number.")
+        "For every passage give:\n"
+        "- overall: how useful the passage is for analysing THIS situation as a whole, including "
+        "aspects not listed among the angles. 2 = central, an analyst would cite it; 1 = relevant "
+        "background, partly useful; 0 = not useful.\n"
+        f"- f: {len(question['facets'])} integers, one per angle in order. 2 = the passage teaches the "
+        "idea this angle needs; 1 = related and partly useful for it; 0 = not useful for it. An angle "
+        "describes a kind of idea: a passage teaching the same idea through a different example, era "
+        "or wording counts fully.\n"
+        "Read each passage in full and judge it on its own merits; old examples count when the idea "
+        "transfers. Return one item per passage number.")
 
 
-async def grade(question: dict, units: list[Unit], llm: AsyncLLM, *, batch: int = 20,
-                effort: str = "low") -> dict[str, list[int]]:
-    """{unit id: [grade per facet]} for the given units, judged in batches."""
+def _clamp(x) -> int:
+    try:
+        return max(0, min(2, int(x)))
+    except (TypeError, ValueError):
+        return 0
+
+
+async def grade(question: dict, units: list[Unit], llm: AsyncLLM, *, batch: int = 10,
+                effort: str = "low") -> dict[str, dict]:
+    """{unit id: {"overall": 0-2, "f": [0-2 per angle]}} for the given units, judged in batches."""
     n_f = len(question["facets"])
-    out: dict[str, list[int]] = {}
+    out: dict[str, dict] = {}
     for start in range(0, len(units), batch):
         chunk = units[start:start + batch]
         d = await llm.json(grade_prompt(question, chunk), GRADE_SCHEMA, system=SYSTEM, effort=effort,
@@ -210,11 +224,30 @@ async def grade(question: dict, units: list[Unit], llm: AsyncLLM, *, batch: int 
         for item in d.get("grades", []):
             n = item.get("n")
             if isinstance(n, int) and 1 <= n <= len(chunk):
-                f = [max(0, min(2, int(x))) for x in item.get("f", [])][:n_f]
-                out[chunk[n - 1].id] = f + [0] * (n_f - len(f))
+                f = [_clamp(x) for x in item.get("f", [])][:n_f]
+                out[chunk[n - 1].id] = {"overall": _clamp(item.get("overall")), "f": f + [0] * (n_f - len(f))}
         for u in chunk:                                   # a passage the grader skipped counts as 0
-            out.setdefault(u.id, [0] * n_f)
-    for j, f in enumerate(question["facets"]):            # the seed always fully covers its facet
+            out.setdefault(u.id, {"overall": 0, "f": [0] * n_f})
+    for j, f in enumerate(question["facets"]):            # the seed always fully covers its angle
         if f["seed"] in out:
-            out[f["seed"]][j] = 2
+            out[f["seed"]]["f"][j] = 2
     return out
+
+
+def agreement(first: list[int], second: list[int], levels: int = 3) -> dict[str, float]:
+    """How far two gradings of the same items agree: exact share, within-one share, and Cohen's
+    quadratic-weighted kappa (1 = perfect, 0 = chance level)."""
+    n = len(first)
+    if not n:
+        return {"n": 0, "exact": 0.0, "within_1": 0.0, "kappa": 0.0}
+    exact = sum(a == b for a, b in zip(first, second)) / n
+    within = sum(abs(a - b) <= 1 for a, b in zip(first, second)) / n
+    w = [[(i - j) ** 2 / (levels - 1) ** 2 for j in range(levels)] for i in range(levels)]
+    obs = [[0.0] * levels for _ in range(levels)]
+    for a, b in zip(first, second):
+        obs[a][b] += 1 / n
+    pa = [sum(obs[i]) for i in range(levels)]
+    pb = [sum(obs[i][j] for i in range(levels)) for j in range(levels)]
+    num = sum(w[i][j] * obs[i][j] for i in range(levels) for j in range(levels))
+    den = sum(w[i][j] * pa[i] * pb[j] for i in range(levels) for j in range(levels))
+    return {"n": n, "exact": exact, "within_1": within, "kappa": 1 - num / den if den else 1.0}

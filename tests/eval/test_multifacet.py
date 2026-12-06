@@ -3,8 +3,8 @@ import re
 
 import pytest
 
-from app.modules.eval import answer_judge, multifacet as mf, multifacet_harness as mfh
-from app.modules.eval.metrics import alpha_ndcg, facet_stats, paired_bootstrap
+from app.modules.eval import answer_judge, multifacet as mf, multifacet_harness as mfh, viewer
+from app.modules.eval.metrics import alpha_ndcg, facet_stats, graded_ndcg, paired_bootstrap, precision_at
 from app.modules.retrieval import frame
 from app.modules.retrieval.service import RetrievalService
 from tests.conftest import FakeVoyage
@@ -25,8 +25,24 @@ def test_facet_stats():
     assert s["facet_recall"] == pytest.approx(2 / 3)
     assert s["all_facets"] == 0.0
     assert s["facet_rr"] == pytest.approx((1 / 2 + 1 / 4) / 3)
-    assert s["precision"] == pytest.approx(3 / 4)
-    assert s["redundancy"] == pytest.approx(1 / 3)          # a2 adds nothing after a
+    assert set(s) == {"facet_recall", "all_facets", "facet_rr"}
+
+
+def test_graded_ndcg_and_precision_use_the_overall_grade():
+    rel = {"a": 2, "b": 1, "c": 0, "d": 2}
+    assert graded_ndcg(["a", "d", "b"], rel, k=3) == pytest.approx(1.0)
+    worse = graded_ndcg(["c", "b", "a"], rel, k=3)
+    assert 0 < worse < 1
+    assert graded_ndcg(["zzz"], rel) == 0.0                     # unjudged counts 0
+    assert precision_at(["a", "b", "c", "zzz"], rel, k=4) == pytest.approx(0.5)
+    assert precision_at(["a", "b", "c", "zzz"], rel, k=4, min_grade=2) == pytest.approx(0.25)
+
+
+def test_grader_agreement():
+    same = mf.agreement([0, 1, 2, 2, 0], [0, 1, 2, 2, 0])
+    assert same["exact"] == 1.0 and same["kappa"] == pytest.approx(1.0)
+    off = mf.agreement([0, 0, 2, 2], [2, 2, 0, 0])
+    assert off["kappa"] < 0 and off["within_1"] == 0.0
 
 
 def test_paired_bootstrap_sign():
@@ -75,7 +91,7 @@ class ScriptedLLM:
                     "needs": [{"id": i, "need": f"explain {i}"} for i in ids]}
         if schema is mf.GRADE_SCHEMA:
             n = len(re.findall(r"^\[\d+\] CONCEPT", prompt, re.M))
-            return {"grades": [{"n": i, "f": [1, 0, 0]} for i in range(1, n + 1)]}
+            return {"grades": [{"n": i, "overall": 1 + i % 2, "f": [1, 0, 0]} for i in range(1, n + 1)]}
         if schema is answer_judge.ANSWER_SCHEMA:
             return {"facets": [2, 1, 0], "grounded": 4, "depth": 3, "note": "ok"}
         if schema is answer_judge.PAIR_SCHEMA:
@@ -108,10 +124,10 @@ async def test_run_multifacet_end_to_end_offline_and_resumes_from_cache(index, s
     for q in qs.values():
         lenses = [f["lens"] for f in q["facets"]]
         assert len(lenses) == len(set(lenses)) == 3
-    qrels = json.loads((tmp_path / "qrels.json").read_text())
+    qrels = json.loads((tmp_path / "qrels_v2.json").read_text())
     for q in qs.values():                                   # seeds forced to 2 on their own facet
         for j, f in enumerate(q["facets"]):
-            assert qrels[q["id"]][f["seed"]][j] == 2
+            assert qrels[q["id"]][f["seed"]]["f"][j] == 2
     assert res["retrieval"]["tlf"]["runs"] == 2 and res["retrieval"]["dense"]["runs"] == 1
     assert res["retrieval"]["tlf-tags"]["runs"] == 2
     assert res["framing_tags"]["questions_per_lens"] == pytest.approx(1.5)
@@ -119,7 +135,11 @@ async def test_run_multifacet_end_to_end_offline_and_resumes_from_cache(index, s
     assert (tmp_path / "framings_tags_r1.json").exists()
     assert res["answers"]["tlf"]["coverage"] == pytest.approx(0.5)
     assert res["pairwise"]["tlf vs dense"]["score"] == pytest.approx(0.5)    # A wins both orders: split
-    assert "Multi-facet questions: answers" in "\n".join(mfh.report_sections(res))
+    md = "\n".join(mfh.report_sections(res))
+    assert "Multi-facet questions: retrieval" in md and "redundancy" not in md
+    assert res["grader"]["overall"]["n"] > 0 and "ndcg" in res["retrieval"]["tlf-tags"]
+    html = viewer.build_html(viewer.viewer_data(index, tmp_path, res, k=4))
+    assert "const D = {" in html and "mf-001" in html and "</script>" in html
 
     before = llm.calls
     await mfh.run_multifacet(svc, tmp_path, n=3, runs=2, k=4, answer_k=3, log=lambda *_: None)

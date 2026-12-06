@@ -12,6 +12,7 @@ lint-imports                            # layer contract; must pass before every
 python -m scripts.build_index           # embed units + tags (cached), save data/index/
 python -m scripts.build_tags --llm      # rebuild the tag vocabulary + lenses
 python -m scripts.run_eval --multifacet # multi-facet + scenarios + gold set -> docs/EVAL.md
+python -m scripts.build_viewer          # docs/eval_viewer.html from the cached multi-facet eval
 python -m app.modules.corpus.ingest.cli list|run|figures|dissect|status
 ```
 

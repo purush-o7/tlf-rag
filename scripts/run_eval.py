@@ -14,6 +14,7 @@ from __future__ import annotations
 import argparse
 import asyncio
 import json
+from datetime import date
 
 from app.core.settings import ROOT, get_settings
 from app.integrations.embeddings import Voyage
@@ -21,6 +22,7 @@ from app.integrations.llm import USAGE, AsyncLLM
 from app.modules.eval import goldset as gs
 from app.modules.eval import multifacet_harness as mfh
 from app.modules.eval.harness import FramingCache, prepare_framings, report, run_goldset, run_scenarios
+from app.modules.eval.viewer import write_viewer
 from app.modules.eval.scenarios import SCENARIOS
 from app.modules.retrieval.index import build_index
 from app.modules.retrieval.service import RetrievalService
@@ -69,14 +71,21 @@ async def main(args) -> None:
             print("\nmulti-facet questions")
             mf_res = await mfh.run_multifacet(svc, out / "multifacet", n=args.mf_size, runs=args.mf_runs)
 
+        usage_log = prev.get("usage_log", [])
+        if USAGE.calls:
+            usage_log.append({"date": date.today().isoformat(), "note": args.note,
+                              "calls": USAGE.calls, "input_tokens": USAGE.input_tokens,
+                              "output_tokens": USAGE.output_tokens})
         (out / "results.json").write_text(json.dumps(
-            {"goldset": gold_res, "scenarios": scen_res, "multifacet": mf_res, "frame_ms": cache.frame_ms},
-            indent=1, default=list,
+            {"goldset": gold_res, "scenarios": scen_res, "multifacet": mf_res, "frame_ms": cache.frame_ms,
+             "usage_log": usage_log}, indent=1, default=list,
             ensure_ascii=False))
         corpus = {"books": len(index.books), "units": len(index.units), "tags": len(index.tags)}
         md = report(s, corpus, len(gold), gold_res, scen_res, cache.frame_ms, vars(USAGE),
-                    mfh.report_sections(mf_res) if mf_res else None)
+                    mfh.report_sections(mf_res) if mf_res else None, usage_log)
         (ROOT / "docs" / "EVAL.md").write_text(md)
+        if mf_res and (out / "multifacet" / "rankings.json").exists():
+            print(f"wrote {write_viewer(index, out / 'multifacet', ROOT / 'docs' / 'eval_viewer.html', mf_res)}")
         print(f"\nwrote docs/EVAL.md and {out / 'results.json'}")
         print(f"LLM usage: {USAGE.calls} calls, {USAGE.input_tokens:,} in, {USAGE.output_tokens:,} out")
     finally:
@@ -91,4 +100,5 @@ if __name__ == "__main__":
     ap.add_argument("--mf-size", type=int, default=60, help="multi-facet questions to build")
     ap.add_argument("--mf-runs", type=int, default=3, help="framing runs per multi-facet question")
     ap.add_argument("--reuse", action="store_true", help="reuse goldset/scenario results.json")
+    ap.add_argument("--note", default="", help="what this run adds, for the cost log in EVAL.md")
     asyncio.run(main(ap.parse_args()))

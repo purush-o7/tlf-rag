@@ -123,11 +123,18 @@ The report is ordered by what TLF claims to do.
 
 - **Multi-facet questions** (`multifacet.py`, `multifacet_harness.py`): this is the main test. Each question is one plain message a trader might send ("…what does this mean?"). It is built from three passages in different lenses, so a full answer needs all three angles. The steps:
   - Claude picks an anchor passage plus two candidates from other lenses, writes the situation without the passages' wording, and states what a good analysis needs from each angle (the facets).
-  - Every method gets the same single question. The top 10 of every variant and every framing run are pooled, and Claude grades each pooled unit 0/1/2 against each facet.
-  - Retrieval is scored by α-nDCG@10 (a facet's gain halves each time it repeats), facet recall, all-facets@10, facet RR, precision and redundancy. TLF is framed 3 times per question and reported as the mean and the spread.
-  - Answers come from each method's top 8 with the `/ask` prompt. They are judged for facet coverage, groundedness (the judge sees the sources exactly as the answer model did) and depth.
-  - A blind pairwise judge then picks the better of two answers, labelled A and B, in both orders.
+  - Every method gets the same single question. The top 10 of every variant and every framing run are pooled. Claude reads each pooled passage in full, the same text an answer would see, and grades it 0/1/2 for **overall** usefulness to the situation (aspects outside the three angles count) and 0/1/2 for each angle (any example or wording that teaches the idea counts). A seeded sample of 200 passages is graded a second time, and the report gives the agreement (exact, within one, weighted kappa).
+  - Retrieval is scored with these metrics:
+    - **nDCG@10**: overall grades, gain 2^g − 1. It asks whether these are the most relevant passages, best first.
+    - **α-nDCG@10**: angle grades; an angle's gain halves each time it repeats. It rewards relevance plus spread across the angles.
+    - **Angles covered**: the share of angles with a grade-2 passage.
+    - **All 3**: whether every angle has one.
+    - **First-hit RR**: how high each angle's first grade-2 passage ranks.
+    - **P@10 ≥ 1** and **P@10 = 2**: the share of the top 10 graded at least 1, and exactly 2, overall.
+  - TLF is framed 3 times per question and reported as the mean and the spread.
   - Comparisons use a paired bootstrap over the same questions.
+  - `docs/eval_viewer.html` shows every question with each method's top 10 and every grade (`python -m scripts.build_viewer` rebuilds it).
+  - An earlier answer-level run is kept in the report: each method's top 8 answered with the `/ask` prompt, scored by an answer judge and a blind A/B judge.
 - **Ablations:** `tlf (no tag enrichment)` (enrich=0), the top 3 or 4 lenses only, lenses weighted 2+ only, and the raw-query lane. The tag-aware framing runs as `tlf-tags`, `tlf-tags, no tag lane` and `tlf-tags + rerank`, with its own 3 cached framing runs.
 - **Scenarios:** 38 situational questions, each with expected concepts. A Claude judge grades whether the top 12 covers them, and a corpus-coverage check flags expectations the corpus cannot meet.
 - **Gold set (lookup):** 160 units are sampled, stratified so each book has at least 5, and Claude writes one question per unit. The metrics are Recall@1/5/10, MRR and nDCG@10. This measures finding one passage from a paraphrase of it, which is not what TLF is built for, and it favours a single dense query.
