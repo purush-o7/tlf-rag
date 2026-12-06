@@ -37,6 +37,9 @@ class Settings(BaseSettings):
     data_dir: Path = DATA_DIR
 
     # --- retrieval (defaults tuned in the testbed; see docs/PIPELINE.md) ---
+    tag_framing: bool = False  # TLF framing reads the knowledge map (every tag per lens) and writes
+                               # search questions per lens in the corpus's own vocabulary
+    tag_lane: bool = True      # with tag_framing: also rank passages carrying the chosen tags
     pool: int = 15             # candidates per lens
     k_rrf: int = 10            # RRF constant for lens fusion
     tilt: float = 0.75         # share of lens weight from the LLM's importance score (rest uniform)

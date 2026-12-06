@@ -19,6 +19,7 @@ from app.integrations.embeddings import Voyage
 from app.modules.corpus.store import Book, Unit, load_books, load_units
 from app.modules.retrieval.bm25 import BM25
 from app.modules.tags import vocab as vocab_mod
+from app.modules.tags.lenses import LENSES
 
 logger = logging.getLogger(__name__)
 
@@ -46,6 +47,7 @@ class CorpusIndex:
     by_id: dict[str, int] = field(default_factory=dict)
     tag_pos: dict[str, int] = field(default_factory=dict)
     lens_rows: dict[str, np.ndarray] = field(default_factory=dict)
+    tag_units: dict[str, list[int]] = field(default_factory=dict)    # canonical tag -> unit rows
 
     def __post_init__(self):
         self.by_id = {u.id: i for i, u in enumerate(self.units)}
@@ -54,6 +56,27 @@ class CorpusIndex:
         for i, lens in enumerate(self.tag_lens):
             lens_rows.setdefault(lens, []).append(i)
         self.lens_rows = {k: np.array(v, dtype=np.int64) for k, v in lens_rows.items()}
+        self.tag_units = {t: [] for t in self.tags}
+        for row, u in enumerate(self.units):
+            for t in dict.fromkeys(u.tags):
+                if t in self.tag_units:
+                    self.tag_units[t].append(row)
+        self._knowledge_map = ""
+
+    def knowledge_map(self) -> str:
+        """Every lens with its hint and every canonical tag in it, most-used first, with passage counts.
+
+        This is what the tag-aware FRAME step reads to see what the corpus actually holds.
+        """
+        if not self._knowledge_map:
+            blocks = []
+            for lens, hint in LENSES.items():
+                tags = sorted((t for t, l in zip(self.tags, self.tag_lens) if l == lens),
+                              key=lambda t: (-len(self.tag_units[t]), t))
+                listed = ", ".join(f"{t} ({len(self.tag_units[t])})" for t in tags) or "(no material)"
+                blocks.append(f"### {lens}: {hint}\n{listed}")
+            self._knowledge_map = "\n\n".join(blocks)
+        return self._knowledge_map
 
     def resolve_tags(self, qvec: np.ndarray, lens: str, k: int) -> list[tuple[str, float]]:
         """Nearest canonical tags to a query vector, among the tags of one lens."""

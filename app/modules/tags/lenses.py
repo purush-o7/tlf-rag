@@ -1,7 +1,8 @@
 """The 15 lenses: each is one kind of question a reader can ask of a market situation.
 
-The labels and one-line hints are all the LLM sees when it frames a query; the tag vocabulary itself
-never enters a prompt (it is an embedded index the framed phrases are resolved against).
+Blind framing sends the LLM only these labels and one-line hints. Tag-aware framing (`tag_framing`)
+also sends the knowledge map, every canonical tag under each lens with its passage count, so the LLM
+writes its search questions in the corpus's own vocabulary (`retrieval/frame.py`).
 """
 
 LENSES: dict[str, str] = {

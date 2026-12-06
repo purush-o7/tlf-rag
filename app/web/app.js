@@ -67,15 +67,31 @@ function renderLenses(lenses) {
     fill.style.width = `${Math.round(l.share * 100)}%`;
     bar.append(fill);
     card.append(bar);
-    card.append(el("p", "mt-2 text-sm text-stone-700", l.phrase));
+    if (l.questions && l.questions.length) {
+      const list = el("ul", "mt-2 space-y-1 text-sm text-stone-700 list-disc pl-4");
+      for (const q of l.questions) list.append(el("li", "", q));
+      card.append(list);
+    } else {
+      card.append(el("p", "mt-2 text-sm text-stone-700", l.phrase));
+    }
     const tags = el("div", "mt-2 flex flex-wrap gap-1");
-    for (const t of l.resolved_tags) {
-      tags.append(el("span", "text-xs rounded bg-stone-100 px-1.5 py-0.5 font-mono", t.tag));
+    const chosen = (l.chosen_tags && l.chosen_tags.length)
+      ? l.chosen_tags.map((t) => `${t.tag} · ${t.passages}`)
+      : l.resolved_tags.map((t) => t.tag);
+    for (const t of chosen) {
+      tags.append(el("span", "text-xs rounded bg-stone-100 px-1.5 py-0.5 font-mono", t));
     }
     card.append(tags);
     wrap.append(card);
   }
   $("lenses-wrap").classList.remove("hidden");
+}
+
+function renderNotCovered(gaps) {
+  const node = $("not-covered");
+  if (!node) return;
+  node.textContent = gaps && gaps.length ? `Not in the books: ${gaps.join(", ")}.` : "";
+  node.classList.toggle("hidden", !(gaps && gaps.length));
 }
 
 function renderHits(hits, cited) {
@@ -131,6 +147,7 @@ $("form").addEventListener("submit", async (ev) => {
       : await api("/api/search", { query, mode, rerank, k: 10 });
     if (action === "ask") renderAnswer(d.answer, d.hits.length);
     renderLenses(d.lenses);
+    renderNotCovered(d.not_covered);
     renderHits(d.hits, d.cited);
     const parts = Object.entries(d.timings_ms).map(([k, v]) => `${k} ${Math.round(v)}ms`);
     $("timing").textContent = parts.join(" · ");

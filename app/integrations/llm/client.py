@@ -41,7 +41,8 @@ class Usage:
 USAGE = Usage()
 
 
-def _params(s: Settings, *, prompt, system, effort, max_tokens, schema, image=None) -> dict:
+def _params(s: Settings, *, prompt, system, effort, max_tokens, schema, image=None,
+            cache_system: bool = False) -> dict:
     content: list[dict] | str = prompt
     if image is not None:
         media_type, b64 = image
@@ -53,7 +54,9 @@ def _params(s: Settings, *, prompt, system, effort, max_tokens, schema, image=No
     p: dict = {"model": s.llm_model, "max_tokens": max_tokens,
                "messages": [{"role": "user", "content": content}], "output_config": output_config}
     if system:
-        p["system"] = system
+        # a long, stable system prompt (e.g. the knowledge map) is cached so repeat calls read it
+        p["system"] = ([{"type": "text", "text": system, "cache_control": {"type": "ephemeral"}}]
+                       if cache_system else system)
     if s.llm_fallbacks:
         p["betas"] = [_FALLBACK_BETA]
         p["fallbacks"] = "default"
@@ -105,9 +108,10 @@ class AsyncLLM:
         return r
 
     async def json(self, prompt: str, schema: dict, *, system: str | None = None,
-                   effort: str = "low", max_tokens: int = 8000) -> dict:
+                   effort: str = "low", max_tokens: int = 8000, cache_system: bool = False) -> dict:
         r = await self._create(**_params(self.s, prompt=prompt, system=system, effort=effort,
-                                         max_tokens=max_tokens, schema=schema))
+                                         max_tokens=max_tokens, schema=schema,
+                                         cache_system=cache_system))
         return _json(_text(r))
 
     async def text(self, prompt: str, *, system: str | None = None, effort: str = "medium",
