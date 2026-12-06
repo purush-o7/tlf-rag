@@ -1,9 +1,14 @@
-"""Test scenarios for the retrieval pipeline — realistic market situations a trader/analyst would
-describe in plain language. Each is tagged with an `axis` (asset class / theme) so weak-spot analysis
-can aggregate by axis, and an `expect` note (the concepts a good retrieval SHOULD surface) for judging.
+"""38 market situations a trader would describe in plain language, each with an `axis` (asset class or
+theme, for weak-spot analysis) and an `expect` note (concepts a good retrieval should surface; the
+judge treats it as a hint, not a key).
 
 Axes: equity, candlestick, price-action, options, futures, index-india, commodities, forex,
-psychology, adversarial (deliberately probes corpus limits — crypto / rates / microstructure).
+psychology, adversarial (probes the corpus's limits on purpose).
+
+Written for the original 44-book corpus. The open corpus here is mostly crowd psychology, speculation
+history, Dow theory and tape reading, so chart-pattern, candlestick, futures and options scenarios
+are expected to show corpus gaps. That is the point of keeping them: the report separates
+corpus gaps from retrieval gaps.
 """
 
 SCENARIOS = [
