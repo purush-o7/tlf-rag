@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TLF-RAG · Tag-guided Lens Fusion</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: { extend: { fontFamily: {
+        serif: ['"Iowan Old Style"', '"Palatino Linotype"', 'Georgia', 'serif'],
+        sans: ['ui-sans-serif', 'system-ui', '-apple-system', 'Segoe UI', 'sans-serif'],
+        mono: ['ui-monospace', 'SFMono-Regular', 'Menlo', 'monospace'] } } }
+    };
+  </script>
+  <style>
+    .cite { cursor: pointer; }
+    .cite:hover { text-decoration: underline; }
+    .flash { animation: flash 1.2s ease-out; }
+    @keyframes flash { from { background: #fef3c7; } to { background: transparent; } }
+  </style>
+</head>
+<body class="bg-stone-50 text-stone-800 font-sans antialiased">
+  <div class="max-w-5xl mx-auto px-5 py-10">
+
+    <header class="mb-8">
+      <h1 class="font-serif text-3xl text-stone-900">TLF-RAG</h1>
+      <p class="mt-1 text-stone-600">Tag-guided Lens Fusion over public-domain trading books and official
+        NSE/SEBI publications. Describe a market situation or ask a question.</p>
+      <p id="corpus" class="mt-2 text-sm text-stone-500"></p>
+    </header>
+
+    <form id="form" class="bg-white border border-stone-200 rounded-lg p-4 shadow-sm">
+      <label for="q" class="sr-only">Question or situation</label>
+      <textarea id="q" rows="3" maxlength="1000" required
+        class="w-full resize-y rounded-md border border-stone-300 p-3 focus:outline-none focus:ring-2 focus:ring-amber-600"
+        placeholder="e.g. Everyone is euphoric, prices only go up, and my neighbours are quitting their jobs to speculate."></textarea>
+      <div class="mt-3 flex flex-wrap items-center gap-3 text-sm">
+        <label class="flex items-center gap-2">Retrieval
+          <select id="mode" class="rounded-md border border-stone-300 px-2 py-1 bg-white">
+            <option value="tlf">TLF (lens fusion)</option>
+            <option value="hybrid">Hybrid (dense + BM25)</option>
+            <option value="dense">Dense</option>
+            <option value="bm25">BM25</option>
+          </select>
+        </label>
+        <label class="flex items-center gap-2"><input id="rerank" type="checkbox" checked
+          class="accent-amber-700"> Rerank</label>
+        <div class="ml-auto flex gap-2">
+          <button type="submit" data-action="search"
+            class="rounded-md border border-stone-300 px-4 py-1.5 hover:bg-stone-100">Search</button>
+          <button type="submit" data-action="ask"
+            class="rounded-md bg-amber-700 text-white px-4 py-1.5 hover:bg-amber-800">Answer</button>
+        </div>
+      </div>
+    </form>
+
+    <div id="status" class="mt-4 text-sm text-stone-500" role="status" aria-live="polite"></div>
+
+    <section id="answer-wrap" class="hidden mt-6 bg-white border border-stone-200 rounded-lg p-5 shadow-sm">
+      <h2 class="text-xs uppercase tracking-wide text-stone-500 mb-2">Answer</h2>
+      <div id="answer" class="font-serif text-lg leading-relaxed whitespace-pre-line"></div>
+    </section>
+
+    <section id="lenses-wrap" class="hidden mt-6">
+      <h2 class="text-xs uppercase tracking-wide text-stone-500 mb-2">How the query was framed</h2>
+      <div id="lenses" class="grid gap-2 sm:grid-cols-2"></div>
+    </section>
+
+    <section id="hits-wrap" class="hidden mt-6">
+      <div class="flex items-baseline justify-between mb-2">
+        <h2 class="text-xs uppercase tracking-wide text-stone-500">Sources</h2>
+        <span id="timing" class="text-xs text-stone-400 font-mono"></span>
+      </div>
+      <ol id="hits" class="space-y-3"></ol>
+    </section>
+
+    <footer class="mt-12 text-xs text-stone-400">
+      Education only, not financial advice. Old books describe old markets.
+      <a class="underline" href="/docs">API</a>
+    </footer>
+  </div>
+  <script src="/static/app.js"></script>
+</body>
+</html>
