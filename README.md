@@ -139,3 +139,5 @@ pytest -q && lint-imports
 TLF-RAG was extracted from a larger private project. The early commit history was reconstructed from that project, keeping only the parts that belong here: the book pipeline, the retrieval testbed and the RAG design notes, which now live in `docs/history/`. The data was filtered down to the openly licensed corpus.
 
 Nothing here is financial advice. The books are historical and educational texts.
+
+The seven books are in the public domain. The four NSE and SEBI documents are not: they are quoted in short, credited excerpts for non-commercial research and education, NSE and SEBI keep all rights, and their PDFs are not included. This project is not affiliated with either. Rights holders can ask for any text to be removed by opening an issue; see [data/SOURCES.md](data/SOURCES.md#rights-and-removal).

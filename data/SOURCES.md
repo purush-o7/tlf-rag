@@ -25,7 +25,19 @@ The Gutenberg texts keep the Project Gutenberg licence header. All seven works a
 | Circular SEBI/HO/MRD/TPD-1/P/CIR/2024/132, *Measures to Strengthen Equity Index Derivatives Framework* | SEBI | 2024 |
 | F&O weekly expiry rationalisation circular (NSE's implementation of the SEBI circular above) | NSE | 2024 |
 
-SEBI and NSE publish these free on [sebi.gov.in](https://www.sebi.gov.in) and [nseindia.com](https://www.nseindia.com) for investor education. The repository **does not include the PDFs**; it includes only the dissected units, which quote short passages. To re-run ingest on these documents, download them from the publisher and save them under `data/raw/official-free/` with the filenames listed in `catalog.yaml`. If you are a rights holder and want a unit removed, open an issue.
+SEBI and NSE publish these free on [sebi.gov.in](https://www.sebi.gov.in) and [nseindia.com](https://www.nseindia.com) for investor education. The repository **does not include the PDFs**; it includes only the dissected units, which quote short passages. To re-run ingest on these documents, download them from the publisher and save them under `data/raw/official-free/` with the filenames listed in `catalog.yaml`.
+
+These four documents are **not** in the public domain. NSE and SEBI keep all rights in them. This project is not affiliated with or endorsed by either of them.
+
+## Rights and removal
+
+The excerpts from the NSE and SEBI documents are short, credited to their publisher by the unit's slug, and used only for non-commercial research and investor education. They appear in:
+
+- the dissected units in `data/processed/`;
+- the eval data in `data/eval/`, where passages are quoted to grade retrieval;
+- the passage excerpts in `docs/eval_viewer.html`.
+
+If you hold rights in any text here and want it removed, open an issue on the repository naming the document or unit. It will be taken out of the units, the index, the eval data and the viewer, and the change noted here.
 
 ## Not included
 
