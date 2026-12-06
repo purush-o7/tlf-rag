@@ -1,0 +1,21 @@
+# Architecture contracts, enforced. `lint-imports` exits non-zero on a breach.
+#
+#   pip install -r requirements-dev.txt && lint-imports
+
+[importlinter]
+root_package = app
+include_external_packages = False
+
+[importlinter:contract:layers]
+name = Entry point > eval > answer > retrieval > tags > corpus > integrations > core
+type = layers
+layers =
+    app.main
+    app.modules.eval
+    app.modules.answer
+    app.modules.retrieval
+    app.modules.tags
+    app.modules.corpus
+    app.integrations
+    app.core
+
