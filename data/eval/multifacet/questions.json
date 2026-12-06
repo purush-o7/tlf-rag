@@ -1,0 +1,1262 @@
+{
+ "mf-001": {
+  "facets": [
+   {
+    "lens": "behavioral-bias",
+    "need": "Explain how one payoff you already got can anchor a holder to vague promises of more, so they keep waiting on hope when the only sensible move is to take what they have and leave.",
+    "seed": "mackay-1841-extraordinary-popular-delusions/29_george-agricola/p000/4"
+   },
+   {
+    "lens": "risk",
+    "need": "Explain that when a company keeps putting off independent checks of its claims, that is a major risk red flag. Real confidence should welcome scrutiny, so stalling means the position should be cut or cut down.",
+    "seed": "mackay-1841-extraordinary-popular-delusions/37_jean-delisle/p000/3"
+   },
+   {
+    "lens": "trader-psychology",
+    "need": "Explain how crowds pour money into a story that promises big profits but gives no real business details, driven by fear of missing out instead of research, and why their buying proves nothing about the stock's value.",
+    "seed": "mackay-1841-extraordinary-popular-delusions/05_money-mania-the-mississippi-scheme/p011/1"
+   }
+  ],
+  "id": "mf-001",
+  "situation": "I hold an Indian SME-listed infra stock that paid a fat special dividend last year. Since then, management keeps hinting at a huge new venture it won't describe, \"details next quarter\", and has twice postponed the independent audit SEBI ordered. Meanwhile retail buyers keep piling in on Telegram tips. I've already been paid once and I'm tempted to stay for the next payout. How should I think about this?"
+ },
+ "mf-002": {
+  "facets": [
+   {
+    "lens": "crowd-psychology",
+    "need": "Explain that a group of credentialed experts is still a crowd: their shared forecasts or consensus on complex, many-variable questions aren't reliably better than anyone else's, so waiting for expert agreement isn't a sound basis for a decision.",
+    "seed": "lebon-1895-the-crowd/12_chapter-iv/p001/4"
+   },
+   {
+    "lens": "news-reaction",
+    "need": "Explain that a trade should be built on your own study of whether overall conditions and the specific company's value are improving, and on whether the price is cheap or expensive relative to that value, not on guessing near-term direction, and that if the case holds you can wait patiently through a lack of price movement.",
+    "seed": "nelson-1903-abc-of-stock-speculation/21_chapter-xxxiii/p006/1"
+   },
+   {
+    "lens": "risk",
+    "need": "Explain that a trader must commit to a conviction they have earned, add only when confident, and cut losses quickly when proven wrong, without letting fear of being wrong turn into indecision or open-ended waiting.",
+    "seed": "lefevre-1923-reminiscences-of-a-stock-operator/02_er-three/p000/1"
+   }
+  ],
+  "id": "mf-002",
+  "situation": "Every brokerage strategist has a different Nifty target for 2027, and the economists polled are split almost evenly on whether the RBI cuts in February. I'm holding HDFC Bank, down 6% since I bought, and keep waiting for the experts to agree before adding or exiting. Last week's credit growth and deposit numbers looked decent, though. How should I think about this?"
+ },
+ "mf-003": {
+  "facets": [
+   {
+    "lens": "india-context",
+    "need": "Explain that when an index's major swings in both directions are much smaller than in the previous cycle, the market is likely forecasting a stretch of flat, uneventful business conditions rather than a boom or a slump, so the narrow Nifty range is a signal in itself and not just a lack of signal.",
+    "seed": "hamilton-1922-stock-market-barometer/19_chapter-xx/p000/1"
+   },
+   {
+    "lens": "price-action",
+    "need": "Explain that a stock can break suddenly out of a long, narrow trading range on unusually heavy volume, that this can mark the end of quiet accumulation and the start of a large move, and that a quiet market is therefore no reason to stop watching.",
+    "seed": "wyckoff-1910-studies-in-tape-reading/02_sp-us/p001/2"
+   },
+   {
+    "lens": "risk",
+    "need": "Explain the discipline of getting out quickly if the breakout trade goes against the entry, and of holding a winning position instead of taking a small early profit, as opposed to the amateur habit of holding losers and cutting winners short.",
+    "seed": "hamilton-1922-stock-market-barometer/06_chapter-vii/p001/2"
+   }
+  ],
+  "id": "mf-003",
+  "situation": "Nifty has been stuck in a tight band for almost a year, with monthly swings of barely 3-4%, about half of what we saw in 2020-22, while GDP and earnings growth look merely okay. Most traders I know have stopped bothering. Yesterday a mid-cap capital-goods stock that sat in a narrow range for months jumped 6% on five times normal volume. I bought some. How should I think about this?"
+ },
+ "mf-004": {
+  "facets": [
+   {
+    "lens": "macro-intermarket",
+    "need": "Explain how authorities that see a large, committed flow of participants raise levies on it, because demand that doesn't respond to price lets them collect revenue without shrinking activity, and what that says about who reliably profits from the crowd.",
+    "seed": "mackay-1841-extraordinary-popular-delusions/45_relics/p000/2"
+   },
+   {
+    "lens": "india-context",
+    "need": "Explain how public confidence in a popular opportunity can stay intact even when hard evidence shows the real payoff is much smaller than the story, and even when officials take a large cut, as long as hopeful stories keep the narrative going.",
+    "seed": "mackay-1841-extraordinary-popular-delusions/05_money-mania-the-mississippi-scheme/p009/2"
+   },
+   {
+    "lens": "trader-psychology",
+    "need": "Explain how fear of missing out makes people from every social layer chase access to a hot speculative vehicle, putting up with costs, delays and loss of dignity, which leaves demand insensitive to friction and is a warning sign of mania.",
+    "seed": "mackay-1841-extraordinary-popular-delusions/05_money-mania-the-mississippi-scheme/p003/2"
+   }
+  ],
+  "id": "mf-004",
+  "situation": "India hiked STT on index options again and exchanges raised transaction fees, yet retail F&O volumes on Nifty and Bank Nifty hit fresh records this month. SEBI's own study shows about nine in ten retail traders lose money, but my friends are still opening new accounts and begging for Telegram tips. How should I read this?"
+ },
+ "mf-005": {
+  "facets": [
+   {
+    "lens": "news-reaction",
+    "need": "Explain how staged or manufactured evidence of success, such as demos, sales or orders that look real but are engineered, can make a fraudulent or unproven venture look credible, and why visible 'proof' needs independent checking before anyone trusts it.",
+    "seed": "mackay-1841-extraordinary-popular-delusions/29_george-agricola/p000/3"
+   },
+   {
+    "lens": "trader-psychology",
+    "need": "Explain how endorsements from respected or authoritative figures pile up and reinforce one another, so a claim feels widely confirmed even though none of the endorsers has independently checked the underlying facts.",
+    "seed": "mackay-1841-extraordinary-popular-delusions/37_jean-delisle/p000/1"
+   },
+   {
+    "lens": "behavioral-bias",
+    "need": "Explain the sunk-cost or escalation-of-commitment trap, where investors who have already lost money add more capital to the failing position instead of reassessing it on current evidence, often egged on by like-minded peers.",
+    "seed": "mackay-1841-extraordinary-popular-delusions/21_basil-valentine/p001/0"
+   }
+  ],
+  "id": "mf-005",
+  "situation": "A Mumbai-listed smallcap claiming a green-hydrogen breakthrough ran live plant demos and announced big export orders. Brokers, finfluencers and two ex-bureaucrats on its board all vouched for it, and the stock tripled. Now a forensic report says those orders were round-tripped through related parties. Holders in my WhatsApp group are buying more after the 40% drop. How should I think about this?"
+ },
+ "mf-006": {
+  "facets": [
+   {
+    "lens": "options",
+    "need": "Explain that setting out to make the market pay for a fixed personal expense, on a deadline, is a well-known source of losses because it makes the trader force trades and take too much risk when the market isn't offering the opportunity.",
+    "seed": "lefevre-1923-reminiscences-of-a-stock-operator/07_r-twelve/p001/4"
+   },
+   {
+    "lens": "price-action",
+    "need": "Explain how heavy selling at low prices in several leading related stocks, with little buying support underneath, confirms that weakness is broad-based and gives early warning of further decline instead of a buyable dip.",
+    "seed": "wyckoff-1910-studies-in-tape-reading/00_library-of-the-university-of-california/p007/0"
+   },
+   {
+    "lens": "trend-framework",
+    "need": "Explain that a stock which turns down after a long rise and manages only small rallies has shifted its prevailing trend downward, so the trader should follow the price action rather than look for reasons or tips that it is cheap.",
+    "seed": "lefevre-1923-reminiscences-of-a-stock-operator/10_entvfour/p000/4"
+   }
+  ],
+  "id": "mf-006",
+  "situation": "I need ₹12 lakh by March for my daughter's college fees and don't want to touch my F&O margin, so I plan to earn it trading bank stocks. Problem: HDFC Bank has drifted lower for weeks with only feeble bounces, and now ICICI and Axis are printing heavy block sales near their lows. Friends say it's a great dip to buy. How should I think about this?"
+ },
+ "mf-007": {
+  "facets": [
+   {
+    "lens": "price-action",
+    "need": "Explain that steady buying that shows up on dips can be a large holder or operator covering earlier short sales to make the stock look defended, which stops panic selling and new shorting while that holder keeps selling into rallies. Support like this is not proof of genuine accumulation.",
+    "seed": "lefevre-1923-reminiscences-of-a-stock-operator/09_r-fifteen/p010/3"
+   },
+   {
+    "lens": "behavioral-bias",
+    "need": "Explain the anchoring bias of treating a stock as a bargain just because it is well below a recent high, when the earlier price is not evidence of value.",
+    "seed": "lefevre-1923-reminiscences-of-a-stock-operator/09_r-fifteen/p006/4"
+   },
+   {
+    "lens": "trend-framework",
+    "need": "Explain that a single stock can be propped up or pushed around during short-term or secondary moves, but no operator can override the primary trend of the broader market, so the index's downtrend still matters most.",
+    "seed": "hamilton-1922-stock-market-barometer/07_chapter-viii/p000/0"
+   }
+  ],
+  "id": "mf-007",
+  "situation": "A smallcap defence stock I hold ran from ₹400 to ₹780. It has since slid to ₹640, while the Nifty Smallcap index keeps making lower lows. Every time it dips near ₹640, large blocks show up on the bid and it bounces. My Telegram groups say it's a steal at 18% off the high, and people are adding. How should I think about this?"
+ },
+ "mf-008": {
+  "facets": [
+   {
+    "lens": "risk",
+    "need": "Explain that positions bought on tips or hearsay are guesses that should have had a preset, tight exit, because small capped losses are survivable while holding an unprotected position out of conviction turns a minor loss into a large one.",
+    "seed": "nelson-1903-abc-of-stock-speculation/05_chapter-xi/p000/2"
+   },
+   {
+    "lens": "price-action",
+    "need": "Explain that an unusually violent, high-volume one-day surge after a long, extended advance often marks exhaustion or a climax of the trend rather than the start of a new leg, so buying into it carries heightened reversal risk.",
+    "seed": "wyckoff-1910-studies-in-tape-reading/01_iooo/p002/2"
+   },
+   {
+    "lens": "trader-psychology",
+    "need": "Explain that adding to a position on a tip, outside one's own tested method, is gambling on hope rather than trading with an edge, and that the trader should diagnose exactly why this loss happened so it becomes a lesson in what not to do.",
+    "seed": "lefevre-1923-reminiscences-of-a-stock-operator/02_er-three/p003/3"
+   }
+  ],
+  "id": "mf-008",
+  "situation": "After a ten-month climb, a defence PSU stock I own jumped 14% in a single session on huge volume amid talk of a big order win, and I doubled my position on a WhatsApp group tip that day. It's down 22% since. I never set an exit level, and the group says to sit tight until the contract is announced. How should I think about this?"
+ },
+ "mf-009": {
+  "facets": [
+   {
+    "lens": "trader-psychology",
+    "need": "Explain how hope led the holder to read vague, discouraging signals as encouragement and keep holding a losing position despite repeated warnings, until one shocking, undeniable event forced a sudden, total reversal into capitulation.",
+    "seed": "mackay-1841-extraordinary-popular-delusions/15_raymond-lulli/p000/0"
+   },
+   {
+    "lens": "price-action",
+    "need": "Explain that a price level held up by artificial or one-off buying, such as a company buyback, isn't real demand, and that once the support is withdrawn the price sags and breaks the defended level with no buyers underneath.",
+    "seed": "lefevre-1923-reminiscences-of-a-stock-operator/09_r-fifteen/p016/1"
+   },
+   {
+    "lens": "trend-framework",
+    "need": "Explain that steady weakness in a stock while well-informed insiders are selling is a sign of distribution that often comes before the bad news, so the price action was a warning to act on well before the announcement.",
+    "seed": "lefevre-1923-reminiscences-of-a-stock-operator/09_r-fifteen/p005/3"
+   }
+  ],
+  "id": "mf-009",
+  "situation": "I held an Indian mid-cap EV parts maker from ₹900. It slid for months while promoters quietly cut their stake, and I took the CEO's vague 'temporary headwinds' remark as bullish. Once the company's buyback finished, the stock fell through the ₹620 buyback price with no bids. Yesterday it announced losing its biggest customer, and I dumped everything in a panic. How should I think about this?"
+ },
+ "mf-010": {
+  "facets": [
+   {
+    "lens": "trend-framework",
+    "need": "The analysis must tell apart the kinds of groups in this market: a mixed, anonymous mass of retail traders who answer to no one, and organized, accountable participants like funds and institutions. It must explain how that difference shapes the way each group behaves and how far its actions can be trusted as a signal.",
+    "seed": "lebon-1895-the-crowd/09_chapter-i/p000/0"
+   },
+   {
+    "lens": "india-context",
+    "need": "The analysis must explain how volume relates to the price trend: volume naturally grows in advancing markets as paper profits pull in more speculative money, and late in a bull phase people tend to trade beyond their real means. So high turnover alone does not prove the rally is sound and may signal a late stage.",
+    "seed": "hamilton-1922-stock-market-barometer/11_chapter-xii/p001/1"
+   },
+   {
+    "lens": "trader-psychology",
+    "need": "The analysis must explain why experienced traders become more doubtful as bullish opinion gets more widespread, and why they question the obvious consensus reading. It must also warn that this contrarian instinct can itself be wrong or move prices.",
+    "seed": "selden-1912-psychology-of-the-stock-market/01_inverted-reasoning-and-its-consequences/p000/1"
+   }
+  ],
+  "id": "mf-010",
+  "situation": "Indian smallcaps have rallied about 30% since July and NSE cash-market turnover keeps hitting records, mostly from new retail accounts trading on Telegram and YouTube tips, while mutual funds and FPIs have been quiet net sellers. Everyone in my office is bullish, and my broker says the huge volumes prove the rally is healthy. How should I think about this?"
+ },
+ "mf-011": {
+  "facets": [
+   {
+    "lens": "behavioral-bias",
+    "need": "Explain that a craze that only appeals to one narrow group, and can't spread to the wider public, usually burns out quickly because how long a trend lasts depends on how broadly it can be taken up.",
+    "seed": "mackay-1841-extraordinary-popular-delusions/45_relics/p053/0"
+   },
+   {
+    "lens": "price-action",
+    "need": "Explain that a moderately traded stock is easy for a few players to push up or down, so a sharp move in such a name may come from engineered buying and selling rather than real demand.",
+    "seed": "lefevre-1923-reminiscences-of-a-stock-operator/00_stock/p002/2"
+   },
+   {
+    "lens": "india-context",
+    "need": "Explain that large holders of a thinly traded stock may be unable to sell their positions because there aren't enough buyers to absorb them, so the quoted price can't actually be realized at size.",
+    "seed": "lefevre-1923-reminiscences-of-a-stock-operator/09_r-fifteen/p015/0"
+   }
+  ],
+  "id": "mf-011",
+  "situation": "A small esports and gaming company on India's NSE SME platform has tripled in three weeks on Instagram and Telegram buzz among college-age traders. Mutual funds and older investors won't touch it, daily volumes are modest but steady, and promoters still hold about 70%. My friends are calling it the next multibagger and piling in. How should I think about this?"
+ },
+ "mf-012": {
+  "facets": [
+   {
+    "lens": "crowd-psychology",
+    "need": "Explain that vague, emotionally charged buzzwords move crowds through the images and hopes they call up, not through what they actually mean, and that this kind of excitement doesn't respond to factual or logical argument.",
+    "seed": "lebon-1895-the-crowd/06_chapter-ii/p000/0"
+   },
+   {
+    "lens": "india-context",
+    "need": "Explain that a sudden jump to unusually heavy volume while the price stays in a narrow range may mean a large operator is creating activity to draw in outside buyers and distribute shares, so the trader should be cautious until price clearly breaks out on rising volume.",
+    "seed": "wyckoff-1910-studies-in-tape-reading/02_sp-us/p005/3"
+   },
+   {
+    "lens": "risk",
+    "need": "Explain that a position bought on tips or rumours is a guess and should be protected by a tight predefined exit, because small, regular losses can be survived while holding on out of overconfidence leads to large losses.",
+    "seed": "nelson-1903-abc-of-stock-speculation/05_chapter-xi/p000/2"
+   }
+  ],
+  "id": "mf-012",
+  "situation": "A small-cap Indian IT services firm announced a pivot to \"sovereign AI\" and \"agentic solutions\" with no revenue details. It hit upper circuits for a week. Now daily volume has jumped from a few thousand shares to several lakh, but the price has been stuck in a narrow 3% band. Telegram groups keep calling it the next AI multibagger. I bought on a tip. How should I think about this?"
+ },
+ "mf-013": {
+  "facets": [
+   {
+    "lens": "india-context",
+    "need": "Explain what happens when short interest is larger than the shares actually available to deliver: holders can push the price almost anywhere, shorts face ruin, and the people engineering such a move often get hurt too, which is why it is rare and why a strong squeeze usually stops before the stock is fully cornered.",
+    "seed": "nelson-1903-abc-of-stock-speculation/17_chapter-xxix/p000/3"
+   },
+   {
+    "lens": "trader-psychology",
+    "need": "Explain the psychology of a late, accelerating advance: few or shallow pullbacks push the shorts into panic covering, and onlookers who were waiting for a dip end up chasing at any price, so part of the rally comes from forced and emotional buying rather than fresh value.",
+    "seed": "selden-1912-psychology-of-the-stock-market/00_the-speculative-cycle/p000/3"
+   },
+   {
+    "lens": "risk",
+    "need": "Explain why allowing short selling makes a market more stable, because shorts must eventually buy back and that demand cushions declines, so banning shorting would remove a support and could make later falls sharper and less orderly.",
+    "seed": "hamilton-1922-stock-market-barometer/07_chapter-viii/p001/1"
+   }
+  ],
+  "id": "mf-013",
+  "situation": "A thinly floated NSE mid-cap in the F&O segment has rallied 70% in two weeks. Shares to borrow under SLB have dried up, short sellers seem unable to find stock to close their positions, and every dip gets bought instantly as retail chases the move. Some people on social media now want SEBI to ban shorting in stocks like this. How should I think about this?"
+ },
+ "mf-014": {
+  "facets": [
+   {
+    "lens": "macro-intermarket",
+    "need": "Explain that harsh rules or crackdowns on a popular speculative behaviour usually only hold it down while enforcement stays strict and personal, and the behaviour tends to come back once enforcement relaxes or the authority changes, so a fall in activity after regulation does not mean the underlying appetite is gone.",
+    "seed": "mackay-1841-extraordinary-popular-delusions/45_relics/p066/2"
+   },
+   {
+    "lens": "trend-framework",
+    "need": "Explain that market confidence swings over multi-year cycles from despair to overconfidence and back, so a long calm period with rising speculative participation points to a late, overconfident phase where a sharp reversal or panic becomes more likely.",
+    "seed": "nelson-1903-abc-of-stock-speculation/08_chapter-xviii/p000/1"
+   },
+   {
+    "lens": "options",
+    "need": "Explain that selling uncovered calls caps the gain at the premium received but leaves the seller exposed to unlimited losses if the underlying rises above the strike plus premium, so steady small income can hide a large tail risk.",
+    "seed": "nse-nifty-banknifty-option-strategies/00_pages/p001/4"
+   }
+  ],
+  "id": "mf-014",
+  "situation": "After SEBI's F&O curbs, Bank Nifty options volumes fell hard. Now they're back near record highs, there's talk the regulator may ease some rules, and after a long, calm stretch my trading group is again selling uncovered Bank Nifty calls every week for 'easy premium', saying the index can't jump much. How should I think about this?"
+ },
+ "mf-015": {
+  "facets": [
+   {
+    "lens": "news-reaction",
+    "need": "Explain that a fraud can keep taking money from believers for a long time while suspicion slowly builds, and that authorities usually act only once public complaints become loud and consistent. The arrest is therefore a late confirmation of harm that has already happened, not an early warning.",
+    "seed": "mackay-1841-extraordinary-popular-delusions/23_the-marechal-de-rays/p001/1"
+   },
+   {
+    "lens": "risk",
+    "need": "Explain why anyone who offers to manage other people's money and promises steady, certain returns should be treated as a red flag: no one can reliably predict markets, and a person who truly could would trade for themselves instead of seeking clients.",
+    "seed": "nelson-1903-abc-of-stock-speculation/07_chapter-xv/p001/2"
+   },
+   {
+    "lens": "price-action",
+    "need": "Explain that a price floor held up by one interested party's buying is artificial, and that when that buying stops the stock falls through the old floor to new lows with almost no buyers, showing there was never real demand underneath.",
+    "seed": "lefevre-1923-reminiscences-of-a-stock-operator/09_r-fifteen/p016/1"
+   }
+  ],
+  "id": "mf-015",
+  "situation": "For months a Telegram advisory group ran clients' trading accounts and promised 5% a month, mostly by buying one SME stock that never fell below ₹180. Complaints kept piling up on social media until SEBI issued an interim order and police arrested the promoter and the advisor. The stock has now hit its lower circuit six days in a row and sits at ₹110. I still hold some. How should I think about this?"
+ },
+ "mf-016": {
+  "facets": [
+   {
+    "lens": "options",
+    "need": "Explain how adding a protective put to a long index future creates a synthetic long call, with capped downside and open-ended upside, including how the breakeven (future price plus put premium) and the maximum loss (future price plus premium minus strike) are worked out.",
+    "seed": "nse-nifty-banknifty-option-strategies/00_pages/p001/0"
+   },
+   {
+    "lens": "behavioral-bias",
+    "need": "Explain that major moves tend to overshoot once too many participants crowd onto one side, so heavy bullish consensus and stretched long positioning are a warning that the market may be overbought and open to a sharp reversal that professionals take advantage of.",
+    "seed": "hamilton-1922-stock-market-barometer/07_chapter-viii/p000/1"
+   },
+   {
+    "lens": "risk",
+    "need": "Explain the rule to cut losses quickly and let profits run, and how most traders do the opposite by taking small gains early and holding on to losers, so the real task is to stay in a winning trade while keeping the possible loss strictly limited.",
+    "seed": "nelson-1903-abc-of-stock-speculation/01_chapter-ii/p001/2"
+   }
+  ],
+  "id": "mf-016",
+  "situation": "I went long Bank Nifty futures near 52,000, and after a two-month rally on rate-cut hopes it's now around 58,500. Everyone in my trading groups and at the office is bullish, and retail long positioning in derivatives looks like a record. Part of me wants to book the gain now, but I hate the idea of missing more upside. How should I think about this?"
+ },
+ "mf-017": {
+  "facets": [
+   {
+    "lens": "price-action",
+    "need": "Explain that price and volume action can be deliberately staged to show strength to people watching the chart, and that this kind of move only holds if real demand or a true underlying story backs it, so the trader has to judge whether the strength is real or just put on show.",
+    "seed": "lefevre-1923-reminiscences-of-a-stock-operator/09_r-fifteen/p009/3"
+   },
+   {
+    "lens": "india-context",
+    "need": "Explain that large operators often buy quietly first and then push the price up so that a speculative public, which buys rising prices rather than falling ones, will take the stock off their hands, so retail buying that grows after each up-move can point to distribution rather than lasting strength.",
+    "seed": "nelson-1903-abc-of-stock-speculation/18_chapter-xxx/p001/1"
+   },
+   {
+    "lens": "crowd-psychology",
+    "need": "Explain that paid tip services selling 'advance' or 'inside' information cannot reliably produce profits and often exist to draw in gullible buyers, so heavy tip promotion is a warning sign and not a reason to buy.",
+    "seed": "nelson-1903-abc-of-stock-speculation/14_chapter-xxvi/p000/0"
+   }
+  ],
+  "id": "mf-017",
+  "situation": "A small-cap Indian pharma stock has jumped about 60% in three weeks, closing at the upper circuit most days on steadily rising volume. Paid Telegram and WhatsApp groups are pushing it with 'insider' targets of another doubling, and retail traders I know keep buying after every up-day. There's been no new order, approval or earnings news. How should I think about this rally?"
+ },
+ "mf-018": {
+  "facets": [
+   {
+    "lens": "risk",
+    "need": "Explain the risk of an authority that can punish or restrain people on suspicion alone, with no outside check, no duty to justify itself and no compensation if it is wrong. Show how this makes the timing, length and outcome of the action unpredictable for anyone exposed to it.",
+    "seed": "lebon-1895-the-crowd/11_chapter-iii/p001/2"
+   },
+   {
+    "lens": "price-action",
+    "need": "Explain that stocks move each other and that one dominant, heavily weighted stock or group can push the whole market up or down. This means a single stock's chart or the index's chart can mislead unless the analyst reads the whole market together.",
+    "seed": "wyckoff-1910-studies-in-tape-reading/02_sp-us/p003/2"
+   },
+   {
+    "lens": "trend-framework",
+    "need": "Explain the difference between the main market trend and short-term or secondary moves. Forces hitting individual stocks or groups can cause sharp temporary drops and shake out weak holders without changing the broad bull or bear direction.",
+    "seed": "hamilton-1922-stock-market-barometer/07_chapter-viii/p000/0"
+   }
+  ],
+  "id": "mf-018",
+  "situation": "SEBI just passed an ex-parte interim order against a big Indian conglomerate's promoters over suspected price rigging. Their accounts are frozen, there was no hearing, and the probe has no end date. The group's stocks fell 18% in two sessions, and because they're heavy index weights, the Nifty dropped 2%. Social media says the whole bull market is cracking. How should I think about this?"
+ },
+ "mf-019": {
+  "facets": [
+   {
+    "lens": "trader-psychology",
+    "need": "Explain that a speculative mania shows itself when the public pours money into vague, unexplained, or doubtful ventures with no real scrutiny, so huge oversubscription points to crowd excitement, not to business quality.",
+    "seed": "mackay-1841-extraordinary-popular-delusions/06_list-of-bubbles/p000/0"
+   },
+   {
+    "lens": "trend-framework",
+    "need": "Explain that insiders and large holders aim to unload big positions onto many public buyers at the best price, often after a markup and then on the way down, so steady selling on heavy volume while retail buys the dips looks like distribution.",
+    "seed": "lefevre-1923-reminiscences-of-a-stock-operator/09_r-fifteen/p010/0"
+   },
+   {
+    "lens": "risk",
+    "need": "Explain how price support after an issue lists, such as the underwriter or syndicate keeping a short or stabilising position, can keep a new stock steady for a while and build false confidence, and what it means when that support stops.",
+    "seed": "lefevre-1923-reminiscences-of-a-stock-operator/09_r-fifteen/p014/2"
+   }
+  ],
+  "id": "mf-019",
+  "situation": "Indian SME IPOs keep getting subscribed 300–500 times even when the prospectus barely explains what the company does. One 'diversified trading and infra solutions' firm listed 90% up last month. The issue's market maker held the price steady for the first few weeks, but now it's sliding every day on heavy volume while retail keeps buying the dips. How should I read this?"
+ },
+ "mf-020": {
+  "facets": [
+   {
+    "lens": "trend-framework",
+    "need": "The analysis must separate the market's movements by timescale: day-to-day noise, a secondary correction lasting weeks to months, and the multi-year primary trend. It should judge whether a three-week pullback after a long advance looks like a secondary reaction within the main trend or a reversal of it.",
+    "seed": "hamilton-1922-stock-market-barometer/03_chapter-iv/p000/0"
+   },
+   {
+    "lens": "price-action",
+    "need": "The analysis must use volume to confirm or question the trend. In a healthy uptrend, pullbacks come on lighter volume than the advances and later swings make new highs. If they don't, the trend's strength is in question.",
+    "seed": "wyckoff-1910-studies-in-tape-reading/02_sp-us/p006/2"
+   },
+   {
+    "lens": "risk",
+    "need": "The analysis must explain that the main trend of a stock's price follows its underlying value and earnings. A stock whose fundamentals are still improving but falls along with the broad market can be bought on that dip and held until its price reflects its value, rather than judged by price moves alone.",
+    "seed": "nelson-1903-abc-of-stock-speculation/21_chapter-xxxiii/p006/0"
+   }
+  ],
+  "id": "mf-020",
+  "situation": "Nifty has dropped about 6% over three weeks after a two-year rally, and daily moves are swinging 1-2% either way. Volume on the down days has been noticeably thinner than during the summer advance. Larsen & Toubro fell with everything else even though its order book and earnings keep growing. Friends are calling it the start of a bear market. How should I think about this?"
+ },
+ "mf-021": {
+  "facets": [
+   {
+    "lens": "behavioral-bias",
+    "need": "Explain how sudden speculative wealth distorts judgment and drives status-seeking spending, so that conspicuous lifestyle upgrades bought with paper gains are a sign of mania-stage excess rather than lasting prosperity.",
+    "seed": "mackay-1841-extraordinary-popular-delusions/05_money-mania-the-mississippi-scheme/p004/1"
+   },
+   {
+    "lens": "trader-psychology",
+    "need": "Explain how social proof and contagion make even self-described skeptics give up and buy late in a speculative boom, and why critics converting into buyers suggests the crowd is nearly all in.",
+    "seed": "mackay-1841-extraordinary-popular-delusions/05_money-mania-the-mississippi-scheme/p003/1"
+   },
+   {
+    "lens": "trend-framework",
+    "need": "Explain how a sudden surge in second-tier or thematic stocks while the main index leaders stall can signal that large holders are quietly distributing the leaders while attention is on the hot names, which points to a late-stage or topping market.",
+    "seed": "wyckoff-1910-studies-in-tape-reading/00_library-of-the-university-of-california/p004/3"
+   }
+  ],
+  "id": "mf-021",
+  "situation": "Nifty heavyweights like Reliance and HDFC Bank have gone nowhere for two months, but defence and railway PSU stocks keep jumping 5-8% a day. A colleague who made ₹3 crore on Mazagon Dock just put money down on a luxury villa and a golf club membership, and two friends who called this a bubble in October bought in last week. How should I think about this?"
+ },
+ "mf-022": {
+  "facets": [
+   {
+    "lens": "crowd-psychology",
+    "need": "Explain that a crowd can swing from condemning to celebrating the same figure or asset very fast, without the underlying facts changing much, so the new enthusiasm says more about how unstable crowd mood is than about real value.",
+    "seed": "mackay-1841-extraordinary-popular-delusions/46_burns/p000/2"
+   },
+   {
+    "lens": "price-action",
+    "need": "Explain that a sudden, unusually violent move on heavy volume after a long decline or advance often marks the end of that trend, a climax or exhaustion point, rather than proof that a new trend has started.",
+    "seed": "wyckoff-1910-studies-in-tape-reading/01_iooo/p002/2"
+   },
+   {
+    "lens": "risk",
+    "need": "Explain that trying to capture the exact bottom or the exact top is a risk-management mistake, and that taking profits or exiting before the full move ends is a sound, lasting approach rather than a missed opportunity.",
+    "seed": "lefevre-1923-reminiscences-of-a-stock-operator/09_r-fifteen/p003/1"
+   }
+  ],
+  "id": "mf-022",
+  "situation": "I hold an Indian mid-cap infrastructure stock that slid 45% over three months after fraud allegations, while forums called the founder a crook. Yesterday it jumped 19% on record volume after a vague company clarification, and the same forums now praise him as a visionary. I'm close to breakeven and hoping it gets back to its old high. How should I think about this?"
+ },
+ "mf-023": {
+  "facets": [
+   {
+    "lens": "india-context",
+    "need": "Explain that when insiders sell quietly after the business turns worse, the stock falls from real oversupply, and that management blaming short sellers or speculators with reassuring statements is a common way to stop outside holders from selling, not evidence that the business is sound.",
+    "seed": "lefevre-1923-reminiscences-of-a-stock-operator/09_r-fifteen/p018/0"
+   },
+   {
+    "lens": "risk",
+    "need": "Explain that splits and bonus issues change only the share count and per-share price, not the company's value, and are often used to make a stock look cheaper and easier for the public to buy, which can help holders who want to sell.",
+    "seed": "lefevre-1923-reminiscences-of-a-stock-operator/10_entvfour/p000/2"
+   },
+   {
+    "lens": "trend-framework",
+    "need": "Explain how a long sideways range during which informed holders are steadily reducing their positions works as distribution rather than accumulation, warning of a coming decline before the bad news is public.",
+    "seed": "hamilton-1922-stock-market-barometer/16_chapter-xvii/p001/3"
+   }
+  ],
+  "id": "mf-023",
+  "situation": "A midcap auto-parts stock I hold traded flat in a tight band for four months while quarterly shareholding showed promoter stake slipping from 62% to 55%. Then they announced a 1:5 split plus a 1:1 bonus, and the stock fell 14% in two sessions. The MD told CNBC-TV18 that short sellers are hammering it and business has never been better. How should I think about this?"
+ },
+ "mf-024": {
+  "facets": [
+   {
+    "lens": "macro-intermarket",
+    "need": "Explain that wage and price gains pushed through by policy, without matching gains in real output or productivity, create an inflated, partly illusory prosperity whose costs eventually come due, and that the market tends to discount this ahead of time.",
+    "seed": "hamilton-1922-stock-market-barometer/16_chapter-xvii/p000/1"
+   },
+   {
+    "lens": "behavioral-bias",
+    "need": "Explain that in an easy, broad bull market driven by inflation, a trader should keep profiting while also watching for the turn, and should not become loyal to the bullish side or follow the crowd's consensus.",
+    "seed": "lefevre-1923-reminiscences-of-a-stock-operator/08_fourteen/p001/3"
+   },
+   {
+    "lens": "news-reaction",
+    "need": "Explain that decisions should rest on whether general conditions and each company's real value are actually improving (for example, volumes and real earnings rather than nominal revenue), and on whether the price is cheap or expensive relative to that value, rather than on guessing direction.",
+    "seed": "nelson-1903-abc-of-stock-speculation/21_chapter-xxxiii/p006/1"
+   }
+  ],
+  "id": "mf-024",
+  "situation": "Since the 8th Pay Commission payout and the new state minimum-wage rules, Nifty consumption names have run hard. My FMCG and auto holdings are up 30%. Revenue growth looks strong, but most of it comes from price hikes. Volumes are barely moving, and output per worker hasn't improved. Everyone on my desk says to stay long the consumption boom. How should I think about this?"
+ },
+ "mf-025": {
+  "facets": [
+   {
+    "lens": "news-reaction",
+    "need": "The analysis must explain how an anonymous, unverifiable claim can spread quickly through a crowd and become everyone's main topic, with its mystery and lack of a source making it spread faster instead of making people doubt it.",
+    "seed": "mackay-1841-extraordinary-popular-delusions/33_the-rosicrucians/p000/3"
+   },
+   {
+    "lens": "trend-framework",
+    "need": "The analysis must explain that prices tend to peak when a story is most widely known and loudly repeated, so the trader should judge this case on its own facts and ask what comes next instead of extrapolating the current excitement.",
+    "seed": "selden-1912-psychology-of-the-stock-market/03_confusing-the-present-with-the-futurediscounting/p001/4"
+   },
+   {
+    "lens": "price-action",
+    "need": "The analysis must explain the contrarian principle that the broad public tends to buy at the wrong time, so heavy buying by inexperienced participants is a reason to consider selling into strength rather than adding.",
+    "seed": "nelson-1903-abc-of-stock-speculation/01_chapter-ii/p001/1"
+   }
+  ],
+  "id": "mf-025",
+  "situation": "An unsigned post on X and Telegram claimed a big foreign fund is quietly building a stake in a small-cap Indian defence stock I already own. There's no filing and no name, but it has hit the upper circuit three days running. Every WhatsApp group and business channel is talking about it, and friends who never trade are now buying. How should I think about this?"
+ },
+ "mf-026": {
+  "facets": [
+   {
+    "lens": "options",
+    "need": "Explain that every trade has unavoidable fixed costs (brokerage, taxes and levies, the bid-ask spread) that must be covered before any real profit exists, and that calling a gross-flat result 'break-even' is self-deception that adds up to a real net loss across many trades.",
+    "seed": "wyckoff-1910-studies-in-tape-reading/00_library-of-the-university-of-california/p005/3"
+   },
+   {
+    "lens": "risk",
+    "need": "Explain that the displayed price isn't the price you actually get: execution delay, fast-moving markets and your own order's market impact cause slippage, which quietly eats into a short-term scalping strategy built on small moves.",
+    "seed": "lefevre-1923-reminiscences-of-a-stock-operator/01_ter-two/p000/1"
+   },
+   {
+    "lens": "crowd-psychology",
+    "need": "Explain that hoping a losing position will recover is a natural human bias that works against the trader, making them hold losers longer than they should and turn small losses into large ones.",
+    "seed": "lefevre-1923-reminiscences-of-a-stock-operator/04_chaptereight/p006/4"
+   }
+  ],
+  "id": "mf-026",
+  "situation": "I scalp Bank Nifty weekly options, about 15-20 trades a day. My trading screen says I'm roughly flat for the month, but my broker ledger shows me down ₹38,000. On expiry days my fills often come a few ticks worse than the price I clicked, and when a position goes against me I usually sit with it, waiting for it to come back. How should I think about this?"
+ },
+ "mf-027": {
+  "facets": [
+   {
+    "lens": "price-action",
+    "need": "Explain that artificially supported or engineered prices hold only while the support lasts, and that once it stops the price moves toward what long-term holders judge the business is worth based on its returns.",
+    "seed": "nelson-1903-abc-of-stock-speculation/21_chapter-xxxiii/p004/0"
+   },
+   {
+    "lens": "risk",
+    "need": "Explain how underwriters over-allot a new issue to create a short position that lets them buy shares to defend the price at no cost, so the steady early trading reflected engineered support rather than real demand.",
+    "seed": "lefevre-1923-reminiscences-of-a-stock-operator/09_r-fifteen/p014/2"
+   },
+   {
+    "lens": "behavioral-bias",
+    "need": "Explain that paid tip sources are unreliable guides who tend to explain moves only after they happen, so their hindsight claims should be discounted compared with honest, independent advice.",
+    "seed": "nelson-1903-abc-of-stock-speculation/21_chapter-xxxiii/p000/2"
+   }
+  ],
+  "id": "mf-027",
+  "situation": "A fintech IPO I got on NSE held almost exactly at its ₹420 issue price for the first month, even on weak market days. The day the lead managers' stabilisation window closed, it began sliding and is now down 18%. The Telegram channels that called it a multibagger before listing now say they 'saw the fall coming.' How should I think about this?"
+ },
+ "mf-028": {
+  "facets": [
+   {
+    "lens": "risk",
+    "need": "Explain that scaling up a tested, rule-based approach is reasonable only if risk per trade stays in proportion to the larger capital, and that the edge comes from following your own system, not other people's tips or opinions.",
+    "seed": "lefevre-1923-reminiscences-of-a-stock-operator/00_stock/p000/3"
+   },
+   {
+    "lens": "trader-psychology",
+    "need": "Explain that a short burst of high returns shouldn't set the target, and that aiming for modest, sustainable annual returns, with the same care you'd use running a business, does better over time than chasing quick doubling.",
+    "seed": "nelson-1903-abc-of-stock-speculation/06_chapter-xii/p000/2"
+   },
+   {
+    "lens": "behavioral-bias",
+    "need": "Explain that even an independent, disciplined trader can be pulled off course by a confident, persuasive person, and that this pull is a behavioural risk worth guarding against on purpose.",
+    "seed": "lefevre-1923-reminiscences-of-a-stock-operator/07_r-twelve/p000/1"
+   }
+  ],
+  "id": "mf-028",
+  "situation": "I've been trading a simple breakout rule on Nifty midcap stocks with ₹2 lakh and I'm up 35% in four months. Now I'm planning to put ₹20 lakh into it. A very convincing guy in my Telegram trading group says that with that much capital I should follow his calls and aim to double it by March. How should I think about this?"
+ },
+ "mf-029": {
+  "facets": [
+   {
+    "lens": "trader-psychology",
+    "need": "Explain that the trader must recognize his own urge to trade constantly and his weaknesses toward temptation, and deliberately set up safeguards (such as staying away from the trading screen) so he only acts when conditions are genuinely right.",
+    "seed": "lefevre-1923-reminiscences-of-a-stock-operator/08_fourteen/p000/3"
+   },
+   {
+    "lens": "options",
+    "need": "Explain how regulators raised minimum index derivative contract sizes and limited weekly expiries to curb frequent, low-premium expiry-day speculation, and what that means for the capital at risk per trade for a retail options buyer.",
+    "seed": "sebi-2024-index-derivatives-circular-mirror/00_full-text/p000/4"
+   },
+   {
+    "lens": "behavioral-bias",
+    "need": "Explain that financial media and market promoters have a built-in incentive to stay optimistic because the industry earns from drawing public money into securities, so constant bullish commentary should be discounted rather than treated as an independent signal.",
+    "seed": "nelson-1903-abc-of-stock-speculation/08_chapter-xviii/p002/2"
+   }
+  ],
+  "id": "mf-029",
+  "situation": "Since the new rules made Nifty contracts much bigger and cut weekly expiries to one benchmark, my usual cheap out-of-the-money call punts on Tuesday expiry now need several times the capital per lot. I still open the trading app every hour, and every business channel and Telegram tipster keeps saying Nifty will make new highs, so buy every dip. How should I think about this?"
+ },
+ "mf-030": {
+  "facets": [
+   {
+    "lens": "trend-framework",
+    "need": "Explain how two failed attempts at the same high in an index, together with a related index that already peaked earlier, can mark the end of a primary advance, and why a long topping phase gives holders time to exit near the highs.",
+    "seed": "hamilton-1922-stock-market-barometer/13_chapter-xiv/p000/4"
+   },
+   {
+    "lens": "india-context",
+    "need": "Explain that strength in a few stocks being pushed up can hide heavy selling elsewhere at a major turning point, so volume and breadth across the whole market must be checked rather than trusting a few leaders.",
+    "seed": "wyckoff-1910-studies-in-tape-reading/01_iooo/p000/4"
+   },
+   {
+    "lens": "behavioral-bias",
+    "need": "Explain how holding a position biases a trader's reading of the evidence, leading them to argue that prices will keep rising after a long advance instead of judging warning signs objectively.",
+    "seed": "selden-1912-psychology-of-the-stock-market/02_they/p000/1"
+   }
+  ],
+  "id": "mf-030",
+  "situation": "Bank Nifty topped in August and hasn't recovered, but Nifty pushed back to its September high twice this quarter and stalled both times. Two heavyweights keep getting bid up while most midcaps are falling on heavy turnover. I'm still fully long and keep telling myself the third try will break out. How should I read this?"
+ },
+ "mf-031": {
+  "facets": [
+   {
+    "lens": "behavioral-bias",
+    "need": "Explain that a move that has run too far, with one side crowded by retail buyers acting on tips instead of their own research, creates an overextended market that experienced players test or trade against, and that the uninformed crowd usually ends up paying for it.",
+    "seed": "hamilton-1922-stock-market-barometer/07_chapter-viii/p000/1"
+   },
+   {
+    "lens": "price-action",
+    "need": "Explain that obvious clusters of stop-loss orders can be deliberately targeted, so a sharp dip that triggers stops and then reverses may be a shakeout of weak holders rather than a real change in trend, and that this affects where and how stops should be placed.",
+    "seed": "nelson-1903-abc-of-stock-speculation/21_chapter-xxxiii/p004/1"
+   },
+   {
+    "lens": "risk",
+    "need": "Explain that position size must be cut back as capital shrinks, and that raising size after losses to recover them is over-trading that often leads to ruin.",
+    "seed": "wyckoff-1910-studies-in-tape-reading/00_library-of-the-university-of-california/p002/1"
+   }
+  ],
+  "id": "mf-031",
+  "situation": "A PSU defence stock I hold ran up about 80% in two months, and every Telegram group and half my office piled in. Yesterday it dropped 9% in the last hour, hit my stop almost to the rupee, and today it recovered most of that. Earlier this year I doubled my position size after some losses to win the money back. How should I think about this?"
+ },
+ "mf-032": {
+  "facets": [
+   {
+    "lens": "crowd-psychology",
+    "need": "Explain how people in an excited crowd stop thinking for themselves and act on suggestion, so they feel their harmful or irrational actions are a righteous duty, and why that conviction says nothing about whether the actions are sound.",
+    "seed": "lebon-1895-the-crowd/10_chapter-ii/p000/0"
+   },
+   {
+    "lens": "price-action",
+    "need": "Explain that stocks with moderate but not deep liquidity are the easiest to push up or down a few points on purpose, so a sharp move in such a name may be engineered by whoever coordinates the flows rather than driven by real demand.",
+    "seed": "lefevre-1923-reminiscences-of-a-stock-operator/00_stock/p002/2"
+   },
+   {
+    "lens": "options",
+    "need": "Explain that prices eventually move back toward underlying earning value, and that when that value is hard to work out the swings become more violent, raising the risk for speculators, especially those using leverage or margin.",
+    "seed": "nelson-1903-abc-of-stock-speculation/16_chapter-xxviii/p000/2"
+   }
+  ],
+  "id": "mf-032",
+  "situation": "A mid-sized NSE SME stock that usually trades a few lakh shares a day has jumped 180% in three weeks. Telegram groups coordinate the buying and call holding it a duty to 'protect retail from the operators,' and they swarm anyone who points out the company's losses and unclear accounts. Some of my friends are in it. How should I think about this?"
+ },
+ "mf-033": {
+  "facets": [
+   {
+    "lens": "india-context",
+    "need": "The analysis must explain that sharp intraday or short-term swings with no news usually come from shifts in traders' sentiment rather than from changes in the company's fundamentals, while only the broad, months-long trend reliably follows earnings and financial conditions.",
+    "seed": "selden-1912-psychology-of-the-stock-market/00_the-speculative-cycle/p000/0"
+   },
+   {
+    "lens": "price-action",
+    "need": "The analysis must explain that stop-loss orders often cluster at predictable levels and that larger players or specialists can push price just far enough to trigger them before it reverses, so a quick dip and recovery may be a deliberate run on stops rather than real selling.",
+    "seed": "nelson-1903-abc-of-stock-speculation/21_chapter-xxxiii/p004/1"
+   },
+   {
+    "lens": "crowd-psychology",
+    "need": "The analysis must explain that traders tend to shrug off small losses and then panic out of much larger ones, so dropping stops entirely risks letting a loss grow until it wipes out the account, while small stopped-out losses keep total losses manageable.",
+    "seed": "nelson-1903-abc-of-stock-speculation/04_chapter-x/p000/2"
+   }
+  ],
+  "id": "mf-033",
+  "situation": "Tata Motors fell 6% in the first hour on Thursday with no news. That hit my stop 2% below my entry, and then the stock recovered fully by the close. The quarterly numbers and guidance haven't changed. Now I'm tempted to stop using stops and just hold through dips, but a friend who does that is sitting on a 15% loss he swears he'll ride out. How should I think about this?"
+ },
+ "mf-034": {
+  "facets": [
+   {
+    "lens": "macro-intermarket",
+    "need": "Explain how a bull market can keep running during a period of leftover inflation after a crisis, while a later reckoning from money-printing and heavy foreign debts can still come, and how history suggests that tightening and deflation happen over years rather than right away.",
+    "seed": "hamilton-1922-stock-market-barometer/16_chapter-xvii/p001/0"
+   },
+   {
+    "lens": "risk",
+    "need": "Explain that being right about the long-term direction is not enough, and that a trader should wait for the price action to confirm a turn before building a large bearish position, instead of adding heavily too early.",
+    "seed": "lefevre-1923-reminiscences-of-a-stock-operator/04_chaptereight/p001/0"
+   },
+   {
+    "lens": "trader-psychology",
+    "need": "Explain how holding a position biases a person's reading of the market toward what they hope or expect, and how stubbornly sticking to an earlier call is a major cause of speculative losses, so the analysis has to be judged with an unbiased mind.",
+    "seed": "hamilton-1922-stock-market-barometer/11_chapter-xii/p001/2"
+   }
+  ],
+  "id": "mf-034",
+  "situation": "The S&P 500 keeps hitting new highs even as gold sets records and heavily indebted emerging economies struggle to refinance their dollar loans. I've been short since the summer because I'm convinced years of easy money have to end in a painful tightening, and I'm down 12%. Everyone around me says the rally can't stop, and I'm tempted to double my short. How should I think about this?"
+ },
+ "mf-035": {
+  "facets": [
+   {
+    "lens": "news-reaction",
+    "need": "Explain how a sincere, reputable believer paired with a partner who fabricates supporting evidence makes a fraud more believable, because the honest party's real conviction and reputation vouch for the made-up proof, and how a fraud allegation should be judged with that pairing in mind.",
+    "seed": "mackay-1841-extraordinary-popular-delusions/30_dr-dee-and-edward-kelly/p000/3"
+   },
+   {
+    "lens": "behavioral-bias",
+    "need": "Explain how a person's real, proven expertise gets inflated into a belief that they can't be wrong, so followers credit claims far beyond what the person has actually shown and dismiss evidence against them.",
+    "seed": "mackay-1841-extraordinary-popular-delusions/11_albertus-magnus-and-thomas-aquinas/p000/0"
+   },
+   {
+    "lens": "crowd-psychology",
+    "need": "Explain how backing from a well-connected patron and the visible involvement of prominent people creates social proof that pulls in followers and keeps a crowd committed even after doubts appear.",
+    "seed": "mackay-1841-extraordinary-popular-delusions/40_cagliostro/p002/2"
+   }
+  ],
+  "id": "mf-035",
+  "situation": "An NSE-listed small-cap battery maker, founded by a respected IIT scientist, claimed a solid-state breakthrough. This week a short-seller report said his co-founder's lab test data was fabricated, and the stock fell 35%. Still, well-known investors who came in after a famous billionaire backed it aren't selling, and retail forums insist the scientist can't be wrong. How should I think about this?"
+ },
+ "mf-036": {
+  "facets": [
+   {
+    "lens": "options",
+    "need": "Explain that even a trader whose market view is consistently correct remains exposed to sudden, unforeseeable shock events that can erase a large share of accumulated gains, so such losses reflect irreducible tail risk rather than a flawed read of the market.",
+    "seed": "lefevre-1923-reminiscences-of-a-stock-operator/08_fourteen/p001/2"
+   },
+   {
+    "lens": "trend-framework",
+    "need": "Explain that a sharp shock-driven selloff occurring inside an established primary uptrend often proves to be only a severe secondary reaction, after which the main trend can resume, so the drop alone does not signal that the bull market has ended.",
+    "seed": "hamilton-1922-stock-market-barometer/01_chapter-ii/p000/2"
+   },
+   {
+    "lens": "crowd-psychology",
+    "need": "Explain that in a panic, forced sellers who need cash push prices below underlying value because of uncertainty rather than fundamentals, and that investors holding liquid reserves can profit by buying from them while the outlook still looks unclear.",
+    "seed": "hamilton-1922-stock-market-barometer/08_chapter-ix/p001/0"
+   }
+  ],
+  "id": "mf-036",
+  "situation": "I'd been right on the Nifty all year, long and up nicely, then an overnight cross-border missile strike gapped the index down 6% and wiped out most of my gains in two sessions. Brokers are issuing margin calls, mutual fund redemptions are spiking, and everyone's dumping banks and PSUs at any price. A friend sitting on cash is quietly buying. How should I think about this?"
+ },
+ "mf-037": {
+  "facets": [
+   {
+    "lens": "price-action",
+    "need": "Explain how insiders giving stock to officials without real payment and secretly selling their own shares back to the company is fraud that destroys trust in the company and in the wider market, and why a formal investigation that exposes it can set off a broad loss of confidence.",
+    "seed": "mackay-1841-extraordinary-popular-delusions/06_list-of-bubbles/p003/1"
+   },
+   {
+    "lens": "news-reaction",
+    "need": "Explain that an investor who bought on fundamental value should go back to why they bought instead of reacting to investigation headlines and rumors, since the market has already priced in such news, and should hold enough margin or pay in full so they can sit through swings.",
+    "seed": "hamilton-1922-stock-market-barometer/21_chapter-xxii/p001/4"
+   },
+   {
+    "lens": "trend-framework",
+    "need": "Explain how forced liquidation and lenders calling loans in a panic push even good-quality stocks below their real value, often first, because they are the easiest to sell, which creates a gap between price and value in sound holdings.",
+    "seed": "hamilton-1922-stock-market-barometer/08_chapter-ix/p000/1"
+   }
+  ],
+  "id": "mf-037",
+  "situation": "SEBI's probe into a mid-cap infra group found promoters gave shares to officials' relatives for almost nothing and quietly sold their own stake back through the company's buyback. The stock is down 45%, lenders are calling loans against pledged shares, and solid large caps are getting sold too. My cement holding, bought on valuation, is down 18% on headlines alone. How should I think about this?"
+ },
+ "mf-038": {
+  "facets": [
+   {
+    "lens": "risk",
+    "need": "Explain that a position moving against you shows the reason for the trade was wrong. Holding on and hoping for a recovery is how a small, manageable loss turns into a large one that wipes out many small gains. Sound practice is to cut losing trades quickly and keep only the winners running.",
+    "seed": "nelson-1903-abc-of-stock-speculation/01_chapter-ii/p001/2"
+   },
+   {
+    "lens": "india-context",
+    "need": "Explain how to read the prevailing trend from the sequence of swing highs and lows. When rallies fail below earlier peaks and declines break earlier troughs, the main trend is down. A long position held against that trend should not be defended, and the analysis should separate a real change in trend from a temporary counter-move.",
+    "seed": "nelson-1903-abc-of-stock-speculation/02_chapter-viii/p000/1"
+   },
+   {
+    "lens": "options",
+    "need": "Explain the payoff of selling an out-of-the-money call against a long futures position. The premium only slightly lowers the breakeven and gives limited income, while the downside if the index keeps falling stays essentially uncapped. Upside is also capped at the strike, so the overlay does not hedge a falling position.",
+    "seed": "nse-nifty-banknifty-option-strategies/00_pages/p001/1"
+   }
+  ],
+  "id": "mf-038",
+  "situation": "I went long Bank Nifty futures near 52,000 three weeks ago and I'm now down about 1,200 points. Every rally since then has stalled below the previous peak, and each dip has gone under the last bottom. I don't want to book the loss, so I'm planning to sell out-of-the-money calls against the position to collect premium and lower my breakeven while I wait for a recovery. How should I think about this?"
+ },
+ "mf-039": {
+  "facets": [
+   {
+    "lens": "trader-psychology",
+    "need": "Explain how the promoter's charisma, showy generosity and crowd momentum can drive demand for an unproven product or stock, so that buying is fuelled by imitation and desire rather than evidence.",
+    "seed": "mackay-1841-extraordinary-popular-delusions/40_cagliostro/p001/2"
+   },
+   {
+    "lens": "risk",
+    "need": "Treat repeated delays or excuses for avoiding independent, high-stakes verification as a key fraud and risk warning sign, because it suggests the claim may not survive scrutiny.",
+    "seed": "mackay-1841-extraordinary-popular-delusions/37_jean-delisle/p001/2"
+   },
+   {
+    "lens": "options",
+    "need": "Explain that when a company's real earning value is unclear, its price can swing violently away from fundamentals, which greatly raises the risk for leveraged or margin traders, even though prices tend to move back toward value over time.",
+    "seed": "nelson-1903-abc-of-stock-speculation/16_chapter-xxviii/p000/2"
+   }
+  ],
+  "id": "mf-039",
+  "situation": "A Hyderabad small-cap claiming a breakthrough anti-ageing supplement is up 7x in four months. Its charismatic promoter hosts lavish free health camps, celebrities endorse the product, and WhatsApp groups keep piling in, many using margin funding. Revenue is tiny, and the company has twice postponed releasing independent clinical trial results, citing 'pending formulation tweaks.' How should I think about this?"
+ },
+ "mf-040": {
+  "facets": [
+   {
+    "lens": "trend-framework",
+    "need": "Explain how insiders who float a new issue during a speculative boom raise the price in stages so they can sell their stock to an eager public, and how a trader can profit by riding that markup and selling into it before the boom runs out.",
+    "seed": "lefevre-1923-reminiscences-of-a-stock-operator/09_r-fifteen/p001/3"
+   },
+   {
+    "lens": "trader-psychology",
+    "need": "Explain the psychology of a distribution campaign, where the stock is made widely talked about and pushed up in steady advances because the public buys strength, building confidence in stages until insiders sell out quickly once that confidence peaks.",
+    "seed": "nelson-1903-abc-of-stock-speculation/18_chapter-xxx/p000/4"
+   },
+   {
+    "lens": "india-context",
+    "need": "Explain the signs that a speculative cycle is near its top, including large or informed holders selling into strong demand, a rising wave of new share issuance, and the public staying complacently bullish while supply grows.",
+    "seed": "selden-1912-psychology-of-the-stock-market/00_the-speculative-cycle/p000/4"
+   }
+  ],
+  "id": "mf-040",
+  "situation": "An Indian SME IPO was oversubscribed about 400 times after its price band was raised just before opening. It listed 90% higher and has hit the upper circuit for eight straight sessions while Telegram groups hype it. Pre-IPO investors are now selling through block deals, and three more SME issues open next week. My friends are piling in. How should I think about this?"
+ },
+ "mf-041": {
+  "facets": [
+   {
+    "lens": "behavioral-bias",
+    "need": "Explain how holders who have already settled on a story (a deliberate attack by hostile sellers) read every new price move, drop or bounce, as more proof of that story, and how the story gets bigger each time it is retold, so the stock's real behaviour stops being assessed at all.",
+    "seed": "mackay-1841-extraordinary-popular-delusions/45_relics/p049/0"
+   },
+   {
+    "lens": "crowd-psychology",
+    "need": "Explain how a crowd's enthusiasm for a hyped promoter or story can turn quickly into distrust and abandonment once claims go past what is believable, with support, fees and followers disappearing together rather than slowly.",
+    "seed": "mackay-1841-extraordinary-popular-delusions/40_cagliostro/p002/1"
+   },
+   {
+    "lens": "trend-framework",
+    "need": "Explain that informed sellers often start exiting before a major trend change is widely accepted, so the reversal is usually confirmed only later through more price action, and short rallies inside a decline should not be read as proof that the primary trend has resumed.",
+    "seed": "hamilton-1922-stock-market-barometer/09_chapter-x/p001/1"
+   }
+  ],
+  "id": "mf-041",
+  "situation": "A railway-defence smallcap I hold tripled this year on order-win announcements. Last month management claimed a tie-up with a global giant, and the giant still hasn't confirmed it. Since then the stock is down 35%, brokers have dropped coverage, and Telegram groups say every red candle proves a short-seller cartel is targeting it, while each small bounce proves recovery. How should I think about this?"
+ },
+ "mf-042": {
+  "facets": [
+   {
+    "lens": "crowd-psychology",
+    "need": "Explain that steady selling driven by tax policy or other non-economic reasons can push index prices down without predicting any business downturn, so the index temporarily loses its usual forecasting value and should not be read as a warning about the economy.",
+    "seed": "hamilton-1922-stock-market-barometer/20_chapter-xxi/p000/2"
+   },
+   {
+    "lens": "news-reaction",
+    "need": "Explain how to judge whether these stocks are now trading below intrinsic value, using dividend coverage, earnings trends, balance-sheet strength and yield relative to price, and how a patient investor can buy below value and wait for the price to catch up.",
+    "seed": "nelson-1903-abc-of-stock-speculation/06_chapter-xii/p000/4"
+   },
+   {
+    "lens": "trader-psychology",
+    "need": "Explain how professional traders habitually doubt good news and assume selling into it means insiders are unloading, and how this reverse reasoning can itself cause short-term declines that are then misread as informed selling.",
+    "seed": "selden-1912-psychology-of-the-stock-market/01_inverted-reasoning-and-its-consequences/p000/1"
+   }
+  ],
+  "id": "mf-042",
+  "situation": "Since the budget raised capital gains and dividend tax for top brackets, PSU banks and high-dividend Nifty names get sold on every rally, even after strong results and higher payouts. Earnings and yields look better than last year, but the index keeps fading. Most traders I know now say the selling into good news means insiders expect a slowdown. How should I read this?"
+ },
+ "mf-043": {
+  "facets": [
+   {
+    "lens": "india-context",
+    "need": "The analysis should explain how credentials, elite connections, visible wealth and an elaborate step-by-step method can make people believe someone has a real edge even when there is no verifiable proof that it works. It should also explain why investors need to look for actual audited results rather than reputation or how complicated the system sounds.",
+    "seed": "mackay-1841-extraordinary-popular-delusions/20_george-ripley/p000/1"
+   },
+   {
+    "lens": "trend-framework",
+    "need": "The analysis should explain that a firmly held crowd belief can survive for a long time but becomes fragile once people start openly questioning it. That first public challenge can be an early sign that the belief, and the prices that depend on it, may start to break down, even if the unwinding is slow and messy.",
+    "seed": "lebon-1895-the-crowd/08_chapter-iv/p000/1"
+   },
+   {
+    "lens": "news-reaction",
+    "need": "The analysis should explain why bullish news that cites unnamed authorities is especially dangerous. Investors cannot check it or hold anyone accountable for it, and people holding large positions may spread it to attract buyers so they can sell to them.",
+    "seed": "lefevre-1923-reminiscences-of-a-stock-operator/09_r-fifteen/p017/2"
+   }
+  ],
+  "id": "mf-043",
+  "situation": "A famous Mumbai market guru, formerly at a foreign bank, sells an expensive multi-step stock-picking course and lives lavishly. Smallcaps linked to him keep rallying on TV reports quoting unnamed 'market sources'. Last week an independent analyst asked to see his audited returns. Nobody has produced them, and his followers are calling her jealous. How should I think about this?"
+ },
+ "mf-044": {
+  "facets": [
+   {
+    "lens": "macro-intermarket",
+    "need": "Explain how a sector trend can be knocked off course by outside events unrelated to its fundamentals, such as global capital flows draining away its main participants, and then revived on purpose by political actors using identity-based messaging for their own ends. That raises the question of whether the revival rests on lasting drivers or on political convenience.",
+    "seed": "mackay-1841-extraordinary-popular-delusions/42_magnetism/p005/2"
+   },
+   {
+    "lens": "trend-framework",
+    "need": "Explain that price moves happen on nested timeframes (daily, secondary swings of weeks, and primary trends of years), so the analysis has to judge whether a sharp two-week rebound after a deep fall is a secondary rally inside a larger trend or the start of a new primary move.",
+    "seed": "nelson-1903-abc-of-stock-speculation/02_chapter-viii/p000/0"
+   },
+   {
+    "lens": "news-reaction",
+    "need": "Explain that markets price in conditions months ahead rather than current results, so a broker's 'cheap on today's numbers' advice is weak unless earnings and orders can be expected to hold up six to nine months out. Also note that brokers who earn commissions have a reason to encourage people to trade now.",
+    "seed": "lefevre-1923-reminiscences-of-a-stock-operator/10_entvfour/p000/0"
+   }
+  ],
+  "id": "mf-044",
+  "situation": "Indian defence stocks like HAL and BEL fell almost 30% from their peak after foreign funds pulled out during a global risk-off. Now, ahead of state elections, ministers are loudly reviving 'buy Indian' defence messaging, the stocks have jumped 12% in two weeks, and broker notes point to today's record order books as proof they're cheap. How should I think about this?"
+ },
+ "mf-045": {
+  "facets": [
+   {
+    "lens": "news-reaction",
+    "need": "Explain that an exchange or regulator forcing opaque listed companies into full disclosure is a structural reform. People who profit from opacity resist it, but it usually wins out because investors demand transparency. The analysis should judge the news as a long-term positive, even if it causes short-term pain.",
+    "seed": "hamilton-1922-stock-market-barometer/07_chapter-viii/p001/2"
+   },
+   {
+    "lens": "trader-psychology",
+    "need": "Explain how a promoted stock campaign typically works: insiders first get the stock talked about, then push steady, moderate price rises because the public buys strength. Once public confidence peaks, they quickly sell their shares to the public. The analysis should help the holder judge whether months of steady, buzz-driven gains fit that pattern.",
+    "seed": "nelson-1903-abc-of-stock-speculation/18_chapter-xxx/p000/4"
+   },
+   {
+    "lens": "trend-framework",
+    "need": "Explain that stricter listing requirements and wider publicity make large-scale manipulation of opaque stocks much harder to sustain. The analysis should then show that such episodes are distortions limited to a few stocks, and they do not undermine what the broad market's trend says as an economic signal.",
+    "seed": "hamilton-1922-stock-market-barometer/18_chapter-xix/p001/2"
+   }
+  ],
+  "id": "mf-045",
+  "situation": "SEBI just required much stricter disclosures and audited quarterly financials for SME-platform listings, after several small caps tripled on Telegram and YouTube buzz and then collapsed. One SME stock I hold had been climbing steadily for months on heavy online chatter. Promoters are complaining loudly about the new rules, and the SME index fell 6% on the news. How should I think about this?"
+ },
+ "mf-046": {
+  "facets": [
+   {
+    "lens": "options",
+    "need": "Explain that when a large holder wants to sell a block, they may hire a professional market operator and pay them with rights to buy stock at prices above the current market. This gives the operator a reason to push the price higher before the block is sold to the public.",
+    "seed": "lefevre-1923-reminiscences-of-a-stock-operator/09_r-fifteen/p010/1"
+   },
+   {
+    "lens": "price-action",
+    "need": "Explain how an operator can move a price up in stages: buy to push it up, sell to traders as they chase it, then buy back the pullback to stop the fall. Repeating this from higher levels each time produces a staircase pattern that looks like natural demand.",
+    "seed": "lefevre-1923-reminiscences-of-a-stock-operator/09_r-fifteen/p011/3"
+   },
+   {
+    "lens": "trader-psychology",
+    "need": "Explain that retail investors seek out and pass on stock tips regardless of quality, and that promoters use this spread of tips as free advertising. This creates the crowd of buyers a seller needs.",
+    "seed": "lefevre-1923-reminiscences-of-a-stock-operator/09_r-fifteen/p001/2"
+   }
+  ],
+  "id": "mf-046",
+  "situation": "A smallcap pharma stock I hold went from ₹180 to ₹310 in six weeks in neat steps: each rally stalls, the dip gets bought quickly, then it climbs from a higher base. The promoter has disclosed plans to sell a 12% stake, and a filing shows an advisory firm received warrants convertible at ₹250, ₹290 and ₹330. WhatsApp groups are flooded with buy calls. How should I think about this?"
+ },
+ "mf-047": {
+  "facets": [
+   {
+    "lens": "price-action",
+    "need": "Explain that a tight, directionless range has no trend worth trading because round-trip costs and occasional losses eat up small swings. The trader should trade only in the direction of an established move, and only when its strength suggests a gain several times larger than the cost of the trade.",
+    "seed": "wyckoff-1910-studies-in-tape-reading/00_library-of-the-university-of-california/p006/1"
+   },
+   {
+    "lens": "india-context",
+    "need": "Explain that a sudden volume surge in a stock still inside its range shows something new has begun but does not confirm the direction. Heavy volume in a narrow band may be a large holder creating activity to draw in buyers so they can sell to them, so the trader should wait for a decisive break out of the range on rising volume before acting.",
+    "seed": "wyckoff-1910-studies-in-tape-reading/02_sp-us/p005/3"
+   },
+   {
+    "lens": "risk",
+    "need": "Explain that increasing position size after a drawdown, rather than shrinking it to match the smaller account, is a leading cause of trading ruin. Position size should be cut in line with capital lost, not raised to win the losses back.",
+    "seed": "wyckoff-1910-studies-in-tape-reading/00_library-of-the-university-of-california/p002/1"
+   }
+  ],
+  "id": "mf-047",
+  "situation": "Tata Elxsi has chopped between 6,100 and 6,250 for three weeks. I've been scalping it intraday, and after brokerage and STT I'm down about 30% of my account, so I doubled my lot size to win it back. Today volume hit five times normal with price still inside the band, and Telegram groups are shouting breakout. How should I think about this?"
+ },
+ "mf-048": {
+  "facets": [
+   {
+    "lens": "risk",
+    "need": "Explain that a correct bearish macro thesis can still lose money if the position is taken too early and too large, because rallies against it can use up margin and force an exit before the thesis plays out, so timing and position size matter as much as being right.",
+    "seed": "lefevre-1923-reminiscences-of-a-stock-operator/04_chaptereight/p000/3"
+   },
+   {
+    "lens": "price-action",
+    "need": "Explain that when an index is stuck in a sideways range, guessing the next big move is pointless, and the trader should mark the range's limits and commit only after price breaks out in one direction.",
+    "seed": "lefevre-1923-reminiscences-of-a-stock-operator/04_chaptereight/p006/0"
+   },
+   {
+    "lens": "behavioral-bias",
+    "need": "Explain that holding a position makes a trader a biased judge of news, tempting them to read every data point as confirmation of their view, and that they must actively guard against this reasoning that serves their own position.",
+    "seed": "selden-1912-psychology-of-the-stock-market/02_they/p000/1"
+   }
+  ],
+  "id": "mf-048",
+  "situation": "I went heavily short Nifty futures in September, convinced that weak earnings, steady FII outflows and monsoon damage to rural demand meant a big correction. Instead Nifty has bounced between 24,500 and 25,800 for two months, every dip gets bought, and my margin is getting thin. Each bad data print still looks to me like proof I'm right. How should I think about this?"
+ },
+ "mf-049": {
+  "facets": [
+   {
+    "lens": "trader-psychology",
+    "need": "Explain how a scramble for allocation, where people drop their usual standards and go to great lengths just to get a share, shows crowd fear of missing out, and why that makes for a bad entry point.",
+    "seed": "mackay-1841-extraordinary-popular-delusions/05_money-mania-the-mississippi-scheme/p003/2"
+   },
+   {
+    "lens": "price-action",
+    "need": "Explain how insiders who own a large stake can use brokers who have reasons of their own to push the stock to retail clients, and why heavy broker promotion of an issue that is mostly insider selling may signal distribution rather than a real opportunity.",
+    "seed": "lefevre-1923-reminiscences-of-a-stock-operator/10_entvfour/p000/1"
+   },
+   {
+    "lens": "news-reaction",
+    "need": "Explain how to judge whether the price is justified by intrinsic value (earnings size and trend, balance-sheet quality, yield and margin of safety), and why buying well above value leaves little room for profit.",
+    "seed": "nelson-1903-abc-of-stock-speculation/06_chapter-xii/p000/4"
+   }
+  ],
+  "id": "mf-049",
+  "situation": "A hot Indian defence-electronics IPO closed 300x subscribed. HNIs took leveraged loans to apply, and people were borrowing relatives' PAN cards to put in extra applications. Most of the issue is an offer-for-sale by promoters and PE funds. Several big brokerages are pushing 'listing gain' calls to clients, and the upper band values it at about 120x trailing earnings. How should I think about this?"
+ },
+ "mf-050": {
+  "facets": [
+   {
+    "lens": "trend-framework",
+    "need": "Explain that unusually heavy volume and large block trades can show that big institutional players are active, that smaller traders can follow their direction, and that those big players can reverse or sell into the followers, so anyone following them needs to stay alert and protect themselves.",
+    "seed": "wyckoff-1910-studies-in-tape-reading/00_library-of-the-university-of-california/p000/4"
+   },
+   {
+    "lens": "price-action",
+    "need": "Explain how a long, quiet, narrow trading range can be a period when large holders build positions, and why a decisive move out of that range on much higher volume can mark the start of a larger trend that a trader should be watching for and ready to act on.",
+    "seed": "wyckoff-1910-studies-in-tape-reading/02_sp-us/p001/2"
+   },
+   {
+    "lens": "behavioral-bias",
+    "need": "Explain that a move can overshoot once too many traders crowd onto one side, signs like rapidly rising retail leverage or open interest show that crowding, and professionals use it to test or sell to tip-driven small speculators who have not done their own research and usually lose.",
+    "seed": "hamilton-1922-stock-market-barometer/07_chapter-viii/p000/1"
+   }
+  ],
+  "id": "mf-050",
+  "situation": "An Indian midcap defence stock sat between ₹1,180 and ₹1,240 for almost four months on thin volume. On Tuesday it closed at ₹1,275 on about eight times its normal volume, with several large block deals reported. Now my WhatsApp groups are full of 'buy before it hits 1,600' tips, and retail futures open interest has jumped sharply. How should I read this?"
+ },
+ "mf-051": {
+  "facets": [
+   {
+    "lens": "behavioral-bias",
+    "need": "Explain how a method that credits its successes to itself and blames every failure on the user's flaws can never be proven wrong, so its claimed track record is not real evidence that it works.",
+    "seed": "mackay-1841-extraordinary-popular-delusions/42_magnetism/p004/2"
+   },
+   {
+    "lens": "crowd-psychology",
+    "need": "Explain how a large, expectant group takes up one leader's idea through contagion and acts on it together without checking it, which makes crowd enthusiasm and fast, uniform following poor signs that the calls are good.",
+    "seed": "lebon-1895-the-crowd/02_chapter-ii/p000/1"
+   },
+   {
+    "lens": "risk",
+    "need": "Explain how an adviser who earns from client trading or has his own positions has a built-in incentive to push trades that benefit him, so his advice should be discounted compared with that of an adviser who has no stake.",
+    "seed": "nelson-1903-abc-of-stock-speculation/11_chapter-xxiii/p000/0"
+   }
+  ],
+  "id": "mf-051",
+  "situation": "A Telegram finfluencer with 2 lakh subscribers sells a Nifty weekly options-selling system. When followers got wiped out in last Thursday's expiry spike, he said they 'lacked discipline', while winners credit his method. Members pile into every call within seconds, and he earns referral commissions from the broker app he trades on himself. How should I think about this?"
+ },
+ "mf-052": {
+  "facets": [
+   {
+    "lens": "crowd-psychology",
+    "need": "Explain how a crowd's strong shared belief can flip suddenly and completely once losses reach people's own circles, and how that collective shift from conviction to doubt often marks a capitulation turning point instead of a new trend.",
+    "seed": "mackay-1841-extraordinary-popular-delusions/45_relics/p039/2"
+   },
+   {
+    "lens": "trend-framework",
+    "need": "Explain that prices often turn up before the news and fundamentals improve, because the market prices in recovery ahead of time, so a rally during bad headlines can be an early signal rather than something to dismiss.",
+    "seed": "hamilton-1922-stock-market-barometer/11_chapter-xii/p000/2"
+   },
+   {
+    "lens": "risk",
+    "need": "Explain how dropping loss-cutting rules after a big win lets losses grow until the gains are gone, and why any new position must come with firm risk limits so the same mistake isn't repeated.",
+    "seed": "lefevre-1923-reminiscences-of-a-stock-operator/04_chaptereight/p006/3"
+   }
+  ],
+  "id": "mf-052",
+  "situation": "For a year everyone I know called every Indian smallcap dip a gift. Once colleagues and relatives started getting margin calls, the mood flipped within weeks: now it's \"smallcaps are a scam\" and SIPs are being stopped. Yet the index has bounced 9% in two weeks while downgrade headlines keep coming. I made a lot in 2023, dropped my stop-losses, and gave most of it back. How should I think about this?"
+ },
+ "mf-053": {
+  "facets": [
+   {
+    "lens": "india-context",
+    "need": "Explain that a modern central bank with tools to inject liquidity changes how funding crises play out, so old-style system-wide seizures are less likely, but crises still happen and can only be partly anticipated and softened, not ruled out.",
+    "seed": "hamilton-1922-stock-market-barometer/10_chapter-xi/p000/2"
+   },
+   {
+    "lens": "crowd-psychology",
+    "need": "Explain how a credit or liquidity panic feeds on itself when money disappears and there are no buyers, forcing more and more selling, and how only a large, trusted intervention that releases funds can stop the cascade and turn the crowd's mood around.",
+    "seed": "lefevre-1923-reminiscences-of-a-stock-operator/04_chaptereight/p004/0"
+   },
+   {
+    "lens": "risk",
+    "need": "Explain that buying a planned position in small lots on each further drop goes against the trader's own case for buying, because expecting more decline means the entry isn't as good as believed, and that this differs from well-funded buyers with real knowledge of value who don't use borrowed money.",
+    "seed": "hamilton-1922-stock-market-barometer/21_chapter-xxii/p000/3"
+   }
+  ],
+  "id": "mf-053",
+  "situation": "Bank Nifty fell 9% in three sessions after a large NBFC missed commercial paper payments. Overnight call rates spiked and some debt funds paused redemptions. Then RBI announced a special liquidity window, and bank stocks bounced 3% in a day. I've been buying a PSU bank in small lots on every 2% drop and plan to finish my position if it falls further. How should I think about this?"
+ },
+ "mf-054": {
+  "facets": [
+   {
+    "lens": "macro-intermarket",
+    "need": "Explain how a wave of new company listings that spreads share ownership from a few insiders to millions of retail holders, backed by rising national prosperity, widens public participation and can fuel a broad surge in speculation.",
+    "seed": "nelson-1903-abc-of-stock-speculation/01_chapter-ii/p000/0"
+   },
+   {
+    "lens": "trend-framework",
+    "need": "Distinguish manipulation of individual or thinly traded stocks and short-term moves from the primary trend of the broad market, which large-scale manipulation cannot create or sustain and which ultimately reflects real business conditions.",
+    "seed": "hamilton-1922-stock-market-barometer/05_chapter-vi/p000/0"
+   },
+   {
+    "lens": "behavioral-bias",
+    "need": "Explain how investors tend to believe what they want to believe and act on vague excitement instead of checking the actual terms and facts of what they buy, and how that leaves them open to losses.",
+    "seed": "nelson-1903-abc-of-stock-speculation/21_chapter-xxxiii/p005/1"
+   }
+  ],
+  "id": "mf-054",
+  "situation": "India's IPO pipeline has been relentless this year: dozens of new listings, demat accounts past 200 million, and my cousins apply to every issue without ever opening the offer document. Now SEBI has flagged price rigging in a few SME stocks, and people on my forum say the whole Nifty rally is operator-driven and about to collapse. How should I think about this?"
+ },
+ "mf-055": {
+  "facets": [
+   {
+    "lens": "news-reaction",
+    "need": "Explain how a modest, plausible underlying fact gets inflated into bigger and more fantastic claims as the story spreads, and why investors should trace the story back to its original verifiable source before trusting the bigger version.",
+    "seed": "mackay-1841-extraordinary-popular-delusions/15_raymond-lulli/p001/0"
+   },
+   {
+    "lens": "risk",
+    "need": "Treat repeated delays or excuses that keep a claim from being independently checked as a warning sign of possible fraud or exaggeration, and say why that should raise perceived risk and affect position sizing.",
+    "seed": "mackay-1841-extraordinary-popular-delusions/37_jean-delisle/p001/2"
+   },
+   {
+    "lens": "india-context",
+    "need": "Explain how a 'sell-the-news' drop after the official event, followed by a sharp rebound on an unconfirmed rumour, can be a sign that interested insiders or promoters are pushing a story to prop up the price rather than real new information.",
+    "seed": "mackay-1841-extraordinary-popular-delusions/05_money-mania-the-mississippi-scheme/p010/3"
+   }
+  ],
+  "id": "mf-055",
+  "situation": "A smallcap I hold, an Indian battery-tech firm, signed a modest pilot MoU with a state utility. On Telegram and X it has become a ₹40,000 crore national order. The stock dipped on the actual exchange filing, then jumped 18% on an unconfirmed rumour of a PSU taking a stake, while management has twice postponed the plant visit analysts requested. How should I think about this?"
+ },
+ "mf-056": {
+  "facets": [
+   {
+    "lens": "options",
+    "need": "Explain how a four-leg box/conversion that combines synthetic long and short positions at two strikes removes all exposure to price direction and locks in a fixed payoff equal to the strike difference adjusted for net premium, and why that payoff exists only when options are temporarily mispriced against each other.",
+    "seed": "nse-nifty-banknifty-option-strategies/00_pages/p004/1"
+   },
+   {
+    "lens": "crowd-psychology",
+    "need": "Explain that small declines on rumours people don't actually believe come from fear of how other traders will react, which sets off pre-emptive selling and hedging that can distort prices for a short time.",
+    "seed": "selden-1912-psychology-of-the-stock-market/03_confusing-the-present-with-the-futurediscounting/p001/1"
+   },
+   {
+    "lens": "risk",
+    "need": "Explain the different kinds of market participants, such as arbitrageurs working across markets or instruments, fast-quote traders and intraday scalpers, and how their competition and cost advantages decide who can actually capture small pricing gaps.",
+    "seed": "nelson-1903-abc-of-stock-speculation/13_chapter-xxv/p000/2"
+   }
+  ],
+  "id": "mf-056",
+  "situation": "A rumour about an RBI liquidity squeeze spread on social media Thursday. Bank Nifty slipped about 1% even though nobody I know believed it, and near-month puts got bid up sharply. A friend says pairing calls and puts at two strikes now locks in a guaranteed profit, while others say prop desks and algos will already have taken it. How should I think about this?"
+ },
+ "mf-057": {
+  "facets": [
+   {
+    "lens": "price-action",
+    "need": "Explain how a stock held in a narrow range by a defended floor and overhead supply can only break out when buying is large enough to absorb all likely selling, and how to read a breakout on unusually heavy volume as a sign that enough demand has arrived to take in that supply.",
+    "seed": "lefevre-1923-reminiscences-of-a-stock-operator/09_r-fifteen/p015/2"
+   },
+   {
+    "lens": "india-context",
+    "need": "Explain how a sudden rise in a neglected stock can come from insider buying amplified by tips and rumors about a well-known operator, so that reputation and spreading stories create public demand, and why the trader should question where the buying really comes from rather than trusting the rumor.",
+    "seed": "lefevre-1923-reminiscences-of-a-stock-operator/09_r-fifteen/p015/4"
+   },
+   {
+    "lens": "risk",
+    "need": "Explain why buying a stock that is only occasionally active on margin is especially risky: financing and liquidity can disappear once the special reason for the move is priced in, so margin should stay generous rather than stretched.",
+    "seed": "hamilton-1922-stock-market-barometer/21_chapter-xxii/p001/1"
+   }
+  ],
+  "id": "mf-057",
+  "situation": "A sleepy Indian smallcap capital-goods stock sat near ₹370 for eight months, reportedly held there because the promoter's pledged shares get called around ₹350. This week it suddenly broke to ₹392 on roughly ten times normal volume, and Telegram groups say a famous big investor is about to push it much higher. I'm tempted to buy using my broker's margin facility. How should I think about this?"
+ },
+ "mf-058": {
+  "facets": [
+   {
+    "lens": "risk",
+    "need": "Explain how a light penalty for serious misconduct, especially next to a much harsher penalty elsewhere for the same offence, fails to deter and instead signals that the behaviour is acceptable, so it becomes more likely to happen again.",
+    "seed": "mackay-1841-extraordinary-popular-delusions/45_relics/p064/4"
+   },
+   {
+    "lens": "india-context",
+    "need": "Explain how an informed insider can sell quietly by hiding the sales inside a prominent trader's visible activity, so other market participants misread who is actually buying or selling.",
+    "seed": "lefevre-1923-reminiscences-of-a-stock-operator/07_r-twelve/p004/2"
+   },
+   {
+    "lens": "crowd-psychology",
+    "need": "Explain how a harmful practice spreads and lasts as a shared norm, with people joining in or accepting it because 'everyone does it' even when they know privately that it is wrong or destructive.",
+    "seed": "mackay-1841-extraordinary-popular-delusions/45_relics/p065/4"
+   }
+  ],
+  "id": "mf-058",
+  "situation": "SEBI just let a smallcap pharma promoter settle for ₹40 lakh, with no ban. He quietly sold 8% of the company through the same broker a well-known bull investor was using for heavy buying, and the stock then fell 45%. The US jails people for this. On trader forums the reaction is \"every promoter does it,\" and two more promoters made unusual block sales this week. How should I think about this?"
+ },
+ "mf-059": {
+  "facets": [
+   {
+    "lens": "trader-psychology",
+    "need": "Explain that knowledge learned in a classroom or from books does not build sound practical judgment, which comes only from many small observations gathered through direct, repeated contact with real conditions over time.",
+    "seed": "lebon-1895-the-crowd/05_chapter-i/p002/1"
+   },
+   {
+    "lens": "behavioral-bias",
+    "need": "Explain how a partly experienced trader who repeats borrowed market rules, such as mechanically buying declines, can feel more skilled than a beginner yet still lose steadily because he has studied sayings about the market instead of the market itself.",
+    "seed": "lefevre-1923-reminiscences-of-a-stock-operator/03_ted-five/p000/4"
+   },
+   {
+    "lens": "price-action",
+    "need": "Explain that an unusually violent, wide move in leading stocks or the index after a long advance or decline often marks exhaustion and the end of the trend, rather than a normal pullback to buy.",
+    "seed": "wyckoff-1910-studies-in-tape-reading/01_iooo/p002/2"
+   }
+  ],
+  "id": "mf-059",
+  "situation": "I finished a six-month technical analysis certification and have been buying every 2% dip in Bank Nifty, like the course taught. Last week, after a months-long rally, the index swung about 1,400 points in a single session. The course forum is still full of people saying to buy the dip, and I've added three times. I'm now down 18%. How should I think about this?"
+ },
+ "mf-060": {
+  "facets": [
+   {
+    "lens": "trend-framework",
+    "need": "Explain that, late in a long bull run, a holder of a large position can treat the market's sudden ability to take heavy selling without falling as a practical cue to sell into that strength and turn paper profits into cash while buyers are still there, instead of trying to predict the exact top.",
+    "seed": "lefevre-1923-reminiscences-of-a-stock-operator/09_r-fifteen/p004/2"
+   },
+   {
+    "lens": "behavioral-bias",
+    "need": "Explain that a flood of new share issues, pushed by promoters and bankers who expect recent success to continue, can mean the market's appetite for new supply is close to its limit, and that people who misjudge how late the cycle is end up launching or buying at the top.",
+    "seed": "lefevre-1923-reminiscences-of-a-stock-operator/09_r-fifteen/p014/1"
+   },
+   {
+    "lens": "crowd-psychology",
+    "need": "Explain that a widely held bellwether stock works as a gauge of public mood and market position, so its strength in the face of bad news shows how confident and committed the crowd is, and that reading should be weighed against how crowded and one-sided that confidence has become.",
+    "seed": "wyckoff-1910-studies-in-tape-reading/00_library-of-the-university-of-california/p005/1"
+   }
+  ],
+  "id": "mf-060",
+  "situation": "I'm sitting on a large gain in a Nifty heavyweight after a two-year rally. This week a promoter sold a huge block and the stock barely dipped. It even held firm after a weak order-book update. Meanwhile five or six IPOs are launching every week, all heavily oversubscribed, and bankers keep lining up more. Everyone I know is still buying. How should I think about this?"
+ }
+}

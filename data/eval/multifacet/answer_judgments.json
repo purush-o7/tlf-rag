@@ -1,0 +1,2402 @@
+{
+ "mf-001|dense": {
+  "depth": 3,
+  "facets": [
+   1,
+   1,
+   2
+  ],
+  "grounded": 4,
+  "note": "The answer is well sourced and links the vague hype and retail buying to an insider distribution pattern, but it calls hoping for a second payout wishful thinking without saying to take the gain and leave, and it never treats the twice-postponed audit as a red flag that calls for cutting the position."
+ },
+ "mf-001|hybrid + rerank": {
+  "depth": 3,
+  "facets": [
+   1,
+   0,
+   1
+  ],
+  "grounded": 4,
+  "note": "The answer ties its points to the sources well, but it explicitly skips the postponed audit, only touches on anchoring to past payouts and crowd FOMO, and never says the position should be cut or exited; the claim that the sources date from 1903 and 1923 isn't supported by anything in them."
+ },
+ "mf-001|tlf": {
+  "depth": 3,
+  "facets": [
+   0,
+   0,
+   2
+  ],
+  "grounded": 4,
+  "note": "The answer explains the tip-driven crowd and empty-promotion dynamics well, but it declines to address anchoring on the past dividend and what the repeatedly postponed audits imply, leaving two core needs unmet."
+ },
+ "mf-001|tlf + rerank": {
+  "depth": 2,
+  "facets": [
+   1,
+   0,
+   1
+  ],
+  "grounded": 5,
+  "note": "The citations are accurate and the answer draws good parallels from Mackay and the tip-chain sources, but it says the sources don't cover the postponed audit instead of treating it as a red flag, it barely touches on being anchored by the earlier payout, and it never explains what any of this means for whether to keep or cut the position."
+ },
+ "mf-002|dense": {
+  "depth": 3,
+  "facets": [
+   1,
+   1,
+   0
+  ],
+  "grounded": 4,
+  "note": "The answer cites the bias sources accurately, but it never says expert consensus is no better than a crowd, never tells the user to judge value against price themselves, and never deals with commitment, cutting losses or the indecision itself; its confirmation section may even encourage the waiting."
+ },
+ "mf-002|hybrid + rerank": {
+  "depth": 3,
+  "facets": [
+   1,
+   1,
+   1
+  ],
+  "grounded": 4,
+  "note": "The answer uses its sources accurately to doubt the value of waiting for consensus, but it touches only lightly on doing your own value-versus-price analysis and never covers committing to an earned conviction or cutting losses quickly when wrong."
+ },
+ "mf-002|tlf": {
+  "depth": 3,
+  "facets": [
+   1,
+   1,
+   1
+  ],
+  "grounded": 5,
+  "note": "The answer cites its sources accurately on independent judgment, discounting and quick loss-cutting, but it never says plainly that expert consensus is no better than a crowd's guess, never builds a case from value against price, and never tells the reader to commit or add when confident instead of waiting."
+ },
+ "mf-002|tlf + rerank": {
+  "depth": 3,
+  "facets": [
+   1,
+   1,
+   1
+  ],
+  "grounded": 5,
+  "note": "The answer is well sourced and points out position bias and discounting, but it only lightly covers why expert consensus is unreliable, doesn't cover valuing the business itself, and doesn't directly address committing to a conviction instead of waiting indefinitely."
+ },
+ "mf-003|dense": {
+  "depth": 3,
+  "facets": [
+   0,
+   2,
+   1
+  ],
+  "grounded": 4,
+  "note": "The answer covers the range breakout and the volume cautions well, but it misses that a narrow Nifty range is itself a forecast of flat business conditions, touches exit discipline only through stops and pullbacks without contrasting cutting losers with letting winners run, and names authors (Lefèvre, Wyckoff, Nelson, Hamilton) that the cited sources don't show."
+ },
+ "mf-003|hybrid + rerank": {
+  "depth": 4,
+  "facets": [
+   1,
+   2,
+   1
+  ],
+  "grounded": 4,
+  "note": "The answer explains the volume breakout and the reasons for caution well, but it treats the narrow Nifty range as giving no signal instead of as a forecast of flat business conditions, and it only hints at cutting losses fast and letting winners run."
+ },
+ "mf-003|tlf": {
+  "depth": 3,
+  "facets": [
+   0,
+   2,
+   1
+  ],
+  "grounded": 4,
+  "note": "The answer explains the heavy-volume breakout well and says stops are essential, but it skips letting winners run, treats the narrow Nifty range as outside the sources rather than as a forecast of flat business conditions, and applies Nelson's warning about a post-advance climax day to a breakout from a long base, which is a loose fit."
+ },
+ "mf-003|tlf + rerank": {
+  "depth": 3,
+  "facets": [
+   1,
+   2,
+   1
+  ],
+  "grounded": 4,
+  "note": "Strong, well-sourced breakout explanation, but it reads the narrow Nifty as a coming swing instead of a forecast of flat business conditions, and offers only stop-raising instead of the cut-losses/let-winners-run discipline."
+ },
+ "mf-004|dense": {
+  "depth": 3,
+  "facets": [
+   1,
+   1,
+   1
+  ],
+  "grounded": 4,
+  "note": "Well-sourced account of tip-driven retail losses and the steady supply of new traders, but it misses why authorities can raise levies on inelastic demand and only touches on how the narrative survives and on fear of missing out as a mania signal."
+ },
+ "mf-004|hybrid + rerank": {
+  "depth": 2,
+  "facets": [
+   1,
+   1,
+   1
+  ],
+  "grounded": 4,
+  "note": "The answer quotes its sources accurately on tip-craving, broker profits and SEBI's 2024 measures, but some author names and dates (1903, 1923) aren't in the sources. It also never explains the main puzzle: why authorities raise levies on demand that doesn't shrink when costs rise, why confidence survives clear evidence of losses, or why tolerating friction is a warning sign of mania."
+ },
+ "mf-004|tlf": {
+  "depth": 2,
+  "facets": [
+   0,
+   1,
+   1
+  ],
+  "grounded": 4,
+  "note": "The answer cites its sources faithfully, apart from author names and dates that the sources don't give, but it never explains that authorities raise levies because demand doesn't respond to price, and it only touches on why confidence persists and on mania signals."
+ },
+ "mf-004|tlf + rerank": {
+  "depth": 2,
+  "facets": [
+   1,
+   1,
+   1
+  ],
+  "grounded": 4,
+  "note": "The answer sticks closely to the sources, apart from calling the payoff pages 'NSE's own strategy booklet', which the sources don't support. It only touches the key mechanisms: it doesn't explain how authorities can raise levies on demand that doesn't respond to price, or who reliably profits from the crowd. It also misses why confidence survives evidence of losses and how fear of missing out signals a mania."
+ },
+ "mf-005|dense": {
+  "depth": 3,
+  "facets": [
+   0,
+   1,
+   1
+  ],
+  "grounded": 4,
+  "note": "The answer quotes its sources accurately on anchoring, sponsor prestige, raids and the lack of inside support, but it never explains how staged demos and orders create fake proof. It only touches on how endorsements reinforce each other and on the sunk-cost trap behind buying more after the drop, and it credits source [1] to 'Nelson' even though the excerpt names no author."
+ },
+ "mf-005|hybrid + rerank": {
+  "depth": 3,
+  "facets": [
+   1,
+   1,
+   1
+  ],
+  "grounded": 4,
+  "note": "The answer uses the Guiana Gold parallel and Selden's position-bias warning well, but it only briefly covers how staged demos and orders create false credibility, how endorsements reinforce one another, and the sunk-cost or peer-driven escalation trap; it also misreads Nelson [4], which describes holders who sit through a decline and then sell, not holders who keep buying more."
+ },
+ "mf-005|tlf": {
+  "depth": 3,
+  "facets": [
+   1,
+   1,
+   2
+  ],
+  "grounded": 4,
+  "note": "The answer covers escalation of commitment and buying more within a group well, but it says little about staged demos or orders needing independent checks, and it only asserts that endorsements aren't verification without showing how they build on each other."
+ },
+ "mf-005|tlf + rerank": {
+  "depth": 3,
+  "facets": [
+   1,
+   1,
+   2
+  ],
+  "grounded": 4,
+  "note": "The answer covers averaging down and position bias well and ties the broker-promotion pattern to the sources accurately, but it never explains why the plant demos and round-tripped orders needed independent checking, or how the board's ex-bureaucrats added credibility without having verified anything."
+ },
+ "mf-006|dense": {
+  "depth": 3,
+  "facets": [
+   2,
+   1,
+   1
+  ],
+  "grounded": 4,
+  "note": "The answer handles the deadline-driven goal well, but it treats the block sales as either a selling climax or unfinished selling, when they confirm broad weakness, and it never says the prevailing trend has turned down or that the trader should follow price over tips."
+ },
+ "mf-006|hybrid + rerank": {
+  "depth": 3,
+  "facets": [
+   2,
+   1,
+   1
+  ],
+  "grounded": 4,
+  "note": "The answer covers the danger of trading to pay a fixed bill well, but it reads the block sales as a possible climax instead of a sign of broad weakness, and it never says plainly that HDFC Bank's weak bounces mean the trend has turned down."
+ },
+ "mf-006|tlf": {
+  "depth": 3,
+  "facets": [
+   1,
+   2,
+   1
+  ],
+  "grounded": 4,
+  "note": "The answer covers the heavy selling across leading bank stocks well, but it only cites the danger of trading toward a deadline without explaining that this pushes a trader to force trades and take on too much risk, and it uses the anchoring example without stating that the trend has turned down and should be followed."
+ },
+ "mf-006|tlf + rerank": {
+  "depth": 3,
+  "facets": [
+   2,
+   1,
+   1
+  ],
+  "grounded": 4,
+  "note": "The answer handles the danger of trading to pay a fixed bill by a deadline well, but it hedges on whether the block sales are distribution or accumulation, so it never says plainly that weakness across several leading banks warns of further decline and that the trader should follow the downtrend, not tips that the dip is cheap."
+ },
+ "mf-007|dense": {
+  "depth": 3,
+  "facets": [
+   1,
+   2,
+   0
+  ],
+  "grounded": 4,
+  "note": "The answer flags anchoring clearly and says a floor can be manufactured, but it misses that the dip buying could be short covering meant to make the stock look defended, and it reads strength against a falling index as bullish rather than saying the index's downtrend matters most."
+ },
+ "mf-007|hybrid + rerank": {
+  "depth": 3,
+  "facets": [
+   1,
+   2,
+   1
+  ],
+  "grounded": 4,
+  "note": "The answer handles the anchoring point well, but it leans toward reading the ₹640 bids as bullish, notes staged bids only in passing without explaining short-covering defence alongside selling into rallies, and treats the index downtrend as a mild caution rather than the dominant primary trend."
+ },
+ "mf-007|tlf": {
+  "depth": 3,
+  "facets": [
+   1,
+   2,
+   1
+  ],
+  "grounded": 4,
+  "note": "The answer handles the anchoring point well and frames the bid blocks as either accumulation or distribution. It never explains operator short-covering as a staged defence, and it never says no operator can override the broader primary trend."
+ },
+ "mf-007|tlf + rerank": {
+  "depth": 3,
+  "facets": [
+   1,
+   2,
+   0
+  ],
+  "grounded": 4,
+  "note": "The answer handles anchoring well and raises distribution as one reading of the dip-buying, but it never names the operator short-covering mechanism and wrongly says the sources say nothing about the index's primary downtrend, which source [5] could have supported."
+ },
+ "mf-008|dense": {
+  "depth": 3,
+  "facets": [
+   2,
+   1,
+   1
+  ],
+  "grounded": 5,
+  "note": "The answer is well sourced on tips and stop-losses, but it doesn't explain the climactic-volume exhaustion signal or tell the trader to treat the add-on as gambling and work out why the loss happened."
+ },
+ "mf-008|hybrid + rerank": {
+  "depth": 3,
+  "facets": [
+   2,
+   1,
+   1
+  ],
+  "grounded": 4,
+  "note": "The answer covers stop-losses on tips well, but it never explains that a sudden high-volume jump after a long rise often marks the top, and it only touches on hope-driven adding and on working out why the loss happened. The cited claims are well supported, though some author attributions can't be checked against the sources."
+ },
+ "mf-008|tlf": {
+  "depth": 4,
+  "facets": [
+   2,
+   2,
+   1
+  ],
+  "grounded": 4,
+  "note": "The answer covers the missing exit and the climax-spike risk well, and its claims are backed by the sources. It only touches on F3: it never says that adding on a tip, outside one's own tested method, is gambling on hope, and it doesn't urge the user to work out exactly why this loss happened so it becomes a lesson. It also labels the doubling as averaging down, but the user doubled on the spike day before the stock had fallen."
+ },
+ "mf-008|tlf + rerank": {
+  "depth": 3,
+  "facets": [
+   2,
+   2,
+   1
+  ],
+  "grounded": 4,
+  "note": "The answer covers the missing exit level and the climax-surge risk well, with sound citations, but on F3 it only touches the problem of adding to a losing position on a tip: it never calls that buy gambling on hope rather than trading with an edge, and never tells the trader to work out why the loss happened so it becomes a lesson."
+ },
+ "mf-009|dense": {
+  "depth": 3,
+  "facets": [
+   1,
+   2,
+   2
+  ],
+  "grounded": 4,
+  "note": "The answer covers insider distribution and the support breaking after the buyback well, but it only touches how hope led the holder to read vague signals as good news before the panic sale, and it names authors (Hamilton, Nelson) that the sources don't give."
+ },
+ "mf-009|hybrid + rerank": {
+  "depth": 3,
+  "facets": [
+   1,
+   2,
+   2
+  ],
+  "grounded": 4,
+  "note": "The answer handles insider distribution and the post-buyback support break well with sound citations, but it only touches the hope-to-capitulation psychology and doesn't say clearly that the slide was a warning to act on before the news; its author attributions can't be checked against the sources."
+ },
+ "mf-009|tlf": {
+  "depth": 3,
+  "facets": [
+   1,
+   2,
+   1
+  ],
+  "grounded": 4,
+  "note": "The answer explains the buyback-support breakdown well and is mostly faithful to its sources, but it doesn't present the steady slide during promoter selling as a warning to act on before the bad news, and it doesn't clearly trace how hope led to the sudden capitulation."
+ },
+ "mf-009|tlf + rerank": {
+  "depth": 3,
+  "facets": [
+   2,
+   2,
+   1
+  ],
+  "grounded": 4,
+  "note": "The answer handles position bias, capitulation and the support breakdown after the buyback well, but it never says outright that the slide during promoter selling was a warning to act on before the news, and it names authors the sources themselves don't identify."
+ },
+ "mf-010|dense": {
+  "depth": 3,
+  "facets": [
+   1,
+   1,
+   1
+  ],
+  "grounded": 4,
+  "note": "The answer cites the volume-climax and crowd-sentiment sources accurately, but it never ties them back to the user's own facts: retail buying on tips while funds and FPIs sell. It also doesn't explain leverage and paper profits pulling in more speculative money, and the author names and dates it gives aren't in the sources."
+ },
+ "mf-010|hybrid + rerank": {
+  "depth": 3,
+  "facets": [
+   1,
+   1,
+   2
+  ],
+  "grounded": 4,
+  "note": "The answer rightly says that record volume alone can't show a rally is healthy, and it ties the unanimous office optimism to the crowd being long at tops, with the caution that sceptics are often \"right too soon\". It never sets out the anonymous retail crowd against accountable institutions as kinds of groups, and it leaves out the mechanism of paper profits and thin margins pulling in more speculation."
+ },
+ "mf-010|tlf": {
+  "depth": 3,
+  "facets": [
+   1,
+   1,
+   0
+  ],
+  "grounded": 5,
+  "note": "The answer is well sourced and pushes back on the claim that high volume proves the rally is healthy, but it only touches on retail versus institutional behaviour and on late-stage overtrading, and it never addresses why widespread bullishness, like the office mood, should raise doubt."
+ },
+ "mf-010|tlf + rerank": {
+  "depth": 3,
+  "facets": [
+   1,
+   1,
+   1
+  ],
+  "grounded": 4,
+  "note": "The answer cites its sources well and gives useful signs of distribution to watch for, but it only touches all three needs. It never explains how an anonymous retail crowd behaves differently from accountable institutions. It does not explain how paper profits and overtrading push volume up. It also doesn't say why experienced traders grow doubtful as bullish opinion spreads, or warn that this contrarian instinct can itself be wrong."
+ },
+ "mf-011|dense": {
+  "depth": 2,
+  "facets": [
+   1,
+   1,
+   1
+  ],
+  "grounded": 4,
+  "note": "The answer cites its sources accurately on concentrated holdings, tips spreading from person to person, young speculators and buying at the top, but it only touches all three needs: it never says a craze confined to one narrow group burns out, never says a thinly traded stock is easy to push around, and never says large holders can't sell at the quoted price."
+ },
+ "mf-011|hybrid + rerank": {
+  "depth": 3,
+  "facets": [
+   0,
+   1,
+   1
+  ],
+  "grounded": 5,
+  "note": "The answer sticks closely to its sources and explains the distribution-manipulation pattern clearly, but it never says that a craze limited to a narrow group tends to burn out fast, never shows how modest volume makes the price easy for a few players to move, and never explains that a thin market can leave buyers unable to sell at the quoted price."
+ },
+ "mf-011|tlf": {
+  "depth": 3,
+  "facets": [
+   1,
+   2,
+   0
+  ],
+  "grounded": 5,
+  "note": "The answer cites its sources accurately and explains well how concentrated ownership and tip-driven buying can engineer a rally. It never argues that a craze limited to one narrow group tends to burn out fast, and it skips the risk that thin volume leaves no buyers when holders try to sell."
+ },
+ "mf-011|tlf + rerank": {
+  "depth": 3,
+  "facets": [
+   1,
+   1,
+   1
+  ],
+  "grounded": 4,
+  "note": "The answer cites its sources accurately on concentrated ownership, crowd mania and manipulation, but it never explains three points: a craze limited to one narrow group tends to burn out fast, moderate volume makes engineered price moves easy, and a large holder can't sell at the quoted price because there aren't enough buyers."
+ },
+ "mf-012|dense": {
+  "depth": 4,
+  "facets": [
+   0,
+   2,
+   1
+  ],
+  "grounded": 4,
+  "note": "The answer covers the operator-distribution pattern well, citing [1], [2] and [4], and correctly says to wait for a breakout on rising volume, but it never explains how vague buzzwords sway crowds beyond reason, and it only hints at needing a tight predefined exit for a tip-based position instead of clearly stating the quick-loss rule."
+ },
+ "mf-012|hybrid + rerank": {
+  "depth": 3,
+  "facets": [
+   0,
+   2,
+   1
+  ],
+  "grounded": 4,
+  "note": "The answer explains the heavy-volume, narrow-range distribution warning and the breakout test well, but it never addresses how vague buzzwords like \"sovereign AI\" stir up crowds, and while it warns about tips, it never tells the trader to set a tight predefined exit."
+ },
+ "mf-012|tlf": {
+  "depth": 3,
+  "facets": [
+   1,
+   2,
+   0
+  ],
+  "grounded": 5,
+  "note": "The answer covers distribution well and says direction is unknown until the band breaks; the buzzword point only appears through Mackay's vague-undertaking story, without explaining why such hype resists reason, and it never tells the trader to set a tight, predefined exit on a position bought on a tip."
+ },
+ "mf-012|tlf + rerank": {
+  "depth": 3,
+  "facets": [
+   0,
+   2,
+   1
+  ],
+  "grounded": 4,
+  "note": "The answer explains the narrow-range \"line\" and the risk of distribution well, and it sets out a predefined loss limit for a tip, but it never explains why small, regular losses are survivable while holding on out of overconfidence is not, and it skips how buzzwords like \"sovereign AI\" move crowds through the hopes they stir rather than their meaning."
+ },
+ "mf-013|dense": {
+  "depth": 2,
+  "facets": [
+   1,
+   1,
+   1
+  ],
+  "grounded": 4,
+  "note": "The answer cites the sources accurately but names authors the sources don't give, and it mostly summarizes them instead of explaining how a corner ruins shorts, why panic covering and chasing drive the late rally, or why shorts buying back cushions a fall."
+ },
+ "mf-013|hybrid + rerank": {
+  "depth": 3,
+  "facets": [
+   1,
+   2,
+   2
+  ],
+  "grounded": 4,
+  "note": "The answer covers squeeze mechanics, the panic-covering and chasing dynamic, and the argument that short sellers' covering supports a falling market. It barely develops the corner: it skips that corners also hurt the people who engineer them and that strong squeezes usually stop short of one. It also names authors (Nelson, Selden, Hamilton, Wyckoff) that the sources never give, and it links little to what the reader should watch now."
+ },
+ "mf-013|tlf": {
+  "depth": 3,
+  "facets": [
+   1,
+   2,
+   1
+  ],
+  "grounded": 4,
+  "note": "The answer explains the squeeze mechanics and late-rally chasing well, but it never covers the cornering extreme where shorts are ruined and the engineers get hurt too, and it only briefly touches the point that shorts must later buy back, which cushions declines; author names and dates it adds aren't in the sources."
+ },
+ "mf-013|tlf + rerank": {
+  "depth": 3,
+  "facets": [
+   1,
+   2,
+   2
+  ],
+  "grounded": 4,
+  "note": "The answer covers the psychology of short covering and the case against banning shorts well, but it treats the corner only briefly, leaving out that holders can bid the price anywhere and shorts can be ruined, and it adds author names and dates the sources don't give."
+ },
+ "mf-014|dense": {
+  "depth": 3,
+  "facets": [
+   0,
+   1,
+   2
+  ],
+  "grounded": 5,
+  "note": "The answer explains the naked-call asymmetry well using the cited source, but it says outright that it can't address the regulatory-cycle dynamic, and it only hints at the overconfidence that builds during a long calm stretch."
+ },
+ "mf-014|hybrid + rerank": {
+  "depth": 3,
+  "facets": [
+   0,
+   0,
+   2
+  ],
+  "grounded": 5,
+  "note": "The answer explains the risk of selling uncovered calls well and backs it with sources, but it says outright that it won't discuss the regulatory cycle and never covers how market confidence swings over the years."
+ },
+ "mf-014|tlf": {
+  "depth": 3,
+  "facets": [
+   0,
+   1,
+   2
+  ],
+  "grounded": 5,
+  "note": "The answer explains the naked-call tail risk well and with accurate citations, gestures at overconfidence cycles through Selden and Lefèvre without linking the long calm to a late-stage reversal, and leaves out entirely the point that speculation held down by regulation tends to come back."
+ },
+ "mf-014|tlf + rerank": {
+  "depth": 3,
+  "facets": [
+   0,
+   1,
+   2
+  ],
+  "grounded": 5,
+  "note": "The answer explains the short-call asymmetry well and backs it with the sources, but it doesn't cover how speculative activity tends to return once rules relax, and it only hints at overconfidence building over a long calm stretch."
+ },
+ "mf-015|dense": {
+  "depth": 3,
+  "facets": [
+   0,
+   1,
+   1
+  ],
+  "grounded": 4,
+  "note": "The answer flags the guaranteed-return scheme and the propped-up price, but it never explains that enforcement comes late, after the harm, and it doesn't fully explain why a price floor is artificial when one party's buying holds it up."
+ },
+ "mf-015|hybrid + rerank": {
+  "depth": 3,
+  "facets": [
+   0,
+   1,
+   2
+  ],
+  "grounded": 5,
+  "note": "The answer is well sourced and explains the artificial price floor well, but it never explains that the arrest confirms harm that has already happened rather than warning of it, and it only lightly covers why promises of steady returns are a red flag."
+ },
+ "mf-015|tlf": {
+  "depth": 3,
+  "facets": [
+   0,
+   0,
+   2
+  ],
+  "grounded": 4,
+  "note": "The answer explains the artificial pegged floor well and cites its sources accurately, but it says nothing about the arrest being a late confirmation of harm already done or about promised steady returns being a red flag."
+ },
+ "mf-015|tlf + rerank": {
+  "depth": 3,
+  "facets": [
+   0,
+   1,
+   2
+  ],
+  "grounded": 4,
+  "note": "The answer explains the artificial floor well, barely touches why promised steady returns are a red flag, misses that enforcement arrives only after the harm is done, and slightly stretches source [2] by calling the fall a collapse from \"real selling.\""
+ },
+ "mf-016|dense": {
+  "depth": 3,
+  "facets": [
+   2,
+   1,
+   0
+  ],
+  "grounded": 4,
+  "note": "The answer explains the protective put (synthetic call) correctly, with its breakeven and maximum loss, and quotes the sources' warnings about the loud 'bull chorus' and overstaying a rally. It never treats the record retail longs as a contrarian sign that the market is overbought, and it leaves out the rule to cut losses quickly and let profits run, while some author attributions (e.g. Lefèvre for [6]) are not confirmed by the sources."
+ },
+ "mf-016|hybrid + rerank": {
+  "depth": 3,
+  "facets": [
+   1,
+   1,
+   1
+  ],
+  "grounded": 4,
+  "note": "Balanced and well cited, but it skips the protective put's breakeven and maximum-loss maths, never explains the crowded-reversal mechanism, and doesn't combine 'let profits run' with hedging to hold the trade at limited risk."
+ },
+ "mf-016|tlf": {
+  "depth": 3,
+  "facets": [
+   1,
+   1,
+   0
+  ],
+  "grounded": 5,
+  "note": "The answer is accurately sourced and lays out the hedging options clearly, but it skips the protective put's breakeven and maximum-loss calculations, only touches on crowded positioning as a reversal warning, and never covers the rule to cut losses quickly and let profits run."
+ },
+ "mf-016|tlf + rerank": {
+  "depth": 3,
+  "facets": [
+   1,
+   1,
+   1
+  ],
+  "grounded": 5,
+  "note": "The answer is well sourced and weighs both sides fairly, but it falls short on all three needs: it never frames the protective put as a synthetic call or works out its breakeven and maximum loss, it says the sources don't cover crowded positioning instead of explaining overshoot and reversal risk, and it never states the full rule to cut losses quickly and let profits run."
+ },
+ "mf-017|dense": {
+  "depth": 4,
+  "facets": [
+   2,
+   2,
+   1
+  ],
+  "grounded": 5,
+  "note": "The answer is well grounded and covers staged volume and distribution to a public that buys rising prices, but it treats paid tip services only indirectly, through the insider-silence contrast and the 'dust in the eyes' point, and never says outright that such tips can't reliably produce profits."
+ },
+ "mf-017|hybrid + rerank": {
+  "depth": 4,
+  "facets": [
+   2,
+   2,
+   1
+  ],
+  "grounded": 4,
+  "note": "The answer explains well how staged strength and distribution into rising public buying work, but it only treats tip promotion as a sign of the selling stage and never says paid 'insider' tip services can't reliably produce profits; a few author attributions, such as crediting [6] to Nelson, are uncertain."
+ },
+ "mf-017|tlf": {
+  "depth": 3,
+  "facets": [
+   1,
+   1,
+   2
+  ],
+  "grounded": 5,
+  "note": "The answer quotes its sources accurately and handles tip promotion well, but it only touches on staged price-and-volume action and on quiet accumulation followed by distribution, and it never gives the trader a clear way to tell real demand from strength that's being put on show."
+ },
+ "mf-017|tlf + rerank": {
+  "depth": 4,
+  "facets": [
+   2,
+   2,
+   1
+  ],
+  "grounded": 4,
+  "note": "The answer explains staged volume and distribution to retail buyers well and balances this with genuine accumulation; it treats the paid insider tips as suspect but never says outright that tip services can't reliably produce profits, and it adds author names and dates that aren't in the sources and slightly misstates what [8] calls \"most pernicious\" (it named bullish items circulated by newspapers and tickers, not anonymous claims)."
+ },
+ "mf-018|dense": {
+  "depth": 4,
+  "facets": [
+   0,
+   2,
+   2
+  ],
+  "grounded": 5,
+  "note": "The answer separates a group-specific secondary shock from the primary trend well and notes that heavy index weights can drag the Nifty, with accurate citations throughout, but it never covers the risk of a regulator acting on suspicion alone with no check, no time limit and no compensation; it puts the matter outside the sources instead of using [6] on bureaucratic overreach."
+ },
+ "mf-018|hybrid + rerank": {
+  "depth": 3,
+  "facets": [
+   1,
+   1,
+   2
+  ],
+  "grounded": 4,
+  "note": "The answer separates primary trend from group-level moves well and is mostly faithful to the sources, but it only touches the risk of open-ended, unchecked regulatory power and never explains how heavy index weights can make the Nifty's 2% drop overstate broad weakness."
+ },
+ "mf-018|tlf": {
+  "depth": 3,
+  "facets": [
+   0,
+   1,
+   1
+  ],
+  "grounded": 5,
+  "note": "The answer cites the crowd-psychology sources accurately, but it skips the risk from open-ended regulatory power and only hints at index-weight concentration and the difference between the main trend and secondary moves."
+ },
+ "mf-018|tlf + rerank": {
+  "depth": 2,
+  "facets": [
+   1,
+   0,
+   0
+  ],
+  "grounded": 4,
+  "note": "The answer cites its sources accurately on uncertainty and crowd reaction, though it attributes [3] and [6] to \"both writers\" without support, and it only touches the unchecked-authority risk while missing index-weight transmission and the primary-versus-secondary-trend distinction."
+ },
+ "mf-019|dense": {
+  "depth": 3,
+  "facets": [
+   1,
+   1,
+   2
+  ],
+  "grounded": 4,
+  "note": "The answer explains well, with sources cited, what happens when price support is withdrawn, but it only loosely ties the oversubscription to the vague prospectus and never says outright that insiders are selling into retail dip-buying."
+ },
+ "mf-019|hybrid + rerank": {
+  "depth": 3,
+  "facets": [
+   1,
+   2,
+   2
+  ],
+  "grounded": 4,
+  "note": "The answer explains stabilisation support and distribution into retail dip-buying well, but it treats extreme oversubscription only as a loose historical parallel rather than a sign of crowd excitement, not business quality, and it slightly reverses the meaning of source [3]'s volume point."
+ },
+ "mf-019|tlf": {
+  "depth": 4,
+  "facets": [
+   1,
+   2,
+   2
+  ],
+  "grounded": 4,
+  "note": "The answer explains stabilisation support, what happens when it is withdrawn, and distribution into retail dip-buying, all with sound citations; however, it only touches on the speculative-mania reading of huge oversubscription for vague businesses and explicitly says the sources cannot address it."
+ },
+ "mf-019|tlf + rerank": {
+  "depth": 2,
+  "facets": [
+   1,
+   1,
+   1
+  ],
+  "grounded": 5,
+  "note": "The answer cites its sources accurately but mostly lines up quotes next to the situation: it never says outright that the oversubscription shows excitement rather than business quality, that the steady selling into retail dip-buying looks like distribution, or what it means once the market maker's support stops."
+ },
+ "mf-020|dense": {
+  "depth": 3,
+  "facets": [
+   2,
+   1,
+   0
+  ],
+  "grounded": 4,
+  "note": "The answer separates the three timescales well and reads the thin volume on down days correctly against [8], with warnings on both sides about mistaking a correction for a reversal. It misses the check that later swings make new highs, and it skips the value-based reason to buy L&T on the dip."
+ },
+ "mf-020|hybrid + rerank": {
+  "depth": 3,
+  "facets": [
+   1,
+   2,
+   1
+  ],
+  "grounded": 4,
+  "note": "The answer reads the thin-volume decline well against sources [1] and [4], and cites Dow's lower-lows test [8], but it stops short of calling the drop a likely secondary reaction, never names the day-to-day timescale, and does not draw the buy-the-dip-until-price-meets-value conclusion for L&T."
+ },
+ "mf-020|tlf": {
+  "depth": 3,
+  "facets": [
+   1,
+   2,
+   1
+  ],
+  "grounded": 4,
+  "note": "The volume reading is solid and well sourced, but the answer never says whether a three-week pullback looks like a secondary reaction, and it doesn't use the idea that a stock's price follows its value and earnings to explain how to treat L&T."
+ },
+ "mf-020|tlf + rerank": {
+  "depth": 3,
+  "facets": [
+   2,
+   2,
+   0
+  ],
+  "grounded": 4,
+  "note": "The answer covers Dow's three movements and uses volume well to suggest what to watch, but it says the sources don't cover the link between value and price, so the Larsen & Toubro case goes unaddressed; the publication dates it gives are not in the sources."
+ },
+ "mf-021|dense": {
+  "depth": 3,
+  "facets": [
+   1,
+   1,
+   2
+  ],
+  "grounded": 4,
+  "note": "The answer cites its sources well and covers the stalled leaders against the surging speculative stocks, but it only touches on the status spending from the windfall and on how the skeptics' conversion shows the crowd is nearly all in."
+ },
+ "mf-021|hybrid + rerank": {
+  "depth": 3,
+  "facets": [
+   2,
+   1,
+   1
+  ],
+  "grounded": 4,
+  "note": "The answer handles the newly rich colleague well, but it only touches the friends' late buying and the rotation into thematic stocks: it never ties the stalled heavyweights to quiet selling by large holders, and it calls the short sellers in [1] 'skeptics', which stretches the source."
+ },
+ "mf-021|tlf": {
+  "depth": 3,
+  "facets": [
+   1,
+   2,
+   1
+  ],
+  "grounded": 4,
+  "note": "The answer ties the late-converting skeptics well to capitulation and contagion, but it only touches the psychology of the villa purchase and never clearly explains that stalled leaders may be quietly sold while attention is on the hot stocks."
+ },
+ "mf-021|tlf + rerank": {
+  "depth": 3,
+  "facets": [
+   1,
+   1,
+   1
+  ],
+  "grounded": 4,
+  "note": "The answer is well sourced and suitably careful, but it mostly maps the old anecdotes onto the user's situation without fully explaining the mechanisms: it skips how sudden wealth drives status spending, why converted skeptics mean the crowd is nearly all in, and how big holders sell the leaders while attention is on the hot names (the author names it cites don't appear in the sources)."
+ },
+ "mf-022|dense": {
+  "depth": 3,
+  "facets": [
+   1,
+   0,
+   0
+  ],
+  "grounded": 4,
+  "note": "The answer is honest about what the sources can't settle and handles position bias well, but it only touches on the crowd's mood flip (F1), misses the risk that the volume spike marks an exhaustion climax (it even suggests the opposite: someone absorbing supply), and never addresses chasing the old high or taking an exit near breakeven."
+ },
+ "mf-022|hybrid + rerank": {
+  "depth": 3,
+  "facets": [
+   1,
+   1,
+   0
+  ],
+  "grounded": 4,
+  "note": "The answer handles position bias and the value test well, but it only hints at the crowd's mood swing, treats the record volume as ambiguous instead of as a possible climax or exhaustion point, and never warns against holding out for the old high rather than taking a sound exit."
+ },
+ "mf-022|tlf": {
+  "depth": 3,
+  "facets": [
+   1,
+   1,
+   0
+  ],
+  "grounded": 5,
+  "note": "The answer is well sourced and its retracement maths checks out (about a quarter of the decline recovered, roughly 53% more needed to reach the old high). It only briefly mentions the forums' swing in mood, never calls the record-volume spike a possible climax or exhaustion point, and never argues that chasing the exact top or bottom is a mistake or that exiting early is sound."
+ },
+ "mf-022|tlf + rerank": {
+  "depth": 2,
+  "facets": [
+   1,
+   1,
+   0
+  ],
+  "grounded": 4,
+  "note": "The answer quotes its sources accurately, but it mostly strings quotes together: it never says that the 19% spike on record volume could be a climax or exhaustion point, never says the forums' crook-to-visionary flip reflects crowd mood rather than new facts, and never argues against holding out for the old high instead of taking a partial exit."
+ },
+ "mf-023|dense": {
+  "depth": 3,
+  "facets": [
+   2,
+   2,
+   1
+  ],
+  "grounded": 4,
+  "note": "The answer handles the bear-raid explanation and the split-as-selling-device point well, and its citations mostly hold up, but it never treats the four-month flat band with a shrinking promoter stake as distribution, and its Wyckoff point about accumulation at low prices doesn't fit this case."
+ },
+ "mf-023|hybrid + rerank": {
+  "depth": 3,
+  "facets": [
+   2,
+   2,
+   1
+  ],
+  "grounded": 5,
+  "note": "The answer is well sourced and gives a useful test (does the price recover?), but it only touches the flat range as distribution, and it doesn't directly say that a split leaves the company's value unchanged or that the MD's reassurance serves to keep holders from selling."
+ },
+ "mf-023|tlf": {
+  "depth": 3,
+  "facets": [
+   1,
+   2,
+   1
+  ],
+  "grounded": 4,
+  "note": "The answer explains the split and bonus well and lays out the distribution framework accurately from the sources, but it never connects the promoter stake falling from 62% to 55% to insider distribution, and it barely addresses the MD's short-seller excuse."
+ },
+ "mf-023|tlf + rerank": {
+  "depth": 2,
+  "facets": [
+   1,
+   2,
+   1
+  ],
+  "grounded": 4,
+  "note": "The answer cites its sources accurately and handles the split and bonus well, but it treats the MD's short-seller claim only as bias rather than a known way to keep holders from selling, and it hedges on reading the falling promoter stake as distribution, so it gives the user little on what this means for their position."
+ },
+ "mf-024|dense": {
+  "depth": 3,
+  "facets": [
+   2,
+   1,
+   2
+  ],
+  "grounded": 4,
+  "note": "The answer covers money illusion, watered labor and value versus price well, but it only briefly addresses staying in the trend while watching for the turn and avoiding loyalty to the bull side, and the author names and dates it gives are not in the sources."
+ },
+ "mf-024|hybrid + rerank": {
+  "depth": 4,
+  "facets": [
+   2,
+   2,
+   2
+  ],
+  "grounded": 4,
+  "note": "The answer ties the user's price-led, flat-volume growth to the sources' ideas of money illusion and watered labor, covers the risk of overstaying a boom and following desk consensus, and weighs price against real value. However, it doesn't say outright that the market discounts these effects ahead of time, and some author attributions, such as Lefèvre for [4], can't be confirmed from the sources."
+ },
+ "mf-024|tlf": {
+  "depth": 3,
+  "facets": [
+   2,
+   2,
+   1
+  ],
+  "grounded": 4,
+  "note": "The answer covers the watered-labor illusory prosperity, market discounting and the advice to stay long without being wedded to the bull side, using accurate citations. However, it never tells the user to track volumes or real earnings instead of nominal revenue, and its use of [8] to explain the desk's consensus is a slight stretch."
+ },
+ "mf-024|tlf + rerank": {
+  "depth": 3,
+  "facets": [
+   2,
+   1,
+   1
+  ],
+  "grounded": 5,
+  "note": "The answer is well grounded and explains inflationary illusory prosperity and the discounting mechanism well, but it never says to keep riding the trend while watching for the turn, and it doesn't make volumes or real earnings against price the deciding test."
+ },
+ "mf-025|dense": {
+  "depth": 3,
+  "facets": [
+   1,
+   1,
+   1
+  ],
+  "grounded": 4,
+  "note": "The answer accurately describes the quiet-buying-then-loud-rumours cycle and the problem with anonymous claims, but never ties it to the user's case: it doesn't say why the mystery speeds up the spread, doesn't make the point that tops come when a story is most widely known, and doesn't say friends who never trade buying in is a reason to sell into strength."
+ },
+ "mf-025|hybrid + rerank": {
+  "depth": 3,
+  "facets": [
+   1,
+   1,
+   1
+  ],
+  "grounded": 5,
+  "note": "The answer is well sourced and ties the widespread rumour to the late, distribution stage, but it never explains why a claim with no source spreads faster, never says hype tends to mark a peak, and never applies the contrarian idea that a crowd buying is a reason to consider selling into strength."
+ },
+ "mf-025|tlf": {
+  "depth": 3,
+  "facets": [
+   1,
+   1,
+   1
+  ],
+  "grounded": 4,
+  "note": "The sources are cited accurately but treated as a list of separate patterns: the answer never explains why an anonymous, unsourced rumor spreads faster, never says prices tend to peak when a story is everywhere, and never turns the shoeshine-boy warning into a clear option to sell into strength."
+ },
+ "mf-025|tlf + rerank": {
+  "depth": 3,
+  "facets": [
+   1,
+   1,
+   1
+  ],
+  "grounded": 4,
+  "note": "The answer uses the sources well on anonymous rumours, retail rushes and news already being priced in. But it doesn't say that the claim's mystery helps it spread, doesn't turn the peak-attention point into what to watch next, and stops short of suggesting selling into strength. Some author names are not in the sources, and the 'rarely grounded in fact' line comes from a passage about panic rumours."
+ },
+ "mf-026|dense": {
+  "depth": 3,
+  "facets": [
+   2,
+   2,
+   2
+  ],
+  "grounded": 4,
+  "note": "The answer covers all three needs with accurate citations, but the authors it names (Nelson in 1903, Livermore, Wyckoff) don't appear in the sources, it leaves out the bid-ask spread, and it mostly paraphrases the old texts instead of tying their mechanisms to 15-20 scalps a day and the ₹38,000 gap."
+ },
+ "mf-026|hybrid + rerank": {
+  "depth": 4,
+  "facets": [
+   1,
+   2,
+   2
+  ],
+  "grounded": 4,
+  "note": "Slippage and holding losers are handled well and backed by the sources, but the cost section never names the bid-ask spread or taxes, doesn't directly say that a gross-flat month is really a net loss, and wrongly credits source [3] to Nelson."
+ },
+ "mf-026|tlf": {
+  "depth": 2,
+  "facets": [
+   1,
+   0,
+   2
+  ],
+  "grounded": 4,
+  "note": "The answer covers the disposition-effect habit well and accurately cites the cost handicap. It never says outright that a gross-flat screen with costs counted means a real net loss, and it skips slippage instead of explaining it; the 2024 date for the SEBI circular isn't in the source."
+ },
+ "mf-026|tlf + rerank": {
+  "depth": 4,
+  "facets": [
+   2,
+   2,
+   2
+  ],
+  "grounded": 5,
+  "note": "The answer ties per-trade costs, expiry-day slippage and hoping losers recover to the cited sources and is honest about what they don't cover, but it leaves out the bid-ask spread and never works through the ₹38,000 gap with numbers."
+ },
+ "mf-027|dense": {
+  "depth": 4,
+  "facets": [
+   2,
+   1,
+   2
+  ],
+  "grounded": 4,
+  "note": "The answer explains well why the price fell once pegged support stopped and why the channels' hindsight claims mean little. It says plainly that it can't explain green-shoe over-allotment from these sources, and it stretches source [6]: that passage is about contrarian traders reading the news backwards, not about tipsters explaining moves after they happen."
+ },
+ "mf-027|hybrid + rerank": {
+  "depth": 3,
+  "facets": [
+   2,
+   1,
+   1
+  ],
+  "grounded": 4,
+  "note": "The answer explains well, with good sourcing, that a price propped up by a buyer drifts toward investor value once the buying stops, but it says plainly that it can't explain how over-allotment funds stabilisation buying, and it applies the sources about misleading tips and self-deception to the Telegram channels' hindsight claims only loosely."
+ },
+ "mf-027|tlf": {
+  "depth": 3,
+  "facets": [
+   1,
+   2,
+   1
+  ],
+  "grounded": 5,
+  "note": "The answer explains over-allotment and the stabilisation mechanism well and is faithfully sourced, but it never says the price drifts toward fundamental value once support ends, and it doesn't clearly tell the user to discount the tipsters' hindsight claims."
+ },
+ "mf-027|tlf + rerank": {
+  "depth": 4,
+  "facets": [
+   2,
+   2,
+   1
+  ],
+  "grounded": 4,
+  "note": "The answer explains over-allotment price support, the slide once support was withdrawn, and the return to value well, but it deals with the Telegram channels only through general hindsight bias without calling paid tipsters unreliable, and it stretches sources [3] and [8] somewhat."
+ },
+ "mf-028|dense": {
+  "depth": 3,
+  "facets": [
+   2,
+   1,
+   1
+  ],
+  "grounded": 4,
+  "note": "The answer handles sizing and tip dependence well with accurate citations, but it never challenges the 'double by March' target or argues for modest, sustainable returns, and it doesn't address the pull of a persuasive person as a behavioural risk to guard against."
+ },
+ "mf-028|hybrid + rerank": {
+  "depth": 3,
+  "facets": [
+   2,
+   2,
+   1
+  ],
+  "grounded": 5,
+  "note": "The answer is well sourced and covers tip dependence, overtrading when scaling up and modest-return targets. It only touches the persuasion risk, warning about crowds and tips without saying that even a disciplined trader can be pulled off their own plan, and it explains little beyond the quoted sources."
+ },
+ "mf-028|tlf": {
+  "depth": 3,
+  "facets": [
+   1,
+   1,
+   1
+  ],
+  "grounded": 4,
+  "note": "The answer quotes the sources accurately on overtrading, tips and the doubling goal, though it adds authors and dates the sources don't give. But it never says that scaling up works if risk stays in proportion, never offers modest sustainable returns as the better target, and never names a persuasive person's pull as a behavioural risk to guard against on purpose."
+ },
+ "mf-028|tlf + rerank": {
+  "depth": 3,
+  "facets": [
+   2,
+   1,
+   1
+  ],
+  "grounded": 5,
+  "note": "The answer is well sourced and handles position sizing and tip dependence well, but it doesn't make the case for modest, sustainable, business-like returns over chasing a doubling, and it never treats the pull of a persuasive person as a behavioural risk to guard against on purpose, even though source [5] says so directly."
+ },
+ "mf-029|dense": {
+  "depth": 3,
+  "facets": [
+   1,
+   1,
+   1
+  ],
+  "grounded": 5,
+  "note": "The answer is well cited and honest about what the sources lack, but it only touches each need: it never frames self-imposed safeguards against the urge to trade, never explains why regulators changed the rules or what that does to capital at risk, and never explains the industry's built-in reason to stay bullish."
+ },
+ "mf-029|hybrid + rerank": {
+  "depth": 3,
+  "facets": [
+   1,
+   2,
+   1
+  ],
+  "grounded": 5,
+  "note": "The answer explains SEBI's rule changes accurately and backs them with sources. It only briefly mentions safeguards against the urge to trade constantly, and it never explains that financial media and promoters earn from public money flowing into securities, which is why their bullishness should be discounted."
+ },
+ "mf-029|tlf": {
+  "depth": 3,
+  "facets": [
+   1,
+   1,
+   1
+  ],
+  "grounded": 5,
+  "note": "The answer is well grounded, but it never suggests safeguards like staying away from the screen, doesn't explain why regulators made the change, and doesn't say the media earns from staying bullish."
+ },
+ "mf-029|tlf + rerank": {
+  "depth": 3,
+  "facets": [
+   1,
+   2,
+   1
+  ],
+  "grounded": 4,
+  "note": "The answer explains the SEBI contract-size and expiry changes well, but it only touches on self-discipline safeguards and on the media's built-in incentive to stay bullish, and the sources don't show that the book is Nelson's from 1903."
+ },
+ "mf-030|dense": {
+  "depth": 3,
+  "facets": [
+   1,
+   1,
+   0
+  ],
+  "grounded": 4,
+  "note": "The answer cites the double- and triple-top passages accurately but doesn't explain Bank Nifty's earlier peak as confirmation, why a long top gives holders time to exit, how a few leaders can hide selling elsewhere, or how holding a long position biases the trader's reading."
+ },
+ "mf-030|hybrid + rerank": {
+  "depth": 3,
+  "facets": [
+   1,
+   1,
+   0
+  ],
+  "grounded": 4,
+  "note": "The answer covers double tops, triple tops, volume and distribution well, but it says the sources don't cover the index divergence, never explains how a few leaders can hide broad selling, and skips how being fully long biases the reader; it also stretches Selden's 'full of stocks' idea, which is about a market ignoring good news."
+ },
+ "mf-030|tlf": {
+  "depth": 3,
+  "facets": [
+   1,
+   1,
+   2
+  ],
+  "grounded": 4,
+  "note": "The answer cites its sources accurately and links Selden's position bias to the trader well, but it skips Hamilton's point that a long top gives holders time to sell near the highs, and it never says to check breadth and volume beyond the few heavyweights."
+ },
+ "mf-030|tlf + rerank": {
+  "depth": 3,
+  "facets": [
+   1,
+   2,
+   2
+  ],
+  "grounded": 5,
+  "note": "The answer is well sourced and covers the double/triple top, selling hidden behind a few leaders, and position bias, but it never ties Bank Nifty's earlier peak to the end of a primary advance or explains how a long topping phase gives holders time to exit near the highs."
+ },
+ "mf-031|dense": {
+  "depth": 3,
+  "facets": [
+   2,
+   1,
+   1
+  ],
+  "grounded": 4,
+  "note": "The answer handles the crowded run and distribution well, but it never names the shakeout of weak holders or what that means for where stops go, and it only touches on why sizing up after losses leads to ruin; it also credits [6] to Nelson when [6] quotes Dickson Watts."
+ },
+ "mf-031|hybrid + rerank": {
+  "depth": 3,
+  "facets": [
+   1,
+   1,
+   0
+  ],
+  "grounded": 4,
+  "note": "The answer quotes its sources accurately on crowding and how stops behave, but it never explains deliberate stop-hunting shakeouts and it avoids the point that doubling size after losses is over-trading that risks ruin."
+ },
+ "mf-031|tlf": {
+  "depth": 2,
+  "facets": [
+   1,
+   1,
+   1
+  ],
+  "grounded": 4,
+  "note": "The answer quotes the sources accurately but hedges too much. It never explains how a crowded, overextended run gets traded against, what a stop-hunt means for stop placement, or why position size should shrink as capital shrinks."
+ },
+ "mf-031|tlf + rerank": {
+  "depth": 3,
+  "facets": [
+   1,
+   1,
+   2
+  ],
+  "grounded": 5,
+  "note": "The answer sticks closely to its sources, and its claims about the stop shakeout, the crowd rally and the urge to get even are all supported. It is weaker on two points: it doesn't say how stops should be placed differently, and it doesn't clearly explain that a tip-driven crowd is the side that ends up paying."
+ },
+ "mf-032|dense": {
+  "depth": 3,
+  "facets": [
+   1,
+   1,
+   1
+  ],
+  "grounded": 4,
+  "note": "The answer cites its sources accurately and asks useful questions, but it only touches all three needs: it never explains how a crowd turns suggestion into a sense of duty, why thinly traded stocks are easy to push around, or how prices pull back toward earning value and why murky accounts make the swings worse."
+ },
+ "mf-032|hybrid + rerank": {
+  "depth": 3,
+  "facets": [
+   1,
+   1,
+   0
+  ],
+  "grounded": 4,
+  "note": "The answer cites its sources accurately on distribution and staged volume. It only touches on crowd psychology and the liquidity point, and it never explains that prices revert toward earning value, that unclear accounts make swings more violent, or the extra risk of using leverage or margin."
+ },
+ "mf-032|tlf": {
+  "depth": 3,
+  "facets": [
+   1,
+   1,
+   0
+  ],
+  "grounded": 5,
+  "note": "The answer cites its sources accurately on crowd contagion, the 'They' narrative and illiquid exits, but it never says the crowd's sense of duty proves nothing about whether buying is sound, never explains why moderately liquid stocks are easy to push around on purpose, and leaves out how prices return to earning value, how hard-to-value accounts make swings more violent, and the extra risk of using margin."
+ },
+ "mf-032|tlf + rerank": {
+  "depth": 3,
+  "facets": [
+   1,
+   1,
+   0
+  ],
+  "grounded": 4,
+  "note": "The answer quotes its sources accurately on crowd suggestibility and volume used to manufacture a move, but it never says that the group's sense of duty is no evidence the trade is sound, it misses the moderate-liquidity point, and it leaves out both reversion to earning value and the risk of margin."
+ },
+ "mf-033|dense": {
+  "depth": 3,
+  "facets": [
+   1,
+   0,
+   2
+  ],
+  "grounded": 5,
+  "note": "The answer is well sourced and handles loss aversion and the trade-versus-investment split well, but it never explains that sharp no-news swings reflect sentiment rather than fundamentals, and it doesn't mention stop-running as a possible cause of the dip and recovery."
+ },
+ "mf-033|hybrid + rerank": {
+  "depth": 3,
+  "facets": [
+   0,
+   1,
+   2
+  ],
+  "grounded": 4,
+  "note": "The answer covers loss aversion and the case for small stopped-out losses well, and its suggested middle path cites the sources properly. It barely uses the stop-hunting idea and dismisses it as a single anecdote, never says that no-news swings come from sentiment rather than fundamentals, and the Wyckoff (1910) attribution and 1903–1910 date range aren't supported by the sources it was given."
+ },
+ "mf-033|tlf": {
+  "depth": 3,
+  "facets": [
+   0,
+   0,
+   2
+  ],
+  "grounded": 4,
+  "note": "The answer covers loss aversion and the danger of dropping stops well, with accurate citations, but it misses two needs: that a dip with no news reflects trader sentiment rather than fundamentals, and that stops at predictable levels can be deliberately run; it also names authors and dates the sources don't give."
+ },
+ "mf-033|tlf + rerank": {
+  "depth": 4,
+  "facets": [
+   1,
+   0,
+   2
+  ],
+  "grounded": 5,
+  "note": "The answer covers loss aversion well, cites its sources accurately and frames the choice as adjusting stop width rather than dropping stops, but it only hints at short-term noise without tying swings to sentiment versus fundamentals and never mentions stop-running by larger players."
+ },
+ "mf-034|dense": {
+  "depth": 4,
+  "facets": [
+   1,
+   2,
+   1
+  ],
+  "grounded": 4,
+  "note": "The answer clearly explains the danger of shorting too early and of adding size before price action confirms the turn, but it barely covers how a macro reckoning can take years to arrive and only hints at how holding a position biases a trader's reading, while the claim that the material comes from a 1923 book does not appear in the sources."
+ },
+ "mf-034|hybrid + rerank": {
+  "depth": 3,
+  "facets": [
+   0,
+   2,
+   1
+  ],
+  "grounded": 4,
+  "note": "The answer covers well the point that being right too early is costly and that a trader should wait for the tape to confirm before adding, and its quotes are mostly accurate; it does not explain why a bull market can keep running while a slower reckoning builds, and it only hints at how holding a position biases judgment."
+ },
+ "mf-034|tlf": {
+  "depth": 3,
+  "facets": [
+   0,
+   1,
+   2
+  ],
+  "grounded": 5,
+  "note": "The answer covers position bias well and cites its sources accurately, but it skips the macro timing point (a post-crisis bull run before a reckoning that takes years) and only hints at waiting for price confirmation through its warnings against averaging down."
+ },
+ "mf-034|tlf + rerank": {
+  "depth": 3,
+  "facets": [
+   1,
+   1,
+   2
+  ],
+  "grounded": 5,
+  "note": "The answer explains position bias well, but it never says outright not to double the short before price action confirms a turn, and it never explains that deflation can unfold over years."
+ },
+ "mf-035|dense": {
+  "depth": 3,
+  "facets": [
+   0,
+   1,
+   0
+  ],
+  "grounded": 4,
+  "note": "The answer is well sourced on attacking skeptics, denial and reading the price, but it never explains how an honest scientist's conviction can vouch for a partner's fabricated data, and it ignores the social proof from the billionaire backer and the well-known investors who followed."
+ },
+ "mf-035|hybrid + rerank": {
+  "depth": 3,
+  "facets": [
+   0,
+   1,
+   1
+  ],
+  "grounded": 4,
+  "note": "The answer cites its sources accurately and makes useful points about insider buying and famous sponsors, but it never explains how a sincere scientist's reputation can lend credibility to a partner's fabricated data, and it only touches on the belief that he can't be wrong and on the social-proof pull of big-name backers."
+ },
+ "mf-035|tlf": {
+  "depth": 3,
+  "facets": [
+   1,
+   2,
+   2
+  ],
+  "grounded": 5,
+  "note": "The answer covers prestige and social proof well, with sound citations, but it only hints at how a sincere scientist's reputation can vouch for a partner's fabricated data, noting just that the allegation is about the co-founder."
+ },
+ "mf-035|tlf + rerank": {
+  "depth": 3,
+  "facets": [
+   1,
+   1,
+   1
+  ],
+  "grounded": 4,
+  "note": "The answer is well sourced and points out that the allegation targets the co-founder while the forums defend the scientist, but it doesn't explain how a sincere believer's reputation makes fabricated data more convincing, how real expertise gets inflated into \"can't be wrong,\" or how a famous patron's backing keeps followers committed; it also names Nelson (1903) as the author of [5], which the source text doesn't show."
+ },
+ "mf-036|dense": {
+  "depth": 3,
+  "facets": [
+   1,
+   1,
+   1
+  ],
+  "grounded": 4,
+  "note": "The answer is mostly well sourced and gestures at all three needs, but it never says plainly that a correct trader still carries shock risk that can't be removed. It leaves open whether this is just a secondary reaction inside the uptrend. It also mentions reserves without explaining why forced sellers like margin-called holders push prices below value. Its author and date attributions (Hamilton, Wyckoff, Nelson) aren't in the sources."
+ },
+ "mf-036|hybrid + rerank": {
+  "depth": 3,
+  "facets": [
+   1,
+   1,
+   2
+  ],
+  "grounded": 4,
+  "note": "The answer explains forced selling and why buyers with cash profit, but it only hints that a correct market view can still be hit by an unforeseeable shock, and it describes the rally-and-retest pattern without saying a drop inside an uptrend may be only a secondary reaction that doesn't end the bull market."
+ },
+ "mf-036|tlf": {
+  "depth": 3,
+  "facets": [
+   1,
+   1,
+   2
+  ],
+  "grounded": 5,
+  "note": "The answer explains forced selling and the advantage of holding cash well, with accurate citations, but it never says that being right on the market still leaves you open to unpredictable tail shocks, and it doesn't frame the drop as a secondary reaction inside a bull trend that may continue."
+ },
+ "mf-036|tlf + rerank": {
+  "depth": 3,
+  "facets": [
+   0,
+   1,
+   2
+  ],
+  "grounded": 4,
+  "note": "The answer covers forced selling and the cash-buyer advantage well, but it never frames the loss as tail risk that hits even a correct market view, and it doesn't say outright that a shock inside a primary uptrend may be only a secondary reaction. Some author names and the \"1910–1923\" date range aren't supported by the sources."
+ },
+ "mf-037|dense": {
+  "depth": 3,
+  "facets": [
+   1,
+   1,
+   2
+  ],
+  "grounded": 4,
+  "note": "The answer explains well, with sources, why forced liquidation drags quality stocks down, but it only touches on how the fraud and the probe destroy trust across the market, and it suggests re-checking the valuation without advising the investor to hold enough margin or pay in full so they can sit through the swings."
+ },
+ "mf-037|hybrid + rerank": {
+  "depth": 4,
+  "facets": [
+   1,
+   1,
+   2
+  ],
+  "grounded": 4,
+  "note": "The forced-selling mechanism is explained well, but the answer never makes clear how exposed fraud spreads into a wider loss of confidence, it leaves out margin and paying in full, it doesn't say the news may already be in the price, and it adds a few attributions the sources don't give (the 1923 date for Lefèvre, and the [7] warning credited to Nelson)."
+ },
+ "mf-037|tlf": {
+  "depth": 3,
+  "facets": [
+   1,
+   1,
+   1
+  ],
+  "grounded": 5,
+  "note": "The answer stays faithful to its sources and is honest about their limits, but it only partly covers each need: it doesn't explain how the fraud destroys trust, it never mentions holding enough margin or paying in full to sit through swings, and it doesn't say that good, easy-to-sell stocks get sold first."
+ },
+ "mf-037|tlf + rerank": {
+  "depth": 3,
+  "facets": [
+   0,
+   1,
+   2
+  ],
+  "grounded": 4,
+  "note": "The answer explains well how forced selling and called loans drag down good stocks, but it doesn't explain why the fraud damages trust, only partly covers going back to the reasons for buying, and skips margin and the point that news is already priced in."
+ },
+ "mf-038|dense": {
+  "depth": 3,
+  "facets": [
+   0,
+   1,
+   2
+  ],
+  "grounded": 5,
+  "note": "The answer explains the covered-call payoff accurately and with good sourcing, but it leaves out loss-cutting entirely and only touches on how to read the downtrend."
+ },
+ "mf-038|hybrid + rerank": {
+  "depth": 3,
+  "facets": [
+   0,
+   1,
+   2
+  ],
+  "grounded": 5,
+  "note": "The answer explains the covered-call payoff well and stays faithful to its sources, but it doesn't read the lower highs and lower lows as a downtrend and doesn't say that losses should be cut instead of defended."
+ },
+ "mf-038|tlf": {
+  "depth": 3,
+  "facets": [
+   2,
+   0,
+   2
+  ],
+  "grounded": 4,
+  "note": "The answer explains the covered-call payoff and the danger of letting a loss run, with well-sourced points, but it gives no trend reading from the lower highs and lower lows, saying only that the sources don't cover it. It also names authors (Nelson, Hamilton) that the sources never identify."
+ },
+ "mf-038|tlf + rerank": {
+  "depth": 3,
+  "facets": [
+   0,
+   1,
+   2
+  ],
+  "grounded": 5,
+  "note": "The answer explains the covered call's payoff accurately and with good sourcing, but it doesn't address cutting the loss and only hints that the lower highs and lower lows point to a downtrend."
+ },
+ "mf-039|dense": {
+  "depth": 3,
+  "facets": [
+   1,
+   2,
+   0
+  ],
+  "grounded": 4,
+  "note": "The answer treats the repeatedly delayed trial results as a missing-proof warning sign and touches on charisma and crowd buying, but it doesn't explain the imitation dynamic, skips margin and valuation-volatility risk, and credits source [2] to Lefèvre without support."
+ },
+ "mf-039|hybrid + rerank": {
+  "depth": 3,
+  "facets": [
+   1,
+   1,
+   1
+  ],
+  "grounded": 4,
+  "note": "The answer draws sensible parallels to social proof, delayed verification and margin gambling, but it never explains how imitation drives the buying, stops short of calling the delayed trials a fraud warning, leaves out how prices drift from value and later revert, and adds author names and dates and a description of [6] that the sources don't support."
+ },
+ "mf-039|tlf": {
+  "depth": 3,
+  "facets": [
+   1,
+   0,
+   1
+  ],
+  "grounded": 4,
+  "note": "The answer is well sourced on tip-driven herding, staged publicity and the risk of thin margins, but it never touches the promoter's charisma and showy generosity. It also avoids the twice-delayed trial results, which is the key fraud warning sign, and it doesn't clearly link a price far above unclear fundamentals to an eventual fall back toward value."
+ },
+ "mf-039|tlf + rerank": {
+  "depth": 3,
+  "facets": [
+   1,
+   2,
+   1
+  ],
+  "grounded": 4,
+  "note": "The answer treats the delayed trial results as a key red flag and grounds that point well in the Delisle example, but it skips the promoter's charisma and showy generosity, and it doesn't explain how unclear earning value leads to violent price swings and a later move back toward fundamentals; it also credits source [8] to Nelson without support."
+ },
+ "mf-040|dense": {
+  "depth": 3,
+  "facets": [
+   1,
+   1,
+   2
+  ],
+  "grounded": 5,
+  "note": "The answer sticks closely to its sources and covers the signs of a top well, but it leaves out how a trader can ride the markup and sell into it, and it only lightly explains how confidence is built in stages during distribution."
+ },
+ "mf-040|hybrid + rerank": {
+  "depth": 3,
+  "facets": [
+   1,
+   1,
+   2
+  ],
+  "grounded": 4,
+  "note": "Covers staged insider markups and the saturation of new issues well, but leaves out how a trader can ride and sell into the markup, barely explains the psychology of distribution, and names authors and dates that are not in the sources."
+ },
+ "mf-040|tlf": {
+  "depth": 3,
+  "facets": [
+   1,
+   1,
+   2
+  ],
+  "grounded": 4,
+  "note": "The answer covers the warning signs of a top well: insiders selling, new issues piling up and crowd euphoria. It only touches on how insiders mark up a new issue in stages, how they build public confidence before selling out, and how a trader could ride the markup and get out before it fails."
+ },
+ "mf-040|tlf + rerank": {
+  "depth": 4,
+  "facets": [
+   1,
+   2,
+   2
+  ],
+  "grounded": 4,
+  "note": "The answer clearly ties the raised price band, the hype, the block-deal selling and next week's new issues to the old accounts of pools marking up and unloading stock, and to how boom tops form, but it leaves out how a trader could ride the markup and sell into it, and it paraphrases Hamilton's betting advice a little loosely."
+ },
+ "mf-041|dense": {
+  "depth": 3,
+  "facets": [
+   1,
+   0,
+   1
+  ],
+  "grounded": 4,
+  "note": "The answer uses the sources well to cast doubt on the short-seller story, but it never shows how holders read both drops and bounces as proof or how the story grows with retelling. It also misses how crowd enthusiasm can turn quickly into abandonment, and it never says that short rallies inside a decline don't prove a recovery."
+ },
+ "mf-041|hybrid + rerank": {
+  "depth": 3,
+  "facets": [
+   1,
+   0,
+   2
+  ],
+  "grounded": 5,
+  "note": "The answer is well sourced on insiders selling first, the raid myth and how to read bounces, but it misses the crowd turning quickly from hype to abandonment and only touches on how the cartel story feeds on itself."
+ },
+ "mf-041|tlf": {
+  "depth": 3,
+  "facets": [
+   1,
+   0,
+   0
+  ],
+  "grounded": 4,
+  "note": "The answer explains well, with sources, how holders read every candle as proof of their story, but it misses how rumours grow as they're retold, how crowd support collapses suddenly, and how distribution signals a trend change, even though source [5] covers distribution."
+ },
+ "mf-041|tlf + rerank": {
+  "depth": 3,
+  "facets": [
+   2,
+   0,
+   1
+  ],
+  "grounded": 4,
+  "note": "The answer explains well how a holder's position bends their reading of both drops and bounces, though it skips how the story grows with each retelling; it misses the crowd turning from hype to abandonment (brokers dropping coverage) and only hints, via 'full of stocks', that informed sellers exit early and that short rallies don't confirm recovery; the author names and the 1910 date don't appear in the sources it was given."
+ },
+ "mf-042|dense": {
+  "depth": 3,
+  "facets": [
+   2,
+   0,
+   2
+  ],
+  "grounded": 5,
+  "note": "The answer explains well, with accurate citations, that tax-driven selling can distort the index without forecasting a slowdown, and it covers how traders' reverse reasoning about good news can itself cause declines, but it never explains how to judge intrinsic value or how a patient investor could buy below value."
+ },
+ "mf-042|hybrid + rerank": {
+  "depth": 3,
+  "facets": [
+   2,
+   0,
+   1
+  ],
+  "grounded": 4,
+  "note": "The answer explains Hamilton's tax-driven selling well and gives fair ways to tell the explanations apart, but it leaves out valuation and dividend coverage and never explains that inverted reasoning can itself drive the declines."
+ },
+ "mf-042|tlf": {
+  "depth": 3,
+  "facets": [
+   2,
+   0,
+   1
+  ],
+  "grounded": 4,
+  "note": "The answer covers the tax-driven distortion of the barometer well and touches on traders' habit of reading selling into good news as insider selling, but it misses that this reasoning can itself cause the declines, skips intrinsic-value analysis entirely, and gives author names and dates that the sources don't contain."
+ },
+ "mf-042|tlf + rerank": {
+  "depth": 3,
+  "facets": [
+   2,
+   0,
+   1
+  ],
+  "grounded": 5,
+  "note": "The answer ties the tax-driven selling to the falsified barometer and gives a useful test, but it never covers checking value or buying patiently, and it skips how inverted reasoning itself causes the declines that then get misread."
+ },
+ "mf-043|dense": {
+  "depth": 3,
+  "facets": [
+   2,
+   0,
+   2
+  ],
+  "grounded": 4,
+  "note": "The answer handles borrowed credibility, mystique and the demand for audited results well, and explains clearly why anonymous bullish sources can help insiders sell, but it never says that the first public challenge can be an early sign that the crowd belief, and the prices resting on it, may start to break down."
+ },
+ "mf-043|hybrid + rerank": {
+  "depth": 3,
+  "facets": [
+   1,
+   0,
+   2
+  ],
+  "grounded": 4,
+  "note": "The answer handles the anonymous-source danger and the borrowed-credibility mystique well, but it never argues for demanding audited results and misses that a public challenge can be the first crack in a crowd belief."
+ },
+ "mf-043|tlf": {
+  "depth": 3,
+  "facets": [
+   1,
+   0,
+   2
+  ],
+  "grounded": 4,
+  "note": "The answer covers anonymous bullish sourcing and offloading to buyers well, and it covers prestige, but it ignores how an elaborate multi-step method creates a false sense of edge, never explains that the first public challenge can signal the belief is starting to break down, and adds a '2023' date for the SEBI guidance that the sources don't support."
+ },
+ "mf-043|tlf + rerank": {
+  "depth": 3,
+  "facets": [
+   1,
+   0,
+   2
+  ],
+  "grounded": 4,
+  "note": "The answer handles the unnamed sources and the prestige and mystery effect well, but it never explains why the first public challenge can make a crowd belief and the prices built on it fragile, and it only lightly argues for demanding audited results; it also adds a 2023 date and author attributions the sources don't contain."
+ },
+ "mf-044|dense": {
+  "depth": 3,
+  "facets": [
+   1,
+   0,
+   1
+  ],
+  "grounded": 4,
+  "note": "The answer cites its sources fairly and is rightly wary of the political and broker stories, but it misses three things: how the foreign-fund exit knocked the trend off course, the question of whether the 12% bounce is a short secondary rally or the start of a new long-term trend, and the point that prices reflect expected conditions six to nine months out."
+ },
+ "mf-044|hybrid + rerank": {
+  "depth": 3,
+  "facets": [
+   1,
+   1,
+   2
+  ],
+  "grounded": 4,
+  "note": "The answer covers the broker's 'cheap on today's numbers' point and the commission conflict well, but it only touches whether the political revival is lasting or convenient and whether the two-week rebound is a secondary rally or a new primary move, and it generalises Nelson's 'banking interests' statements to public statements in general."
+ },
+ "mf-044|tlf": {
+  "depth": 3,
+  "facets": [
+   1,
+   2,
+   1
+  ],
+  "grounded": 4,
+  "note": "The answer handles the rally-versus-new-trend question well, including the correct calculation that the 12% rise recovers about 28% of the fall, and it uses the sources accurately (attributing [1] to Lefèvre goes beyond what the source names, but this is minor); it notes that ministers and brokers have their own motives, but it misses the outside capital-flow mechanism behind the fall and the point that markets price in conditions months ahead, which undermines \"cheap on today's order books.\""
+ },
+ "mf-044|tlf + rerank": {
+  "depth": 3,
+  "facets": [
+   1,
+   2,
+   1
+  ],
+  "grounded": 5,
+  "note": "The answer handles the rally-versus-turn question well and cites its sources accurately, but it doesn't explain the outside-shock-then-political-revival mechanism, doesn't say that markets price in conditions six to nine months ahead, and doesn't mention broker incentives."
+ },
+ "mf-045|dense": {
+  "depth": 3,
+  "facets": [
+   1,
+   1,
+   1
+  ],
+  "grounded": 5,
+  "note": "The answer is well sourced and draws a good parallel with the abolished unlisted department, but it never calls the reform a long-term positive despite the 6% index drop, it doesn't explain how promoters build buzz, push the price up steadily and then sell to the public, and it doesn't make the point that such episodes don't distort what the broad market's trend signals."
+ },
+ "mf-045|hybrid + rerank": {
+  "depth": 3,
+  "facets": [
+   1,
+   1,
+   0
+  ],
+  "grounded": 5,
+  "note": "The answer is well sourced and hints that disclosure reform is protective and that promoted stocks rise in order to be sold, but it never says the news is a long-term positive, never explains how a pump-and-distribute campaign plays out step by step, and leaves out the point that manipulation of a few stocks doesn't undermine the broad market's signal."
+ },
+ "mf-045|tlf": {
+  "depth": 2,
+  "facets": [
+   1,
+   1,
+   0
+  ],
+  "grounded": 5,
+  "note": "Well grounded and careful about source limits, but it never judges the reform as a long-term positive, doesn't explain how a stock promotion works step by step, and doesn't address whether these episodes weaken the broad market's trend as a signal."
+ },
+ "mf-045|tlf + rerank": {
+  "depth": 3,
+  "facets": [
+   1,
+   1,
+   1
+  ],
+  "grounded": 5,
+  "note": "The answer cites its sources accurately and is honest about their limits, but it only touches each need: it never calls the reform a long-term positive despite promoter resistance, never lays out the steady-rise-then-dump sequence to test the holder's stock against, and never says these episodes are confined to a few stocks and leave the broad market's signal intact."
+ },
+ "mf-046|dense": {
+  "depth": 3,
+  "facets": [
+   1,
+   2,
+   1
+  ],
+  "grounded": 5,
+  "note": "The answer explains the stepped markup and the distribution motive well with accurate citations, but it says the sources can't tell it what the warrants mean instead of explaining them as above-market pay that gives the operator a reason to push the price up, and it only hints at tips working as free promotion."
+ },
+ "mf-046|hybrid + rerank": {
+  "depth": 3,
+  "facets": [
+   1,
+   2,
+   1
+  ],
+  "grounded": 4,
+  "note": "The answer explains the staircase pattern well, but it never links the warrants priced above the market to the operator's reason to push the price up, and it treats the WhatsApp tips only as publicity, not as retail investors chasing tips whatever their quality."
+ },
+ "mf-046|tlf": {
+  "depth": 3,
+  "facets": [
+   1,
+   2,
+   2
+  ],
+  "grounded": 4,
+  "note": "The answer explains the staircase pattern and the tip-chain well, but it only says the warrant structure looks like the calls in source [1] and never spells out that rising strike prices give the operator a reason to push the price up. It also names authors (Lefèvre, Nelson, Selden, Wyckoff) who don't appear in the sources it was given."
+ },
+ "mf-046|tlf + rerank": {
+  "depth": 3,
+  "facets": [
+   1,
+   2,
+   1
+  ],
+  "grounded": 4,
+  "note": "The answer explains the staircase markup well, but it treats the warrants and the promoter's sale as separate points: it never says that warrants priced above the market give a hired operator a reason to push the price up before the block is sold. It also mentions tip-spreading as publicity without saying that retail investors chase tips regardless of quality."
+ },
+ "mf-047|dense": {
+  "depth": 3,
+  "facets": [
+   2,
+   2,
+   0
+  ],
+  "grounded": 5,
+  "note": "The answer covers the cost of scalping a range and the volume spike inside the band well, with accurate citations, but it never says that doubling size after a 30% drawdown leads to ruin or that size should shrink with the smaller account."
+ },
+ "mf-047|hybrid + rerank": {
+  "depth": 3,
+  "facets": [
+   1,
+   2,
+   1
+  ],
+  "grounded": 4,
+  "note": "The answer handles the volume-inside-the-range point well, but it only partly covers costs and sizing: it never says to trade with an established trend for gains several times the cost, and it never says to cut position size in line with the capital lost, while it stretches Nelson's scale-system remark into a claim about range scalping."
+ },
+ "mf-047|tlf": {
+  "depth": 2,
+  "facets": [
+   0,
+   0,
+   2
+  ],
+  "grounded": 4,
+  "note": "The answer handles the doubled lot size well, but it says the sources don't cover the range and volume questions instead of explaining that costs eat small swings in a range and that heavy volume inside the band needs a confirmed breakout, and it has a few attribution slips."
+ },
+ "mf-047|tlf + rerank": {
+  "depth": 3,
+  "facets": [
+   1,
+   2,
+   2
+  ],
+  "grounded": 5,
+  "note": "The answer is well sourced on sizing and on waiting for a confirmed break, but it never explains how trading costs make range scalping a losing game, and it only briefly covers the idea that heavy volume may be manufactured to draw in buyers."
+ },
+ "mf-048|dense": {
+  "depth": 3,
+  "facets": [
+   2,
+   1,
+   2
+  ],
+  "grounded": 4,
+  "note": "The answer covers being right too soon and position bias well, but it never says to mark the 24,500–25,800 range and wait for a breakout, it only touches on position size, and it names authors and dates that the sources don't give."
+ },
+ "mf-048|hybrid + rerank": {
+  "depth": 3,
+  "facets": [
+   2,
+   1,
+   2
+  ],
+  "grounded": 5,
+  "note": "The answer grounds the ideas of being right too soon and position bias well in the sources, but it only hints at range trading through the 'line of least resistance' and never tells the trader to mark the 24,500–25,800 range and wait for a breakout."
+ },
+ "mf-048|tlf": {
+  "depth": 3,
+  "facets": [
+   2,
+   1,
+   2
+  ],
+  "grounded": 4,
+  "note": "The answer covers position bias and the \"right but too early\" problem well, but it only mentions the line of least resistance and never tells the trader to mark the 24,500–25,800 range and wait for a breakout; it also leaves position size implicit and names authors (Selden, Nelson) that the sources themselves don't identify."
+ },
+ "mf-048|tlf + rerank": {
+  "depth": 3,
+  "facets": [
+   2,
+   0,
+   2
+  ],
+  "grounded": 4,
+  "note": "The answer covers the 'right but too early' problem and position bias well, citing the sources closely, but it never says to mark the 24,500–25,800 range and wait for a breakout, adds author and date attributions the sources don't contain, and gives little practical guidance on what to do next."
+ },
+ "mf-049|dense": {
+  "depth": 2,
+  "facets": [
+   1,
+   1,
+   1
+  ],
+  "grounded": 5,
+  "note": "The answer cites its sources accurately and is honest about what they don't cover, but it treats each theme lightly: it never presents the scramble for allocation as a sign of crowd fear of missing out, never names the brokers' own incentives as a sign that insiders are selling out, and doesn't judge the 120x earnings valuation against intrinsic value."
+ },
+ "mf-049|hybrid + rerank": {
+  "depth": 3,
+  "facets": [
+   1,
+   1,
+   0
+  ],
+  "grounded": 4,
+  "note": "The answer sticks closely to its sources, using history to show that heavy oversubscription is a warning sign and that offer-for-sale money goes to the sellers; however, it never ties the PAN-card and leverage scramble to fear of missing out, only hints at brokers being used to distribute insider stock, and admits it can't judge the 120x valuation against intrinsic value."
+ },
+ "mf-049|tlf": {
+  "depth": 2,
+  "facets": [
+   1,
+   1,
+   0
+  ],
+  "grounded": 5,
+  "note": "The answer quotes the mania and insider-distribution sources accurately but mostly lines them up as parallels without explaining why they make this a poor entry point, and it skips valuation entirely, saying only that the sources don't cover the 120x multiple."
+ },
+ "mf-049|tlf + rerank": {
+  "depth": 2,
+  "facets": [
+   1,
+   1,
+   0
+  ],
+  "grounded": 4,
+  "note": "The citations are accurate and the answer covers the OFS and oversubscription-frenzy history, but it never ties the PAN-card and leverage scramble to FOMO or broker promotion to insider distribution, and it skips the 120x valuation and margin of safety entirely."
+ },
+ "mf-050|dense": {
+  "depth": 4,
+  "facets": [
+   2,
+   2,
+   1
+  ],
+  "grounded": 5,
+  "note": "The answer explains both the accumulation-breakout reading and the reading where a big operator sells into the buyers, and it backs each claim with the right source; it is weaker on crowding, because it never treats the jump in retail futures open interest as a sign that too many traders are on one side and saying the sources don't cover it doesn't make up for that."
+ },
+ "mf-050|hybrid + rerank": {
+  "depth": 4,
+  "facets": [
+   1,
+   2,
+   1
+  ],
+  "grounded": 4,
+  "note": "Good balanced reading of accumulation vs distribution with well-grounded watch items, but it gives no protective tactics, only partly ties retail crowding and leverage to losses, and slightly misquotes source [8]."
+ },
+ "mf-050|tlf": {
+  "depth": 4,
+  "facets": [
+   1,
+   2,
+   2
+  ],
+  "grounded": 4,
+  "note": "The answer explains the accumulation range, the breakout and the risk of a large operator selling into crowded retail buying, but it never ties the block deals to institutional activity or tells a follower to protect themselves with stops, and it wrongly names Hamilton as the source of the Keene passage."
+ },
+ "mf-050|tlf + rerank": {
+  "depth": 4,
+  "facets": [
+   2,
+   2,
+   1
+  ],
+  "grounded": 4,
+  "note": "The answer gives a balanced and well-sourced account of accumulation versus a manipulated breakout, but it says too little about how crowded retail open interest and tip-driven buyers become the people professionals sell to, and it slightly stretches [3] into a rule about falling back into the old range."
+ },
+ "mf-051|dense": {
+  "depth": 3,
+  "facets": [
+   1,
+   1,
+   2
+  ],
+  "grounded": 4,
+  "note": "The answer covers the incentive conflict well, citing its sources closely. On the blame asymmetry, it treats selective memory as the problem but never says the system can't be proven wrong. On the crowd, it urges caution without explaining why fast, uniform following is no evidence the calls are good."
+ },
+ "mf-051|hybrid + rerank": {
+  "depth": 3,
+  "facets": [
+   1,
+   1,
+   1
+  ],
+  "grounded": 4,
+  "note": "The answer quotes relevant sources on blame asymmetry, herding and incentives but stops short of the key reasoning: it never says the self-crediting record can't be falsified, never says that fast crowd following tells you nothing about how good the calls are, and only hints at discounting a conflicted adviser, and some author attributions such as 'Nelson's tipster' are shaky."
+ },
+ "mf-051|tlf": {
+  "depth": 3,
+  "facets": [
+   1,
+   1,
+   0
+  ],
+  "grounded": 4,
+  "note": "The answer draws well on the sources to show that options selling is built to give capped gains and occasional large losses, which challenges the 'lacked discipline' excuse. It only partly covers the self-sealing logic and the herd-following problem, never addresses the referral-commission conflict of interest, and its 'NSE booklet' label is an inference the sources don't state."
+ },
+ "mf-051|tlf + rerank": {
+  "depth": 3,
+  "facets": [
+   1,
+   2,
+   2
+  ],
+  "grounded": 4,
+  "note": "The answer handles crowd contagion and conflicted incentives well, and it correctly reads expiry spikes as a built-in risk of selling options. But it never explains why crediting wins to the method and blaming losses on followers makes the system impossible to test, and it adds details the sources don't support: the NSE attribution and the 1895/1922 dates."
+ },
+ "mf-052|dense": {
+  "depth": 3,
+  "facets": [
+   1,
+   1,
+   2
+  ],
+  "grounded": 4,
+  "note": "The answer handles the stop-loss lesson well and is mostly faithful to its sources, but it only hints at capitulation as a turning point and never explains that prices often recover before the news does."
+ },
+ "mf-052|hybrid + rerank": {
+  "depth": 3,
+  "facets": [
+   1,
+   0,
+   2
+  ],
+  "grounded": 4,
+  "note": "The answer covers stop-loss discipline well and points to the crowd's mood flip through the 'bargain day' idea, but it treats the rally amid bad headlines mainly as a possible false bottom and never explains that prices often turn up before fundamentals improve. Its author names (Lefèvre, Nelson, Selden) don't appear in the sources and can't be checked."
+ },
+ "mf-052|tlf": {
+  "depth": 3,
+  "facets": [
+   1,
+   1,
+   2
+  ],
+  "grounded": 4,
+  "note": "The answer covers the discipline breakdown well and is careful about what the sources can't show, but it never presents the flip in mood as a possible capitulation turning point or says that prices tend to rise before the news improves, and it names authors (Selden, Nelson, Lefèvre) that the passages don't name."
+ },
+ "mf-052|tlf + rerank": {
+  "depth": 3,
+  "facets": [
+   1,
+   1,
+   2
+  ],
+  "grounded": 4,
+  "note": "The answer covers the stop-loss failure well and stays mostly faithful to the sources, but it attributes [1] and [2] to named authors the sources don't identify, never frames the mood flip as a possible capitulation turning point, and mentions only briefly that a rally during bad news can be an early signal."
+ },
+ "mf-053|dense": {
+  "depth": 3,
+  "facets": [
+   0,
+   1,
+   1
+  ],
+  "grounded": 4,
+  "note": "The answer stays close to the sources on panic timing, forced selling and buying down, but it never explains how a modern central bank's liquidity tools change a funding crisis. It touches the self-feeding cascade and intervention only lightly, and it doesn't point out that buying more on every further drop undercuts the trader's own reason for buying."
+ },
+ "mf-053|hybrid + rerank": {
+  "depth": 3,
+  "facets": [
+   1,
+   1,
+   1
+  ],
+  "grounded": 5,
+  "note": "The answer sticks closely to its sources and frames the buying-down question well. But it only hints at how liquidity cascades feed on themselves and what central-bank tools can and can't do, and it never says that expecting further drops undercuts the case for buying now."
+ },
+ "mf-053|tlf": {
+  "depth": 3,
+  "facets": [
+   1,
+   1,
+   1
+  ],
+  "grounded": 4,
+  "note": "The answer is well sourced and gives useful historical patterns, but it covers each need only partly: it notes the sources predate modern central banking without explaining how RBI tools change a crisis, it doesn't explain the forced-selling cascade, and it criticises averaging down without showing that the trader's plan contradicts their own entry thesis or how they differ from well-funded buyers who don't borrow."
+ },
+ "mf-053|tlf + rerank": {
+  "depth": 3,
+  "facets": [
+   0,
+   1,
+   1
+  ],
+  "grounded": 4,
+  "note": "The answer sticks closely to its sources on panic patterns, forced selling and the risks of buying more as prices fall, but it never discusses how modern central bank tools change funding crises. It doesn't spell out that a large, trusted intervention is what turns the crowd's mood around. It also never says that planning to buy on further drops contradicts the trader's own reason for buying."
+ },
+ "mf-054|dense": {
+  "depth": 3,
+  "facets": [
+   0,
+   2,
+   1
+  ],
+  "grounded": 4,
+  "note": "The answer separates manipulation in small, thinly held stocks from the broad market's main trend and ties price-versus-value to skipping the offer document, but it never explains how a listing wave fuels mass speculation and only touches on investor self-deception; it also names authors and dates that the sources don't give."
+ },
+ "mf-054|hybrid + rerank": {
+  "depth": 3,
+  "facets": [
+   1,
+   2,
+   1
+  ],
+  "grounded": 5,
+  "note": "The answer separates rigging in single stocks from the market's primary trend well and stays faithful to its sources, but it barely explains how a listing boom widens participation and fuels speculation, or the wishful-thinking psychology behind not checking an offer's terms."
+ },
+ "mf-054|tlf": {
+  "depth": 3,
+  "facets": [
+   1,
+   1,
+   1
+  ],
+  "grounded": 4,
+  "note": "The answer cites its sources accurately and is skeptical in a sensible way, but it only touches each need: it never explains how a listing wave and growing prosperity widen speculation, it doesn't say that the market's main trend reflects real business conditions, and it skips the danger of investors buying on excitement without reading the offer terms."
+ },
+ "mf-054|tlf + rerank": {
+  "depth": 3,
+  "facets": [
+   1,
+   1,
+   1
+  ],
+  "grounded": 4,
+  "note": "The answer rightly separates rigging in a few stocks from claims that the whole rally is fake, and it flags fresh-issue versus offer-for-sale as a reason to read the offer document, but it doesn't explain how wider ownership fuels speculation or that manipulation can't sustain the primary trend, and its naming of the authors and dates goes beyond what the sources say."
+ },
+ "mf-055|dense": {
+  "depth": 2,
+  "facets": [
+   1,
+   0,
+   2
+  ],
+  "grounded": 4,
+  "note": "The answer handles the dip-then-rumour-pump pattern well using the South Sea example [1] and the insider tips in [8], but it only briefly mentions the story growing from a modest MoU into a ₹40,000 crore order and never says to go back to the exchange filing; it also leaves out the postponed plant visits as a warning sign, and it slightly stretches [4] and [6]."
+ },
+ "mf-055|hybrid + rerank": {
+  "depth": 3,
+  "facets": [
+   1,
+   0,
+   2
+  ],
+  "grounded": 4,
+  "note": "The answer handles the sell-the-news dip and the rumour pump well, and only touches on how the MoU got inflated into a ₹40,000 crore order, without fully tracing it back to the source. It wrongly treats the postponed plant visits as outside the sources instead of reading them as a warning sign that should affect position size, and it names authors that the provided source excerpts never mention."
+ },
+ "mf-055|tlf": {
+  "depth": 3,
+  "facets": [
+   1,
+   0,
+   2
+  ],
+  "grounded": 4,
+  "note": "The answer ties the rumour cycle and the contrast between the filing and the rumour to insider promotion, and it hints at the story getting inflated, but it skips the postponed plant visits as a fraud warning and says nothing about position sizing; one paraphrase ('stake-related squeezes') stretches what the source says."
+ },
+ "mf-055|tlf + rerank": {
+  "depth": 3,
+  "facets": [
+   2,
+   1,
+   2
+  ],
+  "grounded": 4,
+  "note": "The answer explains well how the story got inflated and how insiders can push a rumour after a sell-the-news dip, but it only mentions the postponed plant visits in passing and never says how they should raise perceived risk or affect position size."
+ },
+ "mf-056|dense": {
+  "depth": 3,
+  "facets": [
+   2,
+   1,
+   0
+  ],
+  "grounded": 4,
+  "note": "The answer explains the box/conversion well and closely follows the sources, but it only touches on how fear of others' reactions drives pre-emptive selling and hedging, and it leaves out which participants (arbitrageurs, fast-quote traders, scalpers) actually capture these gaps."
+ },
+ "mf-056|hybrid + rerank": {
+  "depth": 3,
+  "facets": [
+   2,
+   0,
+   0
+  ],
+  "grounded": 5,
+  "note": "The answer explains the box mechanics and why mispricing is needed clearly and with accurate citations, but it never explains why a rumour nobody believes still moves the market, and it only flags prop desks and algos as uncovered without explaining who captures these gaps or why."
+ },
+ "mf-056|tlf": {
+  "depth": 3,
+  "facets": [
+   2,
+   1,
+   0
+  ],
+  "grounded": 4,
+  "note": "The answer explains the box well, including the need to check all four legs against the strike width, but it only hints at why a rumour nobody believes still moves prices, never explains who wins small pricing gaps, and names authors and dates that the sources don't give."
+ },
+ "mf-056|tlf + rerank": {
+  "depth": 3,
+  "facets": [
+   2,
+   0,
+   0
+  ],
+  "grounded": 5,
+  "note": "The box mechanics and the ₹300 net cost against the ₹400 width are explained accurately and match the sources, but the answer never explains why a rumour nobody believed still moved prices, and it only says that competition from prop desks and algos isn't covered."
+ },
+ "mf-057|dense": {
+  "depth": 3,
+  "facets": [
+   1,
+   1,
+   2
+  ],
+  "grounded": 4,
+  "note": "The answer draws a well-cited parallel to the pegged Consolidated Stove story and handles the margin-on-thin-stocks risk well, but it only touches the idea that a breakout needs enough demand to absorb overhead supply and never examines who is really buying behind the famous-investor rumor."
+ },
+ "mf-057|hybrid + rerank": {
+  "depth": 3,
+  "facets": [
+   1,
+   1,
+   2
+  ],
+  "grounded": 5,
+  "note": "The answer is accurately sourced and strong on the danger of using margin in a thinly traded stock, but it never explains that a breakout needs buying big enough to absorb the defended overhead supply, and it only touches on how an operator's reputation and spreading rumours manufacture public demand."
+ },
+ "mf-057|tlf": {
+  "depth": 3,
+  "facets": [
+   1,
+   1,
+   2
+  ],
+  "grounded": 4,
+  "note": "The margin warning for a thinly traded stock is strong and well cited, but the breakout section never ties the heavy volume to absorbing the selling near the ₹350 pledge level and the overhead supply, and the rumour section never asks who is actually doing the buying; some attributions to named authors go beyond what the sources state."
+ },
+ "mf-057|tlf + rerank": {
+  "depth": 3,
+  "facets": [
+   1,
+   1,
+   2
+  ],
+  "grounded": 4,
+  "note": "The margin risk is covered well, but the answer never explains the ₹350 pledge floor or how buying absorbs overhead supply, never ties the famous-investor rumor to who is really buying, and leans on [6] as evidence of accumulation when it describes manipulative buy orders."
+ },
+ "mf-058|dense": {
+  "depth": 3,
+  "facets": [
+   1,
+   2,
+   1
+  ],
+  "grounded": 5,
+  "note": "The answer cites its sources accurately and explains broker camouflage well, but it only touches on how a light penalty signals that the behaviour is acceptable and how an 'everyone does it' norm spreads and lasts."
+ },
+ "mf-058|hybrid + rerank": {
+  "depth": 3,
+  "facets": [
+   1,
+   2,
+   0
+  ],
+  "grounded": 4,
+  "note": "The answer explains broker camouflage well, but it only touches on how lenient penalties weaken deterrence and treats \"every promoter does it\" as a factual claim rather than explaining how a harmful norm spreads; it also names authors and dates (Selden 1912, Lefèvre 1923) that the sources don't give."
+ },
+ "mf-058|tlf": {
+  "depth": 2,
+  "facets": [
+   0,
+   2,
+   1
+  ],
+  "grounded": 5,
+  "note": "The answer is well sourced and explains how an insider can hide selling behind a known trader's broker, but it skips how a light penalty fails to deter and only touches 'everyone does it' as a question of how common the practice is, not how it becomes an accepted norm."
+ },
+ "mf-058|tlf + rerank": {
+  "depth": 3,
+  "facets": [
+   0,
+   2,
+   1
+  ],
+  "grounded": 4,
+  "note": "The answer explains well how sales are hidden behind a well-known trader's broker and cites the sources accurately, but it never explains why a light penalty fails to deter and signals the behaviour is acceptable, and it only mentions in passing how 'everyone does it' becomes an accepted norm."
+ },
+ "mf-059|dense": {
+  "depth": 3,
+  "facets": [
+   0,
+   1,
+   0
+  ],
+  "grounded": 4,
+  "note": "The answer sticks closely to its sources on telling a dip from a trend change, cutting losses and the danger of following other people's views. It never explains that course learning is not the same as experience, and it doesn't read the violent 1,400-point swing after a long rally as a possible sign the trend is exhausted."
+ },
+ "mf-059|hybrid + rerank": {
+  "depth": 3,
+  "facets": [
+   0,
+   1,
+   1
+  ],
+  "grounded": 3,
+  "note": "The answer covers the no-averaging-down discipline well, but it never says that classroom knowledge doesn't build practical judgment, it only hints at the problem of following borrowed rules, and it turns source [3] around, since that source says the safer money after a violent break is on the long side, not that the break marks the end of the trend."
+ },
+ "mf-059|tlf": {
+  "depth": 2,
+  "facets": [
+   0,
+   1,
+   0
+  ],
+  "grounded": 4,
+  "note": "The answer cites its sources accurately on averaging down and position bias, though it names authors the sources never give, and it misses two of the three needs. It doesn't explain that classroom knowledge can't replace judgment built through direct, repeated contact with the market. It also doesn't say that a violent 1,400-point swing after a long rally often marks exhaustion rather than a dip worth buying. It mostly strings quotes together and does little to apply them to the trader's Bank Nifty position."
+ },
+ "mf-059|tlf + rerank": {
+  "depth": 4,
+  "facets": [
+   0,
+   1,
+   2
+  ],
+  "grounded": 4,
+  "note": "The answer covers averaging down and the climax-move signal well, using its sources, but it never says that classroom learning can't replace practical judgment built from direct, repeated market experience. It only partly addresses how repeating borrowed rules makes a trader feel skilled while losing steadily, and some author names are given for sources whose authors aren't stated."
+ },
+ "mf-060|dense": {
+  "depth": 3,
+  "facets": [
+   1,
+   2,
+   1
+  ],
+  "grounded": 4,
+  "note": "The answer explains the late-boom IPO wave well, but on the block sale it only shows that strong absorption is ambiguous rather than framing it as a cue to sell into strength, and it never uses the heavyweight stock as a gauge of how crowded public sentiment is."
+ },
+ "mf-060|hybrid + rerank": {
+  "depth": 2,
+  "facets": [
+   1,
+   2,
+   1
+  ],
+  "grounded": 4,
+  "note": "The answer covers late-cycle new-issue promotions well and stays close to its sources, though some author attributions aren't backed by the source text. It never says outright to sell into the strength while buyers are still there, and it never reads the bellwether's resilience as a gauge of a crowded, one-sided crowd mood, so it mostly quotes and restates instead of analysing."
+ },
+ "mf-060|tlf": {
+  "depth": 3,
+  "facets": [
+   1,
+   2,
+   1
+  ],
+  "grounded": 4,
+  "note": "The answer covers IPO saturation and late-cycle promoter mistakes well, but it never clearly says to sell into the absorption strength or treats the bellwether as a crowd-sentiment gauge, and it wrongly adds [4] as a source for a quote that only appears in [2]."
+ },
+ "mf-060|tlf + rerank": {
+  "depth": 3,
+  "facets": [
+   1,
+   2,
+   1
+  ],
+  "grounded": 4,
+  "note": "The answer is well sourced and rightly notes that the stock absorbing heavy selling could be read as strength or as distribution, but it never turns that absorption into a clear cue to sell into strength, and it doesn't frame the heavyweight as a gauge of crowd mood to weigh against how crowded the trade has become."
+ }
+}

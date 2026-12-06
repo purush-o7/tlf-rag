@@ -47,37 +47,66 @@ Interactive docs are served at `/docs`.
 ## Measuring it
 
 ```bash
-python -m scripts.run_eval            # writes docs/EVAL.md and data/eval/results.json
+python -m scripts.run_eval --multifacet   # writes docs/EVAL.md and data/eval/results.json
 ```
 
-The eval has two parts:
+TLF claims one thing: asked one plain question, it gathers what a full analysis needs from several angles, where a basic RAG retrieves once on the question's wording. The eval tests that claim first.
 
-1. **Gold set:** Claude writes one question per sampled unit, stratified across books, and that unit is the relevant answer. The eval then measures Recall@k, MRR and nDCG@10 for each mode (bm25, dense, hybrid, tlf without tag enrichment, tlf, and each of those with rerank), with bootstrap 95% CIs and p50/p95 latency.
-2. **Scenarios:** 38 situational questions where the right material is a *concept* rather than a passage. An LLM judge grades whether the top-k covered the expected concepts.
+1. **Multi-facet questions (the main test).** There are 60 questions, each one message a trader might send, such as "Infosys is down 11% on the tariff news and every strategist on TV says something different. How should I think about this?". Each is built from three passages in different lenses, so a full answer needs all three angles. Every method gets the same single question.
+   - Retrieval is graded against a pooled answer key: Claude grades the top 10 of every method 0/1/2 per angle.
+   - The scores are α-nDCG@10 (it marks down repeating one angle), how many angles the top 10 covers, and whether all three are there.
+   - Each method's top 8 then feed the `/ask` prompt. The answers are judged for angle coverage, groundedness and depth, plus a blind A/B preference run in both orders.
+   - TLF is framed 3 times per question, and its scores are the mean of the 3 runs.
+2. **Scenarios:** 38 situational questions. A judge grades whether the top 12 covered the expected concepts.
+3. **Gold set (lookup):** one question per sampled unit, answered by that one unit. It measures finding a passage from a paraphrase, which a single dense query does best, and is not what TLF is for.
 
-Lens framings are cached in `data/eval/framings.json`, so re-running the eval does not re-pay for them. The gold set and framings are committed, so a re-run reproduces these numbers without paying for them again. Full results are in [docs/EVAL.md](docs/EVAL.md).
+Every Claude call is cached in `data/eval/` and committed, so a re-run reproduces these numbers without paying again. Full results are in [docs/EVAL.md](docs/EVAL.md).
 
 ### Results (2026-12-06, `claude-opus-5-5`, 1,576 units)
 
-| mode | gold MRR@10 [95% CI] | gold R@10 | scenario relevance /5 [95% CI] |
+**Retrieval on multi-facet questions.** The table shows mean scores with 95% CIs. "Angles covered" is the share of a question's three angles that have a fully relevant passage in the top 10; "all 3 angles" is the share of questions where all three do.
+
+| method | α-nDCG@10 | angles covered | all 3 angles |
 |---|---|---|---|
-| bm25 | 0.570 [0.506–0.634] | 0.784 | n/a |
-| dense | 0.905 [0.867–0.938] | 0.994 | 2.13 [1.74–2.50] |
-| hybrid | 0.773 [0.722–0.823] | 0.959 | 2.08 [1.74–2.42] |
-| tlf, no tag enrichment | 0.467 [0.403–0.530] | 0.702 | n/a |
-| tlf | 0.395 [0.331–0.457] | 0.637 | 2.32 [1.97–2.66] |
-| dense + rerank | **0.971** [0.950–0.988] | **1.000** | n/a |
-| hybrid + rerank | **0.971** [0.950–0.988] | **1.000** | **2.47** [2.11–2.84] |
-| tlf + rerank | 0.719 [0.649–0.787] | 0.737 | 2.29 [1.95–2.63] |
+| dense | 0.572 [0.535–0.614] | 0.461 | 0.083 |
+| hybrid | 0.518 [0.479–0.556] | 0.417 | 0.067 |
+| dense + rerank | **0.670** [0.631–0.708] | 0.617 | 0.267 |
+| hybrid + rerank | 0.652 [0.610–0.690] | 0.517 | 0.117 |
+| tlf | 0.575 [0.539–0.612] | 0.569 | 0.133 |
+| tlf, no tag enrichment | 0.605 [0.570–0.640] | 0.600 | 0.172 |
+| tlf + rerank | 0.660 [0.621–0.697] | **0.661** | **0.322** |
+
+**Answers to the same questions.** Answer coverage is the share of the angles each answer covers. A preference score of 0.5 is a tie; above 0.5 means the judge preferred the first method.
+
+| method | answer coverage [95% CI] | grounded /5 | depth /5 |
+|---|---|---|---|
+| dense | 0.567 [0.522–0.611] | 4.25 | 3.03 |
+| hybrid + rerank | 0.575 [0.533–0.617] | 4.23 | 3.07 |
+| tlf | 0.539 [0.497–0.583] | 4.32 | 2.92 |
+| tlf + rerank | **0.594** [0.550–0.636] | 4.30 | 3.00 |
+
+| blind preference | score [95% CI] | won both orders / lost both / split |
+|---|---|---|
+| tlf + rerank vs hybrid + rerank | 0.517 [0.408–0.617] | 22 / 20 / 18 |
+| tlf vs dense | 0.483 [0.383–0.583] | 18 / 20 / 22 |
+| tlf vs hybrid + rerank | 0.367 [0.267–0.475] | 15 / 31 / 14 |
 
 What the numbers say, as measured:
 
-- **On single-passage lookup, TLF is clearly worse than dense.** Its MRR is 0.395 against dense's 0.905. Each gold question comes from one unit, and plain dense similarity finds that unit almost every time. TLF instead rephrases the question through broad lenses and fuses the results, which drifts away from the passage's specifics. The loss is worst on Mackay's narrative history (MRR 0.16), where the answer turns on names and places. Rerank cannot recover what TLF's pool never contained (R@10 0.737).
-- **On the gold set, tag enrichment hurts.** It moves MRR from 0.467 to 0.395, although the two confidence intervals overlap.
-- **On the situational scenarios, the modes are statistically tied.** TLF (2.32) scores higher than dense (2.13) and hybrid (2.08), but every confidence interval overlaps, and hybrid + rerank scores highest (2.47). Low scores on the futures, forex and chart-pattern axes measure what the open corpus lacks, not retrieval.
-- **The best mode overall is hybrid + rerank.** This run gives no evidence that TLF beats it.
+- **TLF does gather more angles.**
+  - TLF + rerank has all three angles in its top 10 for 32% of questions, against 12% for hybrid + rerank. It covers more angles than hybrid + rerank by 0.144 (paired 95% CI +0.074 to +0.220).
+  - Even without rerank, TLF covers more angles than dense (+0.107, CI +0.041 to +0.176) at the same α-nDCG.
+  - Against dense + rerank, TLF + rerank's lead (+0.044) is within the noise.
+- **On the graded ranking (α-nDCG), TLF + rerank ties the reranked baselines.** It is −0.010 against dense + rerank and +0.008 against hybrid + rerank, and both intervals cross zero.
+- **The wider retrieval does not yet give better answers.**
+  - TLF + rerank's answers cover the most angles, but its +0.019 over hybrid + rerank is within the noise. The blind judge splits evenly between them (0.517).
+  - Without rerank, TLF's answers lose to hybrid + rerank's (0.367, 31 losses to 15 wins).
+  - Every method's answers are about equally grounded.
+- **Tag enrichment hurts, for the second test running.** Turning it off raises TLF's α-nDCG by +0.030 (CI +0.007 to +0.052), as it did on the gold set.
+- **Trimming lenses does not help.** Capping at 3 or 4 lenses, or dropping lenses weighted 1, changes little. Adding a raw-question lane raises α-nDCG a little but covers fewer angles. Framing is stable: the same question gets 94% the same lenses across runs, with 7.3 lenses on average.
+- **Lookup and scenarios are unchanged.** Dense + rerank and hybrid + rerank lead single-passage lookup (MRR 0.971, against TLF's 0.395). The scenarios are statistically tied.
 
-These numbers were produced with the Claude calls (gold questions, framing, judge) run through the Claude Code CLI on the same model. `docs/EVAL.md` records this.
+These numbers were produced with the Claude calls (question writing, framing, answers, judges) run through the Claude Code CLI on the same model. `docs/EVAL.md` records this.
 
 ## Layout
 
