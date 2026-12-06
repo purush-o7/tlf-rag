@@ -20,6 +20,7 @@ Facets by lens: risk 29, price-action 24, trend-framework 23, behavioral-bias 20
 | hybrid + rerank | 0.575 | 0.533–0.617 | 0.017 | 4.23 | 3.07 |
 | tlf | 0.539 | 0.497–0.583 | 0.000 | 4.32 | 2.92 |
 | tlf + rerank | 0.594 | 0.550–0.636 | 0.017 | 4.30 | 3.00 |
+| tlf-tags + rerank | 0.558 | 0.522–0.600 | 0.000 | 4.25 | 3.00 |
 
 Paired difference in coverage (same questions, bootstrap):
 
@@ -28,6 +29,8 @@ Paired difference in coverage (same questions, bootstrap):
 | tlf vs dense | -0.028 | -0.075 to +0.022 | 0.13 |
 | tlf vs hybrid + rerank | -0.036 | -0.078 to +0.006 | 0.04 |
 | tlf + rerank vs hybrid + rerank | +0.019 | -0.022 to +0.061 | 0.83 |
+| tlf-tags + rerank vs hybrid + rerank | -0.017 | -0.056 to +0.025 | 0.26 |
+| tlf-tags + rerank vs tlf + rerank | -0.036 | -0.072 to +0.003 | 0.04 |
 
 **Blind preference.** The judge sees the question and two answers labelled A and B, with no method names, and picks the better analysis. Each pair is judged in both orders; a question scores 1 if the first method wins both, 0 if it loses both, else in between.
 
@@ -36,6 +39,8 @@ Paired difference in coverage (same questions, bootstrap):
 | tlf vs hybrid + rerank | 0.367 | 0.267–0.475 | 15 | 31 | 14 |
 | tlf + rerank vs hybrid + rerank | 0.517 | 0.408–0.617 | 22 | 20 | 18 |
 | tlf vs dense | 0.483 | 0.383–0.583 | 18 | 20 | 22 |
+| tlf-tags + rerank vs hybrid + rerank | 0.525 | 0.417–0.642 | 26 | 23 | 11 |
+| tlf-tags + rerank vs tlf + rerank | 0.550 | 0.442–0.658 | 26 | 20 | 14 |
 
 ## 2. Multi-facet questions: retrieval coverage
 
@@ -47,29 +52,39 @@ The top 10 of every variant (and every framing run) were pooled per question and
 
 TLF variants are the mean over 3 framing runs (framing is an LLM call and varies); the spread column gives the lowest and highest run. Framings averaged 7.3 lenses (max 10); the lens sets of two runs of the same question overlap 0.94 (Jaccard).
 
+`tlf-tags` variants use the tag-aware framing: Claude reads the knowledge map (every tag in each lens with its passage count) and writes search questions per lens in the corpus's vocabulary. It chose 6.8 lenses on average (lens-set overlap across runs 0.89), 1.5 questions and 4.4 tags per lens; 0.0% of the tags it named were not in the map and were dropped. It flagged 2.6 angles per question as not covered, e.g. fii/dii flow data, defence sector fundamentals, rbi policy specifics, buyback price floor mechanics, fpi/dii flow data analysis, smallcap valuation metrics, ipo allotment mechanics and listing-day statistics, battery-tech sector fundamentals.
+
 | variant | α-nDCG@10 | 95% CI | run spread | facet recall | all facets | facet RR | precision | redundancy |
 |---|---|---|---|---|---|---|---|---|
-| bm25 | 0.316 | 0.277–0.356 | – | 0.150 | 0.017 | 0.059 | 0.422 | 0.435 |
-| dense | 0.572 | 0.535–0.614 | – | 0.461 | 0.083 | 0.183 | 0.808 | 0.703 |
-| hybrid | 0.518 | 0.479–0.556 | – | 0.417 | 0.067 | 0.168 | 0.658 | 0.618 |
-| dense + rerank | 0.670 | 0.631–0.709 | – | 0.617 | 0.267 | 0.334 | 0.855 | 0.738 |
-| hybrid + rerank | 0.652 | 0.610–0.691 | – | 0.517 | 0.117 | 0.313 | 0.782 | 0.708 |
-| tlf | 0.576 | 0.539–0.612 | 0.568–0.590 | 0.569 | 0.133 | 0.237 | 0.795 | 0.693 |
-| tlf (no tag enrichment) | 0.605 | 0.570–0.640 | 0.587–0.617 | 0.600 | 0.172 | 0.262 | 0.803 | 0.707 |
-| tlf + rerank | 0.660 | 0.621–0.698 | 0.655–0.663 | 0.661 | 0.322 | 0.344 | 0.823 | 0.697 |
-| tlf, top 3 lenses | 0.581 | 0.539–0.619 | 0.578–0.585 | 0.554 | 0.128 | 0.250 | 0.771 | 0.700 |
-| tlf, top 4 lenses | 0.570 | 0.531–0.609 | 0.557–0.588 | 0.550 | 0.122 | 0.244 | 0.770 | 0.699 |
-| tlf, lenses weighted 2+ | 0.574 | 0.537–0.610 | 0.565–0.590 | 0.563 | 0.133 | 0.236 | 0.793 | 0.693 |
-| tlf + query lane | 0.598 | 0.564–0.634 | 0.594–0.600 | 0.533 | 0.167 | 0.230 | 0.818 | 0.704 |
+| bm25 | 0.313 | 0.275–0.352 | – | 0.150 | 0.017 | 0.059 | 0.422 | 0.435 |
+| dense | 0.568 | 0.530–0.609 | – | 0.461 | 0.083 | 0.183 | 0.808 | 0.703 |
+| hybrid | 0.513 | 0.474–0.550 | – | 0.417 | 0.067 | 0.168 | 0.658 | 0.618 |
+| dense + rerank | 0.664 | 0.626–0.702 | – | 0.617 | 0.267 | 0.334 | 0.855 | 0.738 |
+| hybrid + rerank | 0.647 | 0.605–0.686 | – | 0.517 | 0.117 | 0.313 | 0.782 | 0.708 |
+| tlf | 0.570 | 0.535–0.606 | 0.563–0.584 | 0.569 | 0.133 | 0.237 | 0.795 | 0.693 |
+| tlf (no tag enrichment) | 0.600 | 0.566–0.634 | 0.582–0.611 | 0.600 | 0.172 | 0.262 | 0.803 | 0.707 |
+| tlf + rerank | 0.655 | 0.615–0.692 | 0.650–0.658 | 0.661 | 0.322 | 0.344 | 0.823 | 0.697 |
+| tlf, top 3 lenses | 0.575 | 0.534–0.613 | 0.572–0.579 | 0.554 | 0.128 | 0.250 | 0.771 | 0.700 |
+| tlf, top 4 lenses | 0.565 | 0.525–0.603 | 0.553–0.582 | 0.550 | 0.122 | 0.244 | 0.770 | 0.699 |
+| tlf, lenses weighted 2+ | 0.568 | 0.534–0.604 | 0.560–0.584 | 0.563 | 0.133 | 0.236 | 0.793 | 0.693 |
+| tlf + query lane | 0.592 | 0.558–0.628 | 0.589–0.595 | 0.533 | 0.167 | 0.230 | 0.818 | 0.704 |
+| tlf-tags | 0.659 | 0.628–0.690 | 0.657–0.662 | 0.631 | 0.244 | 0.293 | 0.904 | 0.763 |
+| tlf-tags, no tag lane | 0.650 | 0.615–0.685 | 0.640–0.657 | 0.630 | 0.261 | 0.278 | 0.901 | 0.768 |
+| tlf-tags + rerank | 0.683 | 0.649–0.718 | 0.674–0.698 | 0.644 | 0.289 | 0.339 | 0.886 | 0.728 |
 
 Paired differences (same questions, bootstrap):
 
 | comparison | α-nDCG diff | 95% CI | P(first better) | facet recall diff | 95% CI |
 |---|---|---|---|---|---|
-| tlf vs dense | +0.003 | -0.051 to +0.053 | 0.54 | +0.107 | +0.041 to +0.176 |
-| tlf vs hybrid + rerank | -0.077 | -0.122 to -0.030 | 0.00 | +0.052 | -0.007 to +0.117 |
-| tlf + rerank vs hybrid + rerank | +0.008 | -0.022 to +0.038 | 0.70 | +0.144 | +0.074 to +0.220 |
-| tlf + rerank vs dense + rerank | -0.010 | -0.046 to +0.025 | 0.32 | +0.044 | -0.013 to +0.106 |
+| tlf vs dense | +0.002 | -0.050 to +0.052 | 0.54 | +0.107 | +0.041 to +0.176 |
+| tlf vs hybrid + rerank | -0.077 | -0.122 to -0.031 | 0.00 | +0.052 | -0.007 to +0.117 |
+| tlf + rerank vs hybrid + rerank | +0.008 | -0.020 to +0.038 | 0.70 | +0.144 | +0.074 to +0.220 |
+| tlf-tags + rerank vs hybrid + rerank | +0.036 | +0.005 to +0.066 | 0.99 | +0.128 | +0.063 to +0.200 |
+| tlf-tags + rerank vs tlf + rerank | +0.028 | -0.003 to +0.059 | 0.96 | -0.017 | -0.063 to +0.030 |
+| tlf + rerank vs dense + rerank | -0.009 | -0.045 to +0.025 | 0.33 | +0.044 | -0.013 to +0.106 |
+| tlf-tags + rerank vs dense + rerank | +0.019 | -0.007 to +0.046 | 0.92 | +0.028 | -0.024 to +0.081 |
+| tlf-tags vs tlf | +0.089 | +0.052 to +0.127 | 1.00 | +0.063 | +0.009 to +0.115 |
+| tlf-tags vs tlf-tags, no tag lane | +0.010 | -0.010 to +0.029 | 0.84 | +0.002 | -0.031 to +0.035 |
 | tlf (no tag enrichment) vs tlf | +0.030 | +0.007 to +0.052 | 0.99 | +0.031 | -0.006 to +0.067 |
 
 ## 3. Scenarios (LLM judge)
@@ -138,4 +153,4 @@ Retrieval gaps (in the books, not surfaced): basis (2), smart money (1), false b
 
 ## Cost
 
-The multi-facet run made 1,269 LLM calls (6.27M input and 0.76M output tokens): 60 question writes, 180 framings, the pooled grading, 240 answers, 240 answer judgments and 360 pairwise judgments. Every stage is cached in `data/eval/multifacet/`, so re-scoring (as for this report) costs a handful of calls for any newly pooled units, plus Voyage.
+The first multi-facet run made 1,269 LLM calls (6.27M input and 0.76M output tokens): 60 question writes, 180 blind framings, the pooled grading, 240 answers, 240 answer judgments and 360 pairwise judgments. Adding the tag-aware variants took 604 more calls (3.52M input, 0.40M output): 180 tag-aware framings, grading for newly pooled passages, 60 answers, 60 judgments and 240 pairwise judgments. Every stage is cached in `data/eval/multifacet/`, so re-scoring (as for this report) needs no LLM calls, only Voyage.

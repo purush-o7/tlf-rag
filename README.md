@@ -64,17 +64,22 @@ Every Claude call is cached in `data/eval/` and committed, so a re-run reproduce
 
 ### Results (2026-12-06, `claude-opus-5-5`, 1,576 units)
 
-**Retrieval on multi-facet questions.** The table shows mean scores with 95% CIs. "Angles covered" is the share of a question's three angles that have a fully relevant passage in the top 10; "all 3 angles" is the share of questions where all three do.
+TLF runs in two framing styles:
+- **`tlf`** (blind) frames the question from the lens names and hints only.
+- **`tlf-tags`** reads the knowledge map first: every tag in each lens, with its passage count. It then writes its search questions per lens in the corpus's own vocabulary (see [PIPELINE.md](docs/PIPELINE.md#4-query-tlf-retrieval)).
+
+**Retrieval on multi-facet questions.** The table shows mean scores with 95% CIs. "Angles covered" is the share of a question's three angles that have a fully relevant passage in the top 10. "All 3 angles" is the share of questions where all three do.
 
 | method | α-nDCG@10 | angles covered | all 3 angles |
 |---|---|---|---|
-| dense | 0.572 [0.535–0.614] | 0.461 | 0.083 |
-| hybrid | 0.518 [0.479–0.556] | 0.417 | 0.067 |
-| dense + rerank | **0.670** [0.631–0.708] | 0.617 | 0.267 |
-| hybrid + rerank | 0.652 [0.610–0.690] | 0.517 | 0.117 |
-| tlf | 0.575 [0.539–0.612] | 0.569 | 0.133 |
-| tlf, no tag enrichment | 0.605 [0.570–0.640] | 0.600 | 0.172 |
-| tlf + rerank | 0.660 [0.621–0.697] | **0.661** | **0.322** |
+| dense | 0.568 [0.530–0.609] | 0.461 | 0.083 |
+| hybrid | 0.513 [0.474–0.550] | 0.417 | 0.067 |
+| dense + rerank | 0.664 [0.626–0.702] | 0.617 | 0.267 |
+| hybrid + rerank | 0.647 [0.605–0.686] | 0.517 | 0.117 |
+| tlf (blind) | 0.570 [0.535–0.606] | 0.569 | 0.133 |
+| tlf (blind) + rerank | 0.655 [0.615–0.692] | **0.661** | **0.322** |
+| **tlf-tags** | 0.659 [0.628–0.690] | 0.631 | 0.244 |
+| **tlf-tags + rerank** | **0.683** [0.649–0.718] | 0.644 | 0.289 |
 
 **Answers to the same questions.** Answer coverage is the share of the angles each answer covers. A preference score of 0.5 is a tie; above 0.5 means the judge preferred the first method.
 
@@ -82,29 +87,32 @@ Every Claude call is cached in `data/eval/` and committed, so a re-run reproduce
 |---|---|---|---|
 | dense | 0.567 [0.522–0.611] | 4.25 | 3.03 |
 | hybrid + rerank | 0.575 [0.533–0.617] | 4.23 | 3.07 |
-| tlf | 0.539 [0.497–0.583] | 4.32 | 2.92 |
-| tlf + rerank | **0.594** [0.550–0.636] | 4.30 | 3.00 |
+| tlf (blind) | 0.539 [0.497–0.583] | 4.32 | 2.92 |
+| tlf (blind) + rerank | **0.594** [0.550–0.636] | 4.30 | 3.00 |
+| tlf-tags + rerank | 0.558 [0.522–0.600] | 4.25 | 3.00 |
 
 | blind preference | score [95% CI] | won both orders / lost both / split |
 |---|---|---|
-| tlf + rerank vs hybrid + rerank | 0.517 [0.408–0.617] | 22 / 20 / 18 |
-| tlf vs dense | 0.483 [0.383–0.583] | 18 / 20 / 22 |
-| tlf vs hybrid + rerank | 0.367 [0.267–0.475] | 15 / 31 / 14 |
+| tlf-tags + rerank vs hybrid + rerank | 0.525 [0.417–0.642] | 26 / 23 / 11 |
+| tlf-tags + rerank vs tlf (blind) + rerank | 0.550 [0.442–0.658] | 26 / 20 / 14 |
+| tlf (blind) + rerank vs hybrid + rerank | 0.517 [0.408–0.617] | 22 / 20 / 18 |
+| tlf (blind) vs hybrid + rerank | 0.367 [0.267–0.475] | 15 / 31 / 14 |
 
 What the numbers say, as measured:
 
-- **TLF does gather more angles.**
-  - TLF + rerank has all three angles in its top 10 for 32% of questions, against 12% for hybrid + rerank. It covers more angles than hybrid + rerank by 0.144 (paired 95% CI +0.074 to +0.220).
-  - Even without rerank, TLF covers more angles than dense (+0.107, CI +0.041 to +0.176) at the same α-nDCG.
-  - Against dense + rerank, TLF + rerank's lead (+0.044) is within the noise.
-- **On the graded ranking (α-nDCG), TLF + rerank ties the reranked baselines.** It is −0.010 against dense + rerank and +0.008 against hybrid + rerank, and both intervals cross zero.
-- **The wider retrieval does not yet give better answers.**
-  - TLF + rerank's answers cover the most angles, but its +0.019 over hybrid + rerank is within the noise. The blind judge splits evenly between them (0.517).
-  - Without rerank, TLF's answers lose to hybrid + rerank's (0.367, 31 losses to 15 wins).
-  - Every method's answers are about equally grounded.
-- **Tag enrichment hurts, for the second test running.** Turning it off raises TLF's α-nDCG by +0.030 (CI +0.007 to +0.052), as it did on the gold set.
-- **Trimming lenses does not help.** Capping at 3 or 4 lenses, or dropping lenses weighted 1, changes little. Adding a raw-question lane raises α-nDCG a little but covers fewer angles. Framing is stable: the same question gets 94% the same lenses across runs, with 7.3 lenses on average.
-- **Lookup and scenarios are unchanged.** Dense + rerank and hybrid + rerank lead single-passage lookup (MRR 0.971, against TLF's 0.395). The scenarios are statistically tied.
+- **Showing Claude the tags works.**
+  - Writing the search questions from the knowledge map lifts TLF's α-nDCG from 0.570 to 0.659 (+0.089, CI +0.052 to +0.127), and it covers more angles (+0.063).
+  - Without any rerank, tlf-tags already matches the reranked baselines.
+  - tlf-tags + rerank has the best α-nDCG of every method. It beats hybrid + rerank (+0.036, CI +0.005 to +0.066) and covers more angles than it (+0.128). Its lead over dense + rerank (+0.019) is not yet clear of the noise.
+  - The precision of its top 10 rises to 0.90, against 0.80 for blind TLF.
+- **The gain comes from the wording, not the tag list.** Turning off the list that ranks passages by their chosen tags changes α-nDCG by only 0.010, which is within the noise. Claude named only real tags (0% dropped), and it marks about 2.6 angles per question as not in the books.
+- **Blind TLF + rerank still finds all three angles most often** (32% of questions, against 29% for tlf-tags + rerank). Its retrieval is wider, while tlf-tags' is more precise.
+- **The answers are still statistically tied.**
+  - tlf-tags + rerank's answers are preferred about as often as hybrid + rerank's (0.525) and blind TLF + rerank's (0.550). Neither result is clear of the noise.
+  - Its answer coverage (0.558) is no higher, slightly below blind TLF + rerank (−0.036, CI −0.072 to +0.003).
+  - Better retrieval is not yet turning into better answers. The answer step, which puts the top 8 into one flat prompt, is the next thing to test.
+- **The vector tag enrichment in blind TLF hurts,** as on the gold set (+0.030 α-nDCG with it off). Trimming lenses does not help.
+- **Lookup and scenarios were not re-run for tlf-tags.** Dense + rerank and hybrid + rerank lead single-passage lookup (MRR 0.971, against blind TLF's 0.395), and the scenarios are statistically tied.
 
 These numbers were produced with the Claude calls (question writing, framing, answers, judges) run through the Claude Code CLI on the same model. `docs/EVAL.md` records this.
 

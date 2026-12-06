@@ -1,0 +1,6039 @@
+{
+ "A Hyderabad small-cap claiming a breakthrough anti-ageing supplement is up 7x in four months. Its charismatic promoter hosts lavish free health camps, celebrities endorse the product, and WhatsApp groups keep piling in, many using margin funding. Revenue is tiny, and the company has twice postponed releasing independent clinical trial results, citing 'pending formulation tweaks.' How should I think about this?": {
+  "behavioral-bias": {
+   "dropped_tags": 0,
+   "phrase": "Why do investors believe unverified claims because of authority and the halo effect?",
+   "questions": [
+    "Why do investors believe unverified claims because of authority and the halo effect?"
+   ],
+   "tags": [
+    "credulity",
+    "halo-effect",
+    "authority-bias",
+    "get-rich-quick"
+   ],
+   "weight": 3
+  },
+  "crowd-psychology": {
+   "dropped_tags": 0,
+   "phrase": "How do speculative manias form around charismatic promoters and celebrity endorsement?",
+   "questions": [
+    "How do speculative manias form around charismatic promoters and celebrity endorsement?",
+    "How does herd behavior spread through word-of-mouth tips until the bubble collapses?"
+   ],
+   "tags": [
+    "mania",
+    "charisma",
+    "celebrity",
+    "herd-behavior",
+    "bubble-burst",
+    "tip"
+   ],
+   "weight": 5
+  },
+  "news-reaction": {
+   "dropped_tags": 0,
+   "phrase": "What warning signs separate promoter fraud from genuine breakthroughs, such as delayed disclosure and unverified claims?",
+   "questions": [
+    "What warning signs separate promoter fraud from genuine breakthroughs, such as delayed disclosure and unverified claims?",
+    "How do promoters use endorsements and media hype to pump a stock?"
+   ],
+   "tags": [
+    "fraud",
+    "promoter",
+    "unverified-claim",
+    "disclosure",
+    "media-hype",
+    "endorsement"
+   ],
+   "weight": 4
+  },
+  "price-action": {
+   "dropped_tags": 0,
+   "phrase": "How do pump-and-dump schemes and manipulation show up in price action before they collapse?",
+   "questions": [
+    "How do pump-and-dump schemes and manipulation show up in price action before they collapse?"
+   ],
+   "tags": [
+    "pump-and-dump",
+    "manipulation",
+    "promotion"
+   ],
+   "weight": 2
+  },
+  "risk": {
+   "dropped_tags": 0,
+   "phrase": "How does margin leverage cause forced liquidation cascades in speculative stocks?",
+   "questions": [
+    "How does margin leverage cause forced liquidation cascades in speculative stocks?",
+    "What red flags and due diligence should come before buying a promoted stock?"
+   ],
+   "tags": [
+    "leverage",
+    "forced-liquidation",
+    "red-flag",
+    "due-diligence"
+   ],
+   "weight": 4
+  },
+  "trader-psychology": {
+   "dropped_tags": 0,
+   "phrase": "How can a trader resist FOMO and greed in a parabolic stock?",
+   "questions": [
+    "How can a trader resist FOMO and greed in a parabolic stock?"
+   ],
+   "tags": [
+    "fomo",
+    "greed",
+    "skepticism"
+   ],
+   "weight": 2
+  }
+ },
+ "A Mumbai-listed smallcap claiming a green-hydrogen breakthrough ran live plant demos and announced big export orders. Brokers, finfluencers and two ex-bureaucrats on its board all vouched for it, and the stock tripled. Now a forensic report says those orders were round-tripped through related parties. Holders in my WhatsApp group are buying more after the 40% drop. How should I think about this?": {
+  "behavioral-bias": {
+   "dropped_tags": 0,
+   "phrase": "Why do holders double down and rationalize after evidence of fraud appears?",
+   "questions": [
+    "Why do holders double down and rationalize after evidence of fraud appears?",
+    "How does authority bias and the halo effect of respected endorsers create credulity?"
+   ],
+   "tags": [
+    "sunk-cost",
+    "escalation",
+    "authority-bias",
+    "halo-effect",
+    "credulity",
+    "rationalization"
+   ],
+   "weight": 5
+  },
+  "crowd-psychology": {
+   "dropped_tags": 0,
+   "phrase": "How do social proof and herd behavior in small groups keep investors buying a collapsing mania?",
+   "questions": [
+    "How do social proof and herd behavior in small groups keep investors buying a collapsing mania?",
+    "How do insiders and tipsters exploit retail investors in speculative manias?"
+   ],
+   "tags": [
+    "social-proof",
+    "herd-behavior",
+    "mania",
+    "groupthink",
+    "insider-selling",
+    "retail-investor"
+   ],
+   "weight": 4
+  },
+  "india-context": {
+   "dropped_tags": 0,
+   "phrase": "What SEBI surveillance and investor-protection measures apply to smallcaps?",
+   "questions": [
+    "What SEBI surveillance and investor-protection measures apply to smallcaps?"
+   ],
+   "tags": [
+    "sebi",
+    "surveillance",
+    "investor-protection"
+   ],
+   "weight": 2
+  },
+  "news-reaction": {
+   "dropped_tags": 0,
+   "phrase": "How do promoters use fabricated evidence and staged demonstrations to sustain a fraud?",
+   "questions": [
+    "How do promoters use fabricated evidence and staged demonstrations to sustain a fraud?",
+    "What happens to a stock after fraud exposure and cover-up allegations surface?"
+   ],
+   "tags": [
+    "fraud",
+    "fabricated-evidence",
+    "promoter",
+    "authority-endorsement",
+    "cover-up",
+    "media-hype"
+   ],
+   "weight": 5
+  },
+  "price-action": {
+   "dropped_tags": 0,
+   "phrase": "How do dead-cat bounces and pump-and-dump schemes unfold after a collapse?",
+   "questions": [
+    "How do dead-cat bounces and pump-and-dump schemes unfold after a collapse?"
+   ],
+   "tags": [
+    "dead-cat-bounce",
+    "pump-and-dump",
+    "manipulation"
+   ],
+   "weight": 2
+  },
+  "risk": {
+   "dropped_tags": 0,
+   "phrase": "Why is averaging down into a losing position dangerous and when should losses be cut?",
+   "questions": [
+    "Why is averaging down into a losing position dangerous and when should losses be cut?",
+    "What red flags and due diligence warn of a fraudulent company?"
+   ],
+   "tags": [
+    "averaging-down",
+    "loss-cutting",
+    "red-flag",
+    "due-diligence",
+    "ruin"
+   ],
+   "weight": 4
+  },
+  "trader-psychology": {
+   "dropped_tags": 0,
+   "phrase": "How does denial and hope stop traders from cutting losses?",
+   "questions": [
+    "How does denial and hope stop traders from cutting losses?"
+   ],
+   "tags": [
+    "denial",
+    "hope",
+    "doubling-down",
+    "verification"
+   ],
+   "weight": 3
+  }
+ },
+ "A PSU defence stock I hold ran up about 80% in two months, and every Telegram group and half my office piled in. Yesterday it dropped 9% in the last hour, hit my stop almost to the rupee, and today it recovered most of that. Earlier this year I doubled my position size after some losses to win the money back. How should I think about this?": {
+  "behavioral-bias": {
+   "dropped_tags": 0,
+   "phrase": "How do loss-chasing and escalation after losses distort risk-taking?",
+   "questions": [
+    "How do loss-chasing and escalation after losses distort risk-taking?"
+   ],
+   "tags": [
+    "loss-chasing",
+    "escalation",
+    "loss-aversion",
+    "sunk-cost"
+   ],
+   "weight": 3
+  },
+  "chart-pattern": {
+   "dropped_tags": 0,
+   "phrase": "What does a blow-off top or climax look like after a parabolic run?",
+   "questions": [
+    "What does a blow-off top or climax look like after a parabolic run?"
+   ],
+   "tags": [
+    "blow-off-top",
+    "climax",
+    "top"
+   ],
+   "weight": 2
+  },
+  "crowd-psychology": {
+   "dropped_tags": 0,
+   "phrase": "How does herd behavior and social proof from tips drive a speculative mania late in a run?",
+   "questions": [
+    "How does herd behavior and social proof from tips drive a speculative mania late in a run?",
+    "What signs of euphoria indicate a top is near?"
+   ],
+   "tags": [
+    "herd-behavior",
+    "mania",
+    "social-proof",
+    "euphoria",
+    "tip"
+   ],
+   "weight": 4
+  },
+  "price-action": {
+   "dropped_tags": 0,
+   "phrase": "How do shakeouts and stop-hunts run stops before price recovers?",
+   "questions": [
+    "How do shakeouts and stop-hunts run stops before price recovers?",
+    "How does an intraday reversal reveal manipulation or weak holders being shaken out?"
+   ],
+   "tags": [
+    "shakeout",
+    "stop-hunt",
+    "manipulation",
+    "reversal",
+    "intraday"
+   ],
+   "weight": 4
+  },
+  "risk": {
+   "dropped_tags": 0,
+   "phrase": "Why is increasing position size after losses dangerous to survival and capital preservation?",
+   "questions": [
+    "Why is increasing position size after losses dangerous to survival and capital preservation?",
+    "Where should stop-losses go so ordinary volatility doesn't trigger them?"
+   ],
+   "tags": [
+    "position-sizing",
+    "stop-loss",
+    "ruin",
+    "capital-preservation",
+    "trailing-stop"
+   ],
+   "weight": 5
+  },
+  "trader-psychology": {
+   "dropped_tags": 0,
+   "phrase": "How does revenge trading to win back losses lead to self-destruction?",
+   "questions": [
+    "How does revenge trading to win back losses lead to self-destruction?",
+    "How do fomo and greed affect holding a stock everyone is buying?"
+   ],
+   "tags": [
+    "revenge",
+    "fomo",
+    "greed",
+    "discipline",
+    "desperation"
+   ],
+   "weight": 4
+  },
+  "trend-framework": {
+   "dropped_tags": 0,
+   "phrase": "How does distribution show up after a fast markup?",
+   "questions": [
+    "How does distribution show up after a fast markup?"
+   ],
+   "tags": [
+    "distribution",
+    "markup"
+   ],
+   "weight": 2
+  }
+ },
+ "A Telegram finfluencer with 2 lakh subscribers sells a Nifty weekly options-selling system. When followers got wiped out in last Thursday's expiry spike, he said they 'lacked discipline', while winners credit his method. Members pile into every call within seconds, and he earns referral commissions from the broker app he trades on himself. How should I think about this?": {
+  "behavioral-bias": {
+   "dropped_tags": 0,
+   "phrase": "How do survivorship bias and outcome bias make winners credit a method?",
+   "questions": [
+    "How do survivorship bias and outcome bias make winners credit a method?",
+    "How does a conflict of interest or perverse incentive distort an advisor's recommendations?",
+    "Why are unfalsifiable explanations like 'lacked discipline' used to protect authority?"
+   ],
+   "tags": [
+    "survivorship-bias",
+    "conflict-of-interest",
+    "unfalsifiable",
+    "authority-bias",
+    "perverse-incentive",
+    "blame-shifting"
+   ],
+   "weight": 4
+  },
+  "crowd-psychology": {
+   "dropped_tags": 0,
+   "phrase": "How does guru worship and herd behavior make followers pile into a leader's tips?",
+   "questions": [
+    "How does guru worship and herd behavior make followers pile into a leader's tips?",
+    "Why do followers blame themselves or scapegoats when a leader's calls fail?"
+   ],
+   "tags": [
+    "guru-worship",
+    "herd-behavior",
+    "scapegoating",
+    "cult-following",
+    "tip",
+    "social-proof"
+   ],
+   "weight": 5
+  },
+  "india-context": {
+   "dropped_tags": 0,
+   "phrase": "What investor protection and SEBI rules apply to Bank Nifty and Nifty expiry trading?",
+   "questions": [
+    "What investor protection and SEBI rules apply to Bank Nifty and Nifty expiry trading?"
+   ],
+   "tags": [
+    "sebi",
+    "investor-protection",
+    "expiry",
+    "bank-nifty"
+   ],
+   "weight": 2
+  },
+  "options": {
+   "dropped_tags": 0,
+   "phrase": "What are the tail risks of short options with unlimited risk near expiry day?",
+   "questions": [
+    "What are the tail risks of short options with unlimited risk near expiry day?",
+    "How does margin interact with selling out-of-the-money options?"
+   ],
+   "tags": [
+    "unlimited-risk",
+    "expiry-day",
+    "margin",
+    "out-of-the-money",
+    "volatility"
+   ],
+   "weight": 4
+  },
+  "price-action": {
+   "dropped_tags": 0,
+   "phrase": "How do crowded trades cause slippage and get hit by stop-hunts?",
+   "questions": [
+    "How do crowded trades cause slippage and get hit by stop-hunts?"
+   ],
+   "tags": [
+    "stop-hunt",
+    "liquidity",
+    "manipulation"
+   ],
+   "weight": 1
+  },
+  "risk": {
+   "dropped_tags": 0,
+   "phrase": "How can position sizing and stop-losses prevent ruin from tail risk?",
+   "questions": [
+    "How can position sizing and stop-losses prevent ruin from tail risk?",
+    "What red flags in brokers and tipsters show a conflict of interest?"
+   ],
+   "tags": [
+    "tail-risk",
+    "ruin",
+    "position-sizing",
+    "red-flag",
+    "broker-risk",
+    "due-diligence"
+   ],
+   "weight": 3
+  }
+ },
+ "A famous Mumbai market guru, formerly at a foreign bank, sells an expensive multi-step stock-picking course and lives lavishly. Smallcaps linked to him keep rallying on TV reports quoting unnamed 'market sources'. Last week an independent analyst asked to see his audited returns. Nobody has produced them, and his followers are calling her jealous. How should I think about this?": {
+  "behavioral-bias": {
+   "dropped_tags": 0,
+   "phrase": "Why do investors trust authority figures and unverified claims of track records?",
+   "questions": [
+    "Why do investors trust authority figures and unverified claims of track records?",
+    "How does the halo effect of prestige and lavish lifestyle build false credibility?"
+   ],
+   "tags": [
+    "authority-bias",
+    "unverified-claims",
+    "halo-effect",
+    "credulity",
+    "track-record",
+    "conflict-of-interest"
+   ],
+   "weight": 4
+  },
+  "crowd-psychology": {
+   "dropped_tags": 0,
+   "phrase": "How do followers of a market guru react when critics question his record, and why is scapegoating the critic common?",
+   "questions": [
+    "How do followers of a market guru react when critics question his record, and why is scapegoating the critic common?",
+    "How do tips and unnamed sources fuel pump-style rallies in speculative stocks?"
+   ],
+   "tags": [
+    "guru-worship",
+    "scapegoating",
+    "cult-following",
+    "tip",
+    "insider-information",
+    "authority"
+   ],
+   "weight": 5
+  },
+  "india-context": {
+   "dropped_tags": 0,
+   "phrase": "What SEBI rules and investor protection apply to unregistered advisors and surveillance of manipulation?",
+   "questions": [
+    "What SEBI rules and investor protection apply to unregistered advisors and surveillance of manipulation?"
+   ],
+   "tags": [
+    "sebi",
+    "investor-protection",
+    "surveillance",
+    "regulatory"
+   ],
+   "weight": 2
+  },
+  "news-reaction": {
+   "dropped_tags": 0,
+   "phrase": "How do promoters use media hype and rumors to pump stocks before exit?",
+   "questions": [
+    "How do promoters use media hype and rumors to pump stocks before exit?",
+    "What red flags signal fraud by tipsters and con artists?"
+   ],
+   "tags": [
+    "promoter",
+    "media-hype",
+    "rumor",
+    "fraud",
+    "con-artist",
+    "exit-scam"
+   ],
+   "weight": 4
+  },
+  "price-action": {
+   "dropped_tags": 0,
+   "phrase": "How do pools manipulate thin stocks with publicity and distribute to the public?",
+   "questions": [
+    "How do pools manipulate thin stocks with publicity and distribute to the public?"
+   ],
+   "tags": [
+    "manipulation",
+    "pump-and-dump",
+    "promotion",
+    "pool"
+   ],
+   "weight": 3
+  },
+  "risk": {
+   "dropped_tags": 0,
+   "phrase": "What due diligence and red flags should an investor check before trusting an advisor?",
+   "questions": [
+    "What due diligence and red flags should an investor check before trusting an advisor?"
+   ],
+   "tags": [
+    "due-diligence",
+    "red-flag",
+    "illiquidity"
+   ],
+   "weight": 2
+  }
+ },
+ "A fintech IPO I got on NSE held almost exactly at its ₹420 issue price for the first month, even on weak market days. The day the lead managers' stabilisation window closed, it began sliding and is now down 18%. The Telegram channels that called it a multibagger before listing now say they 'saw the fall coming.' How should I think about this?": {
+  "behavioral-bias": {
+   "dropped_tags": 0,
+   "phrase": "How does hindsight bias let tipsters claim they predicted the fall?",
+   "questions": [
+    "How does hindsight bias let tipsters claim they predicted the fall?",
+    "Why do investors trust tipsters and hype around IPOs despite poor track records?"
+   ],
+   "tags": [
+    "hindsight-bias",
+    "ipo",
+    "tipsters",
+    "track-record",
+    "hype",
+    "anchoring"
+   ],
+   "weight": 4
+  },
+  "crowd-psychology": {
+   "dropped_tags": 0,
+   "phrase": "How do tip channels and social proof drive retail buying of new issues?",
+   "questions": [
+    "How do tip channels and social proof drive retail buying of new issues?"
+   ],
+   "tags": [
+    "tip",
+    "social-proof",
+    "retail-investor",
+    "narrative-shift"
+   ],
+   "weight": 2
+  },
+  "price-action": {
+   "dropped_tags": 0,
+   "phrase": "How do operators peg a price and support a stock during distribution, and what happens when support is withdrawn?",
+   "questions": [
+    "How do operators peg a price and support a stock during distribution, and what happens when support is withdrawn?",
+    "What does manipulation to hold a price level signal about supply and demand?"
+   ],
+   "tags": [
+    "peg-price",
+    "manipulation",
+    "support",
+    "supply-demand",
+    "breakdown"
+   ],
+   "weight": 5
+  },
+  "risk": {
+   "dropped_tags": 0,
+   "phrase": "When should a losing position be cut rather than held hoping to return to cost?",
+   "questions": [
+    "When should a losing position be cut rather than held hoping to return to cost?"
+   ],
+   "tags": [
+    "loss-cutting",
+    "stop-loss",
+    "averaging-down"
+   ],
+   "weight": 3
+  },
+  "trader-psychology": {
+   "dropped_tags": 0,
+   "phrase": "How does denial and hoping for break-even keep investors in losing stocks?",
+   "questions": [
+    "How does denial and hoping for break-even keep investors in losing stocks?"
+   ],
+   "tags": [
+    "denial",
+    "independent-thinking",
+    "skepticism"
+   ],
+   "weight": 2
+  },
+  "trend-framework": {
+   "dropped_tags": 0,
+   "phrase": "How do insiders distribute stock to the public after a new issue before markdown?",
+   "questions": [
+    "How do insiders distribute stock to the public after a new issue before markdown?"
+   ],
+   "tags": [
+    "distribution",
+    "markdown",
+    "pool-manipulation",
+    "insider-manipulation"
+   ],
+   "weight": 3
+  }
+ },
+ "A hot Indian defence-electronics IPO closed 300x subscribed. HNIs took leveraged loans to apply, and people were borrowing relatives' PAN cards to put in extra applications. Most of the issue is an offer-for-sale by promoters and PE funds. Several big brokerages are pushing 'listing gain' calls to clients, and the upper band values it at about 120x trailing earnings. How should I think about this?": {
+  "behavioral-bias": {
+   "dropped_tags": 0,
+   "phrase": "Why does IPO oversubscription create a scarcity illusion and hype?",
+   "questions": [
+    "Why does IPO oversubscription create a scarcity illusion and hype?",
+    "How do brokers' conflicts of interest and authority bias mislead retail investors?"
+   ],
+   "tags": [
+    "ipo",
+    "oversubscription",
+    "hype",
+    "conflict-of-interest",
+    "authority-bias",
+    "overvaluation"
+   ],
+   "weight": 4
+  },
+  "crowd-psychology": {
+   "dropped_tags": 0,
+   "phrase": "What are the signs of a speculative mania when the public borrows to subscribe to new issues?",
+   "questions": [
+    "What are the signs of a speculative mania when the public borrows to subscribe to new issues?",
+    "How do insiders selling into public euphoria signal a top?"
+   ],
+   "tags": [
+    "mania",
+    "euphoria",
+    "insider-selling",
+    "speculative-mania",
+    "herd-behavior",
+    "bubble"
+   ],
+   "weight": 5
+  },
+  "india-context": {
+   "dropped_tags": 0,
+   "phrase": "What SEBI rules govern primary market IPO applications and investor protection?",
+   "questions": [
+    "What SEBI rules govern primary market IPO applications and investor protection?"
+   ],
+   "tags": [
+    "primary-market",
+    "sebi",
+    "investor-protection",
+    "kyc"
+   ],
+   "weight": 2
+  },
+  "news-reaction": {
+   "dropped_tags": 0,
+   "phrase": "How should investors treat broker tips and promoter-driven media hype?",
+   "questions": [
+    "How should investors treat broker tips and promoter-driven media hype?"
+   ],
+   "tags": [
+    "tips",
+    "promoter",
+    "media-hype",
+    "broker-conflict-of-interest"
+   ],
+   "weight": 2
+  },
+  "risk": {
+   "dropped_tags": 0,
+   "phrase": "What are the dangers of leverage and margin borrowing to chase speculative gains?",
+   "questions": [
+    "What are the dangers of leverage and margin borrowing to chase speculative gains?",
+    "How should position sizing and exit planning work for a speculative listing trade?"
+   ],
+   "tags": [
+    "leverage",
+    "position-sizing",
+    "red-flag",
+    "ruin",
+    "exit"
+   ],
+   "weight": 4
+  },
+  "trader-psychology": {
+   "dropped_tags": 0,
+   "phrase": "How does FOMO and greed drive the public into new issues near the top?",
+   "questions": [
+    "How does FOMO and greed drive the public into new issues near the top?"
+   ],
+   "tags": [
+    "fomo",
+    "greed",
+    "skepticism",
+    "contrarian"
+   ],
+   "weight": 3
+  },
+  "trend-framework": {
+   "dropped_tags": 0,
+   "phrase": "How do promoters and large operators distribute stock to the public at high prices?",
+   "questions": [
+    "How do promoters and large operators distribute stock to the public at high prices?"
+   ],
+   "tags": [
+    "distribution",
+    "publicity",
+    "pool-manipulation",
+    "price-vs-value"
+   ],
+   "weight": 3
+  }
+ },
+ "A mid-sized NSE SME stock that usually trades a few lakh shares a day has jumped 180% in three weeks. Telegram groups coordinate the buying and call holding it a duty to 'protect retail from the operators,' and they swarm anyone who points out the company's losses and unclear accounts. Some of my friends are in it. How should I think about this?": {
+  "behavioral-bias": {
+   "dropped_tags": 0,
+   "phrase": "How do confirmation bias and social pressure keep investors holding despite warning signs?",
+   "questions": [
+    "How do confirmation bias and social pressure keep investors holding despite warning signs?"
+   ],
+   "tags": [
+    "confirmation-bias",
+    "social-pressure",
+    "peer-pressure",
+    "warning-ignored"
+   ],
+   "weight": 3
+  },
+  "crowd-psychology": {
+   "dropped_tags": 0,
+   "phrase": "How do manias use group loyalty and an in-group narrative to suppress dissent?",
+   "questions": [
+    "How do manias use group loyalty and an in-group narrative to suppress dissent?",
+    "What happens when a coordinated speculative mania collapses and late buyers capitulate?"
+   ],
+   "tags": [
+    "mania",
+    "herd-behavior",
+    "groupthink",
+    "in-group",
+    "narrative",
+    "collapse"
+   ],
+   "weight": 5
+  },
+  "india-context": {
+   "dropped_tags": 0,
+   "phrase": "What surveillance and investor protection measures apply to speculative small stocks?",
+   "questions": [
+    "What surveillance and investor protection measures apply to speculative small stocks?"
+   ],
+   "tags": [
+    "surveillance",
+    "sebi",
+    "investor-protection"
+   ],
+   "weight": 2
+  },
+  "news-reaction": {
+   "dropped_tags": 0,
+   "phrase": "How do promoters use tips and rumors with unverified claims to hide fraud?",
+   "questions": [
+    "How do promoters use tips and rumors with unverified claims to hide fraud?"
+   ],
+   "tags": [
+    "fraud",
+    "promoter",
+    "tips",
+    "unverified-claim"
+   ],
+   "weight": 3
+  },
+  "price-action": {
+   "dropped_tags": 0,
+   "phrase": "How do pools manipulate thinly traded stocks and distribute to the public?",
+   "questions": [
+    "How do pools manipulate thinly traded stocks and distribute to the public?",
+    "What are signs of a pump-and-dump in an illiquid stock?"
+   ],
+   "tags": [
+    "manipulation",
+    "pump-and-dump",
+    "pool",
+    "liquidity"
+   ],
+   "weight": 4
+  },
+  "risk": {
+   "dropped_tags": 0,
+   "phrase": "How should a speculator handle illiquidity and exit risk in a manipulated stock?",
+   "questions": [
+    "How should a speculator handle illiquidity and exit risk in a manipulated stock?"
+   ],
+   "tags": [
+    "illiquidity",
+    "red-flag",
+    "due-diligence",
+    "capital-preservation"
+   ],
+   "weight": 3
+  },
+  "trader-psychology": {
+   "dropped_tags": 0,
+   "phrase": "How to resist FOMO and maintain independent thinking when friends are in a hot stock?",
+   "questions": [
+    "How to resist FOMO and maintain independent thinking when friends are in a hot stock?"
+   ],
+   "tags": [
+    "fomo",
+    "independent-thinking",
+    "skepticism",
+    "greed"
+   ],
+   "weight": 2
+  },
+  "trend-framework": {
+   "dropped_tags": 0,
+   "phrase": "How do operators use publicity during markup to distribute shares to retail?",
+   "questions": [
+    "How do operators use publicity during markup to distribute shares to retail?"
+   ],
+   "tags": [
+    "distribution",
+    "markup",
+    "publicity",
+    "pool-manipulation"
+   ],
+   "weight": 3
+  }
+ },
+ "A midcap auto-parts stock I hold traded flat in a tight band for four months while quarterly shareholding showed promoter stake slipping from 62% to 55%. Then they announced a 1:5 split plus a 1:1 bonus, and the stock fell 14% in two sessions. The MD told CNBC-TV18 that short sellers are hammering it and business has never been better. How should I think about this?": {
+  "behavioral-bias": {
+   "dropped_tags": 0,
+   "phrase": "How does confirmation bias and authority bias make holders believe management reassurances?",
+   "questions": [
+    "How does confirmation bias and authority bias make holders believe management reassurances?",
+    "How does the sunk cost of a long holding keep investors from selling into weakness?"
+   ],
+   "tags": [
+    "confirmation-bias",
+    "authority-bias",
+    "sunk-cost",
+    "conflict-of-interest"
+   ],
+   "weight": 3
+  },
+  "crowd-psychology": {
+   "dropped_tags": 0,
+   "phrase": "What does insider selling while management talks up the business signal to investors?",
+   "questions": [
+    "What does insider selling while management talks up the business signal to investors?",
+    "Why do promoters blame short sellers when the price falls?"
+   ],
+   "tags": [
+    "insider-selling",
+    "scapegoating",
+    "insiders",
+    "smart-money"
+   ],
+   "weight": 4
+  },
+  "news-reaction": {
+   "dropped_tags": 0,
+   "phrase": "How should traders weigh promoter statements in the media against what insiders are actually doing?",
+   "questions": [
+    "How should traders weigh promoter statements in the media against what insiders are actually doing?",
+    "Why do corporate actions announced as good news lead to sell-the-news declines?"
+   ],
+   "tags": [
+    "promoter",
+    "sell-the-news",
+    "disclosure",
+    "media-hype"
+   ],
+   "weight": 3
+  },
+  "price-action": {
+   "dropped_tags": 0,
+   "phrase": "What does a breakdown from a long narrow range on heavy selling mean?",
+   "questions": [
+    "What does a breakdown from a long narrow range on heavy selling mean?",
+    "How much are short sellers really to blame for a decline compared with real supply?"
+   ],
+   "tags": [
+    "breakdown",
+    "narrow-range",
+    "short-interest",
+    "supply-demand"
+   ],
+   "weight": 3
+  },
+  "risk": {
+   "dropped_tags": 0,
+   "phrase": "When should a holder cut a loss after a breakdown instead of averaging down?",
+   "questions": [
+    "When should a holder cut a loss after a breakdown instead of averaging down?"
+   ],
+   "tags": [
+    "loss-cutting",
+    "stop-loss",
+    "averaging-down",
+    "red-flag"
+   ],
+   "weight": 3
+  },
+  "trader-psychology": {
+   "dropped_tags": 0,
+   "phrase": "How does denial and hope keep an investor holding a stock that is falling?",
+   "questions": [
+    "How does denial and hope keep an investor holding a stock that is falling?"
+   ],
+   "tags": [
+    "denial",
+    "hope",
+    "objectivity"
+   ],
+   "weight": 2
+  },
+  "trend-framework": {
+   "dropped_tags": 0,
+   "phrase": "How does insider distribution show up during a long sideways line formation before markdown?",
+   "questions": [
+    "How does insider distribution show up during a long sideways line formation before markdown?",
+    "What signs separate accumulation from distribution in a flat trading range?"
+   ],
+   "tags": [
+    "distribution",
+    "line-formation",
+    "markdown",
+    "accumulation"
+   ],
+   "weight": 5
+  }
+ },
+ "A railway-defence smallcap I hold tripled this year on order-win announcements. Last month management claimed a tie-up with a global giant, and the giant still hasn't confirmed it. Since then the stock is down 35%, brokers have dropped coverage, and Telegram groups say every red candle proves a short-seller cartel is targeting it, while each small bounce proves recovery. How should I think about this?": {
+  "behavioral-bias": {
+   "dropped_tags": 0,
+   "phrase": "How does confirmation bias make holders read every price move as proof of their thesis?",
+   "questions": [
+    "How does confirmation bias make holders read every price move as proof of their thesis?",
+    "Why do investors escalate commitment and fall into sunk-cost thinking after a large loss?",
+    "How do unfalsifiable beliefs and scapegoating of short sellers protect a failed narrative?"
+   ],
+   "tags": [
+    "confirmation-bias",
+    "unfalsifiable",
+    "sunk-cost",
+    "escalation",
+    "motivated-reasoning",
+    "unverified-claims"
+   ],
+   "weight": 5
+  },
+  "crowd-psychology": {
+   "dropped_tags": 0,
+   "phrase": "How do crowds blame short-seller cartels and scapegoats when a mania collapses?",
+   "questions": [
+    "How do crowds blame short-seller cartels and scapegoats when a mania collapses?",
+    "How do social-proof echo chambers sustain hope during a bubble burst?"
+   ],
+   "tags": [
+    "scapegoating",
+    "mania",
+    "narrative",
+    "social-proof",
+    "bubble-burst",
+    "hope"
+   ],
+   "weight": 4
+  },
+  "news-reaction": {
+   "dropped_tags": 0,
+   "phrase": "What are the warning signs of unverified promoter claims and fabricated announcements?",
+   "questions": [
+    "What are the warning signs of unverified promoter claims and fabricated announcements?",
+    "How should a speculator treat rumors and tips that are not confirmed by the counterparty?"
+   ],
+   "tags": [
+    "unverified-claim",
+    "promoter",
+    "rumor",
+    "fraud",
+    "disclosure",
+    "deception"
+   ],
+   "weight": 4
+  },
+  "price-action": {
+   "dropped_tags": 0,
+   "phrase": "How to tell a dead-cat bounce from a real reversal after distribution?",
+   "questions": [
+    "How to tell a dead-cat bounce from a real reversal after distribution?"
+   ],
+   "tags": [
+    "dead-cat-bounce",
+    "reversal",
+    "short-interest",
+    "pump-and-dump"
+   ],
+   "weight": 2
+  },
+  "risk": {
+   "dropped_tags": 0,
+   "phrase": "When should a trader cut losses and avoid averaging down in a collapsing stock?",
+   "questions": [
+    "When should a trader cut losses and avoid averaging down in a collapsing stock?",
+    "What red flags call for exiting a speculative smallcap position?"
+   ],
+   "tags": [
+    "loss-cutting",
+    "averaging-down",
+    "red-flag",
+    "stop-loss",
+    "position-sizing"
+   ],
+   "weight": 3
+  },
+  "trader-psychology": {
+   "dropped_tags": 0,
+   "phrase": "How does denial and hope keep traders holding losing positions?",
+   "questions": [
+    "How does denial and hope keep traders holding losing positions?",
+    "How can a trader stay objective and independent of tip groups?"
+   ],
+   "tags": [
+    "denial",
+    "objectivity",
+    "independent-thinking",
+    "loss-acceptance"
+   ],
+   "weight": 3
+  },
+  "trend-framework": {
+   "dropped_tags": 0,
+   "phrase": "What marks the distribution phase after a speculative markup by insiders?",
+   "questions": [
+    "What marks the distribution phase after a speculative markup by insiders?"
+   ],
+   "tags": [
+    "distribution",
+    "markup",
+    "markdown"
+   ],
+   "weight": 2
+  }
+ },
+ "A rumour about an RBI liquidity squeeze spread on social media Thursday. Bank Nifty slipped about 1% even though nobody I know believed it, and near-month puts got bid up sharply. A friend says pairing calls and puts at two strikes now locks in a guaranteed profit, while others say prop desks and algos will already have taken it. How should I think about this?": {
+  "behavioral-bias": {
+   "dropped_tags": 0,
+   "phrase": "Why do traders believe in get-rich-quick sure things and overconfidence about free money?",
+   "questions": [
+    "Why do traders believe in get-rich-quick sure things and overconfidence about free money?"
+   ],
+   "tags": [
+    "get-rich-quick",
+    "overconfidence",
+    "credulity"
+   ],
+   "weight": 2
+  },
+  "crowd-psychology": {
+   "dropped_tags": 0,
+   "phrase": "How does fear spread through contagion and herd behavior in a panic driven by rumor?",
+   "questions": [
+    "How does fear spread through contagion and herd behavior in a panic driven by rumor?"
+   ],
+   "tags": [
+    "fear",
+    "contagion",
+    "herd-behavior",
+    "panic"
+   ],
+   "weight": 3
+  },
+  "india-context": {
+   "dropped_tags": 0,
+   "phrase": "How do Bank Nifty expiry dynamics and short-term bearish sentiment affect option pricing?",
+   "questions": [
+    "How do Bank Nifty expiry dynamics and short-term bearish sentiment affect option pricing?"
+   ],
+   "tags": [
+    "bank-nifty",
+    "expiry",
+    "short-term",
+    "bearish"
+   ],
+   "weight": 2
+  },
+  "news-reaction": {
+   "dropped_tags": 0,
+   "phrase": "How do markets react to unverified rumors even when few believe them?",
+   "questions": [
+    "How do markets react to unverified rumors even when few believe them?",
+    "How does rumor amplification through media move prices before confirmation?"
+   ],
+   "tags": [
+    "rumor",
+    "unverified-claim",
+    "rumor-amplification",
+    "news-reaction"
+   ],
+   "weight": 4
+  },
+  "options": {
+   "dropped_tags": 0,
+   "phrase": "Is a four-leg box spread combining calls and puts at two strikes truly risk-free arbitrage after commissions and margin?",
+   "questions": [
+    "Is a four-leg box spread combining calls and puts at two strikes truly risk-free arbitrage after commissions and margin?",
+    "How does fear bid up put premium and volatility skew in near-month options?"
+   ],
+   "tags": [
+    "arbitrage",
+    "four-leg",
+    "synthetic-position",
+    "premium",
+    "volatility",
+    "commissions"
+   ],
+   "weight": 5
+  },
+  "risk": {
+   "dropped_tags": 0,
+   "phrase": "What execution and counterparty risks hide inside supposedly guaranteed profit trades?",
+   "questions": [
+    "What execution and counterparty risks hide inside supposedly guaranteed profit trades?"
+   ],
+   "tags": [
+    "execution-cost",
+    "slippage",
+    "counterparty-risk",
+    "execution-risk"
+   ],
+   "weight": 3
+  }
+ },
+ "A sleepy Indian smallcap capital-goods stock sat near ₹370 for eight months, reportedly held there because the promoter's pledged shares get called around ₹350. This week it suddenly broke to ₹392 on roughly ten times normal volume, and Telegram groups say a famous big investor is about to push it much higher. I'm tempted to buy using my broker's margin facility. How should I think about this?": {
+  "crowd-psychology": {
+   "dropped_tags": 0,
+   "phrase": "How does guru worship and herd behavior fuel speculative runs in thin stocks?",
+   "questions": [
+    "How does guru worship and herd behavior fuel speculative runs in thin stocks?"
+   ],
+   "tags": [
+    "guru-worship",
+    "herd-behavior",
+    "social-proof",
+    "insider-information"
+   ],
+   "weight": 3
+  },
+  "india-context": {
+   "dropped_tags": 0,
+   "phrase": "What SEBI surveillance and investor-protection rules apply to smallcap stocks and margin?",
+   "questions": [
+    "What SEBI surveillance and investor-protection rules apply to smallcap stocks and margin?"
+   ],
+   "tags": [
+    "sebi",
+    "surveillance",
+    "investor-protection",
+    "regulatory"
+   ],
+   "weight": 2
+  },
+  "news-reaction": {
+   "dropped_tags": 0,
+   "phrase": "Why are tips and rumors about famous operators dangerous for small traders?",
+   "questions": [
+    "Why are tips and rumors about famous operators dangerous for small traders?",
+    "How do promoters spread unverified claims to unload shares?"
+   ],
+   "tags": [
+    "tips",
+    "rumor",
+    "promoter",
+    "unverified-claim",
+    "tip-taking"
+   ],
+   "weight": 4
+  },
+  "price-action": {
+   "dropped_tags": 0,
+   "phrase": "How to tell a genuine breakout from a false breakout or pump-and-dump after a long range?",
+   "questions": [
+    "How to tell a genuine breakout from a false breakout or pump-and-dump after a long range?",
+    "How do manipulators and pools use tips and promotion to distribute stock on breakouts?"
+   ],
+   "tags": [
+    "breakout",
+    "false-breakout",
+    "manipulation",
+    "pump-and-dump",
+    "promotion",
+    "pool"
+   ],
+   "weight": 5
+  },
+  "risk": {
+   "dropped_tags": 0,
+   "phrase": "What are the dangers of trading on margin and leverage in illiquid stocks?",
+   "questions": [
+    "What are the dangers of trading on margin and leverage in illiquid stocks?",
+    "Where to place a stop-loss and size a position on a breakout trade?"
+   ],
+   "tags": [
+    "leverage",
+    "illiquidity",
+    "stop-loss",
+    "position-sizing",
+    "forced-liquidation"
+   ],
+   "weight": 4
+  },
+  "trader-psychology": {
+   "dropped_tags": 0,
+   "phrase": "How does FOMO and greed lead traders to chase tips?",
+   "questions": [
+    "How does FOMO and greed lead traders to chase tips?"
+   ],
+   "tags": [
+    "fomo",
+    "greed",
+    "discipline"
+   ],
+   "weight": 2
+  },
+  "trend-framework": {
+   "dropped_tags": 0,
+   "phrase": "How does Wyckoff accumulation then markup differ from distribution disguised as markup?",
+   "questions": [
+    "How does Wyckoff accumulation then markup differ from distribution disguised as markup?"
+   ],
+   "tags": [
+    "accumulation",
+    "distribution",
+    "markup",
+    "pool-manipulation"
+   ],
+   "weight": 2
+  },
+  "volume": {
+   "dropped_tags": 0,
+   "phrase": "What does a sudden volume surge after a dull, quiet market signal: accumulation or distribution?",
+   "questions": [
+    "What does a sudden volume surge after a dull, quiet market signal: accumulation or distribution?"
+   ],
+   "tags": [
+    "volume",
+    "absorption",
+    "large-block"
+   ],
+   "weight": 4
+  }
+ },
+ "A small esports and gaming company on India's NSE SME platform has tripled in three weeks on Instagram and Telegram buzz among college-age traders. Mutual funds and older investors won't touch it, daily volumes are modest but steady, and promoters still hold about 70%. My friends are calling it the next multibagger and piling in. How should I think about this?": {
+  "crowd-psychology": {
+   "dropped_tags": 0,
+   "phrase": "How does social-proof and herd-behavior among retail investors fuel a speculative mania?",
+   "questions": [
+    "How does social-proof and herd-behavior among retail investors fuel a speculative mania?",
+    "What signs mark euphoria before a bubble collapse in a narrow speculative stock?"
+   ],
+   "tags": [
+    "herd-behavior",
+    "mania",
+    "social-proof",
+    "euphoria",
+    "retail-investor",
+    "tip"
+   ],
+   "weight": 5
+  },
+  "news-reaction": {
+   "dropped_tags": 0,
+   "phrase": "How do rumor and tips spread by promoters drive stock prices?",
+   "questions": [
+    "How do rumor and tips spread by promoters drive stock prices?"
+   ],
+   "tags": [
+    "rumor",
+    "tips",
+    "promoter",
+    "media-hype"
+   ],
+   "weight": 2
+  },
+  "price-action": {
+   "dropped_tags": 0,
+   "phrase": "How do pools manipulate thinly floated stocks in a pump-and-dump?",
+   "questions": [
+    "How do pools manipulate thinly floated stocks in a pump-and-dump?",
+    "How does a cornered stock with small floating supply behave when insiders distribute?"
+   ],
+   "tags": [
+    "manipulation",
+    "pump-and-dump",
+    "cornered-stock",
+    "pool",
+    "promotion"
+   ],
+   "weight": 4
+  },
+  "risk": {
+   "dropped_tags": 0,
+   "phrase": "How to size positions and use stop-loss in illiquid speculative stocks?",
+   "questions": [
+    "How to size positions and use stop-loss in illiquid speculative stocks?"
+   ],
+   "tags": [
+    "position-sizing",
+    "stop-loss",
+    "illiquidity",
+    "red-flag"
+   ],
+   "weight": 3
+  },
+  "trader-psychology": {
+   "dropped_tags": 0,
+   "phrase": "How should a trader resist fomo and greed when friends are piling into a hot stock?",
+   "questions": [
+    "How should a trader resist fomo and greed when friends are piling into a hot stock?"
+   ],
+   "tags": [
+    "fomo",
+    "greed",
+    "discipline",
+    "contrarian"
+   ],
+   "weight": 3
+  },
+  "trend-framework": {
+   "dropped_tags": 0,
+   "phrase": "How do insiders distribute stock to the public after markup?",
+   "questions": [
+    "How do insiders distribute stock to the public after markup?"
+   ],
+   "tags": [
+    "distribution",
+    "markup",
+    "insider-manipulation"
+   ],
+   "weight": 3
+  }
+ },
+ "A small-cap Indian IT services firm announced a pivot to \"sovereign AI\" and \"agentic solutions\" with no revenue details. It hit upper circuits for a week. Now daily volume has jumped from a few thousand shares to several lakh, but the price has been stuck in a narrow 3% band. Telegram groups keep calling it the next AI multibagger. I bought on a tip. How should I think about this?": {
+  "behavioral-bias": {
+   "dropped_tags": 0,
+   "phrase": "How does hype and confirmation bias lead investors to ignore warning signals?",
+   "questions": [
+    "How does hype and confirmation bias lead investors to ignore warning signals?"
+   ],
+   "tags": [
+    "hype",
+    "confirmation-bias",
+    "get-rich-quick",
+    "warning-ignored"
+   ],
+   "weight": 2
+  },
+  "crowd-psychology": {
+   "dropped_tags": 0,
+   "phrase": "How do tips and narratives spread speculative manias among retail investors?",
+   "questions": [
+    "How do tips and narratives spread speculative manias among retail investors?",
+    "How does social proof and herding fuel buying at the top?"
+   ],
+   "tags": [
+    "tip",
+    "narrative",
+    "mania",
+    "herd-behavior",
+    "social-proof",
+    "retail-investor"
+   ],
+   "weight": 3
+  },
+  "india-context": {
+   "dropped_tags": 0,
+   "phrase": "What surveillance and investor-protection measures does SEBI apply to small-cap stocks?",
+   "questions": [
+    "What surveillance and investor-protection measures does SEBI apply to small-cap stocks?"
+   ],
+   "tags": [
+    "surveillance",
+    "sebi",
+    "investor-protection"
+   ],
+   "weight": 1
+  },
+  "news-reaction": {
+   "dropped_tags": 0,
+   "phrase": "Why are vague promoter announcements without earnings details a red flag?",
+   "questions": [
+    "Why are vague promoter announcements without earnings details a red flag?",
+    "What happens to traders who buy on tips and rumors?"
+   ],
+   "tags": [
+    "promoter",
+    "tips",
+    "rumor",
+    "media-hype",
+    "vague-forecast"
+   ],
+   "weight": 3
+  },
+  "price-action": {
+   "dropped_tags": 0,
+   "phrase": "How do operators manipulate thinly traded stocks with promotion and pump-and-dump tactics?",
+   "questions": [
+    "How do operators manipulate thinly traded stocks with promotion and pump-and-dump tactics?",
+    "What does stalling in a narrow range after a sharp advance indicate?"
+   ],
+   "tags": [
+    "manipulation",
+    "pump-and-dump",
+    "promotion",
+    "stalling",
+    "narrow-range"
+   ],
+   "weight": 4
+  },
+  "risk": {
+   "dropped_tags": 0,
+   "phrase": "How should a trader set a stop-loss and size a position in a speculative, illiquid stock?",
+   "questions": [
+    "How should a trader set a stop-loss and size a position in a speculative, illiquid stock?"
+   ],
+   "tags": [
+    "stop-loss",
+    "position-sizing",
+    "illiquidity",
+    "red-flag"
+   ],
+   "weight": 3
+  },
+  "trend-framework": {
+   "dropped_tags": 0,
+   "phrase": "How does distribution appear after a markup when volume surges but price stalls in a narrow range?",
+   "questions": [
+    "How does distribution appear after a markup when volume surges but price stalls in a narrow range?",
+    "What are the signs that insiders and pool operators are distributing to the public after publicity?"
+   ],
+   "tags": [
+    "distribution",
+    "markup",
+    "pool-manipulation",
+    "publicity"
+   ],
+   "weight": 5
+  },
+  "volume": {
+   "dropped_tags": 0,
+   "phrase": "What does heavy volume with little price progress (effort vs result) signal near a top?",
+   "questions": [
+    "What does heavy volume with little price progress (effort vs result) signal near a top?",
+    "How is absorption of supply by large blocks interpreted?"
+   ],
+   "tags": [
+    "volume",
+    "absorption",
+    "large-block"
+   ],
+   "weight": 4
+  }
+ },
+ "A small-cap Indian pharma stock has jumped about 60% in three weeks, closing at the upper circuit most days on steadily rising volume. Paid Telegram and WhatsApp groups are pushing it with 'insider' targets of another doubling, and retail traders I know keep buying after every up-day. There's been no new order, approval or earnings news. How should I think about this rally?": {
+  "crowd-psychology": {
+   "dropped_tags": 0,
+   "phrase": "How does herd behavior and social proof draw retail buyers into a speculative mania?",
+   "questions": [
+    "How does herd behavior and social proof draw retail buyers into a speculative mania?",
+    "How do speculative manias end in panic and collapse?"
+   ],
+   "tags": [
+    "herd-behavior",
+    "mania",
+    "social-proof",
+    "tip",
+    "retail-investor",
+    "collapse"
+   ],
+   "weight": 4
+  },
+  "news-reaction": {
+   "dropped_tags": 0,
+   "phrase": "Why are insider tips and rumors used to lure the public into buying stocks?",
+   "questions": [
+    "Why are insider tips and rumors used to lure the public into buying stocks?",
+    "How do promoters spread unverified claims to support a rally without fundamental news?"
+   ],
+   "tags": [
+    "tips",
+    "rumor",
+    "promoter",
+    "unverified-claim",
+    "fraud"
+   ],
+   "weight": 4
+  },
+  "price-action": {
+   "dropped_tags": 0,
+   "phrase": "How do pools and operators manipulate a stock up to distribute it to the public?",
+   "questions": [
+    "How do pools and operators manipulate a stock up to distribute it to the public?",
+    "What are the signs of a pump-and-dump promotion in a thinly traded stock?"
+   ],
+   "tags": [
+    "manipulation",
+    "pump-and-dump",
+    "promotion",
+    "pool",
+    "illiquidity"
+   ],
+   "weight": 5
+  },
+  "risk": {
+   "dropped_tags": 0,
+   "phrase": "How should a trader size and protect positions in illiquid manipulated stocks?",
+   "questions": [
+    "How should a trader size and protect positions in illiquid manipulated stocks?"
+   ],
+   "tags": [
+    "illiquidity",
+    "position-sizing",
+    "stop-loss",
+    "red-flag"
+   ],
+   "weight": 3
+  },
+  "trader-psychology": {
+   "dropped_tags": 0,
+   "phrase": "How does FOMO and greed lead traders to chase stocks after big gains?",
+   "questions": [
+    "How does FOMO and greed lead traders to chase stocks after big gains?"
+   ],
+   "tags": [
+    "fomo",
+    "greed",
+    "skepticism"
+   ],
+   "weight": 3
+  },
+  "trend-framework": {
+   "dropped_tags": 0,
+   "phrase": "How does distribution occur at the top of a markup phase on rising volume?",
+   "questions": [
+    "How does distribution occur at the top of a markup phase on rising volume?"
+   ],
+   "tags": [
+    "distribution",
+    "markup",
+    "pool-manipulation"
+   ],
+   "weight": 3
+  },
+  "volume": {
+   "dropped_tags": 0,
+   "phrase": "What does rising volume on a climactic advance reveal about distribution?",
+   "questions": [
+    "What does rising volume on a climactic advance reveal about distribution?"
+   ],
+   "tags": [
+    "volume",
+    "climax"
+   ],
+   "weight": 2
+  }
+ },
+ "A smallcap I hold, an Indian battery-tech firm, signed a modest pilot MoU with a state utility. On Telegram and X it has become a ₹40,000 crore national order. The stock dipped on the actual exchange filing, then jumped 18% on an unconfirmed rumour of a PSU taking a stake, while management has twice postponed the plant visit analysts requested. How should I think about this?": {
+  "behavioral-bias": {
+   "dropped_tags": 0,
+   "phrase": "How does confirmation bias make holders believe hype and unverified claims?",
+   "questions": [
+    "How does confirmation bias make holders believe hype and unverified claims?",
+    "Red flags when management avoids verification"
+   ],
+   "tags": [
+    "confirmation-bias",
+    "hype",
+    "credulity",
+    "unverified-claims",
+    "warning-signals"
+   ],
+   "weight": 3
+  },
+  "crowd-psychology": {
+   "dropped_tags": 0,
+   "phrase": "How does narrative contagion spread through a crowd during speculative mania?",
+   "questions": [
+    "How does narrative contagion spread through a crowd during speculative mania?",
+    "How do insiders use public sentiment and tips to distribute stock to retail investors?"
+   ],
+   "tags": [
+    "narrative",
+    "contagion",
+    "mania",
+    "retail-investor",
+    "tip",
+    "insider-selling"
+   ],
+   "weight": 4
+  },
+  "india-context": {
+   "dropped_tags": 0,
+   "phrase": "How does SEBI surveillance handle unverified rumors in smallcaps?",
+   "questions": [
+    "How does SEBI surveillance handle unverified rumors in smallcaps?"
+   ],
+   "tags": [
+    "sebi",
+    "surveillance",
+    "investor-protection"
+   ],
+   "weight": 2
+  },
+  "news-reaction": {
+   "dropped_tags": 0,
+   "phrase": "How do rumors and unverified claims get amplified into price moves, and how should a trader treat tips?",
+   "questions": [
+    "How do rumors and unverified claims get amplified into price moves, and how should a trader treat tips?",
+    "What are the warning signs of promoter-driven fraud, exaggeration and cover-up in a stock?"
+   ],
+   "tags": [
+    "rumor",
+    "unverified-claim",
+    "exaggeration",
+    "promoter",
+    "rumor-amplification",
+    "fraud"
+   ],
+   "weight": 5
+  },
+  "price-action": {
+   "dropped_tags": 0,
+   "phrase": "How do manipulators use pump-and-dump and promotion to move a thinly traded stock?",
+   "questions": [
+    "How do manipulators use pump-and-dump and promotion to move a thinly traded stock?",
+    "Why does price fall on actual news but rise on rumor?"
+   ],
+   "tags": [
+    "manipulation",
+    "pump-and-dump",
+    "promotion",
+    "false-breakout"
+   ],
+   "weight": 3
+  },
+  "risk": {
+   "dropped_tags": 0,
+   "phrase": "How should position size and stop-loss be set when due diligence shows red flags?",
+   "questions": [
+    "How should position size and stop-loss be set when due diligence shows red flags?",
+    "When to take profits into a rumor spike?"
+   ],
+   "tags": [
+    "due-diligence",
+    "red-flag",
+    "position-sizing",
+    "profit-taking",
+    "illiquidity"
+   ],
+   "weight": 3
+  },
+  "trend-framework": {
+   "dropped_tags": 0,
+   "phrase": "How does distribution occur under cover of good publicity?",
+   "questions": [
+    "How does distribution occur under cover of good publicity?"
+   ],
+   "tags": [
+    "distribution",
+    "publicity"
+   ],
+   "weight": 2
+  }
+ },
+ "A smallcap defence stock I hold ran from ₹400 to ₹780. It has since slid to ₹640, while the Nifty Smallcap index keeps making lower lows. Every time it dips near ₹640, large blocks show up on the bid and it bounces. My Telegram groups say it's a steal at 18% off the high, and people are adding. How should I think about this?": {
+  "behavioral-bias": {
+   "dropped_tags": 0,
+   "phrase": "How does anchoring to a prior high make a falling stock look cheap?",
+   "questions": [
+    "How does anchoring to a prior high make a falling stock look cheap?",
+    "Confirmation bias when holders seek group reassurance"
+   ],
+   "tags": [
+    "anchoring",
+    "confirmation-bias",
+    "bargain-hunting"
+   ],
+   "weight": 3
+  },
+  "crowd-psychology": {
+   "dropped_tags": 0,
+   "phrase": "Why do tip groups promote buying dips after a mania top?",
+   "questions": [
+    "Why do tip groups promote buying dips after a mania top?",
+    "How does social proof and herding trap retail investors near distribution?"
+   ],
+   "tags": [
+    "herd-behavior",
+    "tip",
+    "social-proof",
+    "retail-investor",
+    "smart-money"
+   ],
+   "weight": 4
+  },
+  "price-action": {
+   "dropped_tags": 0,
+   "phrase": "What happens when a support level repeatedly tested finally breaks down?",
+   "questions": [
+    "What happens when a support level repeatedly tested finally breaks down?",
+    "Are support bounces a bull trap or stop-hunt setup?"
+   ],
+   "tags": [
+    "support",
+    "breakdown",
+    "manipulation",
+    "pullback"
+   ],
+   "weight": 3
+  },
+  "risk": {
+   "dropped_tags": 0,
+   "phrase": "Where to place a stop-loss and protect paper profits after a large run?",
+   "questions": [
+    "Where to place a stop-loss and protect paper profits after a large run?",
+    "Why averaging down into a falling stock is dangerous"
+   ],
+   "tags": [
+    "stop-loss",
+    "profit-protection",
+    "averaging-down",
+    "trailing-stop"
+   ],
+   "weight": 3
+  },
+  "trend-framework": {
+   "dropped_tags": 0,
+   "phrase": "How to tell distribution from re-accumulation after a big markup?",
+   "questions": [
+    "How to tell distribution from re-accumulation after a big markup?",
+    "Should an individual stock be held against a declining primary trend in the averages?"
+   ],
+   "tags": [
+    "distribution",
+    "accumulation",
+    "markup",
+    "primary-trend",
+    "secondary-trend"
+   ],
+   "weight": 4
+  },
+  "volume": {
+   "dropped_tags": 0,
+   "phrase": "Do large blocks absorbing supply at a support level signal accumulation or distribution?",
+   "questions": [
+    "Do large blocks absorbing supply at a support level signal accumulation or distribution?",
+    "How to read effort versus result when large-block buying produces only small bounces?"
+   ],
+   "tags": [
+    "absorption",
+    "large-block",
+    "volume"
+   ],
+   "weight": 5
+  }
+ },
+ "A smallcap pharma stock I hold went from ₹180 to ₹310 in six weeks in neat steps: each rally stalls, the dip gets bought quickly, then it climbs from a higher base. The promoter has disclosed plans to sell a 12% stake, and a filing shows an advisory firm received warrants convertible at ₹250, ₹290 and ₹330. WhatsApp groups are flooded with buy calls. How should I think about this?": {
+  "crowd-psychology": {
+   "dropped_tags": 0,
+   "phrase": "How do tips and word-of-mouth draw the public into buying as insiders sell?",
+   "questions": [
+    "How do tips and word-of-mouth draw the public into buying as insiders sell?",
+    "What is sucker psychology in promoted stocks?"
+   ],
+   "tags": [
+    "tip",
+    "insider-selling",
+    "sucker-psychology",
+    "herd-behavior",
+    "social-proof"
+   ],
+   "weight": 4
+  },
+  "news-reaction": {
+   "dropped_tags": 0,
+   "phrase": "How do promoters use tips and rumors to unload stock to retail?",
+   "questions": [
+    "How do promoters use tips and rumors to unload stock to retail?"
+   ],
+   "tags": [
+    "promoter",
+    "tips",
+    "rumor-amplification",
+    "disclosure"
+   ],
+   "weight": 3
+  },
+  "price-action": {
+   "dropped_tags": 0,
+   "phrase": "How do pool operators manipulate a stock with staged markups to distribute to the public?",
+   "questions": [
+    "How do pool operators manipulate a stock with staged markups to distribute to the public?",
+    "What does tape-reading reveal when rallies stall and dips are bought at prearranged levels?"
+   ],
+   "tags": [
+    "manipulation",
+    "pool",
+    "tape-reading",
+    "pump-and-dump",
+    "peg-price"
+   ],
+   "weight": 5
+  },
+  "risk": {
+   "dropped_tags": 0,
+   "phrase": "How should a holder protect profits with trailing stops in a manipulated stock?",
+   "questions": [
+    "How should a holder protect profits with trailing stops in a manipulated stock?",
+    "What red flags signal a pump that ends in illiquidity?"
+   ],
+   "tags": [
+    "trailing-stop",
+    "profit-taking",
+    "red-flag",
+    "illiquidity"
+   ],
+   "weight": 3
+  },
+  "trader-psychology": {
+   "dropped_tags": 0,
+   "phrase": "How do greed and fomo keep holders in a stock past the top?",
+   "questions": [
+    "How do greed and fomo keep holders in a stock past the top?"
+   ],
+   "tags": [
+    "greed",
+    "fomo",
+    "paper-profits"
+   ],
+   "weight": 2
+  },
+  "trend-framework": {
+   "dropped_tags": 0,
+   "phrase": "How does insider distribution under cover of a rising markup look?",
+   "questions": [
+    "How does insider distribution under cover of a rising markup look?",
+    "What are signs that accumulation has turned into distribution by large operators?"
+   ],
+   "tags": [
+    "distribution",
+    "markup",
+    "pool-manipulation",
+    "insider-manipulation"
+   ],
+   "weight": 5
+  },
+  "volume": {
+   "dropped_tags": 0,
+   "phrase": "How does volume reveal distribution versus absorption on rallies?",
+   "questions": [
+    "How does volume reveal distribution versus absorption on rallies?"
+   ],
+   "tags": [
+    "volume",
+    "absorption",
+    "large-block"
+   ],
+   "weight": 2
+  }
+ },
+ "A thinly floated NSE mid-cap in the F&O segment has rallied 70% in two weeks. Shares to borrow under SLB have dried up, short sellers seem unable to find stock to close their positions, and every dip gets bought instantly as retail chases the move. Some people on social media now want SEBI to ban shorting in stocks like this. How should I think about this?": {
+  "chart-pattern": {
+   "dropped_tags": 0,
+   "phrase": "What does a blow-off top climax look like?",
+   "questions": [
+    "What does a blow-off top climax look like?"
+   ],
+   "tags": [
+    "blow-off-top",
+    "climax",
+    "top"
+   ],
+   "weight": 2
+  },
+  "crowd-psychology": {
+   "dropped_tags": 0,
+   "phrase": "How do retail herds chase manias and what marks the blow-off?",
+   "questions": [
+    "How do retail herds chase manias and what marks the blow-off?",
+    "Why do crowds scapegoat short sellers and demand bans during squeezes?"
+   ],
+   "tags": [
+    "mania",
+    "herd-behavior",
+    "scapegoating",
+    "retail-investor",
+    "bear-campaign"
+   ],
+   "weight": 3
+  },
+  "macro-intermarket": {
+   "dropped_tags": 0,
+   "phrase": "What were consequences of regulators restricting short selling?",
+   "questions": [
+    "What were consequences of regulators restricting short selling?"
+   ],
+   "tags": [
+    "regulation",
+    "intervention",
+    "reform"
+   ],
+   "weight": 2
+  },
+  "price-action": {
+   "dropped_tags": 0,
+   "phrase": "How does a cornered stock with short interest produce a squeeze and how does it end?",
+   "questions": [
+    "How does a cornered stock with short interest produce a squeeze and how does it end?",
+    "What does short-covering do to price and how to recognize exhaustion of a covering rally?"
+   ],
+   "tags": [
+    "cornered-stock",
+    "short-covering",
+    "short-interest",
+    "exhaustion",
+    "manipulation"
+   ],
+   "weight": 5
+  },
+  "risk": {
+   "dropped_tags": 0,
+   "phrase": "What are the risks of shorting a thin stock during a short squeeze?",
+   "questions": [
+    "What are the risks of shorting a thin stock during a short squeeze?",
+    "How should position sizing and stops handle illiquid stocks in a parabolic move?"
+   ],
+   "tags": [
+    "short-squeeze",
+    "short-selling",
+    "illiquidity",
+    "stop-loss",
+    "position-sizing"
+   ],
+   "weight": 4
+  },
+  "trader-psychology": {
+   "dropped_tags": 0,
+   "phrase": "How to avoid FOMO when chasing a vertical move?",
+   "questions": [
+    "How to avoid FOMO when chasing a vertical move?"
+   ],
+   "tags": [
+    "fomo",
+    "greed",
+    "discipline"
+   ],
+   "weight": 2
+  },
+  "trend-framework": {
+   "dropped_tags": 0,
+   "phrase": "How did historical corners resolve when shorts could not deliver stock?",
+   "questions": [
+    "How did historical corners resolve when shorts could not deliver stock?"
+   ],
+   "tags": [
+    "corner",
+    "pool-manipulation",
+    "distribution"
+   ],
+   "weight": 3
+  }
+ },
+ "After SEBI's F&O curbs, Bank Nifty options volumes fell hard. Now they're back near record highs, there's talk the regulator may ease some rules, and after a long, calm stretch my trading group is again selling uncovered Bank Nifty calls every week for 'easy premium', saying the index can't jump much. How should I think about this?": {
+  "behavioral-bias": {
+   "dropped_tags": 0,
+   "phrase": "Why do recency bias and overconfidence make traders believe a quiet market cannot move sharply?",
+   "questions": [
+    "Why do recency bias and overconfidence make traders believe a quiet market cannot move sharply?"
+   ],
+   "tags": [
+    "recency-bias",
+    "overconfidence",
+    "extrapolation",
+    "normalization"
+   ],
+   "weight": 3
+  },
+  "crowd-psychology": {
+   "dropped_tags": 0,
+   "phrase": "How does herd behavior and social proof within groups build speculative excess before a collapse?",
+   "questions": [
+    "How does herd behavior and social proof within groups build speculative excess before a collapse?"
+   ],
+   "tags": [
+    "herd-behavior",
+    "social-proof",
+    "groupthink",
+    "speculation",
+    "euphoria"
+   ],
+   "weight": 3
+  },
+  "india-context": {
+   "dropped_tags": 0,
+   "phrase": "How do SEBI regulations on F&O and expiry affect Bank Nifty option traders?",
+   "questions": [
+    "How do SEBI regulations on F&O and expiry affect Bank Nifty option traders?"
+   ],
+   "tags": [
+    "bank-nifty",
+    "sebi",
+    "regulatory",
+    "expiry",
+    "investor-protection"
+   ],
+   "weight": 3
+  },
+  "macro-intermarket": {
+   "dropped_tags": 0,
+   "phrase": "How do regulatory changes and exogenous shocks shift market regimes?",
+   "questions": [
+    "How do regulatory changes and exogenous shocks shift market regimes?"
+   ],
+   "tags": [
+    "regulation",
+    "exogenous-shock",
+    "regime"
+   ],
+   "weight": 1
+  },
+  "options": {
+   "dropped_tags": 0,
+   "phrase": "What is the risk of selling uncovered call options with unlimited risk for small premium?",
+   "questions": [
+    "What is the risk of selling uncovered call options with unlimited risk for small premium?",
+    "How does low volatility after a calm stretch misprice the risk of sudden moves near expiry day?"
+   ],
+   "tags": [
+    "unlimited-risk",
+    "volatility",
+    "premium",
+    "expiry-day",
+    "margin",
+    "credit-spread"
+   ],
+   "weight": 5
+  },
+  "risk": {
+   "dropped_tags": 0,
+   "phrase": "How do tail risk and ruin destroy traders who collect small steady profits?",
+   "questions": [
+    "How do tail risk and ruin destroy traders who collect small steady profits?",
+    "How should position sizing and stop-loss limit exposure on short option positions?"
+   ],
+   "tags": [
+    "tail-risk",
+    "ruin",
+    "position-sizing",
+    "stop-loss",
+    "leverage",
+    "asymmetric-payoff"
+   ],
+   "weight": 5
+  },
+  "trader-psychology": {
+   "dropped_tags": 0,
+   "phrase": "How does complacency after a long calm period lead traders to overconfidence and greed?",
+   "questions": [
+    "How does complacency after a long calm period lead traders to overconfidence and greed?"
+   ],
+   "tags": [
+    "complacency",
+    "greed",
+    "discipline",
+    "overtrading"
+   ],
+   "weight": 4
+  }
+ },
+ "After a ten-month climb, a defence PSU stock I own jumped 14% in a single session on huge volume amid talk of a big order win, and I doubled my position on a WhatsApp group tip that day. It's down 22% since. I never set an exit level, and the group says to sit tight until the contract is announced. How should I think about this?": {
+  "behavioral-bias": {
+   "dropped_tags": 0,
+   "phrase": "How do sunk cost and loss aversion cause traders to wait for a catalyst to recover losses?",
+   "questions": [
+    "How do sunk cost and loss aversion cause traders to wait for a catalyst to recover losses?"
+   ],
+   "tags": [
+    "sunk-cost",
+    "loss-aversion",
+    "confirmation-bias",
+    "rationalization"
+   ],
+   "weight": 3
+  },
+  "chart-pattern": {
+   "dropped_tags": 0,
+   "phrase": "How does a blow-off top on climactic volume after a long advance signal the end of a move?",
+   "questions": [
+    "How does a blow-off top on climactic volume after a long advance signal the end of a move?"
+   ],
+   "tags": [
+    "blow-off-top",
+    "climax",
+    "top"
+   ],
+   "weight": 3
+  },
+  "crowd-psychology": {
+   "dropped_tags": 0,
+   "phrase": "How do group tips and herd behavior trap retail investors near tops?",
+   "questions": [
+    "How do group tips and herd behavior trap retail investors near tops?"
+   ],
+   "tags": [
+    "herd-behavior",
+    "social-proof",
+    "tip",
+    "retail-investor",
+    "hope"
+   ],
+   "weight": 3
+  },
+  "news-reaction": {
+   "dropped_tags": 0,
+   "phrase": "Why do stocks rally on rumors and sell on the news?",
+   "questions": [
+    "Why do stocks rally on rumors and sell on the news?",
+    "What are the dangers of acting on tips and unverified claims?"
+   ],
+   "tags": [
+    "rumor",
+    "tips",
+    "sell-the-news",
+    "unverified-claim",
+    "tip-taking"
+   ],
+   "weight": 4
+  },
+  "risk": {
+   "dropped_tags": 0,
+   "phrase": "Why must a trader set a stop-loss before entering, and how to handle a position with no exit plan?",
+   "questions": [
+    "Why must a trader set a stop-loss before entering, and how to handle a position with no exit plan?",
+    "Is averaging up or doubling a position after a climactic move sound position-sizing?"
+   ],
+   "tags": [
+    "stop-loss",
+    "position-sizing",
+    "loss-cutting",
+    "capital-preservation",
+    "pyramiding"
+   ],
+   "weight": 5
+  },
+  "trader-psychology": {
+   "dropped_tags": 0,
+   "phrase": "How do hope and denial keep traders holding losing positions?",
+   "questions": [
+    "How do hope and denial keep traders holding losing positions?",
+    "How does FOMO after a big jump lead to buying the top?"
+   ],
+   "tags": [
+    "denial",
+    "fomo",
+    "discipline",
+    "greed"
+   ],
+   "weight": 4
+  },
+  "trend-framework": {
+   "dropped_tags": 0,
+   "phrase": "How does distribution appear after a long markup on high-volume news?",
+   "questions": [
+    "How does distribution appear after a long markup on high-volume news?"
+   ],
+   "tags": [
+    "distribution",
+    "markup"
+   ],
+   "weight": 2
+  }
+ },
+ "An Indian SME IPO was oversubscribed about 400 times after its price band was raised just before opening. It listed 90% higher and has hit the upper circuit for eight straight sessions while Telegram groups hype it. Pre-IPO investors are now selling through block deals, and three more SME issues open next week. My friends are piling in. How should I think about this?": {
+  "behavioral-bias": {
+   "dropped_tags": 0,
+   "phrase": "Why does IPO oversubscription create hype and overvaluation that later destroys wealth?",
+   "questions": [
+    "Why does IPO oversubscription create hype and overvaluation that later destroys wealth?",
+    "How do hype and tipsters exploit credulity in new issues?"
+   ],
+   "tags": [
+    "ipo",
+    "oversubscription",
+    "hype",
+    "credulity",
+    "overvaluation",
+    "tipsters"
+   ],
+   "weight": 4
+  },
+  "crowd-psychology": {
+   "dropped_tags": 0,
+   "phrase": "How do speculative manias spread through herd behavior and social proof among retail investors?",
+   "questions": [
+    "How do speculative manias spread through herd behavior and social proof among retail investors?",
+    "What signals mark euphoria near a bubble top when insiders are selling into public buying?"
+   ],
+   "tags": [
+    "mania",
+    "herd-behavior",
+    "social-proof",
+    "euphoria",
+    "insider-selling",
+    "bubble"
+   ],
+   "weight": 5
+  },
+  "india-context": {
+   "dropped_tags": 0,
+   "phrase": "What SEBI surveillance and investor-protection measures apply to primary market issues?",
+   "questions": [
+    "What SEBI surveillance and investor-protection measures apply to primary market issues?"
+   ],
+   "tags": [
+    "sebi",
+    "surveillance",
+    "primary-market",
+    "investor-protection"
+   ],
+   "weight": 2
+  },
+  "price-action": {
+   "dropped_tags": 0,
+   "phrase": "How do operators use pump-and-dump promotion and manipulation to distribute stock to the public?",
+   "questions": [
+    "How do operators use pump-and-dump promotion and manipulation to distribute stock to the public?",
+    "What happens when liquidity disappears in a cornered or illiquid stock?"
+   ],
+   "tags": [
+    "pump-and-dump",
+    "manipulation",
+    "promotion",
+    "liquidity",
+    "cornered-stock"
+   ],
+   "weight": 3
+  },
+  "risk": {
+   "dropped_tags": 0,
+   "phrase": "How should position sizing account for illiquidity and inability to exit?",
+   "questions": [
+    "How should position sizing account for illiquidity and inability to exit?"
+   ],
+   "tags": [
+    "illiquidity",
+    "position-sizing",
+    "red-flag",
+    "capital-preservation"
+   ],
+   "weight": 3
+  },
+  "trader-psychology": {
+   "dropped_tags": 0,
+   "phrase": "How should a trader resist FOMO and greed when friends are making easy money?",
+   "questions": [
+    "How should a trader resist FOMO and greed when friends are making easy money?"
+   ],
+   "tags": [
+    "fomo",
+    "greed",
+    "discipline",
+    "contrarian"
+   ],
+   "weight": 3
+  },
+  "trend-framework": {
+   "dropped_tags": 0,
+   "phrase": "How does distribution by insiders appear after a markup phase?",
+   "questions": [
+    "How does distribution by insiders appear after a markup phase?"
+   ],
+   "tags": [
+    "distribution",
+    "markup",
+    "pool-manipulation"
+   ],
+   "weight": 3
+  }
+ },
+ "An Indian midcap defence stock sat between ₹1,180 and ₹1,240 for almost four months on thin volume. On Tuesday it closed at ₹1,275 on about eight times its normal volume, with several large block deals reported. Now my WhatsApp groups are full of 'buy before it hits 1,600' tips, and retail futures open interest has jumped sharply. How should I read this?": {
+  "crowd-psychology": {
+   "dropped_tags": 0,
+   "phrase": "What does it signal when tips spread widely and retail crowds pile in after a move?",
+   "questions": [
+    "What does it signal when tips spread widely and retail crowds pile in after a move?"
+   ],
+   "tags": [
+    "tip",
+    "herd-behavior",
+    "retail-investor",
+    "social-proof",
+    "smart-money"
+   ],
+   "weight": 3
+  },
+  "news-reaction": {
+   "dropped_tags": 0,
+   "phrase": "Why are tip-driven price targets unreliable and how do promoters use them?",
+   "questions": [
+    "Why are tip-driven price targets unreliable and how do promoters use them?"
+   ],
+   "tags": [
+    "tips",
+    "promoter",
+    "tip-taking"
+   ],
+   "weight": 2
+  },
+  "price-action": {
+   "dropped_tags": 0,
+   "phrase": "How do you tell a genuine breakout from a false breakout after a long narrow-range consolidation?",
+   "questions": [
+    "How do you tell a genuine breakout from a false breakout after a long narrow-range consolidation?",
+    "What does a pullback to former resistance acting as support confirm after a breakout?"
+   ],
+   "tags": [
+    "breakout",
+    "false-breakout",
+    "narrow-range",
+    "confirmation",
+    "pullback",
+    "resistance"
+   ],
+   "weight": 5
+  },
+  "risk": {
+   "dropped_tags": 0,
+   "phrase": "Where to place a stop-loss and size a position when buying a breakout with leverage?",
+   "questions": [
+    "Where to place a stop-loss and size a position when buying a breakout with leverage?"
+   ],
+   "tags": [
+    "stop-loss",
+    "position-sizing",
+    "leverage",
+    "risk-management"
+   ],
+   "weight": 3
+  },
+  "trader-psychology": {
+   "dropped_tags": 0,
+   "phrase": "How should a trader resist FOMO and act on verification rather than tips?",
+   "questions": [
+    "How should a trader resist FOMO and act on verification rather than tips?"
+   ],
+   "tags": [
+    "fomo",
+    "verification",
+    "discipline",
+    "greed"
+   ],
+   "weight": 3
+  },
+  "trend-framework": {
+   "dropped_tags": 0,
+   "phrase": "How does Wyckoff accumulation in a sideways line formation lead into a markup phase?",
+   "questions": [
+    "How does Wyckoff accumulation in a sideways line formation lead into a markup phase?",
+    "How can distribution be disguised by publicity and tips after a breakout?"
+   ],
+   "tags": [
+    "accumulation",
+    "line-formation",
+    "markup",
+    "distribution",
+    "publicity"
+   ],
+   "weight": 4
+  },
+  "volume": {
+   "dropped_tags": 0,
+   "phrase": "What does a volume surge with large-block trades reveal about accumulation versus distribution?",
+   "questions": [
+    "What does a volume surge with large-block trades reveal about accumulation versus distribution?",
+    "How should low volume during a sideways range be interpreted before a breakout?"
+   ],
+   "tags": [
+    "volume",
+    "large-block",
+    "low-volume",
+    "absorption"
+   ],
+   "weight": 4
+  }
+ },
+ "An NSE-listed small-cap battery maker, founded by a respected IIT scientist, claimed a solid-state breakthrough. This week a short-seller report said his co-founder's lab test data was fabricated, and the stock fell 35%. Still, well-known investors who came in after a famous billionaire backed it aren't selling, and retail forums insist the scientist can't be wrong. How should I think about this?": {
+  "behavioral-bias": {
+   "dropped_tags": 0,
+   "phrase": "How does authority bias and the halo effect lead investors to dismiss fraud allegations against a respected founder?",
+   "questions": [
+    "How does authority bias and the halo effect lead investors to dismiss fraud allegations against a respected founder?",
+    "Why do investors hold through bad news due to confirmation-bias, cognitive-dissonance and belief-perseverance?"
+   ],
+   "tags": [
+    "authority-bias",
+    "halo-effect",
+    "confirmation-bias",
+    "cognitive-dissonance",
+    "belief-perseverance",
+    "credulity"
+   ],
+   "weight": 5
+  },
+  "crowd-psychology": {
+   "dropped_tags": 0,
+   "phrase": "How does guru worship and social proof from famous backers keep a crowd in denial after a collapse?",
+   "questions": [
+    "How does guru worship and social proof from famous backers keep a crowd in denial after a collapse?",
+    "What happens when a celebrated leader's reputation collapses and herd followers capitulate?"
+   ],
+   "tags": [
+    "guru-worship",
+    "social-proof",
+    "herd-behavior",
+    "reputation-collapse",
+    "capitulation",
+    "celebrity"
+   ],
+   "weight": 4
+  },
+  "india-context": {
+   "dropped_tags": 0,
+   "phrase": "What surveillance and investor protection does SEBI offer for small-cap stocks facing allegations?",
+   "questions": [
+    "What surveillance and investor protection does SEBI offer for small-cap stocks facing allegations?"
+   ],
+   "tags": [
+    "sebi",
+    "surveillance",
+    "investor-protection"
+   ],
+   "weight": 1
+  },
+  "news-reaction": {
+   "dropped_tags": 0,
+   "phrase": "How did markets historically react when fabricated evidence or fraud was exposed in a promoted stock?",
+   "questions": [
+    "How did markets historically react when fabricated evidence or fraud was exposed in a promoted stock?",
+    "How should a trader weigh unverified claims and short-seller allegations?"
+   ],
+   "tags": [
+    "fraud",
+    "fabricated-evidence",
+    "unverified-claims",
+    "deception",
+    "cover-up"
+   ],
+   "weight": 4
+  },
+  "price-action": {
+   "dropped_tags": 0,
+   "phrase": "Does a sharp breakdown followed by a dead-cat bounce signal further decline?",
+   "questions": [
+    "Does a sharp breakdown followed by a dead-cat bounce signal further decline?"
+   ],
+   "tags": [
+    "breakdown",
+    "dead-cat-bounce",
+    "liquidation"
+   ],
+   "weight": 2
+  },
+  "risk": {
+   "dropped_tags": 0,
+   "phrase": "How to cut losses and size positions when fraud red flags appear in a stock?",
+   "questions": [
+    "How to cut losses and size positions when fraud red flags appear in a stock?"
+   ],
+   "tags": [
+    "loss-cutting",
+    "red-flag",
+    "due-diligence",
+    "stop-loss",
+    "position-sizing"
+   ],
+   "weight": 3
+  },
+  "trader-psychology": {
+   "dropped_tags": 0,
+   "phrase": "How does denial and hope keep traders holding losing positions after bad news?",
+   "questions": [
+    "How does denial and hope keep traders holding losing positions after bad news?"
+   ],
+   "tags": [
+    "denial",
+    "hope",
+    "skepticism",
+    "verification"
+   ],
+   "weight": 3
+  }
+ },
+ "An unsigned post on X and Telegram claimed a big foreign fund is quietly building a stake in a small-cap Indian defence stock I already own. There's no filing and no name, but it has hit the upper circuit three days running. Every WhatsApp group and business channel is talking about it, and friends who never trade are now buying. How should I think about this?": {
+  "crowd-psychology": {
+   "dropped_tags": 0,
+   "phrase": "What does it signal when people who never trade start buying a stock on tips?",
+   "questions": [
+    "What does it signal when people who never trade start buying a stock on tips?",
+    "How does social contagion and herd behavior mark late-stage speculative mania?"
+   ],
+   "tags": [
+    "herd-behavior",
+    "mania",
+    "social-proof",
+    "contagion",
+    "tip",
+    "retail-investor"
+   ],
+   "weight": 5
+  },
+  "india-context": {
+   "dropped_tags": 0,
+   "phrase": "What SEBI surveillance and investor-protection measures apply to small-cap stocks with abnormal moves?",
+   "questions": [
+    "What SEBI surveillance and investor-protection measures apply to small-cap stocks with abnormal moves?"
+   ],
+   "tags": [
+    "sebi",
+    "surveillance",
+    "investor-protection",
+    "equities"
+   ],
+   "weight": 2
+  },
+  "news-reaction": {
+   "dropped_tags": 0,
+   "phrase": "How should a speculator treat unverified rumors and anonymous tips about insider buying?",
+   "questions": [
+    "How should a speculator treat unverified rumors and anonymous tips about insider buying?",
+    "How do promoters use rumor amplification and media hype to pump a stock?"
+   ],
+   "tags": [
+    "rumor",
+    "tips",
+    "unverified-claim",
+    "promoter",
+    "media-hype",
+    "insider-buying"
+   ],
+   "weight": 5
+  },
+  "price-action": {
+   "dropped_tags": 0,
+   "phrase": "How do pump-and-dump operators manipulate thin stocks before distributing to the public?",
+   "questions": [
+    "How do pump-and-dump operators manipulate thin stocks before distributing to the public?",
+    "What happens to liquidity when a stock is cornered or locked limit and sellers rush out?"
+   ],
+   "tags": [
+    "manipulation",
+    "pump-and-dump",
+    "promotion",
+    "liquidity",
+    "cornered-stock"
+   ],
+   "weight": 4
+  },
+  "risk": {
+   "dropped_tags": 0,
+   "phrase": "How should an existing holder take profits or trail a stop in an illiquid stock after a sharp run-up?",
+   "questions": [
+    "How should an existing holder take profits or trail a stop in an illiquid stock after a sharp run-up?"
+   ],
+   "tags": [
+    "profit-taking",
+    "trailing-stop",
+    "illiquidity",
+    "red-flag",
+    "due-diligence"
+   ],
+   "weight": 3
+  },
+  "trader-psychology": {
+   "dropped_tags": 0,
+   "phrase": "How do greed and FOMO keep a holder from selling into a frenzy?",
+   "questions": [
+    "How do greed and FOMO keep a holder from selling into a frenzy?"
+   ],
+   "tags": [
+    "greed",
+    "fomo",
+    "skepticism",
+    "verification"
+   ],
+   "weight": 3
+  },
+  "trend-framework": {
+   "dropped_tags": 0,
+   "phrase": "How does distribution to the public follow a publicity-driven markup?",
+   "questions": [
+    "How does distribution to the public follow a publicity-driven markup?"
+   ],
+   "tags": [
+    "distribution",
+    "markup",
+    "publicity",
+    "pool-manipulation"
+   ],
+   "weight": 3
+  }
+ },
+ "Bank Nifty fell 9% in three sessions after a large NBFC missed commercial paper payments. Overnight call rates spiked and some debt funds paused redemptions. Then RBI announced a special liquidity window, and bank stocks bounced 3% in a day. I've been buying a PSU bank in small lots on every 2% drop and plan to finish my position if it falls further. How should I think about this?": {
+  "behavioral-bias": {
+   "dropped_tags": 0,
+   "phrase": "How do anchoring and sunk-cost thinking lead traders to keep adding to losing positions?",
+   "questions": [
+    "How do anchoring and sunk-cost thinking lead traders to keep adding to losing positions?"
+   ],
+   "tags": [
+    "anchoring",
+    "sunk-cost",
+    "escalation",
+    "loss-chasing"
+   ],
+   "weight": 2
+  },
+  "crowd-psychology": {
+   "dropped_tags": 0,
+   "phrase": "How does panic and contagion spread in a financial crisis, and when is capitulation complete?",
+   "questions": [
+    "How does panic and contagion spread in a financial crisis, and when is capitulation complete?",
+    "Why do relief rallies after authority intervention often fail?"
+   ],
+   "tags": [
+    "contagion",
+    "panic",
+    "capitulation",
+    "authority-intervention",
+    "bull-trap"
+   ],
+   "weight": 3
+  },
+  "macro-intermarket": {
+   "dropped_tags": 0,
+   "phrase": "How do liquidity crises and credit contraction spread through the banking system, and does central bank intervention end them?",
+   "questions": [
+    "How do liquidity crises and credit contraction spread through the banking system, and does central bank intervention end them?",
+    "What happens to markets after a bank run or money market freeze is met with intervention?"
+   ],
+   "tags": [
+    "liquidity-crisis",
+    "credit-contraction",
+    "intervention",
+    "bank-run",
+    "money-market"
+   ],
+   "weight": 4
+  },
+  "price-action": {
+   "dropped_tags": 0,
+   "phrase": "How to distinguish a dead-cat bounce from a true reversal after a crash?",
+   "questions": [
+    "How to distinguish a dead-cat bounce from a true reversal after a crash?",
+    "What confirmation should a trader wait for before buying after a sharp decline?"
+   ],
+   "tags": [
+    "dead-cat-bounce",
+    "reversal",
+    "confirmation",
+    "short-covering"
+   ],
+   "weight": 3
+  },
+  "risk": {
+   "dropped_tags": 0,
+   "phrase": "Is averaging down into a falling market a sound way to build a position, or does it break position-sizing discipline?",
+   "questions": [
+    "Is averaging down into a falling market a sound way to build a position, or does it break position-sizing discipline?",
+    "How should stop-loss and capital-preservation rules apply when scaling in during a crisis?"
+   ],
+   "tags": [
+    "averaging-down",
+    "scaling-in",
+    "position-sizing",
+    "stop-loss",
+    "capital-preservation",
+    "systemic-risk"
+   ],
+   "weight": 5
+  },
+  "trend-framework": {
+   "dropped_tags": 0,
+   "phrase": "Is a sharp rally after a panic a secondary reaction within a primary downtrend per Dow theory?",
+   "questions": [
+    "Is a sharp rally after a panic a secondary reaction within a primary downtrend per Dow theory?"
+   ],
+   "tags": [
+    "secondary-trend",
+    "primary-trend",
+    "dow-theory"
+   ],
+   "weight": 2
+  }
+ },
+ "Bank Nifty topped in August and hasn't recovered, but Nifty pushed back to its September high twice this quarter and stalled both times. Two heavyweights keep getting bid up while most midcaps are falling on heavy turnover. I'm still fully long and keep telling myself the third try will break out. How should I read this?": {
+  "behavioral-bias": {
+   "dropped_tags": 0,
+   "phrase": "How does confirmation bias make traders expect the next attempt will succeed?",
+   "questions": [
+    "How does confirmation bias make traders expect the next attempt will succeed?"
+   ],
+   "tags": [
+    "confirmation-bias",
+    "wishful-thinking",
+    "gamblers-fallacy"
+   ],
+   "weight": 2
+  },
+  "chart-pattern": {
+   "dropped_tags": 0,
+   "phrase": "How do double tops and repeated failures at a prior high signal a reversal?",
+   "questions": [
+    "How do double tops and repeated failures at a prior high signal a reversal?"
+   ],
+   "tags": [
+    "double-top",
+    "top",
+    "reversal-trade"
+   ],
+   "weight": 4
+  },
+  "indicator": {
+   "dropped_tags": 0,
+   "phrase": "What does narrow market breadth with a few leaders rising mean for a top?",
+   "questions": [
+    "What does narrow market breadth with a few leaders rising mean for a top?"
+   ],
+   "tags": [
+    "market-breadth",
+    "divergence"
+   ],
+   "weight": 3
+  },
+  "price-action": {
+   "dropped_tags": 0,
+   "phrase": "How should a trader read stalling at resistance and repeated failed breakouts?",
+   "questions": [
+    "How should a trader read stalling at resistance and repeated failed breakouts?"
+   ],
+   "tags": [
+    "stalling",
+    "resistance",
+    "false-breakout",
+    "leaders"
+   ],
+   "weight": 3
+  },
+  "risk": {
+   "dropped_tags": 0,
+   "phrase": "How should position size and stop-losses be adjusted when the market shows topping signs?",
+   "questions": [
+    "How should position size and stop-losses be adjusted when the market shows topping signs?"
+   ],
+   "tags": [
+    "stop-loss",
+    "position-sizing",
+    "capital-preservation",
+    "profit-protection"
+   ],
+   "weight": 4
+  },
+  "trader-psychology": {
+   "dropped_tags": 0,
+   "phrase": "How does hope and denial keep a trader fully long against the evidence?",
+   "questions": [
+    "How does hope and denial keep a trader fully long against the evidence?"
+   ],
+   "tags": [
+    "denial",
+    "stubbornness",
+    "pride-of-opinion"
+   ],
+   "weight": 4
+  },
+  "trend-framework": {
+   "dropped_tags": 0,
+   "phrase": "How does Dow theory treat non-confirmation when one average fails to confirm the other's high?",
+   "questions": [
+    "How does Dow theory treat non-confirmation when one average fails to confirm the other's high?",
+    "What signs of distribution appear when the market rallies to a prior top and fails?"
+   ],
+   "tags": [
+    "dow-theory",
+    "distribution",
+    "trend-confirmation",
+    "rail-average"
+   ],
+   "weight": 5
+  },
+  "volume": {
+   "dropped_tags": 0,
+   "phrase": "What does heavy volume on declining stocks reveal about distribution?",
+   "questions": [
+    "What does heavy volume on declining stocks reveal about distribution?"
+   ],
+   "tags": [
+    "volume",
+    "absorption"
+   ],
+   "weight": 3
+  }
+ },
+ "Every brokerage strategist has a different Nifty target for 2027, and the economists polled are split almost evenly on whether the RBI cuts in February. I'm holding HDFC Bank, down 6% since I bought, and keep waiting for the experts to agree before adding or exiting. Last week's credit growth and deposit numbers looked decent, though. How should I think about this?": {
+  "behavioral-bias": {
+   "dropped_tags": 0,
+   "phrase": "Why does relying on expert forecasts and authority lead traders astray?",
+   "questions": [
+    "Why does relying on expert forecasts and authority lead traders astray?",
+    "How does anchoring to purchase price and loss aversion cause holding losers?",
+    "What is the disposition effect and status-quo bias in sitting on a losing position?"
+   ],
+   "tags": [
+    "authority-bias",
+    "forecasting",
+    "anchoring",
+    "loss-aversion",
+    "status-quo-bias",
+    "disposition-effect"
+   ],
+   "weight": 5
+  },
+  "crowd-psychology": {
+   "dropped_tags": 0,
+   "phrase": "What happens when experts and consensus disagree, and why is consensus unreliable?",
+   "questions": [
+    "What happens when experts and consensus disagree, and why is consensus unreliable?"
+   ],
+   "tags": [
+    "consensus",
+    "groupthink",
+    "authority"
+   ],
+   "weight": 2
+  },
+  "macro-intermarket": {
+   "dropped_tags": 0,
+   "phrase": "How do interest rate changes and credit conditions affect bank stocks?",
+   "questions": [
+    "How do interest rate changes and credit conditions affect bank stocks?"
+   ],
+   "tags": [
+    "interest-rate",
+    "macro",
+    "credit-contraction"
+   ],
+   "weight": 2
+  },
+  "news-reaction": {
+   "dropped_tags": 0,
+   "phrase": "How does the market discount fundamental data like earnings before it is published?",
+   "questions": [
+    "How does the market discount fundamental data like earnings before it is published?"
+   ],
+   "tags": [
+    "fundamental-analysis",
+    "news-reaction",
+    "earnings"
+   ],
+   "weight": 2
+  },
+  "risk": {
+   "dropped_tags": 0,
+   "phrase": "When should a trader cut a loss versus average down on a declining stock?",
+   "questions": [
+    "When should a trader cut a loss versus average down on a declining stock?",
+    "How to set a stop-loss and position size before adding to a position?"
+   ],
+   "tags": [
+    "averaging-down",
+    "loss-cutting",
+    "stop-loss",
+    "position-sizing"
+   ],
+   "weight": 3
+  },
+  "trader-psychology": {
+   "dropped_tags": 0,
+   "phrase": "How does waiting for certainty cause paralysis and hesitation in trading decisions?",
+   "questions": [
+    "How does waiting for certainty cause paralysis and hesitation in trading decisions?",
+    "Why should a trader rely on independent thinking rather than the opinions of others?"
+   ],
+   "tags": [
+    "paralysis",
+    "hesitation",
+    "independent-thinking",
+    "uncertainty",
+    "self-reliance"
+   ],
+   "weight": 4
+  }
+ },
+ "For a year everyone I know called every Indian smallcap dip a gift. Once colleagues and relatives started getting margin calls, the mood flipped within weeks: now it's \"smallcaps are a scam\" and SIPs are being stopped. Yet the index has bounced 9% in two weeks while downgrade headlines keep coming. I made a lot in 2023, dropped my stop-losses, and gave most of it back. How should I think about this?": {
+  "behavioral-bias": {
+   "dropped_tags": 0,
+   "phrase": "How do recency bias and overconfidence make investors extrapolate the latest trend?",
+   "questions": [
+    "How do recency bias and overconfidence make investors extrapolate the latest trend?"
+   ],
+   "tags": [
+    "recency-bias",
+    "overconfidence",
+    "extrapolation",
+    "loss-aversion"
+   ],
+   "weight": 3
+  },
+  "crowd-psychology": {
+   "dropped_tags": 0,
+   "phrase": "How does crowd sentiment flip from euphoria to panic after forced selling and margin calls?",
+   "questions": [
+    "How does crowd sentiment flip from euphoria to panic after forced selling and margin calls?",
+    "Does capitulation and extreme pessimism among retail investors mark bottoms?"
+   ],
+   "tags": [
+    "capitulation",
+    "sentiment-reversal",
+    "euphoria",
+    "forced-selling",
+    "retail-investor",
+    "extreme-sentiment"
+   ],
+   "weight": 5
+  },
+  "news-reaction": {
+   "dropped_tags": 0,
+   "phrase": "How does the market discount bearish news before it is published?",
+   "questions": [
+    "How does the market discount bearish news before it is published?"
+   ],
+   "tags": [
+    "bearish-news",
+    "news-reaction",
+    "news"
+   ],
+   "weight": 2
+  },
+  "price-action": {
+   "dropped_tags": 0,
+   "phrase": "How to tell a dead-cat bounce from a genuine reversal after a crash?",
+   "questions": [
+    "How to tell a dead-cat bounce from a genuine reversal after a crash?",
+    "Why do prices rally despite bearish news?"
+   ],
+   "tags": [
+    "dead-cat-bounce",
+    "reversal",
+    "short-covering",
+    "confirmation"
+   ],
+   "weight": 3
+  },
+  "risk": {
+   "dropped_tags": 0,
+   "phrase": "Why are stop-losses essential to protect profits and capital preservation?",
+   "questions": [
+    "Why are stop-losses essential to protect profits and capital preservation?",
+    "How does leverage and margin lead to forced liquidation?"
+   ],
+   "tags": [
+    "stop-loss",
+    "capital-preservation",
+    "leverage",
+    "forced-liquidation",
+    "profit-protection"
+   ],
+   "weight": 4
+  },
+  "trader-psychology": {
+   "dropped_tags": 0,
+   "phrase": "Why do traders abandon discipline after a winning year and give back profits?",
+   "questions": [
+    "Why do traders abandon discipline after a winning year and give back profits?",
+    "How does complacency and greed after success lead to ruin?"
+   ],
+   "tags": [
+    "discipline",
+    "complacency",
+    "greed",
+    "hubris",
+    "paper-profits"
+   ],
+   "weight": 4
+  },
+  "trend-framework": {
+   "dropped_tags": 0,
+   "phrase": "Is a sharp rally in a downtrend a secondary reaction or a primary trend change per Dow theory?",
+   "questions": [
+    "Is a sharp rally in a downtrend a secondary reaction or a primary trend change per Dow theory?"
+   ],
+   "tags": [
+    "secondary-trend",
+    "primary-trend",
+    "trend-reversal",
+    "discounting"
+   ],
+   "weight": 2
+  }
+ },
+ "For months a Telegram advisory group ran clients' trading accounts and promised 5% a month, mostly by buying one SME stock that never fell below ₹180. Complaints kept piling up on social media until SEBI issued an interim order and police arrested the promoter and the advisor. The stock has now hit its lower circuit six days in a row and sits at ₹110. I still hold some. How should I think about this?": {
+  "behavioral-bias": {
+   "dropped_tags": 0,
+   "phrase": "Why do investors keep holding a losing position because of sunk cost and anchoring to an old price?",
+   "questions": [
+    "Why do investors keep holding a losing position because of sunk cost and anchoring to an old price?",
+    "How does credulity toward guaranteed returns lead to wealth destruction?"
+   ],
+   "tags": [
+    "sunk-cost",
+    "anchoring",
+    "loss-aversion",
+    "credulity",
+    "disposition-effect"
+   ],
+   "weight": 4
+  },
+  "india-context": {
+   "dropped_tags": 0,
+   "phrase": "What investor protection and grievance options exist under SEBI regulation and surveillance?",
+   "questions": [
+    "What investor protection and grievance options exist under SEBI regulation and surveillance?"
+   ],
+   "tags": [
+    "sebi",
+    "investor-protection",
+    "grievance",
+    "surveillance",
+    "regulatory"
+   ],
+   "weight": 3
+  },
+  "news-reaction": {
+   "dropped_tags": 0,
+   "phrase": "How do markets react when fraud by a promoter is exposed and enforcement follows?",
+   "questions": [
+    "How do markets react when fraud by a promoter is exposed and enforcement follows?",
+    "What are the warning signs of tip-driven promoter schemes promising fixed returns?"
+   ],
+   "tags": [
+    "fraud",
+    "promoter",
+    "tips",
+    "exit-scam",
+    "cover-up"
+   ],
+   "weight": 4
+  },
+  "price-action": {
+   "dropped_tags": 0,
+   "phrase": "How does a manipulated stock behave once the pool or operator supporting a peg price withdraws?",
+   "questions": [
+    "How does a manipulated stock behave once the pool or operator supporting a peg price withdraws?",
+    "What happens to liquidity when a pump-and-dump collapses and there are no buyers?"
+   ],
+   "tags": [
+    "manipulation",
+    "pump-and-dump",
+    "peg-price",
+    "liquidity",
+    "pool"
+   ],
+   "weight": 5
+  },
+  "risk": {
+   "dropped_tags": 0,
+   "phrase": "How should a trader cut losses in an illiquid stock where exit may be impossible?",
+   "questions": [
+    "How should a trader cut losses in an illiquid stock where exit may be impossible?",
+    "What are the red flags of a ponzi scheme and the dangers of discretionary accounts run by others?"
+   ],
+   "tags": [
+    "loss-cutting",
+    "illiquidity",
+    "ponzi-scheme",
+    "red-flag",
+    "discretionary-account",
+    "concentration-risk"
+   ],
+   "weight": 4
+  },
+  "trader-psychology": {
+   "dropped_tags": 0,
+   "phrase": "How does denial and hope keep traders in collapsing positions?",
+   "questions": [
+    "How does denial and hope keep traders in collapsing positions?"
+   ],
+   "tags": [
+    "denial",
+    "hope",
+    "loss-acceptance",
+    "regret"
+   ],
+   "weight": 3
+  }
+ },
+ "I finished a six-month technical analysis certification and have been buying every 2% dip in Bank Nifty, like the course taught. Last week, after a months-long rally, the index swung about 1,400 points in a single session. The course forum is still full of people saying to buy the dip, and I've added three times. I'm now down 18%. How should I think about this?": {
+  "behavioral-bias": {
+   "dropped_tags": 0,
+   "phrase": "How do escalation of commitment and sunk cost make traders keep adding to losers?",
+   "questions": [
+    "How do escalation of commitment and sunk cost make traders keep adding to losers?",
+    "How does confirmation bias from a trusted authority or course keep traders from seeing evidence against them?"
+   ],
+   "tags": [
+    "escalation",
+    "sunk-cost",
+    "confirmation-bias",
+    "authority-bias",
+    "loss-chasing",
+    "overconfidence"
+   ],
+   "weight": 4
+  },
+  "crowd-psychology": {
+   "dropped_tags": 0,
+   "phrase": "How does herd behavior and groupthink in a group of traders keep a buy-the-dip story alive after a trend has turned?",
+   "questions": [
+    "How does herd behavior and groupthink in a group of traders keep a buy-the-dip story alive after a trend has turned?"
+   ],
+   "tags": [
+    "herd-behavior",
+    "groupthink",
+    "social-proof",
+    "sentiment-shift"
+   ],
+   "weight": 3
+  },
+  "india-context": {
+   "dropped_tags": 0,
+   "phrase": "How volatile is Bank Nifty compared with the broader index?",
+   "questions": [
+    "How volatile is Bank Nifty compared with the broader index?"
+   ],
+   "tags": [
+    "bank-nifty",
+    "bearish"
+   ],
+   "weight": 1
+  },
+  "price-action": {
+   "dropped_tags": 0,
+   "phrase": "What does a wide-range reversal session after a long advance signal about exhaustion?",
+   "questions": [
+    "What does a wide-range reversal session after a long advance signal about exhaustion?"
+   ],
+   "tags": [
+    "reversal",
+    "exhaustion",
+    "pullback",
+    "dead-cat-bounce"
+   ],
+   "weight": 2
+  },
+  "risk": {
+   "dropped_tags": 0,
+   "phrase": "Why does averaging down into a losing position lead to ruin, and how should position sizing limit it?",
+   "questions": [
+    "Why does averaging down into a losing position lead to ruin, and how should position sizing limit it?",
+    "When should a stop-loss cut a loss instead of adding to the position?"
+   ],
+   "tags": [
+    "averaging-down",
+    "stop-loss",
+    "position-sizing",
+    "ruin",
+    "loss-cutting",
+    "drawdown"
+   ],
+   "weight": 5
+  },
+  "trader-psychology": {
+   "dropped_tags": 0,
+   "phrase": "How do denial and stubbornness keep traders holding losers, and what discipline breaks the pattern?",
+   "questions": [
+    "How do denial and stubbornness keep traders holding losers, and what discipline breaks the pattern?"
+   ],
+   "tags": [
+    "denial",
+    "discipline",
+    "doubling-down",
+    "stubbornness"
+   ],
+   "weight": 3
+  },
+  "trend-framework": {
+   "dropped_tags": 0,
+   "phrase": "How can you tell a secondary reaction from the start of a primary-trend reversal after a long rally?",
+   "questions": [
+    "How can you tell a secondary reaction from the start of a primary-trend reversal after a long rally?",
+    "What does distribution look like at the end of an extended markup?"
+   ],
+   "tags": [
+    "secondary-trend",
+    "primary-trend",
+    "distribution",
+    "trend-reversal"
+   ],
+   "weight": 3
+  }
+ },
+ "I held an Indian mid-cap EV parts maker from ₹900. It slid for months while promoters quietly cut their stake, and I took the CEO's vague 'temporary headwinds' remark as bullish. Once the company's buyback finished, the stock fell through the ₹620 buyback price with no bids. Yesterday it announced losing its biggest customer, and I dumped everything in a panic. How should I think about this?": {
+  "behavioral-bias": {
+   "dropped_tags": 0,
+   "phrase": "How does confirmation bias lead investors to read vague management statements as bullish?",
+   "questions": [
+    "How does confirmation bias lead investors to read vague management statements as bullish?",
+    "Why do holders escalate commitment and anchor to a purchase price as losses grow (sunk cost, loss aversion)?"
+   ],
+   "tags": [
+    "confirmation-bias",
+    "anchoring",
+    "sunk-cost",
+    "loss-aversion",
+    "escalation",
+    "motivated-reasoning"
+   ],
+   "weight": 5
+  },
+  "crowd-psychology": {
+   "dropped_tags": 0,
+   "phrase": "What does insider selling by promoters signal about distribution before a decline?",
+   "questions": [
+    "What does insider selling by promoters signal about distribution before a decline?",
+    "How does capitulation panic mark the end of a decline?"
+   ],
+   "tags": [
+    "insider-selling",
+    "capitulation",
+    "panic",
+    "smart-money"
+   ],
+   "weight": 3
+  },
+  "news-reaction": {
+   "dropped_tags": 0,
+   "phrase": "How do markets discount bad news before it is disclosed by insiders?",
+   "questions": [
+    "How do markets discount bad news before it is disclosed by insiders?"
+   ],
+   "tags": [
+    "disclosure",
+    "insider",
+    "bearish-news",
+    "catalyst"
+   ],
+   "weight": 2
+  },
+  "price-action": {
+   "dropped_tags": 0,
+   "phrase": "What happens when price breaks down through a support level with no bids?",
+   "questions": [
+    "What happens when price breaks down through a support level with no bids?"
+   ],
+   "tags": [
+    "breakdown",
+    "support",
+    "liquidity",
+    "weakness"
+   ],
+   "weight": 3
+  },
+  "risk": {
+   "dropped_tags": 0,
+   "phrase": "Why should stop-loss and loss-cutting rules be set before a position goes deeply against you?",
+   "questions": [
+    "Why should stop-loss and loss-cutting rules be set before a position goes deeply against you?"
+   ],
+   "tags": [
+    "stop-loss",
+    "loss-cutting",
+    "capital-preservation",
+    "red-flag"
+   ],
+   "weight": 4
+  },
+  "trader-psychology": {
+   "dropped_tags": 0,
+   "phrase": "Why does denial and hope keep a trader holding a losing position until panic selling?",
+   "questions": [
+    "Why does denial and hope keep a trader holding a losing position until panic selling?",
+    "How should a trader do failure analysis after a loss instead of acting on emotion?"
+   ],
+   "tags": [
+    "denial",
+    "failure-analysis",
+    "position-holding",
+    "loss-acceptance",
+    "discipline"
+   ],
+   "weight": 4
+  },
+  "trend-framework": {
+   "dropped_tags": 0,
+   "phrase": "How does distribution by insiders precede a markdown phase?",
+   "questions": [
+    "How does distribution by insiders precede a markdown phase?"
+   ],
+   "tags": [
+    "distribution",
+    "markdown",
+    "primary-trend"
+   ],
+   "weight": 3
+  }
+ },
+ "I hold an Indian SME-listed infra stock that paid a fat special dividend last year. Since then, management keeps hinting at a huge new venture it won't describe, \"details next quarter\", and has twice postponed the independent audit SEBI ordered. Meanwhile retail buyers keep piling in on Telegram tips. I've already been paid once and I'm tempted to stay for the next payout. How should I think about this?": {
+  "behavioral-bias": {
+   "dropped_tags": 0,
+   "phrase": "How does a past payout create anchoring and credulity toward management's promises?",
+   "questions": [
+    "How does a past payout create anchoring and credulity toward management's promises?",
+    "Why do investors ignore warnings because of confirmation bias and wishful thinking?"
+   ],
+   "tags": [
+    "anchoring",
+    "credulity",
+    "confirmation-bias",
+    "warning-ignored",
+    "wishful-thinking",
+    "unverified-claims"
+   ],
+   "weight": 4
+  },
+  "crowd-psychology": {
+   "dropped_tags": 0,
+   "phrase": "How do retail tip-driven herds behave before a collapse in a manipulated stock?",
+   "questions": [
+    "How do retail tip-driven herds behave before a collapse in a manipulated stock?"
+   ],
+   "tags": [
+    "herd-behavior",
+    "tip",
+    "retail-investor",
+    "sucker-psychology",
+    "insider-selling"
+   ],
+   "weight": 3
+  },
+  "india-context": {
+   "dropped_tags": 0,
+   "phrase": "What investor-protection and SEBI surveillance mechanisms apply to listed companies?",
+   "questions": [
+    "What investor-protection and SEBI surveillance mechanisms apply to listed companies?"
+   ],
+   "tags": [
+    "sebi",
+    "surveillance",
+    "investor-protection",
+    "regulatory"
+   ],
+   "weight": 2
+  },
+  "news-reaction": {
+   "dropped_tags": 0,
+   "phrase": "What are the red flags of promoter fraud such as vague announcements and delayed disclosure?",
+   "questions": [
+    "What are the red flags of promoter fraud such as vague announcements and delayed disclosure?",
+    "How do tips and rumors get used to pump stocks before an exit-scam?"
+   ],
+   "tags": [
+    "fraud",
+    "promoter",
+    "disclosure",
+    "tips",
+    "exit-scam",
+    "cover-up"
+   ],
+   "weight": 5
+  },
+  "price-action": {
+   "dropped_tags": 0,
+   "phrase": "How do pump-and-dump operations use promotion and distribution to retail?",
+   "questions": [
+    "How do pump-and-dump operations use promotion and distribution to retail?"
+   ],
+   "tags": [
+    "pump-and-dump",
+    "manipulation",
+    "promotion"
+   ],
+   "weight": 2
+  },
+  "risk": {
+   "dropped_tags": 0,
+   "phrase": "What red flags and due diligence should prompt exiting a position, and how to handle illiquidity risk?",
+   "questions": [
+    "What red flags and due diligence should prompt exiting a position, and how to handle illiquidity risk?"
+   ],
+   "tags": [
+    "red-flag",
+    "due-diligence",
+    "illiquidity",
+    "ponzi-scheme",
+    "capital-preservation"
+   ],
+   "weight": 4
+  }
+ },
+ "I hold an Indian mid-cap infrastructure stock that slid 45% over three months after fraud allegations, while forums called the founder a crook. Yesterday it jumped 19% on record volume after a vague company clarification, and the same forums now praise him as a visionary. I'm close to breakeven and hoping it gets back to its old high. How should I think about this?": {
+  "behavioral-bias": {
+   "dropped_tags": 0,
+   "phrase": "Why do investors anchor to the old high and wish to get back to breakeven?",
+   "questions": [
+    "Why do investors anchor to the old high and wish to get back to breakeven?",
+    "How does the disposition effect and loss aversion distort holding decisions near breakeven?"
+   ],
+   "tags": [
+    "anchoring",
+    "disposition-effect",
+    "loss-aversion",
+    "wishful-thinking",
+    "hero-worship"
+   ],
+   "weight": 5
+  },
+  "crowd-psychology": {
+   "dropped_tags": 0,
+   "phrase": "How does crowd sentiment flip from scapegoating a leader to hero-worship after a rally?",
+   "questions": [
+    "How does crowd sentiment flip from scapegoating a leader to hero-worship after a rally?",
+    "What does a sentiment reversal after panic and capitulation signal about a bull-trap?"
+   ],
+   "tags": [
+    "sentiment-reversal",
+    "scapegoating",
+    "bull-trap",
+    "herd-behavior",
+    "capitulation"
+   ],
+   "weight": 5
+  },
+  "news-reaction": {
+   "dropped_tags": 0,
+   "phrase": "How should a vague company clarification after fraud allegations be judged?",
+   "questions": [
+    "How should a vague company clarification after fraud allegations be judged?",
+    "How do markets react to fraud news and later denials or cover-ups?"
+   ],
+   "tags": [
+    "fraud",
+    "disclosure",
+    "cover-up",
+    "vague-forecast",
+    "promoter"
+   ],
+   "weight": 4
+  },
+  "price-action": {
+   "dropped_tags": 0,
+   "phrase": "Is a sharp rally after a steep decline a dead-cat bounce or short-covering?",
+   "questions": [
+    "Is a sharp rally after a steep decline a dead-cat bounce or short-covering?"
+   ],
+   "tags": [
+    "dead-cat-bounce",
+    "short-covering",
+    "reversal",
+    "resistance"
+   ],
+   "weight": 3
+  },
+  "risk": {
+   "dropped_tags": 0,
+   "phrase": "How to manage an exit or stop-loss when a recovered stock carries governance red flags?",
+   "questions": [
+    "How to manage an exit or stop-loss when a recovered stock carries governance red flags?"
+   ],
+   "tags": [
+    "stop-loss",
+    "red-flag",
+    "governance",
+    "capital-preservation"
+   ],
+   "weight": 3
+  },
+  "trader-psychology": {
+   "dropped_tags": 0,
+   "phrase": "How does hope and denial keep traders holding losing positions?",
+   "questions": [
+    "How does hope and denial keep traders holding losing positions?"
+   ],
+   "tags": [
+    "denial",
+    "discipline",
+    "regret"
+   ],
+   "weight": 2
+  },
+  "volume": {
+   "dropped_tags": 0,
+   "phrase": "What does a record-volume surge after a long decline reveal about distribution or short-covering?",
+   "questions": [
+    "What does a record-volume surge after a long decline reveal about distribution or short-covering?"
+   ],
+   "tags": [
+    "volume",
+    "absorption",
+    "large-block"
+   ],
+   "weight": 3
+  }
+ },
+ "I need ₹12 lakh by March for my daughter's college fees and don't want to touch my F&O margin, so I plan to earn it trading bank stocks. Problem: HDFC Bank has drifted lower for weeks with only feeble bounces, and now ICICI and Axis are printing heavy block sales near their lows. Friends say it's a great dip to buy. How should I think about this?": {
+  "behavioral-bias": {
+   "dropped_tags": 0,
+   "phrase": "How do anchoring to prior prices and bargain-hunting mislead buyers of falling stocks?",
+   "questions": [
+    "How do anchoring to prior prices and bargain-hunting mislead buyers of falling stocks?"
+   ],
+   "tags": [
+    "anchoring",
+    "bargain-hunting",
+    "wishful-thinking"
+   ],
+   "weight": 2
+  },
+  "crowd-psychology": {
+   "dropped_tags": 0,
+   "phrase": "Why is herd advice to buy the dip unreliable before capitulation?",
+   "questions": [
+    "Why is herd advice to buy the dip unreliable before capitulation?"
+   ],
+   "tags": [
+    "herd-behavior",
+    "capitulation",
+    "tip",
+    "social-proof"
+   ],
+   "weight": 2
+  },
+  "india-context": {
+   "dropped_tags": 0,
+   "phrase": "How do bank-nifty heavyweights behave in bearish phases?",
+   "questions": [
+    "How do bank-nifty heavyweights behave in bearish phases?"
+   ],
+   "tags": [
+    "bank-nifty",
+    "bearish"
+   ],
+   "weight": 1
+  },
+  "price-action": {
+   "dropped_tags": 0,
+   "phrase": "What do feeble bounces and fading momentum say about the line of least resistance?",
+   "questions": [
+    "What do feeble bounces and fading momentum say about the line of least resistance?",
+    "How to tell a dead-cat-bounce from a genuine reversal?"
+   ],
+   "tags": [
+    "line-of-least-resistance",
+    "fading-momentum",
+    "dead-cat-bounce",
+    "weakness",
+    "leaders"
+   ],
+   "weight": 3
+  },
+  "risk": {
+   "dropped_tags": 0,
+   "phrase": "How should position sizing and capital preservation change when a trader needs a fixed sum by a deadline?",
+   "questions": [
+    "How should position sizing and capital preservation change when a trader needs a fixed sum by a deadline?",
+    "Why is averaging down into a declining stock a path to ruin?",
+    "How should stop-loss and risk-management rules apply to dip buying?"
+   ],
+   "tags": [
+    "risk-management",
+    "position-sizing",
+    "capital-preservation",
+    "averaging-down",
+    "ruin",
+    "stop-loss"
+   ],
+   "weight": 5
+  },
+  "trader-psychology": {
+   "dropped_tags": 0,
+   "phrase": "How does desperation or needing money from the market distort trading decisions?",
+   "questions": [
+    "How does desperation or needing money from the market distort trading decisions?",
+    "Why do tips from friends and fomo lead traders to buy weakness?"
+   ],
+   "tags": [
+    "desperation",
+    "greed",
+    "fomo",
+    "discipline",
+    "patience"
+   ],
+   "weight": 4
+  },
+  "trend-framework": {
+   "dropped_tags": 0,
+   "phrase": "How to recognize distribution and markdown phases in a downtrend with weak rallies?",
+   "questions": [
+    "How to recognize distribution and markdown phases in a downtrend with weak rallies?",
+    "Should one buy secondary reactions within a primary downtrend?"
+   ],
+   "tags": [
+    "distribution",
+    "markdown",
+    "downtrend",
+    "secondary-trend",
+    "primary-trend"
+   ],
+   "weight": 3
+  },
+  "volume": {
+   "dropped_tags": 0,
+   "phrase": "What do heavy large-block sales near lows reveal about distribution versus absorption?",
+   "questions": [
+    "What do heavy large-block sales near lows reveal about distribution versus absorption?"
+   ],
+   "tags": [
+    "large-block",
+    "volume",
+    "absorption"
+   ],
+   "weight": 4
+  }
+ },
+ "I scalp Bank Nifty weekly options, about 15-20 trades a day. My trading screen says I'm roughly flat for the month, but my broker ledger shows me down ₹38,000. On expiry days my fills often come a few ticks worse than the price I clicked, and when a position goes against me I usually sit with it, waiting for it to come back. How should I think about this?": {
+  "behavioral-bias": {
+   "dropped_tags": 0,
+   "phrase": "How does loss aversion and the disposition effect lead traders to sit with losers?",
+   "questions": [
+    "How does loss aversion and the disposition effect lead traders to sit with losers?",
+    "How does self-deception about one's results hide true trading losses?"
+   ],
+   "tags": [
+    "loss-aversion",
+    "disposition-effect",
+    "self-deception",
+    "sunk-cost"
+   ],
+   "weight": 4
+  },
+  "india-context": {
+   "dropped_tags": 0,
+   "phrase": "What do contract notes reveal about charges on Bank Nifty F&O expiry trades?",
+   "questions": [
+    "What do contract notes reveal about charges on Bank Nifty F&O expiry trades?"
+   ],
+   "tags": [
+    "bank-nifty",
+    "contract-note",
+    "expiry"
+   ],
+   "weight": 2
+  },
+  "options": {
+   "dropped_tags": 0,
+   "phrase": "How do commissions and premium decay affect breakeven for short-term option buyers near expiry?",
+   "questions": [
+    "How do commissions and premium decay affect breakeven for short-term option buyers near expiry?"
+   ],
+   "tags": [
+    "commissions",
+    "breakeven",
+    "expiry-day",
+    "premium"
+   ],
+   "weight": 3
+  },
+  "risk": {
+   "dropped_tags": 0,
+   "phrase": "How do commissions, slippage and execution costs erode the edge of a scalper who trades frequently?",
+   "questions": [
+    "How do commissions, slippage and execution costs erode the edge of a scalper who trades frequently?",
+    "Why must losses be cut quickly with a stop-loss rather than held hoping for recovery?"
+   ],
+   "tags": [
+    "scalping",
+    "slippage",
+    "commission",
+    "execution-cost",
+    "stop-loss",
+    "loss-cutting"
+   ],
+   "weight": 5
+  },
+  "trader-psychology": {
+   "dropped_tags": 0,
+   "phrase": "How does overtrading and churning damage a trader's account?",
+   "questions": [
+    "How does overtrading and churning damage a trader's account?",
+    "Why do traders hold losing positions in hope and denial instead of accepting the loss?"
+   ],
+   "tags": [
+    "overtrading",
+    "churning",
+    "denial",
+    "loss-acceptance",
+    "discipline",
+    "record-keeping"
+   ],
+   "weight": 4
+  }
+ },
+ "I went heavily short Nifty futures in September, convinced that weak earnings, steady FII outflows and monsoon damage to rural demand meant a big correction. Instead Nifty has bounced between 24,500 and 25,800 for two months, every dip gets bought, and my margin is getting thin. Each bad data print still looks to me like proof I'm right. How should I think about this?": {
+  "behavioral-bias": {
+   "dropped_tags": 0,
+   "phrase": "How does confirmation bias make a trader read every piece of news as proof his position is right?",
+   "questions": [
+    "How does confirmation bias make a trader read every piece of news as proof his position is right?",
+    "Why do traders escalate commitment and hold losing positions because of sunk cost?"
+   ],
+   "tags": [
+    "confirmation-bias",
+    "escalation",
+    "sunk-cost",
+    "belief-perseverance",
+    "overconfidence"
+   ],
+   "weight": 5
+  },
+  "options": {
+   "dropped_tags": 0,
+   "phrase": "How does margin pressure affect a leveraged position in a range-bound market?",
+   "questions": [
+    "How does margin pressure affect a leveraged position in a range-bound market?"
+   ],
+   "tags": [
+    "margin",
+    "range-bound",
+    "hedge"
+   ],
+   "weight": 2
+  },
+  "price-action": {
+   "dropped_tags": 0,
+   "phrase": "What does it mean when every dip is bought and the line of least resistance is not down?",
+   "questions": [
+    "What does it mean when every dip is bought and the line of least resistance is not down?",
+    "How should a trader read a sideways range between support and resistance before acting?"
+   ],
+   "tags": [
+    "line-of-least-resistance",
+    "range",
+    "support",
+    "absorption"
+   ],
+   "weight": 3
+  },
+  "risk": {
+   "dropped_tags": 0,
+   "phrase": "How should a trader size positions and use stop-losses so margin calls don't force liquidation?",
+   "questions": [
+    "How should a trader size positions and use stop-losses so margin calls don't force liquidation?",
+    "Why is cutting losses early essential for capital preservation when a short goes against you?"
+   ],
+   "tags": [
+    "stop-loss",
+    "position-sizing",
+    "loss-cutting",
+    "forced-liquidation",
+    "capital-preservation",
+    "leverage"
+   ],
+   "weight": 5
+  },
+  "trader-psychology": {
+   "dropped_tags": 0,
+   "phrase": "Why does stubbornness and pride of opinion ruin speculators who refuse to admit the market disagrees?",
+   "questions": [
+    "Why does stubbornness and pride of opinion ruin speculators who refuse to admit the market disagrees?",
+    "How does denial and hope keep traders in losing positions?"
+   ],
+   "tags": [
+    "denial",
+    "pride-of-opinion",
+    "stubbornness",
+    "conviction",
+    "loss-acceptance"
+   ],
+   "weight": 4
+  },
+  "trend-framework": {
+   "dropped_tags": 0,
+   "phrase": "How does the market discount bad news in advance, and what does a sideways line formation signal?",
+   "questions": [
+    "How does the market discount bad news in advance, and what does a sideways line formation signal?"
+   ],
+   "tags": [
+    "discounting",
+    "line-formation",
+    "sideways",
+    "accumulation"
+   ],
+   "weight": 2
+  }
+ },
+ "I went long Bank Nifty futures near 52,000 three weeks ago and I'm now down about 1,200 points. Every rally since then has stalled below the previous peak, and each dip has gone under the last bottom. I don't want to book the loss, so I'm planning to sell out-of-the-money calls against the position to collect premium and lower my breakeven while I wait for a recovery. How should I think about this?": {
+  "behavioral-bias": {
+   "dropped_tags": 0,
+   "phrase": "How does loss aversion and the disposition effect make traders refuse to realize a losing position?",
+   "questions": [
+    "How does loss aversion and the disposition effect make traders refuse to realize a losing position?",
+    "Why is lowering the breakeven on a loser a form of sunk-cost rationalization and escalation?"
+   ],
+   "tags": [
+    "loss-aversion",
+    "sunk-cost",
+    "disposition-effect",
+    "rationalization",
+    "escalation",
+    "anchoring"
+   ],
+   "weight": 5
+  },
+  "india-context": {
+   "dropped_tags": 0,
+   "phrase": "How do Bank Nifty futures and options expiry and margin rules affect holding a losing position?",
+   "questions": [
+    "How do Bank Nifty futures and options expiry and margin rules affect holding a losing position?"
+   ],
+   "tags": [
+    "bank-nifty",
+    "expiry",
+    "bearish"
+   ],
+   "weight": 2
+  },
+  "options": {
+   "dropped_tags": 0,
+   "phrase": "What are the risks of selling out-of-the-money call options against a long position: capped reward with large downside risk?",
+   "questions": [
+    "What are the risks of selling out-of-the-money call options against a long position: capped reward with large downside risk?",
+    "How much does premium actually lower breakeven relative to volatility and margin?"
+   ],
+   "tags": [
+    "out-of-the-money",
+    "call-option",
+    "premium",
+    "breakeven",
+    "limited-reward",
+    "margin"
+   ],
+   "weight": 4
+  },
+  "risk": {
+   "dropped_tags": 0,
+   "phrase": "Why should a trader cut losses quickly with a stop-loss rather than hold and hope?",
+   "questions": [
+    "Why should a trader cut losses quickly with a stop-loss rather than hold and hope?",
+    "What does a covered call do to downside exposure on a leveraged futures position in a downtrend?"
+   ],
+   "tags": [
+    "stop-loss",
+    "loss-cutting",
+    "risk-management",
+    "capital-preservation",
+    "leverage",
+    "drawdown"
+   ],
+   "weight": 5
+  },
+  "trader-psychology": {
+   "dropped_tags": 0,
+   "phrase": "How do denial and hope keep traders holding losing positions instead of accepting the loss?",
+   "questions": [
+    "How do denial and hope keep traders holding losing positions instead of accepting the loss?"
+   ],
+   "tags": [
+    "denial",
+    "loss-acceptance",
+    "discipline",
+    "stubbornness",
+    "pride-of-opinion"
+   ],
+   "weight": 3
+  },
+  "trend-framework": {
+   "dropped_tags": 0,
+   "phrase": "How does Dow theory define a downtrend by lower highs and lower lows, and when is a primary trend confirmed?",
+   "questions": [
+    "How does Dow theory define a downtrend by lower highs and lower lows, and when is a primary trend confirmed?"
+   ],
+   "tags": [
+    "dow-theory",
+    "primary-trend",
+    "downtrend",
+    "trend-definition",
+    "trend-confirmation"
+   ],
+   "weight": 4
+  }
+ },
+ "I went long Bank Nifty futures near 52,000, and after a two-month rally on rate-cut hopes it's now around 58,500. Everyone in my trading groups and at the office is bullish, and retail long positioning in derivatives looks like a record. Part of me wants to book the gain now, but I hate the idea of missing more upside. How should I think about this?": {
+  "behavioral-bias": {
+   "dropped_tags": 0,
+   "phrase": "How do disposition effect and recency bias affect decisions to sell winners?",
+   "questions": [
+    "How do disposition effect and recency bias affect decisions to sell winners?"
+   ],
+   "tags": [
+    "disposition-effect",
+    "recency-bias",
+    "extrapolation",
+    "overconfidence"
+   ],
+   "weight": 3
+  },
+  "crowd-psychology": {
+   "dropped_tags": 0,
+   "phrase": "What does extreme bullish sentiment and herd behavior signal near a market top?",
+   "questions": [
+    "What does extreme bullish sentiment and herd behavior signal near a market top?",
+    "How does euphoria and social proof among retail participants precede sentiment reversal?"
+   ],
+   "tags": [
+    "herd-behavior",
+    "euphoria",
+    "extreme-sentiment",
+    "social-proof",
+    "retail-investor",
+    "sentiment-reversal"
+   ],
+   "weight": 5
+  },
+  "india-context": {
+   "dropped_tags": 0,
+   "phrase": "Bank Nifty futures positioning and expiry considerations",
+   "questions": [
+    "Bank Nifty futures positioning and expiry considerations"
+   ],
+   "tags": [
+    "bank-nifty",
+    "expiry",
+    "bullish"
+   ],
+   "weight": 2
+  },
+  "news-reaction": {
+   "dropped_tags": 0,
+   "phrase": "Why do markets sell the news after an anticipated event like a rate cut?",
+   "questions": [
+    "Why do markets sell the news after an anticipated event like a rate cut?"
+   ],
+   "tags": [
+    "sell-the-news",
+    "news-catalyst"
+   ],
+   "weight": 2
+  },
+  "risk": {
+   "dropped_tags": 0,
+   "phrase": "How should trailing stops be used to protect profits in a strong trend?",
+   "questions": [
+    "How should trailing stops be used to protect profits in a strong trend?",
+    "When should a trader take partial profits versus let a winner run?"
+   ],
+   "tags": [
+    "trailing-stop",
+    "profit-taking",
+    "profit-protection",
+    "position-sizing",
+    "leverage"
+   ],
+   "weight": 4
+  },
+  "trader-psychology": {
+   "dropped_tags": 0,
+   "phrase": "How should a trader handle greed and fear of missing out when holding a large paper profit?",
+   "questions": [
+    "How should a trader handle greed and fear of missing out when holding a large paper profit?",
+    "Why do contrarian traders take profits when everyone is bullish?"
+   ],
+   "tags": [
+    "greed",
+    "fomo",
+    "paper-profits",
+    "contrarian",
+    "exit-timing",
+    "discipline"
+   ],
+   "weight": 5
+  },
+  "trend-framework": {
+   "dropped_tags": 0,
+   "phrase": "How to recognize distribution after an extended markup phase?",
+   "questions": [
+    "How to recognize distribution after an extended markup phase?"
+   ],
+   "tags": [
+    "distribution",
+    "markup",
+    "trend-reversal"
+   ],
+   "weight": 2
+  }
+ },
+ "I'd been right on the Nifty all year, long and up nicely, then an overnight cross-border missile strike gapped the index down 6% and wiped out most of my gains in two sessions. Brokers are issuing margin calls, mutual fund redemptions are spiking, and everyone's dumping banks and PSUs at any price. A friend sitting on cash is quietly buying. How should I think about this?": {
+  "crowd-psychology": {
+   "dropped_tags": 0,
+   "phrase": "How does panic and capitulation selling mark the end of a decline?",
+   "questions": [
+    "How does panic and capitulation selling mark the end of a decline?",
+    "Why do forced selling and contagion push prices below value during a crisis?"
+   ],
+   "tags": [
+    "capitulation",
+    "panic",
+    "forced-selling",
+    "contagion",
+    "fear",
+    "smart-money"
+   ],
+   "weight": 5
+  },
+  "macro-intermarket": {
+   "dropped_tags": 0,
+   "phrase": "How do exogenous shocks and liquidity crises spread across markets?",
+   "questions": [
+    "How do exogenous shocks and liquidity crises spread across markets?"
+   ],
+   "tags": [
+    "exogenous-shock",
+    "liquidity-crisis",
+    "systemic"
+   ],
+   "weight": 1
+  },
+  "news-reaction": {
+   "dropped_tags": 0,
+   "phrase": "How does the market discount shock events and bearish news?",
+   "questions": [
+    "How does the market discount shock events and bearish news?"
+   ],
+   "tags": [
+    "shock-event",
+    "bearish-news",
+    "news-reaction"
+   ],
+   "weight": 3
+  },
+  "price-action": {
+   "dropped_tags": 0,
+   "phrase": "How to distinguish a gap-down liquidation selling climax from a breakdown?",
+   "questions": [
+    "How to distinguish a gap-down liquidation selling climax from a breakdown?"
+   ],
+   "tags": [
+    "liquidation",
+    "gap",
+    "exhaustion",
+    "support"
+   ],
+   "weight": 2
+  },
+  "risk": {
+   "dropped_tags": 0,
+   "phrase": "How should a trader size positions and use stops to survive gap risk and margin calls?",
+   "questions": [
+    "How should a trader size positions and use stops to survive gap risk and margin calls?",
+    "How to protect paper profits with trailing stops before an exogenous shock?"
+   ],
+   "tags": [
+    "margin",
+    "overnight-risk",
+    "forced-liquidation",
+    "capital-preservation",
+    "trailing-stop",
+    "position-sizing"
+   ],
+   "weight": 4
+  },
+  "trader-psychology": {
+   "dropped_tags": 0,
+   "phrase": "How should a trader handle the regret of giving back paper profits without revenge trading?",
+   "questions": [
+    "How should a trader handle the regret of giving back paper profits without revenge trading?",
+    "Why does a contrarian with cash buy when others are forced to sell?"
+   ],
+   "tags": [
+    "paper-profits",
+    "contrarian",
+    "revenge",
+    "patience",
+    "denial"
+   ],
+   "weight": 3
+  },
+  "trend-framework": {
+   "dropped_tags": 0,
+   "phrase": "Is a sharp drop a secondary reaction within a primary bull trend per Dow theory?",
+   "questions": [
+    "Is a sharp drop a secondary reaction within a primary bull trend per Dow theory?"
+   ],
+   "tags": [
+    "secondary-trend",
+    "primary-trend",
+    "dow-theory",
+    "accumulation"
+   ],
+   "weight": 3
+  }
+ },
+ "I'm sitting on a large gain in a Nifty heavyweight after a two-year rally. This week a promoter sold a huge block and the stock barely dipped. It even held firm after a weak order-book update. Meanwhile five or six IPOs are launching every week, all heavily oversubscribed, and bankers keep lining up more. Everyone I know is still buying. How should I think about this?": {
+  "behavioral-bias": {
+   "dropped_tags": 0,
+   "phrase": "What does heavy IPO oversubscription say about a market's stage of the cycle?",
+   "questions": [
+    "What does heavy IPO oversubscription say about a market's stage of the cycle?",
+    "How does confirmation bias keep holders from seeing top signals?"
+   ],
+   "tags": [
+    "ipo",
+    "oversubscription",
+    "top-signal",
+    "confirmation-bias"
+   ],
+   "weight": 3
+  },
+  "crowd-psychology": {
+   "dropped_tags": 0,
+   "phrase": "How do new issue floods and public participation signal a speculative mania nearing its top?",
+   "questions": [
+    "How do new issue floods and public participation signal a speculative mania nearing its top?",
+    "Why does insider selling into universal bullishness warn of a sentiment reversal?"
+   ],
+   "tags": [
+    "mania",
+    "euphoria",
+    "insider-selling",
+    "public-participation",
+    "herd-behavior",
+    "extreme-sentiment"
+   ],
+   "weight": 4
+  },
+  "price-action": {
+   "dropped_tags": 0,
+   "phrase": "What does a stock's reaction to bad news reveal about its strength or weakness?",
+   "questions": [
+    "What does a stock's reaction to bad news reveal about its strength or weakness?",
+    "How to tell stalling near the top from genuine strength?"
+   ],
+   "tags": [
+    "reaction",
+    "stalling",
+    "tape-reading",
+    "supply-demand"
+   ],
+   "weight": 3
+  },
+  "risk": {
+   "dropped_tags": 0,
+   "phrase": "How should a trader protect large paper profits with trailing stops and partial profit-taking?",
+   "questions": [
+    "How should a trader protect large paper profits with trailing stops and partial profit-taking?"
+   ],
+   "tags": [
+    "profit-protection",
+    "trailing-stop",
+    "profit-taking",
+    "capital-preservation"
+   ],
+   "weight": 3
+  },
+  "trader-psychology": {
+   "dropped_tags": 0,
+   "phrase": "How do greed and complacency affect holding winners at late-stage rallies?",
+   "questions": [
+    "How do greed and complacency affect holding winners at late-stage rallies?"
+   ],
+   "tags": [
+    "greed",
+    "complacency",
+    "paper-profits",
+    "contrarian"
+   ],
+   "weight": 2
+  },
+  "trend-framework": {
+   "dropped_tags": 0,
+   "phrase": "How do you recognize distribution by insiders and large operators after a long markup phase?",
+   "questions": [
+    "How do you recognize distribution by insiders and large operators after a long markup phase?",
+    "What signs mark the late stage of a primary trend in Dow theory?"
+   ],
+   "tags": [
+    "distribution",
+    "markup",
+    "primary-trend",
+    "large-operators",
+    "turning-point"
+   ],
+   "weight": 5
+  },
+  "volume": {
+   "dropped_tags": 0,
+   "phrase": "What does absorption of a large block without a price drop reveal about supply and demand?",
+   "questions": [
+    "What does absorption of a large block without a price drop reveal about supply and demand?",
+    "How to read effort versus result when heavy selling meets little price decline?"
+   ],
+   "tags": [
+    "absorption",
+    "large-block",
+    "volume"
+   ],
+   "weight": 4
+  }
+ },
+ "I've been trading a simple breakout rule on Nifty midcap stocks with ₹2 lakh and I'm up 35% in four months. Now I'm planning to put ₹20 lakh into it. A very convincing guy in my Telegram trading group says that with that much capital I should follow his calls and aim to double it by March. How should I think about this?": {
+  "behavioral-bias": {
+   "dropped_tags": 0,
+   "phrase": "How does overconfidence after a short winning streak lead traders to overextend?",
+   "questions": [
+    "How does overconfidence after a short winning streak lead traders to overextend?",
+    "Why do traders mistake luck for skill and ignore survivorship bias in small samples?",
+    "How do authority bias and credulity make traders follow convincing tipsters?"
+   ],
+   "tags": [
+    "overconfidence",
+    "illusion-of-skill",
+    "survivorship-bias",
+    "authority-bias",
+    "credulity",
+    "tipsters"
+   ],
+   "weight": 5
+  },
+  "crowd-psychology": {
+   "dropped_tags": 0,
+   "phrase": "Why are tips from charismatic group leaders dangerous to speculators?",
+   "questions": [
+    "Why are tips from charismatic group leaders dangerous to speculators?",
+    "How do guru-worship and social proof lead followers into losses?"
+   ],
+   "tags": [
+    "tip",
+    "guru-worship",
+    "social-proof",
+    "charisma"
+   ],
+   "weight": 3
+  },
+  "india-context": {
+   "dropped_tags": 0,
+   "phrase": "What investor protection does SEBI offer against unregistered advisers?",
+   "questions": [
+    "What investor protection does SEBI offer against unregistered advisers?"
+   ],
+   "tags": [
+    "sebi",
+    "investor-protection",
+    "grievance"
+   ],
+   "weight": 1
+  },
+  "news-reaction": {
+   "dropped_tags": 0,
+   "phrase": "How do promoters and con artists use tips and testimonials to lure investors?",
+   "questions": [
+    "How do promoters and con artists use tips and testimonials to lure investors?"
+   ],
+   "tags": [
+    "tips",
+    "promoter",
+    "con-artist",
+    "pump-and-dump"
+   ],
+   "weight": 2
+  },
+  "risk": {
+   "dropped_tags": 0,
+   "phrase": "How should position sizing change when scaling capital tenfold?",
+   "questions": [
+    "How should position sizing change when scaling capital tenfold?",
+    "Why does chasing aggressive return targets risk ruin and drawdown?",
+    "How does slippage and illiquidity affect larger positions in thinly traded stocks?"
+   ],
+   "tags": [
+    "position-sizing",
+    "ruin",
+    "drawdown",
+    "capital-preservation",
+    "slippage",
+    "illiquidity"
+   ],
+   "weight": 5
+  },
+  "trader-psychology": {
+   "dropped_tags": 0,
+   "phrase": "Why must a trader rely on his own method rather than others' calls?",
+   "questions": [
+    "Why must a trader rely on his own method rather than others' calls?",
+    "How does greed for quick doubling destroy discipline?"
+   ],
+   "tags": [
+    "greed",
+    "discipline",
+    "independence",
+    "self-reliance"
+   ],
+   "weight": 3
+  }
+ },
+ "India hiked STT on index options again and exchanges raised transaction fees, yet retail F&O volumes on Nifty and Bank Nifty hit fresh records this month. SEBI's own study shows about nine in ten retail traders lose money, but my friends are still opening new accounts and begging for Telegram tips. How should I read this?": {
+  "behavioral-bias": {
+   "dropped_tags": 0,
+   "phrase": "Why do people believe they will be the exception despite most traders losing (overconfidence, survivorship bias)?",
+   "questions": [
+    "Why do people believe they will be the exception despite most traders losing (overconfidence, survivorship bias)?",
+    "How does credulity toward tipsters persist?"
+   ],
+   "tags": [
+    "overconfidence",
+    "survivorship-bias",
+    "credulity",
+    "tipsters",
+    "get-rich-quick"
+   ],
+   "weight": 3
+  },
+  "crowd-psychology": {
+   "dropped_tags": 0,
+   "phrase": "How does speculative mania draw new retail participants even as losses mount?",
+   "questions": [
+    "How does speculative mania draw new retail participants even as losses mount?",
+    "Why do crowds follow tips and social proof from tipsters during speculative booms?",
+    "What signs of euphoria and public participation mark late-stage speculation?"
+   ],
+   "tags": [
+    "mania",
+    "herd-behavior",
+    "social-proof",
+    "tip",
+    "public-participation",
+    "speculation"
+   ],
+   "weight": 5
+  },
+  "india-context": {
+   "dropped_tags": 0,
+   "phrase": "What do SEBI regulations and investor protection say about retail F&O losses on Bank Nifty?",
+   "questions": [
+    "What do SEBI regulations and investor protection say about retail F&O losses on Bank Nifty?"
+   ],
+   "tags": [
+    "sebi",
+    "investor-protection",
+    "bank-nifty",
+    "regulatory"
+   ],
+   "weight": 3
+  },
+  "options": {
+   "dropped_tags": 0,
+   "phrase": "Why do buyers of out-of-the-money options on expiry day usually lose money?",
+   "questions": [
+    "Why do buyers of out-of-the-money options on expiry day usually lose money?"
+   ],
+   "tags": [
+    "out-of-the-money",
+    "expiry-day",
+    "premium"
+   ],
+   "weight": 2
+  },
+  "risk": {
+   "dropped_tags": 0,
+   "phrase": "How do commissions and transaction costs create a house edge that ruins frequent traders?",
+   "questions": [
+    "How do commissions and transaction costs create a house edge that ruins frequent traders?",
+    "What does survival and capital preservation require for small speculators?"
+   ],
+   "tags": [
+    "house-edge",
+    "commission",
+    "ruin",
+    "capital-preservation",
+    "small-investor"
+   ],
+   "weight": 3
+  },
+  "trader-psychology": {
+   "dropped_tags": 0,
+   "phrase": "Why do novice traders treat speculation as gambling and overtrade despite poor odds?",
+   "questions": [
+    "Why do novice traders treat speculation as gambling and overtrade despite poor odds?",
+    "How does greed and fomo override evidence of losses?"
+   ],
+   "tags": [
+    "gambling",
+    "overtrading",
+    "greed",
+    "fomo",
+    "novice-trader"
+   ],
+   "weight": 4
+  }
+ },
+ "India's IPO pipeline has been relentless this year: dozens of new listings, demat accounts past 200 million, and my cousins apply to every issue without ever opening the offer document. Now SEBI has flagged price rigging in a few SME stocks, and people on my forum say the whole Nifty rally is operator-driven and about to collapse. How should I think about this?": {
+  "behavioral-bias": {
+   "dropped_tags": 0,
+   "phrase": "Why do investors oversubscribe IPOs without due diligence out of credulity?",
+   "questions": [
+    "Why do investors oversubscribe IPOs without due diligence out of credulity?",
+    "How does confirmation bias shape bearish warnings and collapse predictions on forums?"
+   ],
+   "tags": [
+    "ipo",
+    "oversubscription",
+    "credulity",
+    "confirmation-bias",
+    "bearish-warning",
+    "get-rich-quick"
+   ],
+   "weight": 4
+  },
+  "crowd-psychology": {
+   "dropped_tags": 0,
+   "phrase": "What signs show a speculative mania driven by retail investor participation and herd behavior?",
+   "questions": [
+    "What signs show a speculative mania driven by retail investor participation and herd behavior?",
+    "How does social proof and contagion draw the public into new issues near a market top?",
+    "How do crowd narratives blaming operators or scapegoats arise during sentiment shifts?"
+   ],
+   "tags": [
+    "mania",
+    "herd-behavior",
+    "retail-investor",
+    "public-participation",
+    "scapegoating",
+    "narrative"
+   ],
+   "weight": 5
+  },
+  "india-context": {
+   "dropped_tags": 0,
+   "phrase": "How do SEBI surveillance and investor protection address primary market abuses?",
+   "questions": [
+    "How do SEBI surveillance and investor protection address primary market abuses?"
+   ],
+   "tags": [
+    "sebi",
+    "surveillance",
+    "primary-market",
+    "investor-protection",
+    "demat"
+   ],
+   "weight": 2
+  },
+  "price-action": {
+   "dropped_tags": 0,
+   "phrase": "How do pools and operators manipulate thin stocks in pump-and-dump schemes?",
+   "questions": [
+    "How do pools and operators manipulate thin stocks in pump-and-dump schemes?",
+    "How can tape reading distinguish manipulation from genuine broad market demand?"
+   ],
+   "tags": [
+    "manipulation",
+    "pump-and-dump",
+    "pool",
+    "tape-reading",
+    "leaders"
+   ],
+   "weight": 3
+  },
+  "risk": {
+   "dropped_tags": 0,
+   "phrase": "How should a small investor do due diligence and watch for red flags in speculative issues?",
+   "questions": [
+    "How should a small investor do due diligence and watch for red flags in speculative issues?"
+   ],
+   "tags": [
+    "due-diligence",
+    "red-flag",
+    "small-investor",
+    "capital-preservation"
+   ],
+   "weight": 2
+  },
+  "trend-framework": {
+   "dropped_tags": 0,
+   "phrase": "How does distribution by insiders appear late in a primary trend after heavy new issuance?",
+   "questions": [
+    "How does distribution by insiders appear late in a primary trend after heavy new issuance?",
+    "How to judge whether the primary trend remains intact despite scares?"
+   ],
+   "tags": [
+    "distribution",
+    "primary-trend",
+    "dow-theory",
+    "publicity"
+   ],
+   "weight": 3
+  }
+ },
+ "Indian SME IPOs keep getting subscribed 300–500 times even when the prospectus barely explains what the company does. One 'diversified trading and infra solutions' firm listed 90% up last month. The issue's market maker held the price steady for the first few weeks, but now it's sliding every day on heavy volume while retail keeps buying the dips. How should I read this?": {
+  "behavioral-bias": {
+   "dropped_tags": 0,
+   "phrase": "Why do oversubscribed IPOs reflect hype rather than value, and how do buyers anchor to the listing price?",
+   "questions": [
+    "Why do oversubscribed IPOs reflect hype rather than value, and how do buyers anchor to the listing price?"
+   ],
+   "tags": [
+    "ipo",
+    "oversubscription",
+    "hype",
+    "anchoring",
+    "bargain-hunting"
+   ],
+   "weight": 3
+  },
+  "crowd-psychology": {
+   "dropped_tags": 0,
+   "phrase": "Why do speculative manias in new issues attract retail crowds regardless of what the company does?",
+   "questions": [
+    "Why do speculative manias in new issues attract retail crowds regardless of what the company does?",
+    "How do retail investors keep buying dips while insiders are selling into them?"
+   ],
+   "tags": [
+    "mania",
+    "herd-behavior",
+    "speculative-mania",
+    "retail-investor",
+    "insider-selling"
+   ],
+   "weight": 4
+  },
+  "news-reaction": {
+   "dropped_tags": 0,
+   "phrase": "What red flags in vague promoter claims signal fraud in new flotations?",
+   "questions": [
+    "What red flags in vague promoter claims signal fraud in new flotations?"
+   ],
+   "tags": [
+    "promoter",
+    "fraud",
+    "disclosure",
+    "exaggeration"
+   ],
+   "weight": 2
+  },
+  "price-action": {
+   "dropped_tags": 0,
+   "phrase": "How does a manipulator peg the price to unload shares, and what happens when support is withdrawn?",
+   "questions": [
+    "How does a manipulator peg the price to unload shares, and what happens when support is withdrawn?",
+    "How does a pump-and-dump unfold after the promotion stops?"
+   ],
+   "tags": [
+    "manipulation",
+    "peg-price",
+    "pump-and-dump",
+    "promotion",
+    "liquidation"
+   ],
+   "weight": 4
+  },
+  "risk": {
+   "dropped_tags": 0,
+   "phrase": "Why is averaging down into an illiquid stock dangerous?",
+   "questions": [
+    "Why is averaging down into an illiquid stock dangerous?"
+   ],
+   "tags": [
+    "averaging-down",
+    "illiquidity",
+    "red-flag",
+    "due-diligence"
+   ],
+   "weight": 2
+  },
+  "trend-framework": {
+   "dropped_tags": 0,
+   "phrase": "How do operators distribute stock to the public after a markup, and what does distribution look like on the tape?",
+   "questions": [
+    "How do operators distribute stock to the public after a markup, and what does distribution look like on the tape?",
+    "What signs reveal pool manipulation ending and the markdown phase beginning?"
+   ],
+   "tags": [
+    "distribution",
+    "markdown",
+    "pool-manipulation",
+    "markup",
+    "insider-manipulation"
+   ],
+   "weight": 5
+  },
+  "volume": {
+   "dropped_tags": 0,
+   "phrase": "What does heavy volume on a steady decline reveal about supply and distribution?",
+   "questions": [
+    "What does heavy volume on a steady decline reveal about supply and distribution?"
+   ],
+   "tags": [
+    "volume",
+    "large-block",
+    "absorption"
+   ],
+   "weight": 3
+  }
+ },
+ "Indian defence stocks like HAL and BEL fell almost 30% from their peak after foreign funds pulled out during a global risk-off. Now, ahead of state elections, ministers are loudly reviving 'buy Indian' defence messaging, the stocks have jumped 12% in two weeks, and broker notes point to today's record order books as proof they're cheap. How should I think about this?": {
+  "behavioral-bias": {
+   "dropped_tags": 0,
+   "phrase": "How does broker conflict of interest and authority bias shape bullish research narratives?",
+   "questions": [
+    "How does broker conflict of interest and authority bias shape bullish research narratives?",
+    "Why is extrapolating current record earnings or order books a forecasting trap?"
+   ],
+   "tags": [
+    "conflict-of-interest",
+    "authority-bias",
+    "extrapolation",
+    "confirmation-bias",
+    "anchoring",
+    "bullish-narrative"
+   ],
+   "weight": 4
+  },
+  "crowd-psychology": {
+   "dropped_tags": 0,
+   "phrase": "How do political narratives and authority figures revive crowd enthusiasm after a panic selloff?",
+   "questions": [
+    "How do political narratives and authority figures revive crowd enthusiasm after a panic selloff?",
+    "Is a sharp rebound after capitulation a genuine sentiment shift or a bull trap?"
+   ],
+   "tags": [
+    "narrative",
+    "authority",
+    "sentiment-shift",
+    "bull-trap",
+    "capitulation",
+    "herd-behavior"
+   ],
+   "weight": 5
+  },
+  "macro-intermarket": {
+   "dropped_tags": 0,
+   "phrase": "How do elections and foreign capital flows in risk-off regimes drive emerging market stocks?",
+   "questions": [
+    "How do elections and foreign capital flows in risk-off regimes drive emerging market stocks?"
+   ],
+   "tags": [
+    "election",
+    "macro",
+    "regime",
+    "sector-rotation"
+   ],
+   "weight": 2
+  },
+  "news-reaction": {
+   "dropped_tags": 0,
+   "phrase": "How do markets react to government promotion and media hype, and when is it sell-the-news?",
+   "questions": [
+    "How do markets react to government promotion and media hype, and when is it sell-the-news?"
+   ],
+   "tags": [
+    "media-hype",
+    "sell-the-news",
+    "fundamental-analysis",
+    "catalyst"
+   ],
+   "weight": 3
+  },
+  "risk": {
+   "dropped_tags": 0,
+   "phrase": "How should a trader size and set stops when buying into a sharp rebound?",
+   "questions": [
+    "How should a trader size and set stops when buying into a sharp rebound?"
+   ],
+   "tags": [
+    "position-sizing",
+    "stop-loss",
+    "risk-management"
+   ],
+   "weight": 2
+  },
+  "trend-framework": {
+   "dropped_tags": 0,
+   "phrase": "How to tell a secondary-trend rally in a bear market from resumption of the primary trend?",
+   "questions": [
+    "How to tell a secondary-trend rally in a bear market from resumption of the primary trend?",
+    "Does the market discount known good news like order books before they are reported?"
+   ],
+   "tags": [
+    "secondary-trend",
+    "primary-trend",
+    "discounting",
+    "distribution",
+    "accumulation"
+   ],
+   "weight": 3
+  }
+ },
+ "Indian smallcaps have rallied about 30% since July and NSE cash-market turnover keeps hitting records, mostly from new retail accounts trading on Telegram and YouTube tips, while mutual funds and FPIs have been quiet net sellers. Everyone in my office is bullish, and my broker says the huge volumes prove the rally is healthy. How should I think about this?": {
+  "behavioral-bias": {
+   "dropped_tags": 0,
+   "phrase": "How do social proof and authority of brokers create confirmation bias in bullish markets?",
+   "questions": [
+    "How do social proof and authority of brokers create confirmation bias in bullish markets?",
+    "Why do brokers have conflicts of interest in calling high volume bullish?"
+   ],
+   "tags": [
+    "confirmation-bias",
+    "peer-pressure",
+    "conflict-of-interest",
+    "tipsters",
+    "bullish-bias"
+   ],
+   "weight": 3
+  },
+  "chart-pattern": {
+   "dropped_tags": 0,
+   "phrase": "What are the characteristics of a blow-off top and buying climax?",
+   "questions": [
+    "What are the characteristics of a blow-off top and buying climax?"
+   ],
+   "tags": [
+    "blow-off-top",
+    "climax",
+    "top"
+   ],
+   "weight": 2
+  },
+  "crowd-psychology": {
+   "dropped_tags": 0,
+   "phrase": "How does retail mania driven by tips and herd behavior signal late-stage speculation?",
+   "questions": [
+    "How does retail mania driven by tips and herd behavior signal late-stage speculation?",
+    "What happens when the public buys while smart money and insiders sell?"
+   ],
+   "tags": [
+    "mania",
+    "herd-behavior",
+    "tip",
+    "smart-money",
+    "retail-investor",
+    "euphoria"
+   ],
+   "weight": 5
+  },
+  "risk": {
+   "dropped_tags": 0,
+   "phrase": "How to protect profits with trailing stops and position sizing in speculative markets?",
+   "questions": [
+    "How to protect profits with trailing stops and position sizing in speculative markets?"
+   ],
+   "tags": [
+    "trailing-stop",
+    "position-sizing",
+    "profit-protection"
+   ],
+   "weight": 2
+  },
+  "trader-psychology": {
+   "dropped_tags": 0,
+   "phrase": "How should a trader act contrarian when everyone is bullish and FOMO is high?",
+   "questions": [
+    "How should a trader act contrarian when everyone is bullish and FOMO is high?"
+   ],
+   "tags": [
+    "contrarian",
+    "fomo",
+    "greed",
+    "independent-thinking"
+   ],
+   "weight": 3
+  },
+  "trend-framework": {
+   "dropped_tags": 0,
+   "phrase": "How do you recognize distribution by large operators into public buying during a markup?",
+   "questions": [
+    "How do you recognize distribution by large operators into public buying during a markup?",
+    "Where in the accumulation-markup-distribution cycle does public participation peak?"
+   ],
+   "tags": [
+    "distribution",
+    "markup",
+    "accumulation",
+    "large-operators"
+   ],
+   "weight": 4
+  },
+  "volume": {
+   "dropped_tags": 0,
+   "phrase": "Does heavy volume confirm a healthy advance or signal distribution at a top?",
+   "questions": [
+    "Does heavy volume confirm a healthy advance or signal distribution at a top?",
+    "How to read effort versus result when volume surges but price progress stalls?"
+   ],
+   "tags": [
+    "volume",
+    "absorption",
+    "trading-activity"
+   ],
+   "weight": 4
+  }
+ },
+ "Nifty has been stuck in a tight band for almost a year, with monthly swings of barely 3-4%, about half of what we saw in 2020-22, while GDP and earnings growth look merely okay. Most traders I know have stopped bothering. Yesterday a mid-cap capital-goods stock that sat in a narrow range for months jumped 6% on five times normal volume. I bought some. How should I think about this?": {
+  "india-context": {
+   "dropped_tags": 0,
+   "phrase": "How do Nifty consolidations resolve historically for mid-caps?",
+   "questions": [
+    "How do Nifty consolidations resolve historically for mid-caps?"
+   ],
+   "tags": [
+    "equities",
+    "bullish",
+    "neutral"
+   ],
+   "weight": 1
+  },
+  "options": {
+   "dropped_tags": 0,
+   "phrase": "What does low volatility in a range-bound market imply about upcoming volatility expansion?",
+   "questions": [
+    "What does low volatility in a range-bound market imply about upcoming volatility expansion?"
+   ],
+   "tags": [
+    "volatility",
+    "range-bound",
+    "mean-reversion"
+   ],
+   "weight": 2
+  },
+  "price-action": {
+   "dropped_tags": 0,
+   "phrase": "How to judge whether a breakout from a narrow range is genuine or a false breakout?",
+   "questions": [
+    "How to judge whether a breakout from a narrow range is genuine or a false breakout?",
+    "What follow-through and pullback behavior confirms a breakout after a dull market?"
+   ],
+   "tags": [
+    "breakout",
+    "false-breakout",
+    "narrow-range",
+    "follow-through",
+    "dull-market",
+    "pullback"
+   ],
+   "weight": 5
+  },
+  "risk": {
+   "dropped_tags": 0,
+   "phrase": "Where to place a stop-loss after buying a breakout, and how to size the position?",
+   "questions": [
+    "Where to place a stop-loss after buying a breakout, and how to size the position?"
+   ],
+   "tags": [
+    "stop-loss",
+    "position-sizing",
+    "pyramiding",
+    "risk-management"
+   ],
+   "weight": 4
+  },
+  "trader-psychology": {
+   "dropped_tags": 0,
+   "phrase": "How should a trader avoid FOMO chasing a sudden price jump while staying patient in quiet markets?",
+   "questions": [
+    "How should a trader avoid FOMO chasing a sudden price jump while staying patient in quiet markets?"
+   ],
+   "tags": [
+    "fomo",
+    "patience",
+    "complacency",
+    "discipline"
+   ],
+   "weight": 2
+  },
+  "trend-framework": {
+   "dropped_tags": 0,
+   "phrase": "How does accumulation in a sideways line formation precede markup?",
+   "questions": [
+    "How does accumulation in a sideways line formation precede markup?",
+    "How do individual stocks lead when the averages are in a line?"
+   ],
+   "tags": [
+    "accumulation",
+    "line-formation",
+    "markup",
+    "sideways",
+    "individual-stocks"
+   ],
+   "weight": 3
+  },
+  "volume": {
+   "dropped_tags": 0,
+   "phrase": "What does a volume surge after long contraction say about accumulation by large operators?",
+   "questions": [
+    "What does a volume surge after long contraction say about accumulation by large operators?"
+   ],
+   "tags": [
+    "volume",
+    "contraction",
+    "large-block",
+    "absorption"
+   ],
+   "weight": 4
+  }
+ },
+ "Nifty has dropped about 6% over three weeks after a two-year rally, and daily moves are swinging 1-2% either way. Volume on the down days has been noticeably thinner than during the summer advance. Larsen & Toubro fell with everything else even though its order book and earnings keep growing. Friends are calling it the start of a bear market. How should I think about this?": {
+  "behavioral-bias": {
+   "dropped_tags": 0,
+   "phrase": "How does recency bias and social pressure distort judgement after a market drop?",
+   "questions": [
+    "How does recency bias and social pressure distort judgement after a market drop?"
+   ],
+   "tags": [
+    "recency-bias",
+    "social-pressure",
+    "overreaction"
+   ],
+   "weight": 2
+  },
+  "crowd-psychology": {
+   "dropped_tags": 0,
+   "phrase": "How does herd fear spread during corrections and lead investors to call a bear market prematurely?",
+   "questions": [
+    "How does herd fear spread during corrections and lead investors to call a bear market prematurely?"
+   ],
+   "tags": [
+    "fear",
+    "herd-behavior",
+    "sentiment",
+    "capitulation"
+   ],
+   "weight": 3
+  },
+  "price-action": {
+   "dropped_tags": 0,
+   "phrase": "How do strong leaders behave during a pullback, and when does indiscriminate selling create value?",
+   "questions": [
+    "How do strong leaders behave during a pullback, and when does indiscriminate selling create value?"
+   ],
+   "tags": [
+    "pullback",
+    "leaders",
+    "value",
+    "support"
+   ],
+   "weight": 3
+  },
+  "risk": {
+   "dropped_tags": 0,
+   "phrase": "How should position sizing and stops be handled when volatility rises in a correction?",
+   "questions": [
+    "How should position sizing and stops be handled when volatility rises in a correction?"
+   ],
+   "tags": [
+    "risk-management",
+    "position-sizing",
+    "stop-loss",
+    "drawdown"
+   ],
+   "weight": 2
+  },
+  "trend-framework": {
+   "dropped_tags": 0,
+   "phrase": "How does Dow theory distinguish a secondary trend correction from a primary trend reversal?",
+   "questions": [
+    "How does Dow theory distinguish a secondary trend correction from a primary trend reversal?",
+    "What signs separate distribution at a top from a pullback within a bull market?"
+   ],
+   "tags": [
+    "secondary-trend",
+    "primary-trend",
+    "dow-theory",
+    "distribution",
+    "trend-reversal"
+   ],
+   "weight": 5
+  },
+  "volume": {
+   "dropped_tags": 0,
+   "phrase": "What does declining volume on a falling market indicate about selling pressure versus a real top?",
+   "questions": [
+    "What does declining volume on a falling market indicate about selling pressure versus a real top?"
+   ],
+   "tags": [
+    "volume",
+    "low-volume",
+    "contraction",
+    "absorption"
+   ],
+   "weight": 4
+  }
+ },
+ "Nifty heavyweights like Reliance and HDFC Bank have gone nowhere for two months, but defence and railway PSU stocks keep jumping 5-8% a day. A colleague who made ₹3 crore on Mazagon Dock just put money down on a luxury villa and a golf club membership, and two friends who called this a bubble in October bought in last week. How should I think about this?": {
+  "behavioral-bias": {
+   "dropped_tags": 0,
+   "phrase": "How do recency bias and chasing returns lure late buyers?",
+   "questions": [
+    "How do recency bias and chasing returns lure late buyers?"
+   ],
+   "tags": [
+    "chasing-returns",
+    "recency-bias",
+    "survivorship-bias",
+    "extrapolation"
+   ],
+   "weight": 2
+  },
+  "chart-pattern": {
+   "dropped_tags": 0,
+   "phrase": "How to recognize a blow-off top or climax?",
+   "questions": [
+    "How to recognize a blow-off top or climax?"
+   ],
+   "tags": [
+    "blow-off-top",
+    "climax",
+    "top"
+   ],
+   "weight": 2
+  },
+  "crowd-psychology": {
+   "dropped_tags": 0,
+   "phrase": "What are the signs of late-stage mania when former skeptics capitulate and buy in?",
+   "questions": [
+    "What are the signs of late-stage mania when former skeptics capitulate and buy in?",
+    "How does conspicuous consumption by winners signal euphoria near a speculative top?",
+    "How does social proof and herding spread through a speculative sector?"
+   ],
+   "tags": [
+    "mania",
+    "euphoria",
+    "herd-behavior",
+    "social-proof",
+    "conspicuous-consumption",
+    "bubble"
+   ],
+   "weight": 5
+  },
+  "price-action": {
+   "dropped_tags": 0,
+   "phrase": "How do leading stocks stalling signal market weakness while speculative issues climb?",
+   "questions": [
+    "How do leading stocks stalling signal market weakness while speculative issues climb?",
+    "What characterizes exhaustion and blow-off moves?"
+   ],
+   "tags": [
+    "leaders",
+    "exhaustion",
+    "market-leadership",
+    "stalling"
+   ],
+   "weight": 3
+  },
+  "risk": {
+   "dropped_tags": 0,
+   "phrase": "How to size positions and set stops when entering a speculative run?",
+   "questions": [
+    "How to size positions and set stops when entering a speculative run?"
+   ],
+   "tags": [
+    "position-sizing",
+    "stop-loss",
+    "capital-preservation",
+    "trailing-stop"
+   ],
+   "weight": 3
+  },
+  "trader-psychology": {
+   "dropped_tags": 0,
+   "phrase": "How should a trader handle FOMO when others are making fortunes?",
+   "questions": [
+    "How should a trader handle FOMO when others are making fortunes?",
+    "When is being contrarian against a crowded trade justified?"
+   ],
+   "tags": [
+    "fomo",
+    "greed",
+    "contrarian",
+    "discipline"
+   ],
+   "weight": 4
+  },
+  "trend-framework": {
+   "dropped_tags": 0,
+   "phrase": "How does distribution appear when leaders stall while secondary stocks run up?",
+   "questions": [
+    "How does distribution appear when leaders stall while secondary stocks run up?",
+    "What does rotation into speculative groups mean late in a bull market?"
+   ],
+   "tags": [
+    "distribution",
+    "rotation",
+    "secondary-leaders",
+    "markup"
+   ],
+   "weight": 3
+  }
+ },
+ "SEBI just let a smallcap pharma promoter settle for ₹40 lakh, with no ban. He quietly sold 8% of the company through the same broker a well-known bull investor was using for heavy buying, and the stock then fell 45%. The US jails people for this. On trader forums the reaction is \"every promoter does it,\" and two more promoters made unusual block sales this week. How should I think about this?": {
+  "behavioral-bias": {
+   "dropped_tags": 0,
+   "phrase": "Why does normalization of misconduct and authority bias toward famous investors mislead traders?",
+   "questions": [
+    "Why does normalization of misconduct and authority bias toward famous investors mislead traders?"
+   ],
+   "tags": [
+    "normalization",
+    "authority-bias",
+    "halo-effect",
+    "deterrence-failure"
+   ],
+   "weight": 2
+  },
+  "crowd-psychology": {
+   "dropped_tags": 0,
+   "phrase": "How does insider selling into retail buying driven by a famous investor's following lead to collapse?",
+   "questions": [
+    "How does insider selling into retail buying driven by a famous investor's following lead to collapse?",
+    "Why do crowds follow a celebrity or guru investor, and how do insiders exploit that herd behavior?"
+   ],
+   "tags": [
+    "insider-selling",
+    "guru-worship",
+    "herd-behavior",
+    "smart-money",
+    "retail-investor",
+    "celebrity"
+   ],
+   "weight": 5
+  },
+  "india-context": {
+   "dropped_tags": 0,
+   "phrase": "How does SEBI handle investor protection and surveillance of promoter trades?",
+   "questions": [
+    "How does SEBI handle investor protection and surveillance of promoter trades?"
+   ],
+   "tags": [
+    "sebi",
+    "investor-protection",
+    "surveillance",
+    "regulatory"
+   ],
+   "weight": 2
+  },
+  "news-reaction": {
+   "dropped_tags": 0,
+   "phrase": "How do promoters distribute stock while concealing insider sales from the public?",
+   "questions": [
+    "How do promoters distribute stock while concealing insider sales from the public?",
+    "What happens when enforcement is weak against insider fraud?"
+   ],
+   "tags": [
+    "promoter",
+    "insider",
+    "enforcement-gap",
+    "fraud",
+    "disclosure"
+   ],
+   "weight": 3
+  },
+  "price-action": {
+   "dropped_tags": 0,
+   "phrase": "How did operators use buying publicity to unload large blocks onto the public?",
+   "questions": [
+    "How did operators use buying publicity to unload large blocks onto the public?",
+    "How to read tape for supply being absorbed by large sellers?"
+   ],
+   "tags": [
+    "manipulation",
+    "pump-and-dump",
+    "insider-trading",
+    "tape-reading"
+   ],
+   "weight": 3
+  },
+  "risk": {
+   "dropped_tags": 0,
+   "phrase": "How should small investors protect themselves from insider dumping and regulatory impunity in small stocks?",
+   "questions": [
+    "How should small investors protect themselves from insider dumping and regulatory impunity in small stocks?"
+   ],
+   "tags": [
+    "impunity",
+    "red-flag",
+    "due-diligence",
+    "small-investor",
+    "regulatory-risk"
+   ],
+   "weight": 3
+  },
+  "trend-framework": {
+   "dropped_tags": 0,
+   "phrase": "How do insiders distribute shares to the public after markup, and what signs reveal distribution?",
+   "questions": [
+    "How do insiders distribute shares to the public after markup, and what signs reveal distribution?"
+   ],
+   "tags": [
+    "distribution",
+    "pool-manipulation",
+    "insider-manipulation",
+    "markdown"
+   ],
+   "weight": 4
+  }
+ },
+ "SEBI just passed an ex-parte interim order against a big Indian conglomerate's promoters over suspected price rigging. Their accounts are frozen, there was no hearing, and the probe has no end date. The group's stocks fell 18% in two sessions, and because they're heavy index weights, the Nifty dropped 2%. Social media says the whole bull market is cracking. How should I think about this?": {
+  "behavioral-bias": {
+   "dropped_tags": 0,
+   "phrase": "How do recency bias and overreaction lead investors to extrapolate a single shock into a market top?",
+   "questions": [
+    "How do recency bias and overreaction lead investors to extrapolate a single shock into a market top?"
+   ],
+   "tags": [
+    "recency-bias",
+    "overreaction",
+    "extrapolation"
+   ],
+   "weight": 2
+  },
+  "crowd-psychology": {
+   "dropped_tags": 0,
+   "phrase": "How does panic in one group of stocks spread by contagion into a broad market sell-off?",
+   "questions": [
+    "How does panic in one group of stocks spread by contagion into a broad market sell-off?",
+    "How do social media narratives amplify fear and claims that the bull market is over?"
+   ],
+   "tags": [
+    "contagion",
+    "panic",
+    "narrative",
+    "fear",
+    "herd-behavior"
+   ],
+   "weight": 4
+  },
+  "india-context": {
+   "dropped_tags": 0,
+   "phrase": "How do SEBI regulatory and surveillance actions affect investor protection and index-heavy stocks?",
+   "questions": [
+    "How do SEBI regulatory and surveillance actions affect investor protection and index-heavy stocks?"
+   ],
+   "tags": [
+    "sebi",
+    "regulatory",
+    "surveillance",
+    "investor-protection"
+   ],
+   "weight": 3
+  },
+  "news-reaction": {
+   "dropped_tags": 0,
+   "phrase": "How do markets react when fraud or manipulation allegations hit a promoter group's stocks?",
+   "questions": [
+    "How do markets react when fraud or manipulation allegations hit a promoter group's stocks?",
+    "Does the market overreact to shock regulatory news before facts are disclosed?"
+   ],
+   "tags": [
+    "fraud",
+    "shock-event",
+    "news-reaction",
+    "disclosure",
+    "bearish-news"
+   ],
+   "weight": 5
+  },
+  "price-action": {
+   "dropped_tags": 0,
+   "phrase": "How can you tell manipulation unwinding and forced liquidation from genuine market weakness?",
+   "questions": [
+    "How can you tell manipulation unwinding and forced liquidation from genuine market weakness?"
+   ],
+   "tags": [
+    "manipulation",
+    "liquidation",
+    "breakdown",
+    "market-breadth"
+   ],
+   "weight": 2
+  },
+  "risk": {
+   "dropped_tags": 0,
+   "phrase": "How should concentration risk and position sizing be handled when a stock faces a regulatory probe of uncertain length?",
+   "questions": [
+    "How should concentration risk and position sizing be handled when a stock faces a regulatory probe of uncertain length?"
+   ],
+   "tags": [
+    "concentration-risk",
+    "regulatory-risk",
+    "position-sizing",
+    "stop-loss"
+   ],
+   "weight": 3
+  },
+  "trend-framework": {
+   "dropped_tags": 0,
+   "phrase": "Is a sharp decline a secondary reaction within a primary bull trend, or the start of a trend reversal, according to Dow theory?",
+   "questions": [
+    "Is a sharp decline a secondary reaction within a primary bull trend, or the start of a trend reversal, according to Dow theory?"
+   ],
+   "tags": [
+    "dow-theory",
+    "secondary-trend",
+    "primary-trend",
+    "trend-reversal"
+   ],
+   "weight": 3
+  }
+ },
+ "SEBI just required much stricter disclosures and audited quarterly financials for SME-platform listings, after several small caps tripled on Telegram and YouTube buzz and then collapsed. One SME stock I hold had been climbing steadily for months on heavy online chatter. Promoters are complaining loudly about the new rules, and the SME index fell 6% on the news. How should I think about this?": {
+  "behavioral-bias": {
+   "dropped_tags": 0,
+   "phrase": "How do confirmation bias and sunk cost keep holders in hyped stocks after warning signals?",
+   "questions": [
+    "How do confirmation bias and sunk cost keep holders in hyped stocks after warning signals?"
+   ],
+   "tags": [
+    "confirmation-bias",
+    "sunk-cost",
+    "warning-ignored",
+    "hype"
+   ],
+   "weight": 3
+  },
+  "crowd-psychology": {
+   "dropped_tags": 0,
+   "phrase": "How do manias spread through social proof and tips, and what happens when the narrative collapses?",
+   "questions": [
+    "How do manias spread through social proof and tips, and what happens when the narrative collapses?",
+    "What signs show a stock has been driven by herd behavior and word-of-mouth rather than value?"
+   ],
+   "tags": [
+    "mania",
+    "social-proof",
+    "tip",
+    "narrative-decay",
+    "herd-behavior",
+    "bubble-burst"
+   ],
+   "weight": 5
+  },
+  "macro-intermarket": {
+   "dropped_tags": 0,
+   "phrase": "How does tighter regulation affect speculative markets and promoter behavior?",
+   "questions": [
+    "How does tighter regulation affect speculative markets and promoter behavior?"
+   ],
+   "tags": [
+    "regulation",
+    "reform"
+   ],
+   "weight": 2
+  },
+  "news-reaction": {
+   "dropped_tags": 0,
+   "phrase": "How do promoters and pump-and-dump operators react when disclosure requirements expose them?",
+   "questions": [
+    "How do promoters and pump-and-dump operators react when disclosure requirements expose them?",
+    "How does the market discount regulatory news that threatens promoter-driven stocks?"
+   ],
+   "tags": [
+    "promoter",
+    "disclosure",
+    "fraud",
+    "media-hype",
+    "rumor-amplification"
+   ],
+   "weight": 4
+  },
+  "price-action": {
+   "dropped_tags": 0,
+   "phrase": "How do manipulated stocks behave when the pool stops supporting the price?",
+   "questions": [
+    "How do manipulated stocks behave when the pool stops supporting the price?"
+   ],
+   "tags": [
+    "manipulation",
+    "pump-and-dump",
+    "promotion",
+    "liquidation"
+   ],
+   "weight": 3
+  },
+  "risk": {
+   "dropped_tags": 0,
+   "phrase": "How should a holder manage an illiquid speculative position facing red flags?",
+   "questions": [
+    "How should a holder manage an illiquid speculative position facing red flags?",
+    "When should one cut losses rather than hope?"
+   ],
+   "tags": [
+    "red-flag",
+    "illiquidity",
+    "loss-cutting",
+    "due-diligence",
+    "position-sizing"
+   ],
+   "weight": 4
+  }
+ },
+ "SEBI's probe into a mid-cap infra group found promoters gave shares to officials' relatives for almost nothing and quietly sold their own stake back through the company's buyback. The stock is down 45%, lenders are calling loans against pledged shares, and solid large caps are getting sold too. My cement holding, bought on valuation, is down 18% on headlines alone. How should I think about this?": {
+  "behavioral-bias": {
+   "dropped_tags": 0,
+   "phrase": "How do anchoring and the sunk-cost effect distort decisions on a losing value position?",
+   "questions": [
+    "How do anchoring and the sunk-cost effect distort decisions on a losing value position?"
+   ],
+   "tags": [
+    "anchoring",
+    "sunk-cost",
+    "loss-aversion"
+   ],
+   "weight": 2
+  },
+  "crowd-psychology": {
+   "dropped_tags": 0,
+   "phrase": "How does panic and contagion spread from one fraud scandal to unrelated sound stocks?",
+   "questions": [
+    "How does panic and contagion spread from one fraud scandal to unrelated sound stocks?",
+    "What does forced selling and capitulation look like when lenders liquidate pledged holdings?"
+   ],
+   "tags": [
+    "contagion",
+    "panic",
+    "forced-selling",
+    "capitulation",
+    "insider-selling"
+   ],
+   "weight": 5
+  },
+  "india-context": {
+   "dropped_tags": 0,
+   "phrase": "How does SEBI surveillance and investor protection handle promoter misconduct?",
+   "questions": [
+    "How does SEBI surveillance and investor protection handle promoter misconduct?"
+   ],
+   "tags": [
+    "sebi",
+    "surveillance",
+    "investor-protection"
+   ],
+   "weight": 2
+  },
+  "news-reaction": {
+   "dropped_tags": 0,
+   "phrase": "How do markets react to fraud exposure and insider dealing by promoters?",
+   "questions": [
+    "How do markets react to fraud exposure and insider dealing by promoters?",
+    "How should an investor separate headline-driven selling from fundamental news?"
+   ],
+   "tags": [
+    "fraud",
+    "promoter",
+    "cover-up",
+    "news-driven",
+    "fundamental-analysis"
+   ],
+   "weight": 4
+  },
+  "risk": {
+   "dropped_tags": 0,
+   "phrase": "How to reassess position sizing and stop-loss on a value holding during systemic stress?",
+   "questions": [
+    "How to reassess position sizing and stop-loss on a value holding during systemic stress?",
+    "How does forced liquidation of leveraged holders spill into other stocks?"
+   ],
+   "tags": [
+    "position-sizing",
+    "forced-liquidation",
+    "value-investing",
+    "systemic-risk"
+   ],
+   "weight": 3
+  },
+  "trader-psychology": {
+   "dropped_tags": 0,
+   "phrase": "How does a contrarian keep conviction in a holding during fear-driven selloffs?",
+   "questions": [
+    "How does a contrarian keep conviction in a holding during fear-driven selloffs?",
+    "How to avoid denial when holding a falling position?"
+   ],
+   "tags": [
+    "conviction",
+    "contrarian",
+    "denial",
+    "patience"
+   ],
+   "weight": 3
+  }
+ },
+ "Since the 8th Pay Commission payout and the new state minimum-wage rules, Nifty consumption names have run hard. My FMCG and auto holdings are up 30%. Revenue growth looks strong, but most of it comes from price hikes. Volumes are barely moving, and output per worker hasn't improved. Everyone on my desk says to stay long the consumption boom. How should I think about this?": {
+  "behavioral-bias": {
+   "dropped_tags": 0,
+   "phrase": "How does confirmation bias and extrapolation lead investors to ignore warning signals in a bullish narrative?",
+   "questions": [
+    "How does confirmation bias and extrapolation lead investors to ignore warning signals in a bullish narrative?",
+    "Why do traders confuse nominal revenue growth with real value creation?"
+   ],
+   "tags": [
+    "confirmation-bias",
+    "extrapolation",
+    "bullish-narrative",
+    "warning-signals",
+    "money-illusion"
+   ],
+   "weight": 3
+  },
+  "crowd-psychology": {
+   "dropped_tags": 0,
+   "phrase": "Why does consensus and groupthink among professionals peak near the end of a sector boom?",
+   "questions": [
+    "Why does consensus and groupthink among professionals peak near the end of a sector boom?",
+    "How do narratives sustain a mania after fundamentals stop supporting it?"
+   ],
+   "tags": [
+    "groupthink",
+    "consensus",
+    "narrative",
+    "herd-behavior",
+    "euphoria"
+   ],
+   "weight": 4
+  },
+  "macro-intermarket": {
+   "dropped_tags": 0,
+   "phrase": "How does inflation and wage-driven money illusion inflate nominal prosperity without real growth?",
+   "questions": [
+    "How does inflation and wage-driven money illusion inflate nominal prosperity without real growth?",
+    "What happens to stock markets when a boom is driven by monetary expansion rather than productivity?"
+   ],
+   "tags": [
+    "inflation",
+    "money-illusion",
+    "prosperity",
+    "monetary-theory",
+    "boom-bust"
+   ],
+   "weight": 5
+  },
+  "risk": {
+   "dropped_tags": 0,
+   "phrase": "When should a trader take profits or use trailing stops on a large gain?",
+   "questions": [
+    "When should a trader take profits or use trailing stops on a large gain?",
+    "How to manage concentration risk in a crowded trade?"
+   ],
+   "tags": [
+    "profit-taking",
+    "trailing-stop",
+    "concentration-risk",
+    "profit-protection"
+   ],
+   "weight": 3
+  },
+  "trader-psychology": {
+   "dropped_tags": 0,
+   "phrase": "How does a contrarian trader stay independent when everyone around them is bullish?",
+   "questions": [
+    "How does a contrarian trader stay independent when everyone around them is bullish?"
+   ],
+   "tags": [
+    "contrarian",
+    "independent-thinking",
+    "complacency",
+    "greed"
+   ],
+   "weight": 2
+  },
+  "trend-framework": {
+   "dropped_tags": 0,
+   "phrase": "How to recognize distribution after a markup phase in leading stocks?",
+   "questions": [
+    "How to recognize distribution after a markup phase in leading stocks?",
+    "How does the market discount the business cycle before earnings turn?"
+   ],
+   "tags": [
+    "distribution",
+    "markup",
+    "discounting",
+    "business-cycle",
+    "sector-rotation"
+   ],
+   "weight": 3
+  }
+ },
+ "Since the budget raised capital gains and dividend tax for top brackets, PSU banks and high-dividend Nifty names get sold on every rally, even after strong results and higher payouts. Earnings and yields look better than last year, but the index keeps fading. Most traders I know now say the selling into good news means insiders expect a slowdown. How should I read this?": {
+  "behavioral-bias": {
+   "dropped_tags": 0,
+   "phrase": "How does confirmation bias and narrative fallacy lead traders to misattribute selling causes?",
+   "questions": [
+    "How does confirmation bias and narrative fallacy lead traders to misattribute selling causes?"
+   ],
+   "tags": [
+    "narrative-fallacy",
+    "confirmation-bias",
+    "misattribution"
+   ],
+   "weight": 3
+  },
+  "crowd-psychology": {
+   "dropped_tags": 0,
+   "phrase": "Should traders trust a consensus narrative that insiders know of a coming slowdown?",
+   "questions": [
+    "Should traders trust a consensus narrative that insiders know of a coming slowdown?"
+   ],
+   "tags": [
+    "narrative",
+    "consensus",
+    "smart-money",
+    "insiders"
+   ],
+   "weight": 3
+  },
+  "india-context": {
+   "dropped_tags": 0,
+   "phrase": "How do PSU bank and Bank Nifty stocks behave in bearish regulatory shifts?",
+   "questions": [
+    "How do PSU bank and Bank Nifty stocks behave in bearish regulatory shifts?"
+   ],
+   "tags": [
+    "bank-nifty",
+    "regulatory",
+    "bearish"
+   ],
+   "weight": 2
+  },
+  "news-reaction": {
+   "dropped_tags": 0,
+   "phrase": "Why do stocks fall on good earnings and dividend announcements (sell the news)?",
+   "questions": [
+    "Why do stocks fall on good earnings and dividend announcements (sell the news)?",
+    "How does the market discount fundamental news already known?"
+   ],
+   "tags": [
+    "sell-the-news",
+    "earnings",
+    "dividend-announcement",
+    "fundamental-analysis",
+    "news-reaction"
+   ],
+   "weight": 5
+  },
+  "trend-framework": {
+   "dropped_tags": 0,
+   "phrase": "How to recognize distribution when rallies are sold into strength?",
+   "questions": [
+    "How to recognize distribution when rallies are sold into strength?",
+    "How does the market discount future business conditions ahead of earnings?"
+   ],
+   "tags": [
+    "distribution",
+    "discounting",
+    "secondary-trend",
+    "business-cycle"
+   ],
+   "weight": 4
+  },
+  "volume": {
+   "dropped_tags": 0,
+   "phrase": "How does volume on rallies versus declines reveal supply and absorption?",
+   "questions": [
+    "How does volume on rallies versus declines reveal supply and absorption?"
+   ],
+   "tags": [
+    "volume",
+    "absorption"
+   ],
+   "weight": 2
+  }
+ },
+ "Since the new rules made Nifty contracts much bigger and cut weekly expiries to one benchmark, my usual cheap out-of-the-money call punts on Tuesday expiry now need several times the capital per lot. I still open the trading app every hour, and every business channel and Telegram tipster keeps saying Nifty will make new highs, so buy every dip. How should I think about this?": {
+  "behavioral-bias": {
+   "dropped_tags": 0,
+   "phrase": "How do authority bias and credulity toward tipsters distort trading decisions?",
+   "questions": [
+    "How do authority bias and credulity toward tipsters distort trading decisions?"
+   ],
+   "tags": [
+    "authority-bias",
+    "credulity",
+    "tipsters",
+    "confirmation-bias"
+   ],
+   "weight": 2
+  },
+  "crowd-psychology": {
+   "dropped_tags": 0,
+   "phrase": "What happens when tipsters and the crowd unanimously expect new highs, and how does consensus signal a top?",
+   "questions": [
+    "What happens when tipsters and the crowd unanimously expect new highs, and how does consensus signal a top?",
+    "How does herd behavior and social proof from tips lead the public into losses?"
+   ],
+   "tags": [
+    "tip",
+    "herd-behavior",
+    "consensus",
+    "euphoria",
+    "social-proof",
+    "extreme-sentiment"
+   ],
+   "weight": 4
+  },
+  "india-context": {
+   "dropped_tags": 0,
+   "phrase": "How do SEBI regulatory changes to F&O expiry and contracts affect retail traders?",
+   "questions": [
+    "How do SEBI regulatory changes to F&O expiry and contracts affect retail traders?"
+   ],
+   "tags": [
+    "sebi",
+    "expiry",
+    "regulatory",
+    "investor-protection"
+   ],
+   "weight": 2
+  },
+  "options": {
+   "dropped_tags": 0,
+   "phrase": "Why do out-of-the-money call options bought near expiry usually expire worthless?",
+   "questions": [
+    "Why do out-of-the-money call options bought near expiry usually expire worthless?",
+    "How does premium and breakeven affect long call buyers on expiry day?"
+   ],
+   "tags": [
+    "out-of-the-money",
+    "expiry-day",
+    "premium",
+    "breakeven",
+    "long-call"
+   ],
+   "weight": 3
+  },
+  "risk": {
+   "dropped_tags": 0,
+   "phrase": "How should position sizing adapt when the capital required per trade rises?",
+   "questions": [
+    "How should position sizing adapt when the capital required per trade rises?",
+    "Why is capital preservation more important than frequent small speculative bets?"
+   ],
+   "tags": [
+    "position-sizing",
+    "capital-preservation",
+    "ruin",
+    "risk-management",
+    "leverage"
+   ],
+   "weight": 4
+  },
+  "trader-psychology": {
+   "dropped_tags": 0,
+   "phrase": "How does gambling on cheap lottery-like bets and overtrading erode a speculator's capital?",
+   "questions": [
+    "How does gambling on cheap lottery-like bets and overtrading erode a speculator's capital?",
+    "Why does constantly watching prices and acting on fomo undermine discipline?"
+   ],
+   "tags": [
+    "gambling",
+    "overtrading",
+    "fomo",
+    "discipline",
+    "greed",
+    "speculation-vs-gambling"
+   ],
+   "weight": 5
+  }
+ },
+ "Tata Elxsi has chopped between 6,100 and 6,250 for three weeks. I've been scalping it intraday, and after brokerage and STT I'm down about 30% of my account, so I doubled my lot size to win it back. Today volume hit five times normal with price still inside the band, and Telegram groups are shouting breakout. How should I think about this?": {
+  "behavioral-bias": {
+   "dropped_tags": 0,
+   "phrase": "How do sunk cost and loss-chasing push traders to escalate after losses?",
+   "questions": [
+    "How do sunk cost and loss-chasing push traders to escalate after losses?"
+   ],
+   "tags": [
+    "sunk-cost",
+    "loss-chasing",
+    "escalation",
+    "confirmation-bias"
+   ],
+   "weight": 2
+  },
+  "crowd-psychology": {
+   "dropped_tags": 0,
+   "phrase": "Why are tips and herd excitement over a breakout often a trap for the public?",
+   "questions": [
+    "Why are tips and herd excitement over a breakout often a trap for the public?"
+   ],
+   "tags": [
+    "herd-behavior",
+    "tip",
+    "social-proof",
+    "bull-trap"
+   ],
+   "weight": 2
+  },
+  "price-action": {
+   "dropped_tags": 0,
+   "phrase": "How do you tell a real breakout from a false breakout out of a narrow range?",
+   "questions": [
+    "How do you tell a real breakout from a false breakout out of a narrow range?",
+    "When does the line of least resistance confirm a move out of a trading range?"
+   ],
+   "tags": [
+    "breakout",
+    "false-breakout",
+    "range",
+    "line-of-least-resistance",
+    "confirmation",
+    "shakeout"
+   ],
+   "weight": 3
+  },
+  "risk": {
+   "dropped_tags": 0,
+   "phrase": "How should position size be cut during a drawdown to preserve capital?",
+   "questions": [
+    "How should position size be cut during a drawdown to preserve capital?",
+    "How do commissions and execution costs make scalping a losing game?"
+   ],
+   "tags": [
+    "position-sizing",
+    "drawdown",
+    "capital-preservation",
+    "ruin",
+    "scalping",
+    "commission"
+   ],
+   "weight": 5
+  },
+  "trader-psychology": {
+   "dropped_tags": 0,
+   "phrase": "Why does doubling size after losses to win it back lead to ruin?",
+   "questions": [
+    "Why does doubling size after losses to win it back lead to ruin?",
+    "How does overtrading and churning in a dull market erode a small trader's account?"
+   ],
+   "tags": [
+    "revenge",
+    "doubling-down",
+    "overtrading",
+    "churning",
+    "desperation",
+    "loss-acceptance"
+   ],
+   "weight": 5
+  },
+  "trend-framework": {
+   "dropped_tags": 0,
+   "phrase": "Is a sideways line formation on heavy volume accumulation or distribution?",
+   "questions": [
+    "Is a sideways line formation on heavy volume accumulation or distribution?"
+   ],
+   "tags": [
+    "line-formation",
+    "accumulation",
+    "distribution",
+    "sideways"
+   ],
+   "weight": 2
+  },
+  "volume": {
+   "dropped_tags": 0,
+   "phrase": "What does heavy volume without price progress mean: absorption or distribution?",
+   "questions": [
+    "What does heavy volume without price progress mean: absorption or distribution?"
+   ],
+   "tags": [
+    "volume",
+    "absorption",
+    "large-block"
+   ],
+   "weight": 3
+  }
+ },
+ "Tata Motors fell 6% in the first hour on Thursday with no news. That hit my stop 2% below my entry, and then the stock recovered fully by the close. The quarterly numbers and guidance haven't changed. Now I'm tempted to stop using stops and just hold through dips, but a friend who does that is sitting on a 15% loss he swears he'll ride out. How should I think about this?": {
+  "behavioral-bias": {
+   "dropped_tags": 0,
+   "phrase": "How does outcome bias and recency from one stopped-out trade distort a trader's rules?",
+   "questions": [
+    "How does outcome bias and recency from one stopped-out trade distort a trader's rules?",
+    "Why do traders hold losing positions, and how do the disposition effect and loss aversion show up?"
+   ],
+   "tags": [
+    "outcome-bias",
+    "recency-bias",
+    "loss-aversion",
+    "disposition-effect",
+    "sunk-cost",
+    "rationalization"
+   ],
+   "weight": 4
+  },
+  "options": {
+   "dropped_tags": 0,
+   "phrase": "How does volatility affect where risk limits should be set?",
+   "questions": [
+    "How does volatility affect where risk limits should be set?"
+   ],
+   "tags": [
+    "volatility",
+    "risk",
+    "hedge"
+   ],
+   "weight": 2
+  },
+  "price-action": {
+   "dropped_tags": 0,
+   "phrase": "How do shakeouts and stop hunts flush weak holders before a recovery?",
+   "questions": [
+    "How do shakeouts and stop hunts flush weak holders before a recovery?",
+    "How to tell a shakeout from a real breakdown?"
+   ],
+   "tags": [
+    "shakeout",
+    "stop-hunt",
+    "false-signal",
+    "intraday",
+    "breakdown"
+   ],
+   "weight": 3
+  },
+  "risk": {
+   "dropped_tags": 0,
+   "phrase": "How should stop-loss placement account for normal volatility so a stop is not hit by noise?",
+   "questions": [
+    "How should stop-loss placement account for normal volatility so a stop is not hit by noise?",
+    "Why is cutting losses essential for capital preservation and how does refusing to use stops lead to ruin?",
+    "How should position sizing relate to stop distance?"
+   ],
+   "tags": [
+    "stop-loss",
+    "loss-cutting",
+    "position-sizing",
+    "capital-preservation",
+    "ruin",
+    "drawdown"
+   ],
+   "weight": 5
+  },
+  "trader-psychology": {
+   "dropped_tags": 0,
+   "phrase": "Why does hoping and refusing to take a loss destroy speculators?",
+   "questions": [
+    "Why does hoping and refusing to take a loss destroy speculators?",
+    "How does discipline in following rules survive one painful whipsaw?"
+   ],
+   "tags": [
+    "denial",
+    "discipline",
+    "stubbornness",
+    "loss-acceptance",
+    "hope"
+   ],
+   "weight": 3
+  }
+ },
+ "The S&P 500 keeps hitting new highs even as gold sets records and heavily indebted emerging economies struggle to refinance their dollar loans. I've been short since the summer because I'm convinced years of easy money have to end in a painful tightening, and I'm down 12%. Everyone around me says the rally can't stop, and I'm tempted to double my short. How should I think about this?": {
+  "behavioral-bias": {
+   "dropped_tags": 0,
+   "phrase": "How do sunk cost and escalation of commitment drive traders to add to losing positions?",
+   "questions": [
+    "How do sunk cost and escalation of commitment drive traders to add to losing positions?",
+    "How does confirmation bias keep a bearish thesis alive despite contrary price action?"
+   ],
+   "tags": [
+    "sunk-cost",
+    "escalation",
+    "confirmation-bias",
+    "overconfidence",
+    "loss-chasing"
+   ],
+   "weight": 3
+  },
+  "crowd-psychology": {
+   "dropped_tags": 0,
+   "phrase": "When does universal bullish consensus signal euphoria near a top, and how long can mania persist?",
+   "questions": [
+    "When does universal bullish consensus signal euphoria near a top, and how long can mania persist?"
+   ],
+   "tags": [
+    "euphoria",
+    "consensus",
+    "mania",
+    "extreme-sentiment"
+   ],
+   "weight": 2
+  },
+  "macro-intermarket": {
+   "dropped_tags": 0,
+   "phrase": "How do credit contraction and dollar debt stress in emerging markets precede equity tops?",
+   "questions": [
+    "How do credit contraction and dollar debt stress in emerging markets precede equity tops?",
+    "What does rising gold and debasement signal about monetary regimes and stocks?"
+   ],
+   "tags": [
+    "credit-contraction",
+    "debt",
+    "debasement",
+    "liquidity-crisis",
+    "interest-rate"
+   ],
+   "weight": 3
+  },
+  "risk": {
+   "dropped_tags": 0,
+   "phrase": "Why is averaging down a losing short position dangerous and how should position sizing limit it?",
+   "questions": [
+    "Why is averaging down a losing short position dangerous and how should position sizing limit it?",
+    "How should a stop-loss be used on short-selling when the market keeps making new highs?"
+   ],
+   "tags": [
+    "averaging-down",
+    "short-selling",
+    "stop-loss",
+    "position-sizing",
+    "ruin",
+    "short-squeeze"
+   ],
+   "weight": 5
+  },
+  "trader-psychology": {
+   "dropped_tags": 0,
+   "phrase": "How does stubbornness and pride of opinion lead traders to double down on a losing view?",
+   "questions": [
+    "How does stubbornness and pride of opinion lead traders to double down on a losing view?",
+    "Why do contrarian traders who are early get ruined, and what is the role of patience and loss acceptance?"
+   ],
+   "tags": [
+    "doubling-down",
+    "stubbornness",
+    "pride-of-opinion",
+    "contrarian",
+    "denial",
+    "loss-acceptance"
+   ],
+   "weight": 5
+  },
+  "trend-framework": {
+   "dropped_tags": 0,
+   "phrase": "Under Dow theory, why should a trader not fight the primary trend until a confirmed trend reversal?",
+   "questions": [
+    "Under Dow theory, why should a trader not fight the primary trend until a confirmed trend reversal?"
+   ],
+   "tags": [
+    "primary-trend",
+    "dow-theory",
+    "trend-reversal",
+    "distribution"
+   ],
+   "weight": 2
+  }
+ }
+}

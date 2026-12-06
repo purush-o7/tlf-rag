@@ -1,5 +1,10 @@
 {
  "mf-001": {
+  "hamilton-1922-stock-market-barometer/18_chapter-xix/p000/0": [
+   0,
+   0,
+   1
+  ],
   "hamilton-1922-stock-market-barometer/21_chapter-xxii/p000/1": [
    0,
    1,
@@ -85,7 +90,17 @@
    0,
    0
   ],
+  "lefevre-1923-reminiscences-of-a-stock-operator/09_r-fifteen/p008/0": [
+   1,
+   0,
+   1
+  ],
   "lefevre-1923-reminiscences-of-a-stock-operator/09_r-fifteen/p011/0": [
+   0,
+   0,
+   0
+  ],
+  "lefevre-1923-reminiscences-of-a-stock-operator/09_r-fifteen/p012/1": [
    0,
    0,
    0
@@ -104,6 +119,11 @@
    0,
    0,
    0
+  ],
+  "lefevre-1923-reminiscences-of-a-stock-operator/09_r-fifteen/p015/4": [
+   0,
+   0,
+   2
   ],
   "lefevre-1923-reminiscences-of-a-stock-operator/09_r-fifteen/p017/2": [
    0,
@@ -150,10 +170,25 @@
    1,
    2
   ],
+  "mackay-1841-extraordinary-popular-delusions/05_money-mania-the-mississippi-scheme/p010/4": [
+   1,
+   0,
+   2
+  ],
+  "mackay-1841-extraordinary-popular-delusions/05_money-mania-the-mississippi-scheme/p011/0": [
+   0,
+   0,
+   2
+  ],
   "mackay-1841-extraordinary-popular-delusions/05_money-mania-the-mississippi-scheme/p011/1": [
    0,
    0,
    2
+  ],
+  "mackay-1841-extraordinary-popular-delusions/23_the-marechal-de-rays/p001/0": [
+   2,
+   1,
+   0
   ],
   "mackay-1841-extraordinary-popular-delusions/25_centuries-present-state-of-the-science/p000/2": [
    0,
@@ -161,6 +196,11 @@
    1
   ],
   "mackay-1841-extraordinary-popular-delusions/29_george-agricola/p000/4": [
+   2,
+   0,
+   0
+  ],
+  "mackay-1841-extraordinary-popular-delusions/36_inferior-alchymists-of-the-seventeenth-century/p000/4": [
    2,
    0,
    0
@@ -185,9 +225,29 @@
    0,
    0
   ],
+  "nelson-1903-abc-of-stock-speculation/07_chapter-xv/p001/3": [
+   1,
+   1,
+   1
+  ],
   "nelson-1903-abc-of-stock-speculation/08_chapter-xviii/p002/0": [
    0,
    1,
+   1
+  ],
+  "nelson-1903-abc-of-stock-speculation/14_chapter-xxvi/p000/1": [
+   0,
+   0,
+   2
+  ],
+  "nelson-1903-abc-of-stock-speculation/14_chapter-xxvi/p000/3": [
+   0,
+   0,
+   2
+  ],
+  "nelson-1903-abc-of-stock-speculation/14_chapter-xxvi/p000/4": [
+   0,
+   0,
    1
   ],
   "nelson-1903-abc-of-stock-speculation/14_chapter-xxvi/p001/0": [
@@ -205,7 +265,22 @@
    0,
    1
   ],
+  "nelson-1903-abc-of-stock-speculation/16_chapter-xxviii/p002/0": [
+   0,
+   1,
+   1
+  ],
   "nelson-1903-abc-of-stock-speculation/20_chapter-xxxii/p000/0": [
+   0,
+   0,
+   1
+  ],
+  "nelson-1903-abc-of-stock-speculation/20_chapter-xxxii/p000/3": [
+   0,
+   0,
+   2
+  ],
+  "nelson-1903-abc-of-stock-speculation/21_chapter-xxxiii/p000/4": [
    0,
    0,
    1
@@ -240,10 +315,20 @@
    0,
    0
   ],
+  "sebi-securities-market-booklet/01_annexure/p000/0": [
+   0,
+   0,
+   0
+  ],
   "sebi-securities-market-booklet/01_annexure/p000/2": [
    0,
    0,
    0
+  ],
+  "sebi-securities-market-booklet/01_annexure/p001/1": [
+   0,
+   1,
+   1
   ],
   "sebi-securities-market-booklet/01_annexure/p001/2": [
    0,
@@ -272,6 +357,11 @@
   ],
   "sebi-securities-market-booklet/05_annexure-ii/p000/1": [
    0,
+   0,
+   0
+  ],
+  "selden-1912-psychology-of-the-stock-market/02_they/p000/1": [
+   1,
    0,
    0
   ],
@@ -310,6 +400,16 @@
   "hamilton-1922-stock-market-barometer/03_chapter-iv/p001/1": [
    0,
    2,
+   0
+  ],
+  "hamilton-1922-stock-market-barometer/06_chapter-vii/p000/1": [
+   0,
+   1,
+   0
+  ],
+  "hamilton-1922-stock-market-barometer/10_chapter-xi/p001/1": [
+   1,
+   0,
    0
   ],
   "hamilton-1922-stock-market-barometer/10_chapter-xi/p001/2": [
@@ -372,10 +472,25 @@
    0,
    1
   ],
+  "lefevre-1923-reminiscences-of-a-stock-operator/03_ted-five/p004/3": [
+   0,
+   0,
+   2
+  ],
+  "lefevre-1923-reminiscences-of-a-stock-operator/04_chaptereight/p000/0": [
+   2,
+   1,
+   1
+  ],
   "lefevre-1923-reminiscences-of-a-stock-operator/04_chaptereight/p004/0": [
    0,
    0,
    0
+  ],
+  "lefevre-1923-reminiscences-of-a-stock-operator/04_chaptereight/p006/1": [
+   0,
+   0,
+   2
   ],
   "lefevre-1923-reminiscences-of-a-stock-operator/07_r-twelve/p001/1": [
    1,
@@ -402,6 +517,11 @@
    0,
    0
   ],
+  "lefevre-1923-reminiscences-of-a-stock-operator/10_entvfour/p000/4": [
+   1,
+   0,
+   0
+  ],
   "mackay-1841-extraordinary-popular-delusions/41_present-state-of-alchymy/p000/2": [
    1,
    0,
@@ -411,6 +531,11 @@
    0,
    0,
    0
+  ],
+  "nelson-1903-abc-of-stock-speculation/01_chapter-ii/p001/2": [
+   0,
+   0,
+   2
   ],
   "nelson-1903-abc-of-stock-speculation/01_chapter-ii/p002/1": [
    0,
@@ -453,6 +578,21 @@
    0
   ],
   "nelson-1903-abc-of-stock-speculation/15_chapter-xxvil/p000/0": [
+   0,
+   0,
+   1
+  ],
+  "nelson-1903-abc-of-stock-speculation/15_chapter-xxvil/p000/3": [
+   1,
+   0,
+   2
+  ],
+  "nelson-1903-abc-of-stock-speculation/15_chapter-xxvil/p000/4": [
+   0,
+   0,
+   1
+  ],
+  "nelson-1903-abc-of-stock-speculation/16_chapter-xxviii/p001/0": [
    0,
    0,
    1
@@ -527,10 +667,20 @@
    0,
    0
   ],
+  "selden-1912-psychology-of-the-stock-market/01_inverted-reasoning-and-its-consequences/p000/1": [
+   1,
+   0,
+   0
+  ],
   "selden-1912-psychology-of-the-stock-market/02_they/p000/1": [
    0,
    0,
    1
+  ],
+  "selden-1912-psychology-of-the-stock-market/03_confusing-the-present-with-the-futurediscounting/p000/0": [
+   0,
+   1,
+   0
   ],
   "selden-1912-psychology-of-the-stock-market/03_confusing-the-present-with-the-futurediscounting/p000/1": [
    0,
@@ -546,6 +696,11 @@
    1,
    1,
    0
+  ],
+  "selden-1912-psychology-of-the-stock-market/04_confusing-the-personal-with-the-general/p000/3": [
+   0,
+   1,
+   1
   ],
   "selden-1912-psychology-of-the-stock-market/04_confusing-the-personal-with-the-general/p000/4": [
    1,
@@ -584,6 +739,11 @@
   ]
  },
  "mf-003": {
+  "hamilton-1922-stock-market-barometer/00_chapter-i/p000/3": [
+   0,
+   1,
+   0
+  ],
   "hamilton-1922-stock-market-barometer/04_chapter-v/p000/2": [
    0,
    0,
@@ -598,6 +758,11 @@
    0,
    0,
    2
+  ],
+  "hamilton-1922-stock-market-barometer/13_chapter-xiv/p000/3": [
+   0,
+   1,
+   0
   ],
   "hamilton-1922-stock-market-barometer/14_chapter-xv/p000/1": [
    0,
@@ -724,6 +889,11 @@
    2,
    0
   ],
+  "wyckoff-1910-studies-in-tape-reading/01_iooo/p001/3": [
+   0,
+   2,
+   1
+  ],
   "wyckoff-1910-studies-in-tape-reading/01_iooo/p002/0": [
    0,
    1,
@@ -737,6 +907,11 @@
   "wyckoff-1910-studies-in-tape-reading/02_sp-us/p001/0": [
    1,
    0,
+   0
+  ],
+  "wyckoff-1910-studies-in-tape-reading/02_sp-us/p001/1": [
+   0,
+   1,
    0
   ],
   "wyckoff-1910-studies-in-tape-reading/02_sp-us/p001/2": [
@@ -758,6 +933,11 @@
    0,
    1,
    0
+  ],
+  "wyckoff-1910-studies-in-tape-reading/02_sp-us/p002/2": [
+   0,
+   2,
+   1
   ],
   "wyckoff-1910-studies-in-tape-reading/02_sp-us/p003/1": [
    0,
@@ -801,10 +981,30 @@
    0,
    0
   ],
+  "hamilton-1922-stock-market-barometer/08_chapter-ix/p000/2": [
+   0,
+   1,
+   2
+  ],
   "hamilton-1922-stock-market-barometer/11_chapter-xii/p001/2": [
    0,
    0,
    0
+  ],
+  "lebon-1895-the-crowd/07_chapter-iii/p001/2": [
+   0,
+   1,
+   1
+  ],
+  "lefevre-1923-reminiscences-of-a-stock-operator/00_stock/p001/1": [
+   1,
+   0,
+   0
+  ],
+  "lefevre-1923-reminiscences-of-a-stock-operator/01_ter-two/p000/0": [
+   0,
+   0,
+   1
   ],
   "lefevre-1923-reminiscences-of-a-stock-operator/01_ter-two/p001/1": [
    0,
@@ -886,6 +1086,11 @@
    2,
    0
   ],
+  "mackay-1841-extraordinary-popular-delusions/05_money-mania-the-mississippi-scheme/p010/2": [
+   0,
+   1,
+   2
+  ],
   "mackay-1841-extraordinary-popular-delusions/45_relics/p000/2": [
    2,
    1,
@@ -906,6 +1111,11 @@
    1,
    0
   ],
+  "nelson-1903-abc-of-stock-speculation/13_chapter-xxv/p001/1": [
+   0,
+   0,
+   0
+  ],
   "nelson-1903-abc-of-stock-speculation/14_chapter-xxvi/p000/2": [
    0,
    1,
@@ -915,6 +1125,11 @@
    0,
    1,
    1
+  ],
+  "nelson-1903-abc-of-stock-speculation/16_chapter-xxviii/p000/1": [
+   0,
+   0,
+   0
   ],
   "nelson-1903-abc-of-stock-speculation/16_chapter-xxviii/p000/4": [
    0,
@@ -957,6 +1172,16 @@
    0
   ],
   "nse-nifty-banknifty-option-strategies/00_pages/p000/1": [
+   0,
+   0,
+   0
+  ],
+  "nse-nifty-banknifty-option-strategies/00_pages/p001/0": [
+   0,
+   0,
+   0
+  ],
+  "nse-nifty-banknifty-option-strategies/00_pages/p001/3": [
    0,
    0,
    0
@@ -1036,6 +1261,11 @@
    1,
    2
   ],
+  "wyckoff-1910-studies-in-tape-reading/00_library-of-the-university-of-california/p005/3": [
+   1,
+   1,
+   0
+  ],
   "wyckoff-1910-studies-in-tape-reading/02_sp-us/p005/1": [
    0,
    0,
@@ -1048,6 +1278,11 @@
   ]
  },
  "mf-005": {
+  "hamilton-1922-stock-market-barometer/01_chapter-ii/p001/0": [
+   1,
+   1,
+   0
+  ],
   "hamilton-1922-stock-market-barometer/11_chapter-xii/p001/2": [
    0,
    0,
@@ -1066,6 +1301,21 @@
   "hamilton-1922-stock-market-barometer/20_chapter-xxi/p001/2": [
    0,
    0,
+   0
+  ],
+  "hamilton-1922-stock-market-barometer/21_chapter-xxii/p001/0": [
+   0,
+   0,
+   1
+  ],
+  "lebon-1895-the-crowd/07_chapter-iii/p002/0": [
+   0,
+   2,
+   0
+  ],
+  "lebon-1895-the-crowd/07_chapter-iii/p002/1": [
+   0,
+   2,
    0
   ],
   "lefevre-1923-reminiscences-of-a-stock-operator/00_stock/p001/2": [
@@ -1098,6 +1348,11 @@
    0,
    0
   ],
+  "lefevre-1923-reminiscences-of-a-stock-operator/02_er-three/p002/1": [
+   1,
+   0,
+   0
+  ],
   "lefevre-1923-reminiscences-of-a-stock-operator/03_ted-five/p003/2": [
    0,
    0,
@@ -1112,6 +1367,11 @@
    0,
    0,
    2
+  ],
+  "lefevre-1923-reminiscences-of-a-stock-operator/04_chaptereight/p001/2": [
+   0,
+   0,
+   1
   ],
   "lefevre-1923-reminiscences-of-a-stock-operator/04_chaptereight/p004/1": [
    0,
@@ -1158,6 +1418,11 @@
    1,
    0
   ],
+  "lefevre-1923-reminiscences-of-a-stock-operator/09_r-fifteen/p006/0": [
+   0,
+   0,
+   1
+  ],
   "lefevre-1923-reminiscences-of-a-stock-operator/09_r-fifteen/p006/3": [
    0,
    0,
@@ -1174,6 +1439,11 @@
    0
   ],
   "lefevre-1923-reminiscences-of-a-stock-operator/09_r-fifteen/p007/1": [
+   1,
+   0,
+   0
+  ],
+  "lefevre-1923-reminiscences-of-a-stock-operator/09_r-fifteen/p010/2": [
    1,
    0,
    0
@@ -1207,6 +1477,16 @@
    1,
    0,
    0
+  ],
+  "lefevre-1923-reminiscences-of-a-stock-operator/09_r-fifteen/p018/1": [
+   0,
+   1,
+   1
+  ],
+  "lefevre-1923-reminiscences-of-a-stock-operator/09_r-fifteen/p018/2": [
+   0,
+   0,
+   1
   ],
   "lefevre-1923-reminiscences-of-a-stock-operator/09_r-fifteen/p018/3": [
    0,
@@ -1243,12 +1523,27 @@
    1,
    1
   ],
+  "mackay-1841-extraordinary-popular-delusions/05_money-mania-the-mississippi-scheme/p006/2": [
+   2,
+   0,
+   0
+  ],
+  "mackay-1841-extraordinary-popular-delusions/05_money-mania-the-mississippi-scheme/p011/0": [
+   1,
+   0,
+   0
+  ],
   "mackay-1841-extraordinary-popular-delusions/05_money-mania-the-mississippi-scheme/p011/2": [
    0,
    0,
    0
   ],
   "mackay-1841-extraordinary-popular-delusions/21_basil-valentine/p001/0": [
+   0,
+   0,
+   2
+  ],
+  "mackay-1841-extraordinary-popular-delusions/23_the-marechal-de-rays/p001/0": [
    0,
    0,
    2
@@ -1263,10 +1558,20 @@
    0,
    0
   ],
+  "mackay-1841-extraordinary-popular-delusions/35_borri/p000/3": [
+   0,
+   0,
+   2
+  ],
   "mackay-1841-extraordinary-popular-delusions/36_inferior-alchymists-of-the-seventeenth-century/p000/1": [
    0,
    0,
    1
+  ],
+  "mackay-1841-extraordinary-popular-delusions/36_inferior-alchymists-of-the-seventeenth-century/p000/3": [
+   2,
+   0,
+   0
   ],
   "mackay-1841-extraordinary-popular-delusions/37_jean-delisle/p000/1": [
    1,
@@ -1281,6 +1586,11 @@
   "mackay-1841-extraordinary-popular-delusions/45_relics/p003/0": [
    0,
    1,
+   0
+  ],
+  "mackay-1841-extraordinary-popular-delusions/45_relics/p046/3": [
+   2,
+   0,
    0
   ],
   "mackay-1841-extraordinary-popular-delusions/45_relics/p050/3": [
@@ -1322,6 +1632,16 @@
    0,
    0,
    1
+  ],
+  "nelson-1903-abc-of-stock-speculation/21_chapter-xxxiii/p005/1": [
+   0,
+   0,
+   1
+  ],
+  "sebi-securities-market-booklet/01_annexure/p001/1": [
+   0,
+   0,
+   0
   ],
   "selden-1912-psychology-of-the-stock-market/01_inverted-reasoning-and-its-consequences/p000/2": [
    0,
@@ -1365,10 +1685,20 @@
   ]
  },
  "mf-006": {
+  "hamilton-1922-stock-market-barometer/00_chapter-i/p000/2": [
+   0,
+   0,
+   1
+  ],
   "hamilton-1922-stock-market-barometer/08_chapter-ix/p000/1": [
    0,
    0,
    0
+  ],
+  "hamilton-1922-stock-market-barometer/12_chapter-xiii/p000/1": [
+   0,
+   1,
+   1
   ],
   "hamilton-1922-stock-market-barometer/18_chapter-xix/p000/2": [
    0,
@@ -1379,6 +1709,11 @@
    0,
    1,
    1
+  ],
+  "hamilton-1922-stock-market-barometer/21_chapter-xxii/p001/0": [
+   1,
+   0,
+   0
   ],
   "lefevre-1923-reminiscences-of-a-stock-operator/01_ter-two/p000/0": [
    2,
@@ -1395,7 +1730,17 @@
    0,
    0
   ],
+  "lefevre-1923-reminiscences-of-a-stock-operator/02_er-three/p000/2": [
+   0,
+   0,
+   1
+  ],
   "lefevre-1923-reminiscences-of-a-stock-operator/03_ted-five/p004/0": [
+   0,
+   0,
+   1
+  ],
+  "lefevre-1923-reminiscences-of-a-stock-operator/03_ted-five/p004/3": [
    0,
    0,
    1
@@ -1460,6 +1805,11 @@
    1,
    1
   ],
+  "lefevre-1923-reminiscences-of-a-stock-operator/09_r-fifteen/p002/1": [
+   0,
+   0,
+   1
+  ],
   "lefevre-1923-reminiscences-of-a-stock-operator/09_r-fifteen/p006/4": [
    0,
    0,
@@ -1490,6 +1840,16 @@
    2,
    1
   ],
+  "lefevre-1923-reminiscences-of-a-stock-operator/09_r-fifteen/p017/2": [
+   0,
+   0,
+   1
+  ],
+  "lefevre-1923-reminiscences-of-a-stock-operator/09_r-fifteen/p018/0": [
+   0,
+   1,
+   1
+  ],
   "lefevre-1923-reminiscences-of-a-stock-operator/10_entvfour/p000/4": [
    0,
    1,
@@ -1510,6 +1870,11 @@
    0,
    2
   ],
+  "nelson-1903-abc-of-stock-speculation/02_chapter-viii/p000/2": [
+   0,
+   0,
+   1
+  ],
   "nelson-1903-abc-of-stock-speculation/04_chapter-x/p000/1": [
    0,
    0,
@@ -1519,6 +1884,11 @@
    0,
    0,
    1
+  ],
+  "nelson-1903-abc-of-stock-speculation/06_chapter-xii/p000/0": [
+   1,
+   0,
+   0
   ],
   "nelson-1903-abc-of-stock-speculation/06_chapter-xii/p000/1": [
    1,
@@ -1540,13 +1910,33 @@
    0,
    0
   ],
+  "nelson-1903-abc-of-stock-speculation/15_chapter-xxvil/p000/1": [
+   0,
+   0,
+   1
+  ],
   "nelson-1903-abc-of-stock-speculation/15_chapter-xxvil/p000/2": [
    0,
    0,
    1
   ],
+  "nelson-1903-abc-of-stock-speculation/15_chapter-xxvil/p000/3": [
+   0,
+   0,
+   0
+  ],
+  "nelson-1903-abc-of-stock-speculation/16_chapter-xxviii/p000/4": [
+   1,
+   0,
+   1
+  ],
   "nelson-1903-abc-of-stock-speculation/16_chapter-xxviii/p001/0": [
    1,
+   0,
+   0
+  ],
+  "nelson-1903-abc-of-stock-speculation/16_chapter-xxviii/p001/4": [
+   0,
    0,
    0
   ],
@@ -1561,6 +1951,11 @@
    0
   ],
   "nelson-1903-abc-of-stock-speculation/21_chapter-xxxiii/p001/4": [
+   0,
+   0,
+   1
+  ],
+  "nelson-1903-abc-of-stock-speculation/21_chapter-xxxiii/p002/0": [
    0,
    0,
    1
@@ -1599,6 +1994,11 @@
    0,
    1,
    0
+  ],
+  "selden-1912-psychology-of-the-stock-market/04_confusing-the-personal-with-the-general/p000/3": [
+   0,
+   0,
+   1
   ],
   "selden-1912-psychology-of-the-stock-market/04_confusing-the-personal-with-the-general/p001/0": [
    0,
@@ -1650,6 +2050,11 @@
    1,
    0
   ],
+  "wyckoff-1910-studies-in-tape-reading/02_sp-us/p000/1": [
+   0,
+   1,
+   0
+  ],
   "wyckoff-1910-studies-in-tape-reading/02_sp-us/p001/1": [
    0,
    1,
@@ -1660,6 +2065,11 @@
    1,
    1
   ],
+  "wyckoff-1910-studies-in-tape-reading/02_sp-us/p003/4": [
+   0,
+   1,
+   0
+  ],
   "wyckoff-1910-studies-in-tape-reading/02_sp-us/p004/1": [
    0,
    1,
@@ -1669,6 +2079,11 @@
    0,
    0,
    1
+  ],
+  "wyckoff-1910-studies-in-tape-reading/02_sp-us/p005/3": [
+   0,
+   1,
+   0
   ],
   "wyckoff-1910-studies-in-tape-reading/03_at-the-offered/p000/2": [
    0,
@@ -1687,6 +2102,11 @@
    1,
    2
   ],
+  "hamilton-1922-stock-market-barometer/06_chapter-vii/p000/0": [
+   0,
+   0,
+   1
+  ],
   "hamilton-1922-stock-market-barometer/07_chapter-viii/p000/0": [
    0,
    0,
@@ -1701,6 +2121,11 @@
    0,
    0,
    1
+  ],
+  "hamilton-1922-stock-market-barometer/14_chapter-xv/p000/1": [
+   1,
+   0,
+   0
   ],
   "hamilton-1922-stock-market-barometer/20_chapter-xxi/p000/0": [
    1,
@@ -1728,6 +2153,11 @@
    1
   ],
   "lefevre-1923-reminiscences-of-a-stock-operator/04_chaptereight/p002/3": [
+   0,
+   0,
+   0
+  ],
+  "lefevre-1923-reminiscences-of-a-stock-operator/04_chaptereight/p003/0": [
    0,
    0,
    0
@@ -1777,15 +2207,30 @@
    0,
    0
   ],
+  "lefevre-1923-reminiscences-of-a-stock-operator/09_r-fifteen/p012/4": [
+   1,
+   0,
+   2
+  ],
   "lefevre-1923-reminiscences-of-a-stock-operator/09_r-fifteen/p016/1": [
    2,
    0,
+   0
+  ],
+  "lefevre-1923-reminiscences-of-a-stock-operator/09_r-fifteen/p016/3": [
+   1,
+   2,
    0
   ],
   "lefevre-1923-reminiscences-of-a-stock-operator/09_r-fifteen/p018/3": [
    1,
    1,
    0
+  ],
+  "lefevre-1923-reminiscences-of-a-stock-operator/10_entvfour/p000/4": [
+   1,
+   0,
+   1
   ],
   "mackay-1841-extraordinary-popular-delusions/45_relics/p055/3": [
    0,
@@ -1842,6 +2287,11 @@
    0,
    1
   ],
+  "nelson-1903-abc-of-stock-speculation/21_chapter-xxxiii/p001/0": [
+   1,
+   0,
+   0
+  ],
   "nelson-1903-abc-of-stock-speculation/21_chapter-xxxiii/p001/2": [
    1,
    0,
@@ -1897,6 +2347,11 @@
    2,
    0
   ],
+  "selden-1912-psychology-of-the-stock-market/04_confusing-the-personal-with-the-general/p000/4": [
+   0,
+   0,
+   0
+  ],
   "selden-1912-psychology-of-the-stock-market/04_confusing-the-personal-with-the-general/p001/0": [
    0,
    1,
@@ -1932,6 +2387,16 @@
    0,
    0
   ],
+  "wyckoff-1910-studies-in-tape-reading/00_library-of-the-university-of-california/p007/4": [
+   1,
+   0,
+   0
+  ],
+  "wyckoff-1910-studies-in-tape-reading/01_iooo/p000/0": [
+   1,
+   0,
+   0
+  ],
   "wyckoff-1910-studies-in-tape-reading/01_iooo/p000/1": [
    1,
    0,
@@ -1951,6 +2416,11 @@
    1,
    0,
    1
+  ],
+  "wyckoff-1910-studies-in-tape-reading/01_iooo/p001/3": [
+   1,
+   0,
+   0
   ],
   "wyckoff-1910-studies-in-tape-reading/01_iooo/p001/4": [
    0,
@@ -2013,6 +2483,11 @@
    0,
    1,
    0
+  ],
+  "hamilton-1922-stock-market-barometer/21_chapter-xxii/p001/0": [
+   1,
+   0,
+   1
   ],
   "hamilton-1922-stock-market-barometer/21_chapter-xxii/p001/4": [
    1,
@@ -2204,6 +2679,16 @@
    0,
    0
   ],
+  "nelson-1903-abc-of-stock-speculation/06_chapter-xii/p001/1": [
+   2,
+   0,
+   0
+  ],
+  "nelson-1903-abc-of-stock-speculation/14_chapter-xxvi/p000/4": [
+   0,
+   0,
+   1
+  ],
   "nelson-1903-abc-of-stock-speculation/15_chapter-xxvil/p000/0": [
    1,
    0,
@@ -2269,6 +2754,16 @@
    0,
    0
   ],
+  "selden-1912-psychology-of-the-stock-market/00_the-speculative-cycle/p000/3": [
+   0,
+   1,
+   0
+  ],
+  "selden-1912-psychology-of-the-stock-market/01_inverted-reasoning-and-its-consequences/p000/3": [
+   0,
+   1,
+   0
+  ],
   "selden-1912-psychology-of-the-stock-market/02_they/p000/1": [
    0,
    0,
@@ -2284,10 +2779,20 @@
    1,
    1
   ],
+  "selden-1912-psychology-of-the-stock-market/04_confusing-the-personal-with-the-general/p000/0": [
+   1,
+   0,
+   1
+  ],
   "selden-1912-psychology-of-the-stock-market/04_confusing-the-personal-with-the-general/p000/3": [
    1,
    0,
    1
+  ],
+  "wyckoff-1910-studies-in-tape-reading/00_library-of-the-university-of-california/p005/4": [
+   1,
+   0,
+   0
   ],
   "wyckoff-1910-studies-in-tape-reading/00_library-of-the-university-of-california/p006/2": [
    2,
@@ -2336,6 +2841,11 @@
    0,
    1
   ],
+  "hamilton-1922-stock-market-barometer/21_chapter-xxii/p001/0": [
+   1,
+   0,
+   0
+  ],
   "hamilton-1922-stock-market-barometer/21_chapter-xxii/p001/4": [
    1,
    0,
@@ -2348,6 +2858,11 @@
   ],
   "lefevre-1923-reminiscences-of-a-stock-operator/01_ter-two/p000/2": [
    1,
+   0,
+   0
+  ],
+  "lefevre-1923-reminiscences-of-a-stock-operator/02_er-three/p000/1": [
+   0,
    0,
    0
   ],
@@ -2391,6 +2906,11 @@
    0,
    0
   ],
+  "lefevre-1923-reminiscences-of-a-stock-operator/04_chaptereight/p007/0": [
+   1,
+   0,
+   0
+  ],
   "lefevre-1923-reminiscences-of-a-stock-operator/07_r-twelve/p001/1": [
    1,
    0,
@@ -2415,6 +2935,11 @@
    0,
    0,
    2
+  ],
+  "lefevre-1923-reminiscences-of-a-stock-operator/09_r-fifteen/p006/0": [
+   1,
+   0,
+   0
   ],
   "lefevre-1923-reminiscences-of-a-stock-operator/09_r-fifteen/p006/1": [
    0,
@@ -2506,6 +3031,11 @@
    0,
    0
   ],
+  "mackay-1841-extraordinary-popular-delusions/35_borri/p000/3": [
+   2,
+   0,
+   0
+  ],
   "nelson-1903-abc-of-stock-speculation/01_chapter-ii/p002/1": [
    0,
    0,
@@ -2521,8 +3051,23 @@
    0,
    0
   ],
+  "nelson-1903-abc-of-stock-speculation/06_chapter-xii/p001/1": [
+   0,
+   0,
+   0
+  ],
+  "nelson-1903-abc-of-stock-speculation/08_chapter-xviii/p001/3": [
+   1,
+   0,
+   0
+  ],
   "nelson-1903-abc-of-stock-speculation/16_chapter-xxviii/p001/0": [
    2,
+   0,
+   0
+  ],
+  "nelson-1903-abc-of-stock-speculation/16_chapter-xxviii/p001/3": [
+   1,
    0,
    0
   ],
@@ -2531,10 +3076,30 @@
    0,
    0
   ],
+  "nelson-1903-abc-of-stock-speculation/21_chapter-xxxiii/p000/4": [
+   0,
+   0,
+   2
+  ],
   "nelson-1903-abc-of-stock-speculation/21_chapter-xxxiii/p001/0": [
    0,
    1,
    2
+  ],
+  "nelson-1903-abc-of-stock-speculation/21_chapter-xxxiii/p003/4": [
+   1,
+   0,
+   1
+  ],
+  "nelson-1903-abc-of-stock-speculation/21_chapter-xxxiii/p005/1": [
+   2,
+   0,
+   0
+  ],
+  "selden-1912-psychology-of-the-stock-market/00_the-speculative-cycle/p001/1": [
+   0,
+   1,
+   1
   ],
   "selden-1912-psychology-of-the-stock-market/00_the-speculative-cycle/p001/2": [
    1,
@@ -2566,6 +3131,11 @@
    0,
    0
   ],
+  "selden-1912-psychology-of-the-stock-market/04_confusing-the-personal-with-the-general/p000/3": [
+   2,
+   0,
+   0
+  ],
   "selden-1912-psychology-of-the-stock-market/04_confusing-the-personal-with-the-general/p000/4": [
    2,
    0,
@@ -2587,6 +3157,16 @@
    0
   ],
   "selden-1912-psychology-of-the-stock-market/07_the-mental-attitude-of-the-individual/p000/3": [
+   1,
+   0,
+   0
+  ],
+  "wyckoff-1910-studies-in-tape-reading/00_library-of-the-university-of-california/p006/0": [
+   0,
+   0,
+   0
+  ],
+  "wyckoff-1910-studies-in-tape-reading/00_library-of-the-university-of-california/p006/2": [
    1,
    0,
    0
@@ -2633,9 +3213,19 @@
    2,
    0
   ],
+  "hamilton-1922-stock-market-barometer/13_chapter-xiv/p000/4": [
+   0,
+   0,
+   0
+  ],
   "hamilton-1922-stock-market-barometer/14_chapter-xv/p000/1": [
    0,
    1,
+   0
+  ],
+  "hamilton-1922-stock-market-barometer/18_chapter-xix/p000/2": [
+   1,
+   0,
    0
   ],
   "hamilton-1922-stock-market-barometer/18_chapter-xix/p001/0": [
@@ -2683,6 +3273,16 @@
    0,
    1
   ],
+  "lefevre-1923-reminiscences-of-a-stock-operator/09_r-fifteen/p005/2": [
+   0,
+   0,
+   0
+  ],
+  "lefevre-1923-reminiscences-of-a-stock-operator/09_r-fifteen/p005/3": [
+   0,
+   0,
+   0
+  ],
   "lefevre-1923-reminiscences-of-a-stock-operator/09_r-fifteen/p006/2": [
    0,
    0,
@@ -2703,6 +3303,11 @@
    1,
    1
   ],
+  "mackay-1841-extraordinary-popular-delusions/07_fsa/p001/2": [
+   1,
+   1,
+   1
+  ],
   "nelson-1903-abc-of-stock-speculation/01_chapter-ii/p002/2": [
    0,
    1,
@@ -2713,6 +3318,11 @@
    1,
    2
   ],
+  "nelson-1903-abc-of-stock-speculation/14_chapter-xxvi/p000/4": [
+   1,
+   0,
+   1
+  ],
   "nelson-1903-abc-of-stock-speculation/15_chapter-xxvil/p000/3": [
    0,
    0,
@@ -2722,6 +3332,16 @@
    1,
    0,
    1
+  ],
+  "nelson-1903-abc-of-stock-speculation/18_chapter-xxx/p000/2": [
+   1,
+   1,
+   0
+  ],
+  "nelson-1903-abc-of-stock-speculation/19_chapter-xxxi/p000/2": [
+   0,
+   2,
+   0
   ],
   "nelson-1903-abc-of-stock-speculation/21_chapter-xxxiii/p000/4": [
    1,
@@ -2788,6 +3408,11 @@
    0,
    0
   ],
+  "selden-1912-psychology-of-the-stock-market/00_the-speculative-cycle/p000/3": [
+   1,
+   1,
+   1
+  ],
   "selden-1912-psychology-of-the-stock-market/00_the-speculative-cycle/p000/4": [
    1,
    1,
@@ -2817,6 +3442,16 @@
    0,
    0,
    1
+  ],
+  "selden-1912-psychology-of-the-stock-market/04_confusing-the-personal-with-the-general/p001/0": [
+   0,
+   0,
+   2
+  ],
+  "selden-1912-psychology-of-the-stock-market/04_confusing-the-personal-with-the-general/p001/2": [
+   0,
+   0,
+   2
   ],
   "selden-1912-psychology-of-the-stock-market/05_the-panic-and-the-boom/p000/3": [
    0,
@@ -2868,6 +3503,11 @@
    1,
    0
   ],
+  "wyckoff-1910-studies-in-tape-reading/01_iooo/p001/3": [
+   1,
+   1,
+   0
+  ],
   "wyckoff-1910-studies-in-tape-reading/02_sp-us/p003/4": [
    0,
    0,
@@ -2885,6 +3525,11 @@
    2,
    2
   ],
+  "hamilton-1922-stock-market-barometer/18_chapter-xix/p001/0": [
+   0,
+   2,
+   1
+  ],
   "hamilton-1922-stock-market-barometer/21_chapter-xxii/p000/1": [
    0,
    1,
@@ -2895,8 +3540,18 @@
    0,
    0
   ],
+  "hamilton-1922-stock-market-barometer/21_chapter-xxii/p001/1": [
+   0,
+   0,
+   1
+  ],
   "lebon-1895-the-crowd/02_chapter-ii/p000/1": [
    0,
+   0,
+   0
+  ],
+  "lebon-1895-the-crowd/07_chapter-iii/p001/2": [
+   1,
    0,
    0
   ],
@@ -2945,6 +3600,11 @@
    1,
    0
   ],
+  "lefevre-1923-reminiscences-of-a-stock-operator/09_r-fifteen/p010/0": [
+   0,
+   1,
+   2
+  ],
   "lefevre-1923-reminiscences-of-a-stock-operator/09_r-fifteen/p011/0": [
    1,
    1,
@@ -2970,12 +3630,37 @@
    0,
    2
   ],
+  "lefevre-1923-reminiscences-of-a-stock-operator/09_r-fifteen/p015/3": [
+   0,
+   1,
+   0
+  ],
+  "lefevre-1923-reminiscences-of-a-stock-operator/09_r-fifteen/p017/2": [
+   0,
+   0,
+   0
+  ],
   "lefevre-1923-reminiscences-of-a-stock-operator/09_r-fifteen/p017/3": [
    0,
    2,
    0
   ],
+  "lefevre-1923-reminiscences-of-a-stock-operator/09_r-fifteen/p017/4": [
+   0,
+   1,
+   0
+  ],
+  "lefevre-1923-reminiscences-of-a-stock-operator/10_entvfour/p000/1": [
+   0,
+   1,
+   2
+  ],
   "lefevre-1923-reminiscences-of-a-stock-operator/10_entvfour/p000/2": [
+   0,
+   0,
+   0
+  ],
+  "lefevre-1923-reminiscences-of-a-stock-operator/10_entvfour/p000/4": [
    0,
    0,
    0
@@ -2995,6 +3680,11 @@
    0,
    0
   ],
+  "mackay-1841-extraordinary-popular-delusions/05_money-mania-the-mississippi-scheme/p010/2": [
+   1,
+   0,
+   0
+  ],
   "mackay-1841-extraordinary-popular-delusions/05_money-mania-the-mississippi-scheme/p010/4": [
    1,
    1,
@@ -3002,6 +3692,11 @@
   ],
   "mackay-1841-extraordinary-popular-delusions/06_list-of-bubbles/p000/1": [
    0,
+   0,
+   0
+  ],
+  "mackay-1841-extraordinary-popular-delusions/07_fsa/p001/2": [
+   1,
    0,
    0
   ],
@@ -3017,6 +3712,11 @@
   ],
   "nelson-1903-abc-of-stock-speculation/08_chapter-xviii/p002/4": [
    1,
+   0,
+   0
+  ],
+  "nelson-1903-abc-of-stock-speculation/14_chapter-xxvi/p000/4": [
+   0,
    0,
    0
   ],
@@ -3040,10 +3740,30 @@
    1,
    0
   ],
+  "nelson-1903-abc-of-stock-speculation/18_chapter-xxx/p000/1": [
+   0,
+   1,
+   0
+  ],
+  "nelson-1903-abc-of-stock-speculation/18_chapter-xxx/p000/2": [
+   0,
+   2,
+   1
+  ],
   "nelson-1903-abc-of-stock-speculation/18_chapter-xxx/p000/4": [
    1,
    2,
    0
+  ],
+  "nelson-1903-abc-of-stock-speculation/21_chapter-xxxiii/p000/4": [
+   0,
+   1,
+   0
+  ],
+  "nelson-1903-abc-of-stock-speculation/21_chapter-xxxiii/p001/1": [
+   0,
+   2,
+   1
   ],
   "nelson-1903-abc-of-stock-speculation/21_chapter-xxxiii/p001/3": [
    0,
@@ -3125,6 +3845,11 @@
    1,
    0
   ],
+  "wyckoff-1910-studies-in-tape-reading/01_iooo/p001/3": [
+   0,
+   1,
+   1
+  ],
   "wyckoff-1910-studies-in-tape-reading/02_sp-us/p000/1": [
    0,
    1,
@@ -3136,6 +3861,16 @@
    0,
    1,
    0
+  ],
+  "hamilton-1922-stock-market-barometer/07_chapter-viii/p000/1": [
+   0,
+   0,
+   1
+  ],
+  "hamilton-1922-stock-market-barometer/14_chapter-xv/p000/1": [
+   0,
+   1,
+   1
   ],
   "hamilton-1922-stock-market-barometer/16_chapter-xvii/p001/2": [
    0,
@@ -3212,6 +3947,11 @@
    0,
    1
   ],
+  "lefevre-1923-reminiscences-of-a-stock-operator/09_r-fifteen/p001/3": [
+   0,
+   1,
+   0
+  ],
   "lefevre-1923-reminiscences-of-a-stock-operator/09_r-fifteen/p002/0": [
    0,
    1,
@@ -3232,6 +3972,11 @@
    1,
    0
   ],
+  "lefevre-1923-reminiscences-of-a-stock-operator/09_r-fifteen/p013/2": [
+   0,
+   0,
+   0
+  ],
   "lefevre-1923-reminiscences-of-a-stock-operator/09_r-fifteen/p015/0": [
    0,
    1,
@@ -3243,6 +3988,16 @@
    0
   ],
   "lefevre-1923-reminiscences-of-a-stock-operator/09_r-fifteen/p016/2": [
+   1,
+   1,
+   0
+  ],
+  "lefevre-1923-reminiscences-of-a-stock-operator/09_r-fifteen/p017/2": [
+   1,
+   0,
+   1
+  ],
+  "lefevre-1923-reminiscences-of-a-stock-operator/09_r-fifteen/p017/4": [
    1,
    1,
    0
@@ -3312,10 +4067,25 @@
    0,
    0
   ],
+  "nelson-1903-abc-of-stock-speculation/14_chapter-xxvi/p000/4": [
+   1,
+   0,
+   1
+  ],
   "nelson-1903-abc-of-stock-speculation/16_chapter-xxviii/p001/4": [
    0,
    1,
    1
+  ],
+  "nelson-1903-abc-of-stock-speculation/18_chapter-xxx/p000/1": [
+   1,
+   1,
+   0
+  ],
+  "nelson-1903-abc-of-stock-speculation/18_chapter-xxx/p000/2": [
+   0,
+   1,
+   0
   ],
   "nelson-1903-abc-of-stock-speculation/18_chapter-xxx/p000/4": [
    1,
@@ -3326,6 +4096,21 @@
    0,
    0,
    1
+  ],
+  "nelson-1903-abc-of-stock-speculation/21_chapter-xxxiii/p000/4": [
+   1,
+   2,
+   0
+  ],
+  "nelson-1903-abc-of-stock-speculation/21_chapter-xxxiii/p001/0": [
+   0,
+   1,
+   0
+  ],
+  "nelson-1903-abc-of-stock-speculation/21_chapter-xxxiii/p001/1": [
+   1,
+   1,
+   0
   ],
   "nelson-1903-abc-of-stock-speculation/21_chapter-xxxiii/p001/2": [
    0,
@@ -3350,6 +4135,11 @@
   "nelson-1903-abc-of-stock-speculation/21_chapter-xxxiii/p002/3": [
    0,
    1,
+   0
+  ],
+  "nelson-1903-abc-of-stock-speculation/21_chapter-xxxiii/p005/3": [
+   0,
+   2,
    0
   ],
   "nelson-1903-abc-of-stock-speculation/21_chapter-xxxiii/p006/1": [
@@ -3400,6 +4190,16 @@
   "wyckoff-1910-studies-in-tape-reading/01_iooo/p000/4": [
    0,
    1,
+   0
+  ],
+  "wyckoff-1910-studies-in-tape-reading/01_iooo/p001/2": [
+   0,
+   0,
+   0
+  ],
+  "wyckoff-1910-studies-in-tape-reading/01_iooo/p001/3": [
+   0,
+   2,
    0
   ],
   "wyckoff-1910-studies-in-tape-reading/01_iooo/p002/0": [
@@ -3494,6 +4294,11 @@
    0,
    0
   ],
+  "lefevre-1923-reminiscences-of-a-stock-operator/05_er-eleven/p000/0": [
+   1,
+   0,
+   0
+  ],
   "lefevre-1923-reminiscences-of-a-stock-operator/05_er-eleven/p001/2": [
    1,
    0,
@@ -3519,10 +4324,20 @@
    1,
    0
   ],
+  "lefevre-1923-reminiscences-of-a-stock-operator/09_r-fifteen/p008/2": [
+   2,
+   0,
+   0
+  ],
   "lefevre-1923-reminiscences-of-a-stock-operator/09_r-fifteen/p008/3": [
    2,
    0,
    0
+  ],
+  "lefevre-1923-reminiscences-of-a-stock-operator/09_r-fifteen/p010/3": [
+   0,
+   0,
+   1
   ],
   "lefevre-1923-reminiscences-of-a-stock-operator/09_r-fifteen/p011/0": [
    0,
@@ -3533,6 +4348,11 @@
    0,
    0,
    2
+  ],
+  "nelson-1903-abc-of-stock-speculation/01_chapter-ii/p002/2": [
+   0,
+   0,
+   0
   ],
   "nelson-1903-abc-of-stock-speculation/04_chapter-x/p000/4": [
    0,
@@ -3579,6 +4399,11 @@
    0,
    1
   ],
+  "nelson-1903-abc-of-stock-speculation/18_chapter-xxx/p000/2": [
+   0,
+   1,
+   0
+  ],
   "nelson-1903-abc-of-stock-speculation/21_chapter-xxxiii/p000/4": [
    0,
    2,
@@ -3594,6 +4419,16 @@
    1,
    0
   ],
+  "nelson-1903-abc-of-stock-speculation/21_chapter-xxxiii/p001/4": [
+   0,
+   1,
+   0
+  ],
+  "nelson-1903-abc-of-stock-speculation/21_chapter-xxxiii/p003/1": [
+   0,
+   1,
+   0
+  ],
   "nse-2024-fo-rationalisation-circular/00_full-text/p000/0": [
    0,
    0,
@@ -3605,6 +4440,11 @@
    0
   ],
   "nse-nifty-banknifty-option-strategies/00_pages/p001/4": [
+   0,
+   0,
+   0
+  ],
+  "sebi-2024-index-derivatives-circular-mirror/00_full-text/p000/0": [
    0,
    0,
    0
@@ -3627,6 +4467,11 @@
   "selden-1912-psychology-of-the-stock-market/00_the-speculative-cycle/p000/3": [
    0,
    2,
+   0
+  ],
+  "selden-1912-psychology-of-the-stock-market/00_the-speculative-cycle/p001/0": [
+   0,
+   0,
    0
   ],
   "selden-1912-psychology-of-the-stock-market/00_the-speculative-cycle/p001/1": [
@@ -3653,6 +4498,11 @@
    0,
    0,
    0
+  ],
+  "wyckoff-1910-studies-in-tape-reading/02_sp-us/p006/0": [
+   0,
+   0,
+   0
   ]
  },
  "mf-014": {
@@ -3661,7 +4511,22 @@
    2,
    0
   ],
+  "hamilton-1922-stock-market-barometer/09_chapter-x/p000/0": [
+   0,
+   0,
+   0
+  ],
+  "lebon-1895-the-crowd/01_chapter-i/p001/0": [
+   0,
+   0,
+   0
+  ],
   "lefevre-1923-reminiscences-of-a-stock-operator/00_stock/p002/0": [
+   0,
+   0,
+   0
+  ],
+  "lefevre-1923-reminiscences-of-a-stock-operator/01_ter-two/p000/0": [
    0,
    0,
    0
@@ -3686,6 +4551,21 @@
    0,
    0
   ],
+  "lefevre-1923-reminiscences-of-a-stock-operator/07_r-twelve/p002/0": [
+   0,
+   0,
+   0
+  ],
+  "lefevre-1923-reminiscences-of-a-stock-operator/07_r-twelve/p002/1": [
+   0,
+   1,
+   0
+  ],
+  "lefevre-1923-reminiscences-of-a-stock-operator/09_r-fifteen/p002/1": [
+   0,
+   0,
+   0
+  ],
   "lefevre-1923-reminiscences-of-a-stock-operator/09_r-fifteen/p006/3": [
    0,
    0,
@@ -3706,6 +4586,16 @@
    0,
    0
   ],
+  "nelson-1903-abc-of-stock-speculation/03_chapter-ix/p000/2": [
+   0,
+   0,
+   0
+  ],
+  "nelson-1903-abc-of-stock-speculation/05_chapter-xi/p000/2": [
+   0,
+   0,
+   1
+  ],
   "nelson-1903-abc-of-stock-speculation/08_chapter-xviii/p000/1": [
    0,
    2,
@@ -3716,13 +4606,38 @@
    1,
    0
   ],
+  "nelson-1903-abc-of-stock-speculation/12_chapter-xxiv/p001/1": [
+   0,
+   1,
+   1
+  ],
   "nelson-1903-abc-of-stock-speculation/15_chapter-xxvil/p000/0": [
    0,
    0,
    0
   ],
+  "nelson-1903-abc-of-stock-speculation/15_chapter-xxvil/p000/3": [
+   0,
+   0,
+   1
+  ],
+  "nelson-1903-abc-of-stock-speculation/21_chapter-xxxiii/p004/4": [
+   0,
+   2,
+   0
+  ],
+  "nelson-1903-abc-of-stock-speculation/21_chapter-xxxiii/p005/4": [
+   0,
+   1,
+   0
+  ],
   "nse-2024-fo-rationalisation-circular/00_full-text/p000/0": [
    1,
+   0,
+   0
+  ],
+  "nse-2024-fo-rationalisation-circular/00_full-text/p000/1": [
+   0,
    0,
    0
   ],
@@ -3816,6 +4731,11 @@
    0,
    0
   ],
+  "sebi-2024-index-derivatives-circular-mirror/00_full-text/p000/2": [
+   0,
+   0,
+   0
+  ],
   "sebi-2024-index-derivatives-circular-mirror/00_full-text/p000/4": [
    1,
    0,
@@ -3824,6 +4744,11 @@
   "selden-1912-psychology-of-the-stock-market/00_the-speculative-cycle/p001/0": [
    0,
    1,
+   0
+  ],
+  "selden-1912-psychology-of-the-stock-market/03_confusing-the-present-with-the-futurediscounting/p000/1": [
+   0,
+   0,
    0
   ],
   "selden-1912-psychology-of-the-stock-market/03_confusing-the-present-with-the-futurediscounting/p001/0": [
@@ -3840,6 +4765,26 @@
    0,
    1,
    0
+  ],
+  "selden-1912-psychology-of-the-stock-market/07_the-mental-attitude-of-the-individual/p000/0": [
+   0,
+   0,
+   0
+  ],
+  "wyckoff-1910-studies-in-tape-reading/00_library-of-the-university-of-california/p006/2": [
+   0,
+   0,
+   1
+  ],
+  "wyckoff-1910-studies-in-tape-reading/02_sp-us/p001/0": [
+   0,
+   1,
+   0
+  ],
+  "wyckoff-1910-studies-in-tape-reading/02_sp-us/p005/3": [
+   0,
+   0,
+   0
   ]
  },
  "mf-015": {
@@ -3849,6 +4794,11 @@
    0
   ],
   "hamilton-1922-stock-market-barometer/18_chapter-xix/p000/4": [
+   0,
+   0,
+   0
+  ],
+  "hamilton-1922-stock-market-barometer/21_chapter-xxii/p001/0": [
    0,
    0,
    0
@@ -3928,6 +4878,11 @@
    0,
    0
   ],
+  "lefevre-1923-reminiscences-of-a-stock-operator/09_r-fifteen/p001/1": [
+   0,
+   0,
+   1
+  ],
   "lefevre-1923-reminiscences-of-a-stock-operator/09_r-fifteen/p002/0": [
    0,
    0,
@@ -3968,6 +4923,11 @@
    0,
    1
   ],
+  "lefevre-1923-reminiscences-of-a-stock-operator/09_r-fifteen/p011/0": [
+   0,
+   0,
+   1
+  ],
   "lefevre-1923-reminiscences-of-a-stock-operator/09_r-fifteen/p011/3": [
    0,
    0,
@@ -3987,6 +4947,11 @@
    0,
    1,
    0
+  ],
+  "lefevre-1923-reminiscences-of-a-stock-operator/09_r-fifteen/p018/0": [
+   0,
+   0,
+   1
   ],
   "lefevre-1923-reminiscences-of-a-stock-operator/09_r-fifteen/p018/2": [
    0,
@@ -4058,6 +5023,11 @@
    1,
    0
   ],
+  "nelson-1903-abc-of-stock-speculation/14_chapter-xxvi/p000/3": [
+   1,
+   2,
+   0
+  ],
   "nelson-1903-abc-of-stock-speculation/16_chapter-xxviii/p001/0": [
    0,
    0,
@@ -4077,6 +5047,11 @@
    0,
    0,
    0
+  ],
+  "nelson-1903-abc-of-stock-speculation/20_chapter-xxxii/p000/3": [
+   1,
+   1,
+   2
   ],
   "nelson-1903-abc-of-stock-speculation/21_chapter-xxxiii/p000/0": [
    0,
@@ -4108,6 +5083,11 @@
    0,
    0
   ],
+  "sebi-securities-market-booklet/01_annexure/p000/0": [
+   0,
+   0,
+   0
+  ],
   "sebi-securities-market-booklet/01_annexure/p000/2": [
    0,
    0,
@@ -4119,6 +5099,11 @@
    0
   ],
   "sebi-securities-market-booklet/03_identity-card/p002/3": [
+   1,
+   0,
+   0
+  ],
+  "sebi-securities-market-booklet/03_identity-card/p002/4": [
    1,
    0,
    0
@@ -4200,6 +5185,11 @@
    0,
    2
   ],
+  "lefevre-1923-reminiscences-of-a-stock-operator/03_ted-five/p001/3": [
+   0,
+   0,
+   1
+  ],
   "lefevre-1923-reminiscences-of-a-stock-operator/04_chaptereight/p001/2": [
    0,
    1,
@@ -4230,6 +5220,11 @@
    0,
    0
   ],
+  "lefevre-1923-reminiscences-of-a-stock-operator/08_fourteen/p001/1": [
+   0,
+   0,
+   0
+  ],
   "lefevre-1923-reminiscences-of-a-stock-operator/09_r-fifteen/p004/2": [
    0,
    1,
@@ -4248,6 +5243,11 @@
   "lefevre-1923-reminiscences-of-a-stock-operator/09_r-fifteen/p007/3": [
    0,
    0,
+   0
+  ],
+  "lefevre-1923-reminiscences-of-a-stock-operator/09_r-fifteen/p013/3": [
+   0,
+   1,
    0
   ],
   "lefevre-1923-reminiscences-of-a-stock-operator/09_r-fifteen/p018/3": [
@@ -4305,7 +5305,17 @@
    1,
    1
   ],
+  "nelson-1903-abc-of-stock-speculation/21_chapter-xxxiii/p003/1": [
+   0,
+   2,
+   0
+  ],
   "nelson-1903-abc-of-stock-speculation/21_chapter-xxxiii/p005/2": [
+   0,
+   0,
+   2
+  ],
+  "nelson-1903-abc-of-stock-speculation/21_chapter-xxxiii/p006/2": [
    0,
    0,
    2
@@ -4360,6 +5370,16 @@
    0,
    0
   ],
+  "selden-1912-psychology-of-the-stock-market/00_the-speculative-cycle/p001/0": [
+   0,
+   1,
+   0
+  ],
+  "selden-1912-psychology-of-the-stock-market/01_inverted-reasoning-and-its-consequences/p000/1": [
+   0,
+   1,
+   0
+  ],
   "selden-1912-psychology-of-the-stock-market/02_they/p000/1": [
    0,
    1,
@@ -4368,6 +5388,11 @@
   "selden-1912-psychology-of-the-stock-market/02_they/p001/1": [
    0,
    2,
+   0
+  ],
+  "selden-1912-psychology-of-the-stock-market/03_confusing-the-present-with-the-futurediscounting/p000/0": [
+   0,
+   1,
    0
   ],
   "selden-1912-psychology-of-the-stock-market/03_confusing-the-present-with-the-futurediscounting/p000/1": [
@@ -4390,12 +5415,37 @@
    0,
    0
   ],
+  "selden-1912-psychology-of-the-stock-market/04_confusing-the-personal-with-the-general/p001/1": [
+   0,
+   2,
+   0
+  ],
+  "selden-1912-psychology-of-the-stock-market/04_confusing-the-personal-with-the-general/p001/2": [
+   0,
+   2,
+   0
+  ],
   "selden-1912-psychology-of-the-stock-market/05_the-panic-and-the-boom/p000/3": [
    0,
    2,
    0
   ],
+  "selden-1912-psychology-of-the-stock-market/06_the-psychology-of-scale-orders/p000/2": [
+   0,
+   1,
+   0
+  ],
+  "wyckoff-1910-studies-in-tape-reading/00_library-of-the-university-of-california/p003/4": [
+   0,
+   1,
+   0
+  ],
   "wyckoff-1910-studies-in-tape-reading/00_library-of-the-university-of-california/p007/1": [
+   0,
+   2,
+   0
+  ],
+  "wyckoff-1910-studies-in-tape-reading/02_sp-us/p001/0": [
    0,
    2,
    0
@@ -4404,6 +5454,11 @@
    0,
    0,
    1
+  ],
+  "wyckoff-1910-studies-in-tape-reading/03_at-the-offered/p000/3": [
+   0,
+   0,
+   2
   ]
  },
  "mf-017": {
@@ -4537,6 +5592,11 @@
    2,
    1
   ],
+  "lefevre-1923-reminiscences-of-a-stock-operator/10_entvfour/p000/3": [
+   0,
+   0,
+   1
+  ],
   "lefevre-1923-reminiscences-of-a-stock-operator/10_entvfour/p000/4": [
    2,
    0,
@@ -4577,10 +5637,20 @@
    0,
    2
   ],
+  "nelson-1903-abc-of-stock-speculation/16_chapter-xxviii/p000/4": [
+   0,
+   0,
+   2
+  ],
   "nelson-1903-abc-of-stock-speculation/16_chapter-xxviii/p001/4": [
    1,
    1,
    1
+  ],
+  "nelson-1903-abc-of-stock-speculation/18_chapter-xxx/p000/2": [
+   2,
+   2,
+   0
   ],
   "nelson-1903-abc-of-stock-speculation/18_chapter-xxx/p000/4": [
    1,
@@ -4596,6 +5666,11 @@
    1,
    2,
    0
+  ],
+  "nelson-1903-abc-of-stock-speculation/21_chapter-xxxiii/p001/1": [
+   1,
+   2,
+   1
   ],
   "nelson-1903-abc-of-stock-speculation/21_chapter-xxxiii/p001/2": [
    1,
@@ -4620,6 +5695,16 @@
   "nelson-1903-abc-of-stock-speculation/21_chapter-xxxiii/p003/4": [
    0,
    0,
+   0
+  ],
+  "nelson-1903-abc-of-stock-speculation/21_chapter-xxxiii/p005/3": [
+   2,
+   2,
+   0
+  ],
+  "selden-1912-psychology-of-the-stock-market/00_the-speculative-cycle/p000/3": [
+   1,
+   1,
    0
   ],
   "selden-1912-psychology-of-the-stock-market/02_they/p000/1": [
@@ -4652,8 +5737,18 @@
    1,
    0
   ],
+  "wyckoff-1910-studies-in-tape-reading/01_iooo/p001/3": [
+   1,
+   2,
+   0
+  ],
   "wyckoff-1910-studies-in-tape-reading/02_sp-us/p000/1": [
    2,
+   0,
+   0
+  ],
+  "wyckoff-1910-studies-in-tape-reading/02_sp-us/p002/2": [
+   1,
    0,
    0
   ],
@@ -4673,6 +5768,11 @@
    0,
    0,
    2
+  ],
+  "hamilton-1922-stock-market-barometer/01_chapter-ii/p001/0": [
+   0,
+   0,
+   0
   ],
   "hamilton-1922-stock-market-barometer/04_chapter-v/p000/1": [
    0,
@@ -4694,6 +5794,11 @@
    1,
    2
   ],
+  "hamilton-1922-stock-market-barometer/07_chapter-viii/p001/4": [
+   0,
+   0,
+   0
+  ],
   "hamilton-1922-stock-market-barometer/08_chapter-ix/p000/3": [
    0,
    1,
@@ -4709,15 +5814,40 @@
    0,
    2
   ],
+  "hamilton-1922-stock-market-barometer/09_chapter-x/p001/2": [
+   0,
+   0,
+   1
+  ],
   "hamilton-1922-stock-market-barometer/11_chapter-xii/p000/1": [
    0,
    0,
    1
   ],
+  "hamilton-1922-stock-market-barometer/12_chapter-xiii/p000/1": [
+   0,
+   0,
+   2
+  ],
+  "hamilton-1922-stock-market-barometer/18_chapter-xix/p000/0": [
+   0,
+   0,
+   0
+  ],
+  "hamilton-1922-stock-market-barometer/18_chapter-xix/p001/2": [
+   0,
+   0,
+   0
+  ],
   "hamilton-1922-stock-market-barometer/19_chapter-xx/p001/0": [
    1,
    1,
    0
+  ],
+  "hamilton-1922-stock-market-barometer/20_chapter-xxi/p000/1": [
+   0,
+   0,
+   2
   ],
   "lebon-1895-the-crowd/02_chapter-ii/p000/1": [
    0,
@@ -4735,6 +5865,11 @@
    0
   ],
   "lefevre-1923-reminiscences-of-a-stock-operator/00_stock/p002/0": [
+   0,
+   0,
+   1
+  ],
+  "lefevre-1923-reminiscences-of-a-stock-operator/03_ted-five/p002/2": [
    0,
    0,
    1
@@ -4764,7 +5899,17 @@
    1,
    0
   ],
+  "lefevre-1923-reminiscences-of-a-stock-operator/09_r-fifteen/p005/3": [
+   0,
+   0,
+   0
+  ],
   "lefevre-1923-reminiscences-of-a-stock-operator/09_r-fifteen/p007/4": [
+   0,
+   0,
+   0
+  ],
+  "lefevre-1923-reminiscences-of-a-stock-operator/09_r-fifteen/p013/2": [
    0,
    0,
    0
@@ -4784,6 +5929,11 @@
    0,
    0
   ],
+  "lefevre-1923-reminiscences-of-a-stock-operator/09_r-fifteen/p018/2": [
+   0,
+   0,
+   1
+  ],
   "lefevre-1923-reminiscences-of-a-stock-operator/09_r-fifteen/p018/3": [
    0,
    0,
@@ -4799,6 +5949,11 @@
    0,
    0
   ],
+  "mackay-1841-extraordinary-popular-delusions/36_inferior-alchymists-of-the-seventeenth-century/p000/1": [
+   0,
+   0,
+   0
+  ],
   "mackay-1841-extraordinary-popular-delusions/41_present-state-of-alchymy/p000/2": [
    0,
    0,
@@ -4810,6 +5965,16 @@
    0
   ],
   "nelson-1903-abc-of-stock-speculation/07_chapter-xv/p001/1": [
+   0,
+   0,
+   0
+  ],
+  "nelson-1903-abc-of-stock-speculation/08_chapter-xviii/p001/2": [
+   0,
+   0,
+   0
+  ],
+  "nelson-1903-abc-of-stock-speculation/08_chapter-xviii/p002/0": [
    0,
    0,
    0
@@ -4835,6 +6000,11 @@
    1
   ],
   "nelson-1903-abc-of-stock-speculation/21_chapter-xxxiii/p004/0": [
+   0,
+   0,
+   1
+  ],
+  "nelson-1903-abc-of-stock-speculation/21_chapter-xxxiii/p004/4": [
    0,
    0,
    1
@@ -4866,6 +6036,11 @@
   ],
   "sebi-2024-index-derivatives-circular-mirror/00_full-text/p000/4": [
    0,
+   0,
+   0
+  ],
+  "sebi-securities-market-booklet/01_annexure/p000/0": [
+   1,
    0,
    0
   ],
@@ -4904,6 +6079,11 @@
    0,
    0
   ],
+  "selden-1912-psychology-of-the-stock-market/03_confusing-the-present-with-the-futurediscounting/p000/2": [
+   0,
+   0,
+   1
+  ],
   "selden-1912-psychology-of-the-stock-market/03_confusing-the-present-with-the-futurediscounting/p000/3": [
    1,
    0,
@@ -4939,10 +6119,30 @@
    0,
    1
   ],
+  "selden-1912-psychology-of-the-stock-market/05_the-panic-and-the-boom/p000/2": [
+   0,
+   0,
+   1
+  ],
   "wyckoff-1910-studies-in-tape-reading/00_library-of-the-university-of-california/p004/0": [
    0,
    0,
    1
+  ],
+  "wyckoff-1910-studies-in-tape-reading/01_iooo/p001/4": [
+   0,
+   2,
+   1
+  ],
+  "wyckoff-1910-studies-in-tape-reading/02_sp-us/p000/1": [
+   0,
+   2,
+   0
+  ],
+  "wyckoff-1910-studies-in-tape-reading/02_sp-us/p000/3": [
+   0,
+   0,
+   2
   ],
   "wyckoff-1910-studies-in-tape-reading/02_sp-us/p003/2": [
    0,
@@ -4971,10 +6171,20 @@
    0,
    1
   ],
+  "hamilton-1922-stock-market-barometer/18_chapter-xix/p001/0": [
+   0,
+   2,
+   0
+  ],
   "hamilton-1922-stock-market-barometer/21_chapter-xxii/p000/1": [
    0,
    1,
    1
+  ],
+  "lefevre-1923-reminiscences-of-a-stock-operator/09_r-fifteen/p001/2": [
+   1,
+   0,
+   0
   ],
   "lefevre-1923-reminiscences-of-a-stock-operator/09_r-fifteen/p001/3": [
    1,
@@ -5026,6 +6236,16 @@
    1,
    2
   ],
+  "lefevre-1923-reminiscences-of-a-stock-operator/09_r-fifteen/p017/4": [
+   0,
+   2,
+   0
+  ],
+  "lefevre-1923-reminiscences-of-a-stock-operator/09_r-fifteen/p018/1": [
+   0,
+   2,
+   0
+  ],
   "lefevre-1923-reminiscences-of-a-stock-operator/10_entvfour/p000/4": [
    0,
    2,
@@ -5046,6 +6266,11 @@
    1,
    0
   ],
+  "mackay-1841-extraordinary-popular-delusions/05_money-mania-the-mississippi-scheme/p011/0": [
+   2,
+   1,
+   0
+  ],
   "mackay-1841-extraordinary-popular-delusions/05_money-mania-the-mississippi-scheme/p011/1": [
    2,
    0,
@@ -5058,6 +6283,11 @@
   ],
   "mackay-1841-extraordinary-popular-delusions/06_list-of-bubbles/p000/0": [
    2,
+   0,
+   0
+  ],
+  "mackay-1841-extraordinary-popular-delusions/07_fsa/p001/2": [
+   1,
    0,
    0
   ],
@@ -5081,6 +6311,11 @@
    0,
    0
   ],
+  "nelson-1903-abc-of-stock-speculation/18_chapter-xxx/p000/2": [
+   0,
+   2,
+   1
+  ],
   "nelson-1903-abc-of-stock-speculation/21_chapter-xxxiii/p000/4": [
    1,
    2,
@@ -5095,6 +6330,11 @@
    1,
    1,
    0
+  ],
+  "nelson-1903-abc-of-stock-speculation/21_chapter-xxxiii/p005/3": [
+   0,
+   2,
+   1
   ],
   "sebi-2024-index-derivatives-circular-mirror/00_full-text/p000/0": [
    0,
@@ -5129,6 +6369,16 @@
   "selden-1912-psychology-of-the-stock-market/00_the-speculative-cycle/p001/2": [
    0,
    0,
+   0
+  ],
+  "selden-1912-psychology-of-the-stock-market/01_inverted-reasoning-and-its-consequences/p000/3": [
+   0,
+   1,
+   0
+  ],
+  "selden-1912-psychology-of-the-stock-market/02_they/p001/1": [
+   0,
+   1,
    0
   ],
   "selden-1912-psychology-of-the-stock-market/05_the-panic-and-the-boom/p000/3": [
@@ -5186,6 +6436,11 @@
    1,
    0
   ],
+  "wyckoff-1910-studies-in-tape-reading/01_iooo/p001/3": [
+   0,
+   2,
+   0
+  ],
   "wyckoff-1910-studies-in-tape-reading/02_sp-us/p000/1": [
    0,
    1,
@@ -5228,6 +6483,11 @@
    1,
    0
   ],
+  "hamilton-1922-stock-market-barometer/03_chapter-iv/p000/4": [
+   2,
+   0,
+   0
+  ],
   "hamilton-1922-stock-market-barometer/06_chapter-vii/p000/0": [
    2,
    0,
@@ -5237,6 +6497,11 @@
    2,
    0,
    0
+  ],
+  "hamilton-1922-stock-market-barometer/09_chapter-x/p001/2": [
+   1,
+   0,
+   1
   ],
   "hamilton-1922-stock-market-barometer/11_chapter-xii/p000/0": [
    1,
@@ -5328,6 +6593,11 @@
    0,
    1
   ],
+  "lefevre-1923-reminiscences-of-a-stock-operator/09_r-fifteen/p018/0": [
+   0,
+   0,
+   1
+  ],
   "lefevre-1923-reminiscences-of-a-stock-operator/09_r-fifteen/p018/3": [
    1,
    0,
@@ -5347,6 +6617,21 @@
    1,
    2,
    1
+  ],
+  "nelson-1903-abc-of-stock-speculation/02_chapter-viii/p000/2": [
+   2,
+   0,
+   2
+  ],
+  "nelson-1903-abc-of-stock-speculation/03_chapter-ix/p000/3": [
+   2,
+   0,
+   0
+  ],
+  "nelson-1903-abc-of-stock-speculation/07_chapter-xv/p000/3": [
+   1,
+   0,
+   2
   ],
   "nelson-1903-abc-of-stock-speculation/16_chapter-xxviii/p001/0": [
    0,
@@ -5373,6 +6658,11 @@
    0,
    0
   ],
+  "nelson-1903-abc-of-stock-speculation/21_chapter-xxxiii/p003/2": [
+   1,
+   0,
+   1
+  ],
   "nelson-1903-abc-of-stock-speculation/21_chapter-xxxiii/p003/3": [
    1,
    0,
@@ -5382,6 +6672,11 @@
    0,
    0,
    1
+  ],
+  "nelson-1903-abc-of-stock-speculation/21_chapter-xxxiii/p005/3": [
+   1,
+   1,
+   0
   ],
   "nelson-1903-abc-of-stock-speculation/21_chapter-xxxiii/p005/4": [
    1,
@@ -5540,6 +6835,11 @@
    0,
    0
   ],
+  "lefevre-1923-reminiscences-of-a-stock-operator/08_fourteen/p001/4": [
+   0,
+   0,
+   2
+  ],
   "lefevre-1923-reminiscences-of-a-stock-operator/09_r-fifteen/p001/2": [
    0,
    1,
@@ -5610,10 +6910,20 @@
    1,
    0
   ],
+  "nelson-1903-abc-of-stock-speculation/16_chapter-xxviii/p000/4": [
+   1,
+   1,
+   0
+  ],
   "nelson-1903-abc-of-stock-speculation/18_chapter-xxx/p001/3": [
    0,
    0,
    2
+  ],
+  "nelson-1903-abc-of-stock-speculation/21_chapter-xxxiii/p000/3": [
+   0,
+   0,
+   1
   ],
   "nelson-1903-abc-of-stock-speculation/21_chapter-xxxiii/p000/4": [
    0,
@@ -5621,6 +6931,11 @@
    2
   ],
   "nelson-1903-abc-of-stock-speculation/21_chapter-xxxiii/p001/0": [
+   0,
+   0,
+   1
+  ],
+  "nelson-1903-abc-of-stock-speculation/21_chapter-xxxiii/p001/3": [
    0,
    0,
    1
@@ -5650,6 +6965,16 @@
    2,
    0
   ],
+  "selden-1912-psychology-of-the-stock-market/00_the-speculative-cycle/p001/0": [
+   0,
+   0,
+   1
+  ],
+  "selden-1912-psychology-of-the-stock-market/01_inverted-reasoning-and-its-consequences/p000/3": [
+   0,
+   0,
+   1
+  ],
   "selden-1912-psychology-of-the-stock-market/02_they/p001/1": [
    0,
    1,
@@ -5669,6 +6994,11 @@
    1,
    0,
    0
+  ],
+  "selden-1912-psychology-of-the-stock-market/06_the-psychology-of-scale-orders/p000/2": [
+   0,
+   0,
+   1
   ],
   "wyckoff-1910-studies-in-tape-reading/00_library-of-the-university-of-california/p004/1": [
    0,
@@ -5700,6 +7030,11 @@
    0,
    1
   ],
+  "wyckoff-1910-studies-in-tape-reading/02_sp-us/p001/0": [
+   1,
+   1,
+   0
+  ],
   "wyckoff-1910-studies-in-tape-reading/02_sp-us/p002/2": [
    0,
    0,
@@ -5718,6 +7053,11 @@
    0
   ],
   "hamilton-1922-stock-market-barometer/09_chapter-x/p000/2": [
+   0,
+   1,
+   0
+  ],
+  "hamilton-1922-stock-market-barometer/11_chapter-xii/p000/0": [
    0,
    1,
    0
@@ -5757,7 +7097,17 @@
    0,
    1
   ],
+  "lebon-1895-the-crowd/01_chapter-i/p001/4": [
+   2,
+   0,
+   0
+  ],
   "lebon-1895-the-crowd/02_chapter-ii/p000/1": [
+   2,
+   0,
+   0
+  ],
+  "lebon-1895-the-crowd/07_chapter-iii/p003/2": [
    2,
    0,
    0
@@ -5837,10 +7187,20 @@
    0,
    0
   ],
+  "lefevre-1923-reminiscences-of-a-stock-operator/09_r-fifteen/p018/0": [
+   0,
+   0,
+   0
+  ],
   "lefevre-1923-reminiscences-of-a-stock-operator/09_r-fifteen/p018/3": [
    1,
    0,
    1
+  ],
+  "lefevre-1923-reminiscences-of-a-stock-operator/10_entvfour/p000/3": [
+   1,
+   0,
+   0
   ],
   "mackay-1841-extraordinary-popular-delusions/05_money-mania-the-mississippi-scheme/p000/1": [
    2,
@@ -5862,7 +7222,17 @@
    0,
    0
   ],
+  "mackay-1841-extraordinary-popular-delusions/36_inferior-alchymists-of-the-seventeenth-century/p000/1": [
+   1,
+   0,
+   0
+  ],
   "mackay-1841-extraordinary-popular-delusions/37_jean-delisle/p000/2": [
+   2,
+   0,
+   0
+  ],
+  "mackay-1841-extraordinary-popular-delusions/45_relics/p046/1": [
    2,
    0,
    0
@@ -5887,6 +7257,11 @@
    1,
    1
   ],
+  "nelson-1903-abc-of-stock-speculation/03_chapter-ix/p000/1": [
+   0,
+   1,
+   0
+  ],
   "nelson-1903-abc-of-stock-speculation/04_chapter-x/p000/2": [
    0,
    0,
@@ -5906,6 +7281,11 @@
    0,
    0,
    1
+  ],
+  "nelson-1903-abc-of-stock-speculation/16_chapter-xxviii/p001/4": [
+   1,
+   0,
+   0
   ],
   "nelson-1903-abc-of-stock-speculation/21_chapter-xxxiii/p001/2": [
    0,
@@ -5935,6 +7315,21 @@
   "nelson-1903-abc-of-stock-speculation/21_chapter-xxxiii/p006/2": [
    0,
    0,
+   0
+  ],
+  "selden-1912-psychology-of-the-stock-market/00_the-speculative-cycle/p000/3": [
+   1,
+   1,
+   0
+  ],
+  "selden-1912-psychology-of-the-stock-market/00_the-speculative-cycle/p001/1": [
+   0,
+   1,
+   0
+  ],
+  "selden-1912-psychology-of-the-stock-market/00_the-speculative-cycle/p001/2": [
+   0,
+   2,
    0
   ],
   "selden-1912-psychology-of-the-stock-market/01_inverted-reasoning-and-its-consequences/p000/1": [
@@ -5967,6 +7362,11 @@
    0,
    1
   ],
+  "wyckoff-1910-studies-in-tape-reading/00_library-of-the-university-of-california/p006/4": [
+   0,
+   2,
+   1
+  ],
   "wyckoff-1910-studies-in-tape-reading/01_iooo/p002/0": [
    0,
    0,
@@ -5987,9 +7387,19 @@
    1,
    0
   ],
+  "wyckoff-1910-studies-in-tape-reading/02_sp-us/p001/1": [
+   0,
+   1,
+   0
+  ],
   "wyckoff-1910-studies-in-tape-reading/02_sp-us/p001/2": [
    0,
    0,
+   0
+  ],
+  "wyckoff-1910-studies-in-tape-reading/02_sp-us/p003/4": [
+   0,
+   1,
    0
   ],
   "wyckoff-1910-studies-in-tape-reading/02_sp-us/p004/1": [
@@ -6009,6 +7419,11 @@
   ]
  },
  "mf-023": {
+  "hamilton-1922-stock-market-barometer/00_chapter-i/p000/3": [
+   0,
+   0,
+   2
+  ],
   "hamilton-1922-stock-market-barometer/03_chapter-iv/p000/2": [
    0,
    0,
@@ -6020,6 +7435,11 @@
    2
   ],
   "hamilton-1922-stock-market-barometer/08_chapter-ix/p000/3": [
+   1,
+   0,
+   0
+  ],
+  "hamilton-1922-stock-market-barometer/10_chapter-xi/p001/1": [
    1,
    0,
    0
@@ -6053,6 +7473,11 @@
    0,
    0,
    2
+  ],
+  "hamilton-1922-stock-market-barometer/21_chapter-xxii/p001/0": [
+   0,
+   0,
+   0
   ],
   "lefevre-1923-reminiscences-of-a-stock-operator/02_er-three/p000/3": [
    0,
@@ -6144,6 +7569,11 @@
    0,
    0
   ],
+  "lefevre-1923-reminiscences-of-a-stock-operator/09_r-fifteen/p017/3": [
+   1,
+   1,
+   0
+  ],
   "lefevre-1923-reminiscences-of-a-stock-operator/09_r-fifteen/p017/4": [
    1,
    0,
@@ -6159,6 +7589,11 @@
    0,
    1
   ],
+  "lefevre-1923-reminiscences-of-a-stock-operator/09_r-fifteen/p018/2": [
+   2,
+   0,
+   1
+  ],
   "lefevre-1923-reminiscences-of-a-stock-operator/10_entvfour/p000/1": [
    1,
    0,
@@ -6169,6 +7604,11 @@
    2,
    0
   ],
+  "nelson-1903-abc-of-stock-speculation/04_chapter-x/p000/2": [
+   0,
+   0,
+   0
+  ],
   "nelson-1903-abc-of-stock-speculation/07_chapter-xv/p000/1": [
    0,
    0,
@@ -6176,6 +7616,11 @@
   ],
   "nelson-1903-abc-of-stock-speculation/16_chapter-xxviii/p001/2": [
    1,
+   0,
+   0
+  ],
+  "nelson-1903-abc-of-stock-speculation/16_chapter-xxviii/p001/4": [
+   0,
    0,
    0
   ],
@@ -6294,8 +7739,18 @@
    0,
    1
   ],
+  "wyckoff-1910-studies-in-tape-reading/02_sp-us/p001/1": [
+   1,
+   0,
+   1
+  ],
   "wyckoff-1910-studies-in-tape-reading/02_sp-us/p001/3": [
    0,
+   0,
+   1
+  ],
+  "wyckoff-1910-studies-in-tape-reading/02_sp-us/p005/3": [
+   1,
    0,
    1
   ],
@@ -6320,6 +7775,11 @@
    2,
    0,
    1
+  ],
+  "hamilton-1922-stock-market-barometer/08_chapter-ix/p000/2": [
+   1,
+   1,
+   0
   ],
   "hamilton-1922-stock-market-barometer/11_chapter-xii/p001/2": [
    0,
@@ -6351,12 +7811,22 @@
    0,
    0
   ],
+  "hamilton-1922-stock-market-barometer/18_chapter-xix/p001/3": [
+   0,
+   0,
+   1
+  ],
   "hamilton-1922-stock-market-barometer/19_chapter-xx/p001/0": [
    1,
    0,
    0
   ],
   "lebon-1895-the-crowd/02_chapter-ii/p000/1": [
+   0,
+   1,
+   0
+  ],
+  "lebon-1895-the-crowd/11_chapter-iii/p000/0": [
    0,
    1,
    0
@@ -6411,10 +7881,20 @@
    0,
    0
   ],
+  "lefevre-1923-reminiscences-of-a-stock-operator/09_r-fifteen/p008/0": [
+   0,
+   1,
+   0
+  ],
   "lefevre-1923-reminiscences-of-a-stock-operator/09_r-fifteen/p011/1": [
    0,
    0,
    0
+  ],
+  "lefevre-1923-reminiscences-of-a-stock-operator/09_r-fifteen/p013/3": [
+   1,
+   1,
+   1
   ],
   "lefevre-1923-reminiscences-of-a-stock-operator/09_r-fifteen/p015/4": [
    0,
@@ -6441,9 +7921,39 @@
    0,
    0
   ],
+  "mackay-1841-extraordinary-popular-delusions/07_fsa/p001/2": [
+   1,
+   1,
+   0
+  ],
   "mackay-1841-extraordinary-popular-delusions/25_centuries-present-state-of-the-science/p000/2": [
    0,
    0,
+   0
+  ],
+  "nelson-1903-abc-of-stock-speculation/06_chapter-xii/p001/2": [
+   0,
+   1,
+   0
+  ],
+  "nelson-1903-abc-of-stock-speculation/08_chapter-xviii/p002/4": [
+   0,
+   2,
+   0
+  ],
+  "nelson-1903-abc-of-stock-speculation/15_chapter-xxvil/p000/3": [
+   0,
+   2,
+   0
+  ],
+  "nelson-1903-abc-of-stock-speculation/18_chapter-xxx/p001/3": [
+   0,
+   0,
+   0
+  ],
+  "nelson-1903-abc-of-stock-speculation/21_chapter-xxxiii/p000/4": [
+   1,
+   1,
    0
   ],
   "nelson-1903-abc-of-stock-speculation/21_chapter-xxxiii/p001/3": [
@@ -6486,6 +7996,11 @@
    1,
    0
   ],
+  "selden-1912-psychology-of-the-stock-market/01_inverted-reasoning-and-its-consequences/p000/1": [
+   0,
+   1,
+   0
+  ],
   "selden-1912-psychology-of-the-stock-market/01_inverted-reasoning-and-its-consequences/p000/3": [
    0,
    1,
@@ -6501,12 +8016,22 @@
    0,
    1
   ],
+  "selden-1912-psychology-of-the-stock-market/02_they/p001/1": [
+   0,
+   1,
+   1
+  ],
   "selden-1912-psychology-of-the-stock-market/03_confusing-the-present-with-the-futurediscounting/p000/0": [
    1,
    1,
    1
   ],
   "selden-1912-psychology-of-the-stock-market/04_confusing-the-personal-with-the-general/p000/3": [
+   0,
+   1,
+   0
+  ],
+  "selden-1912-psychology-of-the-stock-market/04_confusing-the-personal-with-the-general/p000/4": [
    0,
    1,
    0
@@ -6547,6 +8072,11 @@
    1,
    1,
    2
+  ],
+  "lebon-1895-the-crowd/07_chapter-iii/p001/2": [
+   2,
+   0,
+   0
   ],
   "lefevre-1923-reminiscences-of-a-stock-operator/00_stock/p000/0": [
    0,
@@ -6638,6 +8168,16 @@
    0,
    0
   ],
+  "lefevre-1923-reminiscences-of-a-stock-operator/09_r-fifteen/p010/0": [
+   0,
+   0,
+   1
+  ],
+  "lefevre-1923-reminiscences-of-a-stock-operator/09_r-fifteen/p013/2": [
+   0,
+   0,
+   0
+  ],
   "lefevre-1923-reminiscences-of-a-stock-operator/09_r-fifteen/p015/3": [
    1,
    0,
@@ -6708,6 +8248,11 @@
    1,
    2
   ],
+  "nelson-1903-abc-of-stock-speculation/08_chapter-xviii/p001/4": [
+   1,
+   0,
+   0
+  ],
   "nelson-1903-abc-of-stock-speculation/08_chapter-xviii/p002/0": [
    1,
    0,
@@ -6718,9 +8263,24 @@
    0,
    0
   ],
+  "nelson-1903-abc-of-stock-speculation/16_chapter-xxviii/p000/4": [
+   2,
+   0,
+   1
+  ],
   "nelson-1903-abc-of-stock-speculation/16_chapter-xxviii/p001/4": [
    1,
    0,
+   1
+  ],
+  "nelson-1903-abc-of-stock-speculation/18_chapter-xxx/p000/1": [
+   1,
+   1,
+   0
+  ],
+  "nelson-1903-abc-of-stock-speculation/18_chapter-xxx/p000/2": [
+   0,
+   1,
    1
   ],
   "nelson-1903-abc-of-stock-speculation/18_chapter-xxx/p000/4": [
@@ -6733,7 +8293,22 @@
    1,
    1
   ],
+  "nelson-1903-abc-of-stock-speculation/18_chapter-xxx/p001/1": [
+   0,
+   1,
+   2
+  ],
   "nelson-1903-abc-of-stock-speculation/21_chapter-xxxiii/p000/4": [
+   1,
+   2,
+   2
+  ],
+  "nelson-1903-abc-of-stock-speculation/21_chapter-xxxiii/p001/0": [
+   0,
+   1,
+   1
+  ],
+  "nelson-1903-abc-of-stock-speculation/21_chapter-xxxiii/p001/1": [
    1,
    2,
    2
@@ -6751,6 +8326,11 @@
   "nelson-1903-abc-of-stock-speculation/21_chapter-xxxiii/p005/2": [
    0,
    0,
+   1
+  ],
+  "nelson-1903-abc-of-stock-speculation/21_chapter-xxxiii/p005/3": [
+   0,
+   1,
    1
   ],
   "sebi-securities-market-booklet/04_complaint/p000/3": [
@@ -6788,6 +8368,11 @@
    2,
    0
   ],
+  "selden-1912-psychology-of-the-stock-market/04_confusing-the-personal-with-the-general/p000/3": [
+   0,
+   2,
+   1
+  ],
   "selden-1912-psychology-of-the-stock-market/04_confusing-the-personal-with-the-general/p001/0": [
    0,
    0,
@@ -6808,10 +8393,20 @@
    0,
    0
   ],
+  "wyckoff-1910-studies-in-tape-reading/01_iooo/p001/3": [
+   0,
+   1,
+   1
+  ],
   "wyckoff-1910-studies-in-tape-reading/01_iooo/p002/0": [
    0,
    0,
    0
+  ],
+  "wyckoff-1910-studies-in-tape-reading/02_sp-us/p005/3": [
+   0,
+   0,
+   1
   ],
   "wyckoff-1910-studies-in-tape-reading/02_sp-us/p006/0": [
    0,
@@ -6829,6 +8424,11 @@
    2,
    1,
    0
+  ],
+  "hamilton-1922-stock-market-barometer/21_chapter-xxii/p001/0": [
+   0,
+   0,
+   2
   ],
   "hamilton-1922-stock-market-barometer/21_chapter-xxii/p001/4": [
    0,
@@ -6869,6 +8469,11 @@
    1,
    0,
    0
+  ],
+  "lefevre-1923-reminiscences-of-a-stock-operator/04_chaptereight/p004/4": [
+   0,
+   0,
+   2
   ],
   "lefevre-1923-reminiscences-of-a-stock-operator/04_chaptereight/p006/4": [
    0,
@@ -6915,6 +8520,11 @@
    0,
    0
   ],
+  "nelson-1903-abc-of-stock-speculation/06_chapter-xii/p001/3": [
+   2,
+   0,
+   0
+  ],
   "nelson-1903-abc-of-stock-speculation/09_chapter-xxi/p000/3": [
    2,
    0,
@@ -6924,6 +8534,16 @@
    1,
    0,
    0
+  ],
+  "nelson-1903-abc-of-stock-speculation/13_chapter-xxv/p001/1": [
+   1,
+   0,
+   1
+  ],
+  "nelson-1903-abc-of-stock-speculation/15_chapter-xxvil/p000/0": [
+   0,
+   0,
+   1
   ],
   "nelson-1903-abc-of-stock-speculation/16_chapter-xxviii/p001/3": [
    0,
@@ -7097,6 +8717,11 @@
    1,
    0
   ],
+  "hamilton-1922-stock-market-barometer/21_chapter-xxii/p001/0": [
+   0,
+   0,
+   0
+  ],
   "lefevre-1923-reminiscences-of-a-stock-operator/00_stock/p000/1": [
    0,
    0,
@@ -7127,6 +8752,11 @@
    0,
    0
   ],
+  "lefevre-1923-reminiscences-of-a-stock-operator/09_r-fifteen/p001/2": [
+   0,
+   0,
+   1
+  ],
   "lefevre-1923-reminiscences-of-a-stock-operator/09_r-fifteen/p001/3": [
    1,
    1,
@@ -7147,6 +8777,11 @@
    0,
    1
   ],
+  "lefevre-1923-reminiscences-of-a-stock-operator/09_r-fifteen/p006/0": [
+   0,
+   0,
+   0
+  ],
   "lefevre-1923-reminiscences-of-a-stock-operator/09_r-fifteen/p006/3": [
    1,
    0,
@@ -7157,9 +8792,19 @@
    0,
    0
   ],
+  "lefevre-1923-reminiscences-of-a-stock-operator/09_r-fifteen/p010/0": [
+   0,
+   0,
+   0
+  ],
   "lefevre-1923-reminiscences-of-a-stock-operator/09_r-fifteen/p010/3": [
    2,
    2,
+   0
+  ],
+  "lefevre-1923-reminiscences-of-a-stock-operator/09_r-fifteen/p010/4": [
+   1,
+   0,
    0
   ],
   "lefevre-1923-reminiscences-of-a-stock-operator/09_r-fifteen/p014/1": [
@@ -7182,10 +8827,20 @@
    1,
    0
   ],
+  "lefevre-1923-reminiscences-of-a-stock-operator/09_r-fifteen/p018/2": [
+   1,
+   0,
+   1
+  ],
   "lefevre-1923-reminiscences-of-a-stock-operator/09_r-fifteen/p018/3": [
    0,
    0,
    2
+  ],
+  "lefevre-1923-reminiscences-of-a-stock-operator/10_entvfour/p000/1": [
+   0,
+   1,
+   0
   ],
   "lefevre-1923-reminiscences-of-a-stock-operator/10_entvfour/p000/4": [
    2,
@@ -7212,6 +8867,11 @@
    0,
    1
   ],
+  "nelson-1903-abc-of-stock-speculation/14_chapter-xxvi/p000/4": [
+   0,
+   0,
+   2
+  ],
   "nelson-1903-abc-of-stock-speculation/16_chapter-xxviii/p001/4": [
    1,
    0,
@@ -7229,6 +8889,11 @@
   ],
   "nelson-1903-abc-of-stock-speculation/21_chapter-xxxiii/p000/4": [
    1,
+   0,
+   0
+  ],
+  "nelson-1903-abc-of-stock-speculation/21_chapter-xxxiii/p001/0": [
+   2,
    0,
    0
   ],
@@ -7292,6 +8957,11 @@
    0,
    1
   ],
+  "selden-1912-psychology-of-the-stock-market/02_they/p001/1": [
+   1,
+   0,
+   1
+  ],
   "selden-1912-psychology-of-the-stock-market/03_confusing-the-present-with-the-futurediscounting/p001/4": [
    0,
    0,
@@ -7339,6 +9009,11 @@
   ]
  },
  "mf-028": {
+  "hamilton-1922-stock-market-barometer/10_chapter-xi/p001/1": [
+   1,
+   0,
+   1
+  ],
   "hamilton-1922-stock-market-barometer/11_chapter-xii/p001/2": [
    0,
    0,
@@ -7459,12 +9134,27 @@
    0,
    0
   ],
+  "lefevre-1923-reminiscences-of-a-stock-operator/09_r-fifteen/p017/2": [
+   1,
+   0,
+   1
+  ],
   "lefevre-1923-reminiscences-of-a-stock-operator/09_r-fifteen/p018/3": [
    0,
    1,
    0
   ],
   "nelson-1903-abc-of-stock-speculation/01_chapter-ii/p001/4": [
+   1,
+   0,
+   0
+  ],
+  "nelson-1903-abc-of-stock-speculation/01_chapter-ii/p002/2": [
+   2,
+   0,
+   0
+  ],
+  "nelson-1903-abc-of-stock-speculation/06_chapter-xii/p000/0": [
    1,
    0,
    0
@@ -7534,6 +9224,11 @@
    0,
    0
   ],
+  "nelson-1903-abc-of-stock-speculation/16_chapter-xxviii/p000/1": [
+   2,
+   1,
+   0
+  ],
   "nelson-1903-abc-of-stock-speculation/16_chapter-xxviii/p000/4": [
    1,
    0,
@@ -7541,6 +9236,11 @@
   ],
   "nelson-1903-abc-of-stock-speculation/16_chapter-xxviii/p001/3": [
    0,
+   0,
+   1
+  ],
+  "nelson-1903-abc-of-stock-speculation/16_chapter-xxviii/p001/4": [
+   1,
    0,
    1
   ],
@@ -7601,6 +9301,21 @@
   ]
  },
  "mf-029": {
+  "hamilton-1922-stock-market-barometer/07_chapter-viii/p000/1": [
+   0,
+   0,
+   1
+  ],
+  "hamilton-1922-stock-market-barometer/07_chapter-viii/p000/2": [
+   0,
+   0,
+   0
+  ],
+  "hamilton-1922-stock-market-barometer/10_chapter-xi/p001/1": [
+   0,
+   0,
+   1
+  ],
   "hamilton-1922-stock-market-barometer/21_chapter-xxii/p000/2": [
    0,
    1,
@@ -7616,7 +9331,17 @@
    0,
    0
   ],
+  "lefevre-1923-reminiscences-of-a-stock-operator/02_er-three/p000/2": [
+   1,
+   0,
+   1
+  ],
   "lefevre-1923-reminiscences-of-a-stock-operator/02_er-three/p001/3": [
+   1,
+   0,
+   0
+  ],
+  "lefevre-1923-reminiscences-of-a-stock-operator/03_ted-five/p000/2": [
    1,
    0,
    0
@@ -7661,6 +9386,11 @@
    0,
    0
   ],
+  "lefevre-1923-reminiscences-of-a-stock-operator/07_r-twelve/p002/0": [
+   1,
+   0,
+   0
+  ],
   "lefevre-1923-reminiscences-of-a-stock-operator/07_r-twelve/p004/0": [
    0,
    0,
@@ -7701,6 +9431,21 @@
    0,
    0
   ],
+  "lefevre-1923-reminiscences-of-a-stock-operator/09_r-fifteen/p017/2": [
+   0,
+   0,
+   1
+  ],
+  "lefevre-1923-reminiscences-of-a-stock-operator/10_entvfour/p000/0": [
+   0,
+   0,
+   2
+  ],
+  "lefevre-1923-reminiscences-of-a-stock-operator/10_entvfour/p000/4": [
+   0,
+   0,
+   1
+  ],
   "mackay-1841-extraordinary-popular-delusions/04_preface/p000/1": [
    0,
    0,
@@ -7736,6 +9481,11 @@
    1,
    0
   ],
+  "nelson-1903-abc-of-stock-speculation/06_chapter-xii/p000/1": [
+   1,
+   1,
+   0
+  ],
   "nelson-1903-abc-of-stock-speculation/08_chapter-xviii/p002/2": [
    0,
    0,
@@ -7761,10 +9511,20 @@
    0,
    1
   ],
+  "nelson-1903-abc-of-stock-speculation/16_chapter-xxviii/p000/4": [
+   1,
+   0,
+   1
+  ],
   "nelson-1903-abc-of-stock-speculation/16_chapter-xxviii/p001/4": [
    0,
    0,
    0
+  ],
+  "nelson-1903-abc-of-stock-speculation/21_chapter-xxxiii/p000/4": [
+   0,
+   0,
+   1
   ],
   "nelson-1903-abc-of-stock-speculation/21_chapter-xxxiii/p001/4": [
    0,
@@ -7806,9 +9566,19 @@
    1,
    0
   ],
+  "nse-nifty-banknifty-option-strategies/00_full-text/p001/1": [
+   0,
+   0,
+   0
+  ],
   "nse-nifty-banknifty-option-strategies/00_pages/p000/0": [
    0,
    1,
+   0
+  ],
+  "nse-nifty-banknifty-option-strategies/00_pages/p000/2": [
+   0,
+   0,
    0
   ],
   "nse-nifty-banknifty-option-strategies/00_pages/p001/2": [
@@ -7826,7 +9596,27 @@
    0,
    0
   ],
+  "nse-nifty-banknifty-option-strategies/00_pages/p002/1": [
+   0,
+   0,
+   0
+  ],
+  "nse-nifty-banknifty-option-strategies/00_pages/p003/0": [
+   0,
+   0,
+   0
+  ],
+  "nse-nifty-banknifty-option-strategies/00_pages/p003/1": [
+   0,
+   0,
+   0
+  ],
   "nse-nifty-banknifty-option-strategies/00_pages/p003/2": [
+   0,
+   0,
+   0
+  ],
+  "nse-nifty-banknifty-option-strategies/00_pages/p003/4": [
    0,
    0,
    0
@@ -7933,6 +9723,11 @@
    0,
    0
   ],
+  "hamilton-1922-stock-market-barometer/14_chapter-xv/p000/2": [
+   1,
+   0,
+   0
+  ],
   "hamilton-1922-stock-market-barometer/20_chapter-xxi/p000/0": [
    1,
    0,
@@ -7971,6 +9766,11 @@
   "nelson-1903-abc-of-stock-speculation/03_chapter-ix/p000/1": [
    1,
    0,
+   0
+  ],
+  "nelson-1903-abc-of-stock-speculation/21_chapter-xxxiii/p000/3": [
+   0,
+   1,
    0
   ],
   "nelson-1903-abc-of-stock-speculation/21_chapter-xxxiii/p001/2": [
@@ -8058,6 +9858,11 @@
    0,
    2
   ],
+  "selden-1912-psychology-of-the-stock-market/04_confusing-the-personal-with-the-general/p000/3": [
+   0,
+   0,
+   2
+  ],
   "selden-1912-psychology-of-the-stock-market/04_confusing-the-personal-with-the-general/p000/4": [
    0,
    0,
@@ -8070,6 +9875,11 @@
   ],
   "wyckoff-1910-studies-in-tape-reading/00_library-of-the-university-of-california/p003/4": [
    1,
+   2,
+   0
+  ],
+  "wyckoff-1910-studies-in-tape-reading/00_library-of-the-university-of-california/p004/3": [
+   0,
    2,
    0
   ],
@@ -8091,6 +9901,11 @@
   "wyckoff-1910-studies-in-tape-reading/01_iooo/p000/4": [
    0,
    2,
+   0
+  ],
+  "wyckoff-1910-studies-in-tape-reading/02_sp-us/p000/1": [
+   0,
+   1,
    0
   ],
   "wyckoff-1910-studies-in-tape-reading/02_sp-us/p001/4": [
@@ -8121,6 +9936,11 @@
  },
  "mf-031": {
   "hamilton-1922-stock-market-barometer/07_chapter-viii/p000/1": [
+   2,
+   0,
+   0
+  ],
+  "hamilton-1922-stock-market-barometer/08_chapter-ix/p000/2": [
    2,
    0,
    0
@@ -8185,6 +10005,11 @@
    0,
    0
   ],
+  "lefevre-1923-reminiscences-of-a-stock-operator/04_chaptereight/p004/4": [
+   0,
+   0,
+   1
+  ],
   "lefevre-1923-reminiscences-of-a-stock-operator/04_chaptereight/p006/2": [
    0,
    1,
@@ -8216,6 +10041,11 @@
    1
   ],
   "lefevre-1923-reminiscences-of-a-stock-operator/08_fourteen/p001/4": [
+   1,
+   0,
+   0
+  ],
+  "lefevre-1923-reminiscences-of-a-stock-operator/09_r-fifteen/p001/3": [
    1,
    0,
    0
@@ -8265,6 +10095,11 @@
    0,
    0
   ],
+  "lefevre-1923-reminiscences-of-a-stock-operator/09_r-fifteen/p013/3": [
+   2,
+   0,
+   0
+  ],
   "lefevre-1923-reminiscences-of-a-stock-operator/09_r-fifteen/p015/3": [
    0,
    0,
@@ -8290,6 +10125,11 @@
    1,
    0
   ],
+  "nelson-1903-abc-of-stock-speculation/03_chapter-ix/p000/1": [
+   0,
+   0,
+   0
+  ],
   "nelson-1903-abc-of-stock-speculation/04_chapter-x/p000/2": [
    0,
    0,
@@ -8310,6 +10150,11 @@
    1,
    0
   ],
+  "nelson-1903-abc-of-stock-speculation/06_chapter-xii/p000/1": [
+   0,
+   0,
+   1
+  ],
   "nelson-1903-abc-of-stock-speculation/08_chapter-xviii/p002/4": [
    1,
    0,
@@ -8329,6 +10174,11 @@
    1,
    0,
    1
+  ],
+  "nelson-1903-abc-of-stock-speculation/16_chapter-xxviii/p000/4": [
+   2,
+   0,
+   0
   ],
   "nelson-1903-abc-of-stock-speculation/16_chapter-xxviii/p001/3": [
    1,
@@ -8405,13 +10255,38 @@
    0,
    0
   ],
+  "selden-1912-psychology-of-the-stock-market/06_the-psychology-of-scale-orders/p000/2": [
+   1,
+   0,
+   0
+  ],
   "wyckoff-1910-studies-in-tape-reading/00_library-of-the-university-of-california/p002/1": [
    0,
    0,
    2
   ],
+  "wyckoff-1910-studies-in-tape-reading/00_library-of-the-university-of-california/p005/4": [
+   0,
+   1,
+   0
+  ],
+  "wyckoff-1910-studies-in-tape-reading/00_library-of-the-university-of-california/p006/3": [
+   0,
+   1,
+   0
+  ],
   "wyckoff-1910-studies-in-tape-reading/00_library-of-the-university-of-california/p007/1": [
    2,
+   0,
+   0
+  ],
+  "wyckoff-1910-studies-in-tape-reading/01_iooo/p001/3": [
+   1,
+   0,
+   0
+  ],
+  "wyckoff-1910-studies-in-tape-reading/01_iooo/p002/2": [
+   1,
    0,
    0
   ],
@@ -8436,6 +10311,11 @@
    0
   ],
   "wyckoff-1910-studies-in-tape-reading/02_sp-us/p005/2": [
+   0,
+   1,
+   0
+  ],
+  "wyckoff-1910-studies-in-tape-reading/02_sp-us/p006/0": [
    0,
    1,
    0
@@ -8483,6 +10363,11 @@
    0
   ],
   "lebon-1895-the-crowd/02_chapter-ii/p000/1": [
+   2,
+   0,
+   0
+  ],
+  "lebon-1895-the-crowd/02_chapter-ii/p001/0": [
    2,
    0,
    0
@@ -8592,6 +10477,21 @@
    1,
    0
   ],
+  "lefevre-1923-reminiscences-of-a-stock-operator/09_r-fifteen/p010/0": [
+   0,
+   1,
+   0
+  ],
+  "lefevre-1923-reminiscences-of-a-stock-operator/09_r-fifteen/p011/4": [
+   0,
+   1,
+   0
+  ],
+  "lefevre-1923-reminiscences-of-a-stock-operator/09_r-fifteen/p013/3": [
+   1,
+   0,
+   1
+  ],
   "lefevre-1923-reminiscences-of-a-stock-operator/09_r-fifteen/p015/1": [
    0,
    1,
@@ -8608,6 +10508,11 @@
    0
   ],
   "lefevre-1923-reminiscences-of-a-stock-operator/09_r-fifteen/p017/3": [
+   0,
+   1,
+   0
+  ],
+  "lefevre-1923-reminiscences-of-a-stock-operator/09_r-fifteen/p017/4": [
    0,
    1,
    0
@@ -8652,6 +10557,16 @@
    0,
    0
   ],
+  "mackay-1841-extraordinary-popular-delusions/45_relics/p003/0": [
+   1,
+   0,
+   0
+  ],
+  "mackay-1841-extraordinary-popular-delusions/45_relics/p032/0": [
+   1,
+   0,
+   0
+  ],
   "nelson-1903-abc-of-stock-speculation/01_chapter-ii/p001/2": [
    0,
    0,
@@ -8661,6 +10576,11 @@
    0,
    0,
    1
+  ],
+  "nelson-1903-abc-of-stock-speculation/08_chapter-xviii/p001/2": [
+   0,
+   1,
+   0
   ],
   "nelson-1903-abc-of-stock-speculation/16_chapter-xxviii/p000/2": [
    0,
@@ -8682,7 +10602,27 @@
    1,
    1
   ],
+  "nelson-1903-abc-of-stock-speculation/18_chapter-xxx/p000/1": [
+   0,
+   1,
+   0
+  ],
+  "nelson-1903-abc-of-stock-speculation/18_chapter-xxx/p000/2": [
+   0,
+   1,
+   0
+  ],
   "nelson-1903-abc-of-stock-speculation/18_chapter-xxx/p000/4": [
+   0,
+   1,
+   1
+  ],
+  "nelson-1903-abc-of-stock-speculation/21_chapter-xxxiii/p000/4": [
+   1,
+   1,
+   0
+  ],
+  "nelson-1903-abc-of-stock-speculation/21_chapter-xxxiii/p001/0": [
    0,
    1,
    1
@@ -8754,6 +10694,11 @@
   ]
  },
  "mf-033": {
+  "hamilton-1922-stock-market-barometer/21_chapter-xxii/p001/0": [
+   0,
+   0,
+   1
+  ],
   "lefevre-1923-reminiscences-of-a-stock-operator/00_stock/p002/0": [
    1,
    2,
@@ -8763,6 +10708,11 @@
    1,
    2,
    0
+  ],
+  "lefevre-1923-reminiscences-of-a-stock-operator/02_er-three/p000/1": [
+   0,
+   0,
+   1
   ],
   "lefevre-1923-reminiscences-of-a-stock-operator/03_ted-five/p001/0": [
    0,
@@ -8819,6 +10769,11 @@
    0,
    0
   ],
+  "lefevre-1923-reminiscences-of-a-stock-operator/08_fourteen/p002/3": [
+   0,
+   0,
+   1
+  ],
   "lefevre-1923-reminiscences-of-a-stock-operator/09_r-fifteen/p003/0": [
    0,
    0,
@@ -8869,6 +10824,11 @@
    0,
    1
   ],
+  "nelson-1903-abc-of-stock-speculation/06_chapter-xii/p001/0": [
+   1,
+   0,
+   1
+  ],
   "nelson-1903-abc-of-stock-speculation/06_chapter-xii/p001/1": [
    1,
    0,
@@ -8887,6 +10847,11 @@
   "nelson-1903-abc-of-stock-speculation/21_chapter-xxxiii/p004/1": [
    0,
    2,
+   0
+  ],
+  "nelson-1903-abc-of-stock-speculation/21_chapter-xxxiii/p005/3": [
+   0,
+   1,
    0
   ],
   "selden-1912-psychology-of-the-stock-market/00_the-speculative-cycle/p000/0": [
@@ -8956,6 +10921,11 @@
   ]
  },
  "mf-034": {
+  "hamilton-1922-stock-market-barometer/11_chapter-xii/p000/1": [
+   0,
+   2,
+   1
+  ],
   "hamilton-1922-stock-market-barometer/11_chapter-xii/p001/2": [
    0,
    0,
@@ -8965,6 +10935,11 @@
    2,
    0,
    0
+  ],
+  "hamilton-1922-stock-market-barometer/21_chapter-xxii/p001/0": [
+   0,
+   1,
+   2
   ],
   "lefevre-1923-reminiscences-of-a-stock-operator/00_stock/p001/1": [
    0,
@@ -9156,6 +11131,11 @@
    1,
    1
   ],
+  "nelson-1903-abc-of-stock-speculation/06_chapter-xii/p001/2": [
+   0,
+   1,
+   0
+  ],
   "nelson-1903-abc-of-stock-speculation/15_chapter-xxvil/p000/0": [
    0,
    2,
@@ -9206,6 +11186,11 @@
    0,
    2
   ],
+  "selden-1912-psychology-of-the-stock-market/04_confusing-the-personal-with-the-general/p000/3": [
+   0,
+   0,
+   2
+  ],
   "selden-1912-psychology-of-the-stock-market/04_confusing-the-personal-with-the-general/p000/4": [
    0,
    1,
@@ -9225,9 +11210,19 @@
    2,
    1,
    0
+  ],
+  "selden-1912-psychology-of-the-stock-market/07_the-mental-attitude-of-the-individual/p000/2": [
+   0,
+   1,
+   2
   ]
  },
  "mf-035": {
+  "hamilton-1922-stock-market-barometer/01_chapter-ii/p001/0": [
+   1,
+   0,
+   1
+  ],
   "hamilton-1922-stock-market-barometer/11_chapter-xii/p001/2": [
    0,
    1,
@@ -9248,9 +11243,19 @@
    0,
    0
   ],
+  "hamilton-1922-stock-market-barometer/21_chapter-xxii/p001/0": [
+   0,
+   0,
+   0
+  ],
   "lebon-1895-the-crowd/02_chapter-ii/p000/1": [
    0,
    0,
+   1
+  ],
+  "lebon-1895-the-crowd/02_chapter-ii/p001/1": [
+   1,
+   1,
    1
   ],
   "lebon-1895-the-crowd/04_chapter-iv/p000/1": [
@@ -9268,10 +11273,20 @@
    0,
    1
   ],
+  "lebon-1895-the-crowd/07_chapter-iii/p001/2": [
+   0,
+   0,
+   2
+  ],
   "lebon-1895-the-crowd/07_chapter-iii/p001/3": [
    1,
    2,
    2
+  ],
+  "lebon-1895-the-crowd/07_chapter-iii/p002/0": [
+   0,
+   1,
+   1
   ],
   "lebon-1895-the-crowd/07_chapter-iii/p002/1": [
    0,
@@ -9284,6 +11299,11 @@
    1
   ],
   "lebon-1895-the-crowd/07_chapter-iii/p002/3": [
+   0,
+   1,
+   1
+  ],
+  "lebon-1895-the-crowd/07_chapter-iii/p003/2": [
    0,
    1,
    1
@@ -9328,6 +11348,11 @@
    0,
    0
   ],
+  "lefevre-1923-reminiscences-of-a-stock-operator/04_chaptereight/p001/2": [
+   0,
+   0,
+   1
+  ],
   "lefevre-1923-reminiscences-of-a-stock-operator/04_chaptereight/p001/3": [
    0,
    0,
@@ -9347,6 +11372,11 @@
    0,
    0,
    1
+  ],
+  "lefevre-1923-reminiscences-of-a-stock-operator/07_r-twelve/p001/2": [
+   0,
+   0,
+   0
   ],
   "lefevre-1923-reminiscences-of-a-stock-operator/07_r-twelve/p002/0": [
    0,
@@ -9433,9 +11463,19 @@
    2,
    0
   ],
+  "mackay-1841-extraordinary-popular-delusions/12_artephius/p000/0": [
+   0,
+   1,
+   1
+  ],
   "mackay-1841-extraordinary-popular-delusions/27_cornelius-agrippa/p000/0": [
    0,
    1,
+   0
+  ],
+  "mackay-1841-extraordinary-popular-delusions/29_george-agricola/p000/3": [
+   1,
+   0,
    0
   ],
   "mackay-1841-extraordinary-popular-delusions/30_dr-dee-and-edward-kelly/p000/3": [
@@ -9443,10 +11483,20 @@
    1,
    0
   ],
+  "mackay-1841-extraordinary-popular-delusions/35_borri/p000/3": [
+   1,
+   0,
+   1
+  ],
   "mackay-1841-extraordinary-popular-delusions/36_inferior-alchymists-of-the-seventeenth-century/p000/1": [
    1,
    1,
    1
+  ],
+  "mackay-1841-extraordinary-popular-delusions/36_inferior-alchymists-of-the-seventeenth-century/p000/3": [
+   1,
+   0,
+   0
   ],
   "mackay-1841-extraordinary-popular-delusions/37_jean-delisle/p000/2": [
    1,
@@ -9468,14 +11518,39 @@
    0,
    2
   ],
+  "mackay-1841-extraordinary-popular-delusions/41_present-state-of-alchymy/p000/2": [
+   0,
+   0,
+   1
+  ],
   "mackay-1841-extraordinary-popular-delusions/41_present-state-of-alchymy/p009/2": [
    0,
    1,
    0
   ],
+  "mackay-1841-extraordinary-popular-delusions/41_present-state-of-alchymy/p010/0": [
+   1,
+   1,
+   2
+  ],
+  "mackay-1841-extraordinary-popular-delusions/42_magnetism/p003/3": [
+   0,
+   0,
+   1
+  ],
+  "mackay-1841-extraordinary-popular-delusions/45_relics/p012/2": [
+   0,
+   1,
+   1
+  ],
   "mackay-1841-extraordinary-popular-delusions/45_relics/p046/1": [
    0,
    1,
+   1
+  ],
+  "mackay-1841-extraordinary-popular-delusions/45_relics/p050/3": [
+   1,
+   0,
    1
   ],
   "nelson-1903-abc-of-stock-speculation/01_chapter-ii/p002/2": [
@@ -9528,6 +11603,11 @@
    0,
    0
   ],
+  "nelson-1903-abc-of-stock-speculation/21_chapter-xxxiii/p005/1": [
+   0,
+   1,
+   0
+  ],
   "sebi-securities-market-booklet/03_identity-card/p002/4": [
    0,
    0,
@@ -9538,10 +11618,30 @@
    0,
    0
   ],
+  "selden-1912-psychology-of-the-stock-market/02_they/p000/1": [
+   0,
+   0,
+   0
+  ],
   "selden-1912-psychology-of-the-stock-market/02_they/p001/1": [
    0,
    0,
    1
+  ],
+  "selden-1912-psychology-of-the-stock-market/04_confusing-the-personal-with-the-general/p000/0": [
+   0,
+   0,
+   0
+  ],
+  "selden-1912-psychology-of-the-stock-market/04_confusing-the-personal-with-the-general/p000/3": [
+   0,
+   0,
+   0
+  ],
+  "selden-1912-psychology-of-the-stock-market/04_confusing-the-personal-with-the-general/p000/4": [
+   0,
+   0,
+   0
   ],
   "wyckoff-1910-studies-in-tape-reading/02_sp-us/p000/1": [
    0,
@@ -9560,10 +11660,20 @@
    2,
    0
   ],
+  "hamilton-1922-stock-market-barometer/08_chapter-ix/p000/1": [
+   0,
+   0,
+   2
+  ],
   "hamilton-1922-stock-market-barometer/08_chapter-ix/p001/0": [
    0,
    0,
    2
+  ],
+  "hamilton-1922-stock-market-barometer/09_chapter-x/p000/0": [
+   2,
+   1,
+   0
   ],
   "hamilton-1922-stock-market-barometer/09_chapter-x/p000/2": [
    1,
@@ -9579,6 +11689,11 @@
    0,
    0,
    0
+  ],
+  "lebon-1895-the-crowd/01_chapter-i/p001/1": [
+   0,
+   0,
+   1
   ],
   "lefevre-1923-reminiscences-of-a-stock-operator/00_stock/p002/0": [
    0,
@@ -9700,6 +11815,16 @@
    0,
    0
   ],
+  "nelson-1903-abc-of-stock-speculation/15_chapter-xxvil/p000/0": [
+   1,
+   0,
+   0
+  ],
+  "nelson-1903-abc-of-stock-speculation/15_chapter-xxvil/p000/2": [
+   0,
+   0,
+   1
+  ],
   "nelson-1903-abc-of-stock-speculation/15_chapter-xxvil/p000/3": [
    0,
    0,
@@ -9765,10 +11890,20 @@
    1,
    2
   ],
+  "selden-1912-psychology-of-the-stock-market/02_they/p001/2": [
+   0,
+   0,
+   1
+  ],
   "selden-1912-psychology-of-the-stock-market/03_confusing-the-present-with-the-futurediscounting/p000/1": [
    2,
    0,
    0
+  ],
+  "selden-1912-psychology-of-the-stock-market/03_confusing-the-present-with-the-futurediscounting/p000/2": [
+   0,
+   0,
+   2
   ],
   "selden-1912-psychology-of-the-stock-market/03_confusing-the-present-with-the-futurediscounting/p000/4": [
    0,
@@ -9800,6 +11935,11 @@
    1,
    2
   ],
+  "selden-1912-psychology-of-the-stock-market/05_the-panic-and-the-boom/p001/0": [
+   0,
+   0,
+   1
+  ],
   "selden-1912-psychology-of-the-stock-market/06_the-psychology-of-scale-orders/p000/1": [
    0,
    2,
@@ -9812,15 +11952,30 @@
   ]
  },
  "mf-037": {
+  "hamilton-1922-stock-market-barometer/01_chapter-ii/p001/0": [
+   1,
+   0,
+   0
+  ],
   "hamilton-1922-stock-market-barometer/08_chapter-ix/p000/1": [
    0,
    0,
+   2
+  ],
+  "hamilton-1922-stock-market-barometer/08_chapter-ix/p001/0": [
+   0,
+   1,
    2
   ],
   "hamilton-1922-stock-market-barometer/09_chapter-x/p000/2": [
    1,
    1,
    2
+  ],
+  "hamilton-1922-stock-market-barometer/21_chapter-xxii/p001/0": [
+   0,
+   2,
+   0
   ],
   "hamilton-1922-stock-market-barometer/21_chapter-xxii/p001/4": [
    0,
@@ -9842,10 +11997,20 @@
    0,
    1
   ],
+  "lefevre-1923-reminiscences-of-a-stock-operator/04_chaptereight/p002/0": [
+   0,
+   0,
+   0
+  ],
   "lefevre-1923-reminiscences-of-a-stock-operator/04_chaptereight/p003/4": [
    0,
    0,
    1
+  ],
+  "lefevre-1923-reminiscences-of-a-stock-operator/04_chaptereight/p004/4": [
+   0,
+   1,
+   0
   ],
   "lefevre-1923-reminiscences-of-a-stock-operator/04_chaptereight/p006/4": [
    0,
@@ -9909,6 +12074,11 @@
   ],
   "lefevre-1923-reminiscences-of-a-stock-operator/09_r-fifteen/p014/3": [
    1,
+   0,
+   1
+  ],
+  "lefevre-1923-reminiscences-of-a-stock-operator/09_r-fifteen/p014/4": [
+   0,
    0,
    1
   ],
@@ -9986,6 +12156,11 @@
    0,
    1,
    0
+  ],
+  "nelson-1903-abc-of-stock-speculation/15_chapter-xxvil/p000/2": [
+   0,
+   1,
+   1
   ],
   "nelson-1903-abc-of-stock-speculation/16_chapter-xxviii/p001/0": [
    0,
@@ -10067,6 +12242,11 @@
    1,
    0
   ],
+  "selden-1912-psychology-of-the-stock-market/00_the-speculative-cycle/p001/2": [
+   0,
+   0,
+   1
+  ],
   "selden-1912-psychology-of-the-stock-market/01_inverted-reasoning-and-its-consequences/p000/1": [
    0,
    1,
@@ -10121,6 +12301,11 @@
    0,
    1,
    2
+  ],
+  "wyckoff-1910-studies-in-tape-reading/01_iooo/p000/2": [
+   0,
+   0,
+   1
   ],
   "wyckoff-1910-studies-in-tape-reading/01_iooo/p001/4": [
    0,
@@ -10186,6 +12371,11 @@
   ],
   "lefevre-1923-reminiscences-of-a-stock-operator/08_fourteen/p000/2": [
    0,
+   0,
+   0
+  ],
+  "lefevre-1923-reminiscences-of-a-stock-operator/08_fourteen/p002/3": [
+   2,
    0,
    0
   ],
@@ -10279,6 +12469,11 @@
    0,
    0
   ],
+  "nse-nifty-banknifty-option-strategies/00_pages/p001/3": [
+   0,
+   0,
+   1
+  ],
   "nse-nifty-banknifty-option-strategies/00_pages/p001/4": [
    0,
    0,
@@ -10334,6 +12529,11 @@
    0,
    0
   ],
+  "selden-1912-psychology-of-the-stock-market/04_confusing-the-personal-with-the-general/p000/0": [
+   1,
+   0,
+   0
+  ],
   "wyckoff-1910-studies-in-tape-reading/00_library-of-the-university-of-california/p006/2": [
    2,
    0,
@@ -10341,6 +12541,11 @@
   ]
  },
  "mf-039": {
+  "hamilton-1922-stock-market-barometer/01_chapter-ii/p001/0": [
+   1,
+   1,
+   0
+  ],
   "hamilton-1922-stock-market-barometer/04_chapter-v/p000/2": [
    0,
    0,
@@ -10381,13 +12586,28 @@
    0,
    0
   ],
+  "lebon-1895-the-crowd/07_chapter-iii/p000/1": [
+   1,
+   0,
+   0
+  ],
   "lebon-1895-the-crowd/07_chapter-iii/p001/1": [
+   2,
+   0,
+   0
+  ],
+  "lebon-1895-the-crowd/07_chapter-iii/p001/2": [
    2,
    0,
    0
   ],
   "lebon-1895-the-crowd/11_chapter-iii/p001/2": [
    0,
+   0,
+   0
+  ],
+  "lebon-1895-the-crowd/12_chapter-iv/p000/0": [
+   2,
    0,
    0
   ],
@@ -10411,6 +12631,11 @@
    0,
    0
   ],
+  "lefevre-1923-reminiscences-of-a-stock-operator/09_r-fifteen/p001/3": [
+   1,
+   0,
+   1
+  ],
   "lefevre-1923-reminiscences-of-a-stock-operator/09_r-fifteen/p006/3": [
    0,
    0,
@@ -10421,10 +12646,25 @@
    0,
    0
   ],
+  "lefevre-1923-reminiscences-of-a-stock-operator/09_r-fifteen/p010/0": [
+   0,
+   0,
+   1
+  ],
   "lefevre-1923-reminiscences-of-a-stock-operator/09_r-fifteen/p013/2": [
    1,
    0,
    0
+  ],
+  "lefevre-1923-reminiscences-of-a-stock-operator/09_r-fifteen/p013/3": [
+   1,
+   0,
+   1
+  ],
+  "lefevre-1923-reminiscences-of-a-stock-operator/09_r-fifteen/p014/1": [
+   0,
+   0,
+   1
   ],
   "lefevre-1923-reminiscences-of-a-stock-operator/09_r-fifteen/p017/4": [
    1,
@@ -10466,6 +12706,21 @@
    1,
    0
   ],
+  "mackay-1841-extraordinary-popular-delusions/05_money-mania-the-mississippi-scheme/p011/3": [
+   1,
+   0,
+   1
+  ],
+  "mackay-1841-extraordinary-popular-delusions/07_fsa/p001/2": [
+   2,
+   0,
+   0
+  ],
+  "mackay-1841-extraordinary-popular-delusions/12_artephius/p000/0": [
+   1,
+   1,
+   0
+  ],
   "mackay-1841-extraordinary-popular-delusions/13_arnold-de-villeneuve/p000/1": [
    1,
    1,
@@ -10478,6 +12733,11 @@
   ],
   "mackay-1841-extraordinary-popular-delusions/25_centuries-present-state-of-the-science/p000/2": [
    1,
+   0,
+   0
+  ],
+  "mackay-1841-extraordinary-popular-delusions/27_cornelius-agrippa/p000/0": [
+   2,
    0,
    0
   ],
@@ -10496,6 +12756,11 @@
    2,
    0
   ],
+  "mackay-1841-extraordinary-popular-delusions/39_the-count-de-st-germain/p000/1": [
+   2,
+   0,
+   0
+  ],
   "mackay-1841-extraordinary-popular-delusions/39_the-count-de-st-germain/p000/2": [
    2,
    1,
@@ -10506,7 +12771,17 @@
    0,
    0
   ],
+  "mackay-1841-extraordinary-popular-delusions/40_cagliostro/p000/3": [
+   1,
+   0,
+   0
+  ],
   "mackay-1841-extraordinary-popular-delusions/40_cagliostro/p001/2": [
+   2,
+   0,
+   0
+  ],
+  "mackay-1841-extraordinary-popular-delusions/40_cagliostro/p002/0": [
    2,
    0,
    0
@@ -10521,8 +12796,18 @@
    0,
    0
   ],
+  "mackay-1841-extraordinary-popular-delusions/41_present-state-of-alchymy/p009/0": [
+   1,
+   0,
+   0
+  ],
   "mackay-1841-extraordinary-popular-delusions/41_present-state-of-alchymy/p012/1": [
    1,
+   0,
+   0
+  ],
+  "mackay-1841-extraordinary-popular-delusions/42_magnetism/p001/0": [
+   2,
    0,
    0
   ],
@@ -10571,9 +12856,19 @@
    1,
    0
   ],
+  "nelson-1903-abc-of-stock-speculation/08_chapter-xviii/p000/0": [
+   0,
+   0,
+   1
+  ],
   "nelson-1903-abc-of-stock-speculation/14_chapter-xxvi/p000/1": [
    1,
    1,
+   0
+  ],
+  "nelson-1903-abc-of-stock-speculation/14_chapter-xxvi/p000/3": [
+   1,
+   0,
    0
   ],
   "nelson-1903-abc-of-stock-speculation/16_chapter-xxviii/p000/2": [
@@ -10610,6 +12905,11 @@
    1,
    0,
    1
+  ],
+  "nelson-1903-abc-of-stock-speculation/21_chapter-xxxiii/p005/1": [
+   1,
+   1,
+   0
   ],
   "sebi-securities-market-booklet/04_complaint/p000/3": [
    0,
@@ -10658,6 +12958,11 @@
    1,
    0
   ],
+  "hamilton-1922-stock-market-barometer/18_chapter-xix/p000/0": [
+   1,
+   1,
+   1
+  ],
   "hamilton-1922-stock-market-barometer/18_chapter-xix/p000/2": [
    1,
    1,
@@ -10686,6 +12991,11 @@
   "hamilton-1922-stock-market-barometer/21_chapter-xxii/p001/1": [
    0,
    0,
+   0
+  ],
+  "lebon-1895-the-crowd/07_chapter-iii/p001/2": [
+   0,
+   1,
    0
   ],
   "lefevre-1923-reminiscences-of-a-stock-operator/04_chaptereight/p002/0": [
@@ -10731,6 +13041,11 @@
   "lefevre-1923-reminiscences-of-a-stock-operator/09_r-fifteen/p010/1": [
    1,
    1,
+   0
+  ],
+  "lefevre-1923-reminiscences-of-a-stock-operator/09_r-fifteen/p013/2": [
+   1,
+   0,
    0
   ],
   "lefevre-1923-reminiscences-of-a-stock-operator/09_r-fifteen/p013/3": [
@@ -10793,9 +13108,19 @@
    1,
    1
   ],
+  "mackay-1841-extraordinary-popular-delusions/07_fsa/p001/2": [
+   0,
+   0,
+   2
+  ],
   "mackay-1841-extraordinary-popular-delusions/25_centuries-present-state-of-the-science/p000/2": [
    0,
    0,
+   0
+  ],
+  "mackay-1841-extraordinary-popular-delusions/45_relics/p003/0": [
+   0,
+   1,
    0
   ],
   "nelson-1903-abc-of-stock-speculation/15_chapter-xxvil/p000/0": [
@@ -10803,9 +13128,19 @@
    0,
    0
   ],
+  "nelson-1903-abc-of-stock-speculation/16_chapter-xxviii/p000/4": [
+   0,
+   1,
+   0
+  ],
   "nelson-1903-abc-of-stock-speculation/16_chapter-xxviii/p001/4": [
    0,
    1,
+   0
+  ],
+  "nelson-1903-abc-of-stock-speculation/18_chapter-xxx/p000/1": [
+   0,
+   2,
    0
   ],
   "nelson-1903-abc-of-stock-speculation/18_chapter-xxx/p000/2": [
@@ -10827,6 +13162,11 @@
    1,
    2,
    2
+  ],
+  "nelson-1903-abc-of-stock-speculation/21_chapter-xxxiii/p001/0": [
+   1,
+   1,
+   1
   ],
   "nelson-1903-abc-of-stock-speculation/21_chapter-xxxiii/p001/3": [
    1,
@@ -10868,6 +13208,11 @@
    1,
    2
   ],
+  "selden-1912-psychology-of-the-stock-market/00_the-speculative-cycle/p001/0": [
+   1,
+   1,
+   2
+  ],
   "selden-1912-psychology-of-the-stock-market/02_they/p001/1": [
    0,
    1,
@@ -10895,6 +13240,11 @@
   ]
  },
  "mf-041": {
+  "hamilton-1922-stock-market-barometer/01_chapter-ii/p001/0": [
+   0,
+   0,
+   0
+  ],
   "hamilton-1922-stock-market-barometer/04_chapter-v/p000/2": [
    0,
    0,
@@ -10980,6 +13330,11 @@
    1,
    0
   ],
+  "lefevre-1923-reminiscences-of-a-stock-operator/07_r-twelve/p001/1": [
+   1,
+   0,
+   0
+  ],
   "lefevre-1923-reminiscences-of-a-stock-operator/07_r-twelve/p001/2": [
    1,
    0,
@@ -10992,6 +13347,11 @@
   ],
   "lefevre-1923-reminiscences-of-a-stock-operator/09_r-fifteen/p001/1": [
    1,
+   0,
+   1
+  ],
+  "lefevre-1923-reminiscences-of-a-stock-operator/09_r-fifteen/p001/3": [
+   0,
    0,
    1
   ],
@@ -11035,6 +13395,11 @@
    0,
    0
   ],
+  "lefevre-1923-reminiscences-of-a-stock-operator/09_r-fifteen/p013/3": [
+   0,
+   2,
+   1
+  ],
   "lefevre-1923-reminiscences-of-a-stock-operator/09_r-fifteen/p014/3": [
    0,
    1,
@@ -11050,6 +13415,11 @@
    1,
    0
   ],
+  "lefevre-1923-reminiscences-of-a-stock-operator/09_r-fifteen/p017/4": [
+   0,
+   0,
+   1
+  ],
   "lefevre-1923-reminiscences-of-a-stock-operator/09_r-fifteen/p018/0": [
    1,
    0,
@@ -11059,6 +13429,11 @@
    1,
    1,
    2
+  ],
+  "lefevre-1923-reminiscences-of-a-stock-operator/09_r-fifteen/p018/2": [
+   2,
+   0,
+   1
   ],
   "lefevre-1923-reminiscences-of-a-stock-operator/09_r-fifteen/p018/3": [
    2,
@@ -11076,6 +13451,16 @@
    0
   ],
   "mackay-1841-extraordinary-popular-delusions/05_money-mania-the-mississippi-scheme/p000/0": [
+   0,
+   1,
+   0
+  ],
+  "mackay-1841-extraordinary-popular-delusions/35_borri/p000/3": [
+   2,
+   0,
+   0
+  ],
+  "mackay-1841-extraordinary-popular-delusions/37_jean-delisle/p000/3": [
    0,
    1,
    0
@@ -11125,6 +13510,11 @@
    0,
    0
   ],
+  "nelson-1903-abc-of-stock-speculation/07_chapter-xv/p001/3": [
+   0,
+   0,
+   0
+  ],
   "nelson-1903-abc-of-stock-speculation/08_chapter-xviii/p002/0": [
    0,
    0,
@@ -11132,6 +13522,11 @@
   ],
   "nelson-1903-abc-of-stock-speculation/14_chapter-xxvi/p000/3": [
    0,
+   1,
+   0
+  ],
+  "nelson-1903-abc-of-stock-speculation/16_chapter-xxviii/p000/4": [
+   1,
    1,
    0
   ],
@@ -11149,6 +13544,21 @@
    0,
    0,
    0
+  ],
+  "nelson-1903-abc-of-stock-speculation/21_chapter-xxxiii/p000/4": [
+   0,
+   1,
+   2
+  ],
+  "nelson-1903-abc-of-stock-speculation/21_chapter-xxxiii/p001/0": [
+   0,
+   0,
+   1
+  ],
+  "selden-1912-psychology-of-the-stock-market/00_the-speculative-cycle/p001/0": [
+   0,
+   0,
+   2
   ],
   "selden-1912-psychology-of-the-stock-market/01_inverted-reasoning-and-its-consequences/p000/1": [
    1,
@@ -11195,6 +13605,11 @@
    0,
    0
   ],
+  "selden-1912-psychology-of-the-stock-market/05_the-panic-and-the-boom/p000/3": [
+   0,
+   1,
+   0
+  ],
   "selden-1912-psychology-of-the-stock-market/06_the-psychology-of-scale-orders/p000/2": [
    0,
    0,
@@ -11227,6 +13642,11 @@
   ]
  },
  "mf-042": {
+  "hamilton-1922-stock-market-barometer/06_chapter-vii/p000/1": [
+   1,
+   0,
+   0
+  ],
   "hamilton-1922-stock-market-barometer/08_chapter-ix/p000/2": [
    1,
    0,
@@ -11237,10 +13657,40 @@
    0,
    0
   ],
+  "hamilton-1922-stock-market-barometer/09_chapter-x/p001/2": [
+   1,
+   0,
+   0
+  ],
+  "hamilton-1922-stock-market-barometer/12_chapter-xiii/p000/0": [
+   0,
+   0,
+   0
+  ],
+  "hamilton-1922-stock-market-barometer/12_chapter-xiii/p000/1": [
+   0,
+   0,
+   0
+  ],
+  "hamilton-1922-stock-market-barometer/14_chapter-xv/p001/2": [
+   1,
+   0,
+   0
+  ],
+  "hamilton-1922-stock-market-barometer/15_chapter-xvi/p001/0": [
+   1,
+   0,
+   0
+  ],
   "hamilton-1922-stock-market-barometer/20_chapter-xxi/p000/2": [
    2,
    0,
    0
+  ],
+  "lebon-1895-the-crowd/02_chapter-ii/p001/0": [
+   0,
+   0,
+   1
   ],
   "lefevre-1923-reminiscences-of-a-stock-operator/01_ter-two/p001/1": [
    0,
@@ -11253,6 +13703,21 @@
    0
   ],
   "lefevre-1923-reminiscences-of-a-stock-operator/04_chaptereight/p003/2": [
+   0,
+   0,
+   1
+  ],
+  "lefevre-1923-reminiscences-of-a-stock-operator/05_er-eleven/p001/1": [
+   0,
+   0,
+   1
+  ],
+  "lefevre-1923-reminiscences-of-a-stock-operator/09_r-fifteen/p001/1": [
+   1,
+   2,
+   0
+  ],
+  "lefevre-1923-reminiscences-of-a-stock-operator/09_r-fifteen/p003/0": [
    0,
    0,
    1
@@ -11307,6 +13772,11 @@
    0,
    1
   ],
+  "lefevre-1923-reminiscences-of-a-stock-operator/09_r-fifteen/p018/1": [
+   0,
+   1,
+   1
+  ],
   "lefevre-1923-reminiscences-of-a-stock-operator/09_r-fifteen/p018/3": [
    0,
    0,
@@ -11317,12 +13787,22 @@
    0,
    0
   ],
+  "lefevre-1923-reminiscences-of-a-stock-operator/10_entvfour/p000/4": [
+   0,
+   0,
+   1
+  ],
   "nelson-1903-abc-of-stock-speculation/06_chapter-xii/p000/4": [
    0,
    2,
    0
   ],
   "nelson-1903-abc-of-stock-speculation/16_chapter-xxviii/p001/2": [
+   0,
+   0,
+   1
+  ],
+  "nelson-1903-abc-of-stock-speculation/16_chapter-xxviii/p001/4": [
    0,
    0,
    1
@@ -11354,6 +13834,11 @@
   ],
   "nelson-1903-abc-of-stock-speculation/21_chapter-xxxiii/p003/4": [
    1,
+   0,
+   0
+  ],
+  "nelson-1903-abc-of-stock-speculation/21_chapter-xxxiii/p005/3": [
+   0,
    0,
    0
   ],
@@ -11392,6 +13877,16 @@
    0,
    2
   ],
+  "selden-1912-psychology-of-the-stock-market/02_they/p000/0": [
+   0,
+   0,
+   2
+  ],
+  "selden-1912-psychology-of-the-stock-market/02_they/p000/2": [
+   0,
+   0,
+   1
+  ],
   "selden-1912-psychology-of-the-stock-market/02_they/p001/1": [
    0,
    0,
@@ -11407,15 +13902,35 @@
    0,
    0
   ],
+  "selden-1912-psychology-of-the-stock-market/03_confusing-the-present-with-the-futurediscounting/p000/3": [
+   1,
+   0,
+   0
+  ],
+  "selden-1912-psychology-of-the-stock-market/03_confusing-the-present-with-the-futurediscounting/p001/1": [
+   1,
+   0,
+   2
+  ],
   "selden-1912-psychology-of-the-stock-market/04_confusing-the-personal-with-the-general/p000/3": [
    0,
    0,
    0
   ],
+  "selden-1912-psychology-of-the-stock-market/04_confusing-the-personal-with-the-general/p001/0": [
+   0,
+   0,
+   1
+  ],
   "selden-1912-psychology-of-the-stock-market/06_the-psychology-of-scale-orders/p000/2": [
    0,
    0,
    1
+  ],
+  "selden-1912-psychology-of-the-stock-market/06_the-psychology-of-scale-orders/p000/3": [
+   1,
+   0,
+   0
   ],
   "selden-1912-psychology-of-the-stock-market/07_the-mental-attitude-of-the-individual/p000/3": [
    1,
@@ -11437,12 +13952,22 @@
    0,
    0
   ],
+  "wyckoff-1910-studies-in-tape-reading/01_iooo/p002/4": [
+   0,
+   0,
+   0
+  ],
   "wyckoff-1910-studies-in-tape-reading/02_sp-us/p000/1": [
    0,
    0,
    0
   ],
   "wyckoff-1910-studies-in-tape-reading/02_sp-us/p001/1": [
+   0,
+   0,
+   0
+  ],
+  "wyckoff-1910-studies-in-tape-reading/02_sp-us/p004/1": [
    0,
    0,
    0
@@ -11453,6 +13978,11 @@
    2,
    0,
    1
+  ],
+  "hamilton-1922-stock-market-barometer/04_chapter-v/p000/3": [
+   0,
+   0,
+   0
   ],
   "hamilton-1922-stock-market-barometer/05_chapter-vi/p001/2": [
    0,
@@ -11499,6 +14029,11 @@
    1,
    0
   ],
+  "lebon-1895-the-crowd/04_chapter-iv/p000/1": [
+   1,
+   1,
+   0
+  ],
   "lebon-1895-the-crowd/04_chapter-iv/p000/2": [
    1,
    1,
@@ -11508,6 +14043,11 @@
    1,
    0,
    0
+  ],
+  "lebon-1895-the-crowd/07_chapter-iii/p001/1": [
+   1,
+   1,
+   1
   ],
   "lebon-1895-the-crowd/07_chapter-iii/p001/3": [
    2,
@@ -11584,8 +14124,18 @@
    0,
    1
   ],
+  "lefevre-1923-reminiscences-of-a-stock-operator/09_r-fifteen/p001/3": [
+   0,
+   0,
+   1
+  ],
   "lefevre-1923-reminiscences-of-a-stock-operator/09_r-fifteen/p001/4": [
    0,
+   0,
+   1
+  ],
+  "lefevre-1923-reminiscences-of-a-stock-operator/09_r-fifteen/p003/0": [
+   1,
    0,
    1
   ],
@@ -11599,10 +14149,20 @@
    0,
    1
   ],
+  "lefevre-1923-reminiscences-of-a-stock-operator/09_r-fifteen/p010/2": [
+   0,
+   0,
+   1
+  ],
   "lefevre-1923-reminiscences-of-a-stock-operator/09_r-fifteen/p013/2": [
    2,
    0,
    0
+  ],
+  "lefevre-1923-reminiscences-of-a-stock-operator/09_r-fifteen/p015/4": [
+   1,
+   0,
+   1
   ],
   "lefevre-1923-reminiscences-of-a-stock-operator/09_r-fifteen/p016/3": [
    0,
@@ -11615,6 +14175,11 @@
    2
   ],
   "lefevre-1923-reminiscences-of-a-stock-operator/09_r-fifteen/p017/3": [
+   0,
+   0,
+   2
+  ],
+  "lefevre-1923-reminiscences-of-a-stock-operator/09_r-fifteen/p017/4": [
    0,
    0,
    2
@@ -11654,6 +14219,11 @@
    2,
    0
   ],
+  "mackay-1841-extraordinary-popular-delusions/37_jean-delisle/p000/3": [
+   2,
+   1,
+   0
+  ],
   "mackay-1841-extraordinary-popular-delusions/37_jean-delisle/p000/4": [
    1,
    1,
@@ -11663,6 +14233,16 @@
    1,
    0,
    0
+  ],
+  "mackay-1841-extraordinary-popular-delusions/42_magnetism/p002/3": [
+   1,
+   0,
+   0
+  ],
+  "mackay-1841-extraordinary-popular-delusions/45_relics/p012/2": [
+   1,
+   0,
+   1
   ],
   "mackay-1841-extraordinary-popular-delusions/45_relics/p055/3": [
    0,
@@ -11683,6 +14263,11 @@
    1,
    0,
    0
+  ],
+  "nelson-1903-abc-of-stock-speculation/08_chapter-xviii/p001/2": [
+   0,
+   0,
+   2
   ],
   "nelson-1903-abc-of-stock-speculation/08_chapter-xviii/p001/4": [
    0,
@@ -11718,6 +14303,21 @@
    1,
    0,
    1
+  ],
+  "nelson-1903-abc-of-stock-speculation/16_chapter-xxviii/p001/4": [
+   0,
+   0,
+   1
+  ],
+  "nelson-1903-abc-of-stock-speculation/18_chapter-xxx/p000/1": [
+   0,
+   0,
+   2
+  ],
+  "nelson-1903-abc-of-stock-speculation/18_chapter-xxx/p000/4": [
+   0,
+   1,
+   2
   ],
   "nelson-1903-abc-of-stock-speculation/21_chapter-xxxiii/p000/2": [
    1,
@@ -11771,6 +14371,11 @@
    2,
    0
   ],
+  "hamilton-1922-stock-market-barometer/09_chapter-x/p001/2": [
+   1,
+   0,
+   2
+  ],
   "hamilton-1922-stock-market-barometer/09_chapter-x/p001/4": [
    2,
    0,
@@ -11798,6 +14403,16 @@
   ],
   "hamilton-1922-stock-market-barometer/12_chapter-xiii/p001/2": [
    1,
+   2,
+   0
+  ],
+  "hamilton-1922-stock-market-barometer/13_chapter-xiv/p000/1": [
+   0,
+   0,
+   2
+  ],
+  "hamilton-1922-stock-market-barometer/14_chapter-xv/p000/2": [
+   0,
    2,
    0
   ],
@@ -11851,10 +14466,35 @@
    0,
    2
   ],
+  "lebon-1895-the-crowd/02_chapter-ii/p000/1": [
+   1,
+   0,
+   0
+  ],
+  "lebon-1895-the-crowd/07_chapter-iii/p001/0": [
+   1,
+   0,
+   0
+  ],
+  "lebon-1895-the-crowd/07_chapter-iii/p001/1": [
+   2,
+   0,
+   0
+  ],
   "lebon-1895-the-crowd/12_chapter-iv/p000/1": [
    2,
    0,
    1
+  ],
+  "lebon-1895-the-crowd/12_chapter-iv/p000/2": [
+   1,
+   0,
+   0
+  ],
+  "lebon-1895-the-crowd/13_chapter-v/p001/0": [
+   2,
+   0,
+   0
   ],
   "lefevre-1923-reminiscences-of-a-stock-operator/02_er-three/p003/1": [
    0,
@@ -11862,6 +14502,11 @@
    0
   ],
   "lefevre-1923-reminiscences-of-a-stock-operator/03_ted-five/p004/0": [
+   0,
+   1,
+   0
+  ],
+  "lefevre-1923-reminiscences-of-a-stock-operator/04_chaptereight/p001/2": [
    0,
    1,
    0
@@ -11886,6 +14531,16 @@
    0,
    0
   ],
+  "lefevre-1923-reminiscences-of-a-stock-operator/09_r-fifteen/p001/2": [
+   0,
+   0,
+   1
+  ],
+  "lefevre-1923-reminiscences-of-a-stock-operator/09_r-fifteen/p003/0": [
+   1,
+   0,
+   1
+  ],
   "lefevre-1923-reminiscences-of-a-stock-operator/09_r-fifteen/p005/1": [
    0,
    0,
@@ -11901,6 +14556,16 @@
    0,
    1
   ],
+  "lefevre-1923-reminiscences-of-a-stock-operator/09_r-fifteen/p007/0": [
+   0,
+   1,
+   0
+  ],
+  "lefevre-1923-reminiscences-of-a-stock-operator/09_r-fifteen/p013/3": [
+   1,
+   0,
+   1
+  ],
   "lefevre-1923-reminiscences-of-a-stock-operator/09_r-fifteen/p014/2": [
    0,
    0,
@@ -11910,6 +14575,11 @@
    1,
    0,
    0
+  ],
+  "lefevre-1923-reminiscences-of-a-stock-operator/09_r-fifteen/p016/3": [
+   0,
+   0,
+   1
   ],
   "lefevre-1923-reminiscences-of-a-stock-operator/09_r-fifteen/p017/4": [
    1,
@@ -11936,6 +14606,11 @@
    0,
    0
   ],
+  "mackay-1841-extraordinary-popular-delusions/37_jean-delisle/p000/2": [
+   1,
+   0,
+   0
+  ],
   "mackay-1841-extraordinary-popular-delusions/42_magnetism/p005/2": [
    2,
    0,
@@ -11951,15 +14626,35 @@
    1,
    0
   ],
+  "nelson-1903-abc-of-stock-speculation/01_chapter-ii/p002/3": [
+   0,
+   2,
+   1
+  ],
   "nelson-1903-abc-of-stock-speculation/02_chapter-viii/p000/0": [
    0,
    2,
+   0
+  ],
+  "nelson-1903-abc-of-stock-speculation/02_chapter-viii/p000/2": [
+   0,
+   1,
+   0
+  ],
+  "nelson-1903-abc-of-stock-speculation/03_chapter-ix/p000/1": [
+   0,
+   1,
    0
   ],
   "nelson-1903-abc-of-stock-speculation/03_chapter-ix/p000/3": [
    0,
    1,
    0
+  ],
+  "nelson-1903-abc-of-stock-speculation/14_chapter-xxvi/p000/4": [
+   0,
+   0,
+   2
   ],
   "nelson-1903-abc-of-stock-speculation/18_chapter-xxx/p001/0": [
    0,
@@ -11979,6 +14674,16 @@
   "nelson-1903-abc-of-stock-speculation/21_chapter-xxxiii/p000/4": [
    0,
    1,
+   0
+  ],
+  "nelson-1903-abc-of-stock-speculation/21_chapter-xxxiii/p003/1": [
+   0,
+   1,
+   0
+  ],
+  "nelson-1903-abc-of-stock-speculation/21_chapter-xxxiii/p003/2": [
+   1,
+   0,
    0
   ],
   "nelson-1903-abc-of-stock-speculation/21_chapter-xxxiii/p003/4": [
@@ -12036,6 +14741,11 @@
    0,
    0
   ],
+  "selden-1912-psychology-of-the-stock-market/00_the-speculative-cycle/p000/0": [
+   0,
+   1,
+   1
+  ],
   "selden-1912-psychology-of-the-stock-market/00_the-speculative-cycle/p001/1": [
    0,
    1,
@@ -12061,10 +14771,20 @@
    0,
    1
   ],
+  "selden-1912-psychology-of-the-stock-market/03_confusing-the-present-with-the-futurediscounting/p000/0": [
+   0,
+   0,
+   2
+  ],
   "selden-1912-psychology-of-the-stock-market/03_confusing-the-present-with-the-futurediscounting/p000/1": [
    1,
    0,
    2
+  ],
+  "selden-1912-psychology-of-the-stock-market/04_confusing-the-personal-with-the-general/p000/3": [
+   0,
+   0,
+   0
   ],
   "selden-1912-psychology-of-the-stock-market/04_confusing-the-personal-with-the-general/p000/4": [
    0,
@@ -12131,6 +14851,11 @@
    0,
    0
   ],
+  "wyckoff-1910-studies-in-tape-reading/02_sp-us/p001/1": [
+   0,
+   1,
+   0
+  ],
   "wyckoff-1910-studies-in-tape-reading/02_sp-us/p004/1": [
    0,
    2,
@@ -12143,6 +14868,11 @@
   ]
  },
  "mf-045": {
+  "hamilton-1922-stock-market-barometer/01_chapter-ii/p001/0": [
+   1,
+   1,
+   1
+  ],
   "hamilton-1922-stock-market-barometer/07_chapter-viii/p001/0": [
    0,
    0,
@@ -12162,6 +14892,11 @@
    2,
    1,
    1
+  ],
+  "hamilton-1922-stock-market-barometer/08_chapter-ix/p000/2": [
+   0,
+   1,
+   0
   ],
   "hamilton-1922-stock-market-barometer/18_chapter-xix/p001/0": [
    0,
@@ -12188,6 +14923,11 @@
    1,
    0
   ],
+  "hamilton-1922-stock-market-barometer/21_chapter-xxii/p001/0": [
+   0,
+   0,
+   0
+  ],
   "lefevre-1923-reminiscences-of-a-stock-operator/00_stock/p002/0": [
    0,
    0,
@@ -12208,12 +14948,32 @@
    1,
    0
   ],
+  "lefevre-1923-reminiscences-of-a-stock-operator/07_r-twelve/p001/2": [
+   0,
+   0,
+   0
+  ],
   "lefevre-1923-reminiscences-of-a-stock-operator/09_r-fifteen/p001/2": [
    0,
    2,
    0
   ],
+  "lefevre-1923-reminiscences-of-a-stock-operator/09_r-fifteen/p001/3": [
+   0,
+   2,
+   0
+  ],
+  "lefevre-1923-reminiscences-of-a-stock-operator/09_r-fifteen/p010/0": [
+   0,
+   2,
+   0
+  ],
   "lefevre-1923-reminiscences-of-a-stock-operator/09_r-fifteen/p013/2": [
+   0,
+   1,
+   0
+  ],
+  "lefevre-1923-reminiscences-of-a-stock-operator/09_r-fifteen/p013/3": [
    0,
    1,
    0
@@ -12241,6 +15001,16 @@
   "lefevre-1923-reminiscences-of-a-stock-operator/09_r-fifteen/p017/3": [
    0,
    2,
+   0
+  ],
+  "lefevre-1923-reminiscences-of-a-stock-operator/09_r-fifteen/p017/4": [
+   0,
+   2,
+   0
+  ],
+  "lefevre-1923-reminiscences-of-a-stock-operator/09_r-fifteen/p018/0": [
+   0,
+   1,
    0
   ],
   "lefevre-1923-reminiscences-of-a-stock-operator/09_r-fifteen/p018/3": [
@@ -12273,7 +15043,17 @@
    1,
    0
   ],
+  "mackay-1841-extraordinary-popular-delusions/07_fsa/p001/2": [
+   0,
+   1,
+   0
+  ],
   "nelson-1903-abc-of-stock-speculation/05_chapter-xi/p000/4": [
+   0,
+   0,
+   0
+  ],
+  "nelson-1903-abc-of-stock-speculation/15_chapter-xxvil/p000/0": [
    0,
    0,
    0
@@ -12304,6 +15084,11 @@
    1
   ],
   "nelson-1903-abc-of-stock-speculation/21_chapter-xxxiii/p000/4": [
+   0,
+   2,
+   0
+  ],
+  "nelson-1903-abc-of-stock-speculation/21_chapter-xxxiii/p001/0": [
    0,
    2,
    0
@@ -12382,6 +15167,16 @@
    0,
    2,
    0
+  ],
+  "wyckoff-1910-studies-in-tape-reading/01_iooo/p001/3": [
+   0,
+   2,
+   0
+  ],
+  "wyckoff-1910-studies-in-tape-reading/02_sp-us/p005/3": [
+   0,
+   1,
+   0
   ]
  },
  "mf-046": {
@@ -12389,6 +15184,11 @@
    0,
    1,
    0
+  ],
+  "hamilton-1922-stock-market-barometer/18_chapter-xix/p001/0": [
+   0,
+   1,
+   1
   ],
   "lefevre-1923-reminiscences-of-a-stock-operator/00_stock/p002/0": [
    0,
@@ -12445,6 +15245,11 @@
    0,
    0
   ],
+  "lefevre-1923-reminiscences-of-a-stock-operator/09_r-fifteen/p010/2": [
+   0,
+   1,
+   2
+  ],
   "lefevre-1923-reminiscences-of-a-stock-operator/09_r-fifteen/p011/2": [
    2,
    2,
@@ -12465,6 +15270,11 @@
    1,
    0
   ],
+  "lefevre-1923-reminiscences-of-a-stock-operator/09_r-fifteen/p012/3": [
+   1,
+   0,
+   1
+  ],
   "lefevre-1923-reminiscences-of-a-stock-operator/09_r-fifteen/p014/0": [
    0,
    0,
@@ -12479,6 +15289,11 @@
    0,
    0,
    0
+  ],
+  "lefevre-1923-reminiscences-of-a-stock-operator/09_r-fifteen/p017/4": [
+   0,
+   0,
+   1
   ],
   "lefevre-1923-reminiscences-of-a-stock-operator/09_r-fifteen/p018/0": [
    0,
@@ -12622,6 +15437,16 @@
    2,
    0
   ],
+  "hamilton-1922-stock-market-barometer/13_chapter-xiv/p000/3": [
+   1,
+   2,
+   0
+  ],
+  "hamilton-1922-stock-market-barometer/14_chapter-xv/p000/1": [
+   0,
+   1,
+   0
+  ],
   "hamilton-1922-stock-market-barometer/18_chapter-xix/p000/4": [
    0,
    1,
@@ -12631,6 +15456,11 @@
    0,
    1,
    0
+  ],
+  "hamilton-1922-stock-market-barometer/21_chapter-xxii/p000/2": [
+   0,
+   0,
+   2
   ],
   "lefevre-1923-reminiscences-of-a-stock-operator/03_ted-five/p004/0": [
    1,
@@ -12707,6 +15537,11 @@
    0,
    0
   ],
+  "nelson-1903-abc-of-stock-speculation/06_chapter-xii/p000/0": [
+   0,
+   0,
+   2
+  ],
   "nelson-1903-abc-of-stock-speculation/06_chapter-xii/p000/1": [
    0,
    0,
@@ -12716,6 +15551,11 @@
    0,
    0,
    2
+  ],
+  "nelson-1903-abc-of-stock-speculation/13_chapter-xxv/p001/1": [
+   1,
+   0,
+   0
   ],
   "nelson-1903-abc-of-stock-speculation/15_chapter-xxvil/p000/0": [
    0,
@@ -12758,6 +15598,16 @@
    0
   ],
   "nelson-1903-abc-of-stock-speculation/21_chapter-xxxiii/p002/3": [
+   0,
+   1,
+   0
+  ],
+  "nelson-1903-abc-of-stock-speculation/21_chapter-xxxiii/p004/4": [
+   1,
+   0,
+   1
+  ],
+  "selden-1912-psychology-of-the-stock-market/06_the-psychology-of-scale-orders/p000/2": [
    0,
    1,
    0
@@ -12864,13 +15714,33 @@
   ]
  },
  "mf-048": {
+  "hamilton-1922-stock-market-barometer/06_chapter-vii/p000/1": [
+   1,
+   0,
+   1
+  ],
   "hamilton-1922-stock-market-barometer/11_chapter-xii/p001/2": [
    0,
    0,
    2
   ],
+  "hamilton-1922-stock-market-barometer/20_chapter-xxi/p000/0": [
+   0,
+   2,
+   0
+  ],
   "hamilton-1922-stock-market-barometer/20_chapter-xxi/p001/1": [
    0,
+   0,
+   1
+  ],
+  "hamilton-1922-stock-market-barometer/21_chapter-xxii/p000/2": [
+   2,
+   0,
+   0
+  ],
+  "hamilton-1922-stock-market-barometer/21_chapter-xxii/p001/0": [
+   2,
    0,
    1
   ],
@@ -13024,12 +15894,22 @@
    0,
    0
   ],
+  "nelson-1903-abc-of-stock-speculation/04_chapter-x/p000/2": [
+   1,
+   0,
+   1
+  ],
   "nelson-1903-abc-of-stock-speculation/15_chapter-xxvil/p000/0": [
    2,
    0,
    1
   ],
   "nelson-1903-abc-of-stock-speculation/16_chapter-xxviii/p001/3": [
+   1,
+   0,
+   1
+  ],
+  "nelson-1903-abc-of-stock-speculation/21_chapter-xxxiii/p004/4": [
    1,
    0,
    1
@@ -13048,6 +15928,11 @@
    0,
    0,
    0
+  ],
+  "selden-1912-psychology-of-the-stock-market/01_inverted-reasoning-and-its-consequences/p000/1": [
+   0,
+   0,
+   1
   ],
   "selden-1912-psychology-of-the-stock-market/01_inverted-reasoning-and-its-consequences/p000/3": [
    0,
@@ -13141,9 +16026,24 @@
    2,
    0
   ],
+  "lefevre-1923-reminiscences-of-a-stock-operator/04_chaptereight/p003/4": [
+   0,
+   0,
+   0
+  ],
+  "lefevre-1923-reminiscences-of-a-stock-operator/09_r-fifteen/p001/2": [
+   1,
+   2,
+   0
+  ],
   "lefevre-1923-reminiscences-of-a-stock-operator/09_r-fifteen/p001/3": [
    1,
    2,
+   0
+  ],
+  "lefevre-1923-reminiscences-of-a-stock-operator/09_r-fifteen/p003/0": [
+   1,
+   0,
    0
   ],
   "lefevre-1923-reminiscences-of-a-stock-operator/09_r-fifteen/p010/0": [
@@ -13175,6 +16075,11 @@
    0,
    1,
    0
+  ],
+  "lefevre-1923-reminiscences-of-a-stock-operator/10_entvfour/p000/0": [
+   0,
+   1,
+   1
   ],
   "lefevre-1923-reminiscences-of-a-stock-operator/10_entvfour/p000/1": [
    0,
@@ -13221,6 +16126,11 @@
    0,
    1
   ],
+  "mackay-1841-extraordinary-popular-delusions/07_fsa/p001/2": [
+   2,
+   0,
+   0
+  ],
   "nelson-1903-abc-of-stock-speculation/06_chapter-xii/p000/4": [
    0,
    0,
@@ -13231,10 +16141,20 @@
    2,
    0
   ],
+  "nelson-1903-abc-of-stock-speculation/16_chapter-xxviii/p000/1": [
+   1,
+   0,
+   0
+  ],
   "nelson-1903-abc-of-stock-speculation/16_chapter-xxviii/p001/4": [
    0,
    0,
    0
+  ],
+  "nelson-1903-abc-of-stock-speculation/18_chapter-xxx/p000/2": [
+   0,
+   2,
+   1
   ],
   "nelson-1903-abc-of-stock-speculation/21_chapter-xxxiii/p000/1": [
    0,
@@ -13308,6 +16228,11 @@
    0,
    2
   ],
+  "hamilton-1922-stock-market-barometer/13_chapter-xiv/p000/3": [
+   0,
+   2,
+   0
+  ],
   "hamilton-1922-stock-market-barometer/14_chapter-xv/p000/1": [
    1,
    1,
@@ -13363,6 +16288,16 @@
    0,
    2
   ],
+  "lefevre-1923-reminiscences-of-a-stock-operator/09_r-fifteen/p001/3": [
+   2,
+   0,
+   1
+  ],
+  "lefevre-1923-reminiscences-of-a-stock-operator/09_r-fifteen/p003/0": [
+   0,
+   0,
+   2
+  ],
   "lefevre-1923-reminiscences-of-a-stock-operator/09_r-fifteen/p010/1": [
    1,
    0,
@@ -13374,6 +16309,11 @@
    0
   ],
   "lefevre-1923-reminiscences-of-a-stock-operator/09_r-fifteen/p015/4": [
+   1,
+   0,
+   1
+  ],
+  "lefevre-1923-reminiscences-of-a-stock-operator/10_entvfour/p000/4": [
    1,
    0,
    1
@@ -13397,6 +16337,16 @@
    1,
    0,
    2
+  ],
+  "nelson-1903-abc-of-stock-speculation/21_chapter-xxxiii/p000/4": [
+   1,
+   0,
+   2
+  ],
+  "nelson-1903-abc-of-stock-speculation/21_chapter-xxxiii/p001/0": [
+   1,
+   1,
+   1
   ],
   "nelson-1903-abc-of-stock-speculation/21_chapter-xxxiii/p001/2": [
    0,
@@ -13423,9 +16373,29 @@
    0,
    0
   ],
+  "selden-1912-psychology-of-the-stock-market/00_the-speculative-cycle/p000/3": [
+   0,
+   1,
+   2
+  ],
+  "selden-1912-psychology-of-the-stock-market/02_they/p001/1": [
+   1,
+   0,
+   2
+  ],
+  "selden-1912-psychology-of-the-stock-market/06_the-psychology-of-scale-orders/p000/3": [
+   1,
+   0,
+   0
+  ],
   "wyckoff-1910-studies-in-tape-reading/00_library-of-the-university-of-california/p000/4": [
    2,
    0,
+   0
+  ],
+  "wyckoff-1910-studies-in-tape-reading/00_library-of-the-university-of-california/p006/3": [
+   0,
+   1,
    0
   ],
   "wyckoff-1910-studies-in-tape-reading/00_library-of-the-university-of-california/p007/1": [
@@ -13513,6 +16483,11 @@
    1,
    0
   ],
+  "wyckoff-1910-studies-in-tape-reading/02_sp-us/p004/0": [
+   0,
+   1,
+   0
+  ],
   "wyckoff-1910-studies-in-tape-reading/02_sp-us/p005/2": [
    1,
    1,
@@ -13530,10 +16505,20 @@
    1,
    0
   ],
+  "hamilton-1922-stock-market-barometer/10_chapter-xi/p001/1": [
+   0,
+   0,
+   2
+  ],
   "hamilton-1922-stock-market-barometer/11_chapter-xii/p001/2": [
    1,
    0,
    2
+  ],
+  "hamilton-1922-stock-market-barometer/21_chapter-xxii/p000/2": [
+   0,
+   0,
+   1
   ],
   "lebon-1895-the-crowd/01_chapter-i/p001/1": [
    0,
@@ -13585,6 +16570,11 @@
    1,
    0
   ],
+  "lebon-1895-the-crowd/13_chapter-v/p000/3": [
+   0,
+   2,
+   0
+  ],
   "lefevre-1923-reminiscences-of-a-stock-operator/00_stock/p002/0": [
    0,
    0,
@@ -13606,6 +16596,11 @@
    0
   ],
   "lefevre-1923-reminiscences-of-a-stock-operator/02_er-three/p001/0": [
+   0,
+   0,
+   0
+  ],
+  "lefevre-1923-reminiscences-of-a-stock-operator/02_er-three/p001/1": [
    0,
    0,
    0
@@ -13655,6 +16650,11 @@
    1,
    0
   ],
+  "lefevre-1923-reminiscences-of-a-stock-operator/10_entvfour/p000/0": [
+   0,
+   1,
+   2
+  ],
   "mackay-1841-extraordinary-popular-delusions/04_preface/p000/1": [
    0,
    2,
@@ -13667,6 +16667,16 @@
   ],
   "mackay-1841-extraordinary-popular-delusions/42_magnetism/p004/2": [
    2,
+   0,
+   0
+  ],
+  "mackay-1841-extraordinary-popular-delusions/45_relics/p051/0": [
+   1,
+   2,
+   0
+  ],
+  "nelson-1903-abc-of-stock-speculation/05_chapter-xi/p000/2": [
+   0,
    0,
    0
   ],
@@ -13690,6 +16700,11 @@
    0,
    2
   ],
+  "nelson-1903-abc-of-stock-speculation/12_chapter-xxiv/p001/1": [
+   1,
+   0,
+   0
+  ],
   "nelson-1903-abc-of-stock-speculation/14_chapter-xxvi/p000/2": [
    1,
    0,
@@ -13704,6 +16719,11 @@
    0,
    0,
    1
+  ],
+  "nelson-1903-abc-of-stock-speculation/15_chapter-xxvil/p000/0": [
+   0,
+   0,
+   0
   ],
   "nelson-1903-abc-of-stock-speculation/16_chapter-xxviii/p000/4": [
    0,
@@ -13830,6 +16850,11 @@
    0,
    0
   ],
+  "sebi-securities-market-booklet/04_complaint/p000/3": [
+   0,
+   0,
+   1
+  ],
   "selden-1912-psychology-of-the-stock-market/04_confusing-the-personal-with-the-general/p000/4": [
    0,
    0,
@@ -13852,6 +16877,21 @@
    2,
    0
   ],
+  "hamilton-1922-stock-market-barometer/08_chapter-ix/p000/1": [
+   1,
+   2,
+   0
+  ],
+  "hamilton-1922-stock-market-barometer/11_chapter-xii/p000/0": [
+   0,
+   1,
+   0
+  ],
+  "hamilton-1922-stock-market-barometer/11_chapter-xii/p000/1": [
+   0,
+   1,
+   1
+  ],
   "hamilton-1922-stock-market-barometer/11_chapter-xii/p000/2": [
    0,
    2,
@@ -13867,10 +16907,25 @@
    0,
    0
   ],
+  "hamilton-1922-stock-market-barometer/14_chapter-xv/p000/2": [
+   0,
+   1,
+   0
+  ],
+  "hamilton-1922-stock-market-barometer/18_chapter-xix/p001/1": [
+   1,
+   0,
+   1
+  ],
   "hamilton-1922-stock-market-barometer/21_chapter-xxii/p001/3": [
    0,
    1,
    1
+  ],
+  "lebon-1895-the-crowd/02_chapter-ii/p000/0": [
+   2,
+   0,
+   0
   ],
   "lefevre-1923-reminiscences-of-a-stock-operator/00_stock/p002/0": [
    0,
@@ -14082,6 +17137,11 @@
    0,
    1
   ],
+  "nelson-1903-abc-of-stock-speculation/21_chapter-xxxiii/p003/4": [
+   1,
+   1,
+   0
+  ],
   "nelson-1903-abc-of-stock-speculation/21_chapter-xxxiii/p005/2": [
    0,
    0,
@@ -14117,6 +17177,11 @@
    0,
    0
   ],
+  "selden-1912-psychology-of-the-stock-market/03_confusing-the-present-with-the-futurediscounting/p000/0": [
+   0,
+   2,
+   0
+  ],
   "selden-1912-psychology-of-the-stock-market/03_confusing-the-present-with-the-futurediscounting/p000/2": [
    2,
    2,
@@ -14137,6 +17202,11 @@
    0,
    0
   ],
+  "selden-1912-psychology-of-the-stock-market/05_the-panic-and-the-boom/p000/1": [
+   2,
+   0,
+   1
+  ],
   "selden-1912-psychology-of-the-stock-market/05_the-panic-and-the-boom/p000/2": [
    2,
    2,
@@ -14154,6 +17224,11 @@
   ]
  },
  "mf-053": {
+  "hamilton-1922-stock-market-barometer/02_chapter-iii/p000/2": [
+   1,
+   1,
+   0
+  ],
   "hamilton-1922-stock-market-barometer/04_chapter-v/p001/0": [
    0,
    0,
@@ -14174,8 +17249,28 @@
    2,
    0
   ],
+  "hamilton-1922-stock-market-barometer/09_chapter-x/p001/1": [
+   1,
+   1,
+   0
+  ],
   "hamilton-1922-stock-market-barometer/10_chapter-xi/p000/2": [
    2,
+   0,
+   0
+  ],
+  "hamilton-1922-stock-market-barometer/11_chapter-xii/p000/0": [
+   0,
+   1,
+   0
+  ],
+  "hamilton-1922-stock-market-barometer/12_chapter-xiii/p000/1": [
+   0,
+   0,
+   0
+  ],
+  "hamilton-1922-stock-market-barometer/14_chapter-xv/p000/2": [
+   0,
    0,
    0
   ],
@@ -14284,6 +17379,11 @@
    2,
    0
   ],
+  "nelson-1903-abc-of-stock-speculation/01_chapter-ii/p001/4": [
+   0,
+   0,
+   2
+  ],
   "nelson-1903-abc-of-stock-speculation/01_chapter-ii/p002/1": [
    0,
    0,
@@ -14325,6 +17425,11 @@
    2
   ],
   "nelson-1903-abc-of-stock-speculation/15_chapter-xxvil/p000/2": [
+   0,
+   0,
+   2
+  ],
+  "nelson-1903-abc-of-stock-speculation/21_chapter-xxxiii/p001/4": [
    0,
    0,
    2
@@ -14431,6 +17536,11 @@
    2,
    0
   ],
+  "hamilton-1922-stock-market-barometer/03_chapter-iv/p001/0": [
+   0,
+   1,
+   0
+  ],
   "hamilton-1922-stock-market-barometer/05_chapter-vi/p000/0": [
    0,
    2,
@@ -14451,6 +17561,11 @@
    1,
    0
   ],
+  "hamilton-1922-stock-market-barometer/08_chapter-ix/p000/2": [
+   1,
+   0,
+   1
+  ],
   "hamilton-1922-stock-market-barometer/08_chapter-ix/p000/3": [
    1,
    1,
@@ -14470,6 +17585,11 @@
    0,
    2,
    0
+  ],
+  "hamilton-1922-stock-market-barometer/18_chapter-xix/p000/0": [
+   1,
+   2,
+   1
   ],
   "hamilton-1922-stock-market-barometer/18_chapter-xix/p001/2": [
    0,
@@ -14517,6 +17637,11 @@
    1
   ],
   "lefevre-1923-reminiscences-of-a-stock-operator/09_r-fifteen/p007/4": [
+   0,
+   1,
+   0
+  ],
+  "lefevre-1923-reminiscences-of-a-stock-operator/09_r-fifteen/p010/0": [
    0,
    1,
    0
@@ -14576,6 +17701,16 @@
    0,
    2
   ],
+  "mackay-1841-extraordinary-popular-delusions/07_fsa/p001/2": [
+   2,
+   0,
+   1
+  ],
+  "mackay-1841-extraordinary-popular-delusions/45_relics/p012/2": [
+   0,
+   0,
+   1
+  ],
   "nelson-1903-abc-of-stock-speculation/01_chapter-ii/p000/0": [
    2,
    0,
@@ -14586,12 +17721,47 @@
    1,
    0
   ],
+  "nelson-1903-abc-of-stock-speculation/14_chapter-xxvi/p000/3": [
+   0,
+   0,
+   1
+  ],
+  "nelson-1903-abc-of-stock-speculation/14_chapter-xxvi/p000/4": [
+   0,
+   0,
+   1
+  ],
+  "nelson-1903-abc-of-stock-speculation/16_chapter-xxviii/p001/4": [
+   0,
+   1,
+   1
+  ],
+  "nelson-1903-abc-of-stock-speculation/18_chapter-xxx/p000/0": [
+   0,
+   1,
+   1
+  ],
+  "nelson-1903-abc-of-stock-speculation/18_chapter-xxx/p000/2": [
+   0,
+   1,
+   0
+  ],
+  "nelson-1903-abc-of-stock-speculation/18_chapter-xxx/p000/4": [
+   0,
+   1,
+   1
+  ],
   "nelson-1903-abc-of-stock-speculation/21_chapter-xxxiii/p000/4": [
    1,
    0,
    1
   ],
   "nelson-1903-abc-of-stock-speculation/21_chapter-xxxiii/p001/0": [
+   0,
+   1,
+   1
+  ],
+  "nelson-1903-abc-of-stock-speculation/21_chapter-xxxiii/p001/1": [
    0,
    1,
    1
@@ -14661,6 +17831,11 @@
    1,
    0
   ],
+  "selden-1912-psychology-of-the-stock-market/02_they/p000/4": [
+   0,
+   1,
+   0
+  ],
   "selden-1912-psychology-of-the-stock-market/02_they/p001/1": [
    0,
    1,
@@ -14681,6 +17856,16 @@
    0,
    1
   ],
+  "selden-1912-psychology-of-the-stock-market/04_confusing-the-personal-with-the-general/p001/0": [
+   0,
+   0,
+   2
+  ],
+  "selden-1912-psychology-of-the-stock-market/05_the-panic-and-the-boom/p000/0": [
+   0,
+   1,
+   1
+  ],
   "selden-1912-psychology-of-the-stock-market/05_the-panic-and-the-boom/p000/3": [
    1,
    0,
@@ -14688,12 +17873,22 @@
   ]
  },
  "mf-055": {
+  "hamilton-1922-stock-market-barometer/01_chapter-ii/p001/0": [
+   0,
+   1,
+   0
+  ],
   "hamilton-1922-stock-market-barometer/18_chapter-xix/p001/0": [
    1,
    0,
    1
   ],
   "lebon-1895-the-crowd/02_chapter-ii/p000/1": [
+   2,
+   0,
+   0
+  ],
+  "lebon-1895-the-crowd/02_chapter-ii/p001/0": [
    2,
    0,
    0
@@ -14715,6 +17910,21 @@
   ],
   "lefevre-1923-reminiscences-of-a-stock-operator/08_fourteen/p001/1": [
    0,
+   0,
+   0
+  ],
+  "lefevre-1923-reminiscences-of-a-stock-operator/09_r-fifteen/p001/1": [
+   0,
+   0,
+   0
+  ],
+  "lefevre-1923-reminiscences-of-a-stock-operator/09_r-fifteen/p001/2": [
+   1,
+   0,
+   1
+  ],
+  "lefevre-1923-reminiscences-of-a-stock-operator/09_r-fifteen/p002/1": [
+   1,
    0,
    0
   ],
@@ -14743,6 +17953,21 @@
    0,
    1
   ],
+  "lefevre-1923-reminiscences-of-a-stock-operator/09_r-fifteen/p010/0": [
+   0,
+   0,
+   1
+  ],
+  "lefevre-1923-reminiscences-of-a-stock-operator/09_r-fifteen/p010/2": [
+   1,
+   0,
+   1
+  ],
+  "lefevre-1923-reminiscences-of-a-stock-operator/09_r-fifteen/p013/2": [
+   0,
+   0,
+   0
+  ],
   "lefevre-1923-reminiscences-of-a-stock-operator/09_r-fifteen/p014/2": [
    0,
    0,
@@ -14768,9 +17993,19 @@
    0,
    1
   ],
+  "lefevre-1923-reminiscences-of-a-stock-operator/10_entvfour/p000/1": [
+   0,
+   0,
+   1
+  ],
   "lefevre-1923-reminiscences-of-a-stock-operator/10_entvfour/p000/3": [
    1,
    1,
+   1
+  ],
+  "lefevre-1923-reminiscences-of-a-stock-operator/10_entvfour/p000/4": [
+   0,
+   0,
    1
   ],
   "mackay-1841-extraordinary-popular-delusions/04_preface/p000/1": [
@@ -14793,9 +18028,19 @@
    0,
    0
   ],
+  "mackay-1841-extraordinary-popular-delusions/37_jean-delisle/p000/3": [
+   0,
+   2,
+   0
+  ],
   "mackay-1841-extraordinary-popular-delusions/37_jean-delisle/p001/2": [
    0,
    2,
+   0
+  ],
+  "mackay-1841-extraordinary-popular-delusions/42_magnetism/p002/3": [
+   1,
+   1,
    0
   ],
   "mackay-1841-extraordinary-popular-delusions/45_relics/p002/1": [
@@ -14828,6 +18073,11 @@
    0,
    0
   ],
+  "nelson-1903-abc-of-stock-speculation/08_chapter-xviii/p001/4": [
+   2,
+   0,
+   0
+  ],
   "nelson-1903-abc-of-stock-speculation/08_chapter-xviii/p002/0": [
    2,
    0,
@@ -14843,6 +18093,11 @@
    0,
    0
   ],
+  "nelson-1903-abc-of-stock-speculation/16_chapter-xxviii/p001/4": [
+   0,
+   0,
+   1
+  ],
   "nelson-1903-abc-of-stock-speculation/18_chapter-xxx/p000/1": [
    1,
    0,
@@ -14850,6 +18105,11 @@
   ],
   "nelson-1903-abc-of-stock-speculation/18_chapter-xxx/p000/4": [
    1,
+   0,
+   2
+  ],
+  "nelson-1903-abc-of-stock-speculation/21_chapter-xxxiii/p001/1": [
+   0,
    0,
    2
   ],
@@ -14862,6 +18122,11 @@
    0,
    0,
    1
+  ],
+  "nelson-1903-abc-of-stock-speculation/21_chapter-xxxiii/p006/2": [
+   0,
+   0,
+   0
   ],
   "sebi-securities-market-booklet/03_identity-card/p001/0": [
    0,
@@ -14898,7 +18163,17 @@
    0,
    0
   ],
+  "selden-1912-psychology-of-the-stock-market/03_confusing-the-present-with-the-futurediscounting/p001/1": [
+   1,
+   0,
+   0
+  ],
   "selden-1912-psychology-of-the-stock-market/04_confusing-the-personal-with-the-general/p000/0": [
+   0,
+   0,
+   0
+  ],
+  "selden-1912-psychology-of-the-stock-market/04_confusing-the-personal-with-the-general/p000/3": [
    0,
    0,
    0
@@ -14930,10 +18205,20 @@
   ]
  },
  "mf-056": {
+  "hamilton-1922-stock-market-barometer/07_chapter-viii/p000/3": [
+   0,
+   0,
+   2
+  ],
   "lebon-1895-the-crowd/02_chapter-ii/p000/1": [
    0,
    1,
    0
+  ],
+  "lefevre-1923-reminiscences-of-a-stock-operator/00_stock/p001/1": [
+   0,
+   0,
+   1
   ],
   "lefevre-1923-reminiscences-of-a-stock-operator/00_stock/p002/0": [
    0,
@@ -14970,6 +18255,11 @@
    1,
    0
   ],
+  "lefevre-1923-reminiscences-of-a-stock-operator/09_r-fifteen/p003/0": [
+   0,
+   1,
+   0
+  ],
   "lefevre-1923-reminiscences-of-a-stock-operator/09_r-fifteen/p017/2": [
    0,
    1,
@@ -14978,6 +18268,11 @@
   "mackay-1841-extraordinary-popular-delusions/06_list-of-bubbles/p001/2": [
    0,
    1,
+   0
+  ],
+  "mackay-1841-extraordinary-popular-delusions/41_present-state-of-alchymy/p000/2": [
+   0,
+   2,
    0
   ],
   "nelson-1903-abc-of-stock-speculation/08_chapter-xviii/p002/0": [
@@ -15045,6 +18340,11 @@
    0,
    0
   ],
+  "nse-nifty-banknifty-option-strategies/00_pages/p001/2": [
+   1,
+   0,
+   0
+  ],
   "nse-nifty-banknifty-option-strategies/00_pages/p002/0": [
    1,
    0,
@@ -15100,6 +18400,11 @@
    0,
    0
   ],
+  "selden-1912-psychology-of-the-stock-market/00_the-speculative-cycle/p001/4": [
+   0,
+   1,
+   0
+  ],
   "selden-1912-psychology-of-the-stock-market/02_they/p000/0": [
    0,
    1,
@@ -15115,12 +18420,27 @@
    1,
    0
   ],
+  "selden-1912-psychology-of-the-stock-market/03_confusing-the-present-with-the-futurediscounting/p000/4": [
+   0,
+   1,
+   0
+  ],
   "selden-1912-psychology-of-the-stock-market/03_confusing-the-present-with-the-futurediscounting/p001/1": [
    0,
    2,
    0
   ],
   "selden-1912-psychology-of-the-stock-market/03_confusing-the-present-with-the-futurediscounting/p001/3": [
+   0,
+   1,
+   0
+  ],
+  "selden-1912-psychology-of-the-stock-market/05_the-panic-and-the-boom/p000/0": [
+   0,
+   1,
+   0
+  ],
+  "selden-1912-psychology-of-the-stock-market/05_the-panic-and-the-boom/p000/2": [
    0,
    1,
    0
@@ -15132,9 +18452,19 @@
    0,
    0
   ],
+  "hamilton-1922-stock-market-barometer/07_chapter-viii/p000/1": [
+   0,
+   1,
+   0
+  ],
   "hamilton-1922-stock-market-barometer/18_chapter-xix/p000/4": [
    1,
    0,
+   0
+  ],
+  "hamilton-1922-stock-market-barometer/18_chapter-xix/p001/0": [
+   1,
+   2,
    0
   ],
   "hamilton-1922-stock-market-barometer/20_chapter-xxi/p000/0": [
@@ -15161,6 +18491,11 @@
    0,
    0,
    2
+  ],
+  "hamilton-1922-stock-market-barometer/21_chapter-xxii/p001/3": [
+   0,
+   0,
+   1
   ],
   "lefevre-1923-reminiscences-of-a-stock-operator/00_stock/p001/4": [
    0,
@@ -15267,6 +18602,11 @@
    2,
    0
   ],
+  "lefevre-1923-reminiscences-of-a-stock-operator/10_entvfour/p000/4": [
+   1,
+   1,
+   0
+  ],
   "nelson-1903-abc-of-stock-speculation/01_chapter-ii/p001/4": [
    0,
    0,
@@ -15307,7 +18647,22 @@
    1,
    1
   ],
+  "nelson-1903-abc-of-stock-speculation/18_chapter-xxx/p000/0": [
+   1,
+   1,
+   0
+  ],
+  "nelson-1903-abc-of-stock-speculation/18_chapter-xxx/p000/2": [
+   0,
+   2,
+   0
+  ],
   "nelson-1903-abc-of-stock-speculation/18_chapter-xxx/p000/4": [
+   0,
+   2,
+   0
+  ],
+  "nelson-1903-abc-of-stock-speculation/21_chapter-xxxiii/p001/1": [
    0,
    2,
    0
@@ -15337,6 +18692,11 @@
    2,
    0
   ],
+  "selden-1912-psychology-of-the-stock-market/06_the-psychology-of-scale-orders/p000/2": [
+   1,
+   0,
+   0
+  ],
   "wyckoff-1910-studies-in-tape-reading/00_library-of-the-university-of-california/p000/4": [
    1,
    1,
@@ -15362,6 +18722,11 @@
    1,
    0
   ],
+  "wyckoff-1910-studies-in-tape-reading/01_iooo/p001/3": [
+   1,
+   1,
+   0
+  ],
   "wyckoff-1910-studies-in-tape-reading/01_iooo/p002/0": [
    1,
    0,
@@ -15370,6 +18735,11 @@
   "wyckoff-1910-studies-in-tape-reading/02_sp-us/p000/1": [
    1,
    1,
+   0
+  ],
+  "wyckoff-1910-studies-in-tape-reading/02_sp-us/p001/2": [
+   2,
+   0,
    0
   ],
   "wyckoff-1910-studies-in-tape-reading/02_sp-us/p002/2": [
@@ -15393,6 +18763,11 @@
    1,
    0,
    1
+  ],
+  "hamilton-1922-stock-market-barometer/10_chapter-xi/p001/1": [
+   0,
+   0,
+   0
   ],
   "hamilton-1922-stock-market-barometer/18_chapter-xix/p000/2": [
    0,
@@ -15454,6 +18829,11 @@
    0,
    0
   ],
+  "lefevre-1923-reminiscences-of-a-stock-operator/09_r-fifteen/p005/2": [
+   0,
+   1,
+   0
+  ],
   "lefevre-1923-reminiscences-of-a-stock-operator/09_r-fifteen/p005/3": [
    0,
    1,
@@ -15495,6 +18875,16 @@
    0
   ],
   "lefevre-1923-reminiscences-of-a-stock-operator/09_r-fifteen/p015/0": [
+   0,
+   0,
+   0
+  ],
+  "lefevre-1923-reminiscences-of-a-stock-operator/09_r-fifteen/p015/3": [
+   0,
+   2,
+   0
+  ],
+  "lefevre-1923-reminiscences-of-a-stock-operator/09_r-fifteen/p017/2": [
    0,
    0,
    0
@@ -15569,6 +18959,16 @@
    0,
    0
   ],
+  "nelson-1903-abc-of-stock-speculation/18_chapter-xxx/p000/2": [
+   0,
+   1,
+   0
+  ],
+  "nelson-1903-abc-of-stock-speculation/21_chapter-xxxiii/p000/4": [
+   0,
+   1,
+   0
+  ],
   "nelson-1903-abc-of-stock-speculation/21_chapter-xxxiii/p001/0": [
    0,
    1,
@@ -15609,6 +19009,11 @@
    0,
    0
   ],
+  "selden-1912-psychology-of-the-stock-market/00_the-speculative-cycle/p001/0": [
+   0,
+   1,
+   0
+  ],
   "selden-1912-psychology-of-the-stock-market/01_inverted-reasoning-and-its-consequences/p000/1": [
    0,
    1,
@@ -15623,6 +19028,11 @@
    0,
    1,
    1
+  ],
+  "selden-1912-psychology-of-the-stock-market/06_the-psychology-of-scale-orders/p000/2": [
+   0,
+   0,
+   0
   ],
   "wyckoff-1910-studies-in-tape-reading/00_library-of-the-university-of-california/p007/1": [
    0,
@@ -15649,6 +19059,11 @@
    0,
    0
   ],
+  "wyckoff-1910-studies-in-tape-reading/01_iooo/p001/3": [
+   0,
+   1,
+   0
+  ],
   "wyckoff-1910-studies-in-tape-reading/02_sp-us/p000/1": [
    0,
    0,
@@ -15671,6 +19086,11 @@
    1,
    0
   ],
+  "hamilton-1922-stock-market-barometer/11_chapter-xii/p000/0": [
+   0,
+   0,
+   1
+  ],
   "hamilton-1922-stock-market-barometer/11_chapter-xii/p001/2": [
    0,
    0,
@@ -15681,8 +19101,28 @@
    0,
    1
   ],
+  "hamilton-1922-stock-market-barometer/21_chapter-xxii/p000/2": [
+   0,
+   0,
+   0
+  ],
+  "hamilton-1922-stock-market-barometer/21_chapter-xxii/p001/0": [
+   0,
+   0,
+   0
+  ],
+  "hamilton-1922-stock-market-barometer/21_chapter-xxii/p001/3": [
+   0,
+   1,
+   0
+  ],
   "lebon-1895-the-crowd/05_chapter-i/p002/1": [
    2,
+   0,
+   0
+  ],
+  "lefevre-1923-reminiscences-of-a-stock-operator/02_er-three/p000/1": [
+   1,
    0,
    0
   ],
@@ -15791,6 +19231,11 @@
    0,
    0
   ],
+  "mackay-1841-extraordinary-popular-delusions/45_relics/p032/4": [
+   0,
+   0,
+   0
+  ],
   "nelson-1903-abc-of-stock-speculation/01_chapter-ii/p001/2": [
    0,
    0,
@@ -15842,6 +19287,11 @@
    0
   ],
   "nelson-1903-abc-of-stock-speculation/16_chapter-xxviii/p001/3": [
+   0,
+   1,
+   0
+  ],
+  "nelson-1903-abc-of-stock-speculation/16_chapter-xxviii/p001/4": [
    0,
    1,
    0
@@ -15926,8 +19376,23 @@
    0,
    0
   ],
+  "selden-1912-psychology-of-the-stock-market/06_the-psychology-of-scale-orders/p000/2": [
+   0,
+   0,
+   1
+  ],
+  "selden-1912-psychology-of-the-stock-market/07_the-mental-attitude-of-the-individual/p000/2": [
+   0,
+   0,
+   0
+  ],
   "selden-1912-psychology-of-the-stock-market/07_the-mental-attitude-of-the-individual/p000/4": [
    1,
+   1,
+   0
+  ],
+  "wyckoff-1910-studies-in-tape-reading/00_library-of-the-university-of-california/p006/2": [
+   0,
    1,
    0
   ],
@@ -15953,13 +19418,33 @@
   ]
  },
  "mf-060": {
+  "hamilton-1922-stock-market-barometer/00_chapter-i/p000/3": [
+   1,
+   0,
+   0
+  ],
+  "hamilton-1922-stock-market-barometer/06_chapter-vii/p000/2": [
+   0,
+   0,
+   0
+  ],
   "hamilton-1922-stock-market-barometer/08_chapter-ix/p000/2": [
    1,
    0,
    2
   ],
+  "hamilton-1922-stock-market-barometer/18_chapter-xix/p000/2": [
+   0,
+   1,
+   0
+  ],
   "hamilton-1922-stock-market-barometer/18_chapter-xix/p000/4": [
    0,
+   0,
+   0
+  ],
+  "hamilton-1922-stock-market-barometer/20_chapter-xxi/p000/0": [
+   1,
    0,
    0
   ],
@@ -15993,7 +19478,22 @@
    0,
    0
   ],
+  "lefevre-1923-reminiscences-of-a-stock-operator/09_r-fifteen/p005/0": [
+   1,
+   0,
+   0
+  ],
+  "lefevre-1923-reminiscences-of-a-stock-operator/09_r-fifteen/p005/2": [
+   0,
+   0,
+   1
+  ],
   "lefevre-1923-reminiscences-of-a-stock-operator/09_r-fifteen/p010/0": [
+   1,
+   0,
+   0
+  ],
+  "lefevre-1923-reminiscences-of-a-stock-operator/09_r-fifteen/p012/1": [
    1,
    0,
    0
@@ -16083,6 +19583,11 @@
    0,
    1
   ],
+  "nelson-1903-abc-of-stock-speculation/21_chapter-xxxiii/p003/1": [
+   1,
+   0,
+   1
+  ],
   "nelson-1903-abc-of-stock-speculation/21_chapter-xxxiii/p005/2": [
    1,
    0,
@@ -16133,8 +19638,18 @@
    1,
    1
   ],
+  "selden-1912-psychology-of-the-stock-market/05_the-panic-and-the-boom/p001/0": [
+   1,
+   1,
+   0
+  ],
   "selden-1912-psychology-of-the-stock-market/06_the-psychology-of-scale-orders/p000/2": [
    2,
+   0,
+   0
+  ],
+  "selden-1912-psychology-of-the-stock-market/06_the-psychology-of-scale-orders/p000/3": [
+   1,
    0,
    0
   ],
@@ -16153,12 +19668,22 @@
    0,
    0
   ],
+  "wyckoff-1910-studies-in-tape-reading/01_iooo/p000/3": [
+   1,
+   0,
+   0
+  ],
   "wyckoff-1910-studies-in-tape-reading/01_iooo/p001/0": [
    1,
    1,
    0
   ],
   "wyckoff-1910-studies-in-tape-reading/01_iooo/p001/2": [
+   1,
+   0,
+   0
+  ],
+  "wyckoff-1910-studies-in-tape-reading/01_iooo/p001/3": [
    1,
    0,
    0
