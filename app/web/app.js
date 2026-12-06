@@ -88,7 +88,7 @@ function renderHits(hits, cited) {
     li.id = `hit-${h.rank}`;
     const head = el("div", "flex flex-wrap items-baseline gap-x-2");
     head.append(el("span", "font-mono text-xs text-stone-400", `[${h.rank}]`));
-    head.append(el("span", "font-medium text-stone-900", h.concept || h.title));
+    head.append(el("span", "text-lg font-medium text-stone-900", h.concept || h.title));
     if (h.lens) head.append(el("span", "text-xs rounded bg-amber-50 text-amber-800 px-1.5", h.lens));
     li.append(head);
     const who = [h.book_title, h.author, h.year].filter(Boolean).join(" · ");
