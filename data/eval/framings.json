@@ -1,0 +1,4224 @@
+{
+ "A beaten-down name has gone quiet for months, carving a slow saucer shape on low volume, and volume is just starting to tick up as price curls higher.": {
+  "chart-pattern": {
+   "phrase": "rounding bottom saucer base forming after prolonged decline, potential cup formation",
+   "weight": 5
+  },
+  "crowd-psychology": {
+   "phrase": "neglected, forgotten stock; seller exhaustion and apathy before crowd returns",
+   "weight": 3
+  },
+  "price-action": {
+   "phrase": "higher lows curling up from long sideways range toward breakout",
+   "weight": 3
+  },
+  "risk": {
+   "phrase": "stop below saucer low; size modestly until breakout confirms",
+   "weight": 2
+  },
+  "trader-psychology": {
+   "phrase": "patience to wait for base completion rather than anticipating bottom",
+   "weight": 2
+  },
+  "trend-framework": {
+   "phrase": "Wyckoff accumulation phase transitioning toward markup after selling climax exhaustion",
+   "weight": 4
+  },
+  "volume": {
+   "phrase": "volume drying up in base then expanding on upturn signals accumulation",
+   "weight": 5
+  }
+ },
+ "A newly launched crypto token with no product has 50x'd in a week, influencers are shilling it, and buyers are terrified of missing the next leg up.": {
+  "behavioral-bias": {
+   "phrase": "recency bias and greater-fool extrapolation of a 50x move",
+   "weight": 3
+  },
+  "crowd-psychology": {
+   "phrase": "speculative mania and herd euphoria driven by influencer hype",
+   "weight": 5
+  },
+  "macro-intermarket": {
+   "phrase": "reflexive narrative bubble fueled by risk-on speculative liquidity",
+   "weight": 2
+  },
+  "price-action": {
+   "phrase": "parabolic vertical advance prone to blow-off top collapse",
+   "weight": 2
+  },
+  "risk": {
+   "phrase": "chasing parabolic blow-off risks total loss; size small, define exit",
+   "weight": 3
+  },
+  "trader-psychology": {
+   "phrase": "FOMO and greed overriding discipline when chasing parabolic gains",
+   "weight": 4
+  },
+  "volume": {
+   "phrase": "insider distribution into retail buying climax",
+   "weight": 2
+  }
+ },
+ "A small-cap has gone up 400% in a month on no earnings, retail is piling in on social media, and everyone is afraid of missing out.": {
+  "behavioral-bias": {
+   "phrase": "recency bias, extrapolating trends and confirmation bias among the crowd",
+   "weight": 3
+  },
+  "crowd-psychology": {
+   "phrase": "speculative mania and herding, retail euphoria amplified by social media",
+   "weight": 5
+  },
+  "indicator": {
+   "phrase": "extremely overbought RSI, price far stretched above its moving averages",
+   "weight": 1
+  },
+  "news-reaction": {
+   "phrase": "a rally driven by narrative with no earnings behind it",
+   "weight": 2
+  },
+  "price-action": {
+   "phrase": "parabolic vertical advance prone to blow-off top and sharp reversal",
+   "weight": 3
+  },
+  "risk": {
+   "phrase": "chasing a parabolic stock risks huge losses; size small and use stops",
+   "weight": 4
+  },
+  "trader-psychology": {
+   "phrase": "FOMO and greed overriding discipline, chasing a parabolic move",
+   "weight": 4
+  },
+  "trend-framework": {
+   "phrase": "Wyckoff distribution phase, buying climax after a markup",
+   "weight": 2
+  },
+  "volume": {
+   "phrase": "climactic volume as smart money distributes to late retail buyers",
+   "weight": 3
+  }
+ },
+ "A stock keeps hitting a flat resistance line while its lows keep rising into it, coiling tighter, and today it pushes through the ceiling on expanding volume.": {
+  "chart-pattern": {
+   "phrase": "ascending triangle breakout: flat resistance, rising lows, continuation pattern resolving upward",
+   "weight": 5
+  },
+  "crowd-psychology": {
+   "phrase": "sellers exhausted at resistance as increasingly eager buyers bid higher",
+   "weight": 2
+  },
+  "price-action": {
+   "phrase": "range compression with higher lows, decisive breakout above horizontal ceiling",
+   "weight": 4
+  },
+  "risk": {
+   "phrase": "stop below breakout level or last higher low; measured-move target",
+   "weight": 2
+  },
+  "trend-framework": {
+   "phrase": "Wyckoff sign of strength, jump across the creek after accumulation",
+   "weight": 2
+  },
+  "volume": {
+   "phrase": "breakout on expanding volume confirms demand absorbing overhead supply",
+   "weight": 4
+  }
+ },
+ "A stock that rallied for months is now making a third peak lower than the second, after two roughly equal peaks. Volume is fading on each successive high.": {
+  "chart-pattern": {
+   "phrase": "double top evolving into lower third peak, topping reversal formation after extended uptrend",
+   "weight": 5
+  },
+  "crowd-psychology": {
+   "phrase": "buyer enthusiasm waning after prolonged rally, late bulls exhausted",
+   "weight": 2
+  },
+  "indicator": {
+   "phrase": "bearish divergence in RSI/MACD across successive peaks",
+   "weight": 2
+  },
+  "price-action": {
+   "phrase": "failure to make new highs, lower high within topping range",
+   "weight": 3
+  },
+  "risk": {
+   "phrase": "tighten stops on longs; neckline break confirms exit",
+   "weight": 2
+  },
+  "trend-framework": {
+   "phrase": "Wyckoff distribution phase, lower high signaling Dow theory trend weakening",
+   "weight": 3
+  },
+  "volume": {
+   "phrase": "declining volume on successive highs signals distribution and buying exhaustion",
+   "weight": 4
+  }
+ },
+ "A sudden spike in volatility is forcing traders who borrowed in a low-yield currency to buy higher-yielders to rush for the exits all at once, and the moves are violent.": {
+  "behavioral-bias": {
+   "phrase": "picking up nickels in front of steamroller, neglected tail risk",
+   "weight": 2
+  },
+  "crowd-psychology": {
+   "phrase": "crowded trade stampede for exits, herd panic liquidation",
+   "weight": 4
+  },
+  "macro-intermarket": {
+   "phrase": "carry trade unwind: funding-currency short squeeze, risk-off deleveraging cascade",
+   "weight": 5
+  },
+  "options": {
+   "phrase": "implied volatility spike, risk reversals pricing crash fear",
+   "weight": 2
+  },
+  "price-action": {
+   "phrase": "violent gap moves, liquidity vacuum, one-directional capitulation bars",
+   "weight": 2
+  },
+  "risk": {
+   "phrase": "leverage, margin calls and forced liquidation in volatility shock",
+   "weight": 4
+  }
+ },
+ "A trader holding a long position in a commodity via near-month futures keeps losing a bit every time they roll to the next month, which trades at a higher price.": {
+  "behavioral-bias": {
+   "phrase": "ignoring small recurring roll losses that compound over time",
+   "weight": 1
+  },
+  "futures": {
+   "phrase": "negative roll yield from contango when rolling long near-month futures",
+   "weight": 5
+  },
+  "macro-intermarket": {
+   "phrase": "storage costs, interest rates and supply glut shaping commodity curve",
+   "weight": 2
+  },
+  "risk": {
+   "phrase": "hidden carry cost eroding expectancy of a long-held futures position",
+   "weight": 3
+  }
+ },
+ "A trader is long weekly at-the-money calls going into a quiet Friday with no events, and is frustrated the position is bleeding value even though the stock hasn't moved.": {
+  "behavioral-bias": {
+   "phrase": "anchoring on stock price unchanged, ignoring option's wasting asset nature",
+   "weight": 2
+  },
+  "news-reaction": {
+   "phrase": "no-event quiet session lets implied volatility drain from premium",
+   "weight": 2
+  },
+  "options": {
+   "phrase": "theta decay accelerating on short-dated ATM long calls, IV crush into expiry",
+   "weight": 5
+  },
+  "risk": {
+   "phrase": "negative expectancy of buying premium without catalyst; time as hidden cost",
+   "weight": 3
+  },
+  "trader-psychology": {
+   "phrase": "frustration and impatience from misunderstanding time decay cost of options",
+   "weight": 3
+  }
+ },
+ "A trader just took two stop-losses in a row and immediately doubled position size on the next trade to 'make it back', ignoring the plan.": {
+  "behavioral-bias": {
+   "phrase": "loss aversion and break-even effect driving urge to win it back",
+   "weight": 4
+  },
+  "risk": {
+   "phrase": "doubling position size after losses, martingale sizing threatens risk of ruin",
+   "weight": 5
+  },
+  "trader-psychology": {
+   "phrase": "revenge trading on tilt after consecutive losses, abandoning discipline and the plan",
+   "weight": 5
+  }
+ },
+ "A trader on a long winning streak is sizing up bigger and skipping his checklist, certain the next call is a sure thing.": {
+  "behavioral-bias": {
+   "phrase": "overconfidence after a hot streak, mistaking a run of random wins for skill",
+   "weight": 5
+  },
+  "risk": {
+   "phrase": "escalating position size raises risk of ruin; one loss erases streak gains",
+   "weight": 4
+  },
+  "trader-psychology": {
+   "phrase": "euphoria and greed eroding discipline, abandoning the trading plan and checklist",
+   "weight": 5
+  }
+ },
+ "After SEBI tightened index derivatives — one weekly expiry per exchange, bigger lot sizes, higher STT on options — an intraday option scalper finds the same strategy barely breaks even and has to rethink the edge.": {
+  "behavioral-bias": {
+   "phrase": "anchoring to past results, sunk-cost attachment to old strategy",
+   "weight": 2
+  },
+  "futures": {
+   "phrase": "bigger lot sizes and expiry consolidation reshape intraday derivatives liquidity",
+   "weight": 1
+  },
+  "india-context": {
+   "phrase": "SEBI F&O curbs: single weekly expiry, larger lots, higher options STT",
+   "weight": 5
+  },
+  "options": {
+   "phrase": "intraday option scalping edge squeezed by costs, fewer expiry gamma plays",
+   "weight": 4
+  },
+  "risk": {
+   "phrase": "transaction costs erode expectancy; edge shrinks to breakeven, resize positions",
+   "weight": 5
+  },
+  "trader-psychology": {
+   "phrase": "adapting discipline when regime change kills a once-profitable strategy",
+   "weight": 3
+  }
+ },
+ "After a big rally, roughly what fraction of the move should I expect the price to give back in a pullback?": {
+  "chart-pattern": {
+   "phrase": "shallow flag or pennant consolidation versus deep retracement after strong advance",
+   "weight": 2
+  },
+  "crowd-psychology": {
+   "phrase": "profit-taking after rally causing partial give-back of gains",
+   "weight": 1
+  },
+  "indicator": {
+   "phrase": "Fibonacci retracement tool and moving average support during pullback",
+   "weight": 2
+  },
+  "price-action": {
+   "phrase": "pullback depth after impulse leg; 38.2%, 50%, 61.8% retracement levels",
+   "weight": 4
+  },
+  "risk": {
+   "phrase": "placing stops beyond expected retracement zone when buying the dip",
+   "weight": 2
+  },
+  "trend-framework": {
+   "phrase": "Dow theory secondary correction retracing one-third to two-thirds of primary move; Elliott Fibonacci retracements",
+   "weight": 5
+  }
+ },
+ "After a long rounded base, a stock formed a small pullback near the prior high and is now breaking out on a surge in volume.": {
+  "chart-pattern": {
+   "phrase": "cup-and-handle breakout: rounded base, handle pullback, pivot through prior high",
+   "weight": 5
+  },
+  "crowd-psychology": {
+   "phrase": "overhead supply absorbed as trapped holders exit near prior high",
+   "weight": 2
+  },
+  "price-action": {
+   "phrase": "breakout above resistance after tight consolidation near prior highs",
+   "weight": 3
+  },
+  "risk": {
+   "phrase": "buy at pivot with stop below handle low, avoid extended entries",
+   "weight": 2
+  },
+  "trend-framework": {
+   "phrase": "Wyckoff accumulation base ending in sign of strength markup",
+   "weight": 2
+  },
+  "volume": {
+   "phrase": "breakout volume surge confirming institutional accumulation and demand",
+   "weight": 4
+  }
+ },
+ "After a long run of big green candles, today printed a candle with a tiny body and long wicks on both sides.": {
+  "candlestick": {
+   "phrase": "Long-legged doji or spinning top after extended rally signals indecision, potential reversal",
+   "weight": 5
+  },
+  "crowd-psychology": {
+   "phrase": "Bullish exuberance fading as crowd hesitates at overextended highs",
+   "weight": 3
+  },
+  "indicator": {
+   "phrase": "Overbought RSI divergence accompanying indecision candle near trend exhaustion",
+   "weight": 1
+  },
+  "price-action": {
+   "phrase": "Momentum stall after climactic trend bars; buyers and sellers in balance",
+   "weight": 4
+  },
+  "risk": {
+   "phrase": "Tighten trailing stops on longs; await confirmation before reversing",
+   "weight": 2
+  },
+  "trend-framework": {
+   "phrase": "Possible buying climax or preliminary supply in Wyckoff distribution",
+   "weight": 2
+  },
+  "volume": {
+   "phrase": "High volume on doji suggests churning, possible distribution at top",
+   "weight": 3
+  }
+ },
+ "After an extended uptrend, price spiked to a new high intraday but got slammed back to close near the open, leaving a long upper shadow and small body.": {
+  "candlestick": {
+   "phrase": "shooting star / gravestone doji after uptrend signals bearish reversal",
+   "weight": 5
+  },
+  "chart-pattern": {
+   "phrase": "potential topping formation, possible first peak of double top",
+   "weight": 2
+  },
+  "crowd-psychology": {
+   "phrase": "late buyers exhausted, bullish euphoria meets profit-taking at the top",
+   "weight": 2
+  },
+  "price-action": {
+   "phrase": "failed breakout to new high, rejection wick shows supply overwhelming buyers",
+   "weight": 4
+  },
+  "risk": {
+   "phrase": "tighten stops on longs; wait for bearish confirmation before shorting",
+   "weight": 2
+  },
+  "trend-framework": {
+   "phrase": "Wyckoff upthrust or buying climax near end of markup phase",
+   "weight": 3
+  },
+  "volume": {
+   "phrase": "high volume upthrust with no progress suggests distribution, effort without result",
+   "weight": 3
+  }
+ },
+ "After hitting the same price ceiling twice with a dip in between, a stock is rolling over from the second peak on weaker momentum, heading back toward the middle trough.": {
+  "chart-pattern": {
+   "phrase": "double top forming, confirmation on break below middle trough neckline",
+   "weight": 5
+  },
+  "crowd-psychology": {
+   "phrase": "buyers exhausted at ceiling, sellers defending supply zone twice",
+   "weight": 2
+  },
+  "indicator": {
+   "phrase": "bearish momentum divergence on second peak, RSI/MACD lower high",
+   "weight": 4
+  },
+  "price-action": {
+   "phrase": "failed retest of resistance, lower high rolling toward range support",
+   "weight": 3
+  },
+  "risk": {
+   "phrase": "stop above second peak, measured move target from neckline break",
+   "weight": 2
+  },
+  "volume": {
+   "phrase": "lighter volume on second peak signals distribution and buyer exhaustion",
+   "weight": 3
+  }
+ },
+ "After medieval France allowed judicial duels in civil disputes, how did later kings narrow the cases where combat was permitted?": {
+  "behavioral-bias": {
+   "phrase": "Leaving disputes to chance and strength instead of evidence-based judgment",
+   "weight": 2
+  },
+  "crowd-psychology": {
+   "phrase": "Old belief in trial by combat faded as rulers restricted when duels were allowed",
+   "weight": 2
+  },
+  "risk": {
+   "phrase": "Rules that narrowed the high-stakes, ruinous ways of settling disputes",
+   "weight": 1
+  }
+ },
+ "After months of grinding decline, everyone finally gives up at once — a huge down day on record volume, headlines screaming, and long-term holders dumping in disgust.": {
+  "behavioral-bias": {
+   "phrase": "loss aversion snaps into panic selling after prolonged denial",
+   "weight": 3
+  },
+  "candlestick": {
+   "phrase": "long bearish marubozu of capitulation, watch for hammer reversal",
+   "weight": 1
+  },
+  "chart-pattern": {
+   "phrase": "potential selling-climax bottom preceding retest and base formation",
+   "weight": 2
+  },
+  "crowd-psychology": {
+   "phrase": "capitulation: mass panic and despair as the crowd surrenders at once",
+   "weight": 5
+  },
+  "indicator": {
+   "phrase": "deeply oversold oscillators, extreme stretch below moving averages",
+   "weight": 2
+  },
+  "news-reaction": {
+   "phrase": "screaming bearish headlines mark peak pessimism, contrarian signal",
+   "weight": 3
+  },
+  "options": {
+   "phrase": "implied volatility spike, extreme put demand prices maximum fear",
+   "weight": 2
+  },
+  "price-action": {
+   "phrase": "climactic wide-range down bar exhausting a long downtrend",
+   "weight": 3
+  },
+  "trader-psychology": {
+   "phrase": "fear overwhelms discipline; holders sell in disgust near the bottom",
+   "weight": 3
+  },
+  "trend-framework": {
+   "phrase": "Wyckoff selling climax ending markdown phase, potential accumulation start",
+   "weight": 4
+  },
+  "volume": {
+   "phrase": "selling climax on record volume, weak hands transferring to strong",
+   "weight": 5
+  }
+ },
+ "After the 1720 British stock bubble collapsed, how did Parliament investigate officials and directors who secretly profited from company shares?": {
+  "crowd-psychology": {
+   "phrase": "South Sea Bubble mania collapse, public outrage, parliamentary inquiry into insider corruption",
+   "weight": 5
+  },
+  "macro-intermarket": {
+   "phrase": "government debt conversion scheme fueling speculative narrative and reflexive bubble",
+   "weight": 2
+  },
+  "news-reaction": {
+   "phrase": "post-crash scandal revelations of bribed officials and fictitious stock allocations",
+   "weight": 3
+  },
+  "volume": {
+   "phrase": "insiders distributing shares to public at bubble peak before collapse",
+   "weight": 2
+  }
+ },
+ "After the late-2024 regulatory changes in India, which index still has weekly options on NSE, and from what date?": {
+  "futures": {
+   "phrase": "derivative expiry calendar changes and index contract availability",
+   "weight": 1
+  },
+  "india-context": {
+   "phrase": "SEBI late-2024 F&O curbs leave Nifty 50 sole NSE weekly expiry from 20 Nov 2024",
+   "weight": 5
+  },
+  "options": {
+   "phrase": "weekly index options contract rationalisation, expiry-day trading and premium decay",
+   "weight": 3
+  }
+ },
+ "An investor holding a large stock position that's gone sideways wants to earn income by selling calls against it each month, accepting capped upside.": {
+  "behavioral-bias": {
+   "phrase": "anchoring to cost basis, regret when stock called away",
+   "weight": 2
+  },
+  "options": {
+   "phrase": "covered call writing: selling monthly calls for premium, theta income, capped upside",
+   "weight": 5
+  },
+  "price-action": {
+   "phrase": "sideways range-bound stock suits premium selling until breakout",
+   "weight": 3
+  },
+  "risk": {
+   "phrase": "concentrated position risk; covered calls offer limited downside cushion only",
+   "weight": 3
+  },
+  "trader-psychology": {
+   "phrase": "patience and discipline in systematic monthly income strategy",
+   "weight": 1
+  }
+ },
+ "Are paid stock-tip services actually more useful than a trustworthy broker, or do they mostly explain moves after the fact?": {
+  "behavioral-bias": {
+   "phrase": "hindsight bias and narrative fallacy in tipsters' after-the-fact explanations",
+   "weight": 5
+  },
+  "crowd-psychology": {
+   "phrase": "herding behind tip-sheet recommendations, followers becoming exit liquidity",
+   "weight": 3
+  },
+  "india-context": {
+   "phrase": "SEBI-unregistered tipsters on Telegram versus registered brokers and advisers",
+   "weight": 2
+  },
+  "news-reaction": {
+   "phrase": "tips arrive after information is already discounted in price",
+   "weight": 4
+  },
+  "risk": {
+   "phrase": "unverified track records, negative expectancy after subscription costs",
+   "weight": 2
+  },
+  "trader-psychology": {
+   "phrase": "dependence on outside tips versus independent judgment and discipline",
+   "weight": 3
+  }
+ },
+ "At the bottom of a multi-week decline, price hit a known support zone and today a large green candle completely swallowed yesterday's red candle.": {
+  "candlestick": {
+   "phrase": "bullish engulfing candle at bottom of downtrend signals reversal",
+   "weight": 5
+  },
+  "chart-pattern": {
+   "phrase": "potential bottom formation, selling climax at support before reversal",
+   "weight": 3
+  },
+  "crowd-psychology": {
+   "phrase": "seller exhaustion and capitulation giving way to buyers overwhelming bears",
+   "weight": 2
+  },
+  "indicator": {
+   "phrase": "oversold RSI bullish divergence confirming reversal at support",
+   "weight": 1
+  },
+  "price-action": {
+   "phrase": "rejection at established support zone after extended multi-week decline",
+   "weight": 4
+  },
+  "risk": {
+   "phrase": "stop below engulfing low and support, favorable reward-to-risk entry",
+   "weight": 2
+  },
+  "trend-framework": {
+   "phrase": "Wyckoff selling climax and automatic rally ending markdown phase",
+   "weight": 2
+  },
+  "volume": {
+   "phrase": "engulfing day volume confirms buying climax or accumulation at support",
+   "weight": 3
+  }
+ },
+ "At what point does a deeply held mass belief start to die, and what happens to a society once it collapses?": {
+  "behavioral-bias": {
+   "phrase": "cognitive dissonance and anchoring delay recognition until belief abruptly capitulates",
+   "weight": 3
+  },
+  "crowd-psychology": {
+   "phrase": "collapse of a mass delusion as herd belief turns to disillusionment and panic",
+   "weight": 5
+  },
+  "macro-intermarket": {
+   "phrase": "reflexive narrative regime breaks, boom-bust feedback reverses into credit contraction",
+   "weight": 4
+  },
+  "news-reaction": {
+   "phrase": "single disconfirming event triggers sudden repricing of long-ignored reality",
+   "weight": 2
+  },
+  "trend-framework": {
+   "phrase": "distribution phase ends in markdown as last believers capitulate",
+   "weight": 2
+  }
+ },
+ "Can even a disciplined, experienced trader be talked into buying something he didn't want by a skilled salesman?": {
+  "behavioral-bias": {
+   "phrase": "susceptibility to persuasion, social proof, authority and suggestion biases",
+   "weight": 4
+  },
+  "crowd-psychology": {
+   "phrase": "suggestion and outside influence overriding independent judgment",
+   "weight": 2
+  },
+  "risk": {
+   "phrase": "unplanned trades bypassing position sizing and risk rules",
+   "weight": 2
+  },
+  "trader-psychology": {
+   "phrase": "disciplined trader's resolve eroded by persuasive salesman; sticking to own plan",
+   "weight": 5
+  }
+ },
+ "Can even a small group of highly educated experts lose their ability to observe accurately and be fooled together?": {
+  "behavioral-bias": {
+   "phrase": "expert overconfidence, groupthink and suggestion overriding accurate perception",
+   "weight": 4
+  },
+  "crowd-psychology": {
+   "phrase": "collective hallucination: small expert groups herd, contagion distorts shared observation",
+   "weight": 5
+  },
+  "macro-intermarket": {
+   "phrase": "narrative regimes where expert consensus becomes self-reinforcing reflexive belief",
+   "weight": 1
+  },
+  "trader-psychology": {
+   "phrase": "independent thinking and skepticism against consensus of authorities",
+   "weight": 2
+  }
+ },
+ "Can small traders profit by following big operators who move prices, and how would they spot that activity on the tape?": {
+  "behavioral-bias": {
+   "phrase": "illusion of seeing manipulation patterns in random tape noise",
+   "weight": 2
+  },
+  "crowd-psychology": {
+   "phrase": "operators exploit herd retail following, pump-and-dump traps",
+   "weight": 3
+  },
+  "india-context": {
+   "phrase": "operator-driven small caps on NSE/BSE, SEBI manipulation, bulk/block deal data",
+   "weight": 2
+  },
+  "price-action": {
+   "phrase": "reading the tape for absorption, springs, shakeouts and breakouts on volume",
+   "weight": 3
+  },
+  "risk": {
+   "phrase": "small trader survival with tight stops when following operator footprints",
+   "weight": 2
+  },
+  "trend-framework": {
+   "phrase": "Wyckoff composite operator campaigns: accumulation, markup, distribution, markdown phases",
+   "weight": 5
+  },
+  "volume": {
+   "phrase": "spotting smart-money accumulation and distribution via volume spikes, effort versus result",
+   "weight": 5
+  }
+ },
+ "Crude jumps on a surprise inventory draw and supply disruption headlines, gapping through resistance as shorts scramble.": {
+  "crowd-psychology": {
+   "phrase": "short squeeze panic, trapped shorts scrambling to cover",
+   "weight": 4
+  },
+  "futures": {
+   "phrase": "crude futures curve tightening toward backwardation on supply disruption",
+   "weight": 3
+  },
+  "macro-intermarket": {
+   "phrase": "oil supply shock feeding inflation and risk sentiment",
+   "weight": 1
+  },
+  "news-reaction": {
+   "phrase": "surprise inventory draw and supply shock repriced instantly via gap",
+   "weight": 5
+  },
+  "price-action": {
+   "phrase": "breakaway gap through resistance, breakout on short covering",
+   "weight": 4
+  },
+  "risk": {
+   "phrase": "gap risk blows through short stops, slippage on overnight positions",
+   "weight": 2
+  },
+  "volume": {
+   "phrase": "high-volume gap confirms breakout, short-covering effort",
+   "weight": 2
+  }
+ },
+ "Did a royal patron who funded an imprisoned alchemist's experiments ever give up believing gold could be made artificially?": {
+  "behavioral-bias": {
+   "phrase": "Sunk cost and confirmation bias sustaining belief despite repeated failed results",
+   "weight": 5
+  },
+  "crowd-psychology": {
+   "phrase": "Alchemy mania as extraordinary popular delusion among elites",
+   "weight": 4
+  },
+  "risk": {
+   "phrase": "Pouring capital into a negative-expectancy venture without stop-loss",
+   "weight": 2
+  },
+  "trader-psychology": {
+   "phrase": "Greed-driven hope refusing to cut a losing speculative bet",
+   "weight": 3
+  }
+ },
+ "Did picking more educated, professional people for French juries change the verdicts those juries reached?": {
+  "behavioral-bias": {
+   "phrase": "expertise and education don't remove judgment biases or overconfidence",
+   "weight": 4
+  },
+  "crowd-psychology": {
+   "phrase": "group decision-making composition shifts collective judgment and consensus outcomes",
+   "weight": 5
+  },
+  "news-reaction": {
+   "phrase": "how different participant mixes interpret the same evidence",
+   "weight": 1
+  }
+ },
+ "Did stock prices actually turn down before the business depression of 1903-1904 showed up in economic charts?": {
+  "crowd-psychology": {
+   "phrase": "rich men's panic of 1903, liquidation preceding recession",
+   "weight": 2
+  },
+  "macro-intermarket": {
+   "phrase": "stock prices as leading indicator of business cycle downturn",
+   "weight": 4
+  },
+  "news-reaction": {
+   "phrase": "stock market discounts coming business depression before economic data confirms",
+   "weight": 5
+  },
+  "trend-framework": {
+   "phrase": "Dow theory: averages as barometer forecasting business conditions, 1903 bear market",
+   "weight": 4
+  }
+ },
+ "Did the 1901 railroad stock squeeze and resulting panic end the bull market, or was it just a temporary setback?": {
+  "crowd-psychology": {
+   "phrase": "Northern Pacific corner triggers margin panic, forced liquidation and mass fear",
+   "weight": 4
+  },
+  "futures": {
+   "phrase": "short squeeze corner: shorts unable to deliver, forced covering spikes price",
+   "weight": 2
+  },
+  "macro-intermarket": {
+   "phrase": "call money rates spike, credit tightening during speculative railroad consolidation boom",
+   "weight": 2
+  },
+  "price-action": {
+   "phrase": "sharp intraday collapse and rapid recovery; did subsequent rallies make higher highs",
+   "weight": 3
+  },
+  "trend-framework": {
+   "phrase": "Dow theory: secondary reaction versus primary bull market reversal after 1901 panic",
+   "weight": 5
+  },
+  "volume": {
+   "phrase": "climactic selling volume during panic versus distribution in the following months",
+   "weight": 3
+  }
+ },
+ "Did the architect of France's 1720 paper-money bubble stash his profits abroad, or keep everything tied up in the country?": {
+  "behavioral-bias": {
+   "phrase": "promoter overconfidence: Law kept his fortune in French land and shares, not abroad",
+   "weight": 4
+  },
+  "crowd-psychology": {
+   "phrase": "John Law's Mississippi Bubble mania and the paper-money speculative frenzy in France",
+   "weight": 5
+  },
+  "macro-intermarket": {
+   "phrase": "Banque Royale paper-money inflation, collapse of currency confidence, capital flight",
+   "weight": 3
+  },
+  "risk": {
+   "phrase": "failing to diversify wealth offshore left him ruined when the bubble collapsed",
+   "weight": 3
+  }
+ },
+ "Do Indian brokers now have to collect the full option premium from buyers upfront, and when does that start?": {
+  "india-context": {
+   "phrase": "SEBI F&O rule requiring brokers to collect full option premium upfront from buyers",
+   "weight": 5
+  },
+  "options": {
+   "phrase": "option buyer premium margin collection, no intraday leverage on long options",
+   "weight": 3
+  },
+  "risk": {
+   "phrase": "margin requirements limiting leverage and protecting retail derivatives traders",
+   "weight": 2
+  }
+ },
+ "Do juries tend to treat wealthy, famous, or well-represented defendants more favorably than ordinary people?": {
+  "behavioral-bias": {
+   "phrase": "Halo effect and authority bias distort judgment toward famous, wealthy figures",
+   "weight": 5
+  },
+  "crowd-psychology": {
+   "phrase": "Group conformity and social proof shape collective jury verdicts",
+   "weight": 3
+  },
+  "news-reaction": {
+   "phrase": "Media narrative and celebrity coverage pre-price public perception of guilt",
+   "weight": 2
+  }
+ },
+ "Do part-time speculators inevitably lose money in stocks, or can they succeed if they treat it differently?": {
+  "behavioral-bias": {
+   "phrase": "overconfidence and tips-driven gambling of the casual public speculator",
+   "weight": 3
+  },
+  "crowd-psychology": {
+   "phrase": "public outsiders following the herd, buying tops on hope",
+   "weight": 2
+  },
+  "risk": {
+   "phrase": "survival through position sizing, cutting losses, positive expectancy for amateurs",
+   "weight": 4
+  },
+  "trader-psychology": {
+   "phrase": "part-time speculator treating trading as serious business, discipline and patience",
+   "weight": 5
+  }
+ },
+ "Does manipulation make stock prices useless for forecasting general business conditions, or do they still predict well over time?": {
+  "crowd-psychology": {
+   "phrase": "collective judgment of all participants overrides individual manipulators",
+   "weight": 2
+  },
+  "macro-intermarket": {
+   "phrase": "stock market as leading barometer of the business cycle",
+   "weight": 3
+  },
+  "news-reaction": {
+   "phrase": "market discounts future business conditions despite short-term manipulation",
+   "weight": 4
+  },
+  "trend-framework": {
+   "phrase": "Dow theory: averages discount everything; manipulation cannot move primary trend",
+   "weight": 5
+  },
+  "volume": {
+   "phrase": "pool operators' accumulation and distribution distort only minor swings",
+   "weight": 2
+  }
+ },
+ "Does the market usually give a clear warning before a major bull run peaks, and how did the 1906 earthquake affect stocks?": {
+  "chart-pattern": {
+   "phrase": "major top formation, double top or line before bear market",
+   "weight": 2
+  },
+  "crowd-psychology": {
+   "phrase": "speculative euphoria at bull market peak, public complacency ignoring warnings",
+   "weight": 3
+  },
+  "macro-intermarket": {
+   "phrase": "1906-1907 gold drain, tight money and rising rates preceding panic",
+   "weight": 3
+  },
+  "news-reaction": {
+   "phrase": "1906 San Francisco earthquake shock, insurance losses, market discounting disaster",
+   "weight": 5
+  },
+  "trend-framework": {
+   "phrase": "Dow theory bull market top signals, distribution phase, averages failing to confirm",
+   "weight": 5
+  },
+  "volume": {
+   "phrase": "distribution by insiders on heavy volume near major market top",
+   "weight": 3
+  }
+ },
+ "Downside puts on the index are trading at a much higher implied volatility than equidistant calls, and the gap has widened as the market wobbles.": {
+  "behavioral-bias": {
+   "phrase": "loss aversion drives overpaying for out-of-the-money puts",
+   "weight": 2
+  },
+  "crowd-psychology": {
+   "phrase": "rising fear and hedging demand as crowd scrambles for downside protection",
+   "weight": 3
+  },
+  "macro-intermarket": {
+   "phrase": "risk-off regime shift reflected in index volatility skew",
+   "weight": 1
+  },
+  "options": {
+   "phrase": "steepening put skew, downside implied volatility premium as price of crash protection",
+   "weight": 5
+  },
+  "risk": {
+   "phrase": "tail-risk hedging cost rising; selling skew exposes to crash risk",
+   "weight": 2
+  }
+ },
+ "During the 1907 crash when nobody could borrow money, who stepped in to stop the Exchange from collapsing?": {
+  "crowd-psychology": {
+   "phrase": "1907 panic, bank runs, call money vanishing, J.P. Morgan rescue pool",
+   "weight": 5
+  },
+  "macro-intermarket": {
+   "phrase": "liquidity crisis, call loan rates soaring, credit freeze, lender of last resort",
+   "weight": 4
+  },
+  "news-reaction": {
+   "phrase": "market reaction to Knickerbocker Trust failure and bankers' rescue announcement",
+   "weight": 2
+  },
+  "risk": {
+   "phrase": "margin borrowing collapse forcing liquidation, survival amid credit squeeze",
+   "weight": 2
+  }
+ },
+ "During the Crusader siege of Antioch, what vision did a priest claim led him to a sacred lance buried in a church?": {
+  "behavioral-bias": {
+   "phrase": "Confirmation bias and credulity toward a convenient narrative despite doubtful evidence",
+   "weight": 3
+  },
+  "crowd-psychology": {
+   "phrase": "Claimed miracle sparks mass conviction, flipping besieged crowd from despair to euphoric confidence",
+   "weight": 5
+  },
+  "macro-intermarket": {
+   "phrase": "Reflexive narrative regime: belief itself changes behavior and outcome",
+   "weight": 2
+  }
+ },
+ "During the siege of Antioch, how did starving Crusaders manage to get back their supplies after Turkish forces ambushed the convoy?": {
+  "crowd-psychology": {
+   "phrase": "desperate starving crowd rallies, panic turns into collective counterattack",
+   "weight": 4
+  },
+  "price-action": {
+   "phrase": "failed breakdown reverses sharply, trapped sellers squeezed at chokepoint",
+   "weight": 2
+  },
+  "risk": {
+   "phrase": "exposed supply line, survival depends on recovering lost capital",
+   "weight": 3
+  },
+  "trader-psychology": {
+   "phrase": "recovering composure after sharp loss, disciplined counterattack instead of capitulation",
+   "weight": 3
+  }
+ },
+ "Equity markets are selling off on geopolitical fear and gold is spiking as money rushes into it as a safe haven.": {
+  "behavioral-bias": {
+   "phrase": "Recency bias and loss aversion amplify reaction to headline risk",
+   "weight": 2
+  },
+  "crowd-psychology": {
+   "phrase": "Fear-driven herding and panic selling as crowd stampedes into safe assets",
+   "weight": 4
+  },
+  "macro-intermarket": {
+   "phrase": "Risk-off flight to safety: capital rotates from equities into gold haven",
+   "weight": 5
+  },
+  "news-reaction": {
+   "phrase": "Market discounting geopolitical shock; event-driven selloff often fades once uncertainty resolves",
+   "weight": 4
+  },
+  "options": {
+   "phrase": "Implied volatility spikes as the price of fear and hedging demand jumps",
+   "weight": 3
+  },
+  "risk": {
+   "phrase": "Cut position size, widen stops, survive volatility regime shift",
+   "weight": 3
+  },
+  "trader-psychology": {
+   "phrase": "Controlling fear and avoiding impulsive panic exits or chasing gold",
+   "weight": 2
+  },
+  "volume": {
+   "phrase": "Capitulation volume in equities versus climactic buying in gold",
+   "weight": 2
+  }
+ },
+ "For a put option, is it considered in-the-money when the strike is above or below the market price?": {
+  "options": {
+   "phrase": "put option moneyness: in-the-money when strike above underlying price, intrinsic value",
+   "weight": 5
+  }
+ },
+ "Front-month crude is trading above the later months and the spread is steep after a supply scare, so rolling a long position forward actually adds value.": {
+  "crowd-psychology": {
+   "phrase": "Panic hoarding of prompt barrels drives the scarcity premium",
+   "weight": 1
+  },
+  "futures": {
+   "phrase": "Steep backwardation produces positive roll yield for long crude futures rolled forward",
+   "weight": 5
+  },
+  "macro-intermarket": {
+   "phrase": "Commodity supply shock tightens physical inventories and changes the oil-driven inflation story",
+   "weight": 2
+  },
+  "news-reaction": {
+   "phrase": "Supply scare bids up the prompt contract, pricing near-term scarcity",
+   "weight": 3
+  },
+  "risk": {
+   "phrase": "Backwardation can flip quickly, wiping out roll gains once supply fears ease",
+   "weight": 2
+  }
+ },
+ "Heading into weekly Nifty options expiry (now Tuesdays), open interest is piled up at a strike and the index keeps gravitating toward the level where the most option premium would expire worthless.": {
+  "behavioral-bias": {
+   "phrase": "Anchoring to max-pain level; seeing patterns in expiry randomness",
+   "weight": 1
+  },
+  "crowd-psychology": {
+   "phrase": "Retail option buyers herd into cheap strikes, premium decays to writers",
+   "weight": 2
+  },
+  "futures": {
+   "phrase": "Expiry-day dynamics and dealer hedging flows in index derivatives",
+   "weight": 2
+  },
+  "india-context": {
+   "phrase": "Nifty weekly Tuesday expiry, NSE F&O open interest concentration at strikes",
+   "weight": 5
+  },
+  "options": {
+   "phrase": "Max pain pinning: option writers' gamma hedging pulls index toward heavy open-interest strike",
+   "weight": 5
+  },
+  "price-action": {
+   "phrase": "Price compresses into tight range, magnetized to strike near expiry",
+   "weight": 3
+  }
+ },
+ "How can I tell from small trial sales in a commodity whether real buyers are present before building a big short position?": {
+  "futures": {
+   "phrase": "Commodity futures short position building and market depth",
+   "weight": 2
+  },
+  "price-action": {
+   "phrase": "Price response to test selling: rallies back or follows through lower",
+   "weight": 4
+  },
+  "risk": {
+   "phrase": "Scale into short only after initial probe shows profit; cut losers",
+   "weight": 4
+  },
+  "trader-psychology": {
+   "phrase": "Livermore-style probing: test the market with small lots before pyramiding",
+   "weight": 5
+  },
+  "trend-framework": {
+   "phrase": "Wyckoff distribution, upthrust and test for demand before markdown",
+   "weight": 3
+  },
+  "volume": {
+   "phrase": "Absorption of supply: do trial sales meet heavy demand or thin bids",
+   "weight": 4
+  }
+ },
+ "How can a broker profit even when giving opposite advice to two clients about the same stock?": {
+  "behavioral-bias": {
+   "phrase": "clients trust advice despite randomness; broker hedged both sides of prediction",
+   "weight": 3
+  },
+  "crowd-psychology": {
+   "phrase": "brokerage profits from churning and fueling public speculation on tips",
+   "weight": 3
+  },
+  "india-context": {
+   "phrase": "SEBI rules on brokerage conflict, mis-selling and churning of retail clients",
+   "weight": 1
+  },
+  "risk": {
+   "phrase": "client bears all risk while broker collects fee on each trade",
+   "weight": 3
+  },
+  "trader-psychology": {
+   "phrase": "broker earns commissions on activity regardless of client outcome; conflict of interest",
+   "weight": 5
+  }
+ },
+ "How can holding a short position make an experienced trader misread small price dips as real signs of market weakness?": {
+  "behavioral-bias": {
+   "phrase": "confirmation bias from position: seeing weakness in random noise that supports your short",
+   "weight": 5
+  },
+  "price-action": {
+   "phrase": "minor pullbacks within uptrend mistaken for trend reversal or breakdown",
+   "weight": 3
+  },
+  "risk": {
+   "phrase": "predefined stops override biased interpretation of adverse price moves",
+   "weight": 2
+  },
+  "trader-psychology": {
+   "phrase": "position shapes perception; emotional attachment to the trade distorts objective reading",
+   "weight": 4
+  },
+  "volume": {
+   "phrase": "low-volume dips lack effort; no real distribution behind the decline",
+   "weight": 2
+  }
+ },
+ "How can trading volume and the general public's positioning help signal when a bull or bear market is ending?": {
+  "behavioral-bias": {
+   "phrase": "herding and extrapolation bias of late-entering public investors",
+   "weight": 2
+  },
+  "chart-pattern": {
+   "phrase": "volume confirmation of tops and bottoms reversal formations",
+   "weight": 2
+  },
+  "crowd-psychology": {
+   "phrase": "public euphoria or capitulation as contrarian signal of trend exhaustion",
+   "weight": 5
+  },
+  "options": {
+   "phrase": "put/call ratio sentiment extremes signaling public overcommitment",
+   "weight": 2
+  },
+  "trend-framework": {
+   "phrase": "Dow theory distribution phase, Wyckoff buying and selling climax",
+   "weight": 4
+  },
+  "volume": {
+   "phrase": "climactic volume and distribution versus accumulation marking major market turning points",
+   "weight": 5
+  }
+ },
+ "How can you tell that some famous old British prophecies were actually written after the events they claimed to predict?": {
+  "behavioral-bias": {
+   "phrase": "hindsight bias: predictions written after the outcome, backtest overfitting, narrative fallacy",
+   "weight": 5
+  },
+  "crowd-psychology": {
+   "phrase": "popular delusions, belief in prophets and forecasters, mass credulity",
+   "weight": 3
+  },
+  "news-reaction": {
+   "phrase": "forecasts that only look accurate once events are already known",
+   "weight": 2
+  }
+ },
+ "How can you tell whether the market is in a bull or bear phase by comparing successive highs and lows in the averages?": {
+  "chart-pattern": {
+   "phrase": "failure to exceed prior high signals trend reversal",
+   "weight": 2
+  },
+  "macro-intermarket": {
+   "phrase": "industrial and transportation averages confirming each other's trend",
+   "weight": 2
+  },
+  "price-action": {
+   "phrase": "successive swing highs and lows defining uptrend versus downtrend structure",
+   "weight": 4
+  },
+  "trend-framework": {
+   "phrase": "Dow theory primary trend: higher highs and higher lows define bull market",
+   "weight": 5
+  }
+ },
+ "How could a company offering shareholders installment payments on a new stock issue signal that a market crash is coming?": {
+  "behavioral-bias": {
+   "phrase": "overconfidence and extrapolation ignore future payment obligations",
+   "weight": 2
+  },
+  "crowd-psychology": {
+   "phrase": "speculative mania late stage, easy credit lures retail into new issues",
+   "weight": 5
+  },
+  "macro-intermarket": {
+   "phrase": "credit expansion and leverage excess fueling bubble before liquidity contraction",
+   "weight": 4
+  },
+  "risk": {
+   "phrase": "partly-paid shares create hidden leverage and forced selling risk",
+   "weight": 3
+  },
+  "trend-framework": {
+   "phrase": "Wyckoff distribution phase marking market top",
+   "weight": 2
+  },
+  "volume": {
+   "phrase": "insiders distributing stock to public via new issue supply glut",
+   "weight": 3
+  }
+ },
+ "How could transportation strikes and crop forecasts together lead a trader to expect falling grain prices?": {
+  "crowd-psychology": {
+   "phrase": "Hedgers and speculators rush to sell together on bearish harvest expectations",
+   "weight": 2
+  },
+  "futures": {
+   "phrase": "Strikes trap supply at local markets, widening basis; big harvest pushes deferred grain futures toward contango",
+   "weight": 4
+  },
+  "macro-intermarket": {
+   "phrase": "Supply-demand fundamentals and logistics bottlenecks shape the narrative for bearish commodity prices",
+   "weight": 3
+  },
+  "news-reaction": {
+   "phrase": "Market discounting bumper crop forecasts and strike-induced delivery disruptions into grain prices",
+   "weight": 5
+  },
+  "risk": {
+   "phrase": "Size short grain positions with stops in case the strikes end or the weather changes",
+   "weight": 1
+  }
+ },
+ "How did Britain protect investors in new companies through mandatory disclosure rather than state securities laws restricting offerings?": {
+  "behavioral-bias": {
+   "phrase": "investor gullibility toward promoters, caveat emptor versus disclosure",
+   "weight": 2
+  },
+  "crowd-psychology": {
+   "phrase": "company promotion manias and bubble-era flotation frauds prompting disclosure reform",
+   "weight": 4
+  },
+  "news-reaction": {
+   "phrase": "mandatory prospectus disclosure lets investors price new company information",
+   "weight": 5
+  },
+  "risk": {
+   "phrase": "investor protection through transparency rather than merit-based offering restrictions",
+   "weight": 2
+  }
+ },
+ "How did French and other Latin nations understand democracy differently from Americans and the English when it comes to the role of the state?": {
+  "behavioral-bias": {
+   "phrase": "inherited racial and cultural ideas anchor how each group understands the same political word",
+   "weight": 2
+  },
+  "crowd-psychology": {
+   "phrase": "Latin crowds see democracy as giving power to the centralised state, while Anglo-Saxon crowds see it as protecting individual initiative",
+   "weight": 5
+  },
+  "macro-intermarket": {
+   "phrase": "centralised state-led regimes versus individualist, light-touch governance stories",
+   "weight": 1
+  }
+ },
+ "How did French secondary schools compare with American schools in preparing young people for real life, according to critics of that era?": {
+  "crowd-psychology": {
+   "phrase": "Le Bon: rote Latin schooling breeds discontented, suggestible crowds versus practical Anglo-American training",
+   "weight": 3
+  }
+ },
+ "How did a Paris crowd's view of a convicted poisoner change on her execution day, and why?": {
+  "behavioral-bias": {
+   "phrase": "Recency and salience bias: penitent final display overrides prior evidence",
+   "weight": 3
+  },
+  "crowd-psychology": {
+   "phrase": "Mass sentiment reversal: crowd hatred flips to sympathy and veneration overnight",
+   "weight": 5
+  },
+  "news-reaction": {
+   "phrase": "Emotional overreaction to a dramatic event rather than underlying facts",
+   "weight": 2
+  }
+ },
+ "How did a Renaissance alchemist-physician gain fame even though his writings were hard to understand?": {
+  "behavioral-bias": {
+   "phrase": "authority bias: obscurity mistaken for profundity, overconfidence persuades followers",
+   "weight": 4
+  },
+  "crowd-psychology": {
+   "phrase": "popular delusion and herd credulity elevating an obscure alchemist's fame",
+   "weight": 5
+  },
+  "macro-intermarket": {
+   "phrase": "reflexive narrative regime where belief in alchemy fueled reputation",
+   "weight": 2
+  }
+ },
+ "How did a Renaissance gold-making enthusiast end up after pouring his whole fortune into chemicals and seeking a papal reward?": {
+  "behavioral-bias": {
+   "phrase": "Overconfidence and wishful thinking in a scheme that can't work, ending in ruin",
+   "weight": 4
+  },
+  "crowd-psychology": {
+   "phrase": "Alchemy mania as a popular delusion, a get-rich-quick dream that swept society",
+   "weight": 5
+  },
+  "risk": {
+   "phrase": "Staking his whole fortune on one speculative bet and ending up broke",
+   "weight": 4
+  },
+  "trader-psychology": {
+   "phrase": "Greed and false hope keep him pouring in capital despite no results",
+   "weight": 3
+  }
+ },
+ "How did a famous 18th-century occultist respond in court when accused of being a quack, alchemist, and false prophet?": {
+  "behavioral-bias": {
+   "phrase": "Gullible believers fooled by confident charlatan; overconfidence and self-deception in false promises",
+   "weight": 2
+  },
+  "crowd-psychology": {
+   "phrase": "Popular delusion and mass credulity toward charlatan prophets, alchemy mania, Mackay-style madness",
+   "weight": 5
+  }
+ },
+ "How did a famous speculator end up flipping from short to long cotton after listening to another trader's crop data?": {
+  "behavioral-bias": {
+   "phrase": "authority bias and narrative persuasion override personal tape reading",
+   "weight": 4
+  },
+  "futures": {
+   "phrase": "cotton commodity futures speculation, short-to-long flip",
+   "weight": 2
+  },
+  "news-reaction": {
+   "phrase": "crop statistics and fundamental supply data versus what price action actually shows",
+   "weight": 3
+  },
+  "price-action": {
+   "phrase": "ignoring the tape's line of least resistance in favor of fundamentals",
+   "weight": 2
+  },
+  "risk": {
+   "phrase": "reversing position on borrowed conviction leads to heavy losses, averaging into loser",
+   "weight": 3
+  },
+  "trader-psychology": {
+   "phrase": "speculator abandons own judgment, swayed by persuasive expert's tips and conviction",
+   "weight": 5
+  }
+ },
+ "How did a famous speculator let a small commodity short balloon into a million-dollar loss while distracted by winning trades?": {
+  "behavioral-bias": {
+   "phrase": "loss aversion and hope: refusing to take a small loss, holding the loser while selling winners",
+   "weight": 5
+  },
+  "futures": {
+   "phrase": "commodity futures leverage magnifying an unchecked short position in cotton",
+   "weight": 2
+  },
+  "risk": {
+   "phrase": "no stop-loss, adding to a losing short until it became a ruinous drawdown",
+   "weight": 4
+  },
+  "trader-psychology": {
+   "phrase": "Livermore's lapse in discipline, averaging a losing cotton position while distracted by wheat profits",
+   "weight": 5
+  }
+ },
+ "How did a fraudulent alchemist arrested in Marseilles for counterfeiting manage to break out of jail?": {
+  "behavioral-bias": {
+   "phrase": "greed-driven credulity, marks overconfident in promised transmutation riches",
+   "weight": 3
+  },
+  "crowd-psychology": {
+   "phrase": "alchemy mania and public credulity exploited by fraudulent gold-making promoters",
+   "weight": 4
+  },
+  "trader-psychology": {
+   "phrase": "con artist's audacity and opportunism exploiting fear and greed",
+   "weight": 2
+  }
+ },
+ "How did a long-running lawsuit between two English noblemen in 1712 end with both men dead after a sword fight?": {
+  "behavioral-bias": {
+   "phrase": "Sunk-cost commitment and overconfidence escalating a prolonged dispute rather than cutting losses",
+   "weight": 4
+  },
+  "risk": {
+   "phrase": "No stop-loss on a feud; unlimited downside ends in total ruin",
+   "weight": 4
+  },
+  "trader-psychology": {
+   "phrase": "Ego-driven tilt and revenge escalation overriding discipline until mutual destruction",
+   "weight": 5
+  }
+ },
+ "How did a medieval French financier get rich buying up food and wine until it ran short?": {
+  "crowd-psychology": {
+   "phrase": "Shortage panic and hoarding fear drive buyers to pay famine premiums",
+   "weight": 3
+  },
+  "futures": {
+   "phrase": "Storage arbitrage: carrying physical goods into shortage, profiting from backwardation and spot spikes",
+   "weight": 4
+  },
+  "macro-intermarket": {
+   "phrase": "Wartime supply shocks and harvest failures create commodity scarcity regimes",
+   "weight": 2
+  },
+  "trader-psychology": {
+   "phrase": "Patient contrarian buying in abundance, selling into greed and scarcity",
+   "weight": 2
+  },
+  "volume": {
+   "phrase": "Quietly accumulating staple commodities to corner supply, then distributing at scarcity prices",
+   "weight": 5
+  }
+ },
+ "How did a struggling medieval Paris copyist become obsessed with finding a secret formula for turning metal into gold?": {
+  "behavioral-bias": {
+   "phrase": "Overconfidence and magical thinking chasing a secret get-rich formula",
+   "weight": 4
+  },
+  "crowd-psychology": {
+   "phrase": "Alchemy mania: a popular delusion of instant riches, like Mackay's alchemists",
+   "weight": 5
+  },
+  "risk": {
+   "phrase": "Staking everything on an unproven formula with ruinous expected value",
+   "weight": 2
+  },
+  "trader-psychology": {
+   "phrase": "Greed and obsession with a holy-grail system that promises effortless wealth",
+   "weight": 4
+  }
+ },
+ "How did a supposed gold-maker behave when the king's finance minister repeatedly invited him to prove his skills at court?": {
+  "behavioral-bias": {
+   "phrase": "Greed-driven credulity and overconfidence in an unverifiable get-rich promise",
+   "weight": 4
+  },
+  "crowd-psychology": {
+   "phrase": "Alchemy mania: a court's credulous belief in a gold-making promoter's claims",
+   "weight": 5
+  },
+  "macro-intermarket": {
+   "phrase": "A state treasury chasing manufactured gold to fix its finances",
+   "weight": 1
+  },
+  "trader-psychology": {
+   "phrase": "A promoter dodging proof and verification while sustaining the illusion of skill",
+   "weight": 2
+  }
+ },
+ "How did a traveling philosopher win over a sultan after rudely sitting beside him uninvited?": {
+  "behavioral-bias": {
+   "phrase": "first impressions, anchoring, and reframing perception through wit and confidence",
+   "weight": 3
+  },
+  "crowd-psychology": {
+   "phrase": "winning over authority by defying conventions and contrarian social behavior",
+   "weight": 2
+  },
+  "trader-psychology": {
+   "phrase": "composure and confident self-possession under pressure turning hostility into respect",
+   "weight": 4
+  }
+ },
+ "How did coerced confessions during 16th-century French witch trials end up spreading accusations to many more people?": {
+  "behavioral-bias": {
+   "phrase": "confirmation bias and social proof treating coerced testimony as evidence",
+   "weight": 3
+  },
+  "crowd-psychology": {
+   "phrase": "witch-hunt mania: herding and mass hysteria cascading accusations through society",
+   "weight": 5
+  },
+  "macro-intermarket": {
+   "phrase": "reflexive feedback loop: confessions validate narrative, generating more accusations",
+   "weight": 3
+  }
+ },
+ "How did enemy insults to their religious symbols affect the fighting intensity of the Crusader army during the siege?": {
+  "crowd-psychology": {
+   "phrase": "Provocation inflames collective emotion, herding fervor, intensifying mass conviction and aggression",
+   "weight": 5
+  },
+  "news-reaction": {
+   "phrase": "Provocative event acts as catalyst amplifying sentiment and participant reaction",
+   "weight": 2
+  },
+  "trader-psychology": {
+   "phrase": "Anger and indignation override discipline, fueling emotional, tilt-driven commitment",
+   "weight": 3
+  }
+ },
+ "How did fear of witches spread through late Elizabethan England, and what part did church sermons to the queen play?": {
+  "behavioral-bias": {
+   "phrase": "confirmation bias and seeing causes in random misfortune",
+   "weight": 2
+  },
+  "crowd-psychology": {
+   "phrase": "witch-hunt mania spreading through herding, contagion and collective mass fear",
+   "weight": 5
+  },
+  "macro-intermarket": {
+   "phrase": "authority-driven narrative regime: royal sermons reflexively amplifying the fear",
+   "weight": 3
+  },
+  "news-reaction": {
+   "phrase": "public reaction to sermons and pamphlets spreading the panic",
+   "weight": 2
+  }
+ },
+ "How did gossip spread a hermit's prophecy about a medieval English king's downfall across the whole country?": {
+  "behavioral-bias": {
+   "phrase": "confirmation bias and availability cascade amplifying a prophecy",
+   "weight": 2
+  },
+  "crowd-psychology": {
+   "phrase": "rumor contagion and herd belief spreading a self-fulfilling prophecy through the crowd",
+   "weight": 5
+  },
+  "macro-intermarket": {
+   "phrase": "reflexive narrative regime where widely believed story shapes outcomes",
+   "weight": 3
+  },
+  "news-reaction": {
+   "phrase": "rumor propagation and how unverified information gets discounted by the masses",
+   "weight": 3
+  }
+ },
+ "How did harsher laws and zealous officials actually make a public panic worse instead of stamping it out?": {
+  "behavioral-bias": {
+   "phrase": "confirmation bias and social proof as harsh punishments seemingly confirm the threat",
+   "weight": 3
+  },
+  "crowd-psychology": {
+   "phrase": "witch-hunt mania amplified by authority; persecution feeding mass hysteria and contagion",
+   "weight": 5
+  },
+  "macro-intermarket": {
+   "phrase": "reflexive feedback loop: official crackdown validates narrative, intensifying the panic regime",
+   "weight": 3
+  },
+  "news-reaction": {
+   "phrase": "official pronouncements act as signals that legitimize and spread fear",
+   "weight": 2
+  }
+ },
+ "How did old-time shops that never really executed customers' stock orders make a steady profit?": {
+  "behavioral-bias": {
+   "phrase": "amateur traders overtrade, cut winners, hold losers, so house wins",
+   "weight": 4
+  },
+  "crowd-psychology": {
+   "phrase": "Bucket shops profited by booking public speculators' orders against the house",
+   "weight": 5
+  },
+  "price-action": {
+   "phrase": "tape-reading small fluctuations triggering margin wipeouts in bucket shops",
+   "weight": 2
+  },
+  "risk": {
+   "phrase": "thin margins wiped out on small adverse moves, house keeps deposits",
+   "weight": 4
+  },
+  "trader-psychology": {
+   "phrase": "greed and impatience of small speculators exploited by bucket shop operators",
+   "weight": 3
+  }
+ },
+ "How did one imaginative girl's fear of an old woman spread through families and lead to deadly accusations?": {
+  "behavioral-bias": {
+   "phrase": "confirmation bias and social proof turning one imagined fear into accepted truth",
+   "weight": 3
+  },
+  "crowd-psychology": {
+   "phrase": "witch-hunt mania: contagious fear spreading through herd, mass delusion escalating",
+   "weight": 5
+  },
+  "macro-intermarket": {
+   "phrase": "reflexive narrative feeding on itself until belief becomes self-reinforcing regime",
+   "weight": 2
+  },
+  "news-reaction": {
+   "phrase": "rumor propagated and amplified without verification, crowd discounting fiction as fact",
+   "weight": 2
+  }
+ },
+ "How did poisoning enemies become so socially accepted in Renaissance Italy that people barely hid it?": {
+  "behavioral-bias": {
+   "phrase": "normalcy bias and moral desensitization from repeated exposure to elite practice",
+   "weight": 2
+  },
+  "crowd-psychology": {
+   "phrase": "herd normalization of deviant behavior; social proof makes extreme tactics consensus",
+   "weight": 3
+  }
+ },
+ "How did shady old-time brokerages treat a consistently winning small customer, and why did they cheat instead of just profiting from losers?": {
+  "behavioral-bias": {
+   "phrase": "the house relies on most players losing, so a steady winner is an outlier to get rid of",
+   "weight": 2
+  },
+  "crowd-psychology": {
+   "phrase": "bucket shops bet against the public, knowing most customers lose",
+   "weight": 4
+  },
+  "price-action": {
+   "phrase": "bucket shop fakes quick price drops to hit thin-margin customers' stops",
+   "weight": 3
+  },
+  "risk": {
+   "phrase": "counterparty risk when the house takes the other side and can't afford a winner",
+   "weight": 4
+  },
+  "trader-psychology": {
+   "phrase": "a consistent winning speculator gets washed out by the bucket shop's manipulated price swings",
+   "weight": 5
+  }
+ },
+ "How did the 18th-century magnetic healing sessions physically arrange patients and equipment to make the treatment spread through a group?": {
+  "behavioral-bias": {
+   "phrase": "Suggestion and belief producing imagined effects, a popular delusion",
+   "weight": 2
+  },
+  "crowd-psychology": {
+   "phrase": "Mesmerist baquet circle: linked patients spreading hysterical crises through group contagion",
+   "weight": 5
+  }
+ },
+ "How did the Turkish commander at Antioch react when warned that the weakened Crusader army was about to attack?": {
+  "behavioral-bias": {
+   "phrase": "overconfidence and dismissing warning signals against a seemingly beaten opponent",
+   "weight": 5
+  },
+  "crowd-psychology": {
+   "phrase": "consensus certainty of victory blinds the dominant side to capitulation reversal",
+   "weight": 2
+  },
+  "risk": {
+   "phrase": "failing to respect tail risk when position seems overwhelmingly safe",
+   "weight": 2
+  },
+  "trader-psychology": {
+   "phrase": "complacency and arrogance before a sudden reversal, ignoring risk alerts",
+   "weight": 3
+  }
+ },
+ "How did the famous Elizabethan alchemist who claimed he could make gold end up dying in a German-speaking prison?": {
+  "behavioral-bias": {
+   "phrase": "Overconfidence and promises he couldn't keep; patrons fooled by wishful thinking",
+   "weight": 3
+  },
+  "crowd-psychology": {
+   "phrase": "Alchemy mania and courtly credulity: popular delusion of gold-making, fraud exposed",
+   "weight": 5
+  },
+  "risk": {
+   "phrase": "Overpromising with no way out: ruin when the claimed edge never appears",
+   "weight": 1
+  }
+ },
+ "How did the public react when officials tied to a famous 18th-century stock scheme were tried in Parliament after it collapsed?": {
+  "behavioral-bias": {
+   "phrase": "ruined investors blame insiders, hindsight bias and loss aversion fuel outrage",
+   "weight": 3
+  },
+  "crowd-psychology": {
+   "phrase": "South Sea Bubble aftermath: public fury, scapegoating directors after mania collapses into panic",
+   "weight": 5
+  },
+  "macro-intermarket": {
+   "phrase": "bubble narrative collapse, government debt scheme fallout and regulatory backlash",
+   "weight": 2
+  },
+  "news-reaction": {
+   "phrase": "parliamentary inquiry and confiscation of directors' estates as post-crash political reaction",
+   "weight": 2
+  }
+ },
+ "How did writers in early 18th-century England try to change public attitudes toward settling insults with pistols?": {
+  "behavioral-bias": {
+   "phrase": "Honour culture and social proof pushing people toward irrational, ruinous choices",
+   "weight": 2
+  },
+  "crowd-psychology": {
+   "phrase": "Writers trying to shift social norms and mass opinion against dueling customs",
+   "weight": 5
+  },
+  "macro-intermarket": {
+   "phrase": "Narrative regime change: persuasive essays reshaping a prevailing cultural story",
+   "weight": 1
+  }
+ },
+ "How do differing opinions among many investors combine to set prices, and why do a few wealthy players outweigh many small ones?": {
+  "behavioral-bias": {
+   "phrase": "divergent beliefs, overconfidence and limits to arbitrage shape price setting",
+   "weight": 2
+  },
+  "crowd-psychology": {
+   "phrase": "price as aggregate of heterogeneous investor opinions, consensus weighted by capital",
+   "weight": 5
+  },
+  "macro-intermarket": {
+   "phrase": "reflexivity: dominant capital holders' views become self-reinforcing price narratives",
+   "weight": 2
+  },
+  "news-reaction": {
+   "phrase": "market discounts information through dollar-weighted votes of diverse participants",
+   "weight": 3
+  },
+  "volume": {
+   "phrase": "large institutional money flows dominate; smart money accumulation outweighs retail",
+   "weight": 4
+  }
+ },
+ "How do professional traders take advantage when too many participants crowd onto one side of a major market trend?": {
+  "behavioral-bias": {
+   "phrase": "herding, overconfidence and recency bias of late trend followers",
+   "weight": 3
+  },
+  "crowd-psychology": {
+   "phrase": "contrarian fading of herd consensus at sentiment extremes, crowded trade unwinding",
+   "weight": 5
+  },
+  "futures": {
+   "phrase": "lopsided open interest and positioning, commitments of traders extremes, squeeze risk",
+   "weight": 3
+  },
+  "macro-intermarket": {
+   "phrase": "reflexive boom-bust narrative, crowded carry trade unwind",
+   "weight": 2
+  },
+  "options": {
+   "phrase": "skewed put/call ratios and complacent implied volatility signal one-sided sentiment",
+   "weight": 3
+  },
+  "price-action": {
+   "phrase": "failed breakouts and stop runs trapping late entrants",
+   "weight": 2
+  },
+  "risk": {
+   "phrase": "waiting for confirmation, tight stops when fading crowded trend",
+   "weight": 2
+  },
+  "trend-framework": {
+   "phrase": "Wyckoff distribution phase, Dow theory public participation stage late trend",
+   "weight": 3
+  },
+  "volume": {
+   "phrase": "smart money distributing to late public buyers, climactic volume exhaustion",
+   "weight": 4
+  }
+ },
+ "How do traders lose money when they forget the original reason they bought a stock and react to rumors instead?": {
+  "behavioral-bias": {
+   "phrase": "recency bias and availability heuristic override original investment rationale",
+   "weight": 3
+  },
+  "crowd-psychology": {
+   "phrase": "herding on tips and gossip, following the crowd's fear and greed",
+   "weight": 3
+  },
+  "news-reaction": {
+   "phrase": "trading on rumors and hearsay instead of how market discounts real information",
+   "weight": 4
+  },
+  "risk": {
+   "phrase": "no predefined exit criteria or stop tied to the original trade thesis",
+   "weight": 2
+  },
+  "trader-psychology": {
+   "phrase": "abandoning trading plan and original thesis, lack of discipline, emotional reaction to tips",
+   "weight": 5
+  }
+ },
+ "How large were the armies of the First Crusade, and how reliable were the medieval estimates of their size?": {
+  "behavioral-bias": {
+   "phrase": "overconfident inflated estimates, anchoring on exaggerated chronicler numbers",
+   "weight": 2
+  },
+  "crowd-psychology": {
+   "phrase": "mass religious fervor and herding swelling a popular movement",
+   "weight": 1
+  }
+ },
+ "How many men actually joined the second crusade from France, and was the recruitment as huge as claimed?": {
+  "behavioral-bias": {
+   "phrase": "chroniclers' exaggeration and anchoring on inflated headcount claims",
+   "weight": 2
+  },
+  "crowd-psychology": {
+   "phrase": "mass religious fervor and herding inflating claimed crusade recruitment numbers",
+   "weight": 3
+  }
+ },
+ "How many people were burned during the papal-backed witch trials in Germany, and which cities were the main centers?": {
+  "behavioral-bias": {
+   "phrase": "Confirmation bias and scapegoating fuel self-reinforcing collective panic",
+   "weight": 2
+  },
+  "crowd-psychology": {
+   "phrase": "Witch-hunt mania as mass delusion and herd hysteria, Mackay-style popular madness",
+   "weight": 5
+  }
+ },
+ "How often will Indian exchanges check index derivative positions during the trading day, and when does this start?": {
+  "futures": {
+   "phrase": "index futures position limits checked intraday, not only end-of-day",
+   "weight": 2
+  },
+  "india-context": {
+   "phrase": "SEBI intraday monitoring of index derivative position limits, NSE/BSE F&O snapshots",
+   "weight": 5
+  },
+  "options": {
+   "phrase": "index options open interest and delta-based position limits on expiry days",
+   "weight": 2
+  },
+  "risk": {
+   "phrase": "intraday position limit breaches, exposure monitoring and compliance surveillance",
+   "weight": 3
+  }
+ },
+ "How should a short-term trader track performance honestly, and how small should losses be when entering near key price levels?": {
+  "behavioral-bias": {
+   "phrase": "self-serving bias and selective memory distorting performance records",
+   "weight": 3
+  },
+  "price-action": {
+   "phrase": "entering near support/resistance where invalidation point is close",
+   "weight": 3
+  },
+  "risk": {
+   "phrase": "tight stops near key levels, small fixed-risk losses, expectancy tracking",
+   "weight": 5
+  },
+  "trader-psychology": {
+   "phrase": "honest trade journaling, accountability, discipline to record every loss",
+   "weight": 4
+  }
+ },
+ "How should a speculator feel about losses from unforeseeable events compared to losses from opponents breaking their word?": {
+  "behavioral-bias": {
+   "phrase": "randomness of unforeseeable events, avoiding blame and regret after losses",
+   "weight": 3
+  },
+  "news-reaction": {
+   "phrase": "unforeseeable surprise events hitting speculative positions",
+   "weight": 2
+  },
+  "risk": {
+   "phrase": "counterparty risk and broken commitments as a hazard you can control",
+   "weight": 3
+  },
+  "trader-psychology": {
+   "phrase": "accepting acts-of-God losses calmly versus resentment at betrayal by counterparties",
+   "weight": 5
+  }
+ },
+ "How was the French nobleman convicted of killing children for alchemy executed, and how did his sentence differ from his accomplice's?": {
+  "behavioral-bias": {
+   "phrase": "Greed-driven belief in alchemical gold despite no evidence it worked",
+   "weight": 2
+  },
+  "crowd-psychology": {
+   "phrase": "Alchemy mania and popular delusion: Marshal de Retz's trial, execution, and accomplice's sentence",
+   "weight": 5
+  }
+ },
+ "If I buy a 9100 put for 500 and sell an 8800 put for 400 on Bank Nifty, what's my breakeven and max profit?": {
+  "india-context": {
+   "phrase": "Bank Nifty index options spread, lot size and expiry settlement",
+   "weight": 2
+  },
+  "options": {
+   "phrase": "Bear put debit spread: net debit 100, breakeven 9000, max profit 200",
+   "weight": 5
+  },
+  "risk": {
+   "phrase": "Defined-risk spread capping max loss at net premium paid",
+   "weight": 3
+  }
+ },
+ "If I buy an in-the-money Bank Nifty call and sell an out-of-the-money one, where's my breakeven and maximum loss?": {
+  "india-context": {
+   "phrase": "Bank Nifty F&O lot size, weekly/monthly expiry, STT on exercised options",
+   "weight": 2
+  },
+  "options": {
+   "phrase": "bull call spread debit: breakeven equals long strike plus net premium, max loss net debit",
+   "weight": 5
+  },
+  "risk": {
+   "phrase": "defined-risk spread caps maximum loss at premium paid, capped reward",
+   "weight": 3
+  }
+ },
+ "If I only have about $100 to start trading stocks, how should I go about it without getting wiped out early?": {
+  "behavioral-bias": {
+   "phrase": "overconfidence and lottery-ticket thinking; mistaking early luck for skill",
+   "weight": 3
+  },
+  "options": {
+   "phrase": "temptation of leveraged cheap options that decay to zero quickly",
+   "weight": 1
+  },
+  "risk": {
+   "phrase": "small account survival: tiny position sizing, fixed fractional risk, stops, positive expectancy",
+   "weight": 5
+  },
+  "trader-psychology": {
+   "phrase": "beginner discipline, patience, avoiding overtrading and greed to grow small account fast",
+   "weight": 4
+  }
+ },
+ "If I short Bank Nifty futures at 8900 and buy an 8900 call for 200, what's my breakeven and max loss?": {
+  "futures": {
+   "phrase": "Short Bank Nifty futures hedged against upside; basis and expiry matching with the call",
+   "weight": 3
+  },
+  "india-context": {
+   "phrase": "Bank Nifty F&O lot size, expiry alignment, and STT costs on the hedged position",
+   "weight": 2
+  },
+  "options": {
+   "phrase": "Short futures plus long ATM call forms a synthetic long put; premium is the maximum loss",
+   "weight": 5
+  },
+  "risk": {
+   "phrase": "Defined max loss equals the 200 call premium; breakeven sits at 8700 on the downside",
+   "weight": 4
+  }
+ },
+ "If I short a futures contract and also write an out-of-the-money put, where is my breakeven and what's my worst-case risk?": {
+  "futures": {
+   "phrase": "short futures linear payoff, mark-to-market margin, basis and expiry",
+   "weight": 3
+  },
+  "options": {
+   "phrase": "short put plus short futures forms synthetic short call payoff, premium shifts breakeven",
+   "weight": 5
+  },
+  "risk": {
+   "phrase": "unlimited upside loss on rally, capped gain below strike; margin and sizing",
+   "weight": 4
+  }
+ },
+ "If a stock already moved on rumors before an announcement, should I expect another big move once the news is official?": {
+  "behavioral-bias": {
+   "phrase": "anchoring on good news expecting further upside despite pricing-in",
+   "weight": 2
+  },
+  "crowd-psychology": {
+   "phrase": "speculative herd front-runs news, then exits on confirmation",
+   "weight": 3
+  },
+  "news-reaction": {
+   "phrase": "buy the rumor, sell the news; event already discounted in price",
+   "weight": 5
+  },
+  "options": {
+   "phrase": "implied volatility crush after event resolves uncertainty",
+   "weight": 2
+  },
+  "risk": {
+   "phrase": "chasing extended move into event; gap risk and stop placement",
+   "weight": 2
+  },
+  "volume": {
+   "phrase": "distribution on announcement day, climactic volume as insiders sell",
+   "weight": 3
+  }
+ },
+ "If enough economic data and analysis existed to see a financial crash coming, could that crash still happen at all?": {
+  "behavioral-bias": {
+   "phrase": "overconfidence, this-time-is-different, and limits to forecasting under uncertainty",
+   "weight": 3
+  },
+  "crowd-psychology": {
+   "phrase": "herding and mania persist despite warnings; bubbles ignore known data",
+   "weight": 4
+  },
+  "macro-intermarket": {
+   "phrase": "reflexivity: forecasting a crash alters behavior, self-defeating or self-fulfilling prophecy",
+   "weight": 5
+  },
+  "news-reaction": {
+   "phrase": "efficient markets discount known crash signals, so predictable crashes get arbitraged away",
+   "weight": 4
+  },
+  "risk": {
+   "phrase": "fat tails and unpredictability demand survival-first positioning over forecasting",
+   "weight": 2
+  }
+ },
+ "If you trade with the prevailing trend, does surprise news tend to help or hurt your position, and why?": {
+  "behavioral-bias": {
+   "phrase": "underreaction to information keeps the trend going, so new news extends the drift",
+   "weight": 3
+  },
+  "crowd-psychology": {
+   "phrase": "herd still positioned on the wrong side gets forced out on news shocks",
+   "weight": 2
+  },
+  "news-reaction": {
+   "phrase": "surprises tend to occur in the direction of the existing trend",
+   "weight": 5
+  },
+  "risk": {
+   "phrase": "trend-following positions gain from favorable surprise gaps; counter-trend positions take the gap risk",
+   "weight": 3
+  },
+  "trend-framework": {
+   "phrase": "Dow theory primary trend already discounts news; surprises usually confirm the trend",
+   "weight": 4
+  }
+ },
+ "In India, if my complaint against a broker isn't resolved, how can I escalate it to the market regulator online?": {
+  "india-context": {
+   "phrase": "Escalating unresolved broker complaint to SEBI via SCORES portal and SMART ODR",
+   "weight": 5
+  },
+  "risk": {
+   "phrase": "Counterparty and broker risk, protecting capital through investor grievance redressal",
+   "weight": 2
+  }
+ },
+ "In Indian index derivatives, can I still get reduced margins for offsetting positions across different expiries on the day one leg expires?": {
+  "futures": {
+   "phrase": "cross-expiry calendar spread offset loses margin relief as near leg expires",
+   "weight": 4
+  },
+  "india-context": {
+   "phrase": "SEBI F&O rules remove calendar spread margin benefit on expiry day",
+   "weight": 5
+  },
+  "options": {
+   "phrase": "calendar spread positions across index option expiries and how margin is offset",
+   "weight": 3
+  },
+  "risk": {
+   "phrase": "higher expiry-day margin needs can cause leverage shortfalls and forced square-offs",
+   "weight": 3
+  }
+ },
+ "In a strong uptrend a stock pulls back to a rising moving average on shrinking volume, then prints a strong reversal bar off it.": {
+  "candlestick": {
+   "phrase": "bullish hammer or engulfing reversal candle at support",
+   "weight": 3
+  },
+  "chart-pattern": {
+   "phrase": "bull flag continuation pattern resolving upward",
+   "weight": 2
+  },
+  "indicator": {
+   "phrase": "rising moving average acting as dynamic support in an uptrend",
+   "weight": 4
+  },
+  "price-action": {
+   "phrase": "with-trend pullback to support then a strong reversal bar entry signal",
+   "weight": 5
+  },
+  "risk": {
+   "phrase": "stop below reversal bar low gives tight risk, favourable reward",
+   "weight": 3
+  },
+  "trader-psychology": {
+   "phrase": "patience to buy the pullback rather than chase strength",
+   "weight": 2
+  },
+  "trend-framework": {
+   "phrase": "Dow theory secondary reaction within primary uptrend; Wyckoff low-volume test",
+   "weight": 3
+  },
+  "volume": {
+   "phrase": "pullback on shrinking volume shows no distribution, sellers lack effort",
+   "weight": 4
+  }
+ },
+ "In early 1800s France, how did a sick man's suspicion of witchcraft escalate into a violent attack on an old neighbor?": {
+  "behavioral-bias": {
+   "phrase": "Attributing random misfortune to a causal scapegoat; confirmation bias feeding the conviction",
+   "weight": 4
+  },
+  "crowd-psychology": {
+   "phrase": "Popular delusion: witch mania, superstition spreading into collective fear and persecution",
+   "weight": 5
+  },
+  "trader-psychology": {
+   "phrase": "Fear and desperation overriding reason, emotion escalating into destructive action",
+   "weight": 2
+  }
+ },
+ "In mid-1925, did the market averages suggest the bull market was over, or was more upside expected?": {
+  "crowd-psychology": {
+   "phrase": "growing public optimism in 1920s bull market, not yet mania",
+   "weight": 2
+  },
+  "macro-intermarket": {
+   "phrase": "easy credit and prosperity supporting continued stock advance",
+   "weight": 1
+  },
+  "price-action": {
+   "phrase": "averages breaking to new highs after secondary reaction, uptrend continuation",
+   "weight": 3
+  },
+  "trend-framework": {
+   "phrase": "Dow theory: industrials and rails confirming new highs, primary bull trend intact",
+   "weight": 5
+  },
+  "volume": {
+   "phrase": "volume expanding on advances, no distribution signs at highs",
+   "weight": 2
+  }
+ },
+ "In old superstitions, how could people supposedly tell when the devil showed up disguised as a human?": {
+  "behavioral-bias": {
+   "phrase": "seeing patterns in randomness; looking for telltale signs to confirm what people already believe",
+   "weight": 2
+  },
+  "crowd-psychology": {
+   "phrase": "folk superstition and collective belief spreading through the crowd like a mania",
+   "weight": 2
+  }
+ },
+ "In the 1591 Scottish witch trials, what did the king do when a jury acquitted one accused woman on a charge?": {
+  "behavioral-bias": {
+   "phrase": "confirmation bias: king rejects contrary verdict to protect preexisting belief",
+   "weight": 2
+  },
+  "crowd-psychology": {
+   "phrase": "witch-hunt mania: authority punishes dissenting jurors, enforcing herd conformity and mass delusion",
+   "weight": 5
+  }
+ },
+ "In the early 1900s, how did a rival exchange get NYSE prices, and why did faster ticker access give some traders an edge?": {
+  "crowd-psychology": {
+   "phrase": "bucket shops and slower public trading on stale tape prices",
+   "weight": 2
+  },
+  "news-reaction": {
+   "phrase": "information speed edge: faster ticker quotes let traders act before prices disseminate",
+   "weight": 5
+  },
+  "price-action": {
+   "phrase": "tape reading NYSE ticker prices, arbitraging lagged quotes on rival curb exchange",
+   "weight": 4
+  }
+ },
+ "In the order book, large bids keep appearing just below the market and vanishing the instant price approaches, and fills are getting worse for a scalper.": {
+  "crowd-psychology": {
+   "phrase": "manipulators luring herd into false sense of support",
+   "weight": 2
+  },
+  "price-action": {
+   "phrase": "tape reading: fake support levels pulled as price approaches",
+   "weight": 4
+  },
+  "risk": {
+   "phrase": "slippage and execution costs eroding scalper expectancy",
+   "weight": 4
+  },
+  "trader-psychology": {
+   "phrase": "frustration and chasing fills when being outmaneuvered by algorithms",
+   "weight": 2
+  },
+  "volume": {
+   "phrase": "spoofed bids, phantom liquidity in order flow masking true supply and demand",
+   "weight": 5
+  }
+ },
+ "Intraday, price broke above a tight multi-hour range but immediately reversed back inside on the next few bars.": {
+  "candlestick": {
+   "phrase": "upper shadow rejection bars showing supply above range high",
+   "weight": 2
+  },
+  "crowd-psychology": {
+   "phrase": "trapped breakout traders forced to exit, fueling move back into range",
+   "weight": 2
+  },
+  "price-action": {
+   "phrase": "failed breakout from tight range, quick reversal back inside trapping breakout buyers",
+   "weight": 5
+  },
+  "risk": {
+   "phrase": "stop placement back inside range; failed breakout as exit or fade signal",
+   "weight": 3
+  },
+  "trader-psychology": {
+   "phrase": "chasing breakouts impatiently versus waiting for confirmation and follow-through",
+   "weight": 2
+  },
+  "trend-framework": {
+   "phrase": "Wyckoff upthrust or spring-like false break above trading range resistance",
+   "weight": 3
+  },
+  "volume": {
+   "phrase": "breakout volume effort versus result; lack of follow-through signals absorption",
+   "weight": 3
+  }
+ },
+ "Is it actually a bad thing that crowds act on illusions rather than logic, or could that drive progress?": {
+  "behavioral-bias": {
+   "phrase": "collective overconfidence and optimism bias versus rational expectations",
+   "weight": 3
+  },
+  "crowd-psychology": {
+   "phrase": "crowd illusions and manias as engines of capital formation and progress",
+   "weight": 5
+  },
+  "macro-intermarket": {
+   "phrase": "reflexivity: false narratives fund real investment, self-reinforcing boom-bust regimes",
+   "weight": 4
+  },
+  "news-reaction": {
+   "phrase": "markets discounting stories and narratives rather than fundamentals",
+   "weight": 1
+  }
+ },
+ "Is there a historical example of an army suddenly fleeing in fear right at the moment it was winning?": {
+  "behavioral-bias": {
+   "phrase": "rumor-driven misperception and loss aversion triggering irrational flight",
+   "weight": 3
+  },
+  "crowd-psychology": {
+   "phrase": "contagious panic and herd stampede seizing a crowd at peak advantage",
+   "weight": 5
+  },
+  "price-action": {
+   "phrase": "sudden reversal and capitulation just before trend completion",
+   "weight": 2
+  },
+  "risk": {
+   "phrase": "cutting winners early from fear instead of letting profits run",
+   "weight": 2
+  },
+  "trader-psychology": {
+   "phrase": "fear overriding discipline, snatching defeat from a winning position",
+   "weight": 4
+  }
+ },
+ "It's the last week before monthly F&O expiry and traders are shifting open interest from the expiring contract to the next series; rollover levels are being watched closely.": {
+  "crowd-psychology": {
+   "phrase": "Rollover data read as gauge of trader conviction carrying forward",
+   "weight": 1
+  },
+  "futures": {
+   "phrase": "Expiry-week rollover of open interest to next series; roll cost and basis",
+   "weight": 5
+  },
+  "india-context": {
+   "phrase": "NSE monthly F&O expiry, Nifty/Bank Nifty rollover percentage watched",
+   "weight": 5
+  },
+  "options": {
+   "phrase": "Expiry-week theta decay, OI shifts and max-pain positioning",
+   "weight": 2
+  },
+  "volume": {
+   "phrase": "Open interest migration signals long or short build-up conviction",
+   "weight": 3
+  }
+ },
+ "It's the morning of the RBI policy. Bank Nifty options are extremely expensive — implied volatility is far above its usual level and everyone expects a big move.": {
+  "crowd-psychology": {
+   "phrase": "consensus expects big move; crowded positioning before event",
+   "weight": 2
+  },
+  "india-context": {
+   "phrase": "Bank Nifty weekly options ahead of RBI monetary policy announcement",
+   "weight": 4
+  },
+  "macro-intermarket": {
+   "phrase": "central bank rate decision driving banking stocks and bond yields",
+   "weight": 3
+  },
+  "news-reaction": {
+   "phrase": "event fully priced in; buy the rumor, sell the news",
+   "weight": 4
+  },
+  "options": {
+   "phrase": "implied volatility crush after scheduled event; overpriced premium favors option sellers",
+   "weight": 5
+  },
+  "risk": {
+   "phrase": "sizing for binary event risk and gap moves",
+   "weight": 3
+  }
+ },
+ "Nifty has been drifting lower for two weeks on relentless foreign institutional selling, even as domestic funds keep buying the dip.": {
+  "behavioral-bias": {
+   "phrase": "Domestic investors anchoring to prior highs, buying the dip",
+   "weight": 2
+  },
+  "india-context": {
+   "phrase": "Persistent FII selling absorbed by DII dip-buying drags Nifty lower",
+   "weight": 5
+  },
+  "macro-intermarket": {
+   "phrase": "Foreign capital outflows from emerging markets, dollar strength, risk-off rotation",
+   "weight": 4
+  },
+  "price-action": {
+   "phrase": "Slow grinding downtrend, lower highs and lower lows",
+   "weight": 3
+  },
+  "trend-framework": {
+   "phrase": "Wyckoff markdown phase or absorption before potential accumulation",
+   "weight": 2
+  },
+  "volume": {
+   "phrase": "Institutional distribution versus domestic accumulation; supply overwhelming demand",
+   "weight": 3
+  }
+ },
+ "Off the open the market shot up in a few huge bars, then slowed into a steady, shallow-angled series of higher highs and higher lows.": {
+  "chart-pattern": {
+   "phrase": "Climactic spike transitioning into rising channel, possible wedge or flag continuation",
+   "weight": 3
+  },
+  "price-action": {
+   "phrase": "Spike and channel bull trend: strong opening breakout followed by shallow tight channel",
+   "weight": 5
+  },
+  "risk": {
+   "phrase": "Stops below channel higher lows; watch for channel breakout reversal",
+   "weight": 2
+  },
+  "trader-psychology": {
+   "phrase": "Patience to buy pullbacks in channel rather than chasing or fading early",
+   "weight": 2
+  },
+  "trend-framework": {
+   "phrase": "Impulsive leg then corrective-like grind, trend maturing with diminishing momentum",
+   "weight": 2
+  },
+  "volume": {
+   "phrase": "Heavy volume opening thrust, lighter volume during slow channel advance",
+   "weight": 2
+  }
+ },
+ "On a global risk-off morning the Nifty gaps down hard at the open and hits a lower circuit, trading halts, and panic spreads about not being able to exit.": {
+  "crowd-psychology": {
+   "phrase": "Contagious panic and stampede for exits when liquidity vanishes",
+   "weight": 5
+  },
+  "india-context": {
+   "phrase": "NSE market-wide circuit breaker halts Nifty trading, F&O positions frozen",
+   "weight": 5
+  },
+  "macro-intermarket": {
+   "phrase": "Global risk-off shock driving FII outflows from emerging markets",
+   "weight": 3
+  },
+  "news-reaction": {
+   "phrase": "Overnight global shock discounted instantly through a violent opening gap",
+   "weight": 2
+  },
+  "options": {
+   "phrase": "Implied volatility spikes, India VIX surges as fear premium explodes",
+   "weight": 2
+  },
+  "price-action": {
+   "phrase": "Opening gap down to limit, discontinuous price with no tradable bars",
+   "weight": 2
+  },
+  "risk": {
+   "phrase": "Gap risk and liquidity risk overwhelm stops; leverage threatens survival",
+   "weight": 4
+  },
+  "trader-psychology": {
+   "phrase": "Fear and helplessness when unable to exit; avoid panic decisions",
+   "weight": 3
+  }
+ },
+ "On expiry day a trader sold an at-the-money straddle expecting the index to stay pinned near the strike as premium melts, but a sudden trend move is going against both legs.": {
+  "behavioral-bias": {
+   "phrase": "overconfidence in pinning; anchoring to strike and loss aversion delaying exit",
+   "weight": 3
+  },
+  "india-context": {
+   "phrase": "Nifty/Bank Nifty weekly expiry-day straddle selling, max-pain pinning expectation fails",
+   "weight": 4
+  },
+  "options": {
+   "phrase": "short ATM straddle hit by gamma risk on expiry; negative gamma losses outpace theta decay",
+   "weight": 5
+  },
+  "price-action": {
+   "phrase": "range breakout into trend day, intraday momentum escaping consolidation",
+   "weight": 3
+  },
+  "risk": {
+   "phrase": "unlimited-risk short premium without stop-loss; tail move threatens account survival",
+   "weight": 4
+  },
+  "trader-psychology": {
+   "phrase": "discipline to cut losing short-option position instead of hoping for reversal",
+   "weight": 3
+  }
+ },
+ "Price keeps grinding to new highs but inside a narrowing upward-sloping channel, and each push is shorter while volume dries up.": {
+  "chart-pattern": {
+   "phrase": "rising wedge bearish reversal pattern, converging upward trendlines",
+   "weight": 5
+  },
+  "crowd-psychology": {
+   "phrase": "buyer exhaustion, fading enthusiasm late in the uptrend",
+   "weight": 2
+  },
+  "indicator": {
+   "phrase": "bearish momentum divergence RSI MACD at higher highs",
+   "weight": 3
+  },
+  "price-action": {
+   "phrase": "shortening thrusts, diminishing momentum on each push to new highs",
+   "weight": 4
+  },
+  "risk": {
+   "phrase": "tighten stops on longs, wait for lower trendline break",
+   "weight": 2
+  },
+  "trend-framework": {
+   "phrase": "Wyckoff upthrust exhaustion, Elliott ending diagonal fifth wave",
+   "weight": 3
+  },
+  "volume": {
+   "phrase": "declining volume on new highs, waning buying effort, distribution",
+   "weight": 4
+  }
+ },
+ "Reliance gapped down 6% on an earnings miss and weak guidance. Over the next three sessions it's bouncing back, but volume on the bounce is clearly lighter than the sell-off.": {
+  "behavioral-bias": {
+   "phrase": "Holders anchored to pre-gap price, hoping for a dead-cat bounce to recover losses",
+   "weight": 2
+  },
+  "chart-pattern": {
+   "phrase": "Bear flag forming after gap down, continuation lower likely",
+   "weight": 3
+  },
+  "india-context": {
+   "phrase": "Nifty heavyweight Reliance, FII selling and F&O positioning after results",
+   "weight": 2
+  },
+  "news-reaction": {
+   "phrase": "Earnings miss gap down; market still pricing in weak guidance, post-earnings drift",
+   "weight": 4
+  },
+  "price-action": {
+   "phrase": "Relief rally into gap resistance after breakaway gap lower",
+   "weight": 4
+  },
+  "risk": {
+   "phrase": "Avoid buying weak bounce; stops above gap fill level",
+   "weight": 2
+  },
+  "trend-framework": {
+   "phrase": "Wyckoff test of supply: automatic rally on diminishing volume",
+   "weight": 2
+  },
+  "volume": {
+   "phrase": "Low-volume bounce after high-volume breakdown: weak demand, likely distribution",
+   "weight": 5
+  }
+ },
+ "Should I buy a stock once it pushes past a strong price ceiling, and why is that move meaningful?": {
+  "behavioral-bias": {
+   "phrase": "anchoring to prior ceiling price, fear of buying high",
+   "weight": 2
+  },
+  "chart-pattern": {
+   "phrase": "breakout from rectangle, ascending triangle or cup-and-handle; false breakout risk",
+   "weight": 3
+  },
+  "crowd-psychology": {
+   "phrase": "trapped sellers at resistance, short covering and herd chasing new highs",
+   "weight": 3
+  },
+  "price-action": {
+   "phrase": "breakout above major resistance level, buying the breakout versus waiting for retest",
+   "weight": 5
+  },
+  "risk": {
+   "phrase": "stop placement below broken resistance turned support, sizing on failed breakouts",
+   "weight": 3
+  },
+  "trend-framework": {
+   "phrase": "Wyckoff sign of strength, jump across the creek after accumulation",
+   "weight": 2
+  },
+  "volume": {
+   "phrase": "breakout confirmation by expanding volume, supply absorbed at resistance",
+   "weight": 4
+  }
+ },
+ "Should I try to short a stock right at its peak, or is there a better moment to sell?": {
+  "behavioral-bias": {
+   "phrase": "overconfidence in picking exact tops; fading strong trends prematurely",
+   "weight": 4
+  },
+  "chart-pattern": {
+   "phrase": "shorting confirmed reversal tops: double top, head-and-shoulders neckline break",
+   "weight": 4
+  },
+  "crowd-psychology": {
+   "phrase": "euphoric buying climax and late-crowd blow-off top",
+   "weight": 2
+  },
+  "indicator": {
+   "phrase": "bearish RSI divergence and moving average breakdown as short trigger",
+   "weight": 2
+  },
+  "price-action": {
+   "phrase": "wait for failed new high and lower high before shorting topping structure",
+   "weight": 5
+  },
+  "risk": {
+   "phrase": "stop placement above swing high, unlimited loss risk when shorting",
+   "weight": 4
+  },
+  "trader-psychology": {
+   "phrase": "patience to wait for confirmation instead of anticipating the top",
+   "weight": 3
+  },
+  "trend-framework": {
+   "phrase": "Wyckoff distribution, upthrust and sign of weakness before markdown",
+   "weight": 3
+  },
+  "volume": {
+   "phrase": "distribution and climactic buying volume signalling exhaustion at highs",
+   "weight": 3
+  }
+ },
+ "Should a long-term buy-and-hold investor think about market psychology differently from an active short-term trader?": {
+  "behavioral-bias": {
+   "phrase": "loss aversion, myopic checking, and recency bias differ by holding period",
+   "weight": 4
+  },
+  "crowd-psychology": {
+   "phrase": "long-term investor exploits manias and panics; trader rides short-term herding",
+   "weight": 4
+  },
+  "macro-intermarket": {
+   "phrase": "long cycles of sentiment and narrative regimes matter for investors",
+   "weight": 2
+  },
+  "news-reaction": {
+   "phrase": "ignoring daily news noise versus trading event-driven reactions",
+   "weight": 2
+  },
+  "risk": {
+   "phrase": "surviving drawdowns versus stop-loss discipline and position sizing per trade",
+   "weight": 3
+  },
+  "trader-psychology": {
+   "phrase": "time horizon shapes required patience, discipline, and emotional tolerance of drawdowns",
+   "weight": 5
+  }
+ },
+ "The 10-year Treasury yield spiked 40 basis points this week and rate-sensitive growth and tech stocks are getting hammered as discount rates reprice.": {
+  "crowd-psychology": {
+   "phrase": "Herding out of crowded tech trade, rotation panic",
+   "weight": 2
+  },
+  "macro-intermarket": {
+   "phrase": "Bond yield spike reprices equity discount rates, long-duration growth stocks sold",
+   "weight": 5
+  },
+  "news-reaction": {
+   "phrase": "Market rapidly discounting higher rate path into growth valuations",
+   "weight": 3
+  },
+  "options": {
+   "phrase": "Rising implied volatility in tech as fear reprices",
+   "weight": 1
+  },
+  "risk": {
+   "phrase": "Cut duration exposure, tighten stops, size down amid volatility",
+   "weight": 2
+  }
+ },
+ "The dollar index is breaking out to new highs and emerging-market currencies and equities are under broad pressure as capital flows back to the US.": {
+  "crowd-psychology": {
+   "phrase": "herding out of emerging markets into US safety",
+   "weight": 2
+  },
+  "india-context": {
+   "phrase": "FII selling pressures Nifty and rupee as dollar strengthens",
+   "weight": 3
+  },
+  "macro-intermarket": {
+   "phrase": "strong dollar triggers EM capital outflows, risk-off, carry unwind",
+   "weight": 5
+  },
+  "price-action": {
+   "phrase": "dollar index breakout to new highs, EM breakdowns",
+   "weight": 3
+  },
+  "risk": {
+   "phrase": "reduce EM exposure and size for currency risk",
+   "weight": 2
+  },
+  "trend-framework": {
+   "phrase": "primary dollar uptrend confirmed by new highs",
+   "weight": 2
+  }
+ },
+ "The index future is trading meaningfully above the cash index with expiry a few weeks out, and an arb desk is watching the premium relative to cost of carry.": {
+  "crowd-psychology": {
+   "phrase": "Elevated premium reflecting leveraged long speculative positioning",
+   "weight": 1
+  },
+  "futures": {
+   "phrase": "Rich basis over fair value; futures premium exceeds cost of carry, cash-futures arbitrage",
+   "weight": 5
+  },
+  "india-context": {
+   "phrase": "Nifty futures premium to spot before monthly F&O expiry, arbitrage fund activity",
+   "weight": 3
+  },
+  "macro-intermarket": {
+   "phrase": "Implied financing rate versus interest rates and funding costs",
+   "weight": 2
+  },
+  "risk": {
+   "phrase": "Arbitrage spread locked till expiry convergence; execution and margin risk",
+   "weight": 2
+  }
+ },
+ "The rupee is weakening sharply against the dollar, and Indian IT exporters are catching a bid while importers and the broader Nifty come under pressure.": {
+  "crowd-psychology": {
+   "phrase": "Herding into defensive rupee-hedge IT stocks amid risk-off sentiment",
+   "weight": 2
+  },
+  "india-context": {
+   "phrase": "Rupee depreciation lifts Nifty IT exporters while FII selling pressures broader Nifty",
+   "weight": 4
+  },
+  "macro-intermarket": {
+   "phrase": "Dollar strength and EM currency depreciation driving sector rotation and FII outflows",
+   "weight": 5
+  },
+  "news-reaction": {
+   "phrase": "Market discounting currency move into exporter earnings and importer margin squeeze",
+   "weight": 3
+  },
+  "risk": {
+   "phrase": "Hedging currency exposure and sizing sector rotation trades during volatility",
+   "weight": 2
+  }
+ },
+ "Was the architect of France's 1720 financial bubble a fraud, or did public greed cause the collapse?": {
+  "behavioral-bias": {
+   "phrase": "Overconfidence and greed blind investors to unsustainable promoter scheme",
+   "weight": 3
+  },
+  "crowd-psychology": {
+   "phrase": "Mississippi Bubble mania: John Law, speculative frenzy, herding, panic collapse",
+   "weight": 5
+  },
+  "macro-intermarket": {
+   "phrase": "Paper money expansion, Banque Royale credit inflation fueling reflexive asset bubble",
+   "weight": 4
+  },
+  "news-reaction": {
+   "phrase": "Confidence shattered as redemption doubts trigger run on shares",
+   "weight": 2
+  },
+  "trader-psychology": {
+   "phrase": "Greed overriding discipline during speculative euphoria, fear in the crash",
+   "weight": 2
+  }
+ },
+ "Was there a historical case where an assassin refused to stab someone as dishonorable but happily agreed to poison them?": {
+  "behavioral-bias": {
+   "phrase": "Framing effect and moral rationalization: same outcome judged differently by method",
+   "weight": 5
+  },
+  "trader-psychology": {
+   "phrase": "Self-justifying rules of conduct that mask inconsistent discipline",
+   "weight": 2
+  }
+ },
+ "What actually separates trading stocks from plain betting, and at what point does stock trading turn into gambling?": {
+  "behavioral-bias": {
+   "phrase": "overconfidence, illusion of control, mistaking randomness for skill",
+   "weight": 4
+  },
+  "crowd-psychology": {
+   "phrase": "speculative manias turning markets into casinos",
+   "weight": 2
+  },
+  "india-context": {
+   "phrase": "retail F&O losses, SEBI warnings on options speculation as gambling",
+   "weight": 2
+  },
+  "risk": {
+   "phrase": "positive expectancy edge, position sizing and stops versus negative-expectancy wagering",
+   "weight": 5
+  },
+  "trader-psychology": {
+   "phrase": "disciplined rule-based process versus impulsive thrill-seeking and tilt",
+   "weight": 4
+  }
+ },
+ "What are the pros and cons for a short-term tape trader when lots of amateur retail speculators flood the market?": {
+  "behavioral-bias": {
+   "phrase": "exploiting amateur overconfidence and predictable chasing behavior",
+   "weight": 2
+  },
+  "crowd-psychology": {
+   "phrase": "public speculative frenzy, herding amateurs fueling manias and sudden panics",
+   "weight": 5
+  },
+  "price-action": {
+   "phrase": "erratic swings, false breakouts and fast momentum moves on the tape",
+   "weight": 3
+  },
+  "risk": {
+   "phrase": "wider stops and smaller size in volatile, whipsaw-prone markets",
+   "weight": 3
+  },
+  "trader-psychology": {
+   "phrase": "tape reader discipline amid crowd excitement, avoiding getting swept along",
+   "weight": 3
+  },
+  "volume": {
+   "phrase": "surging retail volume, liquidity and thin hands versus professional distribution",
+   "weight": 4
+  }
+ },
+ "What can an investor do if a dispute with their stockbroker isn't resolved through the exchange's complaint process?": {
+  "india-context": {
+   "phrase": "SEBI investor grievance escalation: SCORES, exchange arbitration, ODR platform after broker complaint",
+   "weight": 5
+  },
+  "risk": {
+   "phrase": "counterparty and broker risk, protecting capital through dispute resolution",
+   "weight": 2
+  }
+ },
+ "What caused the falling-out between the Elizabethan astrologer and his scrying partner while they were living in Bohemia?": {
+  "behavioral-bias": {
+   "phrase": "Overconfidence in a source of divination; seeing patterns in random noise",
+   "weight": 2
+  },
+  "crowd-psychology": {
+   "phrase": "Credulous belief in prophecy and a charismatic intermediary, ending in betrayal",
+   "weight": 2
+  }
+ },
+ "What did Parisians find posted on their city walls one morning in March 1623?": {
+  "behavioral-bias": {
+   "phrase": "credulous belief in invisible brethren; mistaking mystery for hidden knowledge",
+   "weight": 2
+  },
+  "crowd-psychology": {
+   "phrase": "Rosicrucian placards spark mass credulity, rumor contagion and popular delusion in Paris",
+   "weight": 5
+  },
+  "news-reaction": {
+   "phrase": "anonymous proclamation spreads as rumor, crowd reacts before verifying information",
+   "weight": 1
+  }
+ },
+ "What did the South-Sea Company and Bank of England offer Parliament in 1717 to help reduce Britain's national debt?": {
+  "crowd-psychology": {
+   "phrase": "early stage of the South Sea Bubble, prelude to speculative mania",
+   "weight": 3
+  },
+  "macro-intermarket": {
+   "phrase": "South-Sea Company and Bank of England offering loans to cut national debt interest",
+   "weight": 5
+  },
+  "news-reaction": {
+   "phrase": "Parliamentary debt-conversion proposals feeding speculation in company stock",
+   "weight": 2
+  }
+ },
+ "What does it mean when an index trades sideways in a tight range for many days?": {
+  "chart-pattern": {
+   "phrase": "rectangle or flag continuation pattern, coiling base before breakout",
+   "weight": 3
+  },
+  "india-context": {
+   "phrase": "Nifty range-bound sideways, option writers dominate till expiry",
+   "weight": 1
+  },
+  "indicator": {
+   "phrase": "Bollinger Band squeeze, flat moving averages, ADX low trendless",
+   "weight": 2
+  },
+  "options": {
+   "phrase": "implied volatility compression, low premium, volatility expansion ahead",
+   "weight": 3
+  },
+  "price-action": {
+   "phrase": "tight trading range consolidation, volatility contraction preceding breakout",
+   "weight": 5
+  },
+  "trader-psychology": {
+   "phrase": "patience waiting for breakout, avoiding overtrading in chop",
+   "weight": 2
+  },
+  "trend-framework": {
+   "phrase": "Wyckoff accumulation or distribution trading range, cause building before markup",
+   "weight": 4
+  },
+  "volume": {
+   "phrase": "drying volume in range signals absorption by smart money",
+   "weight": 3
+  }
+ },
+ "What does it signal when a company's own backers don't step in to buy their shares as the price drops?": {
+  "crowd-psychology": {
+   "phrase": "insider silence erodes confidence, triggering herd selling and capitulation",
+   "weight": 2
+  },
+  "india-context": {
+   "phrase": "promoters not buying or pledging shares while stock falls on NSE",
+   "weight": 3
+  },
+  "news-reaction": {
+   "phrase": "market reads insider inaction as negative signal about fundamentals",
+   "weight": 3
+  },
+  "price-action": {
+   "phrase": "failed support levels, lower lows without buying demand",
+   "weight": 2
+  },
+  "trend-framework": {
+   "phrase": "Wyckoff markdown phase: composite operator absent, no support at lows",
+   "weight": 3
+  },
+  "volume": {
+   "phrase": "absence of insider/sponsor support buying signals distribution, no smart-money accumulation",
+   "weight": 5
+  }
+ },
+ "What does it signal when both the industrial and railroad averages trade in a tight range for weeks, then break out?": {
+  "chart-pattern": {
+   "phrase": "rectangle consolidation pattern breakout as continuation or reversal",
+   "weight": 2
+  },
+  "price-action": {
+   "phrase": "tight multi-week range resolving into breakout of consolidation",
+   "weight": 4
+  },
+  "trend-framework": {
+   "phrase": "Dow theory line formation: both averages confirm breakout signaling new trend direction",
+   "weight": 5
+  },
+  "volume": {
+   "phrase": "accumulation or distribution within the line, volume confirming breakout",
+   "weight": 3
+  }
+ },
+ "What happened in the duel fought over the assassination of a French king in 1589?": {
+  "crowd-psychology": {
+   "phrase": "Political assassination triggers mass emotion, factional herding and panic",
+   "weight": 1
+  }
+ },
+ "What happened to the famous eighteenth-century occult swindler after he was arrested in Italy, and how did he die?": {
+  "behavioral-bias": {
+   "phrase": "Gullible investors seduced by mystical promises, authority bias, overconfidence in con artist",
+   "weight": 3
+  },
+  "crowd-psychology": {
+   "phrase": "Mass credulity toward charismatic swindler; popular delusion and fraud mania unravels",
+   "weight": 5
+  }
+ },
+ "What happened when a 17th-century physician claimed a stranger showed him how to turn lead into gold?": {
+  "behavioral-bias": {
+   "phrase": "Greed-driven credulity, confirmation bias, belief in get-rich-quick transmutation schemes",
+   "weight": 4
+  },
+  "crowd-psychology": {
+   "phrase": "Alchemy delusion spreads through credulous crowds; extraordinary popular delusions and madness",
+   "weight": 5
+  },
+  "news-reaction": {
+   "phrase": "Unverified anecdotal claim spreads as rumor, accepted without evidence",
+   "weight": 1
+  },
+  "trader-psychology": {
+   "phrase": "Greed overriding skepticism when promised effortless wealth",
+   "weight": 2
+  }
+ },
+ "What happened when a gambler asked a famous occultist to pick lottery numbers from a mystical manuscript?": {
+  "behavioral-bias": {
+   "phrase": "illusion of control, seeking patterns and mystical edge in pure randomness",
+   "weight": 5
+  },
+  "crowd-psychology": {
+   "phrase": "faith in gurus and occult forecasters during speculative fever",
+   "weight": 2
+  },
+  "risk": {
+   "phrase": "negative expectancy bets; no system beats random odds",
+   "weight": 2
+  },
+  "trader-psychology": {
+   "phrase": "gambler's greed and hope for a secret system or guru tip",
+   "weight": 4
+  }
+ },
+ "What happens to a people's cohesion and self-government once their shared ideals decay and individual selfishness takes over?": {
+  "crowd-psychology": {
+   "phrase": "collapse of shared crowd ideals into fragmented self-interest and disorder",
+   "weight": 5
+  },
+  "macro-intermarket": {
+   "phrase": "narrative regime decay eroding collective trust and institutional cohesion",
+   "weight": 3
+  },
+  "trader-psychology": {
+   "phrase": "greed overriding discipline and long-term collective restraint",
+   "weight": 2
+  },
+  "trend-framework": {
+   "phrase": "late-cycle distribution phase as cohesion peaks then decays",
+   "weight": 1
+  }
+ },
+ "What kind of arguments actually persuade large groups of people, and why does careful logic usually fail with them?": {
+  "behavioral-bias": {
+   "phrase": "emotional heuristics and narrative bias override deliberate logical analysis",
+   "weight": 3
+  },
+  "crowd-psychology": {
+   "phrase": "crowds swayed by images, repetition, affirmation and contagion, not reasoning",
+   "weight": 5
+  },
+  "macro-intermarket": {
+   "phrase": "simple dominant narratives drive regimes reflexively regardless of facts",
+   "weight": 2
+  }
+ },
+ "What miraculous powers did 17th-century English occult brotherhood members claim to have, like turning metals into gold or calming storms?": {
+  "behavioral-bias": {
+   "phrase": "credulous belief in impossible promises of wealth, magical thinking",
+   "weight": 2
+  },
+  "crowd-psychology": {
+   "phrase": "Rosicrucian alchemy delusions: mass credulity in claims of gold-making and miraculous powers",
+   "weight": 5
+  }
+ },
+ "What odd magnet-based remedy did a Jesuit scholar, known for debunking alchemists, prescribe for a hernia patient?": {
+  "behavioral-bias": {
+   "phrase": "trusting a learned authority's pseudo-scientific remedy without evidence",
+   "weight": 2
+  },
+  "crowd-psychology": {
+   "phrase": "popular delusions and credulous belief in magnetic quack cures",
+   "weight": 5
+  }
+ },
+ "What risks did a speculator face trading through a broker that secretly took the other side of customer orders instead of executing them?": {
+  "crowd-psychology": {
+   "phrase": "public speculators herded into bucket shops, losing as a crowd to the house",
+   "weight": 2
+  },
+  "futures": {
+   "phrase": "thin-margin leveraged bets settled against the house instead of on exchange",
+   "weight": 1
+  },
+  "price-action": {
+   "phrase": "bucket shop quotes and tape-based fills, with shops engineering price swings to shake out customer margins",
+   "weight": 3
+  },
+  "risk": {
+   "phrase": "bucket shop counterparty risk: broker bets against clients, wiping out margin on small adverse moves",
+   "weight": 5
+  },
+  "trader-psychology": {
+   "phrase": "tape-reading speculator learns that thin margins and house edge punish winning streaks",
+   "weight": 3
+  }
+ },
+ "What should I conclude when a stock sees huge trading volume after a big drop but refuses to fall further on bad news?": {
+  "chart-pattern": {
+   "phrase": "potential bottoming formation after climactic decline, awaiting retest",
+   "weight": 2
+  },
+  "crowd-psychology": {
+   "phrase": "capitulation panic exhausts sellers as weak hands transfer to strong",
+   "weight": 3
+  },
+  "news-reaction": {
+   "phrase": "bad news priced in; stock no longer falls on negative information",
+   "weight": 5
+  },
+  "price-action": {
+   "phrase": "downtrend stalls, lower lows fail, range forms after sharp drop",
+   "weight": 2
+  },
+  "risk": {
+   "phrase": "wait for confirmation; stop below climax low before bottom-fishing",
+   "weight": 2
+  },
+  "trend-framework": {
+   "phrase": "Wyckoff selling climax and secondary test forming accumulation phase",
+   "weight": 4
+  },
+  "volume": {
+   "phrase": "selling climax: high effort, no result signals absorption and accumulation",
+   "weight": 5
+  }
+ },
+ "What should I watch out for and keep copies of when I open a brokerage account to trade stocks in India?": {
+  "india-context": {
+   "phrase": "SEBI-registered broker, KYC, demat account, contract notes, STT and charges disclosure",
+   "weight": 5
+  },
+  "risk": {
+   "phrase": "broker counterparty risk, margin terms, record-keeping and safeguarding client funds",
+   "weight": 3
+  },
+  "trader-psychology": {
+   "phrase": "disciplined preparation and documentation before placing the first trade",
+   "weight": 1
+  }
+ },
+ "What social penalties did old Germans face for backing out of a duel after only a minor wound?": {
+  "behavioral-bias": {
+   "phrase": "Fear of social regret and reputational loss outweighing rational exit",
+   "weight": 2
+  },
+  "crowd-psychology": {
+   "phrase": "Social conformity and herd shaming punishing those who exit against group norms",
+   "weight": 3
+  },
+  "trader-psychology": {
+   "phrase": "Ego and pride preventing cutting losses early despite minor damage",
+   "weight": 2
+  }
+ },
+ "What trading rights did Spain actually grant the English company in its American colonies, and on what terms?": {
+  "behavioral-bias": {
+   "phrase": "investors overconfident in illusory monopoly profits from restricted asiento",
+   "weight": 2
+  },
+  "crowd-psychology": {
+   "phrase": "South Sea Bubble mania built on exaggerated Spanish asiento trade privileges",
+   "weight": 5
+  },
+  "news-reaction": {
+   "phrase": "market discounting hyped colonial trade concessions versus actual limited terms",
+   "weight": 3
+  }
+ },
+ "What went wrong when the crusaders tried to march on Cairo after capturing Damietta, and how did that crusade end?": {
+  "behavioral-bias": {
+   "phrase": "Overconfidence after early win; rejected generous exit offer, anchored on bigger target",
+   "weight": 5
+  },
+  "crowd-psychology": {
+   "phrase": "Groupthink under zealous leader overrides prudent dissent, herding into doomed advance",
+   "weight": 2
+  },
+  "risk": {
+   "phrase": "Overextended position without exit plan; trapped, forced liquidation surrendering all gains",
+   "weight": 5
+  },
+  "trader-psychology": {
+   "phrase": "Greed and impatience: turning winning trade into total loss by not taking profit",
+   "weight": 4
+  }
+ },
+ "What's the new minimum contract value for index futures and options in India, and why did the regulator raise it?": {
+  "behavioral-bias": {
+   "phrase": "overconfident retail traders chasing leverage despite most losing money",
+   "weight": 2
+  },
+  "crowd-psychology": {
+   "phrase": "retail derivatives mania and herding into F&O prompting regulatory intervention",
+   "weight": 3
+  },
+  "futures": {
+   "phrase": "index futures lot size revision and higher margin per contract",
+   "weight": 2
+  },
+  "india-context": {
+   "phrase": "SEBI raises index F&O minimum contract size to ₹15 lakh, curbing retail speculation",
+   "weight": 5
+  },
+  "options": {
+   "phrase": "retail option buyers losing heavily on cheap weekly expiry lottery tickets",
+   "weight": 3
+  },
+  "risk": {
+   "phrase": "larger lot sizes force bigger position sizing and capital at risk per trade",
+   "weight": 3
+  }
+ },
+ "When I buy shares in India, when must I pay my broker, and what happens on the settlement days after the trade?": {
+  "india-context": {
+   "phrase": "Indian equity T+1 settlement cycle, broker payin deadlines, NSE/BSE clearing, SEBI margin rules",
+   "weight": 5
+  },
+  "risk": {
+   "phrase": "Funding obligations, upfront margin, auction penalties for short delivery or non-payment",
+   "weight": 2
+  }
+ },
+ "When a 17th-century astrologer was questioned by Parliament about predicting London's great fire, did he say he knew the year?": {
+  "behavioral-bias": {
+   "phrase": "Forecaster's hindsight credibility, vague predictions, illusion of foresight versus randomness",
+   "weight": 5
+  },
+  "crowd-psychology": {
+   "phrase": "Public belief in prophets and gurus after disaster events",
+   "weight": 3
+  },
+  "news-reaction": {
+   "phrase": "Predicting catastrophic events: timing uncertainty versus vague directional calls",
+   "weight": 2
+  }
+ },
+ "When a hoax behind a widespread scare gets uncovered, does everyone stop believing it, or do some hold on?": {
+  "behavioral-bias": {
+   "phrase": "confirmation bias, belief perseverance and anchoring resist disconfirming evidence",
+   "weight": 4
+  },
+  "crowd-psychology": {
+   "phrase": "mass delusion persists after debunking; crowd belief outlives the exposed hoax",
+   "weight": 5
+  },
+  "macro-intermarket": {
+   "phrase": "narrative regime persists reflexively despite contradicting facts",
+   "weight": 2
+  },
+  "news-reaction": {
+   "phrase": "market slowly discounts debunked rumor; lingering fear premium after revelation",
+   "weight": 3
+  }
+ },
+ "When a stock suddenly gets heavily traded, how should I decide whether to buy, and when should I sell?": {
+  "candlestick": {
+   "phrase": "Reversal candles on high-volume days signalling exhaustion",
+   "weight": 1
+  },
+  "crowd-psychology": {
+   "phrase": "Herding into hot stocks, momentum chasing and buying climax exhaustion",
+   "weight": 3
+  },
+  "news-reaction": {
+   "phrase": "Unusual volume reacting to news; buy rumor, sell the news",
+   "weight": 3
+  },
+  "price-action": {
+   "phrase": "Breakout on high volume versus failed breakout; confirming follow-through",
+   "weight": 4
+  },
+  "risk": {
+   "phrase": "Entry stops, position sizing and exit rules on volatile momentum moves",
+   "weight": 4
+  },
+  "trader-psychology": {
+   "phrase": "FOMO chasing spikes, discipline in taking profits and cutting losers",
+   "weight": 3
+  },
+  "trend-framework": {
+   "phrase": "Wyckoff selling climax, buying climax, sign of strength",
+   "weight": 2
+  },
+  "volume": {
+   "phrase": "Sudden volume spike: accumulation vs distribution, effort versus result, climax volume",
+   "weight": 5
+  }
+ },
+ "When an operator pushes a stock price up, at what point do they actually sell their shares to the public?": {
+  "chart-pattern": {
+   "phrase": "distribution top, upthrust and failed breakout after manipulated run-up",
+   "weight": 3
+  },
+  "crowd-psychology": {
+   "phrase": "retail herding and FOMO mania provides exit liquidity at top",
+   "weight": 4
+  },
+  "india-context": {
+   "phrase": "pump-and-dump in BSE small caps, SEBI manipulation, circuit stocks",
+   "weight": 3
+  },
+  "news-reaction": {
+   "phrase": "tips, rumors and good news timed to sell into strength",
+   "weight": 3
+  },
+  "price-action": {
+   "phrase": "selling into breakouts and spikes, churning range near highs",
+   "weight": 2
+  },
+  "trend-framework": {
+   "phrase": "Wyckoff markup then distribution phase, composite operator selling to latecomers",
+   "weight": 5
+  },
+  "volume": {
+   "phrase": "operator distribution into rising volume, supply absorbed by public buying",
+   "weight": 5
+  }
+ },
+ "When consecutive trades print with skipped price levels between them, what does that reveal about buyer eagerness and available supply?": {
+  "crowd-psychology": {
+   "phrase": "buyer urgency and fear of missing out chasing price higher",
+   "weight": 2
+  },
+  "price-action": {
+   "phrase": "tape reading: prints skipping price levels show thin offers and aggressive buyers lifting",
+   "weight": 5
+  },
+  "trend-framework": {
+   "phrase": "Wyckoff tape reading: ease of movement signals sign of strength",
+   "weight": 2
+  },
+  "volume": {
+   "phrase": "demand overwhelming supply; little volume needed to move price, absence of sellers",
+   "weight": 4
+  }
+ },
+ "When crowds swarmed a supposedly haunted London house, how did the man behind it end up making money from the excitement?": {
+  "behavioral-bias": {
+   "phrase": "credulity and social proof make crowds believe and pay for the spectacle",
+   "weight": 3
+  },
+  "crowd-psychology": {
+   "phrase": "popular delusion and mass excitement over a haunted-house sensation exploited for profit",
+   "weight": 5
+  },
+  "news-reaction": {
+   "phrase": "sensational rumour spreads, insider sells into the hype",
+   "weight": 2
+  },
+  "volume": {
+   "phrase": "distribution to an eager crowd at peak excitement",
+   "weight": 2
+  }
+ },
+ "When cutting back an oversized portfolio, should you sell the winning position or the losing one, and what happens if you get it backwards?": {
+  "behavioral-bias": {
+   "phrase": "Disposition effect: selling winners too early, riding losers from loss aversion",
+   "weight": 5
+  },
+  "price-action": {
+   "phrase": "Winners showing relative strength in trend; losers in weakening structure",
+   "weight": 1
+  },
+  "risk": {
+   "phrase": "Reducing overexposure by cutting losers first, preserving capital and expectancy",
+   "weight": 5
+  },
+  "trader-psychology": {
+   "phrase": "Discipline to take the loss rather than hope it recovers",
+   "weight": 3
+  }
+ },
+ "When did weekly options expiries end for Bank Nifty, Midcap Select, and Financial Services indices on India's NSE?": {
+  "futures": {
+   "phrase": "Derivative contract expiry calendar restructuring shifts activity to monthly expiry cycles",
+   "weight": 1
+  },
+  "india-context": {
+   "phrase": "SEBI F&O curbs: one weekly index expiry per exchange, Bank Nifty/Finnifty/Midcap weeklies discontinued Nov 2024",
+   "weight": 5
+  },
+  "options": {
+   "phrase": "End of weekly index options alters short-dated premium, theta decay and expiry-day gamma trading",
+   "weight": 3
+  }
+ },
+ "Where should I put and move my stop-loss as a stock rises, rather than picking an arbitrary distance?": {
+  "behavioral-bias": {
+   "phrase": "arbitrary percentage stops, anchoring to entry price, disposition effect",
+   "weight": 2
+  },
+  "chart-pattern": {
+   "phrase": "stop below breakout level or pattern support after continuation",
+   "weight": 1
+  },
+  "indicator": {
+   "phrase": "ATR-based volatility stops, moving average trailing stop, chandelier exit",
+   "weight": 3
+  },
+  "price-action": {
+   "phrase": "trail stop below successive higher swing lows in uptrend",
+   "weight": 4
+  },
+  "risk": {
+   "phrase": "trailing stop placement, initial stop below structure, locking in profits",
+   "weight": 5
+  },
+  "trader-psychology": {
+   "phrase": "discipline to let winners run without stopping out prematurely",
+   "weight": 2
+  }
+ },
+ "Which two institutions hold Indian investors' shares electronically, and how do investors get demat services from them?": {
+  "india-context": {
+   "phrase": "NSDL and CDSL depositories providing demat accounts through SEBI-registered depository participants",
+   "weight": 5
+  }
+ },
+ "Why can an irrational popular belief keep gaining followers, and what usually causes it to lose its appeal?": {
+  "behavioral-bias": {
+   "phrase": "confirmation bias and narrative fallacy sustain belief despite contrary evidence",
+   "weight": 4
+  },
+  "crowd-psychology": {
+   "phrase": "mania spreads through herding and social proof until crowd exhausts, then panic",
+   "weight": 5
+  },
+  "macro-intermarket": {
+   "phrase": "reflexive narrative regime self-reinforces until flows reverse and story breaks",
+   "weight": 3
+  },
+  "news-reaction": {
+   "phrase": "disconfirming event or catalyst shatters popular narrative, triggering reversal",
+   "weight": 2
+  }
+ },
+ "Why did India's market regulator decide in 2024 to tighten rules on equity index derivatives trading?": {
+  "behavioral-bias": {
+   "phrase": "overconfidence and lottery-ticket preference drive persistent losing options bets",
+   "weight": 3
+  },
+  "crowd-psychology": {
+   "phrase": "retail speculative mania in weekly index options, herding into lottery bets",
+   "weight": 4
+  },
+  "futures": {
+   "phrase": "expiry-day margin, calendar spread benefit removal, intraday position monitoring",
+   "weight": 2
+  },
+  "india-context": {
+   "phrase": "SEBI curbs index F&O: fewer weekly expiries, larger lot sizes, upfront premium",
+   "weight": 5
+  },
+  "options": {
+   "phrase": "retail buying cheap expiry-day options, theta decay, extreme volume on 0DTE contracts",
+   "weight": 3
+  },
+  "risk": {
+   "phrase": "about 90% of retail F&O traders lose money; leverage destroys capital",
+   "weight": 4
+  },
+  "trader-psychology": {
+   "phrase": "greed and gambling impulse override discipline in leveraged derivatives trading",
+   "weight": 2
+  }
+ },
+ "Why did harsh laws fail to stop dueling, according to a 19th-century account of public opinion?": {
+  "behavioral-bias": {
+   "phrase": "Social proof and fear of shame outweigh rational penalty calculus",
+   "weight": 3
+  },
+  "crowd-psychology": {
+   "phrase": "Public opinion and honor codes override laws; herd norms beat authority",
+   "weight": 5
+  },
+  "news-reaction": {
+   "phrase": "Harsh edicts ignored when crowd sentiment doesn't accept them",
+   "weight": 1
+  }
+ },
+ "Why did juries tend to go easy on crimes of passion while being harsh on crimes they might fall victim to themselves?": {
+  "behavioral-bias": {
+   "phrase": "availability and self-relevance bias: judging risk by personal exposure, not objective harm",
+   "weight": 5
+  },
+  "crowd-psychology": {
+   "phrase": "collective fear shapes group verdicts; empathy versus perceived shared threat",
+   "weight": 3
+  },
+  "risk": {
+   "phrase": "perceived personal exposure drives harshness more than actual expected loss",
+   "weight": 2
+  }
+ },
+ "Why did medieval clergy oppose trial by combat while supporting ordeals, and was it really about avoiding bloodshed?": {
+  "behavioral-bias": {
+   "phrase": "illusion of control versus randomness in outcome determination",
+   "weight": 4
+  },
+  "crowd-psychology": {
+   "phrase": "institutional belief systems shaping collective acceptance of verdicts",
+   "weight": 3
+  },
+  "risk": {
+   "phrase": "who bears outcome risk and controls the adjudication process",
+   "weight": 2
+  }
+ },
+ "Why did medieval nobles prefer settling disputes by fighting rather than through church-run trials?": {
+  "behavioral-bias": {
+   "phrase": "illusion of control and overconfidence: preferring outcomes you can influence over chance",
+   "weight": 3
+  },
+  "crowd-psychology": {
+   "phrase": "social norms of honour and group status shaping risk preferences",
+   "weight": 1
+  },
+  "risk": {
+   "phrase": "choosing a known, controllable risk over an opaque, uncontrollable process",
+   "weight": 2
+  }
+ },
+ "Why did one 19th-century writer argue that French examining magistrates held dangerous, unaccountable power over citizens' liberty?": {
+  "crowd-psychology": {
+   "phrase": "unchecked authority and public fear of arbitrary institutional power",
+   "weight": 1
+  }
+ },
+ "Why did some historical highwaymen and robbers win public admiration, while other criminals were simply despised?": {
+  "behavioral-bias": {
+   "phrase": "romanticized storytelling, halo effect and framing bias in judging outlaws",
+   "weight": 3
+  },
+  "crowd-psychology": {
+   "phrase": "mass emotion and folk-hero narratives shaping crowd admiration versus contempt",
+   "weight": 5
+  },
+  "macro-intermarket": {
+   "phrase": "narrative regimes and social resentment reflexively elevating anti-establishment figures",
+   "weight": 2
+  }
+ },
+ "Why did stock speculation in the US become so widespread between 1896 and 1902?": {
+  "behavioral-bias": {
+   "phrase": "overconfidence and extrapolation of rising prices by novice speculators",
+   "weight": 3
+  },
+  "crowd-psychology": {
+   "phrase": "public speculative mania, herding into stocks during McKinley-era boom",
+   "weight": 5
+  },
+  "macro-intermarket": {
+   "phrase": "gold inflows, easy money, prosperity and trust/merger promotion fueling bull market",
+   "weight": 4
+  },
+  "news-reaction": {
+   "phrase": "market discounting prosperity, election outcome, and consolidation news",
+   "weight": 2
+  },
+  "risk": {
+   "phrase": "thin-margin bucket-shop trading exposing public to ruin",
+   "weight": 2
+  },
+  "trend-framework": {
+   "phrase": "Dow theory primary bull market era, broad public participation phase",
+   "weight": 2
+  }
+ },
+ "Why did the outnumbered Crusaders feel so sure of capturing Constantinople in 1204, and how did the defenders respond?": {
+  "behavioral-bias": {
+   "phrase": "Overconfidence of outnumbered attackers betting against a seemingly impregnable incumbent",
+   "weight": 5
+  },
+  "crowd-psychology": {
+   "phrase": "Defenders' panic and herding collapse once walls breached, morale capitulation",
+   "weight": 4
+  },
+  "risk": {
+   "phrase": "Concentrated all-in bet with no retreat, asymmetric payoff from capturing city",
+   "weight": 2
+  },
+  "trader-psychology": {
+   "phrase": "Conviction versus fear; defenders lose discipline and flee under pressure",
+   "weight": 3
+  }
+ },
+ "Why did two men keep fighting a duel over a gambling argument even after one was mortally wounded, and how were they punished?": {
+  "behavioral-bias": {
+   "phrase": "escalation of commitment and sunk-cost honor overriding rational loss-cutting",
+   "weight": 4
+  },
+  "crowd-psychology": {
+   "phrase": "social honor codes and gambling-hall mania driving duels",
+   "weight": 2
+  },
+  "risk": {
+   "phrase": "ignoring survival; ruin from unlimited stakes, punishment as consequence",
+   "weight": 3
+  },
+  "trader-psychology": {
+   "phrase": "gambler's tilt and pride: refusing to quit after a ruinous wound",
+   "weight": 5
+  }
+ },
+ "Why do big operators succeed at buying more as a stock falls, while small traders usually fail at it?": {
+  "behavioral-bias": {
+   "phrase": "loss aversion and anchoring drive retail averaging into losers",
+   "weight": 4
+  },
+  "crowd-psychology": {
+   "phrase": "operators exploit retail panic selling and capitulation",
+   "weight": 3
+  },
+  "india-context": {
+   "phrase": "operators in small-cap NSE/BSE stocks, retail trapped buying falling counters",
+   "weight": 2
+  },
+  "risk": {
+   "phrase": "averaging down without capital depth or position sizing leads to ruin",
+   "weight": 5
+  },
+  "trader-psychology": {
+   "phrase": "patience and deep pockets versus fear, hope and margin pressure",
+   "weight": 3
+  },
+  "trend-framework": {
+   "phrase": "Wyckoff accumulation phase, composite operator buying during markdown and spring",
+   "weight": 4
+  },
+  "volume": {
+   "phrase": "smart money accumulation on weakness, absorbing supply from panicked weak holders",
+   "weight": 5
+  }
+ },
+ "Why do masses of people react so strongly to vivid, unlikely stories rather than to sober facts and probabilities?": {
+  "behavioral-bias": {
+   "phrase": "availability heuristic and base-rate neglect: vivid narratives overweight unlikely probabilities",
+   "weight": 5
+  },
+  "crowd-psychology": {
+   "phrase": "mass emotional contagion around dramatic stories drives herding, manias and panics",
+   "weight": 4
+  },
+  "macro-intermarket": {
+   "phrase": "narrative regimes and reflexive storytelling override fundamentals",
+   "weight": 2
+  },
+  "news-reaction": {
+   "phrase": "market overreacts to sensational headlines versus sober statistical information",
+   "weight": 3
+  },
+  "options": {
+   "phrase": "lottery-like tails overpriced: vivid fear inflates implied volatility",
+   "weight": 2
+  }
+ },
+ "Why do naive beginners sometimes profit during long bull runs while seasoned professional traders lose money?": {
+  "behavioral-bias": {
+   "phrase": "luck mistaken for skill; randomness and survivorship in bull markets",
+   "weight": 5
+  },
+  "crowd-psychology": {
+   "phrase": "riding the herd in a mania versus contrarian top-picking",
+   "weight": 3
+  },
+  "macro-intermarket": {
+   "phrase": "liquidity-driven risk-on regime rewards beta over skill",
+   "weight": 2
+  },
+  "risk": {
+   "phrase": "tight stops whipsawed; novices' unhedged leverage eventually blows up",
+   "weight": 3
+  },
+  "trader-psychology": {
+   "phrase": "professionals overtrade, take profits early, short tops; novices sit tight",
+   "weight": 4
+  },
+  "trend-framework": {
+   "phrase": "primary bull trend rewards buy-and-hold; fighting the major trend",
+   "weight": 4
+  }
+ },
+ "Why do newsletter stock pickers almost always stay bullish and sound confident, even when they're unsure about the market?": {
+  "behavioral-bias": {
+   "phrase": "Projected overconfidence and permanent bullish bias of advisory stock pickers",
+   "weight": 5
+  },
+  "crowd-psychology": {
+   "phrase": "Advisors pander to subscribers' hope; bullish consensus sells and herding protects careers",
+   "weight": 4
+  },
+  "news-reaction": {
+   "phrase": "Bullish newsletter sentiment as a contrary indicator near market tops",
+   "weight": 2
+  },
+  "risk": {
+   "phrase": "Confident forecasts ignore uncertainty; follower ends up with no exit plan",
+   "weight": 2
+  },
+  "trader-psychology": {
+   "phrase": "Audiences crave certainty; admitting doubt feels like weakness, so pundits suppress it",
+   "weight": 3
+  }
+ },
+ "Why do ordinary investors in a speculative mania keep moving their idea of the peak higher and end up never cashing in gains?": {
+  "behavioral-bias": {
+   "phrase": "anchoring to peak paper wealth, overconfidence, regret aversion delaying profit-taking",
+   "weight": 5
+  },
+  "crowd-psychology": {
+   "phrase": "speculative mania herd euphoria, new-era thinking keeps raising price targets",
+   "weight": 5
+  },
+  "macro-intermarket": {
+   "phrase": "reflexive bubble narrative feeding rising prices and expectations",
+   "weight": 2
+  },
+  "risk": {
+   "phrase": "no exit plan or trailing stop, unrealized gains evaporate",
+   "weight": 3
+  },
+  "trader-psychology": {
+   "phrase": "greed overriding discipline, failure to take profits before reversal",
+   "weight": 4
+  },
+  "trend-framework": {
+   "phrase": "distribution phase missed as public buys late in bubble",
+   "weight": 2
+  }
+ },
+ "Why do quality stocks fall below their book value at the end of a major bear market?": {
+  "behavioral-bias": {
+   "phrase": "recency bias and loss aversion extrapolate losses, ignoring intrinsic asset value",
+   "weight": 4
+  },
+  "crowd-psychology": {
+   "phrase": "capitulation panic and despair drive indiscriminate selling of quality stocks below book",
+   "weight": 5
+  },
+  "macro-intermarket": {
+   "phrase": "credit contraction, high rates and deleveraging compress valuations below book",
+   "weight": 3
+  },
+  "news-reaction": {
+   "phrase": "relentless negative news discounted beyond fundamentals at bear market bottom",
+   "weight": 2
+  },
+  "trader-psychology": {
+   "phrase": "fear overrides valuation discipline; patience needed to buy at extreme pessimism",
+   "weight": 2
+  },
+  "trend-framework": {
+   "phrase": "Dow theory third phase distress selling; Wyckoff selling climax before accumulation",
+   "weight": 3
+  },
+  "volume": {
+   "phrase": "forced liquidation and margin calls while smart money quietly accumulates",
+   "weight": 3
+  }
+ },
+ "Why do so many people believe financial crises recur at regular ten-year intervals, and is that belief well examined?": {
+  "behavioral-bias": {
+   "phrase": "pattern-seeking in randomness, small-sample cycle narratives, anchoring on decade anniversaries",
+   "weight": 5
+  },
+  "crowd-psychology": {
+   "phrase": "shared folklore of decennial crashes, boom-bust mania memory fading",
+   "weight": 3
+  },
+  "macro-intermarket": {
+   "phrase": "credit cycles, leverage buildup, central-bank regimes driving irregular crisis timing",
+   "weight": 4
+  },
+  "risk": {
+   "phrase": "fat tails make crisis timing unpredictable; prepare rather than forecast",
+   "weight": 2
+  },
+  "trend-framework": {
+   "phrase": "cycle theories like Kondratiev, Juglar, Elliott wave periodicity claims",
+   "weight": 2
+  }
+ },
+ "Why do some believers keep defending a hoax even after clear evidence exposes it as fraud?": {
+  "behavioral-bias": {
+   "phrase": "cognitive dissonance, confirmation bias and sunk-cost commitment to a discredited belief",
+   "weight": 5
+  },
+  "crowd-psychology": {
+   "phrase": "true believers herd together, reinforcing mania after fraud is exposed",
+   "weight": 4
+  },
+  "macro-intermarket": {
+   "phrase": "reflexive narrative persists as believers defend story despite collapsing fundamentals",
+   "weight": 1
+  },
+  "news-reaction": {
+   "phrase": "disconfirming news rationalized away rather than discounted into belief",
+   "weight": 2
+  },
+  "trader-psychology": {
+   "phrase": "ego attachment prevents admitting being wrong and cutting the loss",
+   "weight": 3
+  }
+ },
+ "Why do some thinly traded stocks just sit there without rising or falling, and why is holding one costly for a speculator?": {
+  "price-action": {
+   "phrase": "stagnant sideways range in an illiquid stock, no breakout",
+   "weight": 4
+  },
+  "risk": {
+   "phrase": "opportunity cost of tied-up capital and illiquidity exit risk",
+   "weight": 4
+  },
+  "trader-psychology": {
+   "phrase": "impatience and dead money; discipline to abandon idle positions",
+   "weight": 3
+  },
+  "trend-framework": {
+   "phrase": "Wyckoff dormant phase before accumulation or markup begins",
+   "weight": 2
+  },
+  "volume": {
+   "phrase": "thin volume, no sponsorship; absent accumulation leaves stock dormant",
+   "weight": 5
+  }
+ },
+ "Why do speculators who read the market correctly still bail out right before their trade works, and how do loud bears in brokerage offices make it worse?": {
+  "behavioral-bias": {
+   "phrase": "Social proof and recency bias override own analysis; fear of giving back paper profits",
+   "weight": 3
+  },
+  "crowd-psychology": {
+   "phrase": "Bucket-shop chatter and bearish tipsters infecting speculator judgment through herd suggestion",
+   "weight": 4
+  },
+  "risk": {
+   "phrase": "Premature exit cutting winners short, ruining expectancy despite correct market read",
+   "weight": 2
+  },
+  "trader-psychology": {
+   "phrase": "Lack of patience and conviction; sitting tight with a correct position despite fear",
+   "weight": 5
+  },
+  "trend-framework": {
+   "phrase": "Shakeouts and reactions within a primary trend that scare out weak holders",
+   "weight": 2
+  }
+ },
+ "Why do traders sometimes trust a stock tip more when it comes from a distant source than from someone close?": {
+  "behavioral-bias": {
+   "phrase": "authority bias and mystique of distant sources; familiarity breeds contempt, credibility heuristic",
+   "weight": 5
+  },
+  "crowd-psychology": {
+   "phrase": "rumor and tip-chasing spread through herd, distant insider aura fuels speculation",
+   "weight": 4
+  },
+  "news-reaction": {
+   "phrase": "tips and rumors already discounted by the time they reach the public",
+   "weight": 2
+  },
+  "risk": {
+   "phrase": "acting on unverified tips without stops or sizing discipline",
+   "weight": 1
+  },
+  "trader-psychology": {
+   "phrase": "lack of independent judgment, seeking outside validation instead of own analysis",
+   "weight": 3
+  }
+ },
+ "Why do traders who correctly call the market direction often still fail to make significant money from it?": {
+  "behavioral-bias": {
+   "phrase": "disposition effect, taking quick profits, fear of giving back gains",
+   "weight": 4
+  },
+  "price-action": {
+   "phrase": "shaken out by pullbacks and corrections within the primary trend",
+   "weight": 2
+  },
+  "risk": {
+   "phrase": "undersized positions, poor timing of entries, stopped out before move",
+   "weight": 4
+  },
+  "trader-psychology": {
+   "phrase": "inability to sit tight; impatience cutting winners short despite correct market view",
+   "weight": 5
+  },
+  "trend-framework": {
+   "phrase": "confusing secondary reactions with primary trend reversal",
+   "weight": 2
+  }
+ },
+ "Why do traders who do well on paper often do badly with real money, and how can position sizing fix that?": {
+  "behavioral-bias": {
+   "phrase": "loss aversion and overconfidence distort execution once real losses are felt",
+   "weight": 3
+  },
+  "risk": {
+   "phrase": "position sizing small enough to keep emotions neutral, fixed fractional risk per trade",
+   "weight": 5
+  },
+  "trader-psychology": {
+   "phrase": "fear and greed under real money stakes break discipline learned in paper trading",
+   "weight": 5
+  }
+ },
+ "Why does a stock so often drop just far enough to trigger my protective sell order and then bounce right back?": {
+  "behavioral-bias": {
+   "phrase": "memorable whipsaws feel targeted; selective recall versus random noise",
+   "weight": 3
+  },
+  "candlestick": {
+   "phrase": "long lower shadow hammer marking intraday stop flush and recovery",
+   "weight": 2
+  },
+  "crowd-psychology": {
+   "phrase": "herd stops clustered at same levels create predictable liquidity pools",
+   "weight": 3
+  },
+  "price-action": {
+   "phrase": "stop run below support, false breakdown then sharp reversal back into range",
+   "weight": 5
+  },
+  "risk": {
+   "phrase": "stop-loss placed at obvious level gets hunted; stop placement versus volatility noise",
+   "weight": 5
+  },
+  "trader-psychology": {
+   "phrase": "frustration after whipsaw tempts abandoning stop discipline",
+   "weight": 2
+  },
+  "trend-framework": {
+   "phrase": "Wyckoff spring shakeout below trading range before markup",
+   "weight": 3
+  },
+  "volume": {
+   "phrase": "smart money triggering stop clusters to accumulate liquidity cheaply",
+   "weight": 3
+  }
+ },
+ "Why does having a stock spread across many small shareholders protect the public from rigged prices?": {
+  "crowd-psychology": {
+   "phrase": "many independent holders make collusive price rigging and engineered squeezes difficult",
+   "weight": 3
+  },
+  "india-context": {
+   "phrase": "SEBI minimum public shareholding rules against promoter-controlled operator stocks",
+   "weight": 3
+  },
+  "risk": {
+   "phrase": "illiquid closely held stocks carry manipulation and exit risk",
+   "weight": 2
+  },
+  "trend-framework": {
+   "phrase": "Wyckoff composite operator accumulation easier in thinly held, concentrated stocks",
+   "weight": 2
+  },
+  "volume": {
+   "phrase": "wide float and dispersed ownership prevent corners, pools, and operator manipulation",
+   "weight": 5
+  }
+ },
+ "Why don't the hard lessons learned by one generation usually stop the next generation from repeating the same mistakes?": {
+  "behavioral-bias": {
+   "phrase": "recency bias, overconfidence, 'this time is different' thinking, and only learning from your own experience",
+   "weight": 4
+  },
+  "crowd-psychology": {
+   "phrase": "recurring manias and bubbles as each new generation forgets past crashes",
+   "weight": 5
+  },
+  "macro-intermarket": {
+   "phrase": "long credit cycles and reflexive narrative regimes that outlast institutional memory",
+   "weight": 2
+  },
+  "risk": {
+   "phrase": "forgetting survival rules and leverage limits after long calm periods",
+   "weight": 2
+  },
+  "trader-psychology": {
+   "phrase": "greed overrides inherited wisdom; lessons must be learned through personal losses",
+   "weight": 3
+  }
+ },
+ "Why is it dangerous to say you broke even on a trade apart from commissions, and how should traders account for costs?": {
+  "behavioral-bias": {
+   "phrase": "self-deception and mental accounting excusing losses as breakeven before costs",
+   "weight": 4
+  },
+  "india-context": {
+   "phrase": "STT, brokerage, exchange charges eating F&O trader profits",
+   "weight": 1
+  },
+  "risk": {
+   "phrase": "transaction costs, commissions and slippage erode expectancy; net P&L accounting",
+   "weight": 5
+  },
+  "trader-psychology": {
+   "phrase": "honest record-keeping and accepting small losses with discipline",
+   "weight": 3
+  }
+ },
+ "Why is it pointless to argue logically against a belief that the masses have come to treat as sacred truth?": {
+  "behavioral-bias": {
+   "phrase": "confirmation bias and belief perseverance reject contradicting logical evidence",
+   "weight": 4
+  },
+  "crowd-psychology": {
+   "phrase": "crowd beliefs held as sacred dogma, immune to reason, driven by emotion and contagion",
+   "weight": 5
+  },
+  "macro-intermarket": {
+   "phrase": "dominant market narrative regime self-reinforces reflexively until it exhausts itself",
+   "weight": 2
+  },
+  "trader-psychology": {
+   "phrase": "contrarian patience: don't fight the crowd, wait for sentiment to turn",
+   "weight": 2
+  }
+ },
+ "Why is it risky to bet on one factor I believe will dominate prices, ignoring other conditions?": {
+  "behavioral-bias": {
+   "phrase": "overconfidence and confirmation bias in single-factor conviction, ignoring disconfirming evidence",
+   "weight": 5
+  },
+  "macro-intermarket": {
+   "phrase": "shifting narrative regimes where the dominant market driver rotates unpredictably",
+   "weight": 4
+  },
+  "news-reaction": {
+   "phrase": "market already discounting the widely believed factor, other information overrides",
+   "weight": 2
+  },
+  "risk": {
+   "phrase": "concentrated bet on one thesis; position sizing against being wrong",
+   "weight": 4
+  },
+  "trader-psychology": {
+   "phrase": "rigid conviction undermining flexibility and willingness to admit error",
+   "weight": 2
+  }
+ },
+ "Why might a stock barely fall after a major disaster when the overall market mood is strongly optimistic?": {
+  "behavioral-bias": {
+   "phrase": "optimism bias and confirmation bias dismiss disaster's fundamental impact",
+   "weight": 3
+  },
+  "crowd-psychology": {
+   "phrase": "euphoric crowd sentiment absorbs negative shock, buy-the-dip herding",
+   "weight": 4
+  },
+  "macro-intermarket": {
+   "phrase": "risk-on regime and liquidity flows overwhelm idiosyncratic negative news",
+   "weight": 3
+  },
+  "news-reaction": {
+   "phrase": "bad news ignored in bull market; market discounts disaster as transitory",
+   "weight": 5
+  },
+  "trend-framework": {
+   "phrase": "primary bull trend resilient; secondary reactions shallow per Dow theory",
+   "weight": 2
+  },
+  "volume": {
+   "phrase": "selling effort absorbed by strong demand, little price result",
+   "weight": 2
+  }
+ },
+ "Why might an amateur investor be better off avoiding betting on falling prices, especially during a rising market?": {
+  "behavioral-bias": {
+   "phrase": "overconfidence in calling tops; amateurs misjudge the odds against them",
+   "weight": 3
+  },
+  "crowd-psychology": {
+   "phrase": "bull market mania can stay irrational longer than shorts stay solvent",
+   "weight": 3
+  },
+  "risk": {
+   "phrase": "short selling carries unlimited loss potential, margin calls, and borrow costs",
+   "weight": 5
+  },
+  "trader-psychology": {
+   "phrase": "short squeeze fear and stubbornness when the losing short keeps rising",
+   "weight": 3
+  },
+  "trend-framework": {
+   "phrase": "fighting the primary bull trend; don't short a rising market",
+   "weight": 4
+  }
+ },
+ "Why were insiders forced to buy Amalgamated Copper shares in late 1900 and early 1901, and how did the price move?": {
+  "crowd-psychology": {
+   "phrase": "public failed to take overpriced promotion, insiders stuck supporting the market",
+   "weight": 4
+  },
+  "news-reaction": {
+   "phrase": "dividend announcements used to sustain price before cut triggered collapse",
+   "weight": 2
+  },
+  "price-action": {
+   "phrase": "pegged price propped by manipulation, then breakdown once support withdrawn",
+   "weight": 3
+  },
+  "risk": {
+   "phrase": "syndicate overexposed, carrying inventory it could not distribute",
+   "weight": 2
+  },
+  "volume": {
+   "phrase": "insiders absorbing unsold float, forced accumulation to support stock-promotion distribution",
+   "weight": 5
+  }
+ },
+ "Why were the English less enthusiastic about the medieval holy wars than Germans and other Europeans?": {
+  "behavioral-bias": {
+   "phrase": "Local conditions and distance dampening contagion of collective enthusiasm and delusion",
+   "weight": 2
+  },
+  "crowd-psychology": {
+   "phrase": "Crusade mania spreading unevenly; insular crowd less swept by herd religious fervor",
+   "weight": 5
+  },
+  "macro-intermarket": {
+   "phrase": "Regional narrative regimes differ; geography and politics shape participation in mania",
+   "weight": 1
+  }
+ },
+ "Why would a big short seller hold through rallies instead of covering and re-shorting higher, and when should they finally cover?": {
+  "behavioral-bias": {
+   "phrase": "urge to lock profits early, regret and hindsight in timing re-entries",
+   "weight": 2
+  },
+  "crowd-psychology": {
+   "phrase": "panic capitulation and washout marking the end of the bear move",
+   "weight": 2
+  },
+  "price-action": {
+   "phrase": "lower highs intact during rallies; cover when structure breaks to higher high",
+   "weight": 3
+  },
+  "risk": {
+   "phrase": "big position liquidity, slippage, and cost of re-entering; trailing stop for cover",
+   "weight": 4
+  },
+  "trader-psychology": {
+   "phrase": "patience and conviction sitting through bear-market rallies, avoiding overtrading the position",
+   "weight": 5
+  },
+  "trend-framework": {
+   "phrase": "primary downtrend versus secondary reactions; Dow theory signals when to cover",
+   "weight": 4
+  },
+  "volume": {
+   "phrase": "selling climax and capitulation volume signal time to cover shorts",
+   "weight": 3
+  }
+ },
+ "Why would a short-term trader prefer keeping stop levels in their head rather than placing actual stop orders with the broker?": {
+  "behavioral-bias": {
+   "phrase": "loss aversion tempts trader to move or ignore mental stop",
+   "weight": 3
+  },
+  "crowd-psychology": {
+   "phrase": "visible stop clusters get run by floor traders and market makers",
+   "weight": 2
+  },
+  "price-action": {
+   "phrase": "stop runs below obvious swing lows before price reverses",
+   "weight": 3
+  },
+  "risk": {
+   "phrase": "mental stops versus hard stop orders, avoiding stop-hunting and slippage",
+   "weight": 5
+  },
+  "trader-psychology": {
+   "phrase": "mental stops demand iron discipline; temptation to hesitate and not execute",
+   "weight": 4
+  }
+ },
+ "Why would a shrewd investor sell a railroad stock right after its president convincingly refuted rumors of mismanagement?": {
+  "behavioral-bias": {
+   "phrase": "crowd trusts authoritative denial; contrarian reads denial as warning sign",
+   "weight": 3
+  },
+  "crowd-psychology": {
+   "phrase": "relieved public rushes back in, giving insiders a market to sell into",
+   "weight": 3
+  },
+  "news-reaction": {
+   "phrase": "selling on good news; refutation rally exhausts buyers, news fully discounted",
+   "weight": 5
+  },
+  "trader-psychology": {
+   "phrase": "veteran operator acts against prevailing sentiment, sells strength coolly",
+   "weight": 2
+  },
+  "volume": {
+   "phrase": "insider distribution into reassurance-driven demand, smart money unloading",
+   "weight": 4
+  }
+ },
+ "Why would a trader leave a vacation early and rush back to the city after his short positions started paying off?": {
+  "behavioral-bias": {
+   "phrase": "overconfidence versus intuition after early confirmation of trade",
+   "weight": 2
+  },
+  "crowd-psychology": {
+   "phrase": "sensing coming panic and liquidation, positioning for crash",
+   "weight": 3
+  },
+  "price-action": {
+   "phrase": "market action confirming bearish thesis, line of least resistance downward",
+   "weight": 3
+  },
+  "risk": {
+   "phrase": "pyramiding into profitable short, managing open profits and protecting gains",
+   "weight": 4
+  },
+  "trader-psychology": {
+   "phrase": "pressing a winning position, sitting tight, full attention when the market proves you right",
+   "weight": 5
+  }
+ },
+ "Why would a trader worry about trading through an out-of-town office far from the New York exchange floor?": {
+  "news-reaction": {
+   "phrase": "information reaches out-of-town offices late, after floor already discounted it",
+   "weight": 3
+  },
+  "price-action": {
+   "phrase": "delayed tape quotes and slow execution distort reading of price movement",
+   "weight": 5
+  },
+  "risk": {
+   "phrase": "slippage, wire delays, and poor fills erode expectancy at remote brokerage",
+   "weight": 4
+  },
+  "trader-psychology": {
+   "phrase": "isolation from floor sentiment, gossip, and tips undermines independent judgment",
+   "weight": 3
+  }
+ },
+ "Why would buying through an unofficial broker that never sends orders to the exchange hurt a speculator's chances of profiting?": {
+  "india-context": {
+   "phrase": "dabba trading outside exchange, unregulated by SEBI, no clearing guarantee",
+   "weight": 2
+  },
+  "price-action": {
+   "phrase": "bucket shop wipeouts on small price swings, margin thin, fills at tape prices",
+   "weight": 3
+  },
+  "risk": {
+   "phrase": "bucket shop counterparty risk: broker bets against client, stacked odds and negative expectancy",
+   "weight": 5
+  },
+  "trader-psychology": {
+   "phrase": "gambling on tape quotes versus true speculation; house always wins",
+   "weight": 2
+  }
+ },
+ "Why would con artists hold off on granting a wealthy target's eager request instead of agreeing right away?": {
+  "behavioral-bias": {
+   "phrase": "scarcity and delayed gratification inflate perceived value, deepening commitment and greed",
+   "weight": 5
+  },
+  "crowd-psychology": {
+   "phrase": "swindlers' play-hard-to-get tactic, exclusivity fuels speculative mania",
+   "weight": 2
+  },
+  "risk": {
+   "phrase": "lack of skepticism toward exclusive offers leads to catastrophic capital loss",
+   "weight": 2
+  },
+  "trader-psychology": {
+   "phrase": "greed and eagerness exploited; manufactured patience heightens mark's desire to invest",
+   "weight": 4
+  }
+ },
+ "Why would someone falsely confess to witchcraft, and how did believers react when she took it back before her execution?": {
+  "behavioral-bias": {
+   "phrase": "confirmation bias: believers dismiss retraction to protect entrenched conviction",
+   "weight": 4
+  },
+  "crowd-psychology": {
+   "phrase": "witch-hunt mania, mass delusion and herd conviction resisting a recanted confession",
+   "weight": 5
+  },
+  "macro-intermarket": {
+   "phrase": "self-reinforcing reflexive narrative regime where belief validates itself",
+   "weight": 2
+  },
+  "trader-psychology": {
+   "phrase": "fear and coercion driving capitulation, false confession under extreme pressure",
+   "weight": 2
+  }
+ },
+ "Why would someone watching price action get a jump on breaking news, like a court ruling, before the news wires reported it?": {
+  "crowd-psychology": {
+   "phrase": "late crowd reacts to headlines after tape already moved",
+   "weight": 2
+  },
+  "news-reaction": {
+   "phrase": "price discounts news before wires report; informed traders act first",
+   "weight": 5
+  },
+  "price-action": {
+   "phrase": "sudden tape move or breakout signals information arriving before headlines",
+   "weight": 4
+  },
+  "volume": {
+   "phrase": "abrupt volume surge reveals informed money acting on unreleased news",
+   "weight": 3
+  }
+ },
+ "Why would studying the psychology of past speculators still matter when market tools and methods keep changing?": {
+  "behavioral-bias": {
+   "phrase": "persistent cognitive biases like overconfidence and loss aversion recur in every generation",
+   "weight": 4
+  },
+  "crowd-psychology": {
+   "phrase": "human nature unchanged; manias and panics repeat across eras despite new tools",
+   "weight": 5
+  },
+  "macro-intermarket": {
+   "phrase": "recurring boom-bust narrative cycles and reflexivity throughout market history",
+   "weight": 2
+  },
+  "risk": {
+   "phrase": "lessons from ruined speculators on survival and avoiding overleverage",
+   "weight": 2
+  },
+  "trader-psychology": {
+   "phrase": "timeless fear, greed, hope driving speculator decisions regardless of method",
+   "weight": 5
+  }
+ }
+}

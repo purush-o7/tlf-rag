@@ -55,7 +55,29 @@ The eval has two parts:
 1. **Gold set:** Claude writes one question per sampled unit, stratified across books, and that unit is the relevant answer. The eval then measures Recall@k, MRR and nDCG@10 for each mode (bm25, dense, hybrid, tlf without tag enrichment, tlf, and each of those with rerank), with bootstrap 95% CIs and p50/p95 latency.
 2. **Scenarios:** 38 situational questions where the right material is a *concept* rather than a passage. An LLM judge grades whether the top-k covered the expected concepts.
 
-Lens framings are cached in `data/eval/framings.json`, so re-running the eval does not re-pay for them. The results live in [docs/EVAL.md](docs/EVAL.md).
+Lens framings are cached in `data/eval/framings.json`, so re-running the eval does not re-pay for them. The gold set and framings are committed, so a re-run reproduces these numbers without paying for them again. Full results are in [docs/EVAL.md](docs/EVAL.md).
+
+### Results (2026-12-06, `claude-opus-5-5`, 1,576 units)
+
+| mode | gold MRR@10 [95% CI] | gold R@10 | scenario relevance /5 [95% CI] |
+|---|---|---|---|
+| bm25 | 0.570 [0.506–0.634] | 0.784 | n/a |
+| dense | 0.905 [0.867–0.938] | 0.994 | 2.13 [1.74–2.50] |
+| hybrid | 0.773 [0.722–0.823] | 0.959 | 2.08 [1.74–2.42] |
+| tlf, no tag enrichment | 0.467 [0.403–0.530] | 0.702 | n/a |
+| tlf | 0.395 [0.331–0.457] | 0.637 | 2.32 [1.97–2.66] |
+| dense + rerank | **0.971** [0.950–0.988] | **1.000** | n/a |
+| hybrid + rerank | **0.971** [0.950–0.988] | **1.000** | **2.47** [2.11–2.84] |
+| tlf + rerank | 0.719 [0.649–0.787] | 0.737 | 2.29 [1.95–2.63] |
+
+What the numbers say, as measured:
+
+- **On single-passage lookup, TLF is clearly worse than dense.** Its MRR is 0.395 against dense's 0.905. Each gold question comes from one unit, and plain dense similarity finds that unit almost every time. TLF instead rephrases the question through broad lenses and fuses the results, which drifts away from the passage's specifics. The loss is worst on Mackay's narrative history (MRR 0.16), where the answer turns on names and places. Rerank cannot recover what TLF's pool never contained (R@10 0.737).
+- **On the gold set, tag enrichment hurts.** It moves MRR from 0.467 to 0.395, although the two confidence intervals overlap.
+- **On the situational scenarios, the modes are statistically tied.** TLF (2.32) scores higher than dense (2.13) and hybrid (2.08), but every confidence interval overlaps, and hybrid + rerank scores highest (2.47). Low scores on the futures, forex and chart-pattern axes measure what the open corpus lacks, not retrieval.
+- **The best mode overall is hybrid + rerank.** This run gives no evidence that TLF beats it.
+
+These numbers were produced with the Claude calls (gold questions, framing, judge) run through the Claude Code CLI on the same model. `docs/EVAL.md` records this.
 
 ## Layout
 
