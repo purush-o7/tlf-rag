@@ -18,7 +18,8 @@ from ..figures.detect import find_all_pages, find_figure_pages
 from ..figures.render import render_page
 from ..loaders.registry import get_loader
 from ..models import BookMeta
-from .claude_code import ClaudeCodeDescriber, SessionLimitError
+from .api import ApiDescriber
+from .claude_code import SessionLimitError
 from .prompt import build_page_prompt, build_prompt
 
 
@@ -63,7 +64,7 @@ def describe_book(book: BookMeta, *, describer=None, limit: int | None = None, w
         log(f"{book.slug}: {book.fmt} has no page raster — figure pass is PDF-only, skipping")
         return {"slug": book.slug, "skipped": book.fmt}
 
-    describer = describer or ClaudeCodeDescriber()
+    describer = describer or ApiDescriber()
     doc = get_loader(book.path).load(book.path)
     # diagram/slide-centric books (figures: all, or --all-pages) have unlabeled vector charts →
     # caption detection misses them, so describe EVERY page.

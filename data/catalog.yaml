@@ -1,5 +1,5 @@
-# Book catalog — keyed by raw filename. Merged with a raw/ scan by pipeline/catalog.py.
-# dimensions: coverage tags A..M (see COVERAGE.md). figures: heavy|light|none (Phase 1.5 hint).
+# Book catalog — keyed by raw filename. Merged with a raw/ scan by app/modules/corpus/ingest/catalog.py.
+# dimensions: coverage tags A..M from the original project (informational). figures: heavy|light|none|all.
 
 # ---- public domain (full-text ingestible) --------------------------------
 lebon-1895-the-crowd.txt:

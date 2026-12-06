@@ -13,7 +13,9 @@ import yaml
 
 from .models import BookMeta
 
-BOOKS_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))   # …/books
+from app.core.settings import DATA_DIR
+
+BOOKS_DIR = str(DATA_DIR)
 RAW_DIR = os.path.join(BOOKS_DIR, "raw")
 PROCESSED_DIR = os.path.join(BOOKS_DIR, "processed")
 CATALOG_YAML = os.path.join(BOOKS_DIR, "catalog.yaml")

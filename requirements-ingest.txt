@@ -1,0 +1,4 @@
+# Only for rebuilding units from raw books (app/modules/corpus/ingest).
+# Also needs the system tools `pdftoppm` (poppler) and `tesseract` for scanned PDFs and figures.
+-r requirements.txt
+pypdf>=7.2

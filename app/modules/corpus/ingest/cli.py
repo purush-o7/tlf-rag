@@ -1,8 +1,13 @@
-"""CLI for the Phase-1 book pipeline.
+"""CLI for the ingestion pipeline (offline; writes data/processed/<slug>/).
 
-    python -m pipeline.cli list                    # catalog overview
-    python -m pipeline.cli run [--all|--book SLUG] [--force]
-    python -m pipeline.cli status                  # per-book stage results
+    python -m app.modules.corpus.ingest.cli list                         # catalog overview
+    python -m app.modules.corpus.ingest.cli run [--all|--book SLUG]      # extract, clean, chapters
+    python -m app.modules.corpus.ingest.cli figures --book SLUG [--all-pages] [--merge]
+    python -m app.modules.corpus.ingest.cli dissect [--book SLUG,...]    # chapters -> concept units
+    python -m app.modules.corpus.ingest.cli status
+
+`figures` and `dissect` call Claude through the API by default (`--backend api`); `--backend
+claude-code` runs them through the `claude -p` CLI instead, as the original pipeline did.
 """
 
 from __future__ import annotations
@@ -49,13 +54,27 @@ def _cmd_run(args) -> None:
         print(f"{b.slug[:48]:48} {m['detector']:10} {m['chapters']:>4} {m['ocr_pages']:>4}  {note}")
 
 
+def _describer(args):
+    if args.backend == "claude-code":
+        from .vision.claude_code import ClaudeCodeDescriber
+        if not ClaudeCodeDescriber.available():
+            sys.exit("`claude` CLI not found; use --backend api")
+        return ClaudeCodeDescriber(model=args.model)
+    from .vision.api import ApiDescriber
+    return ApiDescriber()
+
+
+def _dissector(args):
+    if args.backend == "claude-code":
+        from .dissect.claude_code import ClaudeCodeDissector
+        return ClaudeCodeDissector(model=args.model)
+    from .dissect.api import ApiDissector
+    return ApiDissector()
+
+
 def _cmd_figures(args) -> None:
-    from .vision.claude_code import ClaudeCodeDescriber
     from .vision.describe import describe_book
     from .vision.merge import merge_book
-
-    if not ClaudeCodeDescriber.available():
-        sys.exit("`claude` CLI not found — the figure pass needs Claude Code for vision.")
 
     books = load_catalog()
     if args.book:
@@ -67,7 +86,7 @@ def _cmd_figures(args) -> None:
     else:
         sys.exit("specify --book SLUG or --heavy")
 
-    describer = ClaudeCodeDescriber(model=args.model)
+    describer = _describer(args)
     for b in books:
         print(f"\n=== {b.slug} (figures={b.figures}) ===")
         res = describe_book(b, describer=describer, limit=args.limit, workers=args.workers,
@@ -92,14 +111,12 @@ def _cmd_figindex(_args) -> None:
     t = s["totals"]
     print("-" * 90)
     print(f"{'TOTALS':52} {t['detected']:>4} {t['described']:>4} {t['pending']:>4} {t['charts']:>6}")
-    print("\nwrote processed/<slug>/figures/index.json and processed/figures_index.json")
+    print("\nwrote data/processed/<slug>/figures/index.json and data/processed/figures_index.json")
 
 
 def _cmd_dissect(args) -> None:
     import glob
 
-    from .catalog import PROCESSED_DIR
-    from .dissect.claude_code import ClaudeCodeDissector
     from .dissect.run import dissect_book
 
     def _done_total() -> int:
@@ -113,7 +130,7 @@ def _cmd_dissect(args) -> None:
         if missing:
             sys.exit(f"unknown slug(s): {missing}")
         books = [by_slug[s] for s in wanted]          # preserve the requested (priority) order
-    dissector = ClaudeCodeDissector(model=args.model)
+    dissector = _dissector(args)
     for b in books:
         per_book = args.limit
         if args.total:                                  # global cap across the corpus
@@ -142,7 +159,7 @@ def _cmd_status(_args) -> None:
 
 
 def main() -> None:
-    ap = argparse.ArgumentParser(prog="pipeline.cli")
+    ap = argparse.ArgumentParser(prog="app.modules.corpus.ingest.cli")
     sub = ap.add_subparsers(dest="cmd", required=True)
     sub.add_parser("list").set_defaults(func=_cmd_list)
     r = sub.add_parser("run")
@@ -158,7 +175,8 @@ def main() -> None:
     f.add_argument("--limit", type=int, help="max NEW pages to describe this run (sampling)")
     f.add_argument("--workers", type=int, default=3, help="concurrent vision calls")
     f.add_argument("--dpi", type=int, default=150)
-    f.add_argument("--model", help="override the claude model for vision")
+    f.add_argument("--backend", choices=["api", "claude-code"], default="api")
+    f.add_argument("--model", help="model for --backend claude-code (api uses LLM_MODEL)")
     f.add_argument("--merge", action="store_true", help="also merge into chapters_annotated/")
     f.set_defaults(func=_cmd_figures)
 
@@ -170,7 +188,9 @@ def main() -> None:
     d.add_argument("--limit", type=int, help="max NEW passages per book this run")
     d.add_argument("--total", type=int, help="global cap: stop once this many passages are done corpus-wide")
     d.add_argument("--workers", type=int, default=3)
-    d.add_argument("--model", default="claude-sonnet-5")
+    d.add_argument("--backend", choices=["api", "claude-code"], default="api")
+    d.add_argument("--model", default="claude-sonnet-5",
+                   help="model for --backend claude-code (api uses LLM_MODEL)")
     d.set_defaults(func=_cmd_dissect)
 
     sub.add_parser("status").set_defaults(func=_cmd_status)

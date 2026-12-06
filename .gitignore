@@ -8,11 +8,18 @@ __pycache__/
 .pytest_cache/
 # caches and build outputs (rebuilt by scripts)
 cache/
-testbed/cache/
 data/cache/
 data/index/
 *.log
-# copyrighted sources never enter this repo
-raw/user-supplied/
+# copyrighted sources never enter this repo; official PDFs are downloaded, not redistributed
+data/raw/user-supplied/
+data/raw/web-sourced/
+data/raw/official-free/
 backups/
 .DS_Store
+# ingestion intermediates (rebuilt by the ingest CLI); only units/ is tracked
+data/processed/*/0*
+data/processed/*/chapters*/
+data/processed/*/figures/
+data/processed/*/manifest.json
+data/processed/*.json

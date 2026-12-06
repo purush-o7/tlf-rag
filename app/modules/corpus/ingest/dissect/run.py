@@ -1,7 +1,7 @@
 """Phase-2 orchestrator — dissect a book's chapters into tagged concept-units.
 
 Reads chapters_annotated/ (chart-enriched) when present, else chapters/. Windows each chapter into
-passages, dissects each via Claude Code, and caches one JSON per passage (resume-safe). Parallel,
+passages, dissects each with Claude (API or `claude -p`), and caches one JSON per passage (resume-safe). Parallel,
 stop-on-limit. Aggregates all units into processed/<slug>/06_concept_units.json.
 """
 
@@ -13,7 +13,7 @@ from concurrent.futures import ThreadPoolExecutor, as_completed
 
 from ..catalog import PROCESSED_DIR
 from ..vision.claude_code import SessionLimitError
-from .claude_code import ClaudeCodeDissector
+from .api import ApiDissector
 from .passages import split_passages
 from .prompt import build_prompt
 
@@ -57,7 +57,7 @@ def dissect_book(book, *, dissector=None, limit: int | None = None, workers: int
         log(f"{book.slug}: no chapters — run Phase 1 first")
         return {"slug": book.slug, "skipped": True}
 
-    dissector = dissector or ClaudeCodeDissector()
+    dissector = dissector or ApiDissector()
     outdir = os.path.join(bdir, "units")
     os.makedirs(outdir, exist_ok=True)
 
