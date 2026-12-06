@@ -1,0 +1,6122 @@
+{
+ "absorption": {
+  "categories": {
+   "behavioral-bias": 1,
+   "price-action": 3,
+   "volume": 2
+  },
+  "freq": 6,
+  "variants": [
+   "absorption"
+  ]
+ },
+ "accumulation": {
+  "categories": {
+   "behavioral-bias": 8,
+   "continuation": 5,
+   "general": 4,
+   "price-action": 20,
+   "psychology": 5,
+   "reversal": 3,
+   "risk": 1,
+   "trend-framework": 17,
+   "volume": 9
+  },
+  "freq": 72,
+  "variants": [
+   "accumulation"
+  ]
+ },
+ "affinity-fraud": {
+  "categories": {
+   "behavioral-bias": 3,
+   "psychology": 1
+  },
+  "freq": 4,
+  "variants": [
+   "affinity-fraud"
+  ]
+ },
+ "aggression": {
+  "categories": {
+   "behavioral-bias": 2,
+   "psychology": 1
+  },
+  "freq": 3,
+  "variants": [
+   "aggression"
+  ]
+ },
+ "alchemy": {
+  "categories": {
+   "behavioral-bias": 1,
+   "general": 2,
+   "psychology": 1
+  },
+  "freq": 4,
+  "variants": [
+   "alchemy"
+  ]
+ },
+ "anchoring": {
+  "categories": {
+   "behavioral-bias": 11
+  },
+  "freq": 11,
+  "variants": [
+   "anchoring"
+  ]
+ },
+ "anecdote": {
+  "categories": {
+   "behavioral-bias": 5,
+   "psychology": 2
+  },
+  "freq": 7,
+  "variants": [
+   "anecdote"
+  ]
+ },
+ "anonymity": {
+  "categories": {
+   "behavioral-bias": 4,
+   "general": 1,
+   "psychology": 2
+  },
+  "freq": 7,
+  "variants": [
+   "anonymity"
+  ]
+ },
+ "anticipation": {
+  "categories": {
+   "price-action": 2,
+   "psychology": 1,
+   "trend-framework": 3
+  },
+  "freq": 6,
+  "variants": [
+   "anticipation"
+  ]
+ },
+ "anxiety": {
+  "categories": {
+   "psychology": 4
+  },
+  "freq": 4,
+  "variants": [
+   "anxiety"
+  ]
+ },
+ "arbitrage": {
+  "categories": {
+   "general": 3,
+   "options": 2
+  },
+  "freq": 5,
+  "variants": [
+   "arbitrage"
+  ]
+ },
+ "aristocracy": {
+  "categories": {
+   "general": 1,
+   "psychology": 2
+  },
+  "freq": 3,
+  "variants": [
+   "aristocracy"
+  ]
+ },
+ "arrest": {
+  "categories": {
+   "behavioral-bias": 1,
+   "psychology": 1,
+   "risk": 1
+  },
+  "freq": 3,
+  "variants": [
+   "arrest",
+   "arrests"
+  ]
+ },
+ "asymmetry": {
+  "categories": {
+   "behavioral-bias": 1,
+   "risk": 1,
+   "trend-framework": 1
+  },
+  "freq": 3,
+  "variants": [
+   "asymmetry"
+  ]
+ },
+ "authority": {
+  "categories": {
+   "behavioral-bias": 8,
+   "general": 1,
+   "psychology": 8,
+   "risk": 1
+  },
+  "freq": 18,
+  "variants": [
+   "authority"
+  ]
+ },
+ "authority-bias": {
+  "categories": {
+   "behavioral-bias": 32,
+   "psychology": 12
+  },
+  "freq": 44,
+  "variants": [
+   "authority-bias"
+  ]
+ },
+ "authority-endorsement": {
+  "categories": {
+   "behavioral-bias": 2,
+   "psychology": 2
+  },
+  "freq": 4,
+  "variants": [
+   "authority-endorsement"
+  ]
+ },
+ "averages": {
+  "categories": {
+   "behavioral-bias": 1,
+   "trend-framework": 3
+  },
+  "freq": 4,
+  "variants": [
+   "averages"
+  ]
+ },
+ "averaging-down": {
+  "categories": {
+   "behavioral-bias": 2,
+   "risk": 5
+  },
+  "freq": 7,
+  "variants": [
+   "averaging-down"
+  ]
+ },
+ "avoidance": {
+  "categories": {
+   "behavioral-bias": 1,
+   "psychology": 2
+  },
+  "freq": 3,
+  "variants": [
+   "avoidance"
+  ]
+ },
+ "bandwagon": {
+  "categories": {
+   "behavioral-bias": 7,
+   "psychology": 1
+  },
+  "freq": 8,
+  "variants": [
+   "bandwagon"
+  ]
+ },
+ "bank-nifty": {
+  "categories": {
+   "india-context": 1,
+   "options": 26
+  },
+  "freq": 27,
+  "variants": [
+   "bank-nifty",
+   "banknifty"
+  ]
+ },
+ "barometer": {
+  "categories": {
+   "general": 2,
+   "psychology": 1,
+   "trend-framework": 2
+  },
+  "freq": 5,
+  "variants": [
+   "barometer"
+  ]
+ },
+ "bear-market": {
+  "categories": {
+   "behavioral-bias": 1,
+   "psychology": 3,
+   "risk": 3,
+   "trend-framework": 15
+  },
+  "freq": 22,
+  "variants": [
+   "bear-market"
+  ]
+ },
+ "bear-raid": {
+  "categories": {
+   "price-action": 3
+  },
+  "freq": 3,
+  "variants": [
+   "bear-raid"
+  ]
+ },
+ "bearish-outcome": {
+  "categories": {
+   "behavioral-bias": 4,
+   "price-action": 1
+  },
+  "freq": 5,
+  "variants": [
+   "bearish-consequence",
+   "bearish-decline",
+   "bearish-outcome"
+  ]
+ },
+ "bearish-warning": {
+  "categories": {
+   "behavioral-bias": 5,
+   "psychology": 4,
+   "risk": 1
+  },
+  "freq": 10,
+  "variants": [
+   "bearish-news",
+   "bearish-risk",
+   "bearish-sentiment",
+   "bearish-tip",
+   "bearish-warning"
+  ]
+ },
+ "behavioral": {
+  "categories": {
+   "price-action": 1,
+   "psychology": 3,
+   "risk": 1
+  },
+  "freq": 5,
+  "variants": [
+   "behavior",
+   "behavioral"
+  ]
+ },
+ "behavioral-bias": {
+  "categories": {
+   "behavioral-bias": 5,
+   "psychology": 3,
+   "trend-framework": 1
+  },
+  "freq": 9,
+  "variants": [
+   "behavioral-bias",
+   "cognitive-bias"
+  ]
+ },
+ "belief": {
+  "categories": {
+   "behavioral-bias": 2,
+   "psychology": 3
+  },
+  "freq": 5,
+  "variants": [
+   "belief"
+  ]
+ },
+ "belief-perseverance": {
+  "categories": {
+   "behavioral-bias": 4
+  },
+  "freq": 4,
+  "variants": [
+   "belief-perseverance"
+  ]
+ },
+ "belief-system": {
+  "categories": {
+   "behavioral-bias": 2,
+   "general": 2,
+   "psychology": 1
+  },
+  "freq": 5,
+  "variants": [
+   "belief-system",
+   "belief-systems"
+  ]
+ },
+ "betrayal": {
+  "categories": {
+   "behavioral-bias": 1,
+   "psychology": 5,
+   "risk": 1
+  },
+  "freq": 7,
+  "variants": [
+   "betrayal"
+  ]
+ },
+ "bias": {
+  "categories": {
+   "behavioral-bias": 7,
+   "psychology": 3,
+   "risk": 1,
+   "trend-framework": 1
+  },
+  "freq": 12,
+  "variants": [
+   "bias"
+  ]
+ },
+ "biography": {
+  "categories": {
+   "behavioral-bias": 1,
+   "general": 1,
+   "psychology": 1
+  },
+  "freq": 3,
+  "variants": [
+   "biography"
+  ]
+ },
+ "blame": {
+  "categories": {
+   "behavioral-bias": 4,
+   "psychology": 1
+  },
+  "freq": 5,
+  "variants": [
+   "blame"
+  ]
+ },
+ "blow-off-top": {
+  "categories": {
+   "behavioral-bias": 1,
+   "psychology": 3,
+   "reversal": 1
+  },
+  "freq": 5,
+  "variants": [
+   "blow-off-top"
+  ]
+ },
+ "bonds": {
+  "categories": {
+   "behavioral-bias": 1,
+   "general": 2,
+   "indicator": 1,
+   "risk": 1,
+   "trend-framework": 1
+  },
+  "freq": 6,
+  "variants": [
+   "bonds"
+  ]
+ },
+ "boom": {
+  "categories": {
+   "price-action": 1,
+   "psychology": 4
+  },
+  "freq": 5,
+  "variants": [
+   "boom",
+   "booms"
+  ]
+ },
+ "boom-bust": {
+  "categories": {
+   "behavioral-bias": 3,
+   "general": 1,
+   "psychology": 4,
+   "trend-framework": 1
+  },
+  "freq": 9,
+  "variants": [
+   "boom-bust"
+  ]
+ },
+ "bottom": {
+  "categories": {
+   "price-action": 1,
+   "psychology": 5
+  },
+  "freq": 6,
+  "variants": [
+   "bottom"
+  ]
+ },
+ "breakdown": {
+  "categories": {
+   "behavioral-bias": 2,
+   "price-action": 6,
+   "risk": 1
+  },
+  "freq": 9,
+  "variants": [
+   "breakdown"
+  ]
+ },
+ "breakeven": {
+  "categories": {
+   "options": 7,
+   "risk": 3
+  },
+  "freq": 10,
+  "variants": [
+   "break-even",
+   "breakeven"
+  ]
+ },
+ "breakout": {
+  "categories": {
+   "behavioral-bias": 1,
+   "continuation": 4,
+   "general": 1,
+   "options": 2,
+   "price-action": 13,
+   "risk": 1,
+   "trend-framework": 10,
+   "volume": 5
+  },
+  "freq": 37,
+  "variants": [
+   "breakout"
+  ]
+ },
+ "broker": {
+  "categories": {
+   "behavioral-bias": 2,
+   "general": 1,
+   "india-context": 1,
+   "psychology": 2,
+   "risk": 2
+  },
+  "freq": 8,
+  "variants": [
+   "broker",
+   "brokers"
+  ]
+ },
+ "broker-risk": {
+  "categories": {
+   "psychology": 1,
+   "risk": 2
+  },
+  "freq": 3,
+  "variants": [
+   "broker-risk"
+  ]
+ },
+ "bubble": {
+  "categories": {
+   "behavioral-bias": 9,
+   "general": 1,
+   "psychology": 3,
+   "risk": 1
+  },
+  "freq": 14,
+  "variants": [
+   "bubble"
+  ]
+ },
+ "bucket-shop": {
+  "categories": {
+   "behavioral-bias": 2,
+   "general": 8,
+   "price-action": 3,
+   "psychology": 4,
+   "risk": 6
+  },
+  "freq": 23,
+  "variants": [
+   "bucket-shop",
+   "bucket-shops"
+  ]
+ },
+ "bull-market": {
+  "categories": {
+   "behavioral-bias": 6,
+   "continuation": 2,
+   "general": 2,
+   "indicator": 1,
+   "psychology": 3,
+   "reversal": 2,
+   "risk": 4,
+   "trend-framework": 18
+  },
+  "freq": 38,
+  "variants": [
+   "bull-market"
+  ]
+ },
+ "bull-trap": {
+  "categories": {
+   "behavioral-bias": 2,
+   "price-action": 2,
+   "reversal": 2,
+   "trend-framework": 1
+  },
+  "freq": 7,
+  "variants": [
+   "bearish-trap",
+   "bull-trap",
+   "bullish-trap"
+  ]
+ },
+ "bullish-bias": {
+  "categories": {
+   "behavioral-bias": 6
+  },
+  "freq": 6,
+  "variants": [
+   "bullish-bias",
+   "bullish-sentiment"
+  ]
+ },
+ "bullish-narrative": {
+  "categories": {
+   "behavioral-bias": 4
+  },
+  "freq": 4,
+  "variants": [
+   "bullish-narrative"
+  ]
+ },
+ "bullish-reversal": {
+  "categories": {
+   "price-action": 2,
+   "psychology": 1
+  },
+  "freq": 3,
+  "variants": [
+   "bullish-reversal"
+  ]
+ },
+ "bullish-setup": {
+  "categories": {
+   "behavioral-bias": 1,
+   "general": 1,
+   "volume": 1
+  },
+  "freq": 3,
+  "variants": [
+   "bullish-setup"
+  ]
+ },
+ "business-cycle": {
+  "categories": {
+   "general": 3,
+   "indicator": 1,
+   "trend-framework": 7
+  },
+  "freq": 11,
+  "variants": [
+   "business-cycle"
+  ]
+ },
+ "buy-and-hold": {
+  "categories": {
+   "general": 2,
+   "risk": 1,
+   "trend-framework": 1
+  },
+  "freq": 4,
+  "variants": [
+   "buy-and-hold"
+  ]
+ },
+ "call-option": {
+  "categories": {
+   "options": 4
+  },
+  "freq": 4,
+  "variants": [
+   "call-option"
+  ]
+ },
+ "capital": {
+  "categories": {
+   "general": 1,
+   "risk": 3
+  },
+  "freq": 4,
+  "variants": [
+   "capital"
+  ]
+ },
+ "capital-allocation": {
+  "categories": {
+   "behavioral-bias": 1,
+   "risk": 2
+  },
+  "freq": 3,
+  "variants": [
+   "capital-allocation"
+  ]
+ },
+ "capital-depletion": {
+  "categories": {
+   "behavioral-bias": 5
+  },
+  "freq": 5,
+  "variants": [
+   "capital-depletion",
+   "capital-erosion"
+  ]
+ },
+ "capital-preservation": {
+  "categories": {
+   "behavioral-bias": 1,
+   "psychology": 2,
+   "risk": 7
+  },
+  "freq": 10,
+  "variants": [
+   "capital-preservation"
+  ]
+ },
+ "capitulation": {
+  "categories": {
+   "behavioral-bias": 52,
+   "indicator": 1,
+   "price-action": 8,
+   "psychology": 72,
+   "reversal": 9,
+   "risk": 15,
+   "trend-framework": 2
+  },
+  "freq": 159,
+  "variants": [
+   "capitulation"
+  ]
+ },
+ "cascade": {
+  "categories": {
+   "behavioral-bias": 3,
+   "psychology": 2,
+   "risk": 1
+  },
+  "freq": 6,
+  "variants": [
+   "cascade"
+  ]
+ },
+ "case-study": {
+  "categories": {
+   "behavioral-bias": 1,
+   "psychology": 2
+  },
+  "freq": 3,
+  "variants": [
+   "case-study"
+  ]
+ },
+ "catalyst": {
+  "categories": {
+   "general": 1,
+   "psychology": 3
+  },
+  "freq": 4,
+  "variants": [
+   "catalyst"
+  ]
+ },
+ "charisma": {
+  "categories": {
+   "behavioral-bias": 1,
+   "psychology": 2
+  },
+  "freq": 3,
+  "variants": [
+   "charisma"
+  ]
+ },
+ "churning": {
+  "categories": {
+   "behavioral-bias": 2,
+   "risk": 1
+  },
+  "freq": 3,
+  "variants": [
+   "churning"
+  ]
+ },
+ "classification": {
+  "categories": {
+   "behavioral-bias": 1,
+   "general": 1,
+   "india-context": 1,
+   "risk": 1
+  },
+  "freq": 4,
+  "variants": [
+   "categorization",
+   "classification"
+  ]
+ },
+ "climax": {
+  "categories": {
+   "psychology": 3,
+   "reversal": 3,
+   "risk": 1,
+   "volume": 1
+  },
+  "freq": 8,
+  "variants": [
+   "climax"
+  ]
+ },
+ "coercion": {
+  "categories": {
+   "behavioral-bias": 7,
+   "general": 1,
+   "psychology": 4
+  },
+  "freq": 12,
+  "variants": [
+   "coercion"
+  ]
+ },
+ "cognitive-dissonance": {
+  "categories": {
+   "behavioral-bias": 4,
+   "psychology": 2
+  },
+  "freq": 6,
+  "variants": [
+   "cognitive-dissonance"
+  ]
+ },
+ "collapse": {
+  "categories": {
+   "behavioral-bias": 1,
+   "general": 2,
+   "psychology": 5
+  },
+  "freq": 8,
+  "variants": [
+   "collapse"
+  ]
+ },
+ "commission": {
+  "categories": {
+   "behavioral-bias": 1,
+   "general": 2,
+   "psychology": 3,
+   "risk": 3
+  },
+  "freq": 9,
+  "variants": [
+   "commission",
+   "commissions"
+  ]
+ },
+ "commodity": {
+  "categories": {
+   "behavioral-bias": 3,
+   "general": 4,
+   "price-action": 2,
+   "psychology": 5,
+   "risk": 7,
+   "trend-framework": 2
+  },
+  "freq": 23,
+  "variants": [
+   "commodities",
+   "commodity"
+  ]
+ },
+ "complacency": {
+  "categories": {
+   "behavioral-bias": 8,
+   "psychology": 2
+  },
+  "freq": 10,
+  "variants": [
+   "complacency"
+  ]
+ },
+ "compliance": {
+  "categories": {
+   "behavioral-bias": 2,
+   "general": 1,
+   "options": 1,
+   "psychology": 2,
+   "risk": 2
+  },
+  "freq": 8,
+  "variants": [
+   "compliance"
+  ]
+ },
+ "concealment": {
+  "categories": {
+   "price-action": 1,
+   "psychology": 1,
+   "risk": 1,
+   "volume": 1
+  },
+  "freq": 4,
+  "variants": [
+   "concealment"
+  ]
+ },
+ "concentration-risk": {
+  "categories": {
+   "price-action": 1,
+   "risk": 2
+  },
+  "freq": 3,
+  "variants": [
+   "concentration-risk"
+  ]
+ },
+ "confession": {
+  "categories": {
+   "behavioral-bias": 6,
+   "psychology": 2
+  },
+  "freq": 8,
+  "variants": [
+   "confession"
+  ]
+ },
+ "confidence": {
+  "categories": {
+   "behavioral-bias": 2,
+   "price-action": 1,
+   "psychology": 5,
+   "risk": 2,
+   "trend-framework": 1
+  },
+  "freq": 11,
+  "variants": [
+   "confidence"
+  ]
+ },
+ "confirmation": {
+  "categories": {
+   "general": 1,
+   "indicator": 2,
+   "price-action": 2,
+   "psychology": 1,
+   "reversal": 2,
+   "risk": 4,
+   "trend-framework": 8,
+   "volume": 2
+  },
+  "freq": 22,
+  "variants": [
+   "confirmation"
+  ]
+ },
+ "confirmation-bias": {
+  "categories": {
+   "behavioral-bias": 71,
+   "price-action": 1,
+   "psychology": 11
+  },
+  "freq": 83,
+  "variants": [
+   "confirmation-bias"
+  ]
+ },
+ "conflict-of-interest": {
+  "categories": {
+   "behavioral-bias": 3,
+   "risk": 1
+  },
+  "freq": 4,
+  "variants": [
+   "conflict-of-interest"
+  ]
+ },
+ "conformity": {
+  "categories": {
+   "behavioral-bias": 11
+  },
+  "freq": 11,
+  "variants": [
+   "conformity"
+  ]
+ },
+ "consensus": {
+  "categories": {
+   "behavioral-bias": 11,
+   "price-action": 1,
+   "psychology": 3
+  },
+  "freq": 15,
+  "variants": [
+   "consensus"
+  ]
+ },
+ "consequence": {
+  "categories": {
+   "psychology": 1,
+   "risk": 3
+  },
+  "freq": 4,
+  "variants": [
+   "consequence",
+   "consequences"
+  ]
+ },
+ "consolidation": {
+  "categories": {
+   "behavioral-bias": 1,
+   "continuation": 2,
+   "general": 1,
+   "price-action": 3,
+   "psychology": 2
+  },
+  "freq": 9,
+  "variants": [
+   "consolidation"
+  ]
+ },
+ "contagion": {
+  "categories": {
+   "behavioral-bias": 35,
+   "general": 1,
+   "psychology": 23,
+   "risk": 1
+  },
+  "freq": 60,
+  "variants": [
+   "contagion"
+  ]
+ },
+ "continuation": {
+  "categories": {
+   "continuation": 5,
+   "price-action": 1,
+   "psychology": 2,
+   "risk": 1,
+   "trend-framework": 4
+  },
+  "freq": 13,
+  "variants": [
+   "continuation"
+  ]
+ },
+ "contract-note": {
+  "categories": {
+   "india-context": 2,
+   "risk": 1
+  },
+  "freq": 3,
+  "variants": [
+   "contract-note"
+  ]
+ },
+ "contraction": {
+  "categories": {
+   "volume": 3
+  },
+  "freq": 3,
+  "variants": [
+   "contraction"
+  ]
+ },
+ "contrarian": {
+  "categories": {
+   "behavioral-bias": 11,
+   "psychology": 13,
+   "risk": 1,
+   "trend-framework": 1,
+   "volume": 1
+  },
+  "freq": 27,
+  "variants": [
+   "contrarian"
+  ]
+ },
+ "conviction": {
+  "categories": {
+   "behavioral-bias": 21,
+   "continuation": 1,
+   "general": 4,
+   "price-action": 1,
+   "psychology": 23,
+   "risk": 8,
+   "trend-framework": 4
+  },
+  "freq": 62,
+  "variants": [
+   "conviction"
+  ]
+ },
+ "copycat": {
+  "categories": {
+   "behavioral-bias": 2,
+   "psychology": 1
+  },
+  "freq": 3,
+  "variants": [
+   "copycat"
+  ]
+ },
+ "corner": {
+  "categories": {
+   "general": 1,
+   "psychology": 1,
+   "reversal": 1,
+   "risk": 1,
+   "trend-framework": 1
+  },
+  "freq": 5,
+  "variants": [
+   "corner"
+  ]
+ },
+ "correlation": {
+  "categories": {
+   "indicator": 1,
+   "price-action": 2
+  },
+  "freq": 3,
+  "variants": [
+   "correlation"
+  ]
+ },
+ "corruption": {
+  "categories": {
+   "general": 2,
+   "psychology": 1
+  },
+  "freq": 3,
+  "variants": [
+   "corruption"
+  ]
+ },
+ "cotton": {
+  "categories": {
+   "behavioral-bias": 5,
+   "general": 1,
+   "price-action": 2,
+   "psychology": 2,
+   "risk": 2,
+   "trend-framework": 1
+  },
+  "freq": 13,
+  "variants": [
+   "cotton"
+  ]
+ },
+ "counterparty-risk": {
+  "categories": {
+   "behavioral-bias": 1,
+   "general": 1,
+   "psychology": 3,
+   "risk": 9
+  },
+  "freq": 14,
+  "variants": [
+   "counterparty-risk",
+   "settlement-risk"
+  ]
+ },
+ "cover-up": {
+  "categories": {
+   "behavioral-bias": 2,
+   "psychology": 1
+  },
+  "freq": 3,
+  "variants": [
+   "cover-up"
+  ]
+ },
+ "crash": {
+  "categories": {
+   "behavioral-bias": 1,
+   "psychology": 2
+  },
+  "freq": 3,
+  "variants": [
+   "crash"
+  ]
+ },
+ "credibility": {
+  "categories": {
+   "behavioral-bias": 16,
+   "general": 1,
+   "psychology": 11,
+   "trend-framework": 1
+  },
+  "freq": 29,
+  "variants": [
+   "credibility"
+  ]
+ },
+ "credulity": {
+  "categories": {
+   "behavioral-bias": 28,
+   "psychology": 14
+  },
+  "freq": 42,
+  "variants": [
+   "credulity"
+  ]
+ },
+ "crisis": {
+  "categories": {
+   "general": 1,
+   "psychology": 2,
+   "trend-framework": 1
+  },
+  "freq": 4,
+  "variants": [
+   "crisis"
+  ]
+ },
+ "criticism": {
+  "categories": {
+   "behavioral-bias": 1,
+   "indicator": 1,
+   "psychology": 2,
+   "trend-framework": 1
+  },
+  "freq": 5,
+  "variants": [
+   "criticism",
+   "critique"
+  ]
+ },
+ "cross-market": {
+  "categories": {
+   "behavioral-bias": 2,
+   "general": 1,
+   "psychology": 1,
+   "trend-framework": 1
+  },
+  "freq": 5,
+  "variants": [
+   "cross-market"
+  ]
+ },
+ "crowd": {
+  "categories": {
+   "behavioral-bias": 9,
+   "psychology": 15
+  },
+  "freq": 24,
+  "variants": [
+   "crowd"
+  ]
+ },
+ "crowd-behavior": {
+  "categories": {
+   "behavioral-bias": 23,
+   "general": 2,
+   "psychology": 37
+  },
+  "freq": 62,
+  "variants": [
+   "collective-behavior",
+   "crowd-behavior",
+   "mass-behavior"
+  ]
+ },
+ "crowd-belief": {
+  "categories": {
+   "behavioral-bias": 7,
+   "general": 1,
+   "psychology": 9
+  },
+  "freq": 17,
+  "variants": [
+   "collective-belief",
+   "crowd-belief",
+   "herd-belief"
+  ]
+ },
+ "crowd-psychology": {
+  "categories": {
+   "behavioral-bias": 52,
+   "general": 1,
+   "psychology": 65
+  },
+  "freq": 118,
+  "variants": [
+   "crowd-psychology"
+  ]
+ },
+ "crowd-sentiment": {
+  "categories": {
+   "psychology": 4,
+   "trend-framework": 1
+  },
+  "freq": 5,
+  "variants": [
+   "crowd-sentiment",
+   "mass-sentiment"
+  ]
+ },
+ "cult-following": {
+  "categories": {
+   "behavioral-bias": 2,
+   "psychology": 2
+  },
+  "freq": 4,
+  "variants": [
+   "cult-following"
+  ]
+ },
+ "currency": {
+  "categories": {
+   "psychology": 2,
+   "risk": 1
+  },
+  "freq": 3,
+  "variants": [
+   "currency"
+  ]
+ },
+ "cycle": {
+  "categories": {
+   "behavioral-bias": 1,
+   "general": 2,
+   "indicator": 1,
+   "psychology": 2,
+   "trend-framework": 6
+  },
+  "freq": 12,
+  "variants": [
+   "cycle",
+   "cycles"
+  ]
+ },
+ "cyclical": {
+  "categories": {
+   "behavioral-bias": 1,
+   "psychology": 3,
+   "trend-framework": 1
+  },
+  "freq": 5,
+  "variants": [
+   "cyclical"
+  ]
+ },
+ "daily-fluctuation": {
+  "categories": {
+   "general": 1,
+   "trend-framework": 11
+  },
+  "freq": 12,
+  "variants": [
+   "daily-fluctuation"
+  ]
+ },
+ "debt": {
+  "categories": {
+   "india-context": 1,
+   "psychology": 2,
+   "risk": 1
+  },
+  "freq": 4,
+  "variants": [
+   "debt"
+  ]
+ },
+ "debunking": {
+  "categories": {
+   "behavioral-bias": 2,
+   "psychology": 2
+  },
+  "freq": 4,
+  "variants": [
+   "debunking"
+  ]
+ },
+ "deception": {
+  "categories": {
+   "behavioral-bias": 12,
+   "psychology": 12,
+   "risk": 1
+  },
+  "freq": 25,
+  "variants": [
+   "deception"
+  ]
+ },
+ "decline": {
+  "categories": {
+   "behavioral-bias": 4,
+   "price-action": 1,
+   "psychology": 2,
+   "reversal": 1,
+   "trend-framework": 1
+  },
+  "freq": 9,
+  "variants": [
+   "decline"
+  ]
+ },
+ "defined-risk": {
+  "categories": {
+   "options": 3
+  },
+  "freq": 3,
+  "variants": [
+   "defined-risk"
+  ]
+ },
+ "deflation": {
+  "categories": {
+   "general": 1,
+   "psychology": 1,
+   "volume": 1
+  },
+  "freq": 3,
+  "variants": [
+   "deflation"
+  ]
+ },
+ "delusion": {
+  "categories": {
+   "behavioral-bias": 3,
+   "general": 2,
+   "psychology": 3
+  },
+  "freq": 8,
+  "variants": [
+   "delusion"
+  ]
+ },
+ "demat": {
+  "categories": {
+   "india-context": 4,
+   "risk": 2
+  },
+  "freq": 6,
+  "variants": [
+   "demat"
+  ]
+ },
+ "demat-account": {
+  "categories": {
+   "india-context": 3
+  },
+  "freq": 3,
+  "variants": [
+   "demat-account"
+  ]
+ },
+ "denial": {
+  "categories": {
+   "behavioral-bias": 26,
+   "psychology": 17,
+   "risk": 1
+  },
+  "freq": 44,
+  "variants": [
+   "denial"
+  ]
+ },
+ "dependency": {
+  "categories": {
+   "behavioral-bias": 3,
+   "psychology": 1
+  },
+  "freq": 4,
+  "variants": [
+   "dependency"
+  ]
+ },
+ "derivative": {
+  "categories": {
+   "india-context": 2,
+   "options": 1,
+   "price-action": 1
+  },
+  "freq": 4,
+  "variants": [
+   "derivative",
+   "derivatives"
+  ]
+ },
+ "desperation": {
+  "categories": {
+   "behavioral-bias": 2,
+   "psychology": 2
+  },
+  "freq": 4,
+  "variants": [
+   "despair",
+   "desperation"
+  ]
+ },
+ "deterrence": {
+  "categories": {
+   "risk": 3
+  },
+  "freq": 3,
+  "variants": [
+   "deterrence"
+  ]
+ },
+ "discipline": {
+  "categories": {
+   "behavioral-bias": 14,
+   "general": 2,
+   "indicator": 1,
+   "price-action": 1,
+   "psychology": 41,
+   "risk": 26,
+   "trend-framework": 3
+  },
+  "freq": 88,
+  "variants": [
+   "discipline"
+  ]
+ },
+ "disclosure": {
+  "categories": {
+   "general": 4,
+   "india-context": 1,
+   "risk": 1
+  },
+  "freq": 6,
+  "variants": [
+   "disclosure"
+  ]
+ },
+ "discounting": {
+  "categories": {
+   "behavioral-bias": 2,
+   "general": 1,
+   "price-action": 3,
+   "psychology": 3,
+   "risk": 1,
+   "trend-framework": 9
+  },
+  "freq": 19,
+  "variants": [
+   "discounting"
+  ]
+ },
+ "discretion": {
+  "categories": {
+   "psychology": 1,
+   "risk": 1,
+   "trend-framework": 1
+  },
+  "freq": 3,
+  "variants": [
+   "discretion"
+  ]
+ },
+ "distribution": {
+  "categories": {
+   "behavioral-bias": 40,
+   "continuation": 1,
+   "general": 15,
+   "indicator": 1,
+   "price-action": 26,
+   "psychology": 48,
+   "reversal": 17,
+   "risk": 7,
+   "trend-framework": 19,
+   "volume": 7
+  },
+  "freq": 181,
+  "variants": [
+   "distribution"
+  ]
+ },
+ "distrust": {
+  "categories": {
+   "behavioral-bias": 3,
+   "general": 1,
+   "psychology": 9,
+   "reversal": 1,
+   "risk": 2
+  },
+  "freq": 16,
+  "variants": [
+   "distrust"
+  ]
+ },
+ "divergence": {
+  "categories": {
+   "behavioral-bias": 1,
+   "psychology": 2,
+   "reversal": 3,
+   "trend-framework": 7,
+   "volume": 1
+  },
+  "freq": 14,
+  "variants": [
+   "divergence"
+  ]
+ },
+ "diversification": {
+  "categories": {
+   "general": 1,
+   "risk": 3
+  },
+  "freq": 4,
+  "variants": [
+   "diversification"
+  ]
+ },
+ "dividend": {
+  "categories": {
+   "general": 1,
+   "price-action": 1,
+   "risk": 2
+  },
+  "freq": 4,
+  "variants": [
+   "dividend",
+   "dividends"
+  ]
+ },
+ "dogma": {
+  "categories": {
+   "behavioral-bias": 3
+  },
+  "freq": 3,
+  "variants": [
+   "dogma"
+  ]
+ },
+ "double-top": {
+  "categories": {
+   "reversal": 4,
+   "trend-framework": 1
+  },
+  "freq": 5,
+  "variants": [
+   "double-top"
+  ]
+ },
+ "dow-theory": {
+  "categories": {
+   "general": 2,
+   "indicator": 2,
+   "price-action": 1,
+   "reversal": 1,
+   "trend-framework": 25
+  },
+  "freq": 31,
+  "variants": [
+   "dow-theory"
+  ]
+ },
+ "downfall": {
+  "categories": {
+   "behavioral-bias": 1,
+   "general": 1,
+   "psychology": 2,
+   "risk": 2
+  },
+  "freq": 6,
+  "variants": [
+   "downfall"
+  ]
+ },
+ "drawdown": {
+  "categories": {
+   "behavioral-bias": 2,
+   "psychology": 4,
+   "risk": 7
+  },
+  "freq": 13,
+  "variants": [
+   "drawdown"
+  ]
+ },
+ "due-diligence": {
+  "categories": {
+   "behavioral-bias": 2,
+   "general": 2,
+   "psychology": 1,
+   "risk": 5
+  },
+  "freq": 10,
+  "variants": [
+   "due-diligence"
+  ]
+ },
+ "dull-market": {
+  "categories": {
+   "continuation": 1,
+   "indicator": 1,
+   "price-action": 1,
+   "psychology": 1,
+   "risk": 1,
+   "trend-framework": 1
+  },
+  "freq": 6,
+  "variants": [
+   "dull-market"
+  ]
+ },
+ "earnings": {
+  "categories": {
+   "general": 1,
+   "indicator": 1,
+   "trend-framework": 1
+  },
+  "freq": 3,
+  "variants": [
+   "earnings"
+  ]
+ },
+ "education": {
+  "categories": {
+   "behavioral-bias": 1,
+   "psychology": 1,
+   "trend-framework": 1
+  },
+  "freq": 3,
+  "variants": [
+   "education"
+  ]
+ },
+ "ego": {
+  "categories": {
+   "behavioral-bias": 7,
+   "psychology": 3
+  },
+  "freq": 10,
+  "variants": [
+   "ego"
+  ]
+ },
+ "elite-endorsement": {
+  "categories": {
+   "behavioral-bias": 2,
+   "psychology": 2
+  },
+  "freq": 4,
+  "variants": [
+   "elite-endorsement"
+  ]
+ },
+ "emotion": {
+  "categories": {
+   "behavioral-bias": 1,
+   "psychology": 2
+  },
+  "freq": 3,
+  "variants": [
+   "emotion"
+  ]
+ },
+ "emotional-control": {
+  "categories": {
+   "psychology": 5
+  },
+  "freq": 5,
+  "variants": [
+   "emotion-control",
+   "emotional-control"
+  ]
+ },
+ "endorsement": {
+  "categories": {
+   "behavioral-bias": 2,
+   "psychology": 1
+  },
+  "freq": 3,
+  "variants": [
+   "endorsement"
+  ]
+ },
+ "entry-timing": {
+  "categories": {
+   "price-action": 2,
+   "psychology": 1
+  },
+  "freq": 3,
+  "variants": [
+   "entry-timing"
+  ]
+ },
+ "equity": {
+  "categories": {
+   "behavioral-bias": 18,
+   "continuation": 2,
+   "general": 14,
+   "india-context": 3,
+   "price-action": 16,
+   "psychology": 28,
+   "reversal": 4,
+   "risk": 19,
+   "trend-framework": 16,
+   "volume": 6
+  },
+  "freq": 126,
+  "variants": [
+   "equities",
+   "equity"
+  ]
+ },
+ "escalation": {
+  "categories": {
+   "behavioral-bias": 25,
+   "general": 1,
+   "psychology": 15
+  },
+  "freq": 41,
+  "variants": [
+   "escalation"
+  ]
+ },
+ "escalation-of-commitment": {
+  "categories": {
+   "behavioral-bias": 8,
+   "psychology": 1,
+   "risk": 2
+  },
+  "freq": 11,
+  "variants": [
+   "escalating-commitment",
+   "escalation-of-commitment"
+  ]
+ },
+ "euphoria": {
+  "categories": {
+   "behavioral-bias": 11,
+   "psychology": 12,
+   "reversal": 1
+  },
+  "freq": 24,
+  "variants": [
+   "euphoria"
+  ]
+ },
+ "exaggeration": {
+  "categories": {
+   "behavioral-bias": 3,
+   "psychology": 1
+  },
+  "freq": 4,
+  "variants": [
+   "exaggeration"
+  ]
+ },
+ "exchange": {
+  "categories": {
+   "general": 1,
+   "india-context": 2,
+   "price-action": 1
+  },
+  "freq": 4,
+  "variants": [
+   "exchange"
+  ]
+ },
+ "execution": {
+  "categories": {
+   "behavioral-bias": 1,
+   "general": 1,
+   "price-action": 3,
+   "psychology": 1,
+   "risk": 7
+  },
+  "freq": 13,
+  "variants": [
+   "execution"
+  ]
+ },
+ "exhaustion": {
+  "categories": {
+   "price-action": 1,
+   "psychology": 8,
+   "reversal": 2
+  },
+  "freq": 11,
+  "variants": [
+   "exhaustion"
+  ]
+ },
+ "exit": {
+  "categories": {
+   "behavioral-bias": 1,
+   "price-action": 1,
+   "psychology": 2
+  },
+  "freq": 4,
+  "variants": [
+   "exit"
+  ]
+ },
+ "exit-timing": {
+  "categories": {
+   "risk": 1,
+   "trend-framework": 2
+  },
+  "freq": 3,
+  "variants": [
+   "exit-timing"
+  ]
+ },
+ "expectation": {
+  "categories": {
+   "psychology": 4
+  },
+  "freq": 4,
+  "variants": [
+   "expectation",
+   "expectations"
+  ]
+ },
+ "experience": {
+  "categories": {
+   "behavioral-bias": 2,
+   "trend-framework": 1
+  },
+  "freq": 3,
+  "variants": [
+   "experience"
+  ]
+ },
+ "expiry": {
+  "categories": {
+   "india-context": 2,
+   "options": 1
+  },
+  "freq": 3,
+  "variants": [
+   "expiry"
+  ]
+ },
+ "expiry-day": {
+  "categories": {
+   "india-context": 1,
+   "options": 1,
+   "risk": 2
+  },
+  "freq": 4,
+  "variants": [
+   "expiry-day"
+  ]
+ },
+ "exploitation": {
+  "categories": {
+   "behavioral-bias": 2,
+   "psychology": 2
+  },
+  "freq": 4,
+  "variants": [
+   "exploitation"
+  ]
+ },
+ "exposure": {
+  "categories": {
+   "psychology": 3,
+   "risk": 2
+  },
+  "freq": 5,
+  "variants": [
+   "exposure"
+  ]
+ },
+ "extrapolation": {
+  "categories": {
+   "behavioral-bias": 2,
+   "psychology": 1
+  },
+  "freq": 3,
+  "variants": [
+   "extrapolation"
+  ]
+ },
+ "extreme-sentiment": {
+  "categories": {
+   "behavioral-bias": 3,
+   "psychology": 4
+  },
+  "freq": 7,
+  "variants": [
+   "extreme-emotion",
+   "extreme-sentiment",
+   "sentiment-extremes"
+  ]
+ },
+ "extremes": {
+  "categories": {
+   "behavioral-bias": 3,
+   "psychology": 1
+  },
+  "freq": 4,
+  "variants": [
+   "extremes"
+  ]
+ },
+ "fabricated-evidence": {
+  "categories": {
+   "behavioral-bias": 1,
+   "psychology": 2
+  },
+  "freq": 3,
+  "variants": [
+   "fabricated-evidence"
+  ]
+ },
+ "fabrication": {
+  "categories": {
+   "behavioral-bias": 5,
+   "psychology": 1
+  },
+  "freq": 6,
+  "variants": [
+   "fabrication"
+  ]
+ },
+ "fad": {
+  "categories": {
+   "behavioral-bias": 3
+  },
+  "freq": 3,
+  "variants": [
+   "fad"
+  ]
+ },
+ "fading-momentum": {
+  "categories": {
+   "psychology": 3
+  },
+  "freq": 3,
+  "variants": [
+   "fading-momentum"
+  ]
+ },
+ "false-authority": {
+  "categories": {
+   "behavioral-bias": 1,
+   "psychology": 2
+  },
+  "freq": 3,
+  "variants": [
+   "false-authority"
+  ]
+ },
+ "false-confession": {
+  "categories": {
+   "behavioral-bias": 2,
+   "psychology": 1
+  },
+  "freq": 3,
+  "variants": [
+   "false-confession"
+  ]
+ },
+ "false-precision": {
+  "categories": {
+   "behavioral-bias": 4
+  },
+  "freq": 4,
+  "variants": [
+   "false-precision"
+  ]
+ },
+ "false-signal": {
+  "categories": {
+   "behavioral-bias": 4,
+   "psychology": 2
+  },
+  "freq": 6,
+  "variants": [
+   "false-signal"
+  ]
+ },
+ "fanaticism": {
+  "categories": {
+   "behavioral-bias": 7,
+   "psychology": 2
+  },
+  "freq": 9,
+  "variants": [
+   "fanaticism",
+   "zealotry"
+  ]
+ },
+ "fashion": {
+  "categories": {
+   "behavioral-bias": 3
+  },
+  "freq": 3,
+  "variants": [
+   "fashion"
+  ]
+ },
+ "fatigue": {
+  "categories": {
+   "psychology": 3
+  },
+  "freq": 3,
+  "variants": [
+   "fatigue"
+  ]
+ },
+ "fear": {
+  "categories": {
+   "behavioral-bias": 63,
+   "price-action": 2,
+   "psychology": 88,
+   "reversal": 1,
+   "risk": 6
+  },
+  "freq": 160,
+  "variants": [
+   "fear"
+  ]
+ },
+ "feedback-loop": {
+  "categories": {
+   "behavioral-bias": 1,
+   "psychology": 2
+  },
+  "freq": 3,
+  "variants": [
+   "feedback-loop"
+  ]
+ },
+ "flattery": {
+  "categories": {
+   "behavioral-bias": 2,
+   "psychology": 1
+  },
+  "freq": 3,
+  "variants": [
+   "flattery"
+  ]
+ },
+ "flexibility": {
+  "categories": {
+   "behavioral-bias": 1,
+   "psychology": 1,
+   "trend-framework": 1
+  },
+  "freq": 3,
+  "variants": [
+   "flexibility"
+  ]
+ },
+ "flight": {
+  "categories": {
+   "behavioral-bias": 2,
+   "psychology": 1
+  },
+  "freq": 3,
+  "variants": [
+   "flight"
+  ]
+ },
+ "floating-supply": {
+  "categories": {
+   "price-action": 2,
+   "trend-framework": 1
+  },
+  "freq": 3,
+  "variants": [
+   "floating-supply"
+  ]
+ },
+ "floor-trader": {
+  "categories": {
+   "general": 1,
+   "price-action": 1,
+   "psychology": 1,
+   "volume": 1
+  },
+  "freq": 4,
+  "variants": [
+   "floor-trader",
+   "floor-traders"
+  ]
+ },
+ "folklore": {
+  "categories": {
+   "behavioral-bias": 7,
+   "general": 2,
+   "psychology": 9
+  },
+  "freq": 18,
+  "variants": [
+   "folklore"
+  ]
+ },
+ "fomo": {
+  "categories": {
+   "behavioral-bias": 31,
+   "psychology": 14,
+   "trend-framework": 1
+  },
+  "freq": 46,
+  "variants": [
+   "fomo"
+  ]
+ },
+ "forced-confession": {
+  "categories": {
+   "behavioral-bias": 1,
+   "psychology": 2
+  },
+  "freq": 3,
+  "variants": [
+   "forced-confession"
+  ]
+ },
+ "forecasting": {
+  "categories": {
+   "behavioral-bias": 3,
+   "general": 4,
+   "indicator": 1,
+   "trend-framework": 4
+  },
+  "freq": 12,
+  "variants": [
+   "forecasting"
+  ]
+ },
+ "forward-looking": {
+  "categories": {
+   "psychology": 1,
+   "trend-framework": 2
+  },
+  "freq": 3,
+  "variants": [
+   "forward-looking"
+  ]
+ },
+ "four-leg": {
+  "categories": {
+   "options": 4
+  },
+  "freq": 4,
+  "variants": [
+   "four-leg"
+  ]
+ },
+ "fragility": {
+  "categories": {
+   "behavioral-bias": 1,
+   "psychology": 2
+  },
+  "freq": 3,
+  "variants": [
+   "fragility"
+  ]
+ },
+ "fraud": {
+  "categories": {
+   "behavioral-bias": 25,
+   "general": 7,
+   "psychology": 12,
+   "risk": 11
+  },
+  "freq": 55,
+  "variants": [
+   "fraud"
+  ]
+ },
+ "fraud-exposure": {
+  "categories": {
+   "psychology": 2,
+   "risk": 1
+  },
+  "freq": 3,
+  "variants": [
+   "fraud-exposure"
+  ]
+ },
+ "fundamental": {
+  "categories": {
+   "general": 5,
+   "indicator": 1,
+   "psychology": 5,
+   "trend-framework": 2
+  },
+  "freq": 13,
+  "variants": [
+   "fundamental",
+   "fundamentals"
+  ]
+ },
+ "fundamental-analysis": {
+  "categories": {
+   "behavioral-bias": 1,
+   "general": 6,
+   "risk": 1
+  },
+  "freq": 8,
+  "variants": [
+   "fundamental-analysis"
+  ]
+ },
+ "futures": {
+  "categories": {
+   "options": 6,
+   "risk": 1
+  },
+  "freq": 7,
+  "variants": [
+   "futures"
+  ]
+ },
+ "gamblers-fallacy": {
+  "categories": {
+   "behavioral-bias": 3
+  },
+  "freq": 3,
+  "variants": [
+   "gamblers-fallacy"
+  ]
+ },
+ "gambling": {
+  "categories": {
+   "behavioral-bias": 1,
+   "psychology": 6,
+   "risk": 2
+  },
+  "freq": 9,
+  "variants": [
+   "gambling"
+  ]
+ },
+ "general-market": {
+  "categories": {
+   "behavioral-bias": 1,
+   "price-action": 1,
+   "psychology": 9,
+   "trend-framework": 2
+  },
+  "freq": 13,
+  "variants": [
+   "general-market"
+  ]
+ },
+ "get-rich-quick": {
+  "categories": {
+   "behavioral-bias": 4
+  },
+  "freq": 4,
+  "variants": [
+   "get-rich-quick"
+  ]
+ },
+ "gossip": {
+  "categories": {
+   "behavioral-bias": 2,
+   "general": 1
+  },
+  "freq": 3,
+  "variants": [
+   "gossip"
+  ]
+ },
+ "governance": {
+  "categories": {
+   "risk": 3
+  },
+  "freq": 3,
+  "variants": [
+   "governance"
+  ]
+ },
+ "greed": {
+  "categories": {
+   "behavioral-bias": 100,
+   "general": 4,
+   "price-action": 2,
+   "psychology": 45,
+   "reversal": 2,
+   "risk": 4,
+   "trend-framework": 1
+  },
+  "freq": 158,
+  "variants": [
+   "greed"
+  ]
+ },
+ "grievance": {
+  "categories": {
+   "india-context": 3
+  },
+  "freq": 3,
+  "variants": [
+   "grievance"
+  ]
+ },
+ "group-psychology": {
+  "categories": {
+   "behavioral-bias": 2,
+   "psychology": 1
+  },
+  "freq": 3,
+  "variants": [
+   "group-psychology"
+  ]
+ },
+ "groupthink": {
+  "categories": {
+   "behavioral-bias": 27,
+   "psychology": 13
+  },
+  "freq": 40,
+  "variants": [
+   "group-think",
+   "groupthink"
+  ]
+ },
+ "guesswork": {
+  "categories": {
+   "behavioral-bias": 1,
+   "psychology": 2,
+   "risk": 1
+  },
+  "freq": 4,
+  "variants": [
+   "guesswork"
+  ]
+ },
+ "gullibility": {
+  "categories": {
+   "behavioral-bias": 4,
+   "psychology": 2
+  },
+  "freq": 6,
+  "variants": [
+   "gullibility"
+  ]
+ },
+ "guru-worship": {
+  "categories": {
+   "behavioral-bias": 1,
+   "psychology": 3
+  },
+  "freq": 4,
+  "variants": [
+   "guru-worship"
+  ]
+ },
+ "halo-effect": {
+  "categories": {
+   "behavioral-bias": 11,
+   "psychology": 2
+  },
+  "freq": 13,
+  "variants": [
+   "halo-effect"
+  ]
+ },
+ "hedge": {
+  "categories": {
+   "options": 3,
+   "risk": 1
+  },
+  "freq": 4,
+  "variants": [
+   "hedge"
+  ]
+ },
+ "herd": {
+  "categories": {
+   "behavioral-bias": 14,
+   "psychology": 5
+  },
+  "freq": 19,
+  "variants": [
+   "herd"
+  ]
+ },
+ "herd-behavior": {
+  "categories": {
+   "behavioral-bias": 64,
+   "psychology": 41
+  },
+  "freq": 105,
+  "variants": [
+   "herd-behavior",
+   "herd-behaviour",
+   "herd-following",
+   "herd-influence",
+   "herd-mentality"
+  ]
+ },
+ "herding": {
+  "categories": {
+   "behavioral-bias": 8
+  },
+  "freq": 8,
+  "variants": [
+   "herding"
+  ]
+ },
+ "hero-worship": {
+  "categories": {
+   "behavioral-bias": 3,
+   "psychology": 2
+  },
+  "freq": 5,
+  "variants": [
+   "hero-worship"
+  ]
+ },
+ "higher-high": {
+  "categories": {
+   "price-action": 1,
+   "trend-framework": 2
+  },
+  "freq": 3,
+  "variants": [
+   "higher-high",
+   "higher-highs"
+  ]
+ },
+ "higher-low": {
+  "categories": {
+   "continuation": 1,
+   "reversal": 1,
+   "trend-framework": 3
+  },
+  "freq": 5,
+  "variants": [
+   "higher-low",
+   "higher-lows",
+   "lower-highs"
+  ]
+ },
+ "hindsight": {
+  "categories": {
+   "behavioral-bias": 3,
+   "general": 1,
+   "psychology": 1
+  },
+  "freq": 5,
+  "variants": [
+   "hindsight"
+  ]
+ },
+ "hindsight-bias": {
+  "categories": {
+   "behavioral-bias": 6,
+   "psychology": 2
+  },
+  "freq": 8,
+  "variants": [
+   "hindsight-bias"
+  ]
+ },
+ "historical": {
+  "categories": {
+   "behavioral-bias": 39,
+   "general": 22,
+   "price-action": 4,
+   "psychology": 46,
+   "reversal": 1,
+   "risk": 5,
+   "trend-framework": 4,
+   "volume": 1
+  },
+  "freq": 122,
+  "variants": [
+   "historical",
+   "history"
+  ]
+ },
+ "historical-analogy": {
+  "categories": {
+   "behavioral-bias": 1,
+   "general": 1,
+   "psychology": 2,
+   "trend-framework": 2
+  },
+  "freq": 6,
+  "variants": [
+   "historical-analogy",
+   "historical-parallel"
+  ]
+ },
+ "historical-example": {
+  "categories": {
+   "behavioral-bias": 2,
+   "psychology": 5,
+   "trend-framework": 1
+  },
+  "freq": 8,
+  "variants": [
+   "historical-example"
+  ]
+ },
+ "hoax": {
+  "categories": {
+   "behavioral-bias": 2,
+   "psychology": 1
+  },
+  "freq": 3,
+  "variants": [
+   "hoax"
+  ]
+ },
+ "honor-code": {
+  "categories": {
+   "behavioral-bias": 1,
+   "psychology": 2
+  },
+  "freq": 3,
+  "variants": [
+   "honor-code"
+  ]
+ },
+ "hope": {
+  "categories": {
+   "behavioral-bias": 5,
+   "psychology": 4
+  },
+  "freq": 9,
+  "variants": [
+   "hope"
+  ]
+ },
+ "house-edge": {
+  "categories": {
+   "psychology": 2,
+   "risk": 1
+  },
+  "freq": 3,
+  "variants": [
+   "house-edge"
+  ]
+ },
+ "hubris": {
+  "categories": {
+   "behavioral-bias": 3,
+   "general": 1,
+   "psychology": 1
+  },
+  "freq": 5,
+  "variants": [
+   "hubris"
+  ]
+ },
+ "human-nature": {
+  "categories": {
+   "psychology": 3
+  },
+  "freq": 3,
+  "variants": [
+   "human-nature"
+  ]
+ },
+ "hunch": {
+  "categories": {
+   "behavioral-bias": 3,
+   "psychology": 2
+  },
+  "freq": 5,
+  "variants": [
+   "hunch",
+   "hunches"
+  ]
+ },
+ "hype": {
+  "categories": {
+   "behavioral-bias": 11,
+   "psychology": 2
+  },
+  "freq": 13,
+  "variants": [
+   "hype"
+  ]
+ },
+ "hysteria": {
+  "categories": {
+   "behavioral-bias": 2,
+   "psychology": 4
+  },
+  "freq": 6,
+  "variants": [
+   "hysteria"
+  ]
+ },
+ "ignorance": {
+  "categories": {
+   "behavioral-bias": 1,
+   "psychology": 2
+  },
+  "freq": 3,
+  "variants": [
+   "ignorance"
+  ]
+ },
+ "illiquidity": {
+  "categories": {
+   "psychology": 3,
+   "risk": 3
+  },
+  "freq": 6,
+  "variants": [
+   "illiquid",
+   "illiquidity"
+  ]
+ },
+ "illusion": {
+  "categories": {
+   "behavioral-bias": 3,
+   "psychology": 1
+  },
+  "freq": 4,
+  "variants": [
+   "illusion"
+  ]
+ },
+ "imagination": {
+  "categories": {
+   "behavioral-bias": 1,
+   "psychology": 2
+  },
+  "freq": 3,
+  "variants": [
+   "imagination"
+  ]
+ },
+ "imitation": {
+  "categories": {
+   "behavioral-bias": 11,
+   "psychology": 4
+  },
+  "freq": 15,
+  "variants": [
+   "imitation"
+  ]
+ },
+ "impatience": {
+  "categories": {
+   "behavioral-bias": 2,
+   "psychology": 1
+  },
+  "freq": 3,
+  "variants": [
+   "impatience"
+  ]
+ },
+ "impunity": {
+  "categories": {
+   "behavioral-bias": 1,
+   "psychology": 1,
+   "risk": 3
+  },
+  "freq": 5,
+  "variants": [
+   "impunity"
+  ]
+ },
+ "in-group": {
+  "categories": {
+   "behavioral-bias": 1,
+   "general": 1,
+   "psychology": 1
+  },
+  "freq": 3,
+  "variants": [
+   "in-group"
+  ]
+ },
+ "in-group-out-group": {
+  "categories": {
+   "behavioral-bias": 1,
+   "psychology": 2
+  },
+  "freq": 3,
+  "variants": [
+   "in-group-out-group"
+  ]
+ },
+ "incentive": {
+  "categories": {
+   "behavioral-bias": 3
+  },
+  "freq": 3,
+  "variants": [
+   "incentive",
+   "incentives"
+  ]
+ },
+ "indecision": {
+  "categories": {
+   "behavioral-bias": 3,
+   "psychology": 2
+  },
+  "freq": 5,
+  "variants": [
+   "hesitation",
+   "indecision"
+  ]
+ },
+ "independence": {
+  "categories": {
+   "behavioral-bias": 1,
+   "psychology": 2,
+   "risk": 1
+  },
+  "freq": 4,
+  "variants": [
+   "independence"
+  ]
+ },
+ "index": {
+  "categories": {
+   "trend-framework": 5
+  },
+  "freq": 5,
+  "variants": [
+   "index"
+  ]
+ },
+ "india": {
+  "categories": {
+   "india-context": 4,
+   "options": 2,
+   "risk": 2
+  },
+  "freq": 8,
+  "variants": [
+   "india"
+  ]
+ },
+ "individual": {
+  "categories": {
+   "behavioral-bias": 7,
+   "psychology": 4
+  },
+  "freq": 11,
+  "variants": [
+   "individual"
+  ]
+ },
+ "individual-psychology": {
+  "categories": {
+   "behavioral-bias": 1,
+   "psychology": 5
+  },
+  "freq": 6,
+  "variants": [
+   "individual-psychology"
+  ]
+ },
+ "individual-stock": {
+  "categories": {
+   "behavioral-bias": 1,
+   "continuation": 1,
+   "general": 1,
+   "psychology": 1,
+   "reversal": 1,
+   "trend-framework": 1
+  },
+  "freq": 6,
+  "variants": [
+   "individual-stock",
+   "individual-stocks",
+   "single-stock"
+  ]
+ },
+ "industrial-average": {
+  "categories": {
+   "reversal": 1,
+   "trend-framework": 4
+  },
+  "freq": 5,
+  "variants": [
+   "industrial-average"
+  ]
+ },
+ "industrials": {
+  "categories": {
+   "general": 1,
+   "price-action": 1,
+   "trend-framework": 2
+  },
+  "freq": 4,
+  "variants": [
+   "industrials"
+  ]
+ },
+ "inflation": {
+  "categories": {
+   "behavioral-bias": 1,
+   "general": 2,
+   "psychology": 2
+  },
+  "freq": 5,
+  "variants": [
+   "inflation"
+  ]
+ },
+ "influence": {
+  "categories": {
+   "behavioral-bias": 1,
+   "psychology": 2
+  },
+  "freq": 3,
+  "variants": [
+   "influence"
+  ]
+ },
+ "information-asymmetry": {
+  "categories": {
+   "general": 2,
+   "psychology": 1,
+   "risk": 1
+  },
+  "freq": 4,
+  "variants": [
+   "asymmetric-information",
+   "information-asymmetry"
+  ]
+ },
+ "insider": {
+  "categories": {
+   "behavioral-bias": 7,
+   "general": 1,
+   "psychology": 3,
+   "trend-framework": 3,
+   "volume": 1
+  },
+  "freq": 15,
+  "variants": [
+   "insider",
+   "insiders"
+  ]
+ },
+ "insider-buying": {
+  "categories": {
+   "general": 2,
+   "price-action": 2,
+   "psychology": 1,
+   "volume": 2
+  },
+  "freq": 7,
+  "variants": [
+   "inside-buying",
+   "insider-activity",
+   "insider-buying"
+  ]
+ },
+ "insider-information": {
+  "categories": {
+   "behavioral-bias": 3,
+   "general": 1,
+   "price-action": 1,
+   "psychology": 4,
+   "trend-framework": 2
+  },
+  "freq": 11,
+  "variants": [
+   "inside-information",
+   "insider-information",
+   "insider-knowledge"
+  ]
+ },
+ "insider-selling": {
+  "categories": {
+   "behavioral-bias": 2,
+   "general": 2,
+   "price-action": 1,
+   "psychology": 5,
+   "reversal": 4
+  },
+  "freq": 14,
+  "variants": [
+   "insider-selling"
+  ]
+ },
+ "institutional": {
+  "categories": {
+   "behavioral-bias": 4,
+   "general": 4,
+   "psychology": 7,
+   "risk": 1
+  },
+  "freq": 16,
+  "variants": [
+   "institution",
+   "institutional",
+   "institutions"
+  ]
+ },
+ "institutional-bias": {
+  "categories": {
+   "behavioral-bias": 4,
+   "continuation": 1,
+   "psychology": 1
+  },
+  "freq": 6,
+  "variants": [
+   "institutional-bias",
+   "systemic-bias"
+  ]
+ },
+ "instrument": {
+  "categories": {
+   "general": 1,
+   "india-context": 2
+  },
+  "freq": 3,
+  "variants": [
+   "instrument"
+  ]
+ },
+ "intervention": {
+  "categories": {
+   "psychology": 3
+  },
+  "freq": 3,
+  "variants": [
+   "intervention"
+  ]
+ },
+ "intuition": {
+  "categories": {
+   "psychology": 6,
+   "trend-framework": 1
+  },
+  "freq": 7,
+  "variants": [
+   "intuition"
+  ]
+ },
+ "investor": {
+  "categories": {
+   "behavioral-bias": 1,
+   "psychology": 1,
+   "trend-framework": 1
+  },
+  "freq": 3,
+  "variants": [
+   "investor",
+   "investors"
+  ]
+ },
+ "investor-protection": {
+  "categories": {
+   "general": 1,
+   "india-context": 6
+  },
+  "freq": 7,
+  "variants": [
+   "investor-protection"
+  ]
+ },
+ "ipo": {
+  "categories": {
+   "behavioral-bias": 2,
+   "india-context": 2,
+   "psychology": 1
+  },
+  "freq": 5,
+  "variants": [
+   "ipo"
+  ]
+ },
+ "irrationality": {
+  "categories": {
+   "behavioral-bias": 1,
+   "psychology": 2
+  },
+  "freq": 3,
+  "variants": [
+   "irrationality"
+  ]
+ },
+ "itm": {
+  "categories": {
+   "options": 6
+  },
+  "freq": 6,
+  "variants": [
+   "itm"
+  ]
+ },
+ "judgment": {
+  "categories": {
+   "behavioral-bias": 3,
+   "psychology": 1,
+   "risk": 1
+  },
+  "freq": 5,
+  "variants": [
+   "judgment"
+  ]
+ },
+ "kyc": {
+  "categories": {
+   "india-context": 4,
+   "risk": 2
+  },
+  "freq": 6,
+  "variants": [
+   "kyc"
+  ]
+ },
+ "laggard": {
+  "categories": {
+   "behavioral-bias": 1,
+   "continuation": 1,
+   "trend-framework": 1
+  },
+  "freq": 3,
+  "variants": [
+   "laggard",
+   "laggards"
+  ]
+ },
+ "large-cap": {
+  "categories": {
+   "price-action": 1,
+   "psychology": 2,
+   "reversal": 1,
+   "trend-framework": 1,
+   "volume": 1
+  },
+  "freq": 6,
+  "variants": [
+   "large-cap",
+   "large-capital"
+  ]
+ },
+ "large-holder": {
+  "categories": {
+   "options": 1,
+   "psychology": 2
+  },
+  "freq": 3,
+  "variants": [
+   "large-holder",
+   "large-holders"
+  ]
+ },
+ "large-position": {
+  "categories": {
+   "price-action": 1,
+   "risk": 2
+  },
+  "freq": 3,
+  "variants": [
+   "large-position"
+  ]
+ },
+ "leader": {
+  "categories": {
+   "price-action": 1,
+   "psychology": 1,
+   "reversal": 2,
+   "trend-framework": 2,
+   "volume": 2
+  },
+  "freq": 8,
+  "variants": [
+   "leader",
+   "leaders"
+  ]
+ },
+ "leadership": {
+  "categories": {
+   "behavioral-bias": 2,
+   "psychology": 11,
+   "trend-framework": 1,
+   "volume": 1
+  },
+  "freq": 15,
+  "variants": [
+   "leadership"
+  ]
+ },
+ "leading-indicator": {
+  "categories": {
+   "general": 1,
+   "indicator": 2,
+   "trend-framework": 3
+  },
+  "freq": 6,
+  "variants": [
+   "leading-indicator"
+  ]
+ },
+ "leading-stocks": {
+  "categories": {
+   "general": 1,
+   "price-action": 2
+  },
+  "freq": 3,
+  "variants": [
+   "leading-stocks"
+  ]
+ },
+ "legacy": {
+  "categories": {
+   "behavioral-bias": 1,
+   "general": 3,
+   "psychology": 1
+  },
+  "freq": 5,
+  "variants": [
+   "legacy"
+  ]
+ },
+ "legend": {
+  "categories": {
+   "behavioral-bias": 1,
+   "psychology": 4
+  },
+  "freq": 5,
+  "variants": [
+   "legend"
+  ]
+ },
+ "leverage": {
+  "categories": {
+   "behavioral-bias": 2,
+   "options": 1,
+   "price-action": 2,
+   "risk": 3
+  },
+  "freq": 8,
+  "variants": [
+   "leverage"
+  ]
+ },
+ "limit-order": {
+  "categories": {
+   "behavioral-bias": 1,
+   "risk": 1,
+   "trend-framework": 1
+  },
+  "freq": 3,
+  "variants": [
+   "limit-order"
+  ]
+ },
+ "limitation": {
+  "categories": {
+   "general": 2,
+   "indicator": 1
+  },
+  "freq": 3,
+  "variants": [
+   "limitation",
+   "limitations"
+  ]
+ },
+ "limited-risk": {
+  "categories": {
+   "options": 4
+  },
+  "freq": 4,
+  "variants": [
+   "limited-risk"
+  ]
+ },
+ "line": {
+  "categories": {
+   "price-action": 1,
+   "trend-framework": 7
+  },
+  "freq": 8,
+  "variants": [
+   "line"
+  ]
+ },
+ "line-of-least-resistance": {
+  "categories": {
+   "price-action": 1,
+   "reversal": 1,
+   "risk": 1,
+   "trend-framework": 2
+  },
+  "freq": 5,
+  "variants": [
+   "line-of-least-resistance"
+  ]
+ },
+ "liquidation": {
+  "categories": {
+   "price-action": 2,
+   "psychology": 2,
+   "trend-framework": 1
+  },
+  "freq": 5,
+  "variants": [
+   "liquidation"
+  ]
+ },
+ "liquidity": {
+  "categories": {
+   "general": 3,
+   "india-context": 1,
+   "price-action": 6,
+   "psychology": 2,
+   "risk": 6
+  },
+  "freq": 18,
+  "variants": [
+   "liquidity"
+  ]
+ },
+ "liquidity-crisis": {
+  "categories": {
+   "general": 1,
+   "indicator": 2,
+   "psychology": 1,
+   "risk": 1
+  },
+  "freq": 5,
+  "variants": [
+   "credit-crunch",
+   "liquidity-crisis",
+   "liquidity-squeeze"
+  ]
+ },
+ "long-horizon": {
+  "categories": {
+   "behavioral-bias": 5,
+   "general": 3,
+   "psychology": 2
+  },
+  "freq": 10,
+  "variants": [
+   "long-horizon",
+   "short-horizon"
+  ]
+ },
+ "long-short": {
+  "categories": {
+   "behavioral-bias": 2,
+   "risk": 1
+  },
+  "freq": 3,
+  "variants": [
+   "long-short"
+  ]
+ },
+ "long-timeframe": {
+  "categories": {
+   "behavioral-bias": 4,
+   "general": 1,
+   "psychology": 2
+  },
+  "freq": 7,
+  "variants": [
+   "long-timeframe"
+  ]
+ },
+ "longterm": {
+  "categories": {
+   "behavioral-bias": 5
+  },
+  "freq": 5,
+  "variants": [
+   "longterm"
+  ]
+ },
+ "losing-streak": {
+  "categories": {
+   "behavioral-bias": 1,
+   "psychology": 2
+  },
+  "freq": 3,
+  "variants": [
+   "losing-streak"
+  ]
+ },
+ "loss": {
+  "categories": {
+   "behavioral-bias": 1,
+   "price-action": 1,
+   "psychology": 2
+  },
+  "freq": 4,
+  "variants": [
+   "loss",
+   "losses"
+  ]
+ },
+ "loss-aversion": {
+  "categories": {
+   "behavioral-bias": 10,
+   "psychology": 7,
+   "risk": 5
+  },
+  "freq": 22,
+  "variants": [
+   "loss-aversion"
+  ]
+ },
+ "loss-cutting": {
+  "categories": {
+   "behavioral-bias": 1,
+   "psychology": 1,
+   "risk": 1
+  },
+  "freq": 3,
+  "variants": [
+   "loss-cutting"
+  ]
+ },
+ "macro": {
+  "categories": {
+   "behavioral-bias": 1,
+   "general": 6,
+   "indicator": 3,
+   "psychology": 7,
+   "risk": 1,
+   "trend-framework": 9
+  },
+  "freq": 27,
+  "variants": [
+   "macro"
+  ]
+ },
+ "major-swing": {
+  "categories": {
+   "reversal": 1,
+   "trend-framework": 6,
+   "volume": 1
+  },
+  "freq": 8,
+  "variants": [
+   "big-swing",
+   "major-swing"
+  ]
+ },
+ "mania": {
+  "categories": {
+   "behavioral-bias": 43,
+   "general": 4,
+   "psychology": 45,
+   "reversal": 1,
+   "risk": 2
+  },
+  "freq": 95,
+  "variants": [
+   "mania"
+  ]
+ },
+ "manipulation": {
+  "categories": {
+   "behavioral-bias": 20,
+   "continuation": 1,
+   "general": 22,
+   "price-action": 18,
+   "psychology": 17,
+   "risk": 6,
+   "trend-framework": 10,
+   "volume": 3
+  },
+  "freq": 97,
+  "variants": [
+   "manipulation"
+  ]
+ },
+ "margin": {
+  "categories": {
+   "behavioral-bias": 2,
+   "general": 5,
+   "options": 1,
+   "psychology": 4,
+   "risk": 22,
+   "trend-framework": 1
+  },
+  "freq": 35,
+  "variants": [
+   "margin"
+  ]
+ },
+ "markdown": {
+  "categories": {
+   "price-action": 1,
+   "trend-framework": 1,
+   "volume": 1
+  },
+  "freq": 3,
+  "variants": [
+   "markdown"
+  ]
+ },
+ "market-mechanics": {
+  "categories": {
+   "general": 2,
+   "price-action": 1,
+   "risk": 1
+  },
+  "freq": 4,
+  "variants": [
+   "market-mechanics",
+   "market-microstructure"
+  ]
+ },
+ "market-order": {
+  "categories": {
+   "behavioral-bias": 1,
+   "risk": 3,
+   "trend-framework": 1
+  },
+  "freq": 5,
+  "variants": [
+   "market-order"
+  ]
+ },
+ "market-structure": {
+  "categories": {
+   "general": 11,
+   "psychology": 2,
+   "risk": 1,
+   "trend-framework": 1
+  },
+  "freq": 15,
+  "variants": [
+   "market-structure"
+  ]
+ },
+ "markup": {
+  "categories": {
+   "general": 1,
+   "price-action": 5,
+   "trend-framework": 2
+  },
+  "freq": 8,
+  "variants": [
+   "markup"
+  ]
+ },
+ "mass-delusion": {
+  "categories": {
+   "behavioral-bias": 3,
+   "psychology": 2
+  },
+  "freq": 5,
+  "variants": [
+   "collective-delusion",
+   "group-delusion",
+   "mass-delusion"
+  ]
+ },
+ "mass-hysteria": {
+  "categories": {
+   "behavioral-bias": 4,
+   "psychology": 4
+  },
+  "freq": 8,
+  "variants": [
+   "mass-hysteria"
+  ]
+ },
+ "mass-psychology": {
+  "categories": {
+   "psychology": 3
+  },
+  "freq": 3,
+  "variants": [
+   "mass-psychology"
+  ]
+ },
+ "matched-orders": {
+  "categories": {
+   "general": 3,
+   "risk": 1
+  },
+  "freq": 4,
+  "variants": [
+   "matched-orders"
+  ]
+ },
+ "mean-reversion": {
+  "categories": {
+   "behavioral-bias": 5,
+   "general": 1
+  },
+  "freq": 6,
+  "variants": [
+   "mean-reversion"
+  ]
+ },
+ "medieval": {
+  "categories": {
+   "behavioral-bias": 4,
+   "psychology": 1,
+   "risk": 1
+  },
+  "freq": 6,
+  "variants": [
+   "medieval"
+  ]
+ },
+ "mindset": {
+  "categories": {
+   "behavioral-bias": 1,
+   "psychology": 5
+  },
+  "freq": 6,
+  "variants": [
+   "mindset"
+  ]
+ },
+ "misattribution": {
+  "categories": {
+   "behavioral-bias": 1,
+   "general": 1,
+   "psychology": 1
+  },
+  "freq": 3,
+  "variants": [
+   "misattribution"
+  ]
+ },
+ "misinformation": {
+  "categories": {
+   "behavioral-bias": 2,
+   "psychology": 1
+  },
+  "freq": 3,
+  "variants": [
+   "misinformation"
+  ]
+ },
+ "mob": {
+  "categories": {
+   "behavioral-bias": 1,
+   "psychology": 2
+  },
+  "freq": 3,
+  "variants": [
+   "mob"
+  ]
+ },
+ "mob-behavior": {
+  "categories": {
+   "behavioral-bias": 5,
+   "psychology": 5
+  },
+  "freq": 10,
+  "variants": [
+   "mob-behavior"
+  ]
+ },
+ "mob-mentality": {
+  "categories": {
+   "behavioral-bias": 1,
+   "psychology": 2
+  },
+  "freq": 3,
+  "variants": [
+   "mob-mentality"
+  ]
+ },
+ "mob-psychology": {
+  "categories": {
+   "behavioral-bias": 2,
+   "psychology": 1
+  },
+  "freq": 3,
+  "variants": [
+   "mob-psychology"
+  ]
+ },
+ "momentum": {
+  "categories": {
+   "behavioral-bias": 7,
+   "continuation": 3,
+   "psychology": 4
+  },
+  "freq": 14,
+  "variants": [
+   "momentum"
+  ]
+ },
+ "money-market": {
+  "categories": {
+   "general": 1,
+   "indicator": 1,
+   "risk": 1
+  },
+  "freq": 3,
+  "variants": [
+   "money-market"
+  ]
+ },
+ "monopoly": {
+  "categories": {
+   "general": 2,
+   "price-action": 1,
+   "psychology": 1
+  },
+  "freq": 4,
+  "variants": [
+   "monopoly"
+  ]
+ },
+ "moral-hazard": {
+  "categories": {
+   "behavioral-bias": 1,
+   "psychology": 1,
+   "risk": 5
+  },
+  "freq": 7,
+  "variants": [
+   "moral-hazard"
+  ]
+ },
+ "motivated-reasoning": {
+  "categories": {
+   "behavioral-bias": 9,
+   "psychology": 1
+  },
+  "freq": 10,
+  "variants": [
+   "motivated-reasoning"
+  ]
+ },
+ "multi-timeframe": {
+  "categories": {
+   "psychology": 1,
+   "trend-framework": 3
+  },
+  "freq": 4,
+  "variants": [
+   "multi-timeframe"
+  ]
+ },
+ "mutual-fund": {
+  "categories": {
+   "behavioral-bias": 1,
+   "india-context": 4,
+   "risk": 1
+  },
+  "freq": 6,
+  "variants": [
+   "mutual-fund",
+   "mutual-funds"
+  ]
+ },
+ "mystique": {
+  "categories": {
+   "psychology": 5
+  },
+  "freq": 5,
+  "variants": [
+   "mystique"
+  ]
+ },
+ "myth-making": {
+  "categories": {
+   "behavioral-bias": 2,
+   "general": 1,
+   "psychology": 2
+  },
+  "freq": 5,
+  "variants": [
+   "legend-building",
+   "myth-making",
+   "mythmaking"
+  ]
+ },
+ "narrative": {
+  "categories": {
+   "behavioral-bias": 21,
+   "psychology": 18
+  },
+  "freq": 39,
+  "variants": [
+   "narrative"
+  ]
+ },
+ "narrative-driven": {
+  "categories": {
+   "behavioral-bias": 6
+  },
+  "freq": 6,
+  "variants": [
+   "narrative-driven"
+  ]
+ },
+ "narrative-fallacy": {
+  "categories": {
+   "behavioral-bias": 8,
+   "psychology": 1
+  },
+  "freq": 9,
+  "variants": [
+   "narrative-bias",
+   "narrative-fallacy"
+  ]
+ },
+ "narrative-shift": {
+  "categories": {
+   "behavioral-bias": 2,
+   "psychology": 3
+  },
+  "freq": 5,
+  "variants": [
+   "narrative-shift"
+  ]
+ },
+ "narrow-range": {
+  "categories": {
+   "price-action": 1,
+   "volume": 2
+  },
+  "freq": 3,
+  "variants": [
+   "narrow-range"
+  ]
+ },
+ "news": {
+  "categories": {
+   "behavioral-bias": 1,
+   "general": 5,
+   "price-action": 3,
+   "psychology": 2
+  },
+  "freq": 11,
+  "variants": [
+   "news"
+  ]
+ },
+ "news-catalyst": {
+  "categories": {
+   "risk": 3
+  },
+  "freq": 3,
+  "variants": [
+   "news-catalyst"
+  ]
+ },
+ "news-driven": {
+  "categories": {
+   "behavioral-bias": 2,
+   "price-action": 2,
+   "reversal": 1
+  },
+  "freq": 5,
+  "variants": [
+   "news-driven"
+  ]
+ },
+ "no-timeframe": {
+  "categories": {
+   "behavioral-bias": 3,
+   "psychology": 2
+  },
+  "freq": 5,
+  "variants": [
+   "no-timeframe"
+  ]
+ },
+ "noise": {
+  "categories": {
+   "behavioral-bias": 1,
+   "psychology": 2
+  },
+  "freq": 3,
+  "variants": [
+   "noise"
+  ]
+ },
+ "normalization": {
+  "categories": {
+   "behavioral-bias": 3,
+   "psychology": 1
+  },
+  "freq": 4,
+  "variants": [
+   "normalization"
+  ]
+ },
+ "obedience": {
+  "categories": {
+   "behavioral-bias": 1,
+   "psychology": 3
+  },
+  "freq": 4,
+  "variants": [
+   "obedience"
+  ]
+ },
+ "objectivity": {
+  "categories": {
+   "behavioral-bias": 3,
+   "risk": 2,
+   "trend-framework": 1
+  },
+  "freq": 6,
+  "variants": [
+   "objectivity"
+  ]
+ },
+ "obsession": {
+  "categories": {
+   "behavioral-bias": 5,
+   "psychology": 1
+  },
+  "freq": 6,
+  "variants": [
+   "obsession"
+  ]
+ },
+ "opportunism": {
+  "categories": {
+   "behavioral-bias": 2,
+   "psychology": 2,
+   "risk": 1
+  },
+  "freq": 5,
+  "variants": [
+   "opportunism"
+  ]
+ },
+ "opportunity-cost": {
+  "categories": {
+   "behavioral-bias": 1,
+   "psychology": 2,
+   "risk": 1
+  },
+  "freq": 4,
+  "variants": [
+   "opportunity-cost"
+  ]
+ },
+ "optimism": {
+  "categories": {
+   "behavioral-bias": 3,
+   "psychology": 1
+  },
+  "freq": 4,
+  "variants": [
+   "optimism"
+  ]
+ },
+ "options": {
+  "categories": {
+   "india-context": 1,
+   "options": 12,
+   "price-action": 1,
+   "risk": 1
+  },
+  "freq": 15,
+  "variants": [
+   "options"
+  ]
+ },
+ "order-flow": {
+  "categories": {
+   "general": 2,
+   "price-action": 3,
+   "volume": 1
+  },
+  "freq": 6,
+  "variants": [
+   "order-flow"
+  ]
+ },
+ "otm": {
+  "categories": {
+   "options": 8
+  },
+  "freq": 8,
+  "variants": [
+   "otm"
+  ]
+ },
+ "outcome-bias": {
+  "categories": {
+   "behavioral-bias": 4,
+   "psychology": 1
+  },
+  "freq": 5,
+  "variants": [
+   "outcome-bias"
+  ]
+ },
+ "outsider": {
+  "categories": {
+   "behavioral-bias": 1,
+   "general": 1,
+   "psychology": 1
+  },
+  "freq": 3,
+  "variants": [
+   "outsider"
+  ]
+ },
+ "overconfidence": {
+  "categories": {
+   "behavioral-bias": 46,
+   "psychology": 8,
+   "reversal": 1,
+   "risk": 3
+  },
+  "freq": 58,
+  "variants": [
+   "over-confidence",
+   "overconfidence"
+  ]
+ },
+ "overextension": {
+  "categories": {
+   "behavioral-bias": 4,
+   "psychology": 2
+  },
+  "freq": 6,
+  "variants": [
+   "overextension"
+  ]
+ },
+ "overreach": {
+  "categories": {
+   "behavioral-bias": 2,
+   "psychology": 1
+  },
+  "freq": 3,
+  "variants": [
+   "overreach"
+  ]
+ },
+ "oversubscription": {
+  "categories": {
+   "behavioral-bias": 3,
+   "psychology": 1
+  },
+  "freq": 4,
+  "variants": [
+   "oversubscription"
+  ]
+ },
+ "overtrading": {
+  "categories": {
+   "behavioral-bias": 6,
+   "price-action": 1,
+   "psychology": 3,
+   "risk": 8
+  },
+  "freq": 18,
+  "variants": [
+   "overtrading"
+  ]
+ },
+ "overvaluation": {
+  "categories": {
+   "behavioral-bias": 1,
+   "general": 1,
+   "risk": 1,
+   "trend-framework": 2
+  },
+  "freq": 5,
+  "variants": [
+   "overvaluation",
+   "undervaluation"
+  ]
+ },
+ "panic": {
+  "categories": {
+   "behavioral-bias": 18,
+   "general": 1,
+   "indicator": 1,
+   "price-action": 4,
+   "psychology": 30,
+   "reversal": 4,
+   "risk": 6,
+   "trend-framework": 6,
+   "volume": 1
+  },
+  "freq": 71,
+  "variants": [
+   "panic"
+  ]
+ },
+ "patience": {
+  "categories": {
+   "behavioral-bias": 1,
+   "continuation": 1,
+   "general": 2,
+   "psychology": 12,
+   "risk": 3,
+   "trend-framework": 1
+  },
+  "freq": 20,
+  "variants": [
+   "patience"
+  ]
+ },
+ "patronage": {
+  "categories": {
+   "behavioral-bias": 5,
+   "psychology": 1
+  },
+  "freq": 6,
+  "variants": [
+   "patronage"
+  ]
+ },
+ "pattern-seeking": {
+  "categories": {
+   "behavioral-bias": 4
+  },
+  "freq": 4,
+  "variants": [
+   "pattern-seeking"
+  ]
+ },
+ "peer-pressure": {
+  "categories": {
+   "behavioral-bias": 5,
+   "psychology": 1
+  },
+  "freq": 6,
+  "variants": [
+   "peer-pressure"
+  ]
+ },
+ "persistence": {
+  "categories": {
+   "behavioral-bias": 5,
+   "psychology": 2
+  },
+  "freq": 7,
+  "variants": [
+   "persistence"
+  ]
+ },
+ "persuasion": {
+  "categories": {
+   "behavioral-bias": 5,
+   "psychology": 3
+  },
+  "freq": 8,
+  "variants": [
+   "persuasion"
+  ]
+ },
+ "placebo": {
+  "categories": {
+   "behavioral-bias": 5,
+   "psychology": 3
+  },
+  "freq": 8,
+  "variants": [
+   "placebo"
+  ]
+ },
+ "ponzi-scheme": {
+  "categories": {
+   "behavioral-bias": 1,
+   "risk": 2
+  },
+  "freq": 3,
+  "variants": [
+   "ponzi-scheme"
+  ]
+ },
+ "pool": {
+  "categories": {
+   "behavioral-bias": 1,
+   "general": 2,
+   "price-action": 4,
+   "psychology": 1
+  },
+  "freq": 8,
+  "variants": [
+   "pool",
+   "pools"
+  ]
+ },
+ "pool-manipulation": {
+  "categories": {
+   "general": 2,
+   "price-action": 1,
+   "reversal": 1,
+   "trend-framework": 1
+  },
+  "freq": 5,
+  "variants": [
+   "pool-manipulation",
+   "pool-operation"
+  ]
+ },
+ "populism": {
+  "categories": {
+   "behavioral-bias": 1,
+   "psychology": 2
+  },
+  "freq": 3,
+  "variants": [
+   "populism"
+  ]
+ },
+ "position-holding": {
+  "categories": {
+   "general": 1,
+   "psychology": 2
+  },
+  "freq": 3,
+  "variants": [
+   "position-holding"
+  ]
+ },
+ "position-sizing": {
+  "categories": {
+   "behavioral-bias": 3,
+   "continuation": 1,
+   "psychology": 3,
+   "risk": 30,
+   "trend-framework": 1
+  },
+  "freq": 38,
+  "variants": [
+   "position-sizing"
+  ]
+ },
+ "position-trading": {
+  "categories": {
+   "risk": 1,
+   "trend-framework": 2
+  },
+  "freq": 3,
+  "variants": [
+   "position-trading"
+  ]
+ },
+ "power": {
+  "categories": {
+   "behavioral-bias": 2,
+   "general": 1,
+   "psychology": 1
+  },
+  "freq": 4,
+  "variants": [
+   "power"
+  ]
+ },
+ "premium": {
+  "categories": {
+   "general": 1,
+   "options": 1,
+   "price-action": 1,
+   "risk": 1,
+   "trend-framework": 1
+  },
+  "freq": 5,
+  "variants": [
+   "premium"
+  ]
+ },
+ "prestige": {
+  "categories": {
+   "behavioral-bias": 2,
+   "psychology": 2
+  },
+  "freq": 4,
+  "variants": [
+   "prestige"
+  ]
+ },
+ "price-action": {
+  "categories": {
+   "continuation": 2,
+   "general": 1,
+   "price-action": 4,
+   "trend-framework": 2,
+   "volume": 1
+  },
+  "freq": 10,
+  "variants": [
+   "price-action"
+  ]
+ },
+ "price-vs-value": {
+  "categories": {
+   "behavioral-bias": 1,
+   "general": 1,
+   "trend-framework": 1
+  },
+  "freq": 3,
+  "variants": [
+   "price-vs-value"
+  ]
+ },
+ "primary-market": {
+  "categories": {
+   "general": 1,
+   "india-context": 2
+  },
+  "freq": 3,
+  "variants": [
+   "primary-market"
+  ]
+ },
+ "primary-swing": {
+  "categories": {
+   "trend-framework": 3
+  },
+  "freq": 3,
+  "variants": [
+   "primary-swing"
+  ]
+ },
+ "primary-trend": {
+  "categories": {
+   "trend-framework": 21
+  },
+  "freq": 21,
+  "variants": [
+   "primary-trend"
+  ]
+ },
+ "professional-trading": {
+  "categories": {
+   "behavioral-bias": 1,
+   "general": 1,
+   "psychology": 5,
+   "risk": 1
+  },
+  "freq": 8,
+  "variants": [
+   "active-trading",
+   "professional-trader",
+   "professional-trading"
+  ]
+ },
+ "profit-taking": {
+  "categories": {
+   "behavioral-bias": 2,
+   "continuation": 1,
+   "psychology": 2,
+   "risk": 6
+  },
+  "freq": 11,
+  "variants": [
+   "profit-taking"
+  ]
+ },
+ "promoter": {
+  "categories": {
+   "behavioral-bias": 5,
+   "general": 1
+  },
+  "freq": 6,
+  "variants": [
+   "promoter",
+   "promoters"
+  ]
+ },
+ "promotion": {
+  "categories": {
+   "behavioral-bias": 1,
+   "general": 2
+  },
+  "freq": 3,
+  "variants": [
+   "promotion"
+  ]
+ },
+ "propaganda": {
+  "categories": {
+   "behavioral-bias": 1,
+   "psychology": 2
+  },
+  "freq": 3,
+  "variants": [
+   "propaganda"
+  ]
+ },
+ "prophecy": {
+  "categories": {
+   "behavioral-bias": 2,
+   "psychology": 2
+  },
+  "freq": 4,
+  "variants": [
+   "prophecy"
+  ]
+ },
+ "pseudo-science": {
+  "categories": {
+   "behavioral-bias": 4,
+   "psychology": 1
+  },
+  "freq": 5,
+  "variants": [
+   "pseudo-science",
+   "pseudo-theory"
+  ]
+ },
+ "psychology": {
+  "categories": {
+   "behavioral-bias": 36,
+   "general": 1,
+   "price-action": 1,
+   "psychology": 26,
+   "risk": 7
+  },
+  "freq": 71,
+  "variants": [
+   "psychology"
+  ]
+ },
+ "public": {
+  "categories": {
+   "behavioral-bias": 1,
+   "psychology": 1,
+   "trend-framework": 1
+  },
+  "freq": 3,
+  "variants": [
+   "public"
+  ]
+ },
+ "public-participation": {
+  "categories": {
+   "behavioral-bias": 1,
+   "price-action": 1,
+   "reversal": 1,
+   "volume": 1
+  },
+  "freq": 4,
+  "variants": [
+   "public-participation"
+  ]
+ },
+ "public-sentiment": {
+  "categories": {
+   "behavioral-bias": 1,
+   "psychology": 3,
+   "trend-framework": 1,
+   "volume": 1
+  },
+  "freq": 6,
+  "variants": [
+   "public-opinion",
+   "public-sentiment"
+  ]
+ },
+ "publicity": {
+  "categories": {
+   "behavioral-bias": 1,
+   "general": 1,
+   "psychology": 1,
+   "trend-framework": 1
+  },
+  "freq": 4,
+  "variants": [
+   "publicity"
+  ]
+ },
+ "pullback": {
+  "categories": {
+   "behavioral-bias": 1,
+   "continuation": 2,
+   "price-action": 7,
+   "trend-framework": 4
+  },
+  "freq": 14,
+  "variants": [
+   "pullback"
+  ]
+ },
+ "put-option": {
+  "categories": {
+   "options": 4
+  },
+  "freq": 4,
+  "variants": [
+   "put-option"
+  ]
+ },
+ "pyramiding": {
+  "categories": {
+   "behavioral-bias": 1,
+   "continuation": 1,
+   "psychology": 1,
+   "risk": 11,
+   "trend-framework": 2,
+   "volume": 1
+  },
+  "freq": 17,
+  "variants": [
+   "pyramiding"
+  ]
+ },
+ "quiet-market": {
+  "categories": {
+   "trend-framework": 2,
+   "volume": 1
+  },
+  "freq": 3,
+  "variants": [
+   "quiet-market"
+  ]
+ },
+ "railroad": {
+  "categories": {
+   "behavioral-bias": 1,
+   "general": 3,
+   "price-action": 2,
+   "psychology": 2,
+   "risk": 1,
+   "trend-framework": 5
+  },
+  "freq": 14,
+  "variants": [
+   "railroad",
+   "railroads"
+  ]
+ },
+ "railroad-average": {
+  "categories": {
+   "reversal": 2,
+   "trend-framework": 3
+  },
+  "freq": 5,
+  "variants": [
+   "rail-average",
+   "railroad-average"
+  ]
+ },
+ "railroad-stocks": {
+  "categories": {
+   "general": 1,
+   "reversal": 1,
+   "trend-framework": 3
+  },
+  "freq": 5,
+  "variants": [
+   "railroad-stocks"
+  ]
+ },
+ "rally": {
+  "categories": {
+   "continuation": 1,
+   "price-action": 3,
+   "trend-framework": 2
+  },
+  "freq": 6,
+  "variants": [
+   "rally"
+  ]
+ },
+ "range-bound": {
+  "categories": {
+   "behavioral-bias": 1,
+   "options": 2,
+   "price-action": 2,
+   "trend-framework": 3
+  },
+  "freq": 8,
+  "variants": [
+   "range-bound"
+  ]
+ },
+ "rationalization": {
+  "categories": {
+   "behavioral-bias": 15,
+   "psychology": 4
+  },
+  "freq": 19,
+  "variants": [
+   "rationalization"
+  ]
+ },
+ "reaction": {
+  "categories": {
+   "behavioral-bias": 1,
+   "price-action": 8,
+   "risk": 2,
+   "trend-framework": 3,
+   "volume": 1
+  },
+  "freq": 15,
+  "variants": [
+   "reaction"
+  ]
+ },
+ "rebranding": {
+  "categories": {
+   "behavioral-bias": 2,
+   "psychology": 1
+  },
+  "freq": 3,
+  "variants": [
+   "rebranding"
+  ]
+ },
+ "recency-bias": {
+  "categories": {
+   "behavioral-bias": 2,
+   "risk": 1
+  },
+  "freq": 3,
+  "variants": [
+   "recency-bias"
+  ]
+ },
+ "record-keeping": {
+  "categories": {
+   "india-context": 1,
+   "psychology": 1,
+   "risk": 1
+  },
+  "freq": 3,
+  "variants": [
+   "record-keeping"
+  ]
+ },
+ "recovery": {
+  "categories": {
+   "behavioral-bias": 1,
+   "price-action": 1,
+   "reversal": 2,
+   "risk": 1,
+   "trend-framework": 1
+  },
+  "freq": 6,
+  "variants": [
+   "recovery"
+  ]
+ },
+ "red-flag": {
+  "categories": {
+   "behavioral-bias": 1,
+   "risk": 3
+  },
+  "freq": 4,
+  "variants": [
+   "red-flag"
+  ]
+ },
+ "reflection": {
+  "categories": {
+   "psychology": 4
+  },
+  "freq": 4,
+  "variants": [
+   "reflection"
+  ]
+ },
+ "reform": {
+  "categories": {
+   "behavioral-bias": 1,
+   "general": 4
+  },
+  "freq": 5,
+  "variants": [
+   "reform"
+  ]
+ },
+ "regulation": {
+  "categories": {
+   "behavioral-bias": 4,
+   "general": 5,
+   "india-context": 1,
+   "psychology": 2,
+   "reversal": 1,
+   "risk": 3,
+   "trend-framework": 3
+  },
+  "freq": 19,
+  "variants": [
+   "regulation"
+  ]
+ },
+ "regulatory": {
+  "categories": {
+   "india-context": 8
+  },
+  "freq": 8,
+  "variants": [
+   "regulatory"
+  ]
+ },
+ "relapse": {
+  "categories": {
+   "behavioral-bias": 2,
+   "psychology": 1
+  },
+  "freq": 3,
+  "variants": [
+   "relapse"
+  ]
+ },
+ "reliability": {
+  "categories": {
+   "indicator": 1,
+   "trend-framework": 2
+  },
+  "freq": 3,
+  "variants": [
+   "reliability"
+  ]
+ },
+ "repetition": {
+  "categories": {
+   "behavioral-bias": 4
+  },
+  "freq": 4,
+  "variants": [
+   "repetition"
+  ]
+ },
+ "reputation": {
+  "categories": {
+   "behavioral-bias": 17,
+   "general": 3,
+   "psychology": 13,
+   "risk": 2
+  },
+  "freq": 35,
+  "variants": [
+   "reputation"
+  ]
+ },
+ "reputation-inflation": {
+  "categories": {
+   "behavioral-bias": 2,
+   "psychology": 1
+  },
+  "freq": 3,
+  "variants": [
+   "reputation-inflation"
+  ]
+ },
+ "reputation-risk": {
+  "categories": {
+   "behavioral-bias": 2,
+   "psychology": 1
+  },
+  "freq": 3,
+  "variants": [
+   "reputation-risk"
+  ]
+ },
+ "resistance": {
+  "categories": {
+   "price-action": 3,
+   "reversal": 1,
+   "risk": 1,
+   "trend-framework": 3,
+   "volume": 2
+  },
+  "freq": 10,
+  "variants": [
+   "resistance"
+  ]
+ },
+ "restraint": {
+  "categories": {
+   "price-action": 1,
+   "psychology": 2
+  },
+  "freq": 3,
+  "variants": [
+   "restraint"
+  ]
+ },
+ "retail": {
+  "categories": {
+   "behavioral-bias": 6,
+   "psychology": 2
+  },
+  "freq": 8,
+  "variants": [
+   "retail"
+  ]
+ },
+ "retail-investor": {
+  "categories": {
+   "behavioral-bias": 4,
+   "general": 1,
+   "india-context": 1,
+   "psychology": 2,
+   "risk": 1
+  },
+  "freq": 9,
+  "variants": [
+   "individual-investor",
+   "retail-investor",
+   "retail-investors"
+  ]
+ },
+ "retail-participation": {
+  "categories": {
+   "behavioral-bias": 1,
+   "general": 1,
+   "india-context": 1
+  },
+  "freq": 3,
+  "variants": [
+   "retail-participation"
+  ]
+ },
+ "retracement": {
+  "categories": {
+   "continuation": 1,
+   "price-action": 2,
+   "psychology": 1,
+   "trend-framework": 3
+  },
+  "freq": 7,
+  "variants": [
+   "retracement"
+  ]
+ },
+ "revenge": {
+  "categories": {
+   "behavioral-bias": 4,
+   "psychology": 1
+  },
+  "freq": 5,
+  "variants": [
+   "retribution",
+   "revenge"
+  ]
+ },
+ "reversal": {
+  "categories": {
+   "behavioral-bias": 9,
+   "general": 1,
+   "indicator": 2,
+   "price-action": 8,
+   "psychology": 19,
+   "reversal": 16,
+   "risk": 3,
+   "trend-framework": 4,
+   "volume": 2
+  },
+  "freq": 64,
+  "variants": [
+   "reversal"
+  ]
+ },
+ "revival": {
+  "categories": {
+   "behavioral-bias": 4,
+   "psychology": 2
+  },
+  "freq": 6,
+  "variants": [
+   "resurgence",
+   "revival"
+  ]
+ },
+ "rhetoric": {
+  "categories": {
+   "psychology": 5
+  },
+  "freq": 5,
+  "variants": [
+   "rhetoric"
+  ]
+ },
+ "ridicule": {
+  "categories": {
+   "behavioral-bias": 2,
+   "psychology": 1
+  },
+  "freq": 3,
+  "variants": [
+   "ridicule"
+  ]
+ },
+ "risk": {
+  "categories": {
+   "behavioral-bias": 15,
+   "general": 4,
+   "options": 1,
+   "price-action": 2,
+   "psychology": 21,
+   "risk": 15,
+   "trend-framework": 4,
+   "volume": 1
+  },
+  "freq": 63,
+  "variants": [
+   "risk"
+  ]
+ },
+ "risk-control": {
+  "categories": {
+   "general": 1,
+   "risk": 2
+  },
+  "freq": 3,
+  "variants": [
+   "risk-control",
+   "risk-controls"
+  ]
+ },
+ "risk-management": {
+  "categories": {
+   "behavioral-bias": 7,
+   "india-context": 1,
+   "options": 1,
+   "psychology": 12,
+   "risk": 57
+  },
+  "freq": 78,
+  "variants": [
+   "risk-management"
+  ]
+ },
+ "risk-taking": {
+  "categories": {
+   "behavioral-bias": 2,
+   "psychology": 3
+  },
+  "freq": 5,
+  "variants": [
+   "risk-taking"
+  ]
+ },
+ "ritual": {
+  "categories": {
+   "behavioral-bias": 8,
+   "general": 1,
+   "psychology": 4
+  },
+  "freq": 13,
+  "variants": [
+   "ritual"
+  ]
+ },
+ "rotation": {
+  "categories": {
+   "behavioral-bias": 2,
+   "reversal": 1,
+   "trend-framework": 1
+  },
+  "freq": 4,
+  "variants": [
+   "rotation"
+  ]
+ },
+ "ruin": {
+  "categories": {
+   "behavioral-bias": 3,
+   "psychology": 3,
+   "risk": 1
+  },
+  "freq": 7,
+  "variants": [
+   "ruin"
+  ]
+ },
+ "rumor": {
+  "categories": {
+   "behavioral-bias": 19,
+   "general": 2,
+   "price-action": 3,
+   "psychology": 15,
+   "trend-framework": 1,
+   "volume": 1
+  },
+  "freq": 41,
+  "variants": [
+   "rumor",
+   "rumors"
+  ]
+ },
+ "rumor-amplification": {
+  "categories": {
+   "behavioral-bias": 2,
+   "psychology": 1,
+   "reversal": 1
+  },
+  "freq": 4,
+  "variants": [
+   "rumor-amplification",
+   "rumor-spread"
+  ]
+ },
+ "satire": {
+  "categories": {
+   "behavioral-bias": 1,
+   "psychology": 2
+  },
+  "freq": 3,
+  "variants": [
+   "satire"
+  ]
+ },
+ "scale-orders": {
+  "categories": {
+   "price-action": 2,
+   "psychology": 1,
+   "trend-framework": 1
+  },
+  "freq": 4,
+  "variants": [
+   "scale-orders"
+  ]
+ },
+ "scale-trading": {
+  "categories": {
+   "risk": 4,
+   "trend-framework": 1
+  },
+  "freq": 5,
+  "variants": [
+   "scale-trading"
+  ]
+ },
+ "scaling-in": {
+  "categories": {
+   "continuation": 1,
+   "price-action": 1,
+   "risk": 2
+  },
+  "freq": 4,
+  "variants": [
+   "scale-in",
+   "scaling-in"
+  ]
+ },
+ "scalping": {
+  "categories": {
+   "general": 1,
+   "price-action": 2,
+   "psychology": 1,
+   "risk": 6
+  },
+  "freq": 10,
+  "variants": [
+   "scalping"
+  ]
+ },
+ "scapegoat": {
+  "categories": {
+   "psychology": 5,
+   "reversal": 1
+  },
+  "freq": 6,
+  "variants": [
+   "scapegoat"
+  ]
+ },
+ "scapegoating": {
+  "categories": {
+   "behavioral-bias": 10,
+   "psychology": 10,
+   "risk": 1
+  },
+  "freq": 21,
+  "variants": [
+   "scapegoating"
+  ]
+ },
+ "scarcity": {
+  "categories": {
+   "behavioral-bias": 3,
+   "general": 1,
+   "price-action": 1
+  },
+  "freq": 5,
+  "variants": [
+   "scarcity"
+  ]
+ },
+ "secondary-market": {
+  "categories": {
+   "behavioral-bias": 1,
+   "india-context": 2
+  },
+  "freq": 3,
+  "variants": [
+   "secondary-market"
+  ]
+ },
+ "secondary-reaction": {
+  "categories": {
+   "behavioral-bias": 1,
+   "continuation": 1,
+   "reversal": 1,
+   "trend-framework": 20,
+   "volume": 1
+  },
+  "freq": 24,
+  "variants": [
+   "secondary-reaction"
+  ]
+ },
+ "secondary-swing": {
+  "categories": {
+   "behavioral-bias": 1,
+   "reversal": 1,
+   "trend-framework": 3
+  },
+  "freq": 5,
+  "variants": [
+   "secondary-swing"
+  ]
+ },
+ "secrecy": {
+  "categories": {
+   "behavioral-bias": 1,
+   "general": 1,
+   "price-action": 1,
+   "psychology": 3,
+   "risk": 1
+  },
+  "freq": 7,
+  "variants": [
+   "secrecy"
+  ]
+ },
+ "self-awareness": {
+  "categories": {
+   "behavioral-bias": 1,
+   "psychology": 3,
+   "risk": 1
+  },
+  "freq": 5,
+  "variants": [
+   "self-awareness",
+   "self-knowledge"
+  ]
+ },
+ "self-control": {
+  "categories": {
+   "psychology": 3,
+   "risk": 1
+  },
+  "freq": 4,
+  "variants": [
+   "self-control"
+  ]
+ },
+ "self-deception": {
+  "categories": {
+   "behavioral-bias": 5,
+   "psychology": 6,
+   "risk": 1
+  },
+  "freq": 12,
+  "variants": [
+   "self-deception",
+   "self-delusion"
+  ]
+ },
+ "self-destructive": {
+  "categories": {
+   "behavioral-bias": 1,
+   "psychology": 3
+  },
+  "freq": 4,
+  "variants": [
+   "self-destruction",
+   "self-destructive"
+  ]
+ },
+ "self-fulfilling": {
+  "categories": {
+   "behavioral-bias": 4
+  },
+  "freq": 4,
+  "variants": [
+   "self-fulfilling"
+  ]
+ },
+ "self-fulfilling-prophecy": {
+  "categories": {
+   "behavioral-bias": 4,
+   "psychology": 1
+  },
+  "freq": 5,
+  "variants": [
+   "self-fulfilling-prophecy"
+  ]
+ },
+ "self-interest": {
+  "categories": {
+   "behavioral-bias": 8,
+   "psychology": 7
+  },
+  "freq": 15,
+  "variants": [
+   "self-interest"
+  ]
+ },
+ "self-reliance": {
+  "categories": {
+   "behavioral-bias": 2,
+   "psychology": 1
+  },
+  "freq": 3,
+  "variants": [
+   "self-reliance"
+  ]
+ },
+ "sentiment": {
+  "categories": {
+   "behavioral-bias": 16,
+   "general": 1,
+   "price-action": 2,
+   "psychology": 26,
+   "risk": 1
+  },
+  "freq": 46,
+  "variants": [
+   "sentiment"
+  ]
+ },
+ "sentiment-cycle": {
+  "categories": {
+   "behavioral-bias": 2,
+   "psychology": 1,
+   "trend-framework": 1
+  },
+  "freq": 4,
+  "variants": [
+   "sentiment-cycle"
+  ]
+ },
+ "sentiment-driven": {
+  "categories": {
+   "behavioral-bias": 1,
+   "psychology": 4
+  },
+  "freq": 5,
+  "variants": [
+   "sentiment-driven"
+  ]
+ },
+ "sentiment-peak": {
+  "categories": {
+   "psychology": 2,
+   "risk": 1
+  },
+  "freq": 3,
+  "variants": [
+   "sentiment-peak"
+  ]
+ },
+ "sentiment-reversal": {
+  "categories": {
+   "behavioral-bias": 4,
+   "psychology": 5
+  },
+  "freq": 9,
+  "variants": [
+   "sentiment-flip",
+   "sentiment-reversal"
+  ]
+ },
+ "sentiment-shift": {
+  "categories": {
+   "behavioral-bias": 3,
+   "psychology": 13
+  },
+  "freq": 16,
+  "variants": [
+   "sentiment-change",
+   "sentiment-shift"
+  ]
+ },
+ "shakeout": {
+  "categories": {
+   "price-action": 2,
+   "psychology": 1,
+   "risk": 2,
+   "trend-framework": 2
+  },
+  "freq": 7,
+  "variants": [
+   "shakeout"
+  ]
+ },
+ "short-covering": {
+  "categories": {
+   "behavioral-bias": 3,
+   "continuation": 1,
+   "price-action": 6,
+   "psychology": 2,
+   "risk": 3,
+   "volume": 1
+  },
+  "freq": 16,
+  "variants": [
+   "short-covering"
+  ]
+ },
+ "short-interest": {
+  "categories": {
+   "behavioral-bias": 1,
+   "general": 2,
+   "reversal": 1,
+   "trend-framework": 1
+  },
+  "freq": 5,
+  "variants": [
+   "short-interest"
+  ]
+ },
+ "short-selling": {
+  "categories": {
+   "behavioral-bias": 8,
+   "general": 3,
+   "price-action": 6,
+   "psychology": 4,
+   "reversal": 3,
+   "risk": 8,
+   "trend-framework": 1
+  },
+  "freq": 33,
+  "variants": [
+   "short-sale",
+   "short-selling"
+  ]
+ },
+ "short-squeeze": {
+  "categories": {
+   "general": 1,
+   "price-action": 4,
+   "psychology": 1,
+   "reversal": 2,
+   "risk": 2,
+   "trend-framework": 1
+  },
+  "freq": 11,
+  "variants": [
+   "short-squeeze"
+  ]
+ },
+ "silence": {
+  "categories": {
+   "behavioral-bias": 3,
+   "trend-framework": 1
+  },
+  "freq": 4,
+  "variants": [
+   "silence"
+  ]
+ },
+ "skepticism": {
+  "categories": {
+   "behavioral-bias": 3,
+   "general": 1,
+   "psychology": 9,
+   "risk": 2,
+   "trend-framework": 1
+  },
+  "freq": 16,
+  "variants": [
+   "skepticism"
+  ]
+ },
+ "slippage": {
+  "categories": {
+   "behavioral-bias": 1,
+   "price-action": 1,
+   "risk": 2
+  },
+  "freq": 4,
+  "variants": [
+   "slippage"
+  ]
+ },
+ "small-trader": {
+  "categories": {
+   "behavioral-bias": 1,
+   "general": 2
+  },
+  "freq": 3,
+  "variants": [
+   "small-trader"
+  ]
+ },
+ "smart-money": {
+  "categories": {
+   "behavioral-bias": 1,
+   "psychology": 2,
+   "reversal": 2,
+   "trend-framework": 1
+  },
+  "freq": 6,
+  "variants": [
+   "smart-money"
+  ]
+ },
+ "smear-campaign": {
+  "categories": {
+   "behavioral-bias": 2,
+   "psychology": 1
+  },
+  "freq": 3,
+  "variants": [
+   "smear-campaign"
+  ]
+ },
+ "social-contagion": {
+  "categories": {
+   "behavioral-bias": 3,
+   "general": 1
+  },
+  "freq": 4,
+  "variants": [
+   "belief-contagion",
+   "social-contagion"
+  ]
+ },
+ "social-pressure": {
+  "categories": {
+   "behavioral-bias": 4,
+   "psychology": 2
+  },
+  "freq": 6,
+  "variants": [
+   "social-pressure"
+  ]
+ },
+ "social-proof": {
+  "categories": {
+   "behavioral-bias": 31,
+   "psychology": 7
+  },
+  "freq": 38,
+  "variants": [
+   "social-proof"
+  ]
+ },
+ "speculation": {
+  "categories": {
+   "behavioral-bias": 10,
+   "general": 4,
+   "indicator": 1,
+   "options": 2,
+   "price-action": 2,
+   "psychology": 12,
+   "risk": 3
+  },
+  "freq": 34,
+  "variants": [
+   "speculation"
+  ]
+ },
+ "speculative-mania": {
+  "categories": {
+   "behavioral-bias": 2,
+   "general": 1,
+   "psychology": 2,
+   "risk": 1
+  },
+  "freq": 6,
+  "variants": [
+   "speculative-fervor",
+   "speculative-mania"
+  ]
+ },
+ "spread": {
+  "categories": {
+   "behavioral-bias": 1,
+   "options": 2,
+   "price-action": 1
+  },
+  "freq": 4,
+  "variants": [
+   "spread"
+  ]
+ },
+ "statistics": {
+  "categories": {
+   "behavioral-bias": 1,
+   "psychology": 2
+  },
+  "freq": 3,
+  "variants": [
+   "statistics"
+  ]
+ },
+ "status": {
+  "categories": {
+   "behavioral-bias": 4,
+   "psychology": 1
+  },
+  "freq": 5,
+  "variants": [
+   "status"
+  ]
+ },
+ "status-quo-bias": {
+  "categories": {
+   "behavioral-bias": 3
+  },
+  "freq": 3,
+  "variants": [
+   "status-quo-bias"
+  ]
+ },
+ "status-seeking": {
+  "categories": {
+   "behavioral-bias": 4,
+   "psychology": 1
+  },
+  "freq": 5,
+  "variants": [
+   "prestige-seeking",
+   "status-seeking"
+  ]
+ },
+ "stock-selection": {
+  "categories": {
+   "general": 2,
+   "risk": 2
+  },
+  "freq": 4,
+  "variants": [
+   "stock-selection"
+  ]
+ },
+ "stop-hunt": {
+  "categories": {
+   "price-action": 3,
+   "risk": 1
+  },
+  "freq": 4,
+  "variants": [
+   "stop-hunt",
+   "stop-hunting"
+  ]
+ },
+ "stop-loss": {
+  "categories": {
+   "behavioral-bias": 2,
+   "price-action": 3,
+   "psychology": 2,
+   "reversal": 1,
+   "risk": 27,
+   "trend-framework": 1
+  },
+  "freq": 36,
+  "variants": [
+   "stop-loss"
+  ]
+ },
+ "stop-order": {
+  "categories": {
+   "continuation": 1,
+   "general": 2,
+   "price-action": 1,
+   "risk": 6,
+   "trend-framework": 1
+  },
+  "freq": 11,
+  "variants": [
+   "stop-order",
+   "stop-orders"
+  ]
+ },
+ "storytelling": {
+  "categories": {
+   "behavioral-bias": 1,
+   "psychology": 3
+  },
+  "freq": 4,
+  "variants": [
+   "storytelling"
+  ]
+ },
+ "succession": {
+  "categories": {
+   "general": 2,
+   "india-context": 1
+  },
+  "freq": 3,
+  "variants": [
+   "succession"
+  ]
+ },
+ "suggestion": {
+  "categories": {
+   "behavioral-bias": 5,
+   "psychology": 9
+  },
+  "freq": 14,
+  "variants": [
+   "suggestion"
+  ]
+ },
+ "sunk-cost": {
+  "categories": {
+   "behavioral-bias": 23,
+   "psychology": 3,
+   "risk": 1
+  },
+  "freq": 27,
+  "variants": [
+   "sunk-cost"
+  ]
+ },
+ "superstition": {
+  "categories": {
+   "behavioral-bias": 9,
+   "general": 1,
+   "psychology": 8
+  },
+  "freq": 18,
+  "variants": [
+   "superstition"
+  ]
+ },
+ "supply-demand": {
+  "categories": {
+   "behavioral-bias": 1,
+   "general": 2,
+   "price-action": 5,
+   "psychology": 1,
+   "volume": 1
+  },
+  "freq": 10,
+  "variants": [
+   "supply-demand"
+  ]
+ },
+ "support": {
+  "categories": {
+   "price-action": 5,
+   "reversal": 1,
+   "trend-framework": 2,
+   "volume": 1
+  },
+  "freq": 9,
+  "variants": [
+   "support"
+  ]
+ },
+ "survivorship": {
+  "categories": {
+   "behavioral-bias": 1,
+   "psychology": 2
+  },
+  "freq": 3,
+  "variants": [
+   "survivorship"
+  ]
+ },
+ "swing": {
+  "categories": {
+   "continuation": 1,
+   "price-action": 1,
+   "risk": 2,
+   "trend-framework": 1
+  },
+  "freq": 5,
+  "variants": [
+   "swing"
+  ]
+ },
+ "swing-trading": {
+  "categories": {
+   "psychology": 1,
+   "risk": 5,
+   "trend-framework": 2,
+   "volume": 1
+  },
+  "freq": 9,
+  "variants": [
+   "day-trading",
+   "short-term-trading",
+   "swing-trading"
+  ]
+ },
+ "syndicate": {
+  "categories": {
+   "general": 1,
+   "options": 1,
+   "risk": 2,
+   "volume": 1
+  },
+  "freq": 5,
+  "variants": [
+   "syndicate"
+  ]
+ },
+ "synthetic": {
+  "categories": {
+   "options": 4
+  },
+  "freq": 4,
+  "variants": [
+   "synthetic"
+  ]
+ },
+ "systemic-risk": {
+  "categories": {
+   "risk": 3
+  },
+  "freq": 3,
+  "variants": [
+   "systemic-risk"
+  ]
+ },
+ "tape-reading": {
+  "categories": {
+   "behavioral-bias": 2,
+   "continuation": 2,
+   "general": 8,
+   "price-action": 26,
+   "psychology": 11,
+   "reversal": 2,
+   "risk": 8,
+   "trend-framework": 6,
+   "volume": 9
+  },
+  "freq": 74,
+  "variants": [
+   "tape-reading"
+  ]
+ },
+ "temperament": {
+  "categories": {
+   "general": 1,
+   "psychology": 3,
+   "trend-framework": 1
+  },
+  "freq": 5,
+  "variants": [
+   "temper",
+   "temperament"
+  ]
+ },
+ "testimonial": {
+  "categories": {
+   "behavioral-bias": 3
+  },
+  "freq": 3,
+  "variants": [
+   "testimonial",
+   "testimonials"
+  ]
+ },
+ "timing": {
+  "categories": {
+   "behavioral-bias": 1,
+   "indicator": 1,
+   "price-action": 3,
+   "psychology": 1,
+   "risk": 3,
+   "volume": 1
+  },
+  "freq": 10,
+  "variants": [
+   "timing"
+  ]
+ },
+ "tip": {
+  "categories": {
+   "behavioral-bias": 10,
+   "general": 1,
+   "price-action": 1,
+   "psychology": 6,
+   "risk": 1
+  },
+  "freq": 19,
+  "variants": [
+   "tip",
+   "tips"
+  ]
+ },
+ "tipster": {
+  "categories": {
+   "behavioral-bias": 3,
+   "psychology": 4
+  },
+  "freq": 7,
+  "variants": [
+   "tipster",
+   "tipsters"
+  ]
+ },
+ "top": {
+  "categories": {
+   "behavioral-bias": 1,
+   "indicator": 1,
+   "price-action": 2,
+   "psychology": 5,
+   "trend-framework": 1,
+   "volume": 1
+  },
+  "freq": 11,
+  "variants": [
+   "top"
+  ]
+ },
+ "topping": {
+  "categories": {
+   "behavioral-bias": 1,
+   "price-action": 1,
+   "psychology": 1,
+   "reversal": 5,
+   "trend-framework": 2
+  },
+  "freq": 10,
+  "variants": [
+   "topping"
+  ]
+ },
+ "torture": {
+  "categories": {
+   "behavioral-bias": 2,
+   "psychology": 1
+  },
+  "freq": 3,
+  "variants": [
+   "torture"
+  ]
+ },
+ "track-record": {
+  "categories": {
+   "behavioral-bias": 2,
+   "psychology": 1
+  },
+  "freq": 3,
+  "variants": [
+   "track-record"
+  ]
+ },
+ "trader-mindset": {
+  "categories": {
+   "behavioral-bias": 2,
+   "psychology": 1
+  },
+  "freq": 3,
+  "variants": [
+   "trader-mindset"
+  ]
+ },
+ "trailing-stop": {
+  "categories": {
+   "price-action": 1,
+   "risk": 7,
+   "trend-framework": 1
+  },
+  "freq": 9,
+  "variants": [
+   "trailing-stop"
+  ]
+ },
+ "trend": {
+  "categories": {
+   "general": 1,
+   "psychology": 1,
+   "trend-framework": 10
+  },
+  "freq": 12,
+  "variants": [
+   "trend"
+  ]
+ },
+ "trend-confirmation": {
+  "categories": {
+   "price-action": 1,
+   "psychology": 1,
+   "trend-framework": 1
+  },
+  "freq": 3,
+  "variants": [
+   "trend-confirmation"
+  ]
+ },
+ "trend-following": {
+  "categories": {
+   "behavioral-bias": 1,
+   "price-action": 1,
+   "psychology": 3,
+   "risk": 7,
+   "trend-framework": 2,
+   "volume": 1
+  },
+  "freq": 15,
+  "variants": [
+   "trend-following"
+  ]
+ },
+ "trend-framework": {
+  "categories": {
+   "psychology": 1,
+   "trend-framework": 8,
+   "volume": 1
+  },
+  "freq": 10,
+  "variants": [
+   "trend-framework"
+  ]
+ },
+ "trend-persistence": {
+  "categories": {
+   "behavioral-bias": 1,
+   "continuation": 1,
+   "psychology": 1
+  },
+  "freq": 3,
+  "variants": [
+   "trend-persistence"
+  ]
+ },
+ "trend-reversal": {
+  "categories": {
+   "behavioral-bias": 1,
+   "trend-framework": 3
+  },
+  "freq": 4,
+  "variants": [
+   "bearish-reversal",
+   "trend-reversal"
+  ]
+ },
+ "trust": {
+  "categories": {
+   "behavioral-bias": 3,
+   "psychology": 2,
+   "risk": 2
+  },
+  "freq": 7,
+  "variants": [
+   "trust"
+  ]
+ },
+ "trust-building": {
+  "categories": {
+   "behavioral-bias": 2,
+   "general": 1,
+   "trend-framework": 1
+  },
+  "freq": 4,
+  "variants": [
+   "credibility-building",
+   "trust-building"
+  ]
+ },
+ "uncertainty": {
+  "categories": {
+   "behavioral-bias": 4,
+   "general": 1,
+   "psychology": 7,
+   "risk": 1,
+   "trend-framework": 1
+  },
+  "freq": 14,
+  "variants": [
+   "uncertainty"
+  ]
+ },
+ "unfalsifiable": {
+  "categories": {
+   "behavioral-bias": 6,
+   "psychology": 1
+  },
+  "freq": 7,
+  "variants": [
+   "unfalsifiable"
+  ]
+ },
+ "unfalsifiable-claim": {
+  "categories": {
+   "behavioral-bias": 4,
+   "psychology": 1
+  },
+  "freq": 5,
+  "variants": [
+   "unfalsifiable-claim",
+   "unfalsifiable-claims"
+  ]
+ },
+ "union-pacific": {
+  "categories": {
+   "general": 1,
+   "price-action": 1,
+   "trend-framework": 1,
+   "volume": 1
+  },
+  "freq": 4,
+  "variants": [
+   "union-pacific"
+  ]
+ },
+ "unlimited-reward": {
+  "categories": {
+   "options": 3
+  },
+  "freq": 3,
+  "variants": [
+   "unlimited-reward"
+  ]
+ },
+ "unlimited-risk": {
+  "categories": {
+   "options": 4
+  },
+  "freq": 4,
+  "variants": [
+   "unlimited-risk"
+  ]
+ },
+ "unloading": {
+  "categories": {
+   "price-action": 1,
+   "psychology": 1,
+   "reversal": 1
+  },
+  "freq": 3,
+  "variants": [
+   "unloading"
+  ]
+ },
+ "unverified-claim": {
+  "categories": {
+   "behavioral-bias": 8,
+   "psychology": 7
+  },
+  "freq": 15,
+  "variants": [
+   "unverifiable-claim",
+   "unverifiable-claims",
+   "unverified-claim",
+   "unverified-claims"
+  ]
+ },
+ "valuation": {
+  "categories": {
+   "behavioral-bias": 1,
+   "general": 2,
+   "trend-framework": 2
+  },
+  "freq": 5,
+  "variants": [
+   "valuation"
+  ]
+ },
+ "value": {
+  "categories": {
+   "general": 4,
+   "price-action": 2,
+   "psychology": 2,
+   "risk": 1,
+   "trend-framework": 1
+  },
+  "freq": 10,
+  "variants": [
+   "value"
+  ]
+ },
+ "value-investing": {
+  "categories": {
+   "general": 2,
+   "risk": 1
+  },
+  "freq": 3,
+  "variants": [
+   "value-investing"
+  ]
+ },
+ "vanity": {
+  "categories": {
+   "behavioral-bias": 6,
+   "psychology": 1
+  },
+  "freq": 7,
+  "variants": [
+   "vanity"
+  ]
+ },
+ "verification": {
+  "categories": {
+   "price-action": 1,
+   "psychology": 3
+  },
+  "freq": 4,
+  "variants": [
+   "verification"
+  ]
+ },
+ "violence": {
+  "categories": {
+   "behavioral-bias": 1,
+   "psychology": 3
+  },
+  "freq": 4,
+  "variants": [
+   "violence",
+   "violent"
+  ]
+ },
+ "volatility": {
+  "categories": {
+   "behavioral-bias": 2,
+   "general": 2,
+   "options": 3,
+   "psychology": 5,
+   "reversal": 2,
+   "risk": 3
+  },
+  "freq": 17,
+  "variants": [
+   "volatility"
+  ]
+ },
+ "volume": {
+  "categories": {
+   "behavioral-bias": 1,
+   "continuation": 1,
+   "price-action": 4,
+   "reversal": 2,
+   "risk": 1,
+   "trend-framework": 3,
+   "volume": 18
+  },
+  "freq": 30,
+  "variants": [
+   "volume"
+  ]
+ },
+ "wall-street": {
+  "categories": {
+   "behavioral-bias": 4,
+   "general": 3,
+   "psychology": 6,
+   "risk": 3
+  },
+  "freq": 16,
+  "variants": [
+   "wall-street"
+  ]
+ },
+ "wheat": {
+  "categories": {
+   "behavioral-bias": 1,
+   "general": 1,
+   "price-action": 2,
+   "risk": 1
+  },
+  "freq": 5,
+  "variants": [
+   "wheat"
+  ]
+ },
+ "whipsaw": {
+  "categories": {
+   "behavioral-bias": 1,
+   "psychology": 1,
+   "risk": 1
+  },
+  "freq": 3,
+  "variants": [
+   "whipsaw"
+  ]
+ },
+ "wishful-thinking": {
+  "categories": {
+   "behavioral-bias": 4
+  },
+  "freq": 4,
+  "variants": [
+   "wishful-thinking"
+  ]
+ }
+}
