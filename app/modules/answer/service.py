@@ -52,7 +52,7 @@ class AnswerService:
     def __init__(self, retrieval: RetrievalService, llm: AsyncLLM, settings: Settings):
         self.retrieval, self.llm, self.s = retrieval, llm, settings
 
-    async def answer(self, question: str, *, mode: str = "tlf", k: int = 8,
+    async def answer(self, question: str, *, mode: str = "map", k: int = 8,
                      rerank: bool = True) -> Answer:
         result = await self.retrieval.search(question, mode=mode, k=k, rerank=rerank)
         return await self.compose(question, result)

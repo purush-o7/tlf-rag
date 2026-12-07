@@ -19,7 +19,8 @@ from app.core.settings import Settings
 from app.modules.eval.judge import corpus_blobs, corpus_hits, judge
 from app.modules.eval.metrics import bootstrap_ci, reciprocal_rank, summarize
 from app.modules.eval.scenarios import SCENARIOS
-from app.modules.retrieval.frame import frame, frame_tagged
+from app.modules.retrieval.frame import frame
+from app.modules.retrieval.questions import write_questions
 from app.modules.retrieval.service import RetrievalService
 
 
@@ -52,34 +53,39 @@ SCENARIO_VARIANTS = [
 
 
 class FramingCache:
-    """Framings per query, on disk. `tagged` caches tag-aware framings (and their `not_covered` lists,
-    in a sibling file) instead of blind ones."""
+    """tlf framings per query, on disk."""
 
-    def __init__(self, path: Path, *, tagged: bool = False):
-        self.path, self.tagged = path, tagged
+    def __init__(self, path: Path):
+        self.path = path
         self.data: dict[str, dict] = json.loads(path.read_text()) if path.exists() else {}
-        self.gaps_path = path.with_name(path.stem + "_not_covered.json")
-        self.not_covered: dict[str, list[str]] = (json.loads(self.gaps_path.read_text())
-                                                  if tagged and self.gaps_path.exists() else {})
         self.frame_ms: list[float] = []
 
     async def get(self, query: str, svc: RetrievalService) -> dict:
         if query not in self.data:
             t = time.perf_counter()
-            if self.tagged:
-                self.data[query], self.not_covered[query] = await frame_tagged(
-                    query, svc.index, svc.llm, svc.s.frame_effort)
-            else:
-                self.data[query] = await frame(query, svc.llm, svc.s.frame_effort)
+            self.data[query] = await frame(query, svc.llm, svc.s.frame_effort)
             self.frame_ms.append((time.perf_counter() - t) * 1000)
         return self.data[query]
 
     def save(self) -> None:
         self.path.parent.mkdir(parents=True, exist_ok=True)
         self.path.write_text(json.dumps(self.data, indent=1, sort_keys=True, ensure_ascii=False))
-        if self.tagged:
-            self.gaps_path.write_text(json.dumps(self.not_covered, indent=1, sort_keys=True,
-                                                 ensure_ascii=False))
+
+
+class PlanCache(FramingCache):
+    """`map` mode search questions per query, on disk. `guided=False` caches the no-map ablation."""
+
+    def __init__(self, path: Path, *, guided: bool = True):
+        super().__init__(path)
+        self.guided = guided
+
+    async def get(self, query: str, svc: RetrievalService) -> dict:
+        if query not in self.data:
+            t = time.perf_counter()
+            self.data[query] = await write_questions(query, svc.index, svc.llm, svc.s.frame_effort,
+                                                     guided=self.guided)
+            self.frame_ms.append((time.perf_counter() - t) * 1000)
+        return self.data[query]
 
 
 def service_for(base: RetrievalService, v: Variant) -> RetrievalService:
@@ -100,10 +106,12 @@ async def prepare_framings(base: RetrievalService, queries: list[str], cache: Fr
 
     await asyncio.gather(*(one(q) for q in todo))
     cache.save()
-    # warm the phrase embeddings so per-query latency is retrieval, not first-time Voyage calls
-    phrases = [p for q in queries for d in cache.data.get(q, {}).values()
-               for p in d.get("questions", [d["phrase"]])]
-    await base.voyage.embed(phrases + list(dict.fromkeys(queries)), input_type="query")
+    # warm the query embeddings so per-query latency is retrieval, not first-time Voyage calls
+    if isinstance(cache, PlanCache):
+        texts = [x["question"] for q in queries for x in cache.data.get(q, {}).get("questions", [])]
+    else:
+        texts = [d["phrase"] for q in queries for d in cache.data.get(q, {}).values()]
+    await base.voyage.embed(texts + list(dict.fromkeys(queries)), input_type="query")
 
 
 async def run_goldset(base: RetrievalService, goldset: list[dict], cache: FramingCache,
@@ -230,19 +238,19 @@ def _scenario_section(num: int, scen: dict) -> list[str]:
 def report(settings: Settings, corpus: dict, goldset_n: int, gold: dict, scen: dict | None,
            frame_ms: list[float], cost: dict, multifacet: list[str] | None = None,
            usage_log: list[dict] | None = None) -> str:
-    """Leads with what TLF is for (multi-facet answers, then their retrieval), then the scenarios,
-    then single-unit lookup. `multifacet` is the markdown from `multifacet_harness.report_sections`."""
+    """Leads with context retrieval (the multi-facet questions), then the scenarios, then single-unit
+    lookup. `multifacet` is the markdown from `multifacet_harness.report_sections`."""
     L = ["# Evaluation", "",
          f"Corpus: {corpus['books']} books, {corpus['units']:,} concept units, {corpus['tags']} canonical "
          f"tags. Embeddings `{settings.embed_model}`, reranker `{settings.rerank_model}`, "
          f"LLM `{settings.llm_model}` (framing effort `{settings.frame_effort}`, judge effort "
          f"`{settings.judge_effort}`, answer effort `{settings.answer_effort}`).", "",
-         "Reproduce: `python -m scripts.run_eval --multifacet`. Questions, framings, grades, answers and "
-         "judgments are cached in `data/eval/`, so a re-run only re-scores.", ""]
+         "Reproduce: `python -m scripts.run_eval --multifacet`. Questions, search questions, framings and "
+         "grades are cached in `data/eval/`, so a re-run only re-scores.", ""]
     num = 1
     if multifacet:
         L += multifacet + [""]
-        num = 3
+        num += sum(1 for line in multifacet if line.startswith("## "))
     if scen:
         L += _scenario_section(num, scen) + [""]
         num += 1

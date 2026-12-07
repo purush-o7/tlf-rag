@@ -38,6 +38,7 @@
       <div class="mt-3 flex flex-wrap items-center gap-3 text-sm">
         <label class="flex items-center gap-2">Retrieval
           <select id="mode" class="rounded-md border border-stone-300 px-2 py-1 bg-white">
+            <option value="map">Map-guided questions</option>
             <option value="tlf">TLF (lens fusion)</option>
             <option value="hybrid">Hybrid (dense + BM25)</option>
             <option value="dense">Dense</option>
@@ -63,7 +64,7 @@
     </section>
 
     <section id="lenses-wrap" class="hidden mt-6">
-      <h2 class="text-xs uppercase tracking-wide text-stone-500 mb-2">How the query was framed</h2>
+      <h2 id="lenses-title" class="text-xs uppercase tracking-wide text-stone-500 mb-2">How the query was framed</h2>
       <div id="lenses" class="grid gap-2 sm:grid-cols-2"></div>
       <p id="not-covered" class="hidden mt-2 text-sm text-stone-600"></p>
     </section>

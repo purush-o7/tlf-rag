@@ -51,9 +51,32 @@ function renderAnswer(text, hitCount) {
   $("answer-wrap").classList.remove("hidden");
 }
 
+function renderQuestions(questions) {
+  const wrap = $("lenses");
+  wrap.replaceChildren();
+  $("lenses-title").textContent = "Searched as";
+  questions.forEach((q, i) => {
+    const card = el("div", "bg-white border border-stone-200 rounded-md p-3");
+    const head = el("div", "flex items-baseline gap-2");
+    head.append(el("span", "font-mono text-xs text-stone-400", `Q${i + 1}`));
+    head.append(el("span", "text-sm text-stone-900", q.question));
+    card.append(head);
+    if (q.tags.length) {
+      const tags = el("div", "mt-2 flex flex-wrap gap-1");
+      for (const t of q.tags) {
+        tags.append(el("span", "text-xs rounded bg-stone-100 px-1.5 py-0.5 font-mono", `${t.tag} · ${t.passages}`));
+      }
+      card.append(tags);
+    }
+    wrap.append(card);
+  });
+  $("lenses-wrap").classList.remove("hidden");
+}
+
 function renderLenses(lenses) {
   const wrap = $("lenses");
   wrap.replaceChildren();
+  $("lenses-title").textContent = "How the query was framed";
   if (!lenses || !lenses.length) { $("lenses-wrap").classList.add("hidden"); return; }
   for (const l of lenses) {
     const card = el("div", "bg-white border border-stone-200 rounded-md p-3");
@@ -67,18 +90,9 @@ function renderLenses(lenses) {
     fill.style.width = `${Math.round(l.share * 100)}%`;
     bar.append(fill);
     card.append(bar);
-    if (l.questions && l.questions.length) {
-      const list = el("ul", "mt-2 space-y-1 text-sm text-stone-700 list-disc pl-4");
-      for (const q of l.questions) list.append(el("li", "", q));
-      card.append(list);
-    } else {
-      card.append(el("p", "mt-2 text-sm text-stone-700", l.phrase));
-    }
+    card.append(el("p", "mt-2 text-sm text-stone-700", l.phrase));
     const tags = el("div", "mt-2 flex flex-wrap gap-1");
-    const chosen = (l.chosen_tags && l.chosen_tags.length)
-      ? l.chosen_tags.map((t) => `${t.tag} · ${t.passages}`)
-      : l.resolved_tags.map((t) => t.tag);
-    for (const t of chosen) {
+    for (const t of l.resolved_tags.map((x) => x.tag)) {
       tags.append(el("span", "text-xs rounded bg-stone-100 px-1.5 py-0.5 font-mono", t));
     }
     card.append(tags);
@@ -105,7 +119,8 @@ function renderHits(hits, cited) {
     const head = el("div", "flex flex-wrap items-baseline gap-x-2");
     head.append(el("span", "font-mono text-xs text-stone-400", `[${h.rank}]`));
     head.append(el("span", "text-lg font-medium text-stone-900", h.concept || h.title));
-    if (h.lens) head.append(el("span", "text-xs rounded bg-amber-50 text-amber-800 px-1.5", h.lens));
+    const via = h.lens && /^q\d+$/.test(h.lens) ? `via Q${h.lens.slice(1)}` : h.lens;
+    if (via) head.append(el("span", "text-xs rounded bg-amber-50 text-amber-800 px-1.5", via));
     li.append(head);
     const who = [h.book_title, h.author, h.year].filter(Boolean).join(" · ");
     li.append(el("div", "text-xs text-stone-500 mt-0.5", `${who} — ${h.chapter.replace(/_/g, " ")}`));
@@ -146,7 +161,8 @@ $("form").addEventListener("submit", async (ev) => {
       ? await api("/api/ask", { question: query, mode, rerank })
       : await api("/api/search", { query, mode, rerank, k: 10 });
     if (action === "ask") renderAnswer(d.answer, d.hits.length);
-    renderLenses(d.lenses);
+    if (d.questions && d.questions.length) renderQuestions(d.questions);
+    else renderLenses(d.lenses);
     renderNotCovered(d.not_covered);
     renderHits(d.hits, d.cited);
     const parts = Object.entries(d.timings_ms).map(([k, v]) => `${k} ${Math.round(v)}ms`);

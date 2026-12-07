@@ -11,7 +11,7 @@ pytest -q                               # offline: fake Voyage + fake Claude, no
 lint-imports                            # layer contract; must pass before every commit
 python -m scripts.build_index           # embed units + tags (cached), save data/index/ (committed)
 python -m scripts.build_tags --llm      # rebuild the tag vocabulary + lenses
-python -m scripts.run_eval --multifacet # multi-facet + scenarios + gold set -> docs/EVAL.md
+python -m scripts.run_eval --multifacet # context retrieval + scenarios + gold set -> docs/EVAL.md
 python -m scripts.build_viewer          # docs/eval_viewer.html from the cached multi-facet eval
 python -m app.modules.corpus.ingest.cli list|run|figures|dissect|status
 ```
@@ -20,9 +20,9 @@ python -m app.modules.corpus.ingest.cli list|run|figures|dissect|status
 
 ```
 app.main                   entry point: app factory, lifespan (loads the index), routers, /health, the page
-app.modules.eval           multi-facet set, gold set, scenarios, judges, metrics, harnesses   (offline measurement)
+app.modules.eval           multi-facet set, gold set, scenarios, judge, metrics, harnesses, viewer   (offline measurement)
 app.modules.answer         cited answers over retrieval
-app.modules.retrieval      index, bm25, frame, lens_fusion, fusion, service
+app.modules.retrieval      index, bm25, questions (map mode), frame + lens_fusion (tlf mode), fusion, service
 app.modules.tags           lenses, vocabulary, normalisation, taxonomy
 app.modules.corpus         unit + catalog store; ingest/ (offline book pipeline)
 app.integrations           llm/ (Claude), embeddings/ (Voyage)

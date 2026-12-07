@@ -1,8 +1,8 @@
 """The 15 lenses: each is one kind of question a reader can ask of a market situation.
 
-Blind framing sends the LLM only these labels and one-line hints. Tag-aware framing (`tag_framing`)
-also sends the knowledge map, every canonical tag under each lens with its passage count, so the LLM
-writes its search questions in the corpus's own vocabulary (`retrieval/frame.py`).
+In `map` mode the lenses group the knowledge map: every canonical tag under its lens with its passage
+count, which Claude reads before writing its search questions (`retrieval/questions.py`). In `tlf` mode
+the LLM sees only these labels and one-line hints (`retrieval/frame.py`).
 """
 
 LENSES: dict[str, str] = {

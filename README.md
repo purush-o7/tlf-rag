@@ -56,7 +56,7 @@ All responses use the `{success, message, data}` envelope. Errors come back as `
 
 | Method | Path | What it does |
 |---|---|---|
-| `POST` | `/api/search` | `{query, mode: tlf\|hybrid\|dense\|bm25, k, rerank}` returns ranked units, plus a per-lens trace for `tlf` |
+| `POST` | `/api/search` | `{query, mode: map\|tlf\|hybrid\|dense\|bm25, k, rerank}` (defaults `map`, rerank on) returns ranked units, plus the search questions for `map` or a per-lens trace for `tlf` |
 | `POST` | `/api/ask` | `{question, mode, k, rerank}` returns a Claude answer that cites sources as `[n]`, plus the sources |
 | `GET` | `/api/books` | the corpus catalog with unit counts |
 | `GET` | `/api/units/{id}` | one concept unit |
@@ -70,7 +70,7 @@ Interactive docs are served at `/docs`.
 Measured on 2026-12-06 with `claude-opus-5-5` and `voyage-4-large`, over 1,576 units. TLF runs in two framing styles:
 
 - **`tlf`** (blind) frames the question from the lens names and hints only.
-- **`tlf-tags`** reads the knowledge map first: every tag in each lens, with its passage count. It then writes its search questions per lens in the corpus's own vocabulary (see [PIPELINE.md](docs/PIPELINE.md#4-query-tlf-retrieval)).
+- **`tlf-tags`** reads the knowledge map first: every tag in each lens, with its passage count. It then writes its search questions per lens in the corpus's own vocabulary (now `map` mode; see [PIPELINE.md](docs/PIPELINE.md#4-query-map-guided-search)).
 
 ### At a glance
 

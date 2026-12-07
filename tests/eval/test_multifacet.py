@@ -3,29 +3,11 @@ import re
 
 import pytest
 
-from app.modules.eval import answer_judge, multifacet as mf, multifacet_harness as mfh, viewer
-from app.modules.eval.metrics import alpha_ndcg, facet_stats, graded_ndcg, paired_bootstrap, precision_at
-from app.modules.retrieval import frame
+from app.modules.eval import multifacet as mf, multifacet_harness as mfh, viewer
+from app.modules.eval.metrics import graded_ndcg, paired_bootstrap, precision_at
+from app.modules.retrieval import questions as rq
 from app.modules.retrieval.service import RetrievalService
 from tests.conftest import FakeVoyage
-
-GRADES = {"a": [2, 0, 0], "a2": [2, 0, 0], "b": [0, 2, 0], "c": [0, 0, 2], "x": [0, 0, 0]}
-
-
-def test_alpha_ndcg_prefers_a_list_that_spans_the_facets():
-    diverse = alpha_ndcg(["a", "b", "c"], GRADES, 3, k=3)
-    redundant = alpha_ndcg(["a", "a2", "x"], GRADES, 3, k=3)
-    assert diverse == pytest.approx(1.0)
-    assert redundant < diverse
-    assert alpha_ndcg(["x"], GRADES, 3) == 0.0
-
-
-def test_facet_stats():
-    s = facet_stats(["x", "a", "a2", "c"], GRADES, 3, k=10)
-    assert s["facet_recall"] == pytest.approx(2 / 3)
-    assert s["all_facets"] == 0.0
-    assert s["facet_rr"] == pytest.approx((1 / 2 + 1 / 4) / 3)
-    assert set(s) == {"facet_recall", "all_facets", "facet_rr"}
 
 
 def test_graded_ndcg_and_precision_use_the_overall_grade():
@@ -50,26 +32,6 @@ def test_paired_bootstrap_sign():
     assert r["diff"] > 0 and r["lo"] > 0 and r["p_better"] == 1.0
 
 
-def test_trim_drops_light_lenses_and_caps_but_never_empties():
-    f = {"a": {"phrase": "p", "weight": 5}, "b": {"phrase": "p", "weight": 1},
-         "c": {"phrase": "p", "weight": 3}}
-    assert list(frame.trim(f, min_weight=2)) == ["a", "c"]
-    assert list(frame.trim(f, max_lenses=1)) == ["a"]
-    assert list(frame.trim(f, min_weight=9)) == ["a"]
-    assert frame.trim(f) == f
-
-
-async def test_query_lane_is_off_by_default_and_changes_the_ranking_when_on(index, settings, retrieval):
-    fr = {"risk": {"phrase": "stop loss position sizing", "weight": 5}}
-    q = "tulip mania crowd euphoria"
-    off = await retrieval.search(q, mode="tlf", k=6, framing=fr)
-    on_svc = RetrievalService(index, FakeVoyage(), retrieval.llm, settings.model_copy(update={"query_lane": 0.5}))
-    on = await on_svc.search(q, mode="tlf", k=6, framing=fr)
-    assert all(h.lens != "query" for h in off.hits)
-    assert any(h.lens == "query" for h in on.hits)
-    assert [h.row for h in on.hits][:2] != [h.row for h in off.hits][:2]
-
-
 class ScriptedLLM:
     """Answers each eval prompt by its schema, so the whole multi-facet pipeline runs offline."""
 
@@ -92,15 +54,10 @@ class ScriptedLLM:
         if schema is mf.GRADE_SCHEMA:
             n = len(re.findall(r"^\[\d+\] CONCEPT", prompt, re.M))
             return {"grades": [{"n": i, "overall": 1 + i % 2, "f": [1, 0, 0]} for i in range(1, n + 1)]}
-        if schema is answer_judge.ANSWER_SCHEMA:
-            return {"facets": [2, 1, 0], "grounded": 4, "depth": 3, "note": "ok"}
-        if schema is answer_judge.PAIR_SCHEMA:
-            return {"winner": "A", "reason": "first"}
-        if schema is frame.TAGGED_SCHEMA:
-            return {"lenses": [{"lens": "crowd-psychology", "weight": 5, "tags": ["mania", "bubble"],
-                                "questions": ["how does a speculative mania form", "why bubbles end in panic"]},
-                               {"lens": "risk", "weight": 2, "tags": ["stop-loss"],
-                                "questions": ["when to cut a losing position"]}],
+        if schema is rq.SCHEMA:
+            return {"questions": [{"question": "how does a speculative mania form", "tags": ["mania", "nope"]},
+                                  {"question": "why do bubbles end in panic", "tags": ["bubble", "panic"]},
+                                  {"question": "when to cut a losing position", "tags": ["stop-loss"]}],
                     "not_covered": ["tariff policy"]}
         return {"lenses": [{"lens": "crowd-psychology", "phrase": "crowd mania panic", "weight": 5},
                            {"lens": "risk", "phrase": "stop loss sizing", "weight": 2}]}
@@ -117,7 +74,7 @@ async def test_run_multifacet_end_to_end_offline_and_resumes_from_cache(index, s
     monkeypatch.setattr(mf, "MIN_CHARS", 0)
     llm = ScriptedLLM()
     svc = RetrievalService(index, FakeVoyage(), llm, settings)
-    res = await mfh.run_multifacet(svc, tmp_path, n=3, runs=2, k=4, answer_k=3, log=lambda *_: None)
+    res = await mfh.run_multifacet(svc, tmp_path, n=3, runs=2, k=4, log=lambda *_: None)
 
     qs = json.loads((tmp_path / "questions.json").read_text())
     assert res["n"] == len(qs) == 3
@@ -128,19 +85,24 @@ async def test_run_multifacet_end_to_end_offline_and_resumes_from_cache(index, s
     for q in qs.values():                                   # seeds forced to 2 on their own facet
         for j, f in enumerate(q["facets"]):
             assert qrels[q["id"]][f["seed"]]["f"][j] == 2
-    assert res["retrieval"]["tlf"]["runs"] == 2 and res["retrieval"]["dense"]["runs"] == 1
-    assert res["retrieval"]["tlf-tags"]["runs"] == 2
-    assert res["framing_tags"]["questions_per_lens"] == pytest.approx(1.5)
-    assert res["framing_tags"]["not_covered_examples"] == ["tariff policy"]
-    assert (tmp_path / "framings_tags_r1.json").exists()
-    assert res["answers"]["tlf"]["coverage"] == pytest.approx(0.5)
-    assert res["pairwise"]["tlf vs dense"]["score"] == pytest.approx(0.5)    # A wins both orders: split
+    assert set(res["retrieval"]) == {v.name for v in mfh.MF_VARIANTS}
+    assert res["retrieval"][mfh.METHOD]["runs"] == 2 and res["retrieval"]["dense + rerank"]["runs"] == 1
+    assert set(res["retrieval"]["dense + rerank"]) >= {"ndcg", "precision", "ndcg_ci", "precision_ci"}
+    assert (tmp_path / "plans_map_r1.json").exists() and (tmp_path / "plans_nomap_r1.json").exists()
+    pm = res["plans"]["map"]
+    assert pm["questions_per_plan"] == pytest.approx(3) and pm["invalid_tag_share"] == pytest.approx(1 / 5)
+    assert pm["not_covered_examples"] == ["tariff policy"]
+    assert res["plans"]["nomap"]["tags_per_question"] == 0 and res["plans"]["nomap"]["not_covered_per_plan"] == 0
     md = "\n".join(mfh.report_sections(res))
-    assert "Multi-facet questions: retrieval" in md and "redundancy" not in md
-    assert res["grader"]["overall"]["n"] > 0 and "ndcg" in res["retrieval"]["tlf-tags"]
+    assert "Context retrieval" in md and "Decision rule" in md and "α-nDCG" not in md
+    assert res["grader"]["n"] > 0
     html = viewer.build_html(viewer.viewer_data(index, tmp_path, res, k=4))
-    assert "const D = {" in html and "mf-001" in html and "</script>" in html
+    assert "const D = {" in html and "mf-001" in html and "how does a speculative mania form" in html
 
     before = llm.calls
-    await mfh.run_multifacet(svc, tmp_path, n=3, runs=2, k=4, answer_k=3, log=lambda *_: None)
+    await mfh.run_multifacet(svc, tmp_path, n=3, runs=2, k=4, log=lambda *_: None)
     assert llm.calls == before                              # everything came from the caches
+
+
+def test_report_sections_skip_results_from_the_old_multi_angle_run():
+    assert mfh.report_sections({"n": 60, "retrieval": {}}) == []

@@ -1,7 +1,7 @@
 """Run the evaluation and write docs/EVAL.md.
 
     python -m scripts.run_eval                    # goldset (generated once) + scenarios
-    python -m scripts.run_eval --multifacet       # + multi-facet questions: answers and coverage
+    python -m scripts.run_eval --multifacet       # + context retrieval on the multi-facet questions
     python -m scripts.run_eval --multifacet --reuse   # keep goldset/scenario results from results.json
     python -m scripts.run_eval --no-scenarios     # goldset only
     python -m scripts.run_eval --size 200         # goldset size when generating it
@@ -98,7 +98,7 @@ if __name__ == "__main__":
     ap.add_argument("--no-scenarios", action="store_true")
     ap.add_argument("--multifacet", action="store_true", help="run the multi-facet evaluation")
     ap.add_argument("--mf-size", type=int, default=60, help="multi-facet questions to build")
-    ap.add_argument("--mf-runs", type=int, default=3, help="framing runs per multi-facet question")
+    ap.add_argument("--mf-runs", type=int, default=3, help="question-writing runs per multi-facet question")
     ap.add_argument("--reuse", action="store_true", help="reuse goldset/scenario results.json")
     ap.add_argument("--note", default="", help="what this run adds, for the cost log in EVAL.md")
     asyncio.run(main(ap.parse_args()))

@@ -37,21 +37,20 @@ class Settings(BaseSettings):
     data_dir: Path = DATA_DIR
 
     # --- retrieval (defaults tuned in the testbed; see docs/PIPELINE.md) ---
-    tag_framing: bool = False  # TLF framing reads the knowledge map (every tag per lens) and writes
-                               # search questions per lens in the corpus's own vocabulary
-    tag_lane: bool = True      # with tag_framing: also rank passages carrying the chosen tags
+    # map mode (the default): Claude writes search questions from the knowledge map
+    map_guided: bool = True    # show Claude the knowledge map; False is the eval's no-map ablation
+    map_search: str = "hybrid" # how each question retrieves: "hybrid" (dense + BM25) or "dense"
+    map_pool: int = 30         # candidates per question
+    k_rrf: int = 10            # RRF constant for fusing the per-question (or per-lens) lists
+    hybrid_k_rrf: int = 60     # RRF constant for dense + BM25
+    rerank_pool: int = 30      # candidates handed to the reranker
+    min_tag_freq: int = 2      # tags used by fewer units are left out of the vocabulary
+    # tlf mode (blind lens fusion, kept for comparison)
     pool: int = 15             # candidates per lens
-    k_rrf: int = 10            # RRF constant for lens fusion
     tilt: float = 0.75         # share of lens weight from the LLM's importance score (rest uniform)
     enrich: float = 0.5        # how far resolved tags pull the lens query
     dedup: float = 0.95        # drop resolved tags this similar to one already kept
     k_tags: int = 8            # canonical tags resolved per lens
-    max_lenses: int = 0        # keep only the N heaviest framed lenses (0 = all); an eval ablation
-    min_lens_weight: int = 1   # drop framed lenses below this weight; an eval ablation
-    query_lane: float = 0.0    # fusion share for a lane retrieving on the raw query (0 = off)
-    min_tag_freq: int = 2      # tags used by fewer units are noise for resolution
-    hybrid_k_rrf: int = 60     # RRF constant for dense + BM25
-    rerank_pool: int = 30      # candidates handed to the reranker
 
     # --- limits ---
     rate_limit_per_minute: int = 20      # per IP, on the endpoints that call paid APIs

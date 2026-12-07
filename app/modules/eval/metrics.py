@@ -54,60 +54,7 @@ def bootstrap_ci(values: list[float], *, iters: int = 2000, seed: int = 7) -> tu
     return means[int(iters * 0.025)], means[int(iters * 0.975)]
 
 
-# --- multi-facet metrics: `grades` maps unit id -> [grade 0-2 per facet]; unjudged units count as 0 ---
-
-def _gain(g: int) -> float:
-    return g / 2.0
-
-
-def alpha_ndcg(ranked: list[str], grades: dict[str, list[int]], n_facets: int, *, k: int = 10,
-               alpha: float = 0.5) -> float:
-    """nDCG where a facet's gain decays by (1 - alpha) each time an earlier result already covered it.
-
-    Rewards a top-k that covers every facet over one that repeats the strongest facet. The ideal
-    ranking is built greedily from all judged units, the usual approximation.
-    """
-    def dcg(order: list[str]) -> float:
-        seen = [0] * n_facets
-        total = 0.0
-        for i, d in enumerate(order[:k]):
-            g = grades.get(d, [0] * n_facets)
-            total += sum(_gain(g[f]) * (1 - alpha) ** seen[f] for f in range(n_facets)) / math.log2(i + 2)
-            for f in range(n_facets):
-                seen[f] += g[f] > 0
-        return total
-
-    pool, ideal, seen = dict(grades), [], [0] * n_facets
-    for _ in range(min(k, len(pool))):
-        best = max(pool, key=lambda d: (sum(_gain(pool[d][f]) * (1 - alpha) ** seen[f]
-                                            for f in range(n_facets)), d))
-        ideal.append(best)
-        for f in range(n_facets):
-            seen[f] += pool[best][f] > 0
-        del pool[best]
-    best_dcg = dcg(ideal)
-    return dcg(ranked) / best_dcg if best_dcg else 0.0
-
-
-def facet_stats(ranked: list[str], grades: dict[str, list[int]], n_facets: int, *,
-                k: int = 10) -> dict[str, float]:
-    """Coverage of the facets by the top k.
-
-    facet_recall: share of facets with a fully relevant (grade 2) unit in the top k.
-    all_facets: 1 if every facet has one, else 0.
-    facet_rr: mean over facets of 1 / rank of its first grade-2 unit (0 if none).
-    """
-    first = [0] * n_facets
-    for i, d in enumerate(ranked[:k], 1):
-        g = grades.get(d, [0] * n_facets)
-        for f in range(n_facets):
-            if g[f] == 2 and not first[f]:
-                first[f] = i
-    found = sum(1 for r in first if r)
-    return {"facet_recall": found / n_facets,
-            "all_facets": float(found == n_facets),
-            "facet_rr": sum(1.0 / r for r in first if r) / n_facets}
-
+# --- graded metrics: `rel` maps unit id -> grade 0-2; unjudged units count as 0 ---
 
 def graded_ndcg(ranked: list[str], rel: dict[str, int], *, k: int = 10) -> float:
     """nDCG with graded relevance (gain 2^g - 1, so a 2 is worth three 1s); unjudged units count 0.

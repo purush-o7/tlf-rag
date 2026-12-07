@@ -17,9 +17,9 @@ router = APIRouter()
 
 class SearchRequest(BaseModel):
     query: str = Field(..., min_length=3)
-    mode: Literal["tlf", "hybrid", "dense", "bm25"] = "tlf"
+    mode: Literal["map", "tlf", "hybrid", "dense", "bm25"] = "map"
     k: int = Field(10, ge=1, le=30)
-    rerank: bool = False
+    rerank: bool = True
 
     @field_validator("query")
     @classmethod
@@ -34,7 +34,7 @@ class SearchRequest(BaseModel):
 @router.post("/search", response_model=ApiSuccess,
              dependencies=[Depends(rate_limit("search"))])
 async def search(request: SearchRequest, svc: RetrievalService = Depends(retrieval)):
-    """Retrieve concept units for a query. `tlf` frames the query per lens with Claude first."""
+    """Retrieve concept units for a query. `map` has Claude write search questions from the tag map first."""
     result = await svc.search(request.query, mode=request.mode, k=request.k, rerank=request.rerank)
     return success_response(data=result_dict(svc.index, result),
                             message=f"{len(result.hits)} units")

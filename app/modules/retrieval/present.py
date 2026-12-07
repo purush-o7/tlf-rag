@@ -35,9 +35,9 @@ def result_dict(index: CorpusIndex, r: SearchResult) -> dict:
         "query": r.query,
         "mode": r.mode,
         "rerank": r.rerank,
+        "questions": [{"question": q["question"],
+                       "tags": [{"tag": tag, "passages": n} for tag, n in q["tags"]]} for q in r.questions],
         "lenses": [{"lens": t.lens, "phrase": t.phrase, "weight": t.weight, "share": round(t.share, 3),
-                    "questions": t.questions,
-                    "chosen_tags": [{"tag": tag, "passages": n} for tag, n in t.tags],
                     "resolved_tags": [{"tag": tag, "similarity": round(s, 3)} for tag, s in t.resolved]}
                    for t in r.lenses],
         "not_covered": r.not_covered,

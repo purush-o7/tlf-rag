@@ -66,7 +66,7 @@ class CorpusIndex:
     def knowledge_map(self) -> str:
         """Every lens with its hint and every canonical tag in it, most-used first, with passage counts.
 
-        This is what the tag-aware FRAME step reads to see what the corpus actually holds.
+        `map` mode sends it to Claude so its search questions aim at what the corpus actually holds.
         """
         if not self._knowledge_map:
             blocks = []

@@ -17,7 +17,7 @@ router = APIRouter()
 
 class AskRequest(BaseModel):
     question: str = Field(..., min_length=3)
-    mode: Literal["tlf", "hybrid", "dense", "bm25"] = "tlf"
+    mode: Literal["map", "tlf", "hybrid", "dense", "bm25"] = "map"
     k: int = Field(8, ge=1, le=15)
     rerank: bool = True
 
