@@ -14,7 +14,7 @@ Reproduce: `python -m scripts.run_eval --multifacet`. Questions, search question
 
 ### How it is scored
 
-**The answer key.** The top 10 of every variant and every run are pooled per question, together with passages graded in earlier runs (4,343 passages in all, about 72 per question). Claude reads each passage in full and grades how useful it is for thinking the situation through: 2 = an analyst would cite it, 1 = partly useful, 0 = not useful. Passages outside the pool count as 0. Grades in the pool: 869 graded 0, 2,205 graded 1, 1,269 graded 2.
+**The answer key.** The top 10 of every variant and every run are pooled per question, together with passages graded in earlier runs (4,395 passages in all, about 73 per question). Claude reads each passage in full and grades how useful it is for thinking the situation through: 2 = an analyst would cite it, 1 = partly useful, 0 = not useful. Passages outside the pool count as 0. Grades in the pool: 875 graded 0, 2,239 graded 1, 1,281 graded 2.
 
 **Can the grades be trusted?** 200 pooled passages were graded a second time in fresh batches: 77% identical, 100% within one, weighted kappa 0.73 (above 0.6 is usually read as substantial agreement).
 
@@ -34,6 +34,7 @@ Map variants are the mean over 3 runs of question writing (an LLM call that vari
 | map + dense + rerank | 0.725 | 0.687–0.762 | 0.724–0.727 | 0.951 | 0.926–0.972 |
 | map + hybrid + rerank | 0.706 | 0.664–0.744 | 0.700–0.710 | 0.922 | 0.891–0.949 |
 | no-map questions + hybrid + rerank | 0.723 | 0.690–0.756 | 0.719–0.729 | 0.943 | 0.916–0.964 |
+| no-map questions + dense + rerank | 0.737 | 0.699–0.772 | 0.736–0.738 | 0.952 | 0.929–0.972 |
 
 Paired differences (same questions; bootstrap of the per-question differences, so an interval that excludes 0 is a real difference at this sample size):
 
@@ -44,6 +45,8 @@ Paired differences (same questions; bootstrap of the per-question differences, s
 | map + hybrid + rerank vs map + dense + rerank | -0.020 [-0.037, -0.003] | -0.029 [-0.044, -0.017] |
 | map + hybrid + rerank vs no-map questions + hybrid + rerank | -0.017 [-0.043, +0.009] | -0.021 [-0.044, +0.002] |
 | map + dense + rerank vs dense + rerank | +0.051 [+0.025, +0.078] | +0.036 [+0.011, +0.061] |
+| map + dense + rerank vs no-map questions + dense + rerank | -0.012 [-0.033, +0.010] | -0.002 [-0.022, +0.019] |
+| no-map questions + dense + rerank vs dense + rerank | +0.063 [+0.035, +0.091] | +0.037 [+0.018, +0.058] |
 
 **Decision rule, fixed before the run:** the method must beat dense + rerank on nDCG@10 with a paired interval that excludes 0. **Passes.** map + hybrid + rerank beats dense + rerank on nDCG@10 by +0.032 [+0.004, +0.062]; the interval excludes 0.
 
@@ -124,3 +127,4 @@ LLM usage of each run that made calls (cached stages are never re-billed, so a r
 | 2026-12-06 | tag-aware framings, grading, answers, judges | 604 | 3,519,559 | 398,268 |
 | 2026-12-06 | full-text re-grade with overall relevance + grader check | 477 | 3,780,543 | 176,139 |
 | 2026-12-07 | map-guided search: 5 variants, 3 runs | 432 | 2,369,874 | 173,335 |
+| 2026-12-07 | no-map questions + dense + rerank | 31 | 94,277 | 2,839 |

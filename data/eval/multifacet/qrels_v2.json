@@ -104,6 +104,14 @@
    ],
    "overall": 1
   },
+  "lefevre-1923-reminiscences-of-a-stock-operator/09_r-fifteen/p002/1": {
+   "f": [
+    1,
+    0,
+    2
+   ],
+   "overall": 2
+  },
   "lefevre-1923-reminiscences-of-a-stock-operator/09_r-fifteen/p003/0": {
    "f": [
     1,
@@ -327,6 +335,14 @@
     0
    ],
    "overall": 2
+  },
+  "mackay-1841-extraordinary-popular-delusions/23_the-marechal-de-rays/p001/1": {
+   "f": [
+    1,
+    0,
+    0
+   ],
+   "overall": 0
   },
   "mackay-1841-extraordinary-popular-delusions/25_centuries-present-state-of-the-science/p000/2": {
    "f": [
@@ -1066,6 +1082,14 @@
    ],
    "overall": 1
   },
+  "nelson-1903-abc-of-stock-speculation/21_chapter-xxxiii/p006/0": {
+   "f": [
+    0,
+    2,
+    1
+   ],
+   "overall": 2
+  },
   "nelson-1903-abc-of-stock-speculation/21_chapter-xxxiii/p006/1": {
    "f": [
     0,
@@ -1238,6 +1262,14 @@
    "f": [
     1,
     0,
+    0
+   ],
+   "overall": 1
+  },
+  "selden-1912-psychology-of-the-stock-market/03_confusing-the-present-with-the-futurediscounting/p001/4": {
+   "f": [
+    0,
+    1,
     0
    ],
    "overall": 1
@@ -2293,6 +2325,22 @@
     0,
     0,
     2
+   ],
+   "overall": 2
+  },
+  "lebon-1895-the-crowd/02_chapter-ii/p000/1": {
+   "f": [
+    0,
+    1,
+    0
+   ],
+   "overall": 1
+  },
+  "lebon-1895-the-crowd/02_chapter-ii/p001/1": {
+   "f": [
+    2,
+    2,
+    0
    ],
    "overall": 2
   },
@@ -4814,6 +4862,14 @@
    ],
    "overall": 2
   },
+  "nelson-1903-abc-of-stock-speculation/05_chapter-xi/p000/3": {
+   "f": [
+    1,
+    0,
+    0
+   ],
+   "overall": 1
+  },
   "nelson-1903-abc-of-stock-speculation/06_chapter-xii/p001/1": {
    "f": [
     2,
@@ -5269,6 +5325,14 @@
     0,
     1,
     0
+   ],
+   "overall": 1
+  },
+  "lefevre-1923-reminiscences-of-a-stock-operator/09_r-fifteen/p010/4": {
+   "f": [
+    0,
+    1,
+    1
    ],
    "overall": 1
   },
@@ -7896,6 +7960,14 @@
    ],
    "overall": 1
   },
+  "nelson-1903-abc-of-stock-speculation/18_chapter-xxx/p001/0": {
+   "f": [
+    0,
+    0,
+    0
+   ],
+   "overall": 1
+  },
   "nelson-1903-abc-of-stock-speculation/21_chapter-xxxiii/p000/4": {
    "f": [
     0,
@@ -8314,6 +8386,14 @@
    ],
    "overall": 0
   },
+  "nse-nifty-banknifty-option-strategies/00_pages/p000/3": {
+   "f": [
+    0,
+    0,
+    1
+   ],
+   "overall": 1
+  },
   "nse-nifty-banknifty-option-strategies/00_pages/p001/1": {
    "f": [
     0,
@@ -8442,6 +8522,14 @@
    ],
    "overall": 1
   },
+  "selden-1912-psychology-of-the-stock-market/00_the-speculative-cycle/p000/2": {
+   "f": [
+    0,
+    1,
+    0
+   ],
+   "overall": 1
+  },
   "selden-1912-psychology-of-the-stock-market/00_the-speculative-cycle/p001/0": {
    "f": [
     0,
@@ -8465,6 +8553,14 @@
     0
    ],
    "overall": 1
+  },
+  "selden-1912-psychology-of-the-stock-market/03_confusing-the-present-with-the-futurediscounting/p001/3": {
+   "f": [
+    0,
+    0,
+    0
+   ],
+   "overall": 0
   },
   "selden-1912-psychology-of-the-stock-market/04_confusing-the-personal-with-the-general/p000/4": {
    "f": [
@@ -8739,6 +8835,14 @@
     2
    ],
    "overall": 2
+  },
+  "lefevre-1923-reminiscences-of-a-stock-operator/09_r-fifteen/p010/0": {
+   "f": [
+    0,
+    0,
+    1
+   ],
+   "overall": 1
   },
   "lefevre-1923-reminiscences-of-a-stock-operator/09_r-fifteen/p010/4": {
    "f": [
@@ -10040,6 +10144,14 @@
    ],
    "overall": 2
   },
+  "nelson-1903-abc-of-stock-speculation/21_chapter-xxxiii/p001/0": {
+   "f": [
+    1,
+    2,
+    1
+   ],
+   "overall": 2
+  },
   "nelson-1903-abc-of-stock-speculation/21_chapter-xxxiii/p001/1": {
    "f": [
     1,
@@ -10184,6 +10296,14 @@
    ],
    "overall": 2
   },
+  "wyckoff-1910-studies-in-tape-reading/01_iooo/p002/0": {
+   "f": [
+    1,
+    1,
+    0
+   ],
+   "overall": 1
+  },
   "wyckoff-1910-studies-in-tape-reading/02_sp-us/p000/1": {
    "f": [
     1,
@@ -10278,6 +10398,14 @@
    "f": [
     0,
     1,
+    0
+   ],
+   "overall": 1
+  },
+  "hamilton-1922-stock-market-barometer/08_chapter-ix/p001/0": {
+   "f": [
+    0,
+    0,
     0
    ],
    "overall": 1
@@ -10890,6 +11018,14 @@
    ],
    "overall": 1
   },
+  "selden-1912-psychology-of-the-stock-market/06_the-psychology-of-scale-orders/p000/3": {
+   "f": [
+    0,
+    0,
+    1
+   ],
+   "overall": 1
+  },
   "wyckoff-1910-studies-in-tape-reading/00_library-of-the-university-of-california/p004/0": {
    "f": [
     0,
@@ -11235,6 +11371,14 @@
     0
    ],
    "overall": 2
+  },
+  "nelson-1903-abc-of-stock-speculation/21_chapter-xxxiii/p001/3": {
+   "f": [
+    0,
+    1,
+    0
+   ],
+   "overall": 1
   },
   "nelson-1903-abc-of-stock-speculation/21_chapter-xxxiii/p002/3": {
    "f": [
@@ -12730,6 +12874,14 @@
    ],
    "overall": 1
   },
+  "lefevre-1923-reminiscences-of-a-stock-operator/09_r-fifteen/p017/3": {
+   "f": [
+    0,
+    0,
+    0
+   ],
+   "overall": 2
+  },
   "lefevre-1923-reminiscences-of-a-stock-operator/09_r-fifteen/p017/4": {
    "f": [
     1,
@@ -12866,6 +13018,14 @@
    ],
    "overall": 1
   },
+  "nelson-1903-abc-of-stock-speculation/02_chapter-viii/p000/2": {
+   "f": [
+    0,
+    0,
+    0
+   ],
+   "overall": 0
+  },
   "nelson-1903-abc-of-stock-speculation/03_chapter-ix/p000/1": {
    "f": [
     0,
@@ -12879,6 +13039,14 @@
     0,
     0,
     0
+   ],
+   "overall": 1
+  },
+  "nelson-1903-abc-of-stock-speculation/05_chapter-xi/p000/2": {
+   "f": [
+    0,
+    0,
+    1
    ],
    "overall": 1
   },
@@ -12938,7 +13106,23 @@
    ],
    "overall": 1
   },
+  "nelson-1903-abc-of-stock-speculation/21_chapter-xxxiii/p001/0": {
+   "f": [
+    1,
+    0,
+    0
+   ],
+   "overall": 1
+  },
   "nelson-1903-abc-of-stock-speculation/21_chapter-xxxiii/p001/2": {
+   "f": [
+    0,
+    2,
+    0
+   ],
+   "overall": 2
+  },
+  "nelson-1903-abc-of-stock-speculation/21_chapter-xxxiii/p001/3": {
    "f": [
     0,
     2,
@@ -14206,6 +14390,22 @@
    ],
    "overall": 2
   },
+  "selden-1912-psychology-of-the-stock-market/03_confusing-the-present-with-the-futurediscounting/p000/1": {
+   "f": [
+    1,
+    0,
+    0
+   ],
+   "overall": 1
+  },
+  "selden-1912-psychology-of-the-stock-market/03_confusing-the-present-with-the-futurediscounting/p000/4": {
+   "f": [
+    0,
+    1,
+    1
+   ],
+   "overall": 1
+  },
   "selden-1912-psychology-of-the-stock-market/04_confusing-the-personal-with-the-general/p000/3": {
    "f": [
     0,
@@ -14285,6 +14485,14 @@
     1,
     1,
     1
+   ],
+   "overall": 2
+  },
+  "lebon-1895-the-crowd/02_chapter-ii/p000/1": {
+   "f": [
+    2,
+    0,
+    0
    ],
    "overall": 2
   },
@@ -14789,6 +14997,14 @@
     1,
     0,
     1
+   ],
+   "overall": 2
+  },
+  "selden-1912-psychology-of-the-stock-market/01_inverted-reasoning-and-its-consequences/p000/0": {
+   "f": [
+    0,
+    1,
+    2
    ],
    "overall": 2
   },
@@ -15343,6 +15559,14 @@
     0,
     0,
     1
+   ],
+   "overall": 1
+  },
+  "wyckoff-1910-studies-in-tape-reading/00_library-of-the-university-of-california/p002/3": {
+   "f": [
+    0,
+    2,
+    0
    ],
    "overall": 1
   },
@@ -16478,6 +16702,14 @@
    ],
    "overall": 0
   },
+  "wyckoff-1910-studies-in-tape-reading/02_sp-us/p003/0": {
+   "f": [
+    1,
+    1,
+    0
+   ],
+   "overall": 1
+  },
   "wyckoff-1910-studies-in-tape-reading/03_at-the-offered/p000/2": {
    "f": [
     1,
@@ -16841,6 +17073,14 @@
    "overall": 1
   },
   "nelson-1903-abc-of-stock-speculation/15_chapter-xxvil/p000/1": {
+   "f": [
+    0,
+    0,
+    0
+   ],
+   "overall": 1
+  },
+  "nelson-1903-abc-of-stock-speculation/15_chapter-xxvil/p000/2": {
    "f": [
     0,
     0,
@@ -17602,6 +17842,14 @@
    ],
    "overall": 1
   },
+  "wyckoff-1910-studies-in-tape-reading/01_iooo/p002/2": {
+   "f": [
+    1,
+    0,
+    0
+   ],
+   "overall": 1
+  },
   "wyckoff-1910-studies-in-tape-reading/02_sp-us/p000/1": {
    "f": [
     0,
@@ -17683,6 +17931,14 @@
     0
    ],
    "overall": 2
+  },
+  "hamilton-1922-stock-market-barometer/21_chapter-xxii/p001/3": {
+   "f": [
+    0,
+    0,
+    1
+   ],
+   "overall": 1
   },
   "lefevre-1923-reminiscences-of-a-stock-operator/00_stock/p000/3": {
    "f": [
@@ -17980,6 +18236,14 @@
    ],
    "overall": 0
   },
+  "nelson-1903-abc-of-stock-speculation/02_chapter-viii/p000/2": {
+   "f": [
+    0,
+    0,
+    0
+   ],
+   "overall": 0
+  },
   "nelson-1903-abc-of-stock-speculation/03_chapter-ix/p000/1": {
    "f": [
     0,
@@ -18009,6 +18273,14 @@
     0,
     1,
     1
+   ],
+   "overall": 1
+  },
+  "nelson-1903-abc-of-stock-speculation/05_chapter-xi/p000/1": {
+   "f": [
+    1,
+    0,
+    0
    ],
    "overall": 1
   },
@@ -18901,6 +19173,14 @@
     0
    ],
    "overall": 2
+  },
+  "nelson-1903-abc-of-stock-speculation/18_chapter-xxx/p001/3": {
+   "f": [
+    0,
+    1,
+    0
+   ],
+   "overall": 1
   },
   "nelson-1903-abc-of-stock-speculation/21_chapter-xxxiii/p000/4": {
    "f": [
@@ -19922,6 +20202,14 @@
    ],
    "overall": 2
   },
+  "selden-1912-psychology-of-the-stock-market/05_the-panic-and-the-boom/p000/4": {
+   "f": [
+    1,
+    0,
+    0
+   ],
+   "overall": 1
+  },
   "selden-1912-psychology-of-the-stock-market/05_the-panic-and-the-boom/p001/0": {
    "f": [
     2,
@@ -20180,6 +20468,14 @@
    ],
    "overall": 1
   },
+  "lefevre-1923-reminiscences-of-a-stock-operator/04_chaptereight/p002/0": {
+   "f": [
+    0,
+    0,
+    0
+   ],
+   "overall": 0
+  },
   "lefevre-1923-reminiscences-of-a-stock-operator/04_chaptereight/p006/4": {
    "f": [
     0,
@@ -20323,6 +20619,14 @@
     0
    ],
    "overall": 0
+  },
+  "lefevre-1923-reminiscences-of-a-stock-operator/09_r-fifteen/p017/3": {
+   "f": [
+    0,
+    0,
+    0
+   ],
+   "overall": 1
   },
   "lefevre-1923-reminiscences-of-a-stock-operator/09_r-fifteen/p018/0": {
    "f": [
@@ -20628,6 +20932,14 @@
    ],
    "overall": 1
   },
+  "selden-1912-psychology-of-the-stock-market/01_inverted-reasoning-and-its-consequences/p000/2": {
+   "f": [
+    0,
+    0,
+    0
+   ],
+   "overall": 0
+  },
   "selden-1912-psychology-of-the-stock-market/02_they/p000/1": {
    "f": [
     1,
@@ -20648,6 +20960,14 @@
    "f": [
     0,
     0,
+    0
+   ],
+   "overall": 1
+  },
+  "selden-1912-psychology-of-the-stock-market/04_confusing-the-personal-with-the-general/p000/1": {
+   "f": [
+    0,
+    1,
     0
    ],
    "overall": 1
@@ -21143,6 +21463,14 @@
    "overall": 1
   },
   "selden-1912-psychology-of-the-stock-market/03_confusing-the-present-with-the-futurediscounting/p001/1": {
+   "f": [
+    0,
+    0,
+    1
+   ],
+   "overall": 1
+  },
+  "selden-1912-psychology-of-the-stock-market/04_confusing-the-personal-with-the-general/p001/2": {
    "f": [
     0,
     0,
@@ -22716,6 +23044,14 @@
    ],
    "overall": 1
   },
+  "mackay-1841-extraordinary-popular-delusions/41_present-state-of-alchymy/p010/2": {
+   "f": [
+    1,
+    0,
+    0
+   ],
+   "overall": 1
+  },
   "mackay-1841-extraordinary-popular-delusions/41_present-state-of-alchymy/p011/2": {
    "f": [
     2,
@@ -23454,6 +23790,14 @@
    ],
    "overall": 0
   },
+  "wyckoff-1910-studies-in-tape-reading/02_sp-us/p005/3": {
+   "f": [
+    1,
+    2,
+    1
+   ],
+   "overall": 1
+  },
   "wyckoff-1910-studies-in-tape-reading/03_at-the-offered/p002/0": {
    "f": [
     0,
@@ -23768,6 +24112,14 @@
    ],
    "overall": 2
   },
+  "lefevre-1923-reminiscences-of-a-stock-operator/09_r-fifteen/p017/3": {
+   "f": [
+    0,
+    1,
+    1
+   ],
+   "overall": 2
+  },
   "lefevre-1923-reminiscences-of-a-stock-operator/09_r-fifteen/p017/4": {
    "f": [
     0,
@@ -24039,6 +24391,22 @@
     2
    ],
    "overall": 2
+  },
+  "selden-1912-psychology-of-the-stock-market/00_the-speculative-cycle/p001/1": {
+   "f": [
+    0,
+    0,
+    2
+   ],
+   "overall": 2
+  },
+  "selden-1912-psychology-of-the-stock-market/00_the-speculative-cycle/p001/2": {
+   "f": [
+    0,
+    0,
+    1
+   ],
+   "overall": 1
   },
   "selden-1912-psychology-of-the-stock-market/01_inverted-reasoning-and-its-consequences/p000/1": {
    "f": [
@@ -26158,6 +26526,14 @@
    ],
    "overall": 1
   },
+  "selden-1912-psychology-of-the-stock-market/03_confusing-the-present-with-the-futurediscounting/p001/4": {
+   "f": [
+    0,
+    0,
+    2
+   ],
+   "overall": 2
+  },
   "selden-1912-psychology-of-the-stock-market/04_confusing-the-personal-with-the-general/p000/3": {
    "f": [
     0,
@@ -28150,6 +28526,14 @@
    ],
    "overall": 1
   },
+  "nelson-1903-abc-of-stock-speculation/05_chapter-xi/p000/1": {
+   "f": [
+    1,
+    0,
+    0
+   ],
+   "overall": 1
+  },
   "nelson-1903-abc-of-stock-speculation/06_chapter-xii/p000/1": {
    "f": [
     1,
@@ -29533,6 +29917,14 @@
    "overall": 2
   },
   "nelson-1903-abc-of-stock-speculation/11_chapter-xxiii/p000/2": {
+   "f": [
+    0,
+    0,
+    1
+   ],
+   "overall": 1
+  },
+  "nelson-1903-abc-of-stock-speculation/12_chapter-xxiv/p000/2": {
    "f": [
     0,
     0,
@@ -31426,6 +31818,14 @@
    ],
    "overall": 1
   },
+  "nelson-1903-abc-of-stock-speculation/21_chapter-xxxiii/p000/3": {
+   "f": [
+    0,
+    1,
+    0
+   ],
+   "overall": 1
+  },
   "nelson-1903-abc-of-stock-speculation/21_chapter-xxxiii/p000/4": {
    "f": [
     1,
@@ -33080,6 +33480,14 @@
    ],
    "overall": 2
   },
+  "selden-1912-psychology-of-the-stock-market/01_inverted-reasoning-and-its-consequences/p000/2": {
+   "f": [
+    0,
+    1,
+    0
+   ],
+   "overall": 1
+  },
   "selden-1912-psychology-of-the-stock-market/02_they/p001/1": {
    "f": [
     0,
@@ -33127,6 +33535,14 @@
     0
    ],
    "overall": 1
+  },
+  "wyckoff-1910-studies-in-tape-reading/01_iooo/p001/1": {
+   "f": [
+    2,
+    0,
+    0
+   ],
+   "overall": 2
   },
   "wyckoff-1910-studies-in-tape-reading/01_iooo/p001/3": {
    "f": [

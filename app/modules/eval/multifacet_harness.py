@@ -5,11 +5,12 @@ The claim under test: for a situation-style question that needs several pieces o
 search (Claude writes search questions from the knowledge map, each runs through hybrid search, the
 merged list is reranked) puts more useful passages in its top 10 than plain search with rerank.
 
-Five variants, each there for a reason:
+Six variants, each there for a reason:
 - dense + rerank, hybrid + rerank: the baselines, one search on the user's own wording;
 - map + hybrid + rerank: the method;
 - map + dense + rerank: the same questions without BM25, to see what keyword search adds;
-- no-map questions + hybrid + rerank: questions written without the map, to see what the map adds.
+- no-map questions + hybrid / dense + rerank: questions written without the map, to see what the map
+  adds with either retrieval.
 
 Every stage is cached under `data/eval/multifacet/` and saved as it goes, so a stopped run resumes where
 it left off and a re-run with the caches in place costs only Voyage calls. A stage with any failed item
@@ -40,9 +41,13 @@ MF_VARIANTS = [
     Variant("map + dense + rerank", "map", rerank=True, overrides={"map_search": "dense"}),
     Variant(METHOD, "map", rerank=True),
     Variant("no-map questions + hybrid + rerank", "map", rerank=True, overrides={"map_guided": False}),
+    Variant("no-map questions + dense + rerank", "map", rerank=True,
+            overrides={"map_guided": False, "map_search": "dense"}),
 ]
 COMPARE = [(METHOD, "dense + rerank"), (METHOD, "hybrid + rerank"), (METHOD, "map + dense + rerank"),
-           (METHOD, "no-map questions + hybrid + rerank"), ("map + dense + rerank", "dense + rerank")]
+           (METHOD, "no-map questions + hybrid + rerank"), ("map + dense + rerank", "dense + rerank"),
+           ("map + dense + rerank", "no-map questions + dense + rerank"),
+           ("no-map questions + dense + rerank", "dense + rerank")]
 RETRIEVAL_METRICS = ["ndcg", "precision"]
 METRIC_LABELS = {"ndcg": "nDCG@10", "precision": "useful in top 10"}
 
