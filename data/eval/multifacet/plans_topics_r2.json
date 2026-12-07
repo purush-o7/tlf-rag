@@ -1,0 +1,3324 @@
+{
+ "A Hyderabad small-cap claiming a breakthrough anti-ageing supplement is up 7x in four months. Its charismatic promoter hosts lavish free health camps, celebrities endorse the product, and WhatsApp groups keep piling in, many using margin funding. Revenue is tiny, and the company has twice postponed releasing independent clinical trial results, citing 'pending formulation tweaks.' How should I think about this?": {
+  "dropped_tags": 0,
+  "not_covered": [
+   "clinical trial evaluation",
+   "Indian supplement/FSSAI regulation",
+   "small-cap circuit limits and ASM/GSM surveillance",
+   "WhatsApp/social-media pump groups"
+  ],
+  "questions": [
+   {
+    "question": "How did quack healers and sellers of miracle cures or the elixir of life use charisma, spectacle and famous patrons to win credulous followers?",
+    "tags": [
+     "credulity",
+     "mass-delusion",
+     "persuasion",
+     "endorsements"
+    ]
+   },
+   {
+    "question": "How do promoters keep a fraud alive with unverified claims, secrecy and repeated excuses for delaying independent tests, and why do believers accept the delays?",
+    "tags": [
+     "fraud",
+     "unverified-claims",
+     "promoters",
+     "confirmation-bias"
+    ]
+   },
+   {
+    "question": "How do pools and insiders mark up a stock with tips and publicity in order to distribute their shares to the public?",
+    "tags": [
+     "distribution",
+     "pool-manipulation",
+     "manipulation",
+     "public-participation"
+    ]
+   },
+   {
+    "question": "What happens when a speculative bubble bought on margin breaks, and margin calls, forced selling and vanishing buyers turn the decline into panic?",
+    "tags": [
+     "leverage-and-margin",
+     "manias-and-bubbles",
+     "fear-and-panic",
+     "liquidity"
+    ]
+   },
+   {
+    "question": "What are the dangers of selling short a manipulated or overvalued stock too early, and how should a trader limit risk with position size and stops or stay out?",
+    "tags": [
+     "short-selling",
+     "risk-management",
+     "position-sizing",
+     "stop-losses"
+    ]
+   }
+  ]
+ },
+ "A Mumbai-listed smallcap claiming a green-hydrogen breakthrough ran live plant demos and announced big export orders. Brokers, finfluencers and two ex-bureaucrats on its board all vouched for it, and the stock tripled. Now a forensic report says those orders were round-tripped through related parties. Holders in my WhatsApp group are buying more after the 40% drop. How should I think about this?": {
+  "dropped_tags": 0,
+  "not_covered": [
+   "forensic accounting of related-party round-tripping",
+   "green-hydrogen technology and economics",
+   "assessing short-seller or forensic report credibility",
+   "Indian smallcap lower circuits and surveillance measures",
+   "SEBI finfluencer rules"
+  ],
+  "questions": [
+   {
+    "question": "How did promoters use staged demonstrations of a miraculous invention or secret process to deceive investors, and how was the fraud finally exposed?",
+    "tags": [
+     "fraud",
+     "deception",
+     "promoters",
+     "unverified-claims"
+    ]
+   },
+   {
+    "question": "Why do investors trust a company because prominent directors, former officials, brokers and paid endorsers lend their names to it, instead of doing their own due diligence?",
+    "tags": [
+     "authority-bias",
+     "endorsements",
+     "credulity",
+     "due-diligence"
+    ]
+   },
+   {
+    "question": "Why do believers and shareholders hold on and buy more after a fraud is exposed, dismissing the evidence and attacking the critics?",
+    "tags": [
+     "denial",
+     "sunk-cost",
+     "confirmation-bias",
+     "groupthink"
+    ]
+   },
+   {
+    "question": "Why is averaging down on a losing position dangerous, and when should a trader cut the loss instead of adding to a falling stock?",
+    "tags": [
+     "loss-aversion",
+     "stop-losses",
+     "pyramiding-and-scaling",
+     "capital-preservation"
+    ]
+   },
+   {
+    "question": "How do insiders and pools use fictitious sales, matched orders and good news to push up a stock and distribute shares to the public before the collapse?",
+    "tags": [
+     "distribution",
+     "manipulation",
+     "insiders-and-institutions",
+     "wash-sales-and-matched-orders"
+    ]
+   }
+  ]
+ },
+ "A PSU defence stock I hold ran up about 80% in two months, and every Telegram group and half my office piled in. Yesterday it dropped 9% in the last hour, hit my stop almost to the rupee, and today it recovered most of that. Earlier this year I doubled my position size after some losses to win the money back. How should I think about this?": {
+  "dropped_tags": 0,
+  "not_covered": [
+   "PSU defence sector fundamentals and order books",
+   "Telegram/social-media stock groups",
+   "current price and volume data for the stock"
+  ],
+  "questions": [
+   {
+    "question": "What does heavy public participation, with tips and rumors spreading among friends and coworkers, signal about the late stage of a speculative mania?",
+    "tags": [
+     "public-participation",
+     "manias-and-bubbles",
+     "tips",
+     "herd-behavior"
+    ]
+   },
+   {
+    "question": "How do you tell distribution and a climax top from a normal pullback after a steep advance, using volume and price action?",
+    "tags": [
+     "distribution",
+     "climax-tops",
+     "volume-analysis",
+     "pullbacks"
+    ]
+   },
+   {
+    "question": "Why does price break below support, trigger stop-loss orders and then quickly reverse, and is it a false move, a shakeout or manipulation?",
+    "tags": [
+     "false-moves",
+     "manipulation",
+     "support-and-resistance",
+     "stop-losses"
+    ]
+   },
+   {
+    "question": "Where should a stop-loss be placed in a volatile stock, and should a trader re-enter after being stopped out?",
+    "tags": [
+     "stop-losses",
+     "risk-management",
+     "discipline"
+    ]
+   },
+   {
+    "question": "Why does doubling position size after losses to win the money back, as in revenge trading or martingale betting, lead to drawdown and ruin?",
+    "tags": [
+     "tilt-and-revenge",
+     "position-sizing",
+     "drawdown-and-ruin",
+     "loss-aversion"
+    ]
+   }
+  ]
+ },
+ "A Telegram finfluencer with 2 lakh subscribers sells a Nifty weekly options-selling system. When followers got wiped out in last Thursday's expiry spike, he said they 'lacked discipline', while winners credit his method. Members pile into every call within seconds, and he earns referral commissions from the broker app he trades on himself. How should I think about this?": {
+  "dropped_tags": 0,
+  "not_covered": [
+   "SEBI finfluencer and unregistered adviser rules",
+   "Broker app referral commission arrangements",
+   "Telegram/social-media tip channels",
+   "Nifty weekly expiry-day spike mechanics"
+  ],
+  "questions": [
+   {
+    "question": "Why does selling naked options or straddles collect small steady premium but expose the seller to unlimited loss when volatility spikes near expiry?",
+    "tags": [
+     "payoff-profiles",
+     "straddles-and-strangles",
+     "expectancy-and-tail-risk",
+     "option-premium"
+    ]
+   },
+   {
+    "question": "How do gurus and prophets keep their followers' faith after a failure, blaming the followers for losses while taking credit for the successes?",
+    "tags": [
+     "leaders-and-gurus",
+     "self-deception",
+     "scapegoating",
+     "confirmation-bias"
+    ]
+   },
+   {
+    "question": "How do luck, randomness and survivorship bias make a trading method or track record look like skill when only the winners are visible?",
+    "tags": [
+     "randomness",
+     "narrative-fallacy",
+     "overconfidence"
+    ]
+   },
+   {
+    "question": "How do tipsters, promoters and brokers profit from commissions and the public's trading, whether or not the customers win or lose?",
+    "tags": [
+     "tips",
+     "promoters",
+     "brokers-and-counterparties",
+     "bucket-shops"
+    ]
+   },
+   {
+    "question": "What happens when a crowd of followers rushes into the same trade on a tip, and how do insiders use that buying and selling as liquidity to distribute their own position?",
+    "tags": [
+     "herd-behavior",
+     "manipulation",
+     "liquidity",
+     "distribution"
+    ]
+   }
+  ]
+ },
+ "A famous Mumbai market guru, formerly at a foreign bank, sells an expensive multi-step stock-picking course and lives lavishly. Smallcaps linked to him keep rallying on TV reports quoting unnamed 'market sources'. Last week an independent analyst asked to see his audited returns. Nobody has produced them, and his followers are calling her jealous. How should I think about this?": {
+  "dropped_tags": 0,
+  "not_covered": [
+   "SEBI rules on finfluencers and registered investment advisers/research analysts",
+   "Current facts about this guru and the linked smallcaps"
+  ],
+  "questions": [
+   {
+    "question": "Why do investors trust a market guru because of his prestigious background, lavish lifestyle and reputation instead of a verified track record?",
+    "tags": [
+     "leaders-and-gurus",
+     "authority-bias",
+     "reputation-and-status",
+     "credulity"
+    ]
+   },
+   {
+    "question": "How do promoters and pool operators use rumors, tips and unnamed sources in the financial press to push up a stock while insiders distribute shares to the public?",
+    "tags": [
+     "pool-manipulation",
+     "rumors",
+     "financial-media",
+     "distribution"
+    ]
+   },
+   {
+    "question": "Why do believers attack the skeptic or whistleblower who questions a leader, and dismiss missing evidence rather than admit they were deceived?",
+    "tags": [
+     "groupthink",
+     "confirmation-bias",
+     "scapegoating",
+     "sunk-cost"
+    ]
+   },
+   {
+    "question": "What due diligence exposes a fraud, such as independent audits, verified returns and refusal to answer questions, and what warning signs did victims ignore?",
+    "tags": [
+     "due-diligence",
+     "fraud-and-enforcement",
+     "unverified-claims",
+     "fraud"
+    ]
+   },
+   {
+    "question": "What happens to holders of thinly traded manipulated stocks when the buying support is withdrawn and liquidity disappears?",
+    "tags": [
+     "manipulation",
+     "liquidity",
+     "declines",
+     "fear-and-panic"
+    ]
+   }
+  ]
+ },
+ "A fintech IPO I got on NSE held almost exactly at its ₹420 issue price for the first month, even on weak market days. The day the lead managers' stabilisation window closed, it began sliding and is now down 18%. The Telegram channels that called it a multibagger before listing now say they 'saw the fall coming.' How should I think about this?": {
+  "dropped_tags": 0,
+  "not_covered": [
+   "SEBI green shoe option and IPO stabilisation rules",
+   "IPO anchor investor lock-in expiry",
+   "fintech company valuation",
+   "SEBI rules on Telegram tipsters and finfluencers"
+  ],
+  "questions": [
+   {
+    "question": "How do underwriters, syndicates or pools support and peg the price of a new stock issue while distributing shares to the public, and what happens when the support is withdrawn?",
+    "tags": [
+     "pool-manipulation",
+     "distribution",
+     "manipulation",
+     "capital-raising"
+    ]
+   },
+   {
+    "question": "What does it mean when a stock breaks below a support level or trading range where buying orders had absorbed all the selling?",
+    "tags": [
+     "support-and-resistance",
+     "absorption",
+     "trading-ranges",
+     "declines"
+    ]
+   },
+   {
+    "question": "Why do tipsters, promoters and gurus claim after the fact that they predicted the decline, and why does the public keep believing their forecasts?",
+    "tags": [
+     "leaders-and-gurus",
+     "tips",
+     "promoters",
+     "credulity"
+    ]
+   },
+   {
+    "question": "Why do investors anchor to their purchase price and hold a losing stock hoping to get back to even?",
+    "tags": [
+     "anchoring",
+     "loss-aversion",
+     "sunk-cost",
+     "denial"
+    ]
+   },
+   {
+    "question": "When should a trader cut a loss with a stop and preserve capital rather than average down on a falling stock?",
+    "tags": [
+     "stop-losses",
+     "capital-preservation",
+     "risk-management",
+     "pyramiding-and-scaling"
+    ]
+   }
+  ]
+ },
+ "A hot Indian defence-electronics IPO closed 300x subscribed. HNIs took leveraged loans to apply, and people were borrowing relatives' PAN cards to put in extra applications. Most of the issue is an offer-for-sale by promoters and PE funds. Several big brokerages are pushing 'listing gain' calls to clients, and the upper band values it at about 120x trailing earnings. How should I think about this?": {
+  "dropped_tags": 0,
+  "not_covered": [
+   "IPO valuation multiples and defence-sector peer comparison",
+   "Indian IPO listing-gain and post-listing return statistics",
+   "HNI IPO financing cost and breakeven math",
+   "Grey market premium",
+   "Anchor and pre-IPO lock-in expiry"
+  ],
+  "questions": [
+   {
+    "question": "How does a speculative mania for new share issues draw in the public, with oversubscription, frantic applications for allotment and buying only to resell at a premium?",
+    "tags": [
+     "manias-and-bubbles",
+     "public-participation",
+     "fomo",
+     "herd-behavior"
+    ]
+   },
+   {
+    "question": "How do insiders and promoters distribute their stock to the public at high prices when enthusiasm and demand are strongest?",
+    "tags": [
+     "distribution",
+     "insiders-and-institutions",
+     "promoters",
+     "insiders"
+    ]
+   },
+   {
+    "question": "Why should a trader distrust brokers' tips and recommendations, and what conflicts of interest do brokerage houses have when selling new issues to clients?",
+    "tags": [
+     "tips",
+     "brokers-and-counterparties",
+     "authority-bias",
+     "persuasion"
+    ]
+   },
+   {
+    "question": "What happens to speculators who buy shares with borrowed money when prices fall and leveraged holders are forced to sell together?",
+    "tags": [
+     "leverage-and-margin",
+     "debt-and-credit",
+     "drawdown-and-ruin",
+     "fear-and-panic"
+    ]
+   },
+   {
+    "question": "How do IPOs work in the Indian primary market, including price band, book building, allotment, offer for sale, PAN and demat account rules and SEBI investor protection?",
+    "tags": [
+     "ipos-primary-market",
+     "sebi-regulation",
+     "kyc-account-opening",
+     "demat-accounts"
+    ]
+   }
+  ]
+ },
+ "A mid-sized NSE SME stock that usually trades a few lakh shares a day has jumped 180% in three weeks. Telegram groups coordinate the buying and call holding it a duty to 'protect retail from the operators,' and they swarm anyone who points out the company's losses and unclear accounts. Some of my friends are in it. How should I think about this?": {
+  "dropped_tags": 0,
+  "not_covered": [
+   "NSE SME platform rules (lot sizes, circuit limits, surveillance measures)",
+   "Telegram/social-media coordinated buying and SEBI action on it",
+   "How to talk to friends who are invested"
+  ],
+  "questions": [
+   {
+    "question": "How do pool operators and promoters use manipulation, tips and rumors to mark up a thinly traded stock and then carry out distribution to the public?",
+    "tags": [
+     "pool-manipulation",
+     "distribution",
+     "manipulation",
+     "promoters"
+    ]
+   },
+   {
+    "question": "Why does a crowd united by a shared cause attack dissenters and doubters, and how do groupthink and social pressure silence contrary facts?",
+    "tags": [
+     "groupthink",
+     "social-pressure",
+     "crowd-psychology",
+     "scapegoating"
+    ]
+   },
+   {
+    "question": "What happens to liquidity when a speculative stock collapses and holders all try to sell at once with no buyers, so stop-losses fail to get executed?",
+    "tags": [
+     "liquidity",
+     "fear-and-panic",
+     "order-execution",
+     "stop-losses"
+    ]
+   },
+   {
+    "question": "What warning signs of fraud appear in a company's accounts and disclosures, and what due diligence should an investor do before believing unverified claims about a rising stock?",
+    "tags": [
+     "due-diligence",
+     "fraud",
+     "unverified-claims",
+     "fundamentals"
+    ]
+   },
+   {
+    "question": "How does watching friends get rich in a bubble draw people in through fomo and greed, and how does an independent thinker resist the herd?",
+    "tags": [
+     "fomo",
+     "herd-behavior",
+     "independent-thinking",
+     "manias-and-bubbles"
+    ]
+   }
+  ]
+ },
+ "A midcap auto-parts stock I hold traded flat in a tight band for four months while quarterly shareholding showed promoter stake slipping from 62% to 55%. Then they announced a 1:5 split plus a 1:1 bonus, and the stock fell 14% in two sessions. The MD told CNBC-TV18 that short sellers are hammering it and business has never been better. How should I think about this?": {
+  "dropped_tags": 0,
+  "not_covered": [
+   "Indian promoter shareholding disclosures and pledging",
+   "bonus issue and split price-adjustment mechanics",
+   "auto-parts sector fundamentals",
+   "stock-specific short interest, F&O and delivery data"
+  ],
+  "questions": [
+   {
+    "question": "How do insiders distribute stock to the public within a narrow trading range, and how does distribution differ from accumulation?",
+    "tags": [
+     "distribution",
+     "accumulation",
+     "insiders-and-institutions",
+     "trading-ranges"
+    ]
+   },
+   {
+    "question": "Why do stock splits, stock dividends and bullish announcements attract public buying, and what does it mean when a stock declines on good news?",
+    "tags": [
+     "news-reaction",
+     "distribution",
+     "public-participation",
+     "discounting"
+    ]
+   },
+   {
+    "question": "When directors or company presidents blame a bear raid or short sellers for a decline, is the real cause usually insider selling?",
+    "tags": [
+     "short-selling",
+     "scapegoating",
+     "insiders",
+     "manipulation"
+    ]
+   },
+   {
+    "question": "What does a sharp break below support on heavy volume after a long consolidation signal, and how can it be told from a false move or shakeout?",
+    "tags": [
+     "support-and-resistance",
+     "volume-analysis",
+     "false-moves",
+     "consolidations"
+    ]
+   },
+   {
+    "question": "Why do investors hold a losing stock and believe management's reassurances instead of cutting the loss with a stop?",
+    "tags": [
+     "loss-aversion",
+     "confirmation-bias",
+     "stop-losses",
+     "authority-bias"
+    ]
+   }
+  ]
+ },
+ "A railway-defence smallcap I hold tripled this year on order-win announcements. Last month management claimed a tie-up with a global giant, and the giant still hasn't confirmed it. Since then the stock is down 35%, brokers have dropped coverage, and Telegram groups say every red candle proves a short-seller cartel is targeting it, while each small bounce proves recovery. How should I think about this?": {
+  "dropped_tags": 0,
+  "not_covered": [
+   "Analyst coverage withdrawal as a signal",
+   "Railway/defence order-book analysis",
+   "Indian smallcap circuit limits and surveillance measures",
+   "Telegram stock groups"
+  ],
+  "questions": [
+   {
+    "question": "How do promoters use unverified claims of partnerships or contracts with famous companies to push up a stock, and what happens when the claimed partner does not confirm?",
+    "tags": [
+     "unverified-claims",
+     "promoters",
+     "endorsements",
+     "fraud"
+    ]
+   },
+   {
+    "question": "Why do believers in a falling stock blame short sellers and conspiracies for the decline, and are bear raids really the cause?",
+    "tags": [
+     "scapegoating",
+     "short-selling",
+     "denial",
+     "manipulation"
+    ]
+   },
+   {
+    "question": "How does confirmation bias make a group of shareholders interpret every price move, up or down, as evidence for their belief?",
+    "tags": [
+     "confirmation-bias",
+     "groupthink",
+     "self-deception",
+     "narrative-fallacy"
+    ]
+   },
+   {
+    "question": "How can you tell distribution by insiders after a big advance from a normal reaction, when rallies are weak and the stock fails to recover?",
+    "tags": [
+     "distribution",
+     "insiders-and-institutions",
+     "volume-analysis",
+     "declines"
+    ]
+   },
+   {
+    "question": "When should a holder cut a losing position instead of hoping for a recovery to the old high price, and how do stop-losses counter sunk cost and anchoring?",
+    "tags": [
+     "stop-losses",
+     "sunk-cost",
+     "anchoring",
+     "loss-aversion"
+    ]
+   }
+  ]
+ },
+ "A rumour about an RBI liquidity squeeze spread on social media Thursday. Bank Nifty slipped about 1% even though nobody I know believed it, and near-month puts got bid up sharply. A friend says pairing calls and puts at two strikes now locks in a guaranteed profit, while others say prop desks and algos will already have taken it. How should I think about this?": {
+  "dropped_tags": 0,
+  "not_covered": [
+   "RBI liquidity operations and Indian banking-system liquidity",
+   "algorithmic and high-frequency prop desk trading",
+   "social media rumour spread",
+   "current Bank Nifty option quotes and STT/charges"
+  ],
+  "questions": [
+   {
+    "question": "Why do prices fall on a rumor that few people believe, when each trader sells because he expects others to sell?",
+    "tags": [
+     "rumors",
+     "herd-behavior",
+     "fear-and-panic",
+     "news-reaction"
+    ]
+   },
+   {
+    "question": "How does a box spread or put-call parity arbitrage combine calls and puts at two strike prices to lock in a riskless profit, and what is it worth at expiry?",
+    "tags": [
+     "arbitrage-and-valuation",
+     "spreads",
+     "payoff-profiles"
+    ]
+   },
+   {
+    "question": "How do transaction costs, bid-ask spreads, margin and execution risk eat up an apparent arbitrage profit, and why do professional arbitrageurs and floor traders capture it first?",
+    "tags": [
+     "trading-costs",
+     "order-execution",
+     "margin",
+     "amateurs-vs-professionals"
+    ]
+   },
+   {
+    "question": "Why does implied volatility rise and put option premium become expensive when fear drives demand for protection, and what happens to the premium when volatility falls back?",
+    "tags": [
+     "volatility",
+     "option-premium",
+     "hedging",
+     "fear-and-panic"
+    ]
+   },
+   {
+    "question": "Why should a trader distrust tips promising a guaranteed, sure-thing profit without risk?",
+    "tags": [
+     "tips",
+     "credulity",
+     "due-diligence",
+     "greed"
+    ]
+   }
+  ]
+ },
+ "A sleepy Indian smallcap capital-goods stock sat near ₹370 for eight months, reportedly held there because the promoter's pledged shares get called around ₹350. This week it suddenly broke to ₹392 on roughly ten times normal volume, and Telegram groups say a famous big investor is about to push it much higher. I'm tempted to buy using my broker's margin facility. How should I think about this?": {
+  "dropped_tags": 0,
+  "not_covered": [
+   "Promoter share pledging rules and disclosures in India",
+   "Broker margin trading facility (MTF) terms and interest",
+   "NSE/BSE circuit limits and ASM/GSM surveillance",
+   "Telegram pump-and-dump enforcement specifics",
+   "Company-specific fundamentals and shareholding data"
+  ],
+  "questions": [
+   {
+    "question": "How do you tell a genuine breakout from a long trading range on a volume surge from a false breakout that fails and falls back into the range?",
+    "tags": [
+     "breakouts",
+     "volume-surges",
+     "false-moves",
+     "accumulation"
+    ]
+   },
+   {
+    "question": "How do pools and manipulators support a stock's price, then mark it up on heavy volume to attract the public and distribute their shares?",
+    "tags": [
+     "pool-manipulation",
+     "manipulation",
+     "distribution",
+     "public-participation"
+    ]
+   },
+   {
+    "question": "Why do traders lose money acting on tips and rumors that a famous big operator or insider is about to put a stock up?",
+    "tags": [
+     "tips",
+     "rumors",
+     "leaders-and-gurus",
+     "unverified-claims"
+    ]
+   },
+   {
+    "question": "What happens when stock bought on margin or pledged as collateral for loans falls and margin calls force selling in a thin, illiquid market?",
+    "tags": [
+     "leverage-and-margin",
+     "margin",
+     "liquidity",
+     "drawdown-and-ruin"
+    ]
+   },
+   {
+    "question": "Where should the stop-loss go and how large should the position be when buying a breakout, so that a failed move costs only a small part of capital?",
+    "tags": [
+     "stop-losses",
+     "position-sizing",
+     "risk-management",
+     "fomo"
+    ]
+   }
+  ]
+ },
+ "A small esports and gaming company on India's NSE SME platform has tripled in three weeks on Instagram and Telegram buzz among college-age traders. Mutual funds and older investors won't touch it, daily volumes are modest but steady, and promoters still hold about 70%. My friends are calling it the next multibagger and piling in. How should I think about this?": {
+  "dropped_tags": 0,
+  "not_covered": [
+   "NSE SME platform rules (lot sizes, circuit limits, surveillance measures)",
+   "Social media stock promotion on Instagram and Telegram",
+   "Esports and gaming industry fundamentals and valuation",
+   "Promoter shareholding and lock-in rules in India"
+  ],
+  "questions": [
+   {
+    "question": "How do promoters and pools use tips, rumors and touts to push up a thinly traded stock and then unload their shares on the public?",
+    "tags": [
+     "promoters",
+     "pool-manipulation",
+     "tips",
+     "manipulation"
+    ]
+   },
+   {
+    "question": "Why do people buy into a speculative mania when they see friends getting rich, and how does fear of missing out spread through a crowd?",
+    "tags": [
+     "fomo",
+     "herd-behavior",
+     "emotional-contagion",
+     "manias-and-bubbles"
+    ]
+   },
+   {
+    "question": "How can volume reveal whether a sharp advance is accumulation by insiders or distribution to the public near a climax top?",
+    "tags": [
+     "volume-analysis",
+     "distribution",
+     "accumulation",
+     "climax-tops"
+    ]
+   },
+   {
+    "question": "What happens when a trader tries to sell a large position in an illiquid stock with a small floating supply and the buyers disappear?",
+    "tags": [
+     "liquidity",
+     "declines",
+     "fear-and-panic",
+     "order-execution"
+    ]
+   },
+   {
+    "question": "How should a speculator limit position size, set stop-losses and take profits in a volatile stock that has already risen sharply?",
+    "tags": [
+     "position-sizing",
+     "stop-losses",
+     "profit-taking",
+     "risk-management"
+    ]
+   }
+  ]
+ },
+ "A small-cap Indian IT services firm announced a pivot to \"sovereign AI\" and \"agentic solutions\" with no revenue details. It hit upper circuits for a week. Now daily volume has jumped from a few thousand shares to several lakh, but the price has been stuck in a narrow 3% band. Telegram groups keep calling it the next AI multibagger. I bought on a tip. How should I think about this?": {
+  "dropped_tags": 0,
+  "not_covered": [
+   "NSE/BSE circuit limits and surveillance measures (ASM/GSM)",
+   "Telegram pump-and-dump schemes",
+   "AI sector business valuation",
+   "Company-specific filings, shareholding and delivery data"
+  ],
+  "questions": [
+   {
+    "question": "What does very heavy volume with little price progress after a sharp advance mean: distribution by insiders or absorption and accumulation (effort vs result)?",
+    "tags": [
+     "effort-vs-result",
+     "distribution",
+     "absorption",
+     "volume-analysis"
+    ]
+   },
+   {
+    "question": "How do pools and promoters mark up a thinly traded stock, then use tips and rumors to unload shares on the public?",
+    "tags": [
+     "pool-manipulation",
+     "manipulation",
+     "promoters",
+     "tips"
+    ]
+   },
+   {
+    "question": "Why do companies that adopt a fashionable new-technology name or story without earnings soar during manias and bubbles, and what happens to them afterwards?",
+    "tags": [
+     "manias-and-bubbles",
+     "hype-and-fads",
+     "market-narratives",
+     "fundamentals"
+    ]
+   },
+   {
+    "question": "Why does a trader who bought on a tip keep holding and look for confirming opinions instead of judging the position independently?",
+    "tags": [
+     "tips",
+     "confirmation-bias",
+     "independent-thinking",
+     "self-deception"
+    ]
+   },
+   {
+    "question": "How should a trader set a stop-loss, limit position size and sell while there is still a market in an illiquid stock that may gap down without buyers?",
+    "tags": [
+     "stop-losses",
+     "liquidity",
+     "position-sizing",
+     "capital-preservation"
+    ]
+   }
+  ]
+ },
+ "A small-cap Indian pharma stock has jumped about 60% in three weeks, closing at the upper circuit most days on steadily rising volume. Paid Telegram and WhatsApp groups are pushing it with 'insider' targets of another doubling, and retail traders I know keep buying after every up-day. There's been no new order, approval or earnings news. How should I think about this rally?": {
+  "dropped_tags": 0,
+  "not_covered": [
+   "NSE/BSE circuit limits and price bands",
+   "exchange surveillance measures (ASM/GSM)",
+   "Telegram/WhatsApp pump-and-dump schemes",
+   "small-cap pharma fundamentals and approvals"
+  ],
+  "questions": [
+   {
+    "question": "How do pool operators and manipulators mark up a stock and then distribute their shares to the public through tips and rumors?",
+    "tags": [
+     "manipulation",
+     "pool-manipulation",
+     "distribution",
+     "tips"
+    ]
+   },
+   {
+    "question": "Why do promoters and tipsters spread inside information and unverified claims, and why does the credulous public believe them?",
+    "tags": [
+     "promoters",
+     "unverified-claims",
+     "credulity",
+     "fraud"
+    ]
+   },
+   {
+    "question": "How does rising volume after a steep advance distinguish genuine accumulation from distribution and a climax top?",
+    "tags": [
+     "volume-analysis",
+     "climax-tops",
+     "effort-vs-result",
+     "volume-surges"
+    ]
+   },
+   {
+    "question": "Why do people keep buying a rising stock because others are making money, and how does herd behavior and fear of missing out end in panic?",
+    "tags": [
+     "herd-behavior",
+     "fomo",
+     "greed",
+     "fear-and-panic"
+    ]
+   },
+   {
+    "question": "What happens when a trader cannot sell because buyers vanish in an illiquid, thinly traded stock, and how should position size and stop-losses account for that risk?",
+    "tags": [
+     "liquidity",
+     "position-sizing",
+     "stop-losses",
+     "risk-management"
+    ]
+   }
+  ]
+ },
+ "A smallcap I hold, an Indian battery-tech firm, signed a modest pilot MoU with a state utility. On Telegram and X it has become a ₹40,000 crore national order. The stock dipped on the actual exchange filing, then jumped 18% on an unconfirmed rumour of a PSU taking a stake, while management has twice postponed the plant visit analysts requested. How should I think about this?": {
+  "dropped_tags": 0,
+  "not_covered": [
+   "Legal weight of MoUs versus firm orders",
+   "SEBI LODR rumour-verification and exchange filing rules",
+   "Indian smallcap circuit limits and surveillance measures",
+   "Battery-technology company valuation",
+   "PSU stake acquisition process",
+   "Telegram and X stock-promotion channels"
+  ],
+  "questions": [
+   {
+    "question": "How do rumors grow and become exaggerated as they spread through a crowd, until a small fact turns into a grand story that investors believe?",
+    "tags": [
+     "rumors",
+     "emotional-contagion",
+     "market-narratives",
+     "credulity"
+    ]
+   },
+   {
+    "question": "What does it mean when a stock falls on the actual news but rallies sharply on an unconfirmed rumor or tip?",
+    "tags": [
+     "news-reaction",
+     "discounting",
+     "rumors",
+     "unverified-claims"
+    ]
+   },
+   {
+    "question": "What warning signs of fraud appear when a company's management delays or refuses inspection of its plant or technology while promoters and endorsements keep investors believing?",
+    "tags": [
+     "fraud",
+     "due-diligence",
+     "deception",
+     "endorsements"
+    ]
+   },
+   {
+    "question": "How do insiders and manipulators use rumors and bullish publicity to advance a stock and distribute shares to the public?",
+    "tags": [
+     "manipulation",
+     "distribution",
+     "insiders-and-institutions",
+     "tips"
+    ]
+   },
+   {
+    "question": "How can a shareholder already holding a hyped stock avoid confirmation bias and greed, and decide when to take profits, cut position size or set a stop loss?",
+    "tags": [
+     "confirmation-bias",
+     "profit-taking",
+     "stop-losses",
+     "position-sizing"
+    ]
+   }
+  ]
+ },
+ "A smallcap defence stock I hold ran from ₹400 to ₹780. It has since slid to ₹640, while the Nifty Smallcap index keeps making lower lows. Every time it dips near ₹640, large blocks show up on the bid and it bounces. My Telegram groups say it's a steal at 18% off the high, and people are adding. How should I think about this?": {
+  "dropped_tags": 0,
+  "not_covered": [
+   "defence sector fundamentals and order books",
+   "Indian smallcap liquidity and circuit limits",
+   "NSE/BSE bulk and block deal data",
+   "Telegram stock groups"
+  ],
+  "questions": [
+   {
+    "question": "How can you tell whether large bids repeatedly appearing at a support level are genuine accumulation and absorption of selling, or insiders supporting the price while they continue distribution?",
+    "tags": [
+     "absorption",
+     "distribution",
+     "accumulation",
+     "block-trades"
+    ]
+   },
+   {
+    "question": "What happens to an individual stock that holds support while the market averages keep making lower lows in a bear market, and does relative strength against the primary trend last?",
+    "tags": [
+     "primary-trend",
+     "market-averages",
+     "support-and-resistance",
+     "bearish-markets"
+    ]
+   },
+   {
+    "question": "Why does a stock look cheap to the public after a decline from its high, and how does anchoring to the old top lead people to buy on the way down?",
+    "tags": [
+     "anchoring",
+     "distribution",
+     "public-participation",
+     "declines"
+    ]
+   },
+   {
+    "question": "How do promoters and pools use tips, rumors and touts to get the public to buy a stock while insiders unload their holdings?",
+    "tags": [
+     "tips",
+     "promoters",
+     "pool-manipulation",
+     "herd-behavior"
+    ]
+   },
+   {
+    "question": "Where should a holder place a stop-loss below support to protect open profits, and why is averaging down on a falling stock dangerous?",
+    "tags": [
+     "stop-losses",
+     "profit-taking",
+     "pyramiding-and-scaling",
+     "risk-management"
+    ]
+   }
+  ]
+ },
+ "A smallcap pharma stock I hold went from ₹180 to ₹310 in six weeks in neat steps: each rally stalls, the dip gets bought quickly, then it climbs from a higher base. The promoter has disclosed plans to sell a 12% stake, and a filing shows an advisory firm received warrants convertible at ₹250, ₹290 and ₹330. WhatsApp groups are flooded with buy calls. How should I think about this?": {
+  "dropped_tags": 0,
+  "not_covered": [
+   "Warrant conversion and dilution mechanics under SEBI preferential issue rules",
+   "Promoter stake sale rules and disclosures in India",
+   "Smallcap pharma sector fundamentals and valuation",
+   "WhatsApp/social media pump-and-dump schemes",
+   "NSE/BSE circuit limits and surveillance measures (ASM/GSM)"
+  ],
+  "questions": [
+   {
+    "question": "How does a pool manipulator paid with options or calls on stock at rising prices mark up a stock so insiders can sell their large holdings to the public?",
+    "tags": [
+     "pool-manipulation",
+     "manipulation",
+     "distribution",
+     "insiders-and-institutions"
+    ]
+   },
+   {
+    "question": "How do tips, rumors and promoters touting a stock draw in the public to buy while insiders are selling?",
+    "tags": [
+     "tips",
+     "promoters",
+     "rumors",
+     "public-participation"
+    ]
+   },
+   {
+    "question": "How can volume and tape reading tell accumulation from distribution when a stock advances in steps, with reactions quickly bought and support at higher levels?",
+    "tags": [
+     "volume-analysis",
+     "accumulation",
+     "distribution",
+     "effort-vs-result"
+    ]
+   },
+   {
+    "question": "What happens when support is withdrawn from a manipulated stock after distribution, and liquidity dries up as holders try to sell in the decline?",
+    "tags": [
+     "liquidity",
+     "declines",
+     "fear-and-panic",
+     "manipulation"
+    ]
+   },
+   {
+    "question": "When holding a big paper profit in a fast-rising stock, how should a trader take profits, sell into strength and trail a stop-loss instead of giving in to greed?",
+    "tags": [
+     "profit-taking",
+     "stop-losses",
+     "greed",
+     "capital-preservation"
+    ]
+   }
+  ]
+ },
+ "A thinly floated NSE mid-cap in the F&O segment has rallied 70% in two weeks. Shares to borrow under SLB have dried up, short sellers seem unable to find stock to close their positions, and every dip gets bought instantly as retail chases the move. Some people on social media now want SEBI to ban shorting in stocks like this. How should I think about this?": {
+  "dropped_tags": 0,
+  "not_covered": [
+   "SLB stock lending and borrowing mechanics in India",
+   "SEBI short-selling rules and F&O ban period / market-wide position limits",
+   "Physical settlement of NSE stock derivatives",
+   "Current float, open interest and borrow data for the stock"
+  ],
+  "questions": [
+   {
+    "question": "How does a corner or short squeeze develop when the floating supply is small and shorts cannot borrow stock to cover, and how does it end?",
+    "tags": [
+     "supply-squeezes",
+     "short-covering",
+     "short-selling",
+     "manipulation"
+    ]
+   },
+   {
+    "question": "How do pools and insiders mark up a stock and then distribute shares to the public who are chasing the advance?",
+    "tags": [
+     "distribution",
+     "pool-manipulation",
+     "public-participation",
+     "insiders-and-institutions"
+    ]
+   },
+   {
+    "question": "What are the signs of a climax top or buying climax after a parabolic advance, in volume and price action?",
+    "tags": [
+     "climax-tops",
+     "volume-surges",
+     "effort-vs-result",
+     "reversals"
+    ]
+   },
+   {
+    "question": "What happens when governments or exchanges ban or restrict short selling, and why are bears and short sellers blamed as scapegoats?",
+    "tags": [
+     "short-selling",
+     "scapegoating",
+     "regulation-and-reform",
+     "government-intervention"
+    ]
+   },
+   {
+    "question": "How should a trader control risk with position sizing and stop-losses when tempted to chase a runaway stock or to short it too early against the crowd?",
+    "tags": [
+     "risk-management",
+     "position-sizing",
+     "stop-losses",
+     "fomo"
+    ]
+   }
+  ]
+ },
+ "After SEBI's F&O curbs, Bank Nifty options volumes fell hard. Now they're back near record highs, there's talk the regulator may ease some rules, and after a long, calm stretch my trading group is again selling uncovered Bank Nifty calls every week for 'easy premium', saying the index can't jump much. How should I think about this?": {
+  "dropped_tags": 0,
+  "not_covered": [
+   "SEBI's recent F&O curbs and their possible easing",
+   "Current Bank Nifty options volumes and implied volatility",
+   "Current Bank Nifty expiry schedule and contract rules"
+  ],
+  "questions": [
+   {
+    "question": "What is the payoff and risk of writing a naked (uncovered) call option, with profit limited to the premium and unlimited loss, and what margin must the option seller keep?",
+    "tags": [
+     "payoff-profiles",
+     "option-premium",
+     "margin",
+     "risk"
+    ]
+   },
+   {
+    "question": "Why do strategies that earn small steady gains, like selling options, eventually blow up on a rare event, and why is a long run of profits no proof of low risk?",
+    "tags": [
+     "expectancy-and-tail-risk",
+     "randomness",
+     "drawdown-and-ruin"
+    ]
+   },
+   {
+    "question": "What happens to option premiums and option sellers when volatility is low in a range-bound market and then suddenly rises?",
+    "tags": [
+     "volatility",
+     "range-bound-markets",
+     "straddles-and-strangles",
+     "option-premium"
+    ]
+   },
+   {
+    "question": "How does short covering drive a sudden sharp rally when traders caught short rush to buy back their positions?",
+    "tags": [
+     "short-covering",
+     "supply-squeezes",
+     "short-selling",
+     "breakouts"
+    ]
+   },
+   {
+    "question": "How do groupthink and overconfidence after a string of easy profits lead members of a group to dismiss danger and take greater risks?",
+    "tags": [
+     "groupthink",
+     "overconfidence",
+     "social-pressure",
+     "independent-thinking"
+    ]
+   }
+  ]
+ },
+ "After a ten-month climb, a defence PSU stock I own jumped 14% in a single session on huge volume amid talk of a big order win, and I doubled my position on a WhatsApp group tip that day. It's down 22% since. I never set an exit level, and the group says to sit tight until the contract is announced. How should I think about this?": {
+  "dropped_tags": 0,
+  "not_covered": [
+   "Defence PSU sector and government order-win fundamentals",
+   "WhatsApp/social-media stock tip groups",
+   "Current price and volume data for the stock"
+  ],
+  "questions": [
+   {
+    "question": "How does a climax top or buying climax look after a long advance, when a stock makes its largest one-day gain on the heaviest volume and insiders distribute to the public?",
+    "tags": [
+     "climax-tops",
+     "distribution",
+     "volume-surges",
+     "volume-analysis"
+    ]
+   },
+   {
+    "question": "Why do tips and rumors reach the public when insiders or promoters want to sell, and what happens to traders who buy on tips?",
+    "tags": [
+     "tips",
+     "rumors",
+     "insiders",
+     "promoters"
+    ]
+   },
+   {
+    "question": "Why do traders hold on to a losing position and hope it comes back, instead of accepting the loss, because of loss aversion and sunk cost?",
+    "tags": [
+     "loss-aversion",
+     "sunk-cost",
+     "denial",
+     "anchoring"
+    ]
+   },
+   {
+    "question": "Where should a stop-loss be placed, and what should a trader do with an oversized losing position that was entered without a predetermined exit?",
+    "tags": [
+     "stop-losses",
+     "risk-management",
+     "position-sizing",
+     "capital-preservation"
+    ]
+   },
+   {
+    "question": "How does the market discount good news in advance, so that a stock rises on the rumor and falls or fails to rally when the news is announced?",
+    "tags": [
+     "discounting",
+     "news-reaction",
+     "rumors"
+    ]
+   }
+  ]
+ },
+ "An Indian SME IPO was oversubscribed about 400 times after its price band was raised just before opening. It listed 90% higher and has hit the upper circuit for eight straight sessions while Telegram groups hype it. Pre-IPO investors are now selling through block deals, and three more SME issues open next week. My friends are piling in. How should I think about this?": {
+  "dropped_tags": 0,
+  "not_covered": [
+   "SME IPO platform rules and listing norms",
+   "circuit limits / upper-circuit mechanics",
+   "IPO price band, subscription and allotment mechanics",
+   "pre-IPO investor lock-in rules",
+   "grey market premium",
+   "Telegram/social media stock promotion",
+   "SME IPO post-listing performance data"
+  ],
+  "questions": [
+   {
+    "question": "How do insiders and pools distribute their shares to the public through block trades while the price is still rising and public enthusiasm is high?",
+    "tags": [
+     "distribution",
+     "insiders-and-institutions",
+     "block-trades",
+     "public-participation"
+    ]
+   },
+   {
+    "question": "How do promoters use tips, rumors and manipulation to push up a thinly traded stock and draw in buyers before a pump and dump collapses?",
+    "tags": [
+     "promoters",
+     "manipulation",
+     "tips",
+     "hype-and-fads"
+    ]
+   },
+   {
+    "question": "What happens in a speculative mania when new share issues are heavily oversubscribed, and a flood of new companies and promotions follows to meet the public's demand?",
+    "tags": [
+     "manias-and-bubbles",
+     "capital-raising",
+     "ipos-primary-market",
+     "credulity"
+    ]
+   },
+   {
+    "question": "Why does watching friends and neighbours get rich pull people into buying late in a bubble, and how does an independent thinker resist the herd and the fear of missing out?",
+    "tags": [
+     "fomo",
+     "herd-behavior",
+     "social-pressure",
+     "independent-thinking"
+    ]
+   },
+   {
+    "question": "What happens to holders of an illiquid stock when buyers vanish and they cannot sell or get a stop-loss filled, and how should position size allow for that risk?",
+    "tags": [
+     "liquidity",
+     "stop-losses",
+     "position-sizing",
+     "drawdown-and-ruin"
+    ]
+   }
+  ]
+ },
+ "An Indian midcap defence stock sat between ₹1,180 and ₹1,240 for almost four months on thin volume. On Tuesday it closed at ₹1,275 on about eight times its normal volume, with several large block deals reported. Now my WhatsApp groups are full of 'buy before it hits 1,600' tips, and retail futures open interest has jumped sharply. How should I read this?": {
+  "dropped_tags": 0,
+  "not_covered": [
+   "futures open interest interpretation",
+   "NSE/BSE block and bulk deal disclosure data",
+   "Indian defence sector fundamentals",
+   "single-stock futures rules (MWPL/ban period)"
+  ],
+  "questions": [
+   {
+    "question": "How does a breakout from a long, narrow trading range on a surge in volume confirm accumulation, and what does low volume during the consolidation mean?",
+    "tags": [
+     "breakouts",
+     "accumulation",
+     "volume-surges",
+     "consolidations"
+    ]
+   },
+   {
+    "question": "What do large block trades on heavy volume reveal about whether institutions are buying or distributing stock to the public?",
+    "tags": [
+     "block-trades",
+     "distribution",
+     "absorption",
+     "effort-vs-result"
+    ]
+   },
+   {
+    "question": "How do promoters and pools use tips and rumors with price targets to draw in the public so insiders can sell?",
+    "tags": [
+     "tips",
+     "rumors",
+     "pool-manipulation",
+     "public-participation"
+    ]
+   },
+   {
+    "question": "How can a trader tell a false breakout from a genuine one, using the pullback to the old resistance level and the volume on the reaction?",
+    "tags": [
+     "false-moves",
+     "failed-patterns",
+     "pullbacks",
+     "support-and-resistance"
+    ]
+   },
+   {
+    "question": "Where should the stop-loss and position size be set when buying a breakout on margin, instead of chasing the price out of fear of missing out?",
+    "tags": [
+     "stop-losses",
+     "position-sizing",
+     "leverage-and-margin",
+     "fomo"
+    ]
+   }
+  ]
+ },
+ "An NSE-listed small-cap battery maker, founded by a respected IIT scientist, claimed a solid-state breakthrough. This week a short-seller report said his co-founder's lab test data was fabricated, and the stock fell 35%. Still, well-known investors who came in after a famous billionaire backed it aren't selling, and retail forums insist the scientist can't be wrong. How should I think about this?": {
+  "dropped_tags": 0,
+  "not_covered": [
+   "solid-state battery technology validation",
+   "facts on this company and the short-seller report",
+   "NSE small-cap circuit limits and surveillance rules"
+  ],
+  "questions": [
+   {
+    "question": "Why do investors trust a respected scientist or prestigious founder's claims of a breakthrough without independent verification, and how did fabricated data or faked tests go undetected?",
+    "tags": [
+     "authority-bias",
+     "credulity",
+     "fraud",
+     "unverified-claims"
+    ]
+   },
+   {
+    "question": "How does the endorsement of a famous billionaire or prominent investor lead other sophisticated investors to follow without doing their own due diligence?",
+    "tags": [
+     "endorsements",
+     "due-diligence",
+     "herd-behavior",
+     "leaders-and-gurus"
+    ]
+   },
+   {
+    "question": "Why do believers and committed shareholders refuse to sell and defend a company after evidence of fraud is exposed, through denial, sunk cost and reputation?",
+    "tags": [
+     "denial",
+     "sunk-cost",
+     "confirmation-bias",
+     "reputation-and-status"
+    ]
+   },
+   {
+    "question": "What happens to a stock after short sellers publish allegations of fraud, and how do the company and its supporters respond by attacking the critics?",
+    "tags": [
+     "short-selling",
+     "fraud-and-enforcement",
+     "scapegoating",
+     "news-reaction"
+    ]
+   },
+   {
+    "question": "After a sharp decline on bad news, should a trader cut the loss or average down, and how do stop-losses and position size protect capital when liquidity dries up?",
+    "tags": [
+     "stop-losses",
+     "loss-aversion",
+     "position-sizing",
+     "liquidity"
+    ]
+   }
+  ]
+ },
+ "An unsigned post on X and Telegram claimed a big foreign fund is quietly building a stake in a small-cap Indian defence stock I already own. There's no filing and no name, but it has hit the upper circuit three days running. Every WhatsApp group and business channel is talking about it, and friends who never trade are now buying. How should I think about this?": {
+  "dropped_tags": 0,
+  "not_covered": [
+   "upper/lower circuit price-band mechanics",
+   "Indian bulk-deal and shareholding disclosure rules",
+   "defence sector fundamentals",
+   "social media (Telegram/WhatsApp) pump schemes"
+  ],
+  "questions": [
+   {
+    "question": "How do promoters and manipulators spread anonymous tips and rumors of big buying to push up a thinly traded stock and sell to the public?",
+    "tags": [
+     "rumors",
+     "tips",
+     "unverified-claims",
+     "manipulation"
+    ]
+   },
+   {
+    "question": "How can volume and tape reading tell genuine accumulation by large interests from distribution to the public after a sharp advance?",
+    "tags": [
+     "accumulation",
+     "distribution",
+     "volume-analysis",
+     "tape-reading"
+    ]
+   },
+   {
+    "question": "What does it signal when the inexperienced public rushes in and everyone is talking about the same stock late in a speculative mania?",
+    "tags": [
+     "public-participation",
+     "manias-and-bubbles",
+     "herd-behavior",
+     "emotional-contagion"
+    ]
+   },
+   {
+    "question": "Why does a holder of a rising stock believe bullish rumors that confirm his position, and how do greed and confirmation bias cloud his judgment?",
+    "tags": [
+     "confirmation-bias",
+     "greed",
+     "credulity",
+     "self-deception"
+    ]
+   },
+   {
+    "question": "When should a trader take profits or sell part of a winning position into a climax run, and how do stops fail when liquidity disappears?",
+    "tags": [
+     "profit-taking",
+     "climax-tops",
+     "stop-losses",
+     "liquidity"
+    ]
+   }
+  ]
+ },
+ "Bank Nifty fell 9% in three sessions after a large NBFC missed commercial paper payments. Overnight call rates spiked and some debt funds paused redemptions. Then RBI announced a special liquidity window, and bank stocks bounced 3% in a day. I've been buying a PSU bank in small lots on every 2% drop and plan to finish my position if it falls further. How should I think about this?": {
+  "dropped_tags": 0,
+  "not_covered": [
+   "RBI liquidity windows and call money market mechanics",
+   "NBFC commercial paper and debt fund redemption freezes",
+   "PSU bank balance sheet analysis and NBFC exposure"
+  ],
+  "questions": [
+   {
+    "question": "How does a credit crisis spread when a finance house fails to meet its payments, money rates spike, and panic leads to runs on banks and trust companies?",
+    "tags": [
+     "credit-crises",
+     "debt-and-credit",
+     "fear-and-panic",
+     "emotional-contagion"
+    ]
+   },
+   {
+    "question": "When the government or central bank intervenes with emergency liquidity during a panic, does the relief mark the bottom or do stocks fall again afterward?",
+    "tags": [
+     "government-intervention",
+     "credit-crises",
+     "bonds-and-rates",
+     "market-history"
+    ]
+   },
+   {
+    "question": "How do you tell a bear market rally or short-covering bounce after a sharp decline from a real bottom with capitulation and accumulation?",
+    "tags": [
+     "short-covering",
+     "secondary-reactions",
+     "capitulation",
+     "bottoms"
+    ]
+   },
+   {
+    "question": "What is the danger of averaging down, buying more of a losing stock as it declines, versus scaling in with a planned position size and a stop-loss?",
+    "tags": [
+     "pyramiding-and-scaling",
+     "position-sizing",
+     "stop-losses",
+     "drawdown-and-ruin"
+    ]
+   },
+   {
+    "question": "Why do traders keep adding to a losing position because of sunk cost, anchoring to earlier higher prices, and refusal to admit the thesis is wrong?",
+    "tags": [
+     "sunk-cost",
+     "anchoring",
+     "loss-aversion",
+     "denial"
+    ]
+   }
+  ]
+ },
+ "Bank Nifty topped in August and hasn't recovered, but Nifty pushed back to its September high twice this quarter and stalled both times. Two heavyweights keep getting bid up while most midcaps are falling on heavy turnover. I'm still fully long and keep telling myself the third try will break out. How should I read this?": {
+  "dropped_tags": 0,
+  "not_covered": [
+   "Current Nifty/Bank Nifty price, breadth and FII/DII flow data",
+   "Index weighting effects of heavyweights in Nifty"
+  ],
+  "questions": [
+   {
+    "question": "In Dow theory, what does it mean when one average makes a new high or retests its high and the other average fails to confirm it?",
+    "tags": [
+     "dow-theory",
+     "market-averages",
+     "divergence",
+     "primary-trend"
+    ]
+   },
+   {
+    "question": "How do insiders distribute stock at a top by holding up a few market leaders while the rest of the list declines on heavy volume?",
+    "tags": [
+     "distribution",
+     "market-leadership",
+     "volume-analysis",
+     "market-internals"
+    ]
+   },
+   {
+    "question": "How do you tell a double top at resistance from a consolidation that will break out, and what confirms the reversal or a false breakout?",
+    "tags": [
+     "double-tops",
+     "support-and-resistance",
+     "breakouts",
+     "false-moves"
+    ]
+   },
+   {
+    "question": "Why do traders holding a long position keep hoping and look only for evidence that supports their bullish view, denying signs that the trend has changed?",
+    "tags": [
+     "confirmation-bias",
+     "denial",
+     "self-deception",
+     "loss-aversion"
+    ]
+   },
+   {
+    "question": "When should a trader who is fully long reduce the position, take profits or place stops as a bull market shows signs of topping?",
+    "tags": [
+     "risk-management",
+     "stop-losses",
+     "profit-taking",
+     "position-sizing"
+    ]
+   }
+  ]
+ },
+ "Every brokerage strategist has a different Nifty target for 2027, and the economists polled are split almost evenly on whether the RBI cuts in February. I'm holding HDFC Bank, down 6% since I bought, and keep waiting for the experts to agree before adding or exiting. Last week's credit growth and deposit numbers looked decent, though. How should I think about this?": {
+  "dropped_tags": 0,
+  "not_covered": [
+   "HDFC Bank current fundamentals and valuation",
+   "bank credit growth and deposit analysis",
+   "RBI rate decision outlook",
+   "current Nifty strategist targets"
+  ],
+  "questions": [
+   {
+    "question": "Why are expert forecasts and market predictions by analysts and economists so unreliable, and why do investors still defer to authority?",
+    "tags": [
+     "forecasts",
+     "authority-bias",
+     "leaders-and-gurus",
+     "uncertainty"
+    ]
+   },
+   {
+    "question": "How does a trader form an independent judgment and act under uncertainty instead of waiting for consensus or certainty?",
+    "tags": [
+     "independent-thinking",
+     "uncertainty",
+     "conviction",
+     "trader-mindset"
+    ]
+   },
+   {
+    "question": "Why do investors hold a losing stock and anchor to the purchase price, seeking confirming evidence such as good news to justify the position?",
+    "tags": [
+     "loss-aversion",
+     "anchoring",
+     "confirmation-bias",
+     "sunk-cost"
+    ]
+   },
+   {
+    "question": "When should you average down or add to a losing position versus cut the loss with a predetermined stop?",
+    "tags": [
+     "stop-losses",
+     "pyramiding-and-scaling",
+     "position-sizing",
+     "risk-management"
+    ]
+   },
+   {
+    "question": "How does the market discount good fundamentals, earnings and interest rate news in advance, and what does it mean when a stock fails to rise on good news?",
+    "tags": [
+     "discounting",
+     "news-reaction",
+     "fundamentals",
+     "bonds-and-rates"
+    ]
+   }
+  ]
+ },
+ "For a year everyone I know called every Indian smallcap dip a gift. Once colleagues and relatives started getting margin calls, the mood flipped within weeks: now it's \"smallcaps are a scam\" and SIPs are being stopped. Yet the index has bounced 9% in two weeks while downgrade headlines keep coming. I made a lot in 2023, dropped my stop-losses, and gave most of it back. How should I think about this?": {
+  "dropped_tags": 0,
+  "not_covered": [
+   "SIP flows and mutual fund redemptions",
+   "Indian smallcap index history and valuations",
+   "current smallcap earnings downgrades data"
+  ],
+  "questions": [
+   {
+    "question": "How does crowd psychology swing from greed to panic and capitulation after a mania, when margin calls force the public to sell and they blame the market as a fraud?",
+    "tags": [
+     "capitulation",
+     "fear-and-panic",
+     "manias-and-bubbles",
+     "scapegoating"
+    ]
+   },
+   {
+    "question": "How do you tell a secondary reaction or bear market rally driven by short covering from a true reversal of the primary trend?",
+    "tags": [
+     "secondary-reactions",
+     "primary-trend",
+     "short-covering",
+     "trend-reversals"
+    ]
+   },
+   {
+    "question": "What does it mean when the market rises on bad news, and how do prices discount bad news before it is published?",
+    "tags": [
+     "news-reaction",
+     "discounting",
+     "accumulation"
+    ]
+   },
+   {
+    "question": "Why do traders become overconfident after big profits in a bull market, abandon their stop-losses and give back their gains?",
+    "tags": [
+     "overconfidence",
+     "stop-losses",
+     "ego-and-hubris",
+     "discipline"
+    ]
+   },
+   {
+    "question": "After a large drawdown, how should a trader cut position size, preserve capital and avoid revenge trading to win back losses?",
+    "tags": [
+     "drawdown-and-ruin",
+     "position-sizing",
+     "capital-preservation",
+     "tilt-and-revenge"
+    ]
+   }
+  ]
+ },
+ "For months a Telegram advisory group ran clients' trading accounts and promised 5% a month, mostly by buying one SME stock that never fell below ₹180. Complaints kept piling up on social media until SEBI issued an interim order and police arrested the promoter and the advisor. The stock has now hit its lower circuit six days in a row and sits at ₹110. I still hold some. How should I think about this?": {
+  "dropped_tags": 0,
+  "not_covered": [
+   "lower circuit / price band mechanics",
+   "SME stock listing and liquidity rules",
+   "SEBI interim order process and investor restitution",
+   "legal recovery of losses from unauthorised account handling",
+   "tax treatment of the loss"
+  ],
+  "questions": [
+   {
+    "question": "How does a pool or promoter support a stock at a fixed price while distributing shares to the public, and what happens to the price when the manipulation and support are withdrawn?",
+    "tags": [
+     "pool-manipulation",
+     "manipulation",
+     "distribution",
+     "support-and-resistance"
+    ]
+   },
+   {
+    "question": "What happens to a stock and its shareholders after a fraud is exposed and the promoter is arrested: does the price ever recover?",
+    "tags": [
+     "fraud",
+     "fraud-and-enforcement",
+     "promoters",
+     "fear-and-panic"
+    ]
+   },
+   {
+    "question": "Why do investors hold on to a losing stock, anchored to the old price and hoping to get back even, instead of taking the loss?",
+    "tags": [
+     "sunk-cost",
+     "loss-aversion",
+     "anchoring",
+     "denial"
+    ]
+   },
+   {
+    "question": "How should a trader get out of an illiquid stock when there are no buyers and a stop-loss cannot be executed, and should he sell at the first opportunity or average down?",
+    "tags": [
+     "liquidity",
+     "order-execution",
+     "stop-losses",
+     "capital-preservation"
+    ]
+   },
+   {
+    "question": "What protection does SEBI give investors against fraud and unregistered advisers promising guaranteed returns, and how can an investor file a complaint or grievance?",
+    "tags": [
+     "sebi-regulation",
+     "investor-protection",
+     "fraud-and-enforcement"
+    ]
+   }
+  ]
+ },
+ "I finished a six-month technical analysis certification and have been buying every 2% dip in Bank Nifty, like the course taught. Last week, after a months-long rally, the index swung about 1,400 points in a single session. The course forum is still full of people saying to buy the dip, and I've added three times. I'm now down 18%. How should I think about this?": {
+  "dropped_tags": 0,
+  "not_covered": [
+   "Bank Nifty dip-buying backtest statistics",
+   "current Bank Nifty market conditions",
+   "quality of technical analysis certification courses"
+  ],
+  "questions": [
+   {
+    "question": "Why is averaging down on a losing position dangerous, and why should a trader add only to winners when pyramiding?",
+    "tags": [
+     "pyramiding-and-scaling",
+     "sunk-cost",
+     "loss-aversion",
+     "position-sizing"
+    ]
+   },
+   {
+    "question": "What does a wide-range, volatile session after a prolonged advance signal about a climax top and distribution by smart money?",
+    "tags": [
+     "climax-tops",
+     "distribution",
+     "tops",
+     "trend-reversals"
+    ]
+   },
+   {
+    "question": "How do you tell a secondary reaction or normal pullback in a bull market from a change in the primary trend?",
+    "tags": [
+     "secondary-reactions",
+     "primary-trend",
+     "pullbacks",
+     "dow-theory"
+    ]
+   },
+   {
+    "question": "How do herd behavior, groupthink and the authority of teachers or gurus keep traders holding the same bullish opinion as the market turns against them?",
+    "tags": [
+     "groupthink",
+     "authority-bias",
+     "confirmation-bias",
+     "independent-thinking"
+    ]
+   },
+   {
+    "question": "When should a trader cut losses and reduce position size during a drawdown to preserve capital and avoid ruin?",
+    "tags": [
+     "drawdown-and-ruin",
+     "stop-losses",
+     "capital-preservation",
+     "leverage-and-margin"
+    ]
+   }
+  ]
+ },
+ "I held an Indian mid-cap EV parts maker from ₹900. It slid for months while promoters quietly cut their stake, and I took the CEO's vague 'temporary headwinds' remark as bullish. Once the company's buyback finished, the stock fell through the ₹620 buyback price with no bids. Yesterday it announced losing its biggest customer, and I dumped everything in a panic. How should I think about this?": {
+  "dropped_tags": 0,
+  "not_covered": [
+   "share buyback mechanics and price effects",
+   "Indian promoter shareholding disclosures",
+   "customer concentration risk",
+   "EV auto-parts sector fundamentals",
+   "Indian capital-loss tax treatment"
+  ],
+  "questions": [
+   {
+    "question": "How do insiders distribute their stock to the public during a long decline while the reasons for the selling stay hidden?",
+    "tags": [
+     "distribution",
+     "insiders-and-institutions",
+     "insiders",
+     "declines"
+    ]
+   },
+   {
+    "question": "Why do investors holding a losing stock interpret vague management statements as bullish and ignore contrary evidence?",
+    "tags": [
+     "confirmation-bias",
+     "denial",
+     "sunk-cost",
+     "loss-aversion"
+    ]
+   },
+   {
+    "question": "What happens when support is withdrawn and a stock that was being pegged by inside buying breaks below its support level with no bids?",
+    "tags": [
+     "support-and-resistance",
+     "liquidity",
+     "manipulation",
+     "absorption"
+    ]
+   },
+   {
+    "question": "Does a stock's price discount bad news before it is announced, and how should a trader read the market's reaction when the news comes out?",
+    "tags": [
+     "discounting",
+     "news-reaction",
+     "fundamentals"
+    ]
+   },
+   {
+    "question": "Is panic selling at the bottom capitulation, and how does a predetermined stop-loss cut losses early and prevent an emotional exit?",
+    "tags": [
+     "capitulation",
+     "fear-and-panic",
+     "stop-losses",
+     "risk-management"
+    ]
+   }
+  ]
+ },
+ "I hold an Indian SME-listed infra stock that paid a fat special dividend last year. Since then, management keeps hinting at a huge new venture it won't describe, \"details next quarter\", and has twice postponed the independent audit SEBI ordered. Meanwhile retail buyers keep piling in on Telegram tips. I've already been paid once and I'm tempted to stay for the next payout. How should I think about this?": {
+  "dropped_tags": 0,
+  "not_covered": [
+   "SME-platform listing rules, lot sizes and liquidity",
+   "SEBI-ordered forensic audit process and consequences of delay",
+   "Telegram pump-and-dump schemes",
+   "special dividend analysis and taxation in India"
+  ],
+  "questions": [
+   {
+    "question": "How did promoters use large early dividends, paid out of new investors' money or capital, to build confidence in a fraud and draw shareholders into staying or reinvesting?",
+    "tags": [
+     "fraud",
+     "promoters",
+     "trust-and-betrayal",
+     "credulity"
+    ]
+   },
+   {
+    "question": "Why did the public subscribe to a company with a secret undertaking of great advantage that nobody was allowed to know, as in the South Sea Bubble?",
+    "tags": [
+     "manias-and-bubbles",
+     "unverified-claims",
+     "mass-delusion",
+     "promoters"
+    ]
+   },
+   {
+    "question": "What warning signs appear when a company delays or obstructs an independent audit or examination of its books, and what happened to shareholders once the accounts were investigated?",
+    "tags": [
+     "due-diligence",
+     "fraud-and-enforcement",
+     "deception",
+     "disclosure-regulation"
+    ]
+   },
+   {
+    "question": "How do insiders and pools use tips and rumors to distribute stock to the public while manipulating the price of a thinly traded share?",
+    "tags": [
+     "tips",
+     "distribution",
+     "manipulation",
+     "insiders-and-institutions"
+    ]
+   },
+   {
+    "question": "Why do investors who have already been paid a profit hold on out of greed for more and ignore warnings, and when should one sell to protect capital while there are still buyers?",
+    "tags": [
+     "greed",
+     "self-deception",
+     "profit-taking",
+     "capital-preservation"
+    ]
+   }
+  ]
+ },
+ "I hold an Indian mid-cap infrastructure stock that slid 45% over three months after fraud allegations, while forums called the founder a crook. Yesterday it jumped 19% on record volume after a vague company clarification, and the same forums now praise him as a visionary. I'm close to breakeven and hoping it gets back to its old high. How should I think about this?": {
+  "dropped_tags": 0,
+  "not_covered": [
+   "Facts on this company's fraud allegations and clarification",
+   "Indian mid-cap infrastructure sector fundamentals",
+   "Base rates for stock recovery after fraud allegations"
+  ],
+  "questions": [
+   {
+    "question": "Why do investors hold a losing stock hoping to get back to breakeven, anchoring on the purchase price or the old high?",
+    "tags": [
+     "loss-aversion",
+     "anchoring",
+     "sunk-cost",
+     "self-deception"
+    ]
+   },
+   {
+    "question": "After a steep decline, does a sharp rally on record volume signal genuine accumulation, or short covering and distribution into strength?",
+    "tags": [
+     "volume-surges",
+     "short-covering",
+     "distribution",
+     "false-moves"
+    ]
+   },
+   {
+    "question": "Why does the crowd swing from condemning a promoter as a swindler to worshipping him as a genius when the stock price rises?",
+    "tags": [
+     "leaders-and-gurus",
+     "scapegoating",
+     "market-sentiment",
+     "market-narratives"
+    ]
+   },
+   {
+    "question": "How do companies accused of fraud use vague denials and reassuring statements to support the stock, and how can an investor verify the claims?",
+    "tags": [
+     "fraud",
+     "unverified-claims",
+     "deception",
+     "due-diligence"
+    ]
+   },
+   {
+    "question": "When should a trader sell into a rally, reduce position size or set a stop-loss to preserve capital instead of hoping for recovery?",
+    "tags": [
+     "stop-losses",
+     "position-sizing",
+     "capital-preservation",
+     "risk-management"
+    ]
+   }
+  ]
+ },
+ "I need ₹12 lakh by March for my daughter's college fees and don't want to touch my F&O margin, so I plan to earn it trading bank stocks. Problem: HDFC Bank has drifted lower for weeks with only feeble bounces, and now ICICI and Axis are printing heavy block sales near their lows. Friends say it's a great dip to buy. How should I think about this?": {
+  "dropped_tags": 0,
+  "not_covered": [
+   "education funding and personal financial planning",
+   "education loans or other borrowing alternatives",
+   "current HDFC Bank, ICICI Bank and Axis Bank fundamentals and block deal data"
+  ],
+  "questions": [
+   {
+    "question": "Why does trying to make the stock market pay for a specific need or bill by a deadline lead a speculator to losses?",
+    "tags": [
+     "trader-mindset",
+     "gambling",
+     "fear-and-stress",
+     "greed"
+    ]
+   },
+   {
+    "question": "What does it mean when a stock drifts lower for weeks with only feeble rallies, and is it distribution by insiders or a normal reaction?",
+    "tags": [
+     "distribution",
+     "declines",
+     "tape-reading",
+     "secondary-reactions"
+    ]
+   },
+   {
+    "question": "How do you read large block trades and heavy volume near the lows: absorption and a selling climax, or continued liquidation?",
+    "tags": [
+     "block-trades",
+     "absorption",
+     "volume-analysis",
+     "capitulation"
+    ]
+   },
+   {
+    "question": "When leading stocks in the same group weaken together, what does it say about buying a stock because it looks cheap after a decline or on tips from friends?",
+    "tags": [
+     "market-leaders",
+     "market-leadership",
+     "tips",
+     "anchoring"
+    ]
+   },
+   {
+    "question": "How much capital should be risked on a trade, and where should the stop-loss go, to preserve money you cannot afford to lose and avoid ruin?",
+    "tags": [
+     "capital-preservation",
+     "position-sizing",
+     "stop-losses",
+     "drawdown-and-ruin"
+    ]
+   }
+  ]
+ },
+ "I scalp Bank Nifty weekly options, about 15-20 trades a day. My trading screen says I'm roughly flat for the month, but my broker ledger shows me down ₹38,000. On expiry days my fills often come a few ticks worse than the price I clicked, and when a position goes against me I usually sit with it, waiting for it to come back. How should I think about this?": {
+  "dropped_tags": 0,
+  "not_covered": [
+   "Current Indian F&O charges (STT, exchange fees, GST, stamp duty)",
+   "Reconciling trading-screen P&L with broker ledger or contract notes",
+   "Bank Nifty weekly expiry availability and current contract rules",
+   "Expiry-day option microstructure and slippage data"
+  ],
+  "questions": [
+   {
+    "question": "How do commissions, brokerage, taxes and other trading costs eat up the profits of an active trader who overtrades?",
+    "tags": [
+     "trading-costs",
+     "overtrading",
+     "expectancy-and-tail-risk"
+    ]
+   },
+   {
+    "question": "What causes slippage and poor fills on market orders, and when should a trader use limit orders given the bid-ask spread and liquidity?",
+    "tags": [
+     "order-execution",
+     "liquidity",
+     "trading-costs"
+    ]
+   },
+   {
+    "question": "Why do traders hold on to losing positions hoping the price will come back, instead of cutting the loss?",
+    "tags": [
+     "loss-aversion",
+     "sunk-cost",
+     "denial"
+    ]
+   },
+   {
+    "question": "How should a trader set a stop-loss and limit the risk on each trade before entering a short-term position?",
+    "tags": [
+     "stop-losses",
+     "risk-management",
+     "position-sizing",
+     "discipline"
+    ]
+   },
+   {
+    "question": "How does time decay erode an option's premium as expiry approaches, and what does that mean for the option buyer versus the option seller?",
+    "tags": [
+     "option-premium",
+     "expiry-and-settlement",
+     "moneyness",
+     "index-derivatives"
+    ]
+   }
+  ]
+ },
+ "I went heavily short Nifty futures in September, convinced that weak earnings, steady FII outflows and monsoon damage to rural demand meant a big correction. Instead Nifty has bounced between 24,500 and 25,800 for two months, every dip gets bought, and my margin is getting thin. Each bad data print still looks to me like proof I'm right. How should I think about this?": {
+  "dropped_tags": 0,
+  "not_covered": [
+   "FII/DII flow data and domestic SIP buying",
+   "Current Nifty earnings and valuations",
+   "Monsoon impact on rural demand",
+   "Current NSE futures margin rules"
+  ],
+  "questions": [
+   {
+    "question": "How does confirmation bias make a trader interpret every piece of news as proof of his position and refuse to admit he is wrong?",
+    "tags": [
+     "confirmation-bias",
+     "denial",
+     "self-deception",
+     "conviction"
+    ]
+   },
+   {
+    "question": "Why does a market refuse to decline on bad news, and what does it mean when bad news has already been discounted?",
+    "tags": [
+     "news-reaction",
+     "discounting",
+     "fundamentals"
+    ]
+   },
+   {
+    "question": "Is a long trading range after an advance accumulation or distribution, and how do volume and tests of support and resistance show which way it will break out?",
+    "tags": [
+     "trading-ranges",
+     "accumulation",
+     "distribution",
+     "support-and-resistance"
+    ]
+   },
+   {
+    "question": "When a losing leveraged position is running out of margin, should a trader meet the margin call or cut the loss and reduce position size to avoid ruin?",
+    "tags": [
+     "leverage-and-margin",
+     "stop-losses",
+     "position-sizing",
+     "drawdown-and-ruin"
+    ]
+   },
+   {
+    "question": "What are the dangers of short selling too early, and how does short covering drive sharp rallies against a crowded bearish position?",
+    "tags": [
+     "short-selling",
+     "short-covering",
+     "timing-and-timeframes"
+    ]
+   }
+  ]
+ },
+ "I went long Bank Nifty futures near 52,000 three weeks ago and I'm now down about 1,200 points. Every rally since then has stalled below the previous peak, and each dip has gone under the last bottom. I don't want to book the loss, so I'm planning to sell out-of-the-money calls against the position to collect premium and lower my breakeven while I wait for a recovery. How should I think about this?": {
+  "dropped_tags": 0,
+  "not_covered": [
+   "Current Bank Nifty price levels and option chain/implied volatility",
+   "Current Bank Nifty lot size, margin and expiry rules"
+  ],
+  "questions": [
+   {
+    "question": "How do successively lower tops and lower bottoms in the averages signal that the primary trend is down, and what would show a trend reversal rather than a secondary reaction?",
+    "tags": [
+     "dow-theory",
+     "primary-trend",
+     "secondary-reactions",
+     "trend-reversals"
+    ]
+   },
+   {
+    "question": "Why do traders refuse to take a loss and hold a losing position hoping it will come back to breakeven?",
+    "tags": [
+     "loss-aversion",
+     "sunk-cost",
+     "denial",
+     "anchoring"
+    ]
+   },
+   {
+    "question": "What is the payoff of a covered call, long futures plus a short out-of-the-money call, and how much downside protection does the option premium give when the market keeps falling?",
+    "tags": [
+     "payoff-profiles",
+     "option-premium",
+     "hedging",
+     "moneyness"
+    ]
+   },
+   {
+    "question": "When should a trader cut losses with a stop-loss instead of adjusting or averaging a losing trade, and how does this preserve capital?",
+    "tags": [
+     "stop-losses",
+     "risk-management",
+     "capital-preservation",
+     "drawdown-and-ruin"
+    ]
+   },
+   {
+    "question": "How do leverage, mark-to-market margin calls and contract expiry affect holding a losing index futures position?",
+    "tags": [
+     "margin",
+     "leverage-and-margin",
+     "index-derivatives",
+     "futures-contracts"
+    ]
+   }
+  ]
+ },
+ "I went long Bank Nifty futures near 52,000, and after a two-month rally on rate-cut hopes it's now around 58,500. Everyone in my trading groups and at the office is bullish, and retail long positioning in derivatives looks like a record. Part of me wants to book the gain now, but I hate the idea of missing more upside. How should I think about this?": {
+  "dropped_tags": 0,
+  "not_covered": [
+   "Current Bank Nifty futures positioning and open interest data",
+   "Current RBI rate-cut expectations",
+   "Bank Nifty-specific valuation and rate sensitivity"
+  ],
+  "questions": [
+   {
+    "question": "When the public is unanimously bullish and heavily long, what does extreme market sentiment say about how near a top is, and how long can the crowd stay right?",
+    "tags": [
+     "market-sentiment",
+     "public-participation",
+     "herd-behavior",
+     "crowd-psychology"
+    ]
+   },
+   {
+    "question": "How should a trader take profits on a winning position: sell out, scale out in parts, or let profits run with a trailing stop?",
+    "tags": [
+     "profit-taking",
+     "stop-losses",
+     "pyramiding-and-scaling",
+     "trend-following"
+    ]
+   },
+   {
+    "question": "How do greed, hope and the fear of missing out distort the decision to hold or sell a winning trade, and why do traders cut profits short?",
+    "tags": [
+     "fomo",
+     "greed",
+     "loss-aversion",
+     "discipline"
+    ]
+   },
+   {
+    "question": "What signs of distribution, climax tops, volume and divergence distinguish a market top from a normal secondary reaction in a bull trend?",
+    "tags": [
+     "distribution",
+     "climax-tops",
+     "secondary-reactions",
+     "volume-analysis"
+    ]
+   },
+   {
+    "question": "How does the market discount expected good news such as lower interest rates in advance, and why do prices fall when the news is finally announced?",
+    "tags": [
+     "discounting",
+     "news-reaction",
+     "bonds-and-rates"
+    ]
+   }
+  ]
+ },
+ "I'd been right on the Nifty all year, long and up nicely, then an overnight cross-border missile strike gapped the index down 6% and wiped out most of my gains in two sessions. Brokers are issuing margin calls, mutual fund redemptions are spiking, and everyone's dumping banks and PSUs at any price. A friend sitting on cash is quietly buying. How should I think about this?": {
+  "dropped_tags": 0,
+  "not_covered": [
+   "India-Pakistan conflict market history",
+   "mutual fund redemption flows",
+   "PSU and bank sector behaviour in India"
+  ],
+  "questions": [
+   {
+    "question": "How does the stock market react to war news and sudden political shocks, and does an unexpected event change the primary trend or only cause a secondary reaction?",
+    "tags": [
+     "politics-and-shocks",
+     "news-reaction",
+     "primary-trend",
+     "secondary-reactions"
+    ]
+   },
+   {
+    "question": "What marks selling capitulation in a panic, when margin calls force liquidation and the public dumps stocks at any price?",
+    "tags": [
+     "capitulation",
+     "fear-and-panic",
+     "leverage-and-margin",
+     "margin"
+    ]
+   },
+   {
+    "question": "How do professionals with cash accumulate stocks from frightened sellers during a panic, and how does volume show absorption at a bottom?",
+    "tags": [
+     "accumulation",
+     "absorption",
+     "insiders-and-institutions",
+     "bottoms"
+    ]
+   },
+   {
+    "question": "How should a trader protect capital against overnight gaps and tail risk when stop-losses fail, using position sizing, less leverage or hedging with puts?",
+    "tags": [
+     "expectancy-and-tail-risk",
+     "position-sizing",
+     "capital-preservation",
+     "hedging"
+    ]
+   },
+   {
+    "question": "After a sudden large loss wipes out profits, how does a trader avoid revenge trading, denial and anchoring to the former equity peak?",
+    "tags": [
+     "tilt-and-revenge",
+     "loss-aversion",
+     "anchoring",
+     "drawdown-and-ruin"
+    ]
+   }
+  ]
+ },
+ "I'm sitting on a large gain in a Nifty heavyweight after a two-year rally. This week a promoter sold a huge block and the stock barely dipped. It even held firm after a weak order-book update. Meanwhile five or six IPOs are launching every week, all heavily oversubscribed, and bankers keep lining up more. Everyone I know is still buying. How should I think about this?": {
+  "dropped_tags": 0,
+  "not_covered": [
+   "Indian capital gains tax on selling",
+   "current Nifty valuations and IPO supply versus fund flow data",
+   "stock-specific promoter sale reasons and order-book details"
+  ],
+  "questions": [
+   {
+    "question": "When insiders sell a large block of stock and the price barely declines, is the selling being absorbed by strong demand or is it distribution to the public near a top?",
+    "tags": [
+     "absorption",
+     "block-trades",
+     "distribution",
+     "insiders-and-institutions"
+    ]
+   },
+   {
+    "question": "What does it mean when a stock refuses to go down on bad news, and has the market already discounted it?",
+    "tags": [
+     "news-reaction",
+     "discounting",
+     "fundamentals"
+    ]
+   },
+   {
+    "question": "How does a flood of new issues and oversubscribed IPOs, with promoters and bankers rushing to supply shares to an eager public, mark the late stage of a bull market?",
+    "tags": [
+     "capital-raising",
+     "ipos-primary-market",
+     "manias-and-bubbles",
+     "public-participation"
+    ]
+   },
+   {
+    "question": "How do you recognise the end of a bull market in the primary trend, when market leaders stop advancing and tops form while the public is still buying?",
+    "tags": [
+     "primary-trend",
+     "market-leaders",
+     "tops",
+     "trend-reversals"
+    ]
+   },
+   {
+    "question": "When should a trader take profits on a large winning position, selling in part or using a trailing stop, rather than letting greed and the crowd decide?",
+    "tags": [
+     "profit-taking",
+     "stop-losses",
+     "greed",
+     "pyramiding-and-scaling"
+    ]
+   }
+  ]
+ },
+ "I've been trading a simple breakout rule on Nifty midcap stocks with ₹2 lakh and I'm up 35% in four months. Now I'm planning to put ₹20 lakh into it. A very convincing guy in my Telegram trading group says that with that much capital I should follow his calls and aim to double it by March. How should I think about this?": {
+  "dropped_tags": 0,
+  "not_covered": [
+   "Telegram tip-group scams and SEBI-registered adviser checks",
+   "Nifty midcap liquidity and impact-cost data",
+   "Backtesting and sample-size validation of a breakout rule"
+  ],
+  "questions": [
+   {
+    "question": "How do traders mistake luck for skill after a short winning streak in a bull market, and how does randomness breed overconfidence?",
+    "tags": [
+     "randomness",
+     "overconfidence",
+     "bullish-markets"
+    ]
+   },
+   {
+    "question": "How should position sizing and risk per trade be handled when increasing trading capital, so that a drawdown does not lead to ruin?",
+    "tags": [
+     "position-sizing",
+     "drawdown-and-ruin",
+     "risk-management",
+     "capital-preservation"
+    ]
+   },
+   {
+    "question": "How do promoters and tipsters use tips, persuasion and false authority to get the public to buy stocks while insiders distribute their shares?",
+    "tags": [
+     "tips",
+     "promoters",
+     "persuasion",
+     "manipulation"
+    ]
+   },
+   {
+    "question": "Why do breakouts fail, and how do false moves and thin liquidity affect order execution when trading larger size?",
+    "tags": [
+     "breakouts",
+     "false-moves",
+     "liquidity",
+     "order-execution"
+    ]
+   },
+   {
+    "question": "What happens to speculators who try to double their money quickly, driven by greed, overtrading and excessive leverage?",
+    "tags": [
+     "greed",
+     "gambling",
+     "overtrading",
+     "leverage-and-margin"
+    ]
+   }
+  ]
+ },
+ "India hiked STT on index options again and exchanges raised transaction fees, yet retail F&O volumes on Nifty and Bank Nifty hit fresh records this month. SEBI's own study shows about nine in ten retail traders lose money, but my friends are still opening new accounts and begging for Telegram tips. How should I read this?": {
+  "dropped_tags": 0,
+  "not_covered": [
+   "STT and exchange transaction fee changes",
+   "SEBI study of retail F&O losses",
+   "current Nifty/Bank Nifty F&O volume data",
+   "Telegram tip channels"
+  ],
+  "questions": [
+   {
+    "question": "What does heavy public participation by inexperienced speculators opening new accounts signal about the stage of a bull market or speculative mania?",
+    "tags": [
+     "public-participation",
+     "manias-and-bubbles",
+     "herd-behavior",
+     "distribution"
+    ]
+   },
+   {
+    "question": "How do commissions, slippage and other trading costs turn frequent trading into a losing, negative-expectancy game?",
+    "tags": [
+     "trading-costs",
+     "overtrading",
+     "expectancy-and-tail-risk"
+    ]
+   },
+   {
+    "question": "Why do most amateur traders keep gambling despite the odds and losses, each believing he will be among the winners?",
+    "tags": [
+     "overconfidence",
+     "gambling",
+     "amateurs-vs-professionals",
+     "self-deception"
+    ]
+   },
+   {
+    "question": "Why does the public crave tips, and how do tipsters and promoters profit from followers who act on them?",
+    "tags": [
+     "tips",
+     "promoters",
+     "credulity",
+     "leaders-and-gurus"
+    ]
+   },
+   {
+    "question": "Why do option buyers lose to option sellers through premium, time decay and expiry, and what risk does each side carry?",
+    "tags": [
+     "option-premium",
+     "payoff-profiles",
+     "expiry-and-settlement",
+     "risk"
+    ]
+   }
+  ]
+ },
+ "India's IPO pipeline has been relentless this year: dozens of new listings, demat accounts past 200 million, and my cousins apply to every issue without ever opening the offer document. Now SEBI has flagged price rigging in a few SME stocks, and people on my forum say the whole Nifty rally is operator-driven and about to collapse. How should I think about this?": {
+  "dropped_tags": 0,
+  "not_covered": [
+   "current Indian IPO pipeline and listing performance data",
+   "SME exchange listing rules and recent SEBI price-rigging orders",
+   "current Nifty valuations, breadth and FII/DII flows"
+  ],
+  "questions": [
+   {
+    "question": "How does a flood of new company promotions and share subscriptions, bought by an inexperienced public without investigation, mark the late stage of a speculative mania or bubble?",
+    "tags": [
+     "manias-and-bubbles",
+     "public-participation",
+     "capital-raising",
+     "credulity"
+    ]
+   },
+   {
+    "question": "Can manipulation move the whole market, or only individual stocks and daily fluctuations, while the primary trend cannot be manipulated?",
+    "tags": [
+     "manipulation",
+     "primary-trend",
+     "dow-theory",
+     "market-averages"
+    ]
+   },
+   {
+    "question": "How do pools and operators rig the price of a thinly traded stock with matched orders and wash sales, then distribute shares to the public?",
+    "tags": [
+     "pool-manipulation",
+     "wash-sales-and-matched-orders",
+     "distribution",
+     "liquidity"
+    ]
+   },
+   {
+    "question": "What signs in the averages, market leaders and volume confirm that a bull market is topping and the primary trend has reversed, rather than a secondary reaction?",
+    "tags": [
+     "trend-reversals",
+     "tops",
+     "secondary-reactions",
+     "market-leadership"
+    ]
+   },
+   {
+    "question": "What should an investor check in the prospectus or offer document before applying for an IPO in the primary market, and how does SEBI protect investors?",
+    "tags": [
+     "ipos-primary-market",
+     "due-diligence",
+     "sebi-regulation",
+     "investor-protection"
+    ]
+   }
+  ]
+ },
+ "Indian SME IPOs keep getting subscribed 300–500 times even when the prospectus barely explains what the company does. One 'diversified trading and infra solutions' firm listed 90% up last month. The issue's market maker held the price steady for the first few weeks, but now it's sliding every day on heavy volume while retail keeps buying the dips. How should I read this?": {
+  "dropped_tags": 0,
+  "not_covered": [
+   "SME IPO platform rules (NSE Emerge / BSE SME)",
+   "SME market maker obligations",
+   "IPO oversubscription and grey market premium data",
+   "anchor and pre-IPO lock-in expiry"
+  ],
+  "questions": [
+   {
+    "question": "Why did the public rush to subscribe for shares in bubble companies with vague or undisclosed purposes, as in the South Sea Bubble, where promoters never explained the business?",
+    "tags": [
+     "manias-and-bubbles",
+     "credulity",
+     "promoters",
+     "mass-delusion"
+    ]
+   },
+   {
+    "question": "How do pools and manipulators support a new stock's price after flotation in order to distribute shares to the public, and what happens when the support is withdrawn?",
+    "tags": [
+     "pool-manipulation",
+     "distribution",
+     "manipulation",
+     "insiders-and-institutions"
+    ]
+   },
+   {
+    "question": "What does a decline on heavy volume day after day after a sharp advance reveal about distribution, supply overcoming demand and absorption?",
+    "tags": [
+     "volume-analysis",
+     "distribution",
+     "effort-vs-result",
+     "declines"
+    ]
+   },
+   {
+    "question": "Why do amateurs keep buying dips and averaging down in a falling stock, anchored to its former high price and refusing to take a loss?",
+    "tags": [
+     "anchoring",
+     "loss-aversion",
+     "sunk-cost",
+     "amateurs-vs-professionals"
+    ]
+   },
+   {
+    "question": "What should an investor check in an IPO prospectus, and how do SEBI rules on disclosure protect investors in the primary market?",
+    "tags": [
+     "ipos-primary-market",
+     "due-diligence",
+     "sebi-regulation",
+     "investor-protection"
+    ]
+   }
+  ]
+ },
+ "Indian defence stocks like HAL and BEL fell almost 30% from their peak after foreign funds pulled out during a global risk-off. Now, ahead of state elections, ministers are loudly reviving 'buy Indian' defence messaging, the stocks have jumped 12% in two weeks, and broker notes point to today's record order books as proof they're cheap. How should I think about this?": {
+  "dropped_tags": 0,
+  "not_covered": [
+   "FII/DII flow data and foreign fund behaviour in India",
+   "Indian defence sector order books, execution and valuations",
+   "Indian state election effects on stocks",
+   "Defence procurement and indigenisation policy"
+  ],
+  "questions": [
+   {
+    "question": "How does the stock market discount known good news and earnings in advance, so that record current business is already reflected in the price?",
+    "tags": [
+     "discounting",
+     "news-reaction",
+     "fundamentals"
+    ]
+   },
+   {
+    "question": "How do you tell a secondary reaction or bear market rally after a sharp decline from a genuine reversal of the primary trend?",
+    "tags": [
+     "secondary-reactions",
+     "primary-trend",
+     "trend-reversals",
+     "short-covering"
+    ]
+   },
+   {
+    "question": "How do insiders and institutions use bullish news, tips and brokers' recommendations to distribute stock to the public on a rally?",
+    "tags": [
+     "distribution",
+     "insiders-and-institutions",
+     "tips",
+     "public-participation"
+    ]
+   },
+   {
+    "question": "How do politicians and government promotion feed a popular market narrative or patriotic enthusiasm that draws the public into speculation?",
+    "tags": [
+     "market-narratives",
+     "politics-and-shocks",
+     "government-intervention",
+     "authority-bias"
+    ]
+   },
+   {
+    "question": "Does volume on the rally and pullback show accumulation by strong hands after panic selling, or a weak low-volume advance into resistance?",
+    "tags": [
+     "accumulation",
+     "volume-analysis",
+     "support-and-resistance",
+     "capitulation"
+    ]
+   }
+  ]
+ },
+ "Indian smallcaps have rallied about 30% since July and NSE cash-market turnover keeps hitting records, mostly from new retail accounts trading on Telegram and YouTube tips, while mutual funds and FPIs have been quiet net sellers. Everyone in my office is bullish, and my broker says the huge volumes prove the rally is healthy. How should I think about this?": {
+  "dropped_tags": 0,
+  "not_covered": [
+   "FPI and mutual fund flow data analysis",
+   "Indian smallcap valuations and index history",
+   "current NSE turnover and retail account data",
+   "SEBI rules on social-media tipsters"
+  ],
+  "questions": [
+   {
+    "question": "How do insiders and institutions distribute stock to the public on heavy volume near the end of a bull market?",
+    "tags": [
+     "distribution",
+     "insiders-and-institutions",
+     "public-participation",
+     "volume-analysis"
+    ]
+   },
+   {
+    "question": "When does very high volume on a rising market confirm the trend, and when does it signal a climax top or effort without result?",
+    "tags": [
+     "volume-surges",
+     "effort-vs-result",
+     "climax-tops",
+     "absorption"
+    ]
+   },
+   {
+    "question": "How do promoters and manipulators use tips, rumors and gurus to draw the public into buying low-priced stocks?",
+    "tags": [
+     "tips",
+     "promoters",
+     "manipulation",
+     "leaders-and-gurus"
+    ]
+   },
+   {
+    "question": "When everyone is bullish and the crowd agrees, how does an independent thinker resist herd behavior and judge whether market sentiment is at an extreme?",
+    "tags": [
+     "market-sentiment",
+     "herd-behavior",
+     "independent-thinking",
+     "fomo"
+    ]
+   },
+   {
+    "question": "How should a trader protect profits with stop-losses and position size in a late-stage bull market that may keep rising before liquidity dries up?",
+    "tags": [
+     "profit-taking",
+     "stop-losses",
+     "risk-management",
+     "liquidity"
+    ]
+   }
+  ]
+ },
+ "Nifty has been stuck in a tight band for almost a year, with monthly swings of barely 3-4%, about half of what we saw in 2020-22, while GDP and earnings growth look merely okay. Most traders I know have stopped bothering. Yesterday a mid-cap capital-goods stock that sat in a narrow range for months jumped 6% on five times normal volume. I bought some. How should I think about this?": {
+  "dropped_tags": 0,
+  "not_covered": [
+   "Current Nifty volatility, GDP and earnings data",
+   "Indian capital-goods sector and order-book fundamentals",
+   "The specific stock's news, delivery volume or block-deal data",
+   "Statistical success rates of mid-cap breakouts in India"
+  ],
+  "questions": [
+   {
+    "question": "How does a breakout from a long narrow trading range on a surge in volume confirm a genuine move, and what distinguishes it from a false breakout?",
+    "tags": [
+     "breakouts",
+     "volume-surges",
+     "false-moves",
+     "consolidations"
+    ]
+   },
+   {
+    "question": "What does a long, dull, narrow market (a 'line' in the averages) signify, and how do you tell accumulation from distribution before it resolves?",
+    "tags": [
+     "accumulation",
+     "distribution",
+     "dow-theory",
+     "trading-ranges-trend-framework"
+    ]
+   },
+   {
+    "question": "What happens when the public loses interest and a market turns dull and inactive, and how does public apathy fit into the market cycle before the next advance?",
+    "tags": [
+     "public-participation",
+     "market-sentiment",
+     "market-cycles",
+     "low-volume"
+    ]
+   },
+   {
+    "question": "After buying a breakout, where should the stop-loss go, how large should the initial position be, and when should you add to a winning position?",
+    "tags": [
+     "stop-losses",
+     "position-sizing",
+     "pyramiding-and-scaling",
+     "risk-management"
+    ]
+   },
+   {
+    "question": "Do individual stocks and new market leaders break out ahead of the averages, and how reliable is a breakout when the general market is not trending?",
+    "tags": [
+     "market-leaders",
+     "market-leadership",
+     "market-averages",
+     "primary-trend"
+    ]
+   }
+  ]
+ },
+ "Nifty has dropped about 6% over three weeks after a two-year rally, and daily moves are swinging 1-2% either way. Volume on the down days has been noticeably thinner than during the summer advance. Larsen & Toubro fell with everything else even though its order book and earnings keep growing. Friends are calling it the start of a bear market. How should I think about this?": {
+  "dropped_tags": 0,
+  "not_covered": [
+   "Current Nifty valuations and market breadth",
+   "Current FII/DII flows and India VIX levels",
+   "Larsen & Toubro company-specific analysis"
+  ],
+  "questions": [
+   {
+    "question": "How do you distinguish a secondary reaction in a bull market from the beginning of a primary bear market under Dow theory, and how far and how long do secondary reactions usually run?",
+    "tags": [
+     "secondary-reactions",
+     "primary-trend",
+     "dow-theory",
+     "trend-reversals"
+    ]
+   },
+   {
+    "question": "What does low volume on declines compared with heavy volume on advances indicate, and can prices fall on light volume at the start of a bear market?",
+    "tags": [
+     "volume-analysis",
+     "low-volume",
+     "declines",
+     "effort-vs-result"
+    ]
+   },
+   {
+    "question": "What are the signs of distribution at a bull market top, such as wide, volatile price swings and failing market leaders after a long advance?",
+    "tags": [
+     "distribution",
+     "tops",
+     "market-leadership",
+     "bearish-markets"
+    ]
+   },
+   {
+    "question": "Why do stocks with strong earnings and sound fundamentals fall with the general market, and should a long-term investor hold or buy them during a decline?",
+    "tags": [
+     "fundamentals",
+     "long-term-investing",
+     "discounting",
+     "fear-and-panic"
+    ]
+   },
+   {
+    "question": "How should a trader keep independent judgment when friends and the crowd turn bearish, and avoid both panic selling and denial in a falling market?",
+    "tags": [
+     "independent-thinking",
+     "herd-behavior",
+     "market-sentiment",
+     "denial"
+    ]
+   }
+  ]
+ },
+ "Nifty heavyweights like Reliance and HDFC Bank have gone nowhere for two months, but defence and railway PSU stocks keep jumping 5-8% a day. A colleague who made ₹3 crore on Mazagon Dock just put money down on a luxury villa and a golf club membership, and two friends who called this a bubble in October bought in last week. How should I think about this?": {
+  "dropped_tags": 0,
+  "not_covered": [
+   "Indian defence and railway PSU stock fundamentals, order books and valuations",
+   "Current Nifty breadth and FII/DII flow data"
+  ],
+  "questions": [
+   {
+    "question": "What does it mean when the old market leaders stall and stop advancing while speculative secondary stocks keep surging late in a bull market?",
+    "tags": [
+     "market-leadership",
+     "market-leaders",
+     "distribution",
+     "intermarket-rotation"
+    ]
+   },
+   {
+    "question": "How do newly rich speculators spending paper profits on mansions and luxuries mark the late stage of a mania or bubble?",
+    "tags": [
+     "manias-and-bubbles",
+     "public-participation",
+     "greed",
+     "market-history"
+    ]
+   },
+   {
+    "question": "Why do skeptics who called a bubble finally capitulate and buy near the top after watching friends get rich?",
+    "tags": [
+     "capitulation",
+     "fomo",
+     "social-pressure",
+     "herd-behavior"
+    ]
+   },
+   {
+    "question": "How can a trader recognise a climax top, with accelerating daily price gains and heavy volume after a long advance?",
+    "tags": [
+     "climax-tops",
+     "tops",
+     "volume-surges",
+     "distribution"
+    ]
+   },
+   {
+    "question": "How should a trader ride a speculative boom or stay out of it, using stop-losses, position size and profit-taking, when a bubble can run longer than expected and shorting too early is ruinous?",
+    "tags": [
+     "risk-management",
+     "stop-losses",
+     "profit-taking",
+     "short-selling"
+    ]
+   }
+  ]
+ },
+ "SEBI just let a smallcap pharma promoter settle for ₹40 lakh, with no ban. He quietly sold 8% of the company through the same broker a well-known bull investor was using for heavy buying, and the stock then fell 45%. The US jails people for this. On trader forums the reaction is \"every promoter does it,\" and two more promoters made unusual block sales this week. How should I think about this?": {
+  "dropped_tags": 0,
+  "not_covered": [
+   "SEBI settlement/consent order mechanics",
+   "US vs India insider-trading penalties",
+   "current promoter block-deal and shareholding disclosure data",
+   "Indian smallcap pharma sector specifics",
+   "base rates of returns after promoter selling"
+  ],
+  "questions": [
+   {
+    "question": "How do insiders and promoters distribute their stock to the public under cover of strong buying without breaking the price?",
+    "tags": [
+     "distribution",
+     "insiders-and-institutions",
+     "pool-manipulation",
+     "insiders"
+    ]
+   },
+   {
+    "question": "What do large block trades and heavy volume without price progress reveal about insider selling, distribution and absorption?",
+    "tags": [
+     "block-trades",
+     "volume-analysis",
+     "absorption",
+     "effort-vs-result"
+    ]
+   },
+   {
+    "question": "Why do people follow a famous bull or big-name investor into a stock, and what happens when they rely on his buying instead of their own judgment?",
+    "tags": [
+     "leaders-and-gurus",
+     "authority-bias",
+     "endorsements",
+     "independent-thinking"
+    ]
+   },
+   {
+    "question": "How have regulators and courts punished stock fraud, manipulation and insider dealing, and why do weak penalties or light enforcement fail to deter it?",
+    "tags": [
+     "fraud-and-enforcement",
+     "sebi-regulation",
+     "regulation-and-reform",
+     "investor-protection"
+    ]
+   },
+   {
+    "question": "How should a trader protect capital with position sizing, stop-losses and due diligence when a thinly traded stock can collapse on hidden insider selling?",
+    "tags": [
+     "risk-management",
+     "position-sizing",
+     "liquidity",
+     "due-diligence"
+    ]
+   }
+  ]
+ },
+ "SEBI just passed an ex-parte interim order against a big Indian conglomerate's promoters over suspected price rigging. Their accounts are frozen, there was no hearing, and the probe has no end date. The group's stocks fell 18% in two sessions, and because they're heavy index weights, the Nifty dropped 2%. Social media says the whole bull market is cracking. How should I think about this?": {
+  "dropped_tags": 0,
+  "not_covered": [
+   "ex-parte interim order procedure and appeals (SAT)",
+   "precedents for Indian conglomerate probes and stock outcomes",
+   "index concentration and heavyweight contribution to Nifty moves",
+   "promoter share pledges and group debt contagion",
+   "FII/DII flow response to governance shocks"
+  ],
+  "questions": [
+   {
+    "question": "How do you tell a secondary reaction in a bull market from a reversal of the primary trend, and must the market averages confirm each other?",
+    "tags": [
+     "secondary-reactions",
+     "primary-trend",
+     "dow-theory",
+     "trend-reversals"
+    ]
+   },
+   {
+    "question": "What happens to a manipulated stock when the promoters or pool supporting its price are exposed and can no longer buy?",
+    "tags": [
+     "manipulation",
+     "pool-manipulation",
+     "promoters",
+     "fraud-and-enforcement"
+    ]
+   },
+   {
+    "question": "What powers does SEBI have to investigate price rigging and market manipulation, and how does it protect investors?",
+    "tags": [
+     "sebi-regulation",
+     "investor-protection",
+     "fraud-and-enforcement"
+    ]
+   },
+   {
+    "question": "How do rumors and fear spread through a crowd after a scandal, turning bad news about one company into a general market panic?",
+    "tags": [
+     "fear-and-panic",
+     "emotional-contagion",
+     "rumors",
+     "market-narratives"
+    ]
+   },
+   {
+    "question": "How should a trader manage risk when a stock gaps down on bad news: honor the stop-loss, cut position size, or average down on a falling stock?",
+    "tags": [
+     "risk-management",
+     "stop-losses",
+     "position-sizing",
+     "loss-aversion"
+    ]
+   }
+  ]
+ },
+ "SEBI just required much stricter disclosures and audited quarterly financials for SME-platform listings, after several small caps tripled on Telegram and YouTube buzz and then collapsed. One SME stock I hold had been climbing steadily for months on heavy online chatter. Promoters are complaining loudly about the new rules, and the SME index fell 6% on the news. How should I think about this?": {
+  "dropped_tags": 0,
+  "not_covered": [
+   "SME-platform listing rules and SME index behaviour",
+   "Telegram/YouTube social-media stock promotion",
+   "Details of the new SEBI SME disclosure requirements",
+   "Financials of the specific SME stock held"
+  ],
+  "questions": [
+   {
+    "question": "How do promoters and pools use tips, rumors and touting to push up a thinly traded stock and distribute shares to the public before it collapses?",
+    "tags": [
+     "pool-manipulation",
+     "promoters",
+     "distribution",
+     "tips"
+    ]
+   },
+   {
+    "question": "What happens when regulators impose disclosure rules and audited financial statements after a speculative bubble, and why do promoters and insiders oppose the reform?",
+    "tags": [
+     "disclosure-regulation",
+     "regulation-and-reform",
+     "fraud-and-enforcement",
+     "sebi-regulation"
+    ]
+   },
+   {
+    "question": "How can an investor check a company's financial statements, earnings and management claims to tell real value from a fraudulent or hyped stock?",
+    "tags": [
+     "due-diligence",
+     "fundamentals",
+     "unverified-claims",
+     "fraud"
+    ]
+   },
+   {
+    "question": "Why do shareholders cling to a hyped stock, dismissing warning signs through confirmation bias, denial and sunk cost?",
+    "tags": [
+     "confirmation-bias",
+     "denial",
+     "sunk-cost",
+     "hype-and-fads"
+    ]
+   },
+   {
+    "question": "When bad news breaks and liquidity dries up in a falling stock, how should a holder use stop-losses, reduce position size and preserve capital?",
+    "tags": [
+     "liquidity",
+     "stop-losses",
+     "capital-preservation",
+     "news-reaction"
+    ]
+   }
+  ]
+ },
+ "SEBI's probe into a mid-cap infra group found promoters gave shares to officials' relatives for almost nothing and quietly sold their own stake back through the company's buyback. The stock is down 45%, lenders are calling loans against pledged shares, and solid large caps are getting sold too. My cement holding, bought on valuation, is down 18% on headlines alone. How should I think about this?": {
+  "dropped_tags": 0,
+  "not_covered": [
+   "promoter share pledge data and disclosures in India",
+   "SEBI buyback rules",
+   "cement sector fundamentals and valuation",
+   "current facts of the SEBI probe"
+  ],
+  "questions": [
+   {
+    "question": "How did company directors and promoters bribe officials and politicians with shares and secretly sell their own stock to the company, and what happened to the share price once the fraud was exposed?",
+    "tags": [
+     "fraud",
+     "monopoly-and-corruption",
+     "insiders",
+     "trust-and-betrayal"
+    ]
+   },
+   {
+    "question": "How do margin calls and lenders calling loans against pledged stock force liquidation and turn a decline into a credit crisis?",
+    "tags": [
+     "credit-crises",
+     "leverage-and-margin",
+     "debt-and-credit",
+     "declines"
+    ]
+   },
+   {
+    "question": "Why are sound stocks sold along with bad ones in a panic, as fear spreads from one failure to the whole market?",
+    "tags": [
+     "fear-and-panic",
+     "emotional-contagion",
+     "capitulation",
+     "bearish-markets"
+    ]
+   },
+   {
+    "question": "When a stock bought on value falls on news, how does an investor tell a temporary price decline from a real change in fundamentals and intrinsic value?",
+    "tags": [
+     "long-term-investing",
+     "fundamentals",
+     "news-reaction",
+     "due-diligence"
+    ]
+   },
+   {
+    "question": "Is holding a losing position conviction or denial, and when should an investor cut the loss rather than hold or average down?",
+    "tags": [
+     "sunk-cost",
+     "loss-aversion",
+     "stop-losses",
+     "conviction"
+    ]
+   }
+  ]
+ },
+ "Since the 8th Pay Commission payout and the new state minimum-wage rules, Nifty consumption names have run hard. My FMCG and auto holdings are up 30%. Revenue growth looks strong, but most of it comes from price hikes. Volumes are barely moving, and output per worker hasn't improved. Everyone on my desk says to stay long the consumption boom. How should I think about this?": {
+  "dropped_tags": 0,
+  "not_covered": [
+   "8th Pay Commission and state minimum-wage effects",
+   "FMCG and auto sector fundamentals",
+   "price-led versus volume-led revenue growth",
+   "labour productivity and unit labour costs",
+   "current Nifty consumption valuations"
+  ],
+  "questions": [
+   {
+    "question": "How do inflation, rising wages and rising prices create an illusion of prosperity when production does not increase?",
+    "tags": [
+     "inflation-and-deflation",
+     "macro-economy",
+     "paper-money",
+     "recovery-and-prosperity"
+    ]
+   },
+   {
+    "question": "How does the stock market discount good news and earnings in advance, so that prices stop rising when the boom is obvious to everyone?",
+    "tags": [
+     "discounting",
+     "news-reaction",
+     "fundamentals"
+    ]
+   },
+   {
+    "question": "Why is it dangerous when everyone agrees on a bullish story, and how does groupthink suppress doubts and independent thinking?",
+    "tags": [
+     "groupthink",
+     "independent-thinking",
+     "market-narratives",
+     "social-pressure"
+    ]
+   },
+   {
+    "question": "What are the signs of distribution and a top in leading stocks after a big advance, such as heavy volume without further price progress?",
+    "tags": [
+     "distribution",
+     "tops",
+     "market-leaders",
+     "effort-vs-result"
+    ]
+   },
+   {
+    "question": "When should a trader take profits on a winning position, and how can trailing stops or scaling out protect gains while the trend continues?",
+    "tags": [
+     "profit-taking",
+     "stop-losses",
+     "trend-following",
+     "pyramiding-and-scaling"
+    ]
+   }
+  ]
+ },
+ "Since the budget raised capital gains and dividend tax for top brackets, PSU banks and high-dividend Nifty names get sold on every rally, even after strong results and higher payouts. Earnings and yields look better than last year, but the index keeps fading. Most traders I know now say the selling into good news means insiders expect a slowdown. How should I read this?": {
+  "dropped_tags": 0,
+  "not_covered": [
+   "Current Indian capital gains and dividend tax rules",
+   "PSU bank sector fundamentals",
+   "FII/DII flow and shareholding data"
+  ],
+  "questions": [
+   {
+    "question": "How do income taxes and surtaxes on large holders force wealthy investors to sell dividend-paying stocks regardless of earnings and business conditions?",
+    "tags": [
+     "politics-and-shocks",
+     "government-intervention",
+     "distribution",
+     "primary-trend"
+    ]
+   },
+   {
+    "question": "What does it mean when stocks fail to advance or decline on good news such as strong earnings and increased dividends, and has the market already discounted it?",
+    "tags": [
+     "news-reaction",
+     "discounting",
+     "fundamentals"
+    ]
+   },
+   {
+    "question": "How can volume and tape reading distinguish distribution by insiders on rallies from selling that is being absorbed in accumulation?",
+    "tags": [
+     "distribution",
+     "absorption",
+     "volume-analysis",
+     "tape-reading"
+    ]
+   },
+   {
+    "question": "Why do traders invent reasons and attribute a decline to insiders who know something, when the popular explanation for the selling may be wrong?",
+    "tags": [
+     "narrative-fallacy",
+     "market-narratives",
+     "insiders",
+     "rumors"
+    ]
+   },
+   {
+    "question": "How do the averages signal whether fading rallies are a secondary reaction or a primary bear market forecasting a business slowdown?",
+    "tags": [
+     "dow-theory",
+     "secondary-reactions",
+     "primary-trend",
+     "market-averages"
+    ]
+   }
+  ]
+ },
+ "Since the new rules made Nifty contracts much bigger and cut weekly expiries to one benchmark, my usual cheap out-of-the-money call punts on Tuesday expiry now need several times the capital per lot. I still open the trading app every hour, and every business channel and Telegram tipster keeps saying Nifty will make new highs, so buy every dip. How should I think about this?": {
+  "dropped_tags": 0,
+  "not_covered": [
+   "Recent SEBI F&O rule changes (larger index contract size, one weekly expiry per exchange)",
+   "Current Nifty lot size, premium and margin figures",
+   "Current Nifty level and market outlook",
+   "Smartphone trading app and Telegram tipster habits"
+  ],
+  "questions": [
+   {
+    "question": "Why do out-of-the-money call options usually expire worthless, and how do time decay and option premium work against the buyer as expiry approaches?",
+    "tags": [
+     "moneyness",
+     "option-premium",
+     "expiry-and-settlement",
+     "payoff-profiles"
+    ]
+   },
+   {
+    "question": "How much of his trading capital should a trader risk on a single trade, and what happens to a small account when the position size or contract is too large?",
+    "tags": [
+     "position-sizing",
+     "risk-management",
+     "drawdown-and-ruin",
+     "capital-preservation"
+    ]
+   },
+   {
+    "question": "Why does overtrading and constantly watching price quotes turn speculation into gambling for excitement, and how does a disciplined trader learn to sit out?",
+    "tags": [
+     "overtrading",
+     "gambling",
+     "patience",
+     "discipline"
+    ]
+   },
+   {
+    "question": "Why is it dangerous to act on tips and forecasts from tipsters, gurus and financial media, and what do promoters gain from giving them?",
+    "tags": [
+     "tips",
+     "financial-media",
+     "leaders-and-gurus",
+     "promoters"
+    ]
+   },
+   {
+    "question": "When everyone is bullish and the public buys every dip expecting new highs, how does unanimous sentiment signal distribution and a market top?",
+    "tags": [
+     "market-sentiment",
+     "public-participation",
+     "distribution",
+     "tops"
+    ]
+   }
+  ]
+ },
+ "Tata Elxsi has chopped between 6,100 and 6,250 for three weeks. I've been scalping it intraday, and after brokerage and STT I'm down about 30% of my account, so I doubled my lot size to win it back. Today volume hit five times normal with price still inside the band, and Telegram groups are shouting breakout. How should I think about this?": {
+  "dropped_tags": 0,
+  "not_covered": [
+   "Tata Elxsi company-specific news and delivery/block-deal data",
+   "current STT and brokerage rates for intraday trades"
+  ],
+  "questions": [
+   {
+    "question": "Why do traders increase position size after losses to win the money back, and how does revenge trading lead to ruin?",
+    "tags": [
+     "tilt-and-revenge",
+     "drawdown-and-ruin",
+     "sunk-cost",
+     "loss-aversion"
+    ]
+   },
+   {
+    "question": "What does very heavy volume with little price progress inside a trading range mean: absorption, accumulation or distribution?",
+    "tags": [
+     "effort-vs-result",
+     "absorption",
+     "volume-analysis",
+     "trading-ranges"
+    ]
+   },
+   {
+    "question": "How do you tell a genuine breakout from a trading range from a false breakout, and should you wait for confirmation before entering?",
+    "tags": [
+     "breakouts",
+     "false-moves",
+     "trading-ranges",
+     "support-and-resistance"
+    ]
+   },
+   {
+    "question": "How do commissions and trading costs wear down a trader who overtrades small fluctuations in a narrow, choppy market?",
+    "tags": [
+     "overtrading",
+     "trading-costs",
+     "daily-fluctuations",
+     "bucket-shops"
+    ]
+   },
+   {
+    "question": "How do promoters and manipulators use tips and rumors to draw the public into buying a stock while insiders distribute?",
+    "tags": [
+     "tips",
+     "rumors",
+     "manipulation",
+     "promoters"
+    ]
+   }
+  ]
+ },
+ "Tata Motors fell 6% in the first hour on Thursday with no news. That hit my stop 2% below my entry, and then the stock recovered fully by the close. The quarterly numbers and guidance haven't changed. Now I'm tempted to stop using stops and just hold through dips, but a friend who does that is sitting on a 15% loss he swears he'll ride out. How should I think about this?": {
+  "dropped_tags": 0,
+  "not_covered": [
+   "Tata Motors price, volume and intraday data for Thursday",
+   "Current Tata Motors results and guidance"
+  ],
+  "questions": [
+   {
+    "question": "Where should a stop-loss be placed relative to support and normal daily fluctuations so that market noise does not trigger it, and how does a wider stop change position size?",
+    "tags": [
+     "stop-losses",
+     "position-sizing",
+     "support-and-resistance",
+     "daily-fluctuations"
+    ]
+   },
+   {
+    "question": "Why do traders refuse to take a small loss and hold a losing position, hoping it will come back, until it becomes a large loss?",
+    "tags": [
+     "loss-aversion",
+     "sunk-cost",
+     "denial",
+     "drawdown-and-ruin"
+    ]
+   },
+   {
+    "question": "What does a sharp break below support that quickly reverses and closes back up mean: a shakeout, stop hunting, or absorption of selling by strong hands?",
+    "tags": [
+     "false-moves",
+     "manipulation",
+     "absorption",
+     "reversals"
+    ]
+   },
+   {
+    "question": "Should a trading rule be judged by one losing outcome or by its expectancy over many trades, given randomness and the rare catastrophic loss?",
+    "tags": [
+     "expectancy-and-tail-risk",
+     "randomness",
+     "discipline",
+     "risk-management"
+    ]
+   },
+   {
+    "question": "When a stock declines without news and the fundamentals are unchanged, is the price discounting something not yet known, and when should a long-term investor hold through the decline?",
+    "tags": [
+     "discounting",
+     "fundamentals",
+     "long-term-investing",
+     "declines"
+    ]
+   }
+  ]
+ },
+ "The S&P 500 keeps hitting new highs even as gold sets records and heavily indebted emerging economies struggle to refinance their dollar loans. I've been short since the summer because I'm convinced years of easy money have to end in a painful tightening, and I'm down 12%. Everyone around me says the rally can't stop, and I'm tempted to double my short. How should I think about this?": {
+  "dropped_tags": 0,
+  "not_covered": [
+   "emerging-market dollar debt refinancing",
+   "current S&P 500, gold and central-bank policy data"
+  ],
+  "questions": [
+   {
+    "question": "Why is adding to a losing short position (averaging up against the trend) dangerous, and when should a trader pyramid, cut the loss or use a stop?",
+    "tags": [
+     "pyramiding-and-scaling",
+     "short-selling",
+     "stop-losses",
+     "position-sizing"
+    ]
+   },
+   {
+    "question": "How do easy money and credit expansion end in tightening, a credit crisis and a stock market decline, and how long can the boom last first?",
+    "tags": [
+     "credit-crises",
+     "debt-and-credit",
+     "bonds-and-rates",
+     "macro-economy"
+    ]
+   },
+   {
+    "question": "What does it mean when gold and commodities rise together with stocks, and how do bonds, the dollar and equities rotate near the end of a bull market?",
+    "tags": [
+     "intermarket-rotation",
+     "commodities",
+     "inflation-and-deflation",
+     "paper-money"
+    ]
+   },
+   {
+    "question": "What signs of distribution, divergence between the averages or failing market leaders confirm that a bull market's primary trend has reversed, rather than selling short too early?",
+    "tags": [
+     "primary-trend",
+     "distribution",
+     "trend-reversals",
+     "divergence"
+    ]
+   },
+   {
+    "question": "How can a trader tell independent contrary thinking from stubborn conviction, denial and sunk cost when the crowd in a mania believes prices can only rise?",
+    "tags": [
+     "independent-thinking",
+     "sunk-cost",
+     "confirmation-bias",
+     "manias-and-bubbles"
+    ]
+   }
+  ]
+ }
+}

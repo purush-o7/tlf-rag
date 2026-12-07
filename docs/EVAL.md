@@ -10,11 +10,11 @@ Reproduce: `python -m scripts.run_eval --multifacet`. Questions, search question
 
 60 questions, each one plain message a trader might send ("…how should I think about this?"), built so that thinking it through needs several pieces of context from different parts of the books (`app/modules/eval/multifacet.py`). Every method gets the same single question. Browse every question, ranking and grade in [eval_viewer.html](eval_viewer.html).
 
-**The method** (`map` mode): Claude reads the knowledge map (every tag, grouped by lens, with its passage count) and writes 3-5 search questions in the books' own vocabulary. Each question runs through hybrid search (dense + BM25), the lists merge by rank fusion, and the reranker orders the merged candidates against the original question.
+**The method** (`map` mode): Claude reads a topic map (subjects per lens with passage counts, a coarse layer over the fine tags) and writes 3-5 search questions; each runs through dense search; lists merge by rank fusion; reranked against the original question.
 
 ### How it is scored
 
-**The answer key.** The top 10 of every variant and every run are pooled per question, together with passages graded in earlier runs (4,395 passages in all, about 73 per question). Claude reads each passage in full and grades how useful it is for thinking the situation through: 2 = an analyst would cite it, 1 = partly useful, 0 = not useful. Passages outside the pool count as 0. Grades in the pool: 875 graded 0, 2,239 graded 1, 1,281 graded 2.
+**The answer key.** The top 10 of every variant and every run are pooled per question, together with passages graded in earlier runs (4,432 passages in all, about 74 per question). Claude reads each passage in full and grades how useful it is for thinking the situation through: 2 = an analyst would cite it, 1 = partly useful, 0 = not useful. Passages outside the pool count as 0. Grades in the pool: 876 graded 0, 2,270 graded 1, 1,286 graded 2.
 
 **Can the grades be trusted?** 200 pooled passages were graded a second time in fresh batches: 77% identical, 100% within one, weighted kappa 0.73 (above 0.6 is usually read as substantial agreement).
 
@@ -31,26 +31,23 @@ Map variants are the mean over 3 runs of question writing (an LLM call that vari
 |---|---|---|---|---|---|
 | dense + rerank | 0.674 | 0.634–0.712 | – | 0.915 | 0.885–0.942 |
 | hybrid + rerank | 0.624 | 0.588–0.659 | – | 0.855 | 0.813–0.893 |
-| map + dense + rerank | 0.725 | 0.687–0.762 | 0.724–0.727 | 0.951 | 0.926–0.972 |
-| map + hybrid + rerank | 0.706 | 0.664–0.744 | 0.700–0.710 | 0.922 | 0.891–0.949 |
-| no-map questions + hybrid + rerank | 0.723 | 0.690–0.756 | 0.719–0.729 | 0.943 | 0.916–0.964 |
 | no-map questions + dense + rerank | 0.737 | 0.699–0.772 | 0.736–0.738 | 0.952 | 0.929–0.972 |
+| tag map + dense + rerank | 0.725 | 0.687–0.762 | 0.724–0.727 | 0.951 | 0.926–0.972 |
+| topic map + dense + rerank | 0.712 | 0.673–0.749 | 0.699–0.722 | 0.944 | 0.923–0.964 |
 
 Paired differences (same questions; bootstrap of the per-question differences, so an interval that excludes 0 is a real difference at this sample size):
 
 | comparison | nDCG@10 diff [95% CI] | useful in top 10 diff [95% CI] |
 |---|---|---|
-| map + hybrid + rerank vs dense + rerank | +0.032 [+0.004, +0.062] | +0.007 [-0.021, +0.035] |
-| map + hybrid + rerank vs hybrid + rerank | +0.082 [+0.049, +0.115] | +0.067 [+0.032, +0.103] |
-| map + hybrid + rerank vs map + dense + rerank | -0.020 [-0.037, -0.003] | -0.029 [-0.044, -0.017] |
-| map + hybrid + rerank vs no-map questions + hybrid + rerank | -0.017 [-0.043, +0.009] | -0.021 [-0.044, +0.002] |
-| map + dense + rerank vs dense + rerank | +0.051 [+0.025, +0.078] | +0.036 [+0.011, +0.061] |
-| map + dense + rerank vs no-map questions + dense + rerank | -0.012 [-0.033, +0.010] | -0.002 [-0.022, +0.019] |
+| topic map + dense + rerank vs no-map questions + dense + rerank | -0.025 [-0.051, +0.001] | -0.008 [-0.023, +0.008] |
+| topic map + dense + rerank vs tag map + dense + rerank | -0.013 [-0.033, +0.008] | -0.006 [-0.022, +0.009] |
+| topic map + dense + rerank vs dense + rerank | +0.038 [+0.012, +0.064] | +0.029 [+0.006, +0.054] |
 | no-map questions + dense + rerank vs dense + rerank | +0.063 [+0.035, +0.091] | +0.037 [+0.018, +0.058] |
+| tag map + dense + rerank vs no-map questions + dense + rerank | -0.012 [-0.033, +0.010] | -0.002 [-0.022, +0.019] |
 
-**Decision rule, fixed before the run:** the method must beat dense + rerank on nDCG@10 with a paired interval that excludes 0. **Passes.** map + hybrid + rerank beats dense + rerank on nDCG@10 by +0.032 [+0.004, +0.062]; the interval excludes 0.
+**Decision rule, fixed before the run:** the method must beat no-map questions + dense + rerank on nDCG@10 with a paired interval that excludes 0. **Does not pass.** topic map + dense + rerank vs no-map questions + dense + rerank on nDCG@10: -0.025 [-0.051, +0.001]; the interval includes 0.
 
-With the map, Claude wrote 5.0 questions per situation, 4.0 tags per question; 0.0% of the tags it named were not in the map. It flagged 3.8 things per situation as not in the books, most often: telegram stock-tip groups, upper/lower circuit price-band mechanics, indian defence sector fundamentals, anchor and pre-ipo lock-in expiry, rbi rate decisions and their effect on bank stocks, stt and exchange transaction fee changes, sebi study of retail f&o losses, current nifty/bank nifty f&o volume data.
+With the topic map, Claude wrote 5.0 questions per situation, 3.9 terms per question; 0.0% of the terms it named were not in the map. It flagged 3.8 things per situation as not in the books, most often: indian smallcap circuit limits and surveillance measures, nse sme platform rules (lot sizes, circuit limits, surveillance measures), exchange surveillance measures (asm/gsm), sme ipo platform rules and listing norms, grey market premium, indian defence sector fundamentals, forensic accounting of related-party round-tripping, green-hydrogen technology and economics.
 
 ## 2. Scenarios (LLM judge)
 
@@ -128,3 +125,4 @@ LLM usage of each run that made calls (cached stages are never re-billed, so a r
 | 2026-12-06 | full-text re-grade with overall relevance + grader check | 477 | 3,780,543 | 176,139 |
 | 2026-12-07 | map-guided search: 5 variants, 3 runs | 432 | 2,369,874 | 173,335 |
 | 2026-12-07 | no-map questions + dense + rerank | 31 | 94,277 | 2,839 |
+| 2026-12-07 | topic map (174 topics) vs tag map vs no map, dense | 202 | 773,111 | 98,053 |

@@ -8698,75 +8698,6 @@
      0.8933333333333333
     ]
    },
-   "map + dense + rerank": {
-    "runs": 3,
-    "ndcg": 0.7254602917703843,
-    "ndcg_ci": [
-     0.686689642948378,
-     0.7619507423112819
-    ],
-    "ndcg_runs": [
-     0.7252896890783994,
-     0.7238055130900182,
-     0.7272856731427354
-    ],
-    "precision": 0.9505555555555555,
-    "precision_ci": [
-     0.9255555555555556,
-     0.9716666666666666
-    ],
-    "precision_runs": [
-     0.9533333333333334,
-     0.94,
-     0.9583333333333334
-    ]
-   },
-   "map + hybrid + rerank": {
-    "runs": 3,
-    "ndcg": 0.70595532905095,
-    "ndcg_ci": [
-     0.6640084729517418,
-     0.7439362219825505
-    ],
-    "ndcg_runs": [
-     0.700422914162846,
-     0.7096906976861832,
-     0.707752375303821
-    ],
-    "precision": 0.9216666666666667,
-    "precision_ci": [
-     0.8905555555555555,
-     0.9488888888888888
-    ],
-    "precision_runs": [
-     0.9166666666666666,
-     0.9233333333333333,
-     0.925
-    ]
-   },
-   "no-map questions + hybrid + rerank": {
-    "runs": 3,
-    "ndcg": 0.7230732912739707,
-    "ndcg_ci": [
-     0.6897531860870072,
-     0.7558671310418424
-    ],
-    "ndcg_runs": [
-     0.7207482523184242,
-     0.7291782246755454,
-     0.7192933968279427
-    ],
-    "precision": 0.9427777777777777,
-    "precision_ci": [
-     0.9155555555555555,
-     0.9644444444444444
-    ],
-    "precision_runs": [
-     0.955,
-     0.94,
-     0.9333333333333333
-    ]
-   },
    "no-map questions + dense + rerank": {
     "runs": 3,
     "ndcg": 0.7371071178997255,
@@ -8789,91 +8720,95 @@
      0.9466666666666667,
      0.9483333333333334
     ]
+   },
+   "tag map + dense + rerank": {
+    "runs": 3,
+    "ndcg": 0.7254602917703843,
+    "ndcg_ci": [
+     0.686689642948378,
+     0.7619507423112819
+    ],
+    "ndcg_runs": [
+     0.7252896890783994,
+     0.7238055130900182,
+     0.7272856731427354
+    ],
+    "precision": 0.9505555555555555,
+    "precision_ci": [
+     0.9255555555555556,
+     0.9716666666666666
+    ],
+    "precision_runs": [
+     0.9533333333333334,
+     0.94,
+     0.9583333333333334
+    ]
+   },
+   "topic map + dense + rerank": {
+    "runs": 3,
+    "ndcg": 0.7121663867394782,
+    "ndcg_ci": [
+     0.6732779398370592,
+     0.7492937444154821
+    ],
+    "ndcg_runs": [
+     0.7217925542533865,
+     0.7152902782352295,
+     0.6994163277298185
+    ],
+    "precision": 0.9444444444444445,
+    "precision_ci": [
+     0.9227777777777778,
+     0.9638888888888889
+    ],
+    "precision_runs": [
+     0.9433333333333334,
+     0.9450000000000001,
+     0.9450000000000001
+    ]
    }
   },
   "compare": {
-   "map + hybrid + rerank vs dense + rerank": {
+   "topic map + dense + rerank vs no-map questions + dense + rerank": {
     "ndcg": {
-     "diff": 0.031560337253886635,
-     "lo": 0.0036201091377937727,
-     "hi": 0.06166638648416622,
-     "p_better": 0.9835
+     "diff": -0.024940731160247316,
+     "lo": -0.05064100612823086,
+     "hi": 0.0007276018731363705,
+     "p_better": 0.0305
     },
     "precision": {
-     "diff": 0.006666666666666646,
-     "lo": -0.02055555555555558,
-     "hi": 0.03499999999999998,
-     "p_better": 0.6805
+     "diff": -0.007777777777777787,
+     "lo": -0.023333333333333338,
+     "hi": 0.008333333333333328,
+     "p_better": 0.1705
     }
    },
-   "map + hybrid + rerank vs hybrid + rerank": {
+   "topic map + dense + rerank vs tag map + dense + rerank": {
     "ndcg": {
-     "diff": 0.08241193884901725,
-     "lo": 0.048633555414166606,
-     "hi": 0.11506877658589919,
-     "p_better": 1.0
+     "diff": -0.013293905030906206,
+     "lo": -0.03284962217541846,
+     "hi": 0.007554425157356068,
+     "p_better": 0.1005
     },
     "precision": {
-     "diff": 0.06666666666666664,
-     "lo": 0.03166666666666664,
-     "hi": 0.10277777777777776,
-     "p_better": 0.9995
+     "diff": -0.006111111111111108,
+     "lo": -0.021666666666666664,
+     "hi": 0.009444444444444448,
+     "p_better": 0.2045
     }
    },
-   "map + hybrid + rerank vs map + dense + rerank": {
+   "topic map + dense + rerank vs dense + rerank": {
     "ndcg": {
-     "diff": -0.01950496271943433,
-     "lo": -0.037051693855224554,
-     "hi": -0.0032205143422221905,
-     "p_better": 0.0095
+     "diff": 0.03777139494241476,
+     "lo": 0.012221580666418048,
+     "hi": 0.06424613087428117,
+     "p_better": 0.9985
     },
     "precision": {
-     "diff": -0.02888888888888889,
-     "lo": -0.04388888888888888,
-     "hi": -0.01722222222222221,
-     "p_better": 0.0
-    }
-   },
-   "map + hybrid + rerank vs no-map questions + hybrid + rerank": {
-    "ndcg": {
-     "diff": -0.01711796222302069,
-     "lo": -0.04315393992581683,
-     "hi": 0.008578718283215776,
-     "p_better": 0.094
-    },
-    "precision": {
-     "diff": -0.02111111111111112,
-     "lo": -0.04388888888888889,
-     "hi": 0.0022222222222222153,
-     "p_better": 0.035
-    }
-   },
-   "map + dense + rerank vs dense + rerank": {
-    "ndcg": {
-     "diff": 0.05106529997332097,
-     "lo": 0.025305553095565855,
-     "hi": 0.07837375238182138,
-     "p_better": 1.0
-    },
-    "precision": {
-     "diff": 0.035555555555555535,
-     "lo": 0.010555555555555542,
-     "hi": 0.061111111111111095,
-     "p_better": 0.998
-    }
-   },
-   "map + dense + rerank vs no-map questions + dense + rerank": {
-    "ndcg": {
-     "diff": -0.011646826129341111,
-     "lo": -0.03305631955537816,
-     "hi": 0.010493886411928647,
-     "p_better": 0.1405
-    },
-    "precision": {
-     "diff": -0.0016666666666666794,
-     "lo": -0.022222222222222233,
-     "hi": 0.01888888888888888,
-     "p_better": 0.4605
+     "diff": 0.02944444444444443,
+     "lo": 0.006111111111111095,
+     "hi": 0.05444444444444442,
+     "p_better": 0.996
     }
    },
    "no-map questions + dense + rerank vs dense + rerank": {
@@ -8889,6 +8824,20 @@
      "hi": 0.05777777777777777,
      "p_better": 1.0
     }
+   },
+   "tag map + dense + rerank vs no-map questions + dense + rerank": {
+    "ndcg": {
+     "diff": -0.011646826129341111,
+     "lo": -0.03305631955537816,
+     "hi": 0.010493886411928647,
+     "p_better": 0.1405
+    },
+    "precision": {
+     "diff": -0.0016666666666666794,
+     "lo": -0.022222222222222233,
+     "hi": 0.01888888888888888,
+     "p_better": 0.4605
+    }
    }
   },
   "grader": {
@@ -8898,7 +8847,14 @@
    "kappa": 0.7288854835857843
   },
   "plans": {
-   "map": {
+   "nomap": {
+    "questions_per_plan": 5.0,
+    "tags_per_question": 0.0,
+    "invalid_tag_share": 0.0,
+    "not_covered_per_plan": 0.0,
+    "not_covered_examples": []
+   },
+   "tags": {
     "questions_per_plan": 5.0,
     "tags_per_question": 3.997777777777778,
     "invalid_tag_share": 0.0,
@@ -8918,20 +8874,33 @@
      "telegram/youtube finfluencer tips and sebi rules on them"
     ]
    },
-   "nomap": {
+   "topics": {
     "questions_per_plan": 5.0,
-    "tags_per_question": 0.0,
+    "tags_per_question": 3.9355555555555557,
     "invalid_tag_share": 0.0,
-    "not_covered_per_plan": 0.0,
-    "not_covered_examples": []
+    "not_covered_per_plan": 3.7666666666666666,
+    "not_covered_examples": [
+     "indian smallcap circuit limits and surveillance measures",
+     "nse sme platform rules (lot sizes, circuit limits, surveillance measures)",
+     "exchange surveillance measures (asm/gsm)",
+     "sme ipo platform rules and listing norms",
+     "grey market premium",
+     "indian defence sector fundamentals",
+     "forensic accounting of related-party round-tripping",
+     "green-hydrogen technology and economics",
+     "sebi finfluencer rules",
+     "customer concentration risk",
+     "indian promoter shareholding disclosures",
+     "current bank nifty options volumes and implied volatility"
+    ]
    }
   },
   "pool": {
-   "units": 4395,
+   "units": 4432,
    "overall": {
-    "0": 875,
-    "1": 2239,
-    "2": 1281
+    "0": 876,
+    "1": 2270,
+    "2": 1286
    }
   }
  },
@@ -8978,6 +8947,13 @@
    "calls": 31,
    "input_tokens": 94277,
    "output_tokens": 2839
+  },
+  {
+   "date": "2026-12-07",
+   "note": "topic map (174 topics) vs tag map vs no map, dense",
+   "calls": 202,
+   "input_tokens": 773111,
+   "output_tokens": 98053
   }
  ]
 }
