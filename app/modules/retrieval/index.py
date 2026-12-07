@@ -20,6 +20,7 @@ from app.modules.corpus.store import Book, Unit, load_books, load_units
 from app.modules.retrieval.bm25 import BM25
 from app.modules.tags import vocab as vocab_mod
 from app.modules.tags.lenses import LENSES
+from app.modules.tags.topics import load_topics
 
 logger = logging.getLogger(__name__)
 
@@ -48,6 +49,8 @@ class CorpusIndex:
     tag_pos: dict[str, int] = field(default_factory=dict)
     lens_rows: dict[str, np.ndarray] = field(default_factory=dict)
     tag_units: dict[str, list[int]] = field(default_factory=dict)    # canonical tag -> unit rows
+    topics: dict[str, dict] = field(default_factory=dict)            # topic -> {"lens", "tags"}
+    topic_units: dict[str, list[int]] = field(default_factory=dict)  # topic -> unit rows
 
     def __post_init__(self):
         self.by_id = {u.id: i for i, u in enumerate(self.units)}
@@ -61,22 +64,44 @@ class CorpusIndex:
             for t in dict.fromkeys(u.tags):
                 if t in self.tag_units:
                     self.tag_units[t].append(row)
-        self._knowledge_map = ""
+        self.topic_units = {name: [] for name in self.topics}
+        for name, topic in self.topics.items():
+            wanted = set(topic["tags"])
+            self.topic_units[name] = [row for row, u in enumerate(self.units) if wanted & set(u.tags)]
+        self._knowledge_maps: dict[str, str] = {}
 
-    def knowledge_map(self) -> str:
-        """Every lens with its hint and every canonical tag in it, most-used first, with passage counts.
+    def effective_map(self, kind: str) -> str:
+        """The map actually used: "topics" only when asked for and topics exist, else "tags"."""
+        return "topics" if kind == "topics" and self.topics else "tags"
+
+    def map_terms(self, kind: str = "tags") -> dict[str, int]:
+        """Every term of the map (tag or topic) with its passage count."""
+        if self.effective_map(kind) == "topics":
+            return {name: len(rows) for name, rows in self.topic_units.items()}
+        return {t: len(self.tag_units[t]) for t in self.tags}
+
+    def knowledge_map(self, kind: str = "tags") -> str:
+        """Every lens with its hint and every term in it (canonical tags, or topics), most-used first,
+        with passage counts.
 
         `map` mode sends it to Claude so its search questions aim at what the corpus actually holds.
         """
-        if not self._knowledge_map:
+        kind = self.effective_map(kind)
+        if kind not in self._knowledge_maps:
+            counts = self.map_terms(kind)
+            if kind == "topics":
+                lens_of = {name: t["lens"] for name, t in self.topics.items()}
+                terms = list(self.topics)
+            else:
+                lens_of = dict(zip(self.tags, self.tag_lens))
+                terms = self.tags
             blocks = []
             for lens, hint in LENSES.items():
-                tags = sorted((t for t, l in zip(self.tags, self.tag_lens) if l == lens),
-                              key=lambda t: (-len(self.tag_units[t]), t))
-                listed = ", ".join(f"{t} ({len(self.tag_units[t])})" for t in tags) or "(no material)"
+                mine = sorted((t for t in terms if lens_of[t] == lens), key=lambda t: (-counts[t], t))
+                listed = ", ".join(f"{t} ({counts[t]})" for t in mine) or "(no material)"
                 blocks.append(f"### {lens}: {hint}\n{listed}")
-            self._knowledge_map = "\n\n".join(blocks)
-        return self._knowledge_map
+            self._knowledge_maps[kind] = "\n\n".join(blocks)
+        return self._knowledge_maps[kind]
 
     def resolve_tags(self, qvec: np.ndarray, lens: str, k: int) -> list[tuple[str, float]]:
         """Nearest canonical tags to a query vector, among the tags of one lens."""
@@ -132,7 +157,8 @@ async def build_index(settings: Settings, voyage: Voyage, *, log=logger.info,
 
     index = CorpusIndex(units=units, books=books, unit_mat=normalize_rows(unit_mat), tags=tags,
                         tag_lens=tag_lens, tag_mat=normalize_rows(tag_mat),
-                        bm25=BM25([bm25_text(u) for u in units]), vocab_source=vocab.source)
+                        bm25=BM25([bm25_text(u) for u in units]), vocab_source=vocab.source,
+                        topics=load_topics(settings.data_dir))
     if saved is None and persist:
         save(index, settings, unit_mat, tag_mat)
     return index

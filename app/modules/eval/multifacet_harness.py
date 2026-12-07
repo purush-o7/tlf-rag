@@ -1,16 +1,16 @@
 """Run the context-retrieval evaluation on the multi-facet questions: search questions, pooled grading,
 two metrics, paired comparisons.
 
-The claim under test: for a situation-style question that needs several pieces of context, map-guided
-search (Claude writes search questions from the knowledge map, each runs through hybrid search, the
-merged list is reranked) puts more useful passages in its top 10 than plain search with rerank.
+The claim under test: for a situation-style question that needs several pieces of context, topic-map
+search (Claude reads a coarse topic map and writes search questions, each runs through dense search, the
+merged list is reranked) puts more useful passages in its top 10 than the same question-writing without
+a map, and than plain search with rerank.
 
-Six variants, each there for a reason:
+Five variants, each there for a reason:
 - dense + rerank, hybrid + rerank: the baselines, one search on the user's own wording;
-- map + hybrid + rerank: the method;
-- map + dense + rerank: the same questions without BM25, to see what keyword search adds;
-- no-map questions + hybrid / dense + rerank: questions written without the map, to see what the map
-  adds with either retrieval.
+- no-map questions + dense + rerank: questions written without any map (the baseline for the method);
+- tag map + dense + rerank: questions written from the fine tag map;
+- topic map + dense + rerank: the method, questions written from the coarse topic map.
 
 Every stage is cached under `data/eval/multifacet/` and saved as it goes, so a stopped run resumes where
 it left off and a re-run with the caches in place costs only Voyage calls. A stage with any failed item
@@ -33,21 +33,18 @@ from app.modules.eval.harness import PlanCache, Variant, prepare_framings, servi
 from app.modules.eval.metrics import bootstrap_ci, graded_ndcg, paired_bootstrap, precision_at
 from app.modules.retrieval.service import RetrievalService
 
-METHOD = "map + hybrid + rerank"
-BASELINE = "dense + rerank"
+METHOD = "topic map + dense + rerank"
+BASELINE = "no-map questions + dense + rerank"
+TAG_MAP = "tag map + dense + rerank"
 MF_VARIANTS = [
     Variant("dense + rerank", "dense", rerank=True),
     Variant("hybrid + rerank", "hybrid", rerank=True),
-    Variant("map + dense + rerank", "map", rerank=True, overrides={"map_search": "dense"}),
-    Variant(METHOD, "map", rerank=True),
-    Variant("no-map questions + hybrid + rerank", "map", rerank=True, overrides={"map_guided": False}),
-    Variant("no-map questions + dense + rerank", "map", rerank=True,
-            overrides={"map_guided": False, "map_search": "dense"}),
+    Variant(BASELINE, "map", rerank=True, overrides={"map_guided": False, "map_search": "dense"}),
+    Variant(TAG_MAP, "map", rerank=True, overrides={"map_terms": "tags", "map_search": "dense"}),
+    Variant(METHOD, "map", rerank=True, overrides={"map_terms": "topics", "map_search": "dense"}),
 ]
-COMPARE = [(METHOD, "dense + rerank"), (METHOD, "hybrid + rerank"), (METHOD, "map + dense + rerank"),
-           (METHOD, "no-map questions + hybrid + rerank"), ("map + dense + rerank", "dense + rerank"),
-           ("map + dense + rerank", "no-map questions + dense + rerank"),
-           ("no-map questions + dense + rerank", "dense + rerank")]
+COMPARE = [(METHOD, BASELINE), (METHOD, TAG_MAP), (METHOD, "dense + rerank"),
+           (BASELINE, "dense + rerank"), (TAG_MAP, BASELINE)]
 RETRIEVAL_METRICS = ["ndcg", "precision"]
 METRIC_LABELS = {"ndcg": "nDCG@10", "precision": "useful in top 10"}
 
@@ -93,8 +90,21 @@ def _mean(xs) -> float:
     return statistics.fmean(xs) if xs else 0.0
 
 
-def plan_cache(out_dir: Path, run: int, guided: bool) -> PlanCache:
-    return PlanCache(out_dir / f"plans_{'map' if guided else 'nomap'}_r{run}.json", guided=guided)
+PLAN_LABELS = {(False, "tags"): "nomap", (False, "topics"): "nomap", (True, "tags"): "tags",
+               (True, "topics"): "topics"}
+PLAN_FILES = {"nomap": "plans_nomap", "tags": "plans_map", "topics": "plans_topics"}
+
+
+def plan_key(base: RetrievalService, v: Variant) -> tuple[bool, str]:
+    """(guided, effective map kind) of a map variant; unguided questions do not depend on the kind."""
+    s = service_for(base, v).s
+    kind = base.index.effective_map(s.map_terms)
+    return (s.map_guided, kind if s.map_guided else "tags")
+
+
+def plan_cache(out_dir: Path, run: int, guided: bool, kind: str = "tags") -> PlanCache:
+    label = PLAN_LABELS[(guided, kind)]
+    return PlanCache(out_dir / f"{PLAN_FILES[label]}_r{run}.json", guided=guided, terms=kind)
 
 
 async def run_multifacet(base: RetrievalService, out_dir: Path, *, n: int = 60, runs: int = 3,
@@ -115,17 +125,17 @@ async def run_multifacet(base: RetrievalService, out_dir: Path, *, n: int = 60, 
     situations = [q["situation"] for q in questions]
 
     # 2. search questions, `runs` independent passes per style (with / without the map)
-    plans = {g: [plan_cache(out_dir, r, g) for r in range(runs)] for g in (True, False)}
-    styles = {service_for(base, v).s.map_guided for v in MF_VARIANTS if v.mode == "map"}
-    for g in styles:
-        for cache in plans[g]:
+    keys = {v.name: plan_key(base, v) for v in MF_VARIANTS if v.mode == "map"}
+    plans = {key: [plan_cache(out_dir, r, *key) for r in range(runs)] for key in dict.fromkeys(keys.values())}
+    for caches in plans.values():
+        for cache in caches:
             await prepare_framings(base, situations, cache, concurrency=concurrency, log=log)
 
     # 3. retrieval: variant -> run -> question id -> ranked unit ids
     rankings: dict[str, list[dict[str, list[str]]]] = {}
     for v in MF_VARIANTS:
         svc = service_for(base, v)
-        caches = plans[svc.s.map_guided] if v.mode == "map" else [None]
+        caches = plans[keys[v.name]] if v.mode == "map" else [None]
         rankings[v.name] = []
         for cache in caches:
             ranked: dict[str, list[str]] = {}
@@ -212,8 +222,7 @@ async def run_multifacet(base: RetrievalService, out_dir: Path, *, n: int = 60, 
 
     return {"kind": "context", "n": len(questions), "runs": runs, "k": k,
             "retrieval": retrieval, "compare": compare, "grader": grader,
-            "plans": {"map": plan_stats(plans[True], situations),
-                      "nomap": plan_stats(plans[False], situations) if False in styles else None},
+            "plans": {PLAN_LABELS[key]: plan_stats(caches, situations) for key, caches in plans.items()},
             "pool": {"units": sum(len(g) for g in qrels.data.values()),
                      "overall": dict(sorted(Counter(str(g["overall"]) for gs in qrels.data.values()
                                                     for g in gs.values()).items()))}}
@@ -250,14 +259,12 @@ def _diff(c: dict) -> str:
 
 
 def verdict(mfr: dict) -> str:
-    """The decision rule fixed before the run: the method must beat dense + rerank on nDCG@10 with a
-    paired 95% interval that excludes 0."""
+    """The decision rule fixed before the run: the method must beat no-map questions + dense + rerank on
+    nDCG@10 with a paired 95% interval that excludes 0."""
     c = mfr["compare"][f"{METHOD} vs {BASELINE}"]["ndcg"]
     if c["lo"] > 0:
         return f"**Passes.** {METHOD} beats {BASELINE} on nDCG@10 by {_diff(c)}; the interval excludes 0."
-    alt = mfr["compare"].get(f"map + dense + rerank vs {BASELINE}", {}).get("ndcg")
-    tail = (f" map + dense + rerank vs {BASELINE}: {_diff(alt)}." if alt else "")
-    return f"**Does not pass.** {METHOD} vs {BASELINE} on nDCG@10: {_diff(c)}; the interval includes 0." + tail
+    return f"**Does not pass.** {METHOD} vs {BASELINE} on nDCG@10: {_diff(c)}; the interval includes 0."
 
 
 def report_sections(mfr: dict, first: int = 1) -> list[str]:
@@ -270,10 +277,9 @@ def report_sections(mfr: dict, first: int = 1) -> list[str]:
          "built so that thinking it through needs several pieces of context from different parts of the "
          "books (`app/modules/eval/multifacet.py`). Every method gets the same single question. Browse "
          "every question, ranking and grade in [eval_viewer.html](eval_viewer.html).", "",
-         "**The method** (`map` mode): Claude reads the knowledge map (every tag, grouped by lens, with "
-         "its passage count) and writes 3-5 search questions in the books' own vocabulary. Each question "
-         "runs through hybrid search (dense + BM25), the lists merge by rank fusion, and the reranker "
-         "orders the merged candidates against the original question.", "",
+         "**The method** (`map` mode): Claude reads a topic map (subjects per lens with passage counts, a "
+         "coarse layer over the fine tags) and writes 3-5 search questions; each runs through dense search; "
+         "lists merge by rank fusion; reranked against the original question.", "",
          "### How it is scored", "",
          f"**The answer key.** The top {mfr['k']} of every variant and every run are pooled per question, "
          "together with passages graded in earlier runs "
@@ -301,12 +307,14 @@ def report_sections(mfr: dict, first: int = 1) -> list[str]:
           "| comparison | nDCG@10 diff [95% CI] | useful in top 10 diff [95% CI] |", "|---|---|---|"]
     for key, c in mfr["compare"].items():
         L.append(f"| {key} | {_diff(c['ndcg'])} | {_diff(c['precision'])} |")
-    L += ["", "**Decision rule, fixed before the run:** the method must beat dense + rerank on nDCG@10 with "
-          "a paired interval that excludes 0. " + verdict(mfr)]
-    pm = mfr["plans"]["map"]
+    L += ["", "**Decision rule, fixed before the run:** the method must beat no-map questions + dense "
+          "+ rerank on nDCG@10 with a paired interval that excludes 0. " + verdict(mfr)]
+    plans = mfr["plans"]
+    label = "topics" if plans.get("topics") else "tags"
+    pm = plans.get(label) or {"questions_per_plan": 0}
     if pm["questions_per_plan"]:
-        L += ["", f"With the map, Claude wrote {pm['questions_per_plan']:.1f} questions per situation, "
-              f"{pm['tags_per_question']:.1f} tags per question; {pm['invalid_tag_share']:.1%} of the tags "
+        L += ["", f"With the {'topic' if label == 'topics' else 'tag'} map, Claude wrote {pm['questions_per_plan']:.1f} questions per situation, "
+              f"{pm['tags_per_question']:.1f} terms per question; {pm['invalid_tag_share']:.1%} of the terms "
               f"it named were not in the map. It flagged {pm['not_covered_per_plan']:.1f} things per "
               "situation as not in the books, most often: " + ", ".join(pm["not_covered_examples"][:8]) + "."]
     return L

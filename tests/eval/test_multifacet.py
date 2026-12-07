@@ -89,12 +89,17 @@ async def test_run_multifacet_end_to_end_offline_and_resumes_from_cache(index, s
     assert res["retrieval"][mfh.METHOD]["runs"] == 2 and res["retrieval"]["dense + rerank"]["runs"] == 1
     assert set(res["retrieval"]["dense + rerank"]) >= {"ndcg", "precision", "ndcg_ci", "precision_ci"}
     assert (tmp_path / "plans_map_r1.json").exists() and (tmp_path / "plans_nomap_r1.json").exists()
-    pm = res["plans"]["map"]
+    # the offline index has no topics: the topic variant falls back to tags and shares the tag cache
+    assert not list(tmp_path.glob("plans_topics_*.json")) and set(res["plans"]) == {"tags", "nomap"}
+    assert res["retrieval"][mfh.TAG_MAP]["runs"] == res["retrieval"][mfh.METHOD]["runs"] == 2
+    assert res["retrieval"][mfh.TAG_MAP]["ndcg"] == res["retrieval"][mfh.METHOD]["ndcg"]
+    pm = res["plans"]["tags"]
     assert pm["questions_per_plan"] == pytest.approx(3) and pm["invalid_tag_share"] == pytest.approx(1 / 5)
     assert pm["not_covered_examples"] == ["tariff policy"]
     assert res["plans"]["nomap"]["tags_per_question"] == 0 and res["plans"]["nomap"]["not_covered_per_plan"] == 0
     md = "\n".join(mfh.report_sections(res))
     assert "Context retrieval" in md and "Decision rule" in md and "α-nDCG" not in md
+    assert "beat no-map questions + dense + rerank on nDCG@10" in md
     assert res["grader"]["n"] > 0
     html = viewer.build_html(viewer.viewer_data(index, tmp_path, res, k=4))
     assert "const D = {" in html and "mf-001" in html and "how does a speculative mania form" in html

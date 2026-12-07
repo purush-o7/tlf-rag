@@ -1,8 +1,11 @@
+from dataclasses import fields
+
 import pytest
 
 from app.modules.retrieval import questions
+from app.modules.retrieval.index import CorpusIndex
 from app.modules.retrieval.service import RetrievalService
-from tests.conftest import FakeLLM, FakeVoyage
+from tests.conftest import FakeLLM, FakeVoyage, make_index
 
 PLAN = {"questions": [
     {"question": "How does a speculative mania and euphoria form?", "tags": ["Mania", "euphoria", "not-a-tag"]},
@@ -91,3 +94,47 @@ def test_cached_system_prompt_is_sent_as_a_cache_block(settings, cache):
         assert p["system"] == [{"type": "text", "text": "MAP", "cache_control": {"type": "ephemeral"}}]
     else:
         assert p["system"] == "MAP"
+
+
+TOPICS = {"manias-and-bubbles": {"lens": "crowd-psychology", "tags": ["mania", "bubble", "panic"]},
+          "loss-control": {"lens": "risk", "tags": ["stop-loss", "position-sizing"]}}
+
+
+@pytest.fixture
+def topic_index():
+    idx = make_index()
+    return CorpusIndex(**{**{f.name: getattr(idx, f.name) for f in fields(idx) if f.init}, "topics": TOPICS})
+
+
+def test_topic_map_lists_topics_with_passage_counts(topic_index):
+    m = topic_index.knowledge_map("topics")
+    assert "manias-and-bubbles (2)" in m and "loss-control (1)" in m
+    assert "### candlestick:" in m and "(no material)" in m and "mania (1)" not in m
+    assert topic_index.knowledge_map("tags") == make_index().knowledge_map()
+    assert topic_index.map_terms("topics") == {"manias-and-bubbles": 2, "loss-control": 1}
+
+
+def test_effective_map_falls_back_to_tags_without_topics(index, topic_index):
+    assert index.effective_map("topics") == "tags" and topic_index.effective_map("topics") == "topics"
+    assert topic_index.effective_map("tags") == "tags"
+    assert index.knowledge_map("topics") == index.knowledge_map("tags")
+    assert index.map_terms("topics") == index.map_terms("tags")
+
+
+def test_parse_with_topics_keeps_topic_names_and_drops_tag_names(topic_index):
+    data = {"questions": [{"question": "q", "tags": ["manias-and-bubbles", "mania", "loss control"]}],
+            "not_covered": []}
+    plan = questions.parse(data, topic_index, "topics")
+    assert plan["questions"][0]["tags"] == ["manias-and-bubbles", "loss-control"] and plan["dropped_tags"] == 1
+    assert "KNOWLEDGE MAP (topic (passages))" in questions.map_system(topic_index, "topics")
+    assert "KNOWLEDGE MAP (tag (passages))" in questions.map_system(topic_index, "tags")
+
+
+async def test_map_search_with_topics_sends_the_topic_map_and_counts(topic_index, settings):
+    plan = {"questions": [{"question": "Why does a bubble end in panic?", "tags": ["manias-and-bubbles"]}],
+            "not_covered": []}
+    llm = RecordingLLM(plan)
+    svc = RetrievalService(topic_index, FakeVoyage(), llm, settings.model_copy(update={"map_terms": "topics"}))
+    r = await svc.search("is this a bubble?", mode="map", k=3)
+    assert topic_index.knowledge_map("topics") in llm.kwargs["system"]
+    assert r.questions[0]["tags"] == [("manias-and-bubbles", 2)]

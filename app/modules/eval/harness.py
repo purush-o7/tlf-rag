@@ -73,17 +73,19 @@ class FramingCache:
 
 
 class PlanCache(FramingCache):
-    """`map` mode search questions per query, on disk. `guided=False` caches the no-map ablation."""
+    """`map` mode search questions per query, on disk. `guided=False` caches the no-map ablation;
+    `terms` is the map layer the questions were written with ("tags" or "topics")."""
 
-    def __init__(self, path: Path, *, guided: bool = True):
+    def __init__(self, path: Path, *, guided: bool = True, terms: str = "tags"):
         super().__init__(path)
         self.guided = guided
+        self.terms = terms
 
     async def get(self, query: str, svc: RetrievalService) -> dict:
         if query not in self.data:
             t = time.perf_counter()
             self.data[query] = await write_questions(query, svc.index, svc.llm, svc.s.frame_effort,
-                                                     guided=self.guided)
+                                                     guided=self.guided, terms=self.terms)
             self.frame_ms.append((time.perf_counter() - t) * 1000)
         return self.data[query]
 

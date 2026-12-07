@@ -119,15 +119,15 @@ class RetrievalService:
             if plan is None:
                 with timer("questions"):
                     plan = await write_questions(query, self.index, self.llm, self.s.frame_effort,
-                                                 guided=self.s.map_guided)
+                                                 guided=self.s.map_guided, terms=self.s.map_terms)
             not_covered = list(plan.get("not_covered", []))
             if not plan["questions"]:                     # nothing to search for: plain hybrid
                 fallback = await self.search(query, mode="hybrid", k=k, rerank=rerank)
                 fallback.not_covered = not_covered
                 return fallback
             ranked = await self._map_path(plan, depth, timer)
-            questions = [{"question": q["question"],
-                          "tags": [(t, len(self.index.tag_units.get(t, ()))) for t in q["tags"]]}
+            counts = self.index.map_terms(self.s.map_terms)
+            questions = [{"question": q["question"], "tags": [(t, counts.get(t, 0)) for t in q["tags"]]}
                          for q in plan["questions"]]
         else:
             if framing is None:

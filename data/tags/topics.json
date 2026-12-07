@@ -1,0 +1,3091 @@
+{
+ "topics": {
+  "absorption": {
+   "lens": "volume",
+   "tags": [
+    "absorption"
+   ]
+  },
+  "accumulation": {
+   "lens": "trend-framework",
+   "tags": [
+    "accumulation",
+    "markup",
+    "early-stage",
+    "stealth-advance",
+    "gradual-build",
+    "wyckoff",
+    "buying-on-strength",
+    "positioning"
+   ]
+  },
+  "amateurs-vs-professionals": {
+   "lens": "trader-psychology",
+   "tags": [
+    "individual-investor",
+    "professional-traders",
+    "discretionary-trading",
+    "trader-behavior",
+    "experience",
+    "expertise",
+    "beginner",
+    "small-trader",
+    "failure-analysis",
+    "learning",
+    "mistakes",
+    "novice-trader",
+    "novice-traders",
+    "deliberate-practice",
+    "informed-trading",
+    "market-knowledge",
+    "market-literacy",
+    "mentorship",
+    "occasional-trader",
+    "pattern-recognition",
+    "professional-speculator",
+    "short-term-trader",
+    "skill-development",
+    "team-trading",
+    "tuition-fee-mindset"
+   ]
+  },
+  "anchoring": {
+   "lens": "behavioral-bias",
+   "tags": [
+    "anchoring",
+    "extrapolation",
+    "framing",
+    "recency-bias",
+    "status-quo-bias",
+    "overvaluation",
+    "fundamental-value",
+    "money-illusion",
+    "overreaction",
+    "reframing",
+    "availability-heuristic",
+    "cost-perception",
+    "default-options",
+    "estimation-bias",
+    "generational-amnesia",
+    "illusory-truth",
+    "irrational-valuation",
+    "long-tail-memory",
+    "lump-sum-vs-fractional",
+    "mental-accounting",
+    "price-per-guinea",
+    "repetition-effect",
+    "salience-bias",
+    "fundamentals-ignored",
+    "fundamentals-vs-sentiment",
+    "sentiment-vs-fundamentals",
+    "inventory-profits",
+    "marketability",
+    "wealth-effect",
+    "procedural-rigidity",
+    "rule-codification",
+    "reinforcement"
+   ]
+  },
+  "arbitrage-and-valuation": {
+   "lens": "options",
+   "tags": [
+    "arbitrage",
+    "valuation",
+    "relative-value",
+    "mispricing",
+    "pairs-trade",
+    "market-efficiency",
+    "nav",
+    "underwriting",
+    "float",
+    "large-holder",
+    "earnings-cap",
+    "payout-cap"
+   ]
+  },
+  "authority-bias": {
+   "lens": "behavioral-bias",
+   "tags": [
+    "authority-bias",
+    "blind-faith",
+    "hero-worship",
+    "obedience",
+    "power",
+    "appeal-to-authority",
+    "false-authority",
+    "authority-defiance",
+    "deference",
+    "expert-bias",
+    "servitude",
+    "authority-following",
+    "authority-override",
+    "authority-resistance",
+    "authority-shift",
+    "credentialed-witness",
+    "credentialism",
+    "conventional-wisdom",
+    "despotism",
+    "expert-worship",
+    "hero-to-villain",
+    "idealization",
+    "leadership-driven",
+    "pseudo-authority",
+    "self-appointed-authority",
+    "titles",
+    "top-down-correction",
+    "conflicting-advice",
+    "institutional-capture",
+    "institutional-design",
+    "institutional-inertia",
+    "institutional-rejection",
+    "committee-dilution",
+    "discretionary-brokerage",
+    "dependency"
+   ]
+  },
+  "bearish-markets": {
+   "lens": "india-context",
+   "tags": [
+    "bearish",
+    "foreign-liquidation",
+    "call-money-rate"
+   ]
+  },
+  "block-trades": {
+   "lens": "volume",
+   "tags": [
+    "large-block",
+    "large-block-selling",
+    "large-orders"
+   ]
+  },
+  "bonds-and-rates": {
+   "lens": "macro-intermarket",
+   "tags": [
+    "bonds",
+    "fixed-income",
+    "interest-rate",
+    "money-market",
+    "loaning-rates",
+    "interest-driven",
+    "usury",
+    "federal-reserve"
+   ]
+  },
+  "bottoms": {
+   "lens": "chart-pattern",
+   "tags": [
+    "bottom",
+    "double-bottom",
+    "false-bottom"
+   ]
+  },
+  "breakouts": {
+   "lens": "price-action",
+   "tags": [
+    "breakout",
+    "confirmation",
+    "line-of-least-resistance",
+    "follow-through",
+    "new-high",
+    "all-time-high",
+    "breakout-prep",
+    "new-territory",
+    "thrust",
+    "bullish-setup",
+    "entry-timing",
+    "gap",
+    "fast-move",
+    "par-level",
+    "round-number"
+   ]
+  },
+  "brokers-and-counterparties": {
+   "lens": "risk",
+   "tags": [
+    "counterparty-risk",
+    "broker",
+    "syndicate",
+    "broker-risk",
+    "advisory",
+    "discretionary-account",
+    "proxy-trading",
+    "broker-scam",
+    "brokers",
+    "commission-firm",
+    "contract-default",
+    "customer-management",
+    "dual-capacity",
+    "early-pay-in",
+    "escrow",
+    "exchange-membership",
+    "settlement-risk",
+    "operational-risk",
+    "new-issues",
+    "overallotment",
+    "reliability"
+   ]
+  },
+  "brokers-settlement": {
+   "lens": "india-context",
+   "tags": [
+    "contract-note",
+    "clearing-corporation",
+    "secondary-market",
+    "broker-authorization",
+    "broker-investor",
+    "pay-in",
+    "pay-out",
+    "power-of-attorney",
+    "running-account",
+    "settlement-cycle",
+    "sms-alerts",
+    "stock-broker",
+    "t+2",
+    "trade-verification"
+   ]
+  },
+  "bucket-shops": {
+   "lens": "price-action",
+   "tags": [
+    "bucket-shop",
+    "quotation-lag",
+    "ticket",
+    "public-trading"
+   ]
+  },
+  "bullish-markets": {
+   "lens": "india-context",
+   "tags": [
+    "bullish"
+   ]
+  },
+  "candlestick-signals": {
+   "lens": "candlestick",
+   "tags": [
+    "indecision",
+    "context-dependent",
+    "rejection"
+   ]
+  },
+  "capital-preservation": {
+   "lens": "risk",
+   "tags": [
+    "capital-preservation",
+    "capital",
+    "capital-allocation",
+    "opportunity-cost",
+    "buying-power",
+    "capital-building",
+    "recapitalization",
+    "trading-account",
+    "capital-requirement",
+    "capital-requirements",
+    "cash-need",
+    "capitulation-avoidance"
+   ]
+  },
+  "capital-raising": {
+   "lens": "macro-intermarket",
+   "tags": [
+    "capital-raise",
+    "dilution",
+    "over-financing",
+    "merger-speculation",
+    "dividend-record",
+    "reading-railroad",
+    "st-paul"
+   ]
+  },
+  "capitulation": {
+   "lens": "crowd-psychology",
+   "tags": [
+    "capitulation",
+    "forced-selling",
+    "weak-hands",
+    "capitulation-low",
+    "panic-bottom",
+    "panic-selling",
+    "mass-exodus",
+    "weak-longs",
+    "desertion",
+    "relief-rally",
+    "strong-hands"
+   ]
+  },
+  "charts-and-intraday": {
+   "lens": "price-action",
+   "tags": [
+    "intraday",
+    "charting",
+    "figure-chart",
+    "point-and-figure",
+    "chart-limitations",
+    "count-rule",
+    "technical-analysis",
+    "volume-chart",
+    "in-and-out-trading",
+    "last-half-hour"
+   ]
+  },
+  "climax-tops": {
+   "lens": "chart-pattern",
+   "tags": [
+    "climax",
+    "blow-off-top",
+    "climactic-reversal",
+    "parabolic"
+   ]
+  },
+  "commodities": {
+   "lens": "macro-intermarket",
+   "tags": [
+    "commodities",
+    "seasonality",
+    "gold-production",
+    "inelastic-demand",
+    "overproduction",
+    "supply-uncertainty",
+    "captive-demand"
+   ]
+  },
+  "confirmation-bias": {
+   "lens": "behavioral-bias",
+   "tags": [
+    "confirmation-bias",
+    "unfalsifiable",
+    "bias",
+    "motivated-reasoning",
+    "behavioral-bias",
+    "cognitive-dissonance",
+    "belief-perseverance",
+    "bullish-bias",
+    "debunking",
+    "dogma",
+    "institutional-bias",
+    "belief-change",
+    "conservatism",
+    "disconfirmation",
+    "double-standard",
+    "entrenchment",
+    "false-belief",
+    "intolerance",
+    "partisan-bias",
+    "polarization",
+    "reasoning",
+    "single-factor-bias",
+    "structural-bias",
+    "systemic-bias",
+    "weak-evidence",
+    "absolutism",
+    "asymmetric-evidence",
+    "bear-bias",
+    "belief-persistence",
+    "bias-blind-spot",
+    "bias-lingering",
+    "bias-recognition",
+    "bull-bias",
+    "cherry-picking",
+    "circular-reasoning",
+    "cognitive-bias",
+    "contrarian-belief",
+    "disconfirming-evidence",
+    "dogmatic-thinking",
+    "false-corroboration",
+    "goalpost-shifting",
+    "illusory-validation",
+    "inherited-bias",
+    "insufficient-premises",
+    "learning-bias",
+    "logic-fallacy",
+    "position-bias",
+    "rigid-beliefs",
+    "selective-belief",
+    "selective-memory",
+    "selective-skepticism",
+    "self-contradiction",
+    "self-referential-reasoning",
+    "skepticism-exclusion",
+    "sophistry",
+    "speculative-belief",
+    "theory-driven",
+    "true-believer",
+    "tunnel-vision",
+    "unconscious-bias",
+    "zealotry",
+    "critique",
+    "inconsistency",
+    "no-middle-ground",
+    "public-debate",
+    "retrofitting",
+    "thesis-drift"
+   ]
+  },
+  "consolidations": {
+   "lens": "chart-pattern",
+   "tags": [
+    "consolidation",
+    "duration"
+   ]
+  },
+  "continuation-patterns": {
+   "lens": "chart-pattern",
+   "tags": [
+    "continuation"
+   ]
+  },
+  "conviction": {
+   "lens": "trader-psychology",
+   "tags": [
+    "conviction",
+    "confidence",
+    "belief",
+    "belief-system",
+    "belief-driven",
+    "conviction-building",
+    "conviction-loss",
+    "conviction-vs-instinct",
+    "extreme-conviction",
+    "narrow-conviction",
+    "unfounded-conviction",
+    "waning-conviction",
+    "self-belief",
+    "courage",
+    "fearlessness",
+    "opinion"
+   ]
+  },
+  "cost-of-carry": {
+   "lens": "futures",
+   "tags": [
+    "cost-of-carry",
+    "carrying-charges",
+    "backwardation",
+    "basis",
+    "convergence"
+   ]
+  },
+  "credit-crises": {
+   "lens": "macro-intermarket",
+   "tags": [
+    "credit-contraction",
+    "liquidity-crisis",
+    "bank-run",
+    "banking",
+    "banking-system",
+    "credit-crunch",
+    "credit-tightness",
+    "credit-restoration",
+    "deleveraging",
+    "unwind",
+    "systemic",
+    "instability"
+   ]
+  },
+  "credulity": {
+   "lens": "behavioral-bias",
+   "tags": [
+    "credulity",
+    "unverified-claims",
+    "fabrication",
+    "get-rich-quick",
+    "illusion",
+    "hoax",
+    "warning-ignored",
+    "counterfeit",
+    "tipsters",
+    "supernatural-claims",
+    "myth",
+    "confidential-tip",
+    "family-tip",
+    "unverified-tip",
+    "counterfeit-supply",
+    "faith-over-evidence",
+    "false-evidence",
+    "false-prophecy",
+    "fiction",
+    "fringe",
+    "immortality-claim",
+    "irrational-belief",
+    "lack-of-critical-thinking",
+    "marvellous",
+    "memorabilia",
+    "miracle-narrative",
+    "pretending-to-believe",
+    "promise-of-riches",
+    "wealth-promise",
+    "proof-of-concept",
+    "relic-hunting",
+    "scheme",
+    "sucker",
+    "sucker-play",
+    "susceptibility",
+    "differential-susceptibility",
+    "suspicion",
+    "trust-without-evidence",
+    "verification-collapse",
+    "victim",
+    "theft",
+    "conflicting-accounts",
+    "patent",
+    "reveal",
+    "notion"
+   ]
+  },
+  "crowd-psychology": {
+   "lens": "crowd-psychology",
+   "tags": [
+    "crowd-psychology",
+    "crowd-behavior",
+    "crowd",
+    "crowd-belief",
+    "human-nature",
+    "emotion",
+    "group-psychology",
+    "collective-consciousness",
+    "crowd-curiosity",
+    "crowd-size",
+    "uneducated-crowd",
+    "crowd-capriciousness",
+    "crowd-control",
+    "crowd-excitement",
+    "crowd-judgment",
+    "crowd-memory",
+    "crowd-reversal",
+    "crowd-vs-caste",
+    "crowd-vs-individual",
+    "group-behavior",
+    "heterogeneous-crowd",
+    "homogeneity",
+    "individual-in-crowd",
+    "numerical-strength",
+    "cultural-conditioning",
+    "cultural-influence",
+    "cross-cultural",
+    "individualism",
+    "collectivism",
+    "behavior-shift",
+    "market-emotion"
+   ]
+  },
+  "daily-fluctuations": {
+   "lens": "trend-framework",
+   "tags": [
+    "daily-fluctuation",
+    "daily-trading",
+    "immediate-trend",
+    "short-term-trading"
+   ]
+  },
+  "debt-and-credit": {
+   "lens": "macro-intermarket",
+   "tags": [
+    "debt",
+    "borrowing",
+    "bank-loans",
+    "credit-boom",
+    "credit-conditions",
+    "national-debt",
+    "public-credit",
+    "debt-relief",
+    "debt-crisis"
+   ]
+  },
+  "deception": {
+   "lens": "news-reaction",
+   "tags": [
+    "deception",
+    "fabricated-evidence",
+    "cover-up",
+    "cover-story",
+    "fabricated-narrative",
+    "fabricated-proof",
+    "fake-signal",
+    "staged-event",
+    "perjury",
+    "testimony",
+    "witness-testimony"
+   ]
+  },
+  "declines": {
+   "lens": "price-action",
+   "tags": [
+    "breakdown",
+    "decline",
+    "liquidation",
+    "crash",
+    "weakness",
+    "gap-down",
+    "no-bids",
+    "no-support",
+    "sympathy-selling",
+    "extreme-volatility"
+   ]
+  },
+  "demat-accounts": {
+   "lens": "india-context",
+   "tags": [
+    "demat",
+    "bsda",
+    "cas",
+    "cdsl",
+    "nsdl",
+    "demat-credit",
+    "nomination",
+    "death-of-investor",
+    "statement-of-account"
+   ]
+  },
+  "denial": {
+   "lens": "trader-psychology",
+   "tags": [
+    "denial",
+    "avoidance",
+    "scrutiny-suppression",
+    "contradiction",
+    "false-hope",
+    "hopium",
+    "ignored-warning",
+    "self-delusion",
+    "non-denial",
+    "psychological-comfort",
+    "nostalgia",
+    "complacency",
+    "concession",
+    "institutional-pushback",
+    "reactive-policy",
+    "expectations"
+   ]
+  },
+  "discipline": {
+   "lens": "trader-psychology",
+   "tags": [
+    "discipline",
+    "self-control",
+    "control",
+    "restraint",
+    "rules",
+    "consistency",
+    "will-power",
+    "impulse-control",
+    "routine",
+    "habit-formation",
+    "commitment",
+    "persistence",
+    "repetition",
+    "rule-based-vs-discretionary",
+    "professional-attitude"
+   ]
+  },
+  "disclosure-regulation": {
+   "lens": "news-reaction",
+   "tags": [
+    "disclosure",
+    "enforcement-gap",
+    "listing-requirements",
+    "new-listing",
+    "pre-listing"
+   ]
+  },
+  "discounting": {
+   "lens": "trend-framework",
+   "tags": [
+    "discounting",
+    "foresight",
+    "news-cycle",
+    "unforeseeable-event",
+    "war-uncertainty",
+    "bear-arguments"
+   ]
+  },
+  "distribution": {
+   "lens": "trend-framework",
+   "tags": [
+    "distribution",
+    "publicity",
+    "markdown",
+    "sleeping-shorts",
+    "warning"
+   ]
+  },
+  "divergence": {
+   "lens": "indicator",
+   "tags": [
+    "divergence"
+   ]
+  },
+  "diversification-and-style": {
+   "lens": "risk",
+   "tags": [
+    "scalping",
+    "swing-trading",
+    "buy-and-hold",
+    "diversification",
+    "mutual-fund",
+    "stock-selection",
+    "concentration-risk",
+    "correlation",
+    "small-investor",
+    "value-investing",
+    "day-trading",
+    "high-value-asset",
+    "homogeneous",
+    "heterogeneous",
+    "asset-allocation",
+    "correlated-stocks",
+    "diversification-risk",
+    "efficient-markets",
+    "index-investing",
+    "investment-goals",
+    "special-situation",
+    "systematic-risk",
+    "unsystematic-risk",
+    "trading-method",
+    "trading-style",
+    "widely-held"
+   ]
+  },
+  "double-tops": {
+   "lens": "chart-pattern",
+   "tags": [
+    "double-top",
+    "second-top",
+    "triple-top"
+   ]
+  },
+  "dow-theory": {
+   "lens": "trend-framework",
+   "tags": [
+    "dow-theory",
+    "barometer",
+    "triple-movement",
+    "limitation",
+    "trend-framework",
+    "classification",
+    "fleet-analogy",
+    "guide-post",
+    "universal"
+   ]
+  },
+  "drawdown-and-ruin": {
+   "lens": "risk",
+   "tags": [
+    "drawdown",
+    "ruin",
+    "capital-loss",
+    "bankruptcy",
+    "drawdown-avoidance",
+    "drawdown-recovery",
+    "risk-of-ruin",
+    "wipe-out",
+    "insolvency",
+    "debt-restructuring",
+    "flight-from-creditors",
+    "innocent-losses"
+   ]
+  },
+  "due-diligence": {
+   "lens": "risk",
+   "tags": [
+    "due-diligence",
+    "red-flag",
+    "record-keeping",
+    "asymmetric-information",
+    "caveat-emptor",
+    "fraud-prevention",
+    "fraud-warning",
+    "hidden-information",
+    "independent-verification",
+    "first-principles"
+   ]
+  },
+  "effort-vs-result": {
+   "lens": "volume",
+   "tags": [
+    "effort-vs-result",
+    "poor-response",
+    "price-impact",
+    "pressure",
+    "supply"
+   ]
+  },
+  "ego-and-hubris": {
+   "lens": "trader-psychology",
+   "tags": [
+    "ego",
+    "hubris",
+    "vanity",
+    "obstinacy",
+    "pride-of-opinion",
+    "stubbornness",
+    "ego-preservation",
+    "face-saving",
+    "fear-of-being-wrong",
+    "grandiosity",
+    "identity-fusion",
+    "insolence",
+    "humility",
+    "market-humility"
+   ]
+  },
+  "emotional-contagion": {
+   "lens": "crowd-psychology",
+   "tags": [
+    "contagion",
+    "suggestion",
+    "social-contagion",
+    "feedback-loop",
+    "reflexivity",
+    "belief-contagion",
+    "contagion-intensity",
+    "epidemic-curve"
+   ]
+  },
+  "endorsements": {
+   "lens": "news-reaction",
+   "tags": [
+    "authority-endorsement",
+    "endorsement",
+    "testimonial",
+    "institutional-endorsement",
+    "celebrity-endorsement",
+    "expert-endorsement"
+   ]
+  },
+  "exchanges": {
+   "lens": "futures",
+   "tags": [
+    "exchange",
+    "stock-exchange",
+    "cotton-exchange",
+    "grain-exchange",
+    "unlisted-department",
+    "when-issued",
+    "depository"
+   ]
+  },
+  "expectancy-and-tail-risk": {
+   "lens": "risk",
+   "tags": [
+    "asymmetric-payoff",
+    "house-edge",
+    "systemic-risk",
+    "tail-risk",
+    "limitations",
+    "paper-trading",
+    "probability",
+    "competition",
+    "backtesting",
+    "black-swan",
+    "boundary-condition",
+    "cascading-risk",
+    "catastrophic-risk",
+    "complexity",
+    "dormant-risk",
+    "edge",
+    "handicap",
+    "historical-analysis",
+    "historical-data",
+    "jumps",
+    "risk-reward",
+    "sample-size",
+    "structural-break",
+    "testing",
+    "unexpected-events",
+    "variance",
+    "win-rate"
+   ]
+  },
+  "expiry-and-settlement": {
+   "lens": "options",
+   "tags": [
+    "expiry-day",
+    "weekly-expiry",
+    "settlement",
+    "exercise-limit",
+    "dividend",
+    "ex-dividend"
+   ]
+  },
+  "failed-patterns": {
+   "lens": "chart-pattern",
+   "tags": [
+    "failure",
+    "false-pattern",
+    "prior-failure",
+    "reversal-failure"
+   ]
+  },
+  "false-moves": {
+   "lens": "price-action",
+   "tags": [
+    "shakeout",
+    "false-signal",
+    "false-breakout",
+    "stop-hunt",
+    "stop-hunting",
+    "deceptive-move",
+    "false-reversal",
+    "unconfirmed-move",
+    "overrun"
+   ]
+  },
+  "fear-and-panic": {
+   "lens": "crowd-psychology",
+   "tags": [
+    "fear",
+    "panic",
+    "collapse",
+    "crisis",
+    "bubble-burst",
+    "fragility",
+    "chaos",
+    "panic-of-1907",
+    "rescue-attempt",
+    "confidence-restoration",
+    "institutional-intervention",
+    "authority-intervention",
+    "hope-and-fear",
+    "loan-crowd"
+   ]
+  },
+  "fear-and-stress": {
+   "lens": "trader-psychology",
+   "tags": [
+    "anxiety",
+    "hesitation",
+    "paralysis",
+    "guilt",
+    "regret",
+    "shame",
+    "cold-feet",
+    "demoralization",
+    "depression",
+    "despair",
+    "disillusionment",
+    "fear-of-uncertainty",
+    "nerves",
+    "self-doubt",
+    "stress",
+    "attrition"
+   ]
+  },
+  "financial-media": {
+   "lens": "news-reaction",
+   "tags": [
+    "journalism",
+    "media-hype",
+    "media-amplification",
+    "media",
+    "media-bias",
+    "media-coverage",
+    "media-incentives",
+    "media-influence",
+    "media-literacy",
+    "censorship"
+   ]
+  },
+  "floor-traders": {
+   "lens": "futures",
+   "tags": [
+    "floor-traders",
+    "floor-trader",
+    "exchange-floor",
+    "specialist"
+   ]
+  },
+  "fomo": {
+   "lens": "trader-psychology",
+   "tags": [
+    "fomo",
+    "late-entry",
+    "overeagerness",
+    "entry-psychology",
+    "impulsive-decision",
+    "emotional-trading",
+    "fascination",
+    "hypnosis",
+    "obsession"
+   ]
+  },
+  "forecasts": {
+   "lens": "news-reaction",
+   "tags": [
+    "prediction-failure",
+    "vague-forecast",
+    "court-astrology",
+    "elastic-language",
+    "expert-opinion",
+    "forecast-luck",
+    "guru-following",
+    "pundit-forecast"
+   ]
+  },
+  "fraud": {
+   "lens": "news-reaction",
+   "tags": [
+    "fraud",
+    "affinity-fraud",
+    "con-artist",
+    "exit-scam",
+    "advance-fee",
+    "fee-scheme",
+    "mississippi-scheme",
+    "pyramid-of-suckers",
+    "quackery",
+    "scam",
+    "serial-fraud"
+   ]
+  },
+  "fraud-and-enforcement": {
+   "lens": "risk",
+   "tags": [
+    "compliance",
+    "concealment",
+    "moral-hazard",
+    "impunity",
+    "legal-risk",
+    "consequence",
+    "governance",
+    "ponzi-scheme",
+    "deterrence",
+    "imprisonment",
+    "institutional-response",
+    "regulatory-risk",
+    "reputation-risk",
+    "bribery",
+    "confiscation",
+    "cross-jurisdiction",
+    "deception-technique",
+    "embezzlement",
+    "escape-attempt",
+    "forgery",
+    "impersonation",
+    "insider-dealing",
+    "leniency",
+    "unchecked-authority",
+    "unequal-enforcement",
+    "unraveling"
+   ]
+  },
+  "fundamentals": {
+   "lens": "news-reaction",
+   "tags": [
+    "fundamental-analysis",
+    "earnings",
+    "dividend-announcement",
+    "book-value",
+    "capitalization",
+    "management-quality",
+    "stock-split",
+    "amalgamated-copper",
+    "corporate-securities",
+    "equipment-stocks",
+    "industrial-consolidation",
+    "industrial-stocks",
+    "junior-stocks",
+    "steel-common",
+    "stock-personality",
+    "estate-liquidation",
+    "partnership-vs-debt"
+   ]
+  },
+  "futures-contracts": {
+   "lens": "futures",
+   "tags": [
+    "futures",
+    "contract-size",
+    "point-fluctuation",
+    "outright-position"
+   ]
+  },
+  "gambling": {
+   "lens": "trader-psychology",
+   "tags": [
+    "gambling",
+    "gambling-vs-speculation",
+    "speculation-vs-gambling",
+    "investing-vs-speculating",
+    "investor-vs-speculator",
+    "guesswork",
+    "recklessness",
+    "addiction",
+    "risk-taker",
+    "aggression",
+    "carelessness",
+    "laziness",
+    "holy-grail"
+   ]
+  },
+  "government-intervention": {
+   "lens": "macro-intermarket",
+   "tags": [
+    "intervention",
+    "bailout",
+    "central-bank-intervention",
+    "policy-intervention",
+    "stabilization",
+    "kicking-the-can",
+    "policy",
+    "capital-controls"
+   ]
+  },
+  "greed": {
+   "lens": "trader-psychology",
+   "tags": [
+    "greed",
+    "self-interest",
+    "opportunism",
+    "acquisitiveness",
+    "ambition",
+    "entitlement",
+    "frugality",
+    "spending",
+    "paper-profits",
+    "jealousy",
+    "altruism",
+    "self-sacrifice",
+    "ethics",
+    "honor-system",
+    "duty",
+    "self-promotion",
+    "front-running",
+    "adversarial",
+    "zero-sum",
+    "bluff",
+    "partnership",
+    "conflict",
+    "no-accountability",
+    "opportunity",
+    "self-reward",
+    "cynicism"
+   ]
+  },
+  "groupthink": {
+   "lens": "crowd-psychology",
+   "tags": [
+    "groupthink",
+    "consensus",
+    "conformity",
+    "in-group",
+    "in-group-bias",
+    "false-consensus",
+    "unanimity",
+    "tribalism",
+    "minority-influence",
+    "outsider",
+    "crowd-conformity",
+    "crowd-consensus",
+    "dissent-suppression",
+    "echo-chamber",
+    "group-cohesion",
+    "in-group-approval",
+    "in-group-defense",
+    "excommunication",
+    "honor-code",
+    "alliance",
+    "rivalry",
+    "exclusivity",
+    "group-conflict",
+    "infighting",
+    "disunity",
+    "complicity"
+   ]
+  },
+  "hedging": {
+   "lens": "options",
+   "tags": [
+    "hedge",
+    "hedging",
+    "collar",
+    "covered-call",
+    "covered-put",
+    "protective-call",
+    "protective-put",
+    "synthetic-position"
+   ]
+  },
+  "herd-behavior": {
+   "lens": "crowd-psychology",
+   "tags": [
+    "herd-behavior",
+    "social-proof",
+    "imitation",
+    "bandwagon",
+    "copycat-behavior",
+    "herd-instinct",
+    "crowd-following",
+    "herd-belief",
+    "herd-following",
+    "herd-influence",
+    "no-imitation",
+    "copycat-schemes",
+    "information-cascade",
+    "authority-cascade"
+   ]
+  },
+  "hype-and-fads": {
+   "lens": "behavioral-bias",
+   "tags": [
+    "hype",
+    "retail",
+    "cross-market",
+    "fashion",
+    "ipo",
+    "revival",
+    "bearish-warning",
+    "oversubscription",
+    "sentiment-cycle",
+    "sentiment-swings",
+    "fad",
+    "public",
+    "bullish-fervor",
+    "chasing-returns",
+    "coppering",
+    "crisis-period",
+    "excess",
+    "mutual-funds",
+    "sentiment-flip",
+    "spectacle",
+    "top-signal",
+    "warning-signals",
+    "adoption-curve",
+    "attention-decay",
+    "collectibles",
+    "cross-market-spread",
+    "crowded-trade",
+    "demand-driven-pricing",
+    "demand-driven-supply",
+    "extreme-positioning",
+    "fad-rotation",
+    "fading-enthusiasm",
+    "fast-spread",
+    "fickle",
+    "fragmentation",
+    "investor",
+    "long-interest",
+    "low-breadth",
+    "market-culture",
+    "momentum-chasing",
+    "narrow-participation",
+    "network-spread",
+    "new-issue",
+    "niche-audience",
+    "participant-drain",
+    "participant-segmentation",
+    "penny-stock",
+    "penny-theatres",
+    "post-scrutiny-rebound",
+    "premium-pricing",
+    "price-inflation",
+    "propagation",
+    "public-psychology",
+    "regional-variation",
+    "resurgence",
+    "seeded-fad",
+    "sentiment-lag",
+    "short-lived-change",
+    "small-minority",
+    "speculative-premium",
+    "volatility-fading"
+   ]
+  },
+  "independent-thinking": {
+   "lens": "trader-psychology",
+   "tags": [
+    "contrarian",
+    "skepticism",
+    "independence",
+    "independent-thinking",
+    "self-reliance",
+    "isolation",
+    "lone-hand",
+    "verification",
+    "objectivity",
+    "information-overload",
+    "noise",
+    "information-gathering",
+    "theory-critique",
+    "honesty",
+    "inductive",
+    "no-opinion-trading",
+    "perspective"
+   ]
+  },
+  "index-derivatives": {
+   "lens": "india-context",
+   "tags": [
+    "bank-nifty",
+    "finnifty",
+    "midcpnifty",
+    "expiry",
+    "discontinuation",
+    "short-term",
+    "daily"
+   ]
+  },
+  "indian-equities": {
+   "lens": "india-context",
+   "tags": [
+    "equities",
+    "equity",
+    "india",
+    "nse",
+    "bse"
+   ]
+  },
+  "inflation-and-deflation": {
+   "lens": "macro-intermarket",
+   "tags": [
+    "inflation",
+    "deflation",
+    "inflation-risk",
+    "wage-inflation",
+    "cost-of-living"
+   ]
+  },
+  "insiders": {
+   "lens": "news-reaction",
+   "tags": [
+    "insider",
+    "insider-buying",
+    "insider-behavior",
+    "insider-motive",
+    "insider-myth",
+    "control-stake",
+    "professional-selling"
+   ]
+  },
+  "insiders-and-institutions": {
+   "lens": "crowd-psychology",
+   "tags": [
+    "institutional",
+    "wall-street",
+    "insider-selling",
+    "insider-information",
+    "insiders",
+    "smart-money",
+    "information-asymmetry",
+    "information-edge",
+    "insider-influence",
+    "professionals",
+    "bear-campaign",
+    "capital-interests",
+    "cotton-corner",
+    "insider-access",
+    "insider-groups",
+    "smart-money-vs-crowd",
+    "unfair-advantage",
+    "raid"
+   ]
+  },
+  "intermarket-rotation": {
+   "lens": "macro-intermarket",
+   "tags": [
+    "sector-rotation",
+    "regime",
+    "regime-change",
+    "regime-shift",
+    "stock-market",
+    "us-equities",
+    "global-markets",
+    "capital-flows",
+    "currency-risk",
+    "decoupling",
+    "lead-lag",
+    "leadership-rotation",
+    "regional-divergence",
+    "reciprocal-influence",
+    "dumb-money"
+   ]
+  },
+  "investor-protection": {
+   "lens": "india-context",
+   "tags": [
+    "investor-protection",
+    "grievance",
+    "arbitration",
+    "dispute-resolution",
+    "iepf",
+    "unclaimed-shares",
+    "unpaid-dividend"
+   ]
+  },
+  "ipos-primary-market": {
+   "lens": "india-context",
+   "tags": [
+    "primary-market",
+    "asba",
+    "upi",
+    "fpo",
+    "listing",
+    "rights-issue",
+    "bonus-issue"
+   ]
+  },
+  "kyc-account-opening": {
+   "lens": "india-context",
+   "tags": [
+    "kyc",
+    "account-opening",
+    "3-in-1-account",
+    "aadhaar",
+    "application-form",
+    "e-kyc",
+    "identity-verification"
+   ]
+  },
+  "leaders-and-gurus": {
+   "lens": "crowd-psychology",
+   "tags": [
+    "authority",
+    "leadership",
+    "guru-worship",
+    "leadership-figure",
+    "rhetoric",
+    "celebrity",
+    "cult-following",
+    "influence",
+    "prestige",
+    "charisma",
+    "legitimization",
+    "influencer",
+    "aristocracy",
+    "elite-behavior",
+    "institutional-validation",
+    "leadership-edge",
+    "likeability",
+    "power-dynamics"
+   ]
+  },
+  "leading-lagging-indicators": {
+   "lens": "indicator",
+   "tags": [
+    "leading-indicator",
+    "lagging-indicator",
+    "forecast",
+    "forecast-precision",
+    "technical-indicator",
+    "calculation"
+   ]
+  },
+  "leverage-and-margin": {
+   "lens": "risk",
+   "tags": [
+    "leverage",
+    "forced-liquidation",
+    "maintenance-margin",
+    "margin-call",
+    "overleveraged",
+    "overleveraging",
+    "pledge",
+    "credit-proposal",
+    "weak-holders",
+    "bull-account"
+   ]
+  },
+  "liquidity": {
+   "lens": "price-action",
+   "tags": [
+    "liquidity",
+    "market-mechanics",
+    "liquidity-test",
+    "market-depth",
+    "market-function",
+    "market-infrastructure",
+    "market-participants",
+    "price-formation",
+    "two-sided-market",
+    "vendibility",
+    "derivative",
+    "widespread-opening"
+   ]
+  },
+  "long-term-investing": {
+   "lens": "trend-framework",
+   "tags": [
+    "long-term",
+    "position-trading",
+    "price-vs-value",
+    "undervaluation",
+    "trading-philosophy",
+    "government-ownership",
+    "guaranty",
+    "bank-notes"
+   ]
+  },
+  "loss-aversion": {
+   "lens": "behavioral-bias",
+   "tags": [
+    "loss-aversion",
+    "wealth-destruction",
+    "losses",
+    "flight",
+    "loss-chasing",
+    "capitulation-precursor",
+    "disposition-effect",
+    "bargain-hunting",
+    "laggards",
+    "capitulation-analogy",
+    "capitulation-lag",
+    "capitulation-selling",
+    "delayed-selling",
+    "dip-buying",
+    "disaster",
+    "execution-lag",
+    "inaction",
+    "missed-exit",
+    "missed-opportunity",
+    "wasted-opportunity",
+    "no-bid",
+    "premature-exit",
+    "sell-into-weakness",
+    "loss-stigma",
+    "legacy-fear",
+    "low-risk-admiration",
+    "negativity-bias",
+    "flight-to-alternative",
+    "forced-decision",
+    "insurance",
+    "ownership",
+    "post-crash",
+    "known-disadvantage",
+    "dual-outcome"
+   ]
+  },
+  "low-volume": {
+   "lens": "volume",
+   "tags": [
+    "contraction",
+    "low-volume",
+    "light-volume",
+    "no-volume"
+   ]
+  },
+  "macro-economy": {
+   "lens": "macro-intermarket",
+   "tags": [
+    "macro",
+    "economy",
+    "history",
+    "historical-context",
+    "historical-precedent",
+    "china-context",
+    "europe",
+    "unemployment"
+   ]
+  },
+  "manias-and-bubbles": {
+   "lens": "crowd-psychology",
+   "tags": [
+    "mania",
+    "speculation",
+    "euphoria",
+    "bubble",
+    "boom",
+    "speculative-mania",
+    "crowd-mania",
+    "south-sea-bubble",
+    "mississippi-bubble",
+    "blow-off",
+    "bubble-psychology",
+    "bullish-mania",
+    "collectibles-mania",
+    "crowd-frenzy",
+    "hype-cycle",
+    "mania-exhaustion",
+    "mania-persistence",
+    "scarcity-mania",
+    "speculative-fervor",
+    "tourism-mania",
+    "historical-example",
+    "historical-analogy",
+    "history-repeats",
+    "recurrence",
+    "dormant-cycle",
+    "conspicuous-consumption",
+    "wealth-signal",
+    "stealth-wealth",
+    "universal-participation"
+   ]
+  },
+  "manipulation": {
+   "lens": "price-action",
+   "tags": [
+    "manipulation",
+    "pool",
+    "promotion",
+    "cornered-stock",
+    "insider-activity",
+    "insider-trading",
+    "peg-price",
+    "pump-and-dump",
+    "bear-raid",
+    "bear-manipulation",
+    "coordinated-buying",
+    "fake-volume",
+    "fictitious-price",
+    "pool-operation",
+    "pump",
+    "rigging",
+    "smoke-screen",
+    "stealth-buildup",
+    "stealth-buying",
+    "wash-trade",
+    "story-stock",
+    "no-accumulation",
+    "bidding-war"
+   ]
+  },
+  "margin": {
+   "lens": "options",
+   "tags": [
+    "margin",
+    "collateral",
+    "short-sale"
+   ]
+  },
+  "market-averages": {
+   "lens": "trend-framework",
+   "tags": [
+    "rail-average",
+    "industrial-average",
+    "railroad-average",
+    "index",
+    "daily-average",
+    "stock-averages",
+    "aggregation",
+    "composite-chart",
+    "nifty",
+    "trend-confirmation",
+    "non-confirmation",
+    "confirmation-lag"
+   ]
+  },
+  "market-cycles": {
+   "lens": "trend-framework",
+   "tags": [
+    "cycle",
+    "business-cycle",
+    "boom-bust",
+    "cyclical",
+    "credit-cycle",
+    "cycle-theory",
+    "periodicity",
+    "historical-parallel",
+    "mania-precursor",
+    "currency"
+   ]
+  },
+  "market-history": {
+   "lens": "india-context",
+   "tags": [
+    "historical"
+   ]
+  },
+  "market-internals": {
+   "lens": "indicator",
+   "tags": [
+    "market-breadth",
+    "sentiment-indicator",
+    "microstructure",
+    "volatility-regime",
+    "squeeze"
+   ]
+  },
+  "market-leaders": {
+   "lens": "price-action",
+   "tags": [
+    "leaders",
+    "leading-stocks",
+    "market-leadership",
+    "multi-stock",
+    "group-relationships",
+    "laggard",
+    "narrowing-participation",
+    "outperformance",
+    "specialty-stocks"
+   ]
+  },
+  "market-leadership": {
+   "lens": "trend-framework",
+   "tags": [
+    "rotation",
+    "large-cap",
+    "individual-stocks",
+    "secondary-leaders",
+    "big-six",
+    "broad-market",
+    "minor-stocks",
+    "relative-strength",
+    "sympathy-moves"
+   ]
+  },
+  "market-narratives": {
+   "lens": "crowd-psychology",
+   "tags": [
+    "narrative",
+    "narrative-shift",
+    "narrative-decay",
+    "narrative-virality",
+    "virality",
+    "word-of-mouth",
+    "myth-making",
+    "metaphor",
+    "symbolism",
+    "irony",
+    "adoption",
+    "dissemination",
+    "founder-effect",
+    "legacy-narrative",
+    "market-gossip",
+    "mythology",
+    "narrative-power",
+    "viral-adoption",
+    "propaganda"
+   ]
+  },
+  "market-neutral-context": {
+   "lens": "india-context",
+   "tags": [
+    "neutral"
+   ]
+  },
+  "market-sentiment": {
+   "lens": "crowd-psychology",
+   "tags": [
+    "sentiment",
+    "sentiment-shift",
+    "public-sentiment",
+    "extreme-sentiment",
+    "hope",
+    "sentiment-reversal",
+    "anticipation",
+    "sentiment-driven",
+    "extremes",
+    "public-opinion",
+    "sentiment-decay",
+    "bearish-sentiment",
+    "dullness",
+    "pessimism",
+    "sentiment-divergence",
+    "unpopularity",
+    "institutions-follow-sentiment"
+   ]
+  },
+  "market-structure": {
+   "lens": "price-action",
+   "tags": [
+    "market-structure",
+    "swing",
+    "higher-low",
+    "higher-high",
+    "swing-high",
+    "swing-high-low",
+    "swing-low",
+    "trend-riding",
+    "market-conditions",
+    "precedent"
+   ]
+  },
+  "mass-delusion": {
+   "lens": "crowd-psychology",
+   "tags": [
+    "folklore",
+    "mass-hysteria",
+    "delusion",
+    "fanaticism",
+    "mystique",
+    "prophecy",
+    "collective-devotion",
+    "occultism",
+    "mass-delusion",
+    "fringe-belief",
+    "relic-worship",
+    "martyrdom",
+    "cult-practice",
+    "group-delusion",
+    "monomania",
+    "sect-formation"
+   ]
+  },
+  "mob-behavior": {
+   "lens": "crowd-psychology",
+   "tags": [
+    "mob-behavior",
+    "mob",
+    "violence",
+    "anger",
+    "populism",
+    "discontent",
+    "mobilization",
+    "social-movement",
+    "public-outcry",
+    "collective-action",
+    "french-revolution",
+    "ideology",
+    "national-identity",
+    "mob-sentiment",
+    "might-makes-right",
+    "primitive-justice",
+    "revolt",
+    "vigilante",
+    "intimidation",
+    "appeasement",
+    "de-escalation",
+    "concentrated-power"
+   ]
+  },
+  "momentum-oscillators": {
+   "lens": "indicator",
+   "tags": [
+    "momentum",
+    "overbought",
+    "oversold"
+   ]
+  },
+  "moneyness": {
+   "lens": "options",
+   "tags": [
+    "out-of-the-money",
+    "in-the-money",
+    "at-the-money",
+    "itm-call",
+    "itm-put",
+    "otm-call",
+    "otm-put"
+   ]
+  },
+  "monopoly-and-corruption": {
+   "lens": "macro-intermarket",
+   "tags": [
+    "monopoly",
+    "corruption",
+    "rent-seeking",
+    "wealth-extraction"
+   ]
+  },
+  "moving-averages": {
+   "lens": "indicator",
+   "tags": [
+    "moving-averages",
+    "stacked-mas",
+    "alignment"
+   ]
+  },
+  "mutual-funds": {
+   "lens": "india-context",
+   "tags": [
+    "categorization",
+    "equity-debt-hybrid",
+    "risk-o-meter",
+    "sip",
+    "stp",
+    "swp"
+   ]
+  },
+  "narrative-fallacy": {
+   "lens": "behavioral-bias",
+   "tags": [
+    "anecdote",
+    "narrative-fallacy",
+    "narrative-driven",
+    "bullish-narrative",
+    "storytelling",
+    "narrative-bias",
+    "anecdote-inflation",
+    "false-narrative",
+    "manufactured-narrative",
+    "narrative-construction",
+    "narrative-detail",
+    "narrative-drift",
+    "narrative-expansion",
+    "narrative-extension",
+    "narrative-fitting",
+    "narrative-formation",
+    "narrative-gap",
+    "narrative-manipulation",
+    "narrative-spread",
+    "oversimplification",
+    "vivid-imagery",
+    "vague-slogan",
+    "poetry-vs-stage",
+    "underdog"
+   ]
+  },
+  "news-reaction": {
+   "lens": "news-reaction",
+   "tags": [
+    "news",
+    "news-driven",
+    "news-catalyst",
+    "news-reaction",
+    "catalyst",
+    "bearish-news",
+    "bullish-news",
+    "sell-the-news",
+    "shock-event",
+    "disconfirming-news",
+    "election-arbitrage",
+    "event-risk",
+    "news-flow",
+    "news-interpretation",
+    "news-sentiment",
+    "news-shock",
+    "news-ticker"
+   ]
+  },
+  "option-basics": {
+   "lens": "options",
+   "tags": [
+    "options",
+    "call-option",
+    "put-option",
+    "derivatives",
+    "instrument",
+    "options-mechanics",
+    "options-strategy",
+    "index-options",
+    "single-stock",
+    "etf",
+    "buyer-side"
+   ]
+  },
+  "option-premium": {
+   "lens": "options",
+   "tags": [
+    "premium",
+    "intrinsic-value",
+    "premium-income",
+    "premium-selling",
+    "credit",
+    "credit-strategy"
+   ]
+  },
+  "order-execution": {
+   "lens": "risk",
+   "tags": [
+    "execution",
+    "commission",
+    "illiquidity",
+    "market-order",
+    "slippage",
+    "limit-order",
+    "execution-cost",
+    "execution-risk",
+    "active-stocks",
+    "calculated-execution",
+    "commission-rebate",
+    "execution-quality",
+    "liquidity-risk",
+    "market-impact",
+    "market-microstructure",
+    "order-placement",
+    "order-slips",
+    "out-of-town-trading",
+    "refused-orders",
+    "speed-edge",
+    "ticker-lag",
+    "consolidated-exchange",
+    "low-visibility"
+   ]
+  },
+  "overconfidence": {
+   "lens": "behavioral-bias",
+   "tags": [
+    "overconfidence",
+    "forecasting",
+    "overextension",
+    "optimism",
+    "false-precision",
+    "hunches",
+    "ignorance",
+    "impulsivity",
+    "illusion-of-skill",
+    "misjudgment",
+    "overthinking",
+    "unattainable-goal",
+    "professional",
+    "trading",
+    "floor-trading",
+    "all-in",
+    "amateur-vs-professional",
+    "early-success",
+    "egotism",
+    "false-certainty",
+    "false-confidence",
+    "forecaster",
+    "forecasting-desire",
+    "forecasting-industry",
+    "illusion-of-control",
+    "over-confidence",
+    "paid-forecasts",
+    "premature-celebration",
+    "practical-edge",
+    "specific-prediction",
+    "sure-thing",
+    "system-trading",
+    "flawed-system",
+    "model-misapplication",
+    "theory-vs-practice",
+    "top-picking",
+    "underestimation",
+    "unrelated-skill",
+    "vague-predictions",
+    "veterans-vs-newcomers",
+    "winning-streak",
+    "youth",
+    "decision-making",
+    "informed-decision",
+    "no-hedge",
+    "realistic-returns",
+    "quick-turns",
+    "short-swing",
+    "rigor",
+    "rote-learning",
+    "short-lived-knowledge",
+    "complexity-bias",
+    "vague-thinking",
+    "professionalization",
+    "strength-vs-weakness"
+   ]
+  },
+  "overtrading": {
+   "lens": "trader-psychology",
+   "tags": [
+    "overtrading",
+    "churning",
+    "active-trading",
+    "fatigue",
+    "burnout",
+    "distraction",
+    "energy-management",
+    "health",
+    "lifestyle"
+   ]
+  },
+  "paper-money": {
+   "lens": "macro-intermarket",
+   "tags": [
+    "paper-money",
+    "alchemy",
+    "debasement",
+    "monetary-theory",
+    "monetization",
+    "fiat-money",
+    "paper-credit",
+    "paper-currency",
+    "overissuance",
+    "land-bank",
+    "devaluation",
+    "france",
+    "scotland"
+   ]
+  },
+  "patience": {
+   "lens": "trader-psychology",
+   "tags": [
+    "patience",
+    "impatience",
+    "position-holding",
+    "exit-timing",
+    "long-run",
+    "gradual-change",
+    "watchfulness",
+    "forward-looking",
+    "short-termism",
+    "buy-low-sell-high",
+    "low-attention"
+   ]
+  },
+  "payoff-profiles": {
+   "lens": "options",
+   "tags": [
+    "breakeven",
+    "limited-risk",
+    "unlimited-risk",
+    "defined-risk",
+    "unlimited-reward",
+    "capped-risk",
+    "fixed-profit",
+    "limited-reward",
+    "capped-loss",
+    "capped-upside",
+    "defined-reward",
+    "limited-loss",
+    "payoff-diagram",
+    "m-shaped",
+    "tent-shaped",
+    "trapezoid-shaped"
+   ]
+  },
+  "persuasion": {
+   "lens": "behavioral-bias",
+   "tags": [
+    "persuasion",
+    "anonymity",
+    "opinion-manipulation",
+    "scarcity",
+    "conflict-of-interest",
+    "exploitation",
+    "rebranding",
+    "flattery",
+    "gratitude-bias",
+    "incentive",
+    "generosity",
+    "long-con",
+    "obligation",
+    "perverse-incentive",
+    "trust-exploitation",
+    "vested-interest",
+    "adaptive-persuasion",
+    "advertising",
+    "advocacy",
+    "affinity-bias",
+    "conflicting-incentives",
+    "conflicting-positions",
+    "discrediting-critics",
+    "distributor",
+    "false-generosity",
+    "fee-dispute",
+    "grooming",
+    "hidden-control",
+    "incentive-bias",
+    "incentive-conflict",
+    "leading-questions",
+    "manufactured-demand",
+    "mechanism-gaming",
+    "misdirection",
+    "opportunists",
+    "salesmanship",
+    "securities-distribution",
+    "self-dealing",
+    "sentiment-engineering",
+    "sentiment-management",
+    "social-engineering",
+    "stock-watering",
+    "stockholders",
+    "tailored-pitch",
+    "targeting",
+    "forcing-price",
+    "emotional-catalyst",
+    "unintended-loophole"
+   ]
+  },
+  "politics-and-shocks": {
+   "lens": "macro-intermarket",
+   "tags": [
+    "election",
+    "exogenous-shock",
+    "shock",
+    "macro-event",
+    "political-risk",
+    "politics",
+    "tariff",
+    "tax-policy",
+    "free-markets",
+    "capital-strike"
+   ]
+  },
+  "pool-manipulation": {
+   "lens": "trend-framework",
+   "tags": [
+    "pool-manipulation",
+    "corner",
+    "insider-manipulation",
+    "large-operators",
+    "inside-information",
+    "bull-campaign",
+    "campaign",
+    "curb-market",
+    "traders-market"
+   ]
+  },
+  "position-sizing": {
+   "lens": "risk",
+   "tags": [
+    "position-sizing",
+    "large-position",
+    "fractional-lot",
+    "unit-sizing",
+    "position-limits",
+    "overexposure",
+    "over-trading",
+    "start-small"
+   ]
+  },
+  "primary-trend": {
+   "lens": "trend-framework",
+   "tags": [
+    "primary-trend",
+    "major-swing",
+    "main-movement",
+    "major-trend",
+    "general-trend",
+    "secular-trend",
+    "secular-decline",
+    "structural",
+    "structural-decline",
+    "amplitude",
+    "depth-vs-duration",
+    "extreme-prices"
+   ]
+  },
+  "profit-taking": {
+   "lens": "risk",
+   "tags": [
+    "profit-taking",
+    "exit",
+    "profit-protection",
+    "profit-running",
+    "reentry",
+    "pnl"
+   ]
+  },
+  "promoters": {
+   "lens": "news-reaction",
+   "tags": [
+    "promoter",
+    "paid-promoter",
+    "broker-conflict-of-interest",
+    "broker-relationship",
+    "buzzword",
+    "emotional-appeal",
+    "rational-appeal"
+   ]
+  },
+  "public-participation": {
+   "lens": "crowd-psychology",
+   "tags": [
+    "tip",
+    "retail-investor",
+    "public-participation",
+    "bull-trap",
+    "sucker-psychology",
+    "bear-trap",
+    "public-buying",
+    "lambs",
+    "mass-market",
+    "public-demand",
+    "public-response",
+    "retail-trap",
+    "small-lots",
+    "speculative-public",
+    "trap",
+    "ambush"
+   ]
+  },
+  "pullbacks": {
+   "lens": "price-action",
+   "tags": [
+    "reaction",
+    "pullback",
+    "retracement",
+    "dead-cat-bounce",
+    "counter-move",
+    "no-pullback",
+    "snapback",
+    "buying-weakness",
+    "retest"
+   ]
+  },
+  "pyramiding-and-scaling": {
+   "lens": "risk",
+   "tags": [
+    "pyramiding",
+    "averaging-down",
+    "scale-trading",
+    "scale-orders",
+    "scaling-in",
+    "scaling",
+    "test-order",
+    "averaging-up",
+    "incremental-testing",
+    "incrementalism",
+    "no-averaging",
+    "position-testing",
+    "scale-in",
+    "staged-proof"
+   ]
+  },
+  "randomness": {
+   "lens": "behavioral-bias",
+   "tags": [
+    "hindsight-bias",
+    "self-fulfilling-prophecy",
+    "outcome-bias",
+    "survivorship-bias",
+    "pattern-seeking",
+    "gamblers-fallacy",
+    "misattribution",
+    "apophenia",
+    "retrospection",
+    "trivial-trigger",
+    "betting",
+    "causal-fallacy",
+    "coincidence",
+    "efficient-market",
+    "false-analogy",
+    "false-positive",
+    "fifty-fifty-fallacy",
+    "illusory-correlation",
+    "improbability",
+    "luck",
+    "noise-trading",
+    "noise-vs-signal",
+    "nonlinear",
+    "non-universal",
+    "overgeneralization",
+    "pattern-matching",
+    "process-over-outcome",
+    "randomness",
+    "randomness-mistaken-for-truth",
+    "regime-dependence",
+    "repeat-pattern",
+    "selection-bias",
+    "signal-disappears",
+    "single-event",
+    "streak",
+    "sudden-reversal",
+    "surprise",
+    "windfall",
+    "combination-not-average",
+    "comparative",
+    "emergent-behavior",
+    "environment-driven",
+    "situational-behavior",
+    "ambiguity",
+    "illusion-of-fairness"
+   ]
+  },
+  "range-bound-markets": {
+   "lens": "options",
+   "tags": [
+    "range-bound",
+    "mean-reversion",
+    "oscillation"
+   ]
+  },
+  "recovery-and-prosperity": {
+   "lens": "macro-intermarket",
+   "tags": [
+    "recovery",
+    "prosperity",
+    "expansion",
+    "stagnation"
+   ]
+  },
+  "regulation-and-reform": {
+   "lens": "macro-intermarket",
+   "tags": [
+    "regulation",
+    "reform",
+    "policy-reform",
+    "structural-fix",
+    "blacklisting",
+    "circumvention",
+    "bucket-shop-collapse",
+    "sanctioned-zone",
+    "institution",
+    "institutionalization",
+    "mandate",
+    "decentralization",
+    "containment",
+    "crime-wave"
+   ]
+  },
+  "reputation-and-status": {
+   "lens": "behavioral-bias",
+   "tags": [
+    "reputation",
+    "credibility",
+    "halo-effect",
+    "patronage",
+    "status",
+    "status-seeking",
+    "reputation-inflation",
+    "track-record",
+    "authenticity",
+    "elite",
+    "legitimacy",
+    "notoriety",
+    "public-perception",
+    "status-symbol",
+    "stigma",
+    "appearances",
+    "attention-seeking",
+    "beauty-bias",
+    "branding",
+    "class-bias",
+    "credibility-building",
+    "elite-access",
+    "elite-participation",
+    "false-reputation",
+    "false-track-record",
+    "first-impression",
+    "high-status",
+    "honor",
+    "honor-culture",
+    "identity-marker",
+    "identity-signaling",
+    "identity-vs-label",
+    "impression-management",
+    "labeling",
+    "legend-building",
+    "loss-of-face",
+    "luxury-good",
+    "luxury-spending",
+    "public-reputation",
+    "public-validation",
+    "reputation-building",
+    "reputation-driven-demand",
+    "self-reported-success",
+    "social-climbing",
+    "social-status",
+    "status-bias",
+    "status-good",
+    "trust-erosion",
+    "trust-signal",
+    "vindication",
+    "wealth",
+    "wealth-display",
+    "reinvention",
+    "exposed-weakness",
+    "audience-class"
+   ]
+  },
+  "reversal-patterns": {
+   "lens": "chart-pattern",
+   "tags": [
+    "bullish-reversal",
+    "bearish-reversal",
+    "reversal-trade",
+    "neckline-slope",
+    "rare-pattern"
+   ]
+  },
+  "reversals": {
+   "lens": "price-action",
+   "tags": [
+    "reversal",
+    "exhaustion",
+    "fading-momentum",
+    "stalling",
+    "pivot",
+    "bull-swing-end",
+    "failed-rally",
+    "inflection",
+    "late-stage-rally",
+    "market-turn",
+    "reversal-of-fortune",
+    "reversal-signal",
+    "short-lived-gains",
+    "three-day-rule",
+    "selling-strength"
+   ]
+  },
+  "risk": {
+   "lens": "options",
+   "tags": [
+    "risk",
+    "conservative",
+    "compounding"
+   ]
+  },
+  "risk-management": {
+   "lens": "risk",
+   "tags": [
+    "risk-management",
+    "risk-taking",
+    "exposure",
+    "planning",
+    "protection",
+    "risk-mitigation",
+    "bearish-risk",
+    "consensus-risk",
+    "overnight-risk",
+    "stability",
+    "de-risking",
+    "risk-channeling",
+    "risk-limiting",
+    "risk-perception",
+    "risk-reduction",
+    "risk-seeking",
+    "risk-tolerance",
+    "no-risk-management",
+    "monitoring",
+    "money-management",
+    "sound-trading-principles",
+    "crisis-management"
+   ]
+  },
+  "rumors": {
+   "lens": "news-reaction",
+   "tags": [
+    "rumor",
+    "rumors",
+    "gossip",
+    "rumor-amplification",
+    "rumor-driven",
+    "hearsay",
+    "rumor-engineering",
+    "smear-campaign",
+    "misinformation",
+    "conspiracy-narrative"
+   ]
+  },
+  "scapegoating": {
+   "lens": "crowd-psychology",
+   "tags": [
+    "scapegoating",
+    "scapegoat",
+    "arrest",
+    "criticism",
+    "forced-confession",
+    "persecution",
+    "backlash",
+    "crowd-resentment",
+    "resentment",
+    "victimhood"
+   ]
+  },
+  "sebi-regulation": {
+   "lens": "india-context",
+   "tags": [
+    "regulatory",
+    "sebi",
+    "surveillance",
+    "sebi-registration",
+    "intermediaries",
+    "dabba-trading"
+   ]
+  },
+  "secondary-reactions": {
+   "lens": "trend-framework",
+   "tags": [
+    "secondary-trend",
+    "secondary-movement",
+    "rally",
+    "correction",
+    "countertrend",
+    "three-eighths",
+    "self-correction"
+   ]
+  },
+  "self-deception": {
+   "lens": "behavioral-bias",
+   "tags": [
+    "rationalization",
+    "self-deception",
+    "irrationality",
+    "blame",
+    "wishful-thinking",
+    "normalization",
+    "defense-mechanism",
+    "blame-shifting",
+    "excuse-making",
+    "moral-licensing",
+    "misinterpretation",
+    "distortion",
+    "accusation",
+    "attribution",
+    "attribution-bias",
+    "deflection",
+    "delay-tactics",
+    "evasion",
+    "loss-rationalization",
+    "manufactured-grievance",
+    "outrage",
+    "projection",
+    "self-serving-bias",
+    "trivialization",
+    "victim-mentality",
+    "diffusion-of-responsibility",
+    "indifference",
+    "neglect",
+    "desensitization",
+    "extreme-emotion",
+    "reactive-behavior",
+    "recidivism",
+    "amnesia",
+    "unchanged-psychology",
+    "plausible-deniability"
+   ]
+  },
+  "short-covering": {
+   "lens": "price-action",
+   "tags": [
+    "short-covering",
+    "short-interest",
+    "covering",
+    "forced-conversion"
+   ]
+  },
+  "short-selling": {
+   "lens": "risk",
+   "tags": [
+    "short-selling",
+    "short-squeeze",
+    "long-short",
+    "bearish-unwind"
+   ]
+  },
+  "social-pressure": {
+   "lens": "behavioral-bias",
+   "tags": [
+    "coercion",
+    "confession",
+    "peer-pressure",
+    "social-pressure",
+    "silence",
+    "false-confession",
+    "ridicule",
+    "torture",
+    "deterrence-failure",
+    "enforcement",
+    "group-conformity",
+    "legal",
+    "punishment",
+    "regulatory-crackdown",
+    "sympathy",
+    "arrests",
+    "assimilation",
+    "barbarian-phase",
+    "community",
+    "duress",
+    "enforcement-failure",
+    "fairness-instinct",
+    "false-accusation",
+    "fugitive",
+    "informants",
+    "lack-of-coordination",
+    "legal-custom",
+    "legal-dispute",
+    "legal-loophole",
+    "legalized-venue",
+    "loyalty",
+    "peer-reinforcement",
+    "political-consequence",
+    "regulatory-attention",
+    "regulatory-curb",
+    "regulatory-resistance",
+    "selective-leniency",
+    "social-custom",
+    "verdict-reversal",
+    "collapse-on-removal"
+   ]
+  },
+  "spread-trading": {
+   "lens": "futures",
+   "tags": [
+    "geographic-spread",
+    "legal-spread",
+    "multi-exchange",
+    "pairs-trading",
+    "proxy-hedge"
+   ]
+  },
+  "spreads": {
+   "lens": "options",
+   "tags": [
+    "spread",
+    "credit-spread",
+    "debit-spread",
+    "vertical-spread",
+    "calendar-spread",
+    "butterfly-spread",
+    "iron-condor",
+    "four-leg",
+    "multi-leg"
+   ]
+  },
+  "stop-losses": {
+   "lens": "risk",
+   "tags": [
+    "stop-loss",
+    "stop-order",
+    "stop-orders",
+    "trailing-stop",
+    "loss-cutting",
+    "double-stop",
+    "mental-stop",
+    "no-stop-loss",
+    "stop-loss-order",
+    "small-losses"
+   ]
+  },
+  "straddles-and-strangles": {
+   "lens": "options",
+   "tags": [
+    "straddle",
+    "strangle",
+    "long-straddle",
+    "short-straddle",
+    "long-call",
+    "long-put",
+    "short-call",
+    "short-put",
+    "single-leg"
+   ]
+  },
+  "sunk-cost": {
+   "lens": "behavioral-bias",
+   "tags": [
+    "escalation",
+    "sunk-cost",
+    "abandonment",
+    "commitment-bias",
+    "emotional-attachment",
+    "fatal-persistence",
+    "irrational-attachment",
+    "overcommitment",
+    "overstaying",
+    "refusal-to-exit",
+    "public-commitment",
+    "wasted-effort",
+    "price-escalation",
+    "legal-escalation",
+    "loss-of-control",
+    "destruction",
+    "destructive",
+    "destructive-instinct",
+    "setback",
+    "personal-stake",
+    "personal-vendetta",
+    "single-combat",
+    "truce-breaking",
+    "overspending",
+    "leadership-conflict",
+    "no-win-scenario",
+    "negotiation",
+    "compromise",
+    "refusal-to-deal",
+    "orderly-retreat",
+    "retreat",
+    "reversal-aversion",
+    "path-dependence"
+   ]
+  },
+  "superstition": {
+   "lens": "behavioral-bias",
+   "tags": [
+    "superstition",
+    "ritual",
+    "placebo-effect",
+    "pseudo-science",
+    "false-cure",
+    "pseudo-theory",
+    "delirium",
+    "divination",
+    "hallucination",
+    "portents",
+    "psychosomatic",
+    "talisman",
+    "totem",
+    "trial-by-ordeal",
+    "imagination-effect",
+    "imaginative-engagement",
+    "habit",
+    "conditioning",
+    "automatic-thinking",
+    "vague-signals",
+    "seclusion",
+    "medium-effect"
+   ]
+  },
+  "supply-squeezes": {
+   "lens": "futures",
+   "tags": [
+    "floating-supply",
+    "hoarding",
+    "liquidity-squeeze",
+    "smelters",
+    "supply-increase",
+    "supply-squeeze",
+    "technical-position"
+   ]
+  },
+  "support-and-resistance": {
+   "lens": "price-action",
+   "tags": [
+    "resistance",
+    "support",
+    "supply-demand",
+    "value",
+    "resistance-area",
+    "inside-support",
+    "market-support",
+    "price-level",
+    "support-resistance",
+    "balance",
+    "standoff"
+   ]
+  },
+  "tape-reading": {
+   "lens": "price-action",
+   "tags": [
+    "tape-reading",
+    "order-flow",
+    "reading-stock",
+    "testing-the-market",
+    "tape",
+    "ticker",
+    "price-action",
+    "large-line",
+    "closing-price",
+    "bearish-tell",
+    "technical-condition",
+    "technical-strength"
+   ]
+  },
+  "tilt-and-revenge": {
+   "lens": "trader-psychology",
+   "tags": [
+    "revenge",
+    "revenge-selling",
+    "vengeance",
+    "grudge",
+    "doubling-down",
+    "desperation",
+    "relapse",
+    "self-destructive",
+    "self-sabotage",
+    "bearish-self-sabotage",
+    "losing-streak",
+    "loss-of-judgment",
+    "repeat-behavior",
+    "recrimination",
+    "punishment-avoidance",
+    "pyrrhic-outcome"
+   ]
+  },
+  "timing-and-timeframes": {
+   "lens": "trend-framework",
+   "tags": [
+    "timing",
+    "multi-timeframe",
+    "timeframe",
+    "nested-trend",
+    "fractal",
+    "scale",
+    "impulse-wave",
+    "swing-counting",
+    "top-down"
+   ]
+  },
+  "tips": {
+   "lens": "news-reaction",
+   "tags": [
+    "tips",
+    "tip-taking",
+    "anonymous-tips",
+    "fading-tips",
+    "insider-tip",
+    "tip-chain"
+   ]
+  },
+  "tops": {
+   "lens": "chart-pattern",
+   "tags": [
+    "top",
+    "toppiness",
+    "lower-tops",
+    "bear-signal"
+   ]
+  },
+  "trader-mindset": {
+   "lens": "trader-psychology",
+   "tags": [
+    "mindset",
+    "trader-psychology",
+    "self-observation",
+    "self-awareness",
+    "detachment",
+    "temperament",
+    "subconscious",
+    "intuition",
+    "instinct",
+    "insight",
+    "imagination",
+    "judgment",
+    "quiet-mind",
+    "mental-state",
+    "concentration",
+    "focus",
+    "affirmation",
+    "happiness",
+    "motivation",
+    "empathy",
+    "accountability",
+    "responsibility",
+    "self-assessment",
+    "self-review",
+    "self-test",
+    "self-improvement",
+    "strength-weakness",
+    "journaling",
+    "general-wisdom",
+    "market-philosophy"
+   ]
+  },
+  "trading-costs": {
+   "lens": "options",
+   "tags": [
+    "commissions",
+    "brokerage",
+    "fee-structure",
+    "bid-ask",
+    "bid-ask-spread",
+    "order-execution",
+    "tax"
+   ]
+  },
+  "trading-ranges": {
+   "lens": "price-action",
+   "tags": [
+    "dull-market",
+    "narrow-range",
+    "quiet-market",
+    "range",
+    "basing",
+    "choppy",
+    "choppy-market",
+    "fluctuation-range"
+   ]
+  },
+  "trading-ranges-trend-framework": {
+   "lens": "trend-framework",
+   "tags": [
+    "line-formation",
+    "sideways",
+    "equilibrium"
+   ]
+  },
+  "trading-signals": {
+   "lens": "indicator",
+   "tags": [
+    "whipsaw",
+    "sell-signal",
+    "buy-signal",
+    "exit-signal",
+    "trigger",
+    "mechanical-indicators"
+   ]
+  },
+  "trend-following": {
+   "lens": "trend-framework",
+   "tags": [
+    "trend-following",
+    "trend",
+    "trend-persistence",
+    "trend-definition",
+    "trend-formation",
+    "trend-continuation",
+    "trend-diffusion",
+    "trend-extrapolation",
+    "sustained-trend",
+    "uptrend",
+    "downtrend",
+    "higher-highs",
+    "higher-lows",
+    "lower-highs",
+    "acceleration",
+    "chart-reading"
+   ]
+  },
+  "trend-reversals": {
+   "lens": "trend-framework",
+   "tags": [
+    "trend-reversal",
+    "trend-change",
+    "turning-point",
+    "trend-disruption",
+    "trend-end",
+    "trend-termination",
+    "transition",
+    "overshoot"
+   ]
+  },
+  "trust-and-betrayal": {
+   "lens": "crowd-psychology",
+   "tags": [
+    "distrust",
+    "betrayal",
+    "secrecy",
+    "trust",
+    "reputation-collapse",
+    "confidence-scheme",
+    "facade",
+    "fraud-exposure",
+    "authority-exploitation",
+    "charlatan",
+    "conspiracy",
+    "credibility-loss",
+    "fraud-collapse",
+    "hypocrisy",
+    "institutional-trust"
+   ]
+  },
+  "uncertainty": {
+   "lens": "trader-psychology",
+   "tags": [
+    "uncertainty",
+    "unpredictability",
+    "prediction",
+    "probabilistic-thinking",
+    "fatalism",
+    "acceptance",
+    "loss-acceptance",
+    "flexibility",
+    "adaptation",
+    "pragmatism",
+    "survival"
+   ]
+  },
+  "unverified-claims": {
+   "lens": "news-reaction",
+   "tags": [
+    "unverified-claim",
+    "exaggeration",
+    "embellishment",
+    "dramatization",
+    "satire",
+    "moral-narrative",
+    "source-evaluation"
+   ]
+  },
+  "volatility": {
+   "lens": "options",
+   "tags": [
+    "volatility",
+    "volatility-spike",
+    "bullish-volatility",
+    "bearish-volatility"
+   ]
+  },
+  "volume-analysis": {
+   "lens": "volume",
+   "tags": [
+    "volume",
+    "validation"
+   ]
+  },
+  "volume-surges": {
+   "lens": "volume",
+   "tags": [
+    "trading-activity",
+    "unusual-activity",
+    "relative-volume",
+    "volume-climax",
+    "volume-expansion"
+   ]
+  },
+  "wash-sales-and-matched-orders": {
+   "lens": "futures",
+   "tags": [
+    "matched-orders",
+    "wash-sales"
+   ]
+  }
+ }
+}
