@@ -2,7 +2,7 @@
 
 `map` (the default) is map-guided search: Claude reads the knowledge map and writes 3-5 search questions
 in the corpus's vocabulary (`questions.write_questions`); each question retrieves its own list by
-hybrid search (dense + BM25, or dense alone with `map_search="dense"`); the lists merge by RRF; the
+dense search (or dense + BM25 with `map_search="hybrid"`); the lists merge by RRF; the
 reranker then orders the merged candidates against the original question.
 
 `tlf` is the earlier blind lens fusion (`lens_fusion`), kept for comparison.

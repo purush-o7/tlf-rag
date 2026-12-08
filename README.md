@@ -140,7 +140,7 @@ Our first tests said the map added nothing. The "no map" prompt in those tests t
 python -m scripts.score_confirm           # re-scores the main test from committed data, no API keys
 ```
 
-The situations, questions, rankings and grades are in `data/eval/confirm/`. The app's current defaults are the topic map and hybrid search. To run the tested setup, add `MAP_TERMS=tags` and `MAP_SEARCH=dense` to `.env`. The Claude calls were run through the Claude Code CLI on the same model.
+The situations, questions, rankings and grades are in `data/eval/confirm/`. The app's defaults are the setup that won: generic prompt, tag map, dense search and rerank. The Claude calls were run through the Claude Code CLI on the same model.
 
 Earlier experiments, including lens fusion, hybrid search and the topic map, are in [docs/EVAL.md](docs/EVAL.md) and [docs/history/](docs/history/).
 

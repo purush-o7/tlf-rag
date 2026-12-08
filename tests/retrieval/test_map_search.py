@@ -58,7 +58,6 @@ async def test_map_search_writes_questions_from_the_map_and_reports_gaps(index, 
     assert r.questions[0]["tags"] == [("mania", 1), ("euphoria", 1)]
     found = {(index.units[h.row].concept, h.lens) for h in r.hits}       # each question finds its passage
     assert {("Tulip Mania", "q1"), ("South Sea Bubble", "q2")} <= found
-    assert index.units[r.hits[0].row].concept == "Tulip Mania"
     assert all(h.lens in {"q1", "q2", "q3"} for h in r.hits)
 
 

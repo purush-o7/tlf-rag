@@ -39,8 +39,8 @@ class Settings(BaseSettings):
     # --- retrieval (defaults tuned in the testbed; see docs/PIPELINE.md) ---
     # map mode (the default): Claude writes search questions from the knowledge map
     map_guided: bool = True    # show Claude the knowledge map; False is the eval's no-map ablation
-    map_terms: str = "topics"  # which map Claude reads: "topics" (data/tags/topics.json, falls back to "tags" when absent) or "tags" (every canonical tag)
-    map_search: str = "hybrid" # how each question retrieves: "hybrid" (dense + BM25) or "dense"
+    map_terms: str = "tags"    # which map Claude reads: "tags" (every canonical tag) or "topics" (data/tags/topics.json, falls back to "tags" when absent)
+    map_search: str = "dense"  # how each question retrieves: "dense" or "hybrid" (dense + BM25)
     map_pool: int = 30         # candidates per question
     k_rrf: int = 10            # RRF constant for fusing the per-question (or per-lens) lists
     hybrid_k_rrf: int = 60     # RRF constant for dense + BM25

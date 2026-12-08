@@ -56,20 +56,19 @@ Code: `retrieval/questions.py`, `retrieval/service.py`, `retrieval/fusion.py`.
 ```
 question ──► QUESTIONS (Claude, JSON schema)
                system (cached): generic instructions + KNOWLEDGE MAP
-                 = every lens, its hint, and every topic (or canonical tag) in it with its passage count,
+                 = every lens, its hint, and every canonical tag in it with its passage count,
                    e.g. "risk: risk-management (81), position-sizing (38), stop-loss (36), …"
                returns 3–5 search questions in the corpus's vocabulary, each with 1–4 tags it targets,
                plus not_covered: what the question needs that the map has no material for
          ──► drop tags not in the map; embed every search question (Voyage, one batch)
-         ──► each search question: hybrid search, top 30
-               = RRF (k=60) of its dense list and its BM25 list
+         ──► each search question: dense search, top 30
          ──► merge the question lists by RRF (k_rrf=10)
          ──► Voyage rerank-2.5 over the top 30, against the original question
 ```
 
-By default the map lists 174 topics (`map_terms="topics"`) and each question runs a hybrid search. The setup that did best with the generic prompt is the tag map with dense search (`map_terms="tags"`, `map_search="dense"`); see the [README](../README.md#results).
+The tag map with dense search is the setup measured in the [README](../README.md#results). Two alternatives scored lower in earlier tests and remain as settings: a coarser map of 174 topics (`map_terms="topics"`) and hybrid search per question (`map_search="hybrid"`).
 
-The knowledge map (about 6,000 characters for topics, 18,000 for tags) is the same for every question. It is sent as a cached system prompt, so each question pays for the map only on a cache miss. If Claude writes no questions, the search falls back to `hybrid` and keeps `not_covered`. The response carries the questions, their tags with passage counts, and `not_covered`; the page shows them, and each hit records which question found it.
+The knowledge map (about 18,000 characters) is the same for every question. It is sent as a cached system prompt, so each question pays for the map only on a cache miss. If Claude writes no questions, the search falls back to `hybrid` and keeps `not_covered`. The response carries the questions, their tags with passage counts, and `not_covered`; the page shows them, and each hit records which question found it.
 
 `map_guided=false` writes the questions from the base prompt alone, to measure what the map adds.
 
