@@ -51,12 +51,12 @@ Voyage vectors are cached per text under `data/cache/embeddings/`, keyed by `sha
 
 Code: `retrieval/questions.py`, `retrieval/service.py`, `retrieval/fusion.py`.
 
-`map` is the default mode. The tags are a map of what the knowledge base holds; Claude reads that map before it writes the searches, so each search is aimed at material that exists and uses the words the books use.
+`map` is the default mode. The tags are a map of what the knowledge base holds; Claude reads that map before it writes the searches, so each search is aimed at material that exists. The base prompt is generic: it never says what the corpus is about, so the only clues come from the map.
 
 ```
 question ──► QUESTIONS (Claude, JSON schema)
-               system (cached): instructions + KNOWLEDGE MAP
-                 = every lens, its hint, and every canonical tag in it with its passage count,
+               system (cached): generic instructions + KNOWLEDGE MAP
+                 = every lens, its hint, and every topic (or canonical tag) in it with its passage count,
                    e.g. "risk: risk-management (81), position-sizing (38), stop-loss (36), …"
                returns 3–5 search questions in the corpus's vocabulary, each with 1–4 tags it targets,
                plus not_covered: what the question needs that the map has no material for
@@ -67,11 +67,11 @@ question ──► QUESTIONS (Claude, JSON schema)
          ──► Voyage rerank-2.5 over the top 30, against the original question
 ```
 
-Hybrid is the point of the pairing. A trader's own wording rarely matches 1900s books, so BM25 on the raw question is weak; questions written from the tag list carry the corpus's exact terms, which is what keyword search needs.
+By default the map lists 174 topics (`map_terms="topics"`) and each question runs a hybrid search. The setup that did best with the generic prompt is the tag map with dense search (`map_terms="tags"`, `map_search="dense"`); see the [README](../README.md#results).
 
-The knowledge map is about 3,800 tokens and is the same for every question. It is sent as a cached system prompt, so each question pays for the map only on a cache miss. If Claude writes no questions, the search falls back to `hybrid` and keeps `not_covered`. The response carries the questions, their tags with passage counts, and `not_covered`; the page shows them, and each hit records which question found it.
+The knowledge map (about 6,000 characters for topics, 18,000 for tags) is the same for every question. It is sent as a cached system prompt, so each question pays for the map only on a cache miss. If Claude writes no questions, the search falls back to `hybrid` and keeps `not_covered`. The response carries the questions, their tags with passage counts, and `not_covered`; the page shows them, and each hit records which question found it.
 
-Two settings exist for the eval: `map_search="dense"` retrieves each question by dense search alone, and `map_guided=false` writes the questions without the map.
+`map_guided=false` writes the questions from the base prompt alone, to measure what the map adds.
 
 ### Other modes
 
@@ -98,12 +98,13 @@ Code: `app/modules/eval/`. Script: `python -m scripts.run_eval --multifacet`. Re
 
 - **Context retrieval** (`multifacet.py`, `multifacet_harness.py`): this is the main test. Each question is one plain message a trader might send ("…what does this mean?"), built from three passages in different parts of the books, so thinking it through needs several pieces of context.
   - Claude picks an anchor passage plus two candidates from other lenses and writes the situation without the passages' wording.
-  - Six variants: `dense + rerank` and `hybrid + rerank` (the baselines), `map + hybrid + rerank` (the method), `map + dense + rerank` (what BM25 adds), and `no-map questions + hybrid + rerank` and `no-map questions + dense + rerank` (what the map adds).
+  - Five variants: `dense + rerank` and `hybrid + rerank` (one search on the user's own words), and questions written with no map, the tag map and the topic map, each with dense search and rerank.
   - The top 10 of every variant and run are pooled, with passages graded in earlier runs. Claude reads each pooled passage in full and grades how useful it is for thinking the situation through, 0/1/2. Grades already made are reused, so a new variant only pays for passages not seen before. A fixed sample of 200 passages is graded a second time, and the report gives the agreement (exact, within one, weighted kappa).
   - Two metrics: **nDCG@10** (overall grade, gain 2^g − 1: are the most useful passages at the top?) and **useful in top 10** (share graded at least 1).
-  - Question writing is run 3 times per question and reported as the mean and the spread. Comparisons use a paired bootstrap over the same questions. The decision rule, fixed before the run: the method must beat `dense + rerank` on nDCG@10 with a paired interval that excludes 0.
+  - Question writing is run 3 times per question and reported as the mean and the spread. Comparisons use a paired bootstrap over the same questions. The decision rule, fixed before the run: the topic map must beat no-map questions on nDCG@10 with a paired interval that excludes 0.
   - `docs/eval_viewer.html` shows every question with what map mode searched for, each method's top 10 and every grade (`python -m scripts.build_viewer` rebuilds it).
   - The earlier multi-angle run (lens fusion, angle coverage, answer judging) is kept in `docs/history/eval-2026-12-06-multi-angle.md`.
+- **Confirmation run** (`data/eval/confirm/`): 130 new situations and the generic prompt, with and without the tag map. This is the README's main result. `python -m scripts.score_confirm` re-scores it offline.
 - **Scenarios:** 38 situational questions, each with expected concepts. A Claude judge grades whether the top 12 covers them, and a corpus-coverage check flags expectations the corpus cannot meet.
 - **Gold set (lookup):** 160 units are sampled, stratified so each book has at least 5, and Claude writes one question per unit. The metrics are Recall@1/5/10, MRR and nDCG@10. This measures finding one passage from a paraphrase of it, which favours a single dense query.
 

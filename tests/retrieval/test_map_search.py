@@ -1,3 +1,4 @@
+import re
 from dataclasses import fields
 
 import pytest
@@ -31,7 +32,7 @@ def test_knowledge_map_lists_every_tag_under_its_lens_with_passage_counts(index)
     assert "### risk:" in m and "stop-loss (1)" in m and "position-sizing (1)" in m
     assert "### candlestick:" in m and "(no material)" in m
     assert all(t in m for t in index.tags)
-    assert m in questions.map_system(index) and "KNOWLEDGE MAP" not in questions.BLIND_SYSTEM
+    assert m in questions.map_system(index) and "KNOWLEDGE MAP" not in questions.BASE_SYSTEM
 
 
 def test_parse_keeps_distinct_questions_and_only_real_tags(index):
@@ -65,7 +66,7 @@ async def test_without_the_map_the_questions_carry_no_tags_or_gaps(index, settin
     llm = RecordingLLM(PLAN)
     svc = RetrievalService(index, FakeVoyage(), llm, settings.model_copy(update={"map_guided": False}))
     r = await svc.search("is this a bubble?", mode="map", k=4)
-    assert llm.kwargs["system"] == questions.BLIND_SYSTEM and llm.kwargs["cache_system"] is False
+    assert llm.kwargs["system"] == questions.BASE_SYSTEM and llm.kwargs["cache_system"] is False
     assert r.not_covered == [] and all(q["tags"] == [] for q in r.questions)
 
 
@@ -138,3 +139,10 @@ async def test_map_search_with_topics_sends_the_topic_map_and_counts(topic_index
     r = await svc.search("is this a bubble?", mode="map", k=3)
     assert topic_index.knowledge_map("topics") in llm.kwargs["system"]
     assert r.questions[0]["tags"] == [("manias-and-bubbles", 2)]
+
+
+def test_base_prompt_gives_no_clue_about_the_corpus(index):
+    """Anything Claude learns about the corpus must come from the map, which is a pure addition."""
+    words = set(re.findall(r"[a-z]+", questions.BASE_SYSTEM.lower()))
+    assert not words & {"book", "books", "trading", "trader", "market", "markets", "psychology", "investing", "stock"}
+    assert questions.map_system(index).startswith(questions.BASE_SYSTEM)

@@ -92,7 +92,8 @@ def _mean(xs) -> float:
 
 PLAN_LABELS = {(False, "tags"): "nomap", (False, "topics"): "nomap", (True, "tags"): "tags",
                (True, "topics"): "topics"}
-PLAN_FILES = {"nomap": "plans_nomap", "tags": "plans_map", "topics": "plans_topics"}
+# named for the generic base prompt; plans_nomap / plans_map / plans_topics hold the older prompt's questions
+PLAN_FILES = {"nomap": "plans_generic", "tags": "plans_generic_tags", "topics": "plans_generic_topics"}
 
 
 def plan_key(base: RetrievalService, v: Variant) -> tuple[bool, str]:

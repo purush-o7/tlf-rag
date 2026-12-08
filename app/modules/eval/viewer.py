@@ -21,7 +21,8 @@ EXCERPT_CHARS = 1200
 def viewer_data(index: CorpusIndex, out_dir: Path, results: dict | None = None, k: int = 10) -> dict:
     load = lambda name: json.loads((out_dir / name).read_text()) if (out_dir / name).exists() else {}  # noqa: E731
     questions, rankings, qrels = load("questions.json"), load("rankings.json"), load("qrels_v2.json")
-    plans = load("plans_topics_r0.json") or load("plans_map_r0.json")
+    plans = (load("plans_generic_topics_r0.json") or load("plans_generic_tags_r0.json")
+             or load("plans_topics_r0.json") or load("plans_map_r0.json"))
     names = [v.name for v in MF_VARIANTS if v.name in rankings]
     used: set[str] = set()
     qs = []

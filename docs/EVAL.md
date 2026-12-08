@@ -1,5 +1,7 @@
 # Evaluation
 
+> **Superseded.** This run used an older prompt that told the model it was searching trading books, even in the "no map" versions. The current result, with a generic prompt and 130 new situations, is in the [README](../README.md#results).
+
 > These numbers were produced with the Claude calls (question writing, search questions, grading) run through the Claude Code CLI on the same model instead of the Messages API. Retrieval and the metrics are unaffected; framing latency includes CLI start-up, so it overstates the API's latency.
 
 Corpus: 11 books, 1,576 concept units, 892 canonical tags. Embeddings `voyage-4-large`, reranker `rerank-2.5`, LLM `claude-opus-5-5` (framing effort `low`, judge effort `low`, answer effort `medium`).

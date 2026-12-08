@@ -88,9 +88,9 @@ async def test_run_multifacet_end_to_end_offline_and_resumes_from_cache(index, s
     assert set(res["retrieval"]) == {v.name for v in mfh.MF_VARIANTS}
     assert res["retrieval"][mfh.METHOD]["runs"] == 2 and res["retrieval"]["dense + rerank"]["runs"] == 1
     assert set(res["retrieval"]["dense + rerank"]) >= {"ndcg", "precision", "ndcg_ci", "precision_ci"}
-    assert (tmp_path / "plans_map_r1.json").exists() and (tmp_path / "plans_nomap_r1.json").exists()
+    assert (tmp_path / "plans_generic_tags_r1.json").exists() and (tmp_path / "plans_generic_r1.json").exists()
     # the offline index has no topics: the topic variant falls back to tags and shares the tag cache
-    assert not list(tmp_path.glob("plans_topics_*.json")) and set(res["plans"]) == {"tags", "nomap"}
+    assert not list(tmp_path.glob("plans_generic_topics_*.json")) and set(res["plans"]) == {"tags", "nomap"}
     assert res["retrieval"][mfh.TAG_MAP]["runs"] == res["retrieval"][mfh.METHOD]["runs"] == 2
     assert res["retrieval"][mfh.TAG_MAP]["ndcg"] == res["retrieval"][mfh.METHOD]["ndcg"]
     pm = res["plans"]["tags"]

@@ -1,37 +1,45 @@
-# TLF-RAG: Tag-guided Lens Fusion for RAG
+# TLF-RAG: ask better questions of a corpus the model doesn't know
 
-TLF-RAG builds a deduplicated tag vocabulary over the corpus and groups the tags into thematic lenses. For each question, an LLM writes a lens-specific query, and the per-lens results are fused with weighted rank fusion.
+A real situation ("my stock did this, the news says that, how should I think about it?") needs several pieces of context, and one search rarely finds them all. TLF-RAG has an LLM turn the situation into 3–5 search questions. It can also show the LLM a **tag map**: a list of the corpus's subjects, with how many passages carry each.
 
-| Part | What it means |
+**What we found:**
+
+- **Writing several questions helps a lot.** On 130 new situations, nDCG@10 rose from 0.565 with plain search to 0.657.
+- **The tag map adds a small, statistically clear gain** (to 0.676) when the prompt says nothing about what the corpus contains.
+- **The whole method gained more on a larger corpus.** With 8 times more passages, the gain over plain search grew from +0.111 to +0.172.
+
+We expect it to help more again on collections that mix many subjects, but we have not tested that. Both corpora here are about markets and trading.
+
+The public corpus is **11 books and documents about markets and speculation**: 7 public-domain classics (Le Bon, Mackay, Selden, Lefèvre, Wyckoff, Hamilton, Nelson) and 4 free investor-education and circular documents from India's market regulator and exchange (SEBI, NSE). The pipeline has dissected them into **1,576 passages** and **892 canonical tags** in 15 thematic groups, called lenses. See [data/SOURCES.md](data/SOURCES.md).
+
+## How it works
+
+```
+situation ─► LLM writes 3–5 search questions  (generic prompt, plus the tag map if enabled)
+          ─► each question runs its own dense search, top 30
+          ─► the lists are merged by rank fusion, top 30 kept
+          ─► rerank against the original situation ─► top 10
+```
+
+The base prompt never says what the corpus is about, so the only clues come from the map. Here is the same situation, about a small Indian stock, secret plans and Telegram tips, with and without it:
+
+| | one of the questions written |
 |---|---|
-| **Tag-guided** | Every concept unit carries tags. A normalisation pass merges near-duplicate tags into one canonical vocabulary, and each canonical tag belongs to one lens. Each lens query is pulled toward the corpus's own nearest in-lens tags. |
-| **Lens** | 15 thematic views of the corpus (crowd psychology, risk, options, trend framework, …). An LLM picks the lenses that matter for a question, writes a short phrase for each and weighs it 1–5. |
-| **Fusion** | Each lens retrieves its own pool. Weighted reciprocal-rank fusion merges the pools, so the answer draws on several angles instead of one embedding neighbourhood. |
+| no map | How do pump-and-dump schemes on Indian SME exchanges use social media tips, and what happens to retail holders' liquidity when SEBI acts? |
+| with the map | How do insiders use tips and publicity to sell their shares to the public while small buyers rush in? |
 
-The corpus is **11 openly licensed books and documents about markets and speculation**: 7 public-domain classics (Le Bon, Mackay, Selden, Lefèvre, Wyckoff, Hamilton, Nelson) and 4 free investor-education and circular documents from India's market regulator and exchange (SEBI, NSE). The pipeline has dissected them into **1,576 concept units** and **892 canonical tags** across 15 lenses. See [data/SOURCES.md](data/SOURCES.md).
+These old books can answer the second question, not the first. The prompts are in [questions.py](app/modules/retrieval/questions.py).
 
-## What it looks like
+`/ask` then answers from the passages found and cites each one as `[n]` (screenshot from an earlier version):
 
-**Search.** Asked one plain question, tag-aware TLF picks the lenses that matter and weighs them 1–5. For each lens it writes search questions in the corpus's own vocabulary, chosen from the tags it was shown (each with its passage count). It also lists what the books do not cover.
-
-![TLF search: lenses, weights, per-lens questions and the tags each one used](docs/screenshots/search-framing.png)
-
-**Cited answer.** `/ask` answers from the retrieved passages and cites each one as `[n]`. The full page with all ten sources is in [search-full.png](docs/screenshots/search-full.png).
-
-![A cited answer built from the fused sources](docs/screenshots/answer.png)
-
-**Eval viewer.** [docs/eval_viewer.html](docs/eval_viewer.html) shows each of the 60 eval questions with its three angles, how tlf-tags framed it, and the graded top 10 of any four methods side by side.
-
-![Eval viewer: a question, its three angles and the tlf-tags framing](docs/screenshots/eval-viewer.png)
-
-![Eval viewer: the graded top 10 of four methods side by side](docs/screenshots/eval-viewer-rankings.png)
+![A cited answer built from the retrieved sources](docs/screenshots/answer.png)
 
 ## Stack
 
 - **FastAPI** in pure Python, with everything **in memory**: no database, no Redis. The index is a NumPy matrix plus a pure-Python BM25.
 - **Voyage `voyage-4-large`** for embeddings (1024-d), with an optional **`rerank-2.5`** rerank step.
-- **Claude API** (`claude-opus-5-5`) for lens framing, answers, the tag taxonomy, eval gold questions and the eval judge. The ingest pipeline also uses it to dissect books into units and to describe figures.
-- A single HTML page built with Tailwind and vanilla JS: type a question, pick a mode, and see the lenses, sources and a cited answer.
+- **Claude API** (`claude-opus-5-5`) for search questions, answers, the tag taxonomy, eval gold questions and the eval judge. The ingest pipeline also uses it to dissect books into units and to describe figures.
+- A single HTML page built with Tailwind and vanilla JS: type a question, pick a mode, and see the search questions, sources and a cited answer.
 
 ## Quickstart
 
@@ -46,7 +54,7 @@ The embedded index is committed in `data/index/` (`voyage-4-large`, 1,576 units 
 
 - `bm25` makes no API calls.
 - `dense` and `hybrid` embed only the query (Voyage).
-- `tlf` and `/ask` also call Claude.
+- `map` (the default), `tlf` and `/ask` also call Claude.
 
 The saved index is used only while the unit ids, tag vocabulary and model still match. If you change the units or tags, run `python -m scripts.build_index` to re-embed (a few cents of Voyage usage, cached under `data/cache/`); otherwise the first start rebuilds it.
 
@@ -67,123 +75,74 @@ Interactive docs are served at `/docs`.
 
 ## Results
 
-Measured on 2026-12-06 with `claude-opus-5-5` and `voyage-4-large`, over 1,576 units. TLF runs in two framing styles:
+Measured on 2026-12-08 with `claude-opus-5-5`, `voyage-4-large` and `rerank-2.5`. Every version uses dense search, 30 candidates and the same rerank. Brackets are 95% intervals from a paired bootstrap over situations.
 
-- **`tlf`** (blind) frames the question from the lens names and hints only.
-- **`tlf-tags`** reads the knowledge map first: every tag in each lens, with its passage count. It then writes its search questions per lens in the corpus's own vocabulary (now `map` mode; see [PIPELINE.md](docs/PIPELINE.md#4-query-map-guided-search)).
+### Main test: 130 new situations, 1,576 passages
 
-### At a glance
-
-| test | metric | best TLF | best baseline | verdict |
-|---|---|---|---|---|
-| Multi-facet retrieval | nDCG@10 | **0.724** tlf-tags + rerank | 0.675 dense + rerank | **TLF ahead**, +0.049 [+0.015, +0.085] |
-| Multi-facet retrieval | α-nDCG@10 | **0.697** tlf-tags + rerank | 0.684 dense + rerank | tied, +0.013 [−0.012, +0.041] |
-| Multi-facet retrieval | angles covered | **0.706** tlf + rerank | 0.667 dense + rerank | tied (tlf-tags + rerank: +0.033 [−0.024, +0.087]) |
-| Multi-facet retrieval | P@10 ≥ 1 | **0.96** tlf-tags | 0.92 dense + rerank | TLF higher (no paired test) |
-| Multi-facet answers (earlier run) | blind preference | 0.525 tlf-tags + rerank | hybrid + rerank | tied |
-| Scenarios | judge relevance, 0–5 | 2.32 tlf | **2.47** hybrid + rerank | tied |
-| Single-passage lookup | MRR@10 | 0.719 tlf + rerank | **0.971** dense + rerank | baseline ahead (not TLF's task) |
-
-A verdict is "ahead" only when the 95% interval of the paired difference excludes 0.
-
-### The three tests
-
-| test | size | what it checks |
-|---|---|---|
-| **Multi-facet questions** (the main test) | 60 questions | One plain message a trader might send, built from three passages in three different lenses, so a full analysis needs all three angles. Every method gets the same single question. |
-| **Scenarios** | 38 situations | A judge scores how relevant the top 12 are, 0–5. Written for an earlier, larger corpus, so low scores often mean the topic is not in these books. |
-| **Lookup (gold set)** | 171 questions | Each is a paraphrase of one passage, and that passage is the only right answer. This is what a single dense query does best; it is not what TLF is for. |
-
-### How the multi-facet answer key is built
-
-1. Every method's top 10 for a question is pooled.
-2. Claude reads each pooled passage in full and grades it twice over: **overall** usefulness to the question, 0/1/2 (aspects outside the three angles count), and **per angle**, 0/1/2 for each of the three.
-3. A sample of 200 passages is graded a second time to check consistency. The overall grade matched exactly 77% of the time and was always within one (weighted kappa 0.73). The angle grades matched 87% of the time (kappa 0.81).
-
-### The metrics
-
-All are computed on each method's top 10 and averaged over the 60 questions.
-
-| metric | question it answers | how it is computed |
-|---|---|---|
-| **nDCG@10** | Are these the most useful passages, best first? | Overall grade as gain 2^g − 1 (a 2 is worth three 1s), discounted by log2(rank + 1), divided by the best possible top 10 from the graded pool. |
-| **α-nDCG@10** | Useful *and* spread across the three angles? | Like nDCG, but on the angle grades. Each time an angle is already covered higher up, its next gain is halved (α = 0.5), so ten passages on one angle score less than a mix. |
-| **angles covered** | How many of the three angles does the top 10 reach? | Share of the 3 angles with at least one passage graded 2 on that angle. |
-| **all 3 angles** | Does it reach every angle? | Share of questions where all three angles are covered. |
-| **P@10 ≥ 1** | How much of the top 10 is useful at all? | Share of the top 10 with an overall grade of at least 1. |
-
-Two rules keep the comparisons honest:
-
-- **Framing variance.** TLF frames each question 3 times, and its scores are the mean of the 3 runs.
-- **Confidence intervals.** Intervals are 95% bootstrap intervals over questions. Comparisons use paired bootstrap on per-question differences.
-
-### Multi-facet retrieval
-
-Means over 60 questions, with 95% CIs on nDCG@10:
-
-| method | nDCG@10 | α-nDCG@10 | angles covered | all 3 angles | P@10 ≥ 1 |
-|---|---|---|---|---|---|
-| bm25 | 0.223 | 0.327 | 0.178 | 0.017 | 0.47 |
-| dense | 0.590 [0.552–0.627] | 0.650 | 0.578 | 0.183 | 0.89 |
-| hybrid | 0.451 [0.419–0.486] | 0.547 | 0.483 | 0.100 | 0.76 |
-| dense + rerank | 0.675 [0.635–0.713] | 0.684 | 0.667 | 0.367 | 0.92 |
-| hybrid + rerank | 0.624 [0.589–0.660] | 0.669 | 0.594 | 0.217 | 0.86 |
-| tlf (blind) | 0.584 [0.547–0.621] | 0.599 | 0.593 | 0.178 | 0.86 |
-| tlf (blind) + rerank | 0.686 [0.642–0.726] | 0.662 | **0.706** | **0.372** | 0.91 |
-| **tlf-tags** | 0.699 [0.668–0.730] | 0.682 | 0.657 | 0.322 | **0.96** |
-| **tlf-tags + rerank** | **0.724** [0.685–0.761] | **0.697** | 0.700 | 0.356 | 0.95 |
-
-**Paired differences** (same 60 questions, bootstrap 95% CIs). An interval that excludes 0 is a real difference at this sample size.
-
-| comparison | nDCG@10 | α-nDCG@10 | angles covered |
+| version | nDCG@10 | angles covered | useful in top 10 |
 |---|---|---|---|
-| tlf-tags + rerank vs dense + rerank | **+0.049** [+0.015, +0.085] | +0.013 [−0.012, +0.041] | +0.033 [−0.024, +0.087] |
-| tlf-tags + rerank vs hybrid + rerank | **+0.100** [+0.067, +0.134] | +0.028 [−0.002, +0.057] | **+0.106** [+0.041, +0.170] |
-| tlf-tags vs tlf (blind) | **+0.116** [+0.085, +0.145] | **+0.083** [+0.046, +0.122] | **+0.065** [+0.009, +0.119] |
-| tlf-tags vs tlf-tags without the tag list | +0.011 [−0.004, +0.027] | +0.008 [−0.011, +0.026] | +0.007 [−0.022, +0.037] |
+| plain search | 0.565 | 49% | 83% |
+| generic questions | 0.657 | 60% | 90% |
+| **generic questions + tag map** | **0.676** | **64%** | **91%** |
 
-**What this shows:**
-
-- **tlf-tags + rerank finds the most useful passages.** It beats dense + rerank by +0.049 nDCG@10 and hybrid + rerank by +0.100.
-- **Even without rerank, tlf-tags beats both reranked baselines on nDCG** (0.699, against 0.675 and 0.624). 96% of its top 10 is useful, the highest share of any method.
-- **The knowledge map is what makes the difference.** Writing the search questions from the tags lifts TLF by +0.116 nDCG over blind framing. Ranking by the chosen tags adds nothing measurable (+0.011); the gain comes from the wording.
-- **Angle coverage is close at the top.** Against dense + rerank, the gaps in angles covered and α-nDCG are within the noise. Against hybrid + rerank, tlf-tags + rerank covers clearly more (+0.106).
-
-### Answers (earlier run)
-
-Each method's top 8 went into the `/ask` prompt. A judge scored each answer's coverage of the three angles, and a blind judge picked the better of two answers in both orders. These were not re-run under the new grading.
-
-| comparison | preference for the first | 95% CI |
+| comparison | nDCG@10 | angles covered |
 |---|---|---|
-| tlf-tags + rerank vs hybrid + rerank | 0.525 | 0.417–0.642 |
-| tlf-tags + rerank vs tlf + rerank | 0.550 | 0.442–0.658 |
-| tlf + rerank vs hybrid + rerank | 0.517 | 0.408–0.617 |
+| **map vs no map** (the rule set in advance) | **+0.019** [+0.003, +0.034] | +0.035 [+0.004, +0.068] |
+| questions vs plain search | +0.092 [+0.069, +0.116] | +0.119 [+0.075, +0.164] |
+| questions + map vs plain search | +0.111 [+0.087, +0.134] | +0.154 [+0.110, +0.197] |
 
-All three are statistically tied: better retrieval has not yet shown up as a clearly better answer.
+The rule was [written down before the run](data/eval/confirm/RULE.md): the map helps only if its interval is entirely above 0. The map did better in 72 situations and worse in 57, so it helps on average, not every time.
 
-### Scenarios and lookup
+### Same situations, 8 times more passages
 
-These were not run for tlf-tags.
+The same 130 situations, searched over a private corpus of 12,688 passages from 44 sources. It contains all 1,576 public passages. Most of it is copyrighted, so only the scores are published and this part cannot be reproduced from the repo.
 
-| method | scenarios: relevance 0–5 | lookup: MRR@10 | lookup: R@10 |
+| version | nDCG@10 | angles covered |
+|---|---|---|
+| plain search | 0.508 | 37% |
+| generic questions | 0.652 | 52% |
+| generic questions + that corpus's tag map (3,804 tags) | 0.680 | 57% |
+| generic questions + the small corpus's tag map (892 tags) | 0.699 | 64% |
+
+| gain in nDCG@10 | 1,576 passages | 12,688 passages | difference |
 |---|---|---|---|
-| dense | 2.13 | 0.905 | 0.994 |
-| hybrid | 2.08 | 0.773 | 0.959 |
-| tlf | 2.32 | 0.395 | 0.637 |
-| dense + rerank | — | **0.971** | **1.000** |
-| hybrid + rerank | **2.47** | **0.971** | **1.000** |
-| tlf + rerank | 2.29 | 0.719 | 0.737 |
+| questions vs plain search | +0.092 | +0.145 | +0.052 [+0.022, +0.084] |
+| questions + own map vs plain search | +0.111 | +0.172 | +0.061 [+0.033, +0.090] |
+| own map vs no map (rule set in advance) | +0.019 | +0.028 | +0.009 [−0.013, +0.030] |
 
-The scenarios are statistically tied. On lookup, a single dense query wins, as expected: TLF spreads its top 10 across angles, so the one paraphrased passage gets less room.
+- The map helps on the larger corpus too: +0.028 [+0.008, +0.048].
+- We could **not** show that the map itself matters more as the corpus grows.
+- The first two rows of the second table were checked after seeing the data, so treat them as a pattern to confirm.
+- The smaller map scoring best does not show that short maps are better. It describes the books the situations were written from, which gives it an advantage.
+
+### A mistake worth knowing about
+
+Our first tests said the map added nothing. The "no map" prompt in those tests told the model it was searching "trading and market-psychology books", and that hint alone was worth +0.035 [+0.012, +0.058] nDCG@10 on the first 60 situations. If you test a corpus map, check that the prompt you compare against isn't already giving the subject away.
+
+### How it is scored
+
+- **Situations.** Claude writes each one from three passages with different themes, as one plain message a trader might send.
+- **Grades.** Claude reads every passage that reached any version's top 10 and grades it 0, 1 or 2 for usefulness, and 0–2 for each of the three angles. Passages from all versions are mixed and shuffled.
+- **nDCG@10.** Are the most useful passages at the top? Gain is 2^grade − 1, discounted by rank, relative to the best possible top 10.
+- **Angles covered.** The share of the three angles with at least one passage graded 2 in the top 10.
+- **Runs.** Question writing varies, so it runs 3 times per situation and the scores are averaged.
+
+### Limits
+
+- **Claude wrote the situations and the search questions, and graded the results.** No person or other model has checked the grades yet, so the scores may favour Claude's questions.
+- **Claude has probably read these books.** The map may matter more on private documents. That is untested.
+- **The situations come from the small corpus**, which favours its passages in the larger one.
+- **This measures retrieval, not answers.** In an earlier blind comparison, better retrieval did not clearly lead to better answers.
 
 ### Reproducing
 
 ```bash
-python -m scripts.run_eval --multifacet   # writes docs/EVAL.md and data/eval/results.json
-python -m scripts.build_viewer            # rebuilds docs/eval_viewer.html from the cache
+python -m scripts.score_confirm           # re-scores the main test from committed data, no API keys
 ```
 
-Every Claude call is cached in `data/eval/` and committed, so a re-run reproduces these numbers without paying again. The full tables, per-axis and per-book breakdowns, and cost are in [docs/EVAL.md](docs/EVAL.md). These numbers were produced with the Claude calls (question writing, framing, answers, judges) run through the Claude Code CLI on the same model; `docs/EVAL.md` records this.
+The situations, questions, rankings and grades are in `data/eval/confirm/`. The app's current defaults are the topic map and hybrid search. To run the tested setup, add `MAP_TERMS=tags` and `MAP_SEARCH=dense` to `.env`. The Claude calls were run through the Claude Code CLI on the same model.
+
+Earlier experiments, including lens fusion, hybrid search and the topic map, are in [docs/EVAL.md](docs/EVAL.md) and [docs/history/](docs/history/).
 
 ## Layout
 
@@ -194,11 +153,11 @@ app/
   modules/
     corpus/        units + catalog store, /books, /units; ingest/ (book → chapters → passages → units)
     tags/          the 15 lenses, vocabulary normalisation, LLM taxonomy
-    retrieval/     index, bm25, frame (LLM lens framing), lens_fusion, fusion (weighted RRF), service, /search
+    retrieval/     index, bm25, questions (search questions + tag map), frame + lens_fusion (older tlf mode), fusion (weighted RRF), service, /search
     answer/        cited answers, /ask
     eval/          multi-facet set, gold set, scenarios, judges, metrics, harnesses, viewer
   web/             index.html + app.js
-scripts/           build_index, build_tags, run_eval, build_viewer
+scripts/           build_index, build_tags, build_topics, run_eval, score_confirm, build_viewer
 tests/             pytest, offline (fake Voyage + fake Claude)
 data/              catalog.yaml, raw/ (public-domain texts), processed/ (units), tags/
 docs/              PIPELINE.md, EVAL.md, eval_viewer.html, screenshots/, history/
